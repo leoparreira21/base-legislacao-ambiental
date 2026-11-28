@@ -17,7 +17,7 @@ type Props = {
 }
 
 export default function LocalizadorOcorrencias({ parametros, slug, ancora, documento, ir, fechar, buscaNoTexto }: Props) {
-  const [resultado, setResultado] = useState<{ chave: string; itens: Resultado[]; erro: string } | null>(null)
+  const [resultado, setResultado] = useState<{ chave: string; itens: Resultado[]; termos: string[]; erro: string } | null>(null)
   const [tentativa, setTentativa] = useState(0)
   const { q } = parametros
   const chave = JSON.stringify([slug, parametros, tentativa])
@@ -25,8 +25,8 @@ export default function LocalizadorOcorrencias({ parametros, slug, ancora, docum
     if (buscaNoTexto) return
     const controle = new AbortController()
     buscarDispositivos(parametros, slug, controle.signal)
-      .then((itens) => { if (!controle.signal.aborted) setResultado({ chave, itens, erro: '' }) })
-      .catch((e: Error) => { if (!controle.signal.aborted) setResultado({ chave, itens: [], erro: e.message }) })
+      .then(({ itens, termos }) => { if (!controle.signal.aborted) setResultado({ chave, itens, termos, erro: '' }) })
+      .catch((e: Error) => { if (!controle.signal.aborted) setResultado({ chave, itens: [], termos: [], erro: e.message }) })
     return () => controle.abort()
   }, [chave, buscaNoTexto]) // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -46,6 +46,11 @@ export default function LocalizadorOcorrencias({ parametros, slug, ancora, docum
     return [...encontrados]
   }, [buscaNoTexto, documento, q, disponiveis])
   const indice = ids.indexOf(ancora)
+  // termos do destaque: os da API (com plurais); na trilha de temas, o próprio tema
+  const termos = useMemo(() => {
+    if (buscaNoTexto) return [q]
+    return atual?.termos.length ? atual.termos : q.split(/\s+/)
+  }, [buscaNoTexto, q, atual])
 
   useEffect(() => {
     if (documento && ids.length && indice < 0) ir(ids[0])
@@ -53,8 +58,8 @@ export default function LocalizadorOcorrencias({ parametros, slug, ancora, docum
 
   useEffect(() => {
     if (!documento || !ids.length) return
-    return marcarOcorrencias(documento, ids)
-  }, [documento, ids])
+    return marcarOcorrencias(documento, ids, termos)
+  }, [documento, ids, termos])
 
   useEffect(() => {
     if (!documento || indice < 0) return

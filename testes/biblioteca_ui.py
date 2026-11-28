@@ -116,6 +116,21 @@ class BibliotecaUI(unittest.TestCase):
         self.frame = self.page.frame_locator('iframe')
         expect(self.frame.locator('.ocorrencia-consulta')).to_have_count(4)
 
+    def test_leitor_destaca_so_o_termo(self):
+        self.buscar()
+        self.abrir()
+        marcas = self.frame.locator('mark.termo-consulta')
+        expect(marcas).to_have_count(4)
+        expect(marcas.first).to_have_text('efluentes')
+        # nem o dispositivo encontrado nem o da âncora (.alvo) ganham fundo
+        for id_html in IDS:
+            for alvo in (f'#{id_html}', f'#{id_html} > summary', f'#{id_html} .texto'):
+                fundo = self.frame.locator(alvo).evaluate('(el) => getComputedStyle(el).backgroundColor')
+                self.assertIn(fundo, ('rgba(0, 0, 0, 0)', 'transparent'), alvo)
+        self.frame.locator('body').press('Escape')
+        expect(marcas).to_have_count(0)
+        expect(self.frame.locator('#' + IDS[0] + ' .texto')).to_have_text(TEXTO)
+
     def test_sumula_lista_e_rotulos(self):
         self.buscar()
         cartao = self.painel.locator('li').first
