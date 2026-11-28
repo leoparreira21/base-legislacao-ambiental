@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, NOTA_MINIMA, textoIndexado, sincronizarVetores } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -224,4 +224,99 @@ test('POST /api/lacunas grava status e observação', async () => {
   assert.equal(r.status, 303);
   const update = banco.chamadas.find((c) => /UPDATE buscas_sem_resultado/.test(c.sql));
   assert.deepEqual(update.args, ['resolvido', 'entrou na carga de dezembro', 7]);
+});
+
+// ── Busca por sentido ───────────────────────────────────────────────────────────────────
+function ambienteSentido({ matches = [], linhas = [], chamadas = {} } = {}) {
+  chamadas.sql = []; chamadas.query = []; chamadas.ai = [];
+  return {
+    AI: { async run(modelo, entrada) { chamadas.ai.push({ modelo, entrada }); return { shape: [entrada.text.length, 3], data: entrada.text.map(() => [0.1, 0.2, 0.3]) }; } },
+    VECTORIZE: { async query(vetor, opcoes) { chamadas.query.push(opcoes); return { count: matches.length, matches }; } },
+    DB: { prepare(sql) {
+      const exec = (args) => ({
+        async all() { chamadas.sql.push({ sql, args }); return { results: linhas }; },
+        async run() { chamadas.sql.push({ sql, args }); return {}; },
+      });
+      return { bind: (...args) => exec(args), all: () => exec([]).all(), run: () => exec([]).run() };
+    } },
+  };
+}
+
+test('busca por sentido descarta as notas abaixo da mínima e mantém a ordem da nota', async () => {
+  const chamadas = {};
+  const env = ambienteSentido({
+    chamadas,
+    matches: [{ id: '20', score: NOTA_MINIMA + 0.2 }, { id: '10', score: NOTA_MINIMA }, { id: '30', score: NOTA_MINIMA - 0.01 }],
+    linhas: [
+      { dispositivo_id: 10, legislacao_slug: 'norma-a', dispositivo_id_html: 'art1' },
+      { dispositivo_id: 20, legislacao_slug: 'norma-b', dispositivo_id_html: 'art2' },
+    ],
+  });
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=preciso%20de%20licen%C3%A7a%20para%20dragar%20areia'), env)).json();
+  assert.equal(r.modo, 'sentido');
+  assert.equal(r.nota_minima, NOTA_MINIMA);
+  assert.deepEqual(r.sugestoes.map((s) => s.link), ['norma-b.html#art2', 'norma-a.html#art1']);
+  assert.equal(chamadas.ai[0].modelo, '@cf/baai/bge-m3');
+  assert.deepEqual(chamadas.query[0], { topK: 20, returnMetadata: 'none', filter: { revogado: 0 } });
+  const ids = JSON.parse(chamadas.sql[0].args[0]);
+  assert.deepEqual(ids, [20, 10]); // o 30 ficou abaixo da nota e nem vai ao D1
+  assert.match(chamadas.sql[0].sql, /d\.revogado = 0/); // mesmos filtros das outras consultas
+});
+
+test('busca por sentido sem nota suficiente volta vazia e não consulta o D1', async () => {
+  const chamadas = {};
+  const env = ambienteSentido({ chamadas, matches: [{ id: '1', score: NOTA_MINIMA - 0.05 }] });
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=assunto%20sem%20norma&ocultar_revogados=false'), env)).json();
+  assert.equal(r.total, 0);
+  assert.deepEqual(r.sugestoes, []);
+  assert.equal(chamadas.sql.length, 0);
+  assert.equal(chamadas.query[0].filter, undefined); // revogados à mostra: sem filtro no Vectorize
+});
+
+test('busca por sentido vazia não gera vetor', async () => {
+  const chamadas = {};
+  const r = await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=%20'), ambienteSentido({ chamadas }));
+  assert.equal(r.status, 400);
+  assert.equal(chamadas.ai.length, 0);
+});
+
+test('texto indexado junta norma, estrutura, rótulo completo e texto', () => {
+  assert.equal(textoIndexado({ nome: 'IN IAT 28/2026', estrutura: 'CAPÍTULO II – DA LI', rotulo: 'alínea "j"', id_html: 'art19_cpt_inc6_alij', texto: 'plano de controle' }),
+    'IN IAT 28/2026\nCAPÍTULO II – DA LI\nArt. 19, caput, inciso VI, alínea "j"\nplano de controle');
+  assert.equal(textoIndexado({ nome: 'X', texto: 'a'.repeat(9000) }).length, 8000);
+});
+
+test('sincronização indexa só os pendentes e apaga os órfãos', async () => {
+  const lotes = [];
+  const apagados = [];
+  const escritas = [];
+  const pendentes = [
+    { id: 1, slug: 'n', nome: 'Norma', situacao: 'vigente', estrutura: null, rotulo: 'Art. 1º', id_html: 'art1', texto: 'a', revogado: 0, assinatura: 's1' },
+    { id: 2, slug: 'n', nome: 'Norma', situacao: 'revogada', estrutura: null, rotulo: 'Art. 2º', id_html: 'art2', texto: 'b', revogado: 0, assinatura: 's2' },
+  ];
+  const env = {
+    AI: { async run(_m, { text }) { return { data: text.map(() => [1, 0, 0]) }; } },
+    VECTORIZE: { async upsert(v) { lotes.push(v); }, async deleteByIds(ids) { apagados.push(...ids); } },
+    DB: {
+      prepare(sql) {
+        const exec = (args) => ({
+          async all() { return { results: /LEFT JOIN dispositivos d ON d\.id = v\.dispositivo_id/.test(sql) ? [{ id: 99 }] : pendentes }; },
+          async run() { return {}; },
+          sql, args,
+        });
+        return { bind: (...args) => exec(args), all: () => exec([]).all(), run: () => exec([]).run() };
+      },
+      async batch(stmts) { escritas.push(...stmts); },
+    },
+  };
+  const r = await sincronizarVetores(env);
+  assert.deepEqual(r, { removidos: 1, indexados: 2 });
+  assert.deepEqual(apagados, ['99']);
+  assert.deepEqual(lotes[0].map((v) => [v.id, v.metadata]), [['1', { norma: 'n', revogado: 0 }], ['2', { norma: 'n', revogado: 1 }]]);
+  assert.deepEqual(escritas.map((s) => s.args), [[1, 's1'], [2, 's2']]);
+});
+
+test('/api/sentido-diagnostico exige o token', async () => {
+  const r = await worker.fetch(new Request('https://biblioteca.test/api/sentido-diagnostico?q=x'), { LACUNAS_TOKEN: 'segredo' });
+  assert.equal(r.status, 404);
 });

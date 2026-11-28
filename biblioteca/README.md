@@ -74,3 +74,8 @@ expressão vai ao FTS5 como foi escrita (AND, OR, NOT, NEAR, aspas, `*`, parênt
 norma, esfera, ano, tipo de dispositivo, ocultar revogados) vão ao D1 como `tipo_norma`, `esfera`, `ano`,
 `tipo` e `ocultar_revogados`; as opções vêm de `/api/filtros`, com os nomes que estão no D1. O destaque usa
 os `termos` devolvidos pela API. Lista da norma e localizador repetem o mesmo modo e os mesmos filtros.
+
+Busca por sentido (28/11/2026): a terceira opção do seletor, "Por sentido", manda `modo=sentido` para `/api/buscar`
+e recebe `sugestoes` (um item por dispositivo, com `nota` de 0 a 1). Elas saem num bloco próprio, "Sugestões por
+sentido", com borda tracejada e o aviso de conferir o texto; sem sugestão acima da nota mínima, o bloco diz que
+nenhuma passou. Não há destaque de termos nem localizador nesse modo: o clique abre a norma no dispositivo.
