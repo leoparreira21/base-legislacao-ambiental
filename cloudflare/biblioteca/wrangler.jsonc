@@ -20,6 +20,14 @@
       "database_id": "09f267c4-f669-4262-9c76-f60143ab4086"
     }
   ],
+  // Busca por sentido: modelo de vetores (Workers AI) e índice com um vetor por dispositivo.
+  // O índice e os índices de metadados são criados uma vez, fora do deploy (README, "Consulta no texto").
+  "ai": { "binding": "AI" },
+  "vectorize": [
+    { "binding": "VECTORIZE", "index_name": "legislacao-dispositivos" }
+  ],
+  // O cron mantém os vetores iguais ao D1: reindexa só o que mudou (função scheduled do worker.mjs).
+  "triggers": { "crons": ["*/10 * * * *"] },
   "observability": {
     "enabled": true
   }

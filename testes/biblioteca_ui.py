@@ -86,6 +86,10 @@ class BibliotecaUI(unittest.TestCase):
             return
         if p.get('tipo') == ['caput']:
             itens = []
+        if p.get('modo') == ['sentido']:
+            sugestoes = [{**itens[0], 'nota': 0.812, 'link': f"{itens[0]['legislacao_slug']}.html#{itens[0]['dispositivo_id_html']}"}] if itens else []
+            route.fulfill(json={'modo': 'sentido', 'nota_minima': 0.65, 'total': len(sugestoes), 'sugestoes': sugestoes})
+            return
         if q == 'falha':
             route.fulfill(status=500, json={'erro': 'Falha de teste.'})
         elif 'slug' in p:
@@ -243,6 +247,23 @@ class BibliotecaUI(unittest.TestCase):
         self.assertEqual(self.pedidos[-1]['tipo_norma'], ['IN IAT'])
         self.painel.get_by_role('button', name='Limpar filtros').click()
         expect(self.painel.get_by_role('combobox', name='Ano')).to_have_value('')
+
+    def test_modo_sentido_mostra_sugestoes_separadas(self):
+        self.buscar()
+        expect(self.painel.locator('li').first).to_be_visible()
+        self.painel.get_by_role('button', name='Por sentido', exact=True).click()
+        sugestoes = self.painel.get_by_role('region', name='Sugestões por sentido')
+        expect(sugestoes).to_contain_text('Sugestões por sentido · 1')
+        expect(sugestoes).to_contain_text('nota 0.81')
+        self.assertEqual(self.pedidos[-1]['modo'], ['sentido'])
+        self.assertNotIn('agrupar', self.pedidos[-1])
+        # a lista por norma da consulta simples não aparece junto
+        expect(self.painel.get_by_role('button', name='Ver os 4 dispositivos')).to_have_count(0)
+        sugestoes.locator('li > button').first.click()
+        expect(self.page.locator('iframe')).to_have_attribute('title', re.compile(r'28/2026'))
+        self.painel.get_by_role('textbox').fill('assunto sem norma')
+        self.painel.get_by_role('button', name='Buscar', exact=True).click()
+        expect(sugestoes).to_contain_text('Nenhuma sugestão passou da nota mínima')
 
 
 if __name__ == '__main__':
