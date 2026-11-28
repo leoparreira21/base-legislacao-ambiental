@@ -51,15 +51,19 @@ export async function carregarFiltros(): Promise<Filtros | null> {
   }
 }
 
-export async function buscarDispositivos(p: ParametrosConsulta, slug: string, signal: AbortSignal): Promise<Resultado[]> {
+// Todos os dispositivos da norma que casam com a busca, e os termos que a API usou
+// (base do destaque no leitor).
+export async function buscarDispositivos(p: ParametrosConsulta, slug: string, signal: AbortSignal): Promise<{ itens: Resultado[]; termos: string[] }> {
   const itens: Resultado[] = []
+  let termos: string[] = []
   let offset = 0
   for (;;) {
     const r = await fetch('/api/buscar?' + new URLSearchParams({ ...parametrosBusca(p), slug, offset: String(offset) }), { signal })
     const d = await r.json().catch(() => ({ erro: `Erro ${r.status} no servidor.` }))
     if (!r.ok || d.erro || !Array.isArray(d.resultados)) throw new Error(d.erro || 'Não foi possível listar os dispositivos dessa norma.')
     itens.push(...d.resultados)
-    if (d.proximo_offset == null) return itens
+    if (Array.isArray(d.termos)) termos = d.termos
+    if (d.proximo_offset == null) return { itens, termos }
     if (!Number.isSafeInteger(d.proximo_offset) || d.proximo_offset <= offset || !d.resultados.length) throw new Error('Não foi possível continuar a lista de dispositivos.')
     offset = d.proximo_offset
   }

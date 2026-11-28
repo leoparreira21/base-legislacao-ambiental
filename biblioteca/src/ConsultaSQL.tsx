@@ -5,6 +5,7 @@ import { Search, X } from 'lucide-react'
 import type { ReactNode } from 'react'
 import RotuloDispositivo from './RotuloDispositivo'
 import { buscarDispositivos, carregarFiltros, parametrosBusca } from './consulta'
+import { acharMarcas, prepararTermos } from './marcas'
 import type { ConsultaPublicada, Filtros, ModoConsulta, ParametrosConsulta, Resultado } from './consulta'
 
 // Faixa da consulta no texto dos dispositivos: usa a API do Worker (D1, busca full-text).
@@ -65,30 +66,14 @@ export async function apiDisponivel(): Promise<boolean> {
   }
 }
 
-const semAcento = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
-
 // Destaca no trecho os termos que a API usou na consulta (sem acento, início de palavra;
 // frases entram inteiras). Sem termos da API, usa as palavras digitadas.
 function destacar(texto: string, lista: string[]) {
-  const termos = [...new Set(lista.map((t) => semAcento(t).replace(/\*$/, '').trim()))]
-    .filter((t) => t.length >= 2)
-    .sort((a, b) => b.length - a.length) // frase antes das palavras soltas
-  if (!termos.length) return texto
-  const base = semAcento(texto)
-  const marcas: [number, number][] = []
-  termos.forEach((t) => {
-    let i = base.indexOf(t)
-    while (i >= 0) {
-      if (i === 0 || !/[a-z0-9]/.test(base[i - 1])) marcas.push([i, i + t.length])
-      i = base.indexOf(t, i + t.length)
-    }
-  })
+  const marcas = acharMarcas(texto, prepararTermos(lista))
   if (!marcas.length) return texto
-  marcas.sort((a, b) => a[0] - b[0] || b[1] - a[1])
   const partes: ReactNode[] = []
   let pos = 0
   marcas.forEach(([a, b], k) => {
-    if (a < pos) return
     partes.push(texto.slice(pos, a), <mark key={k} className="brand-highlight rounded-sm">{texto.slice(a, b)}</mark>)
     pos = b
   })
@@ -220,7 +205,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
     const controle = new AbortController()
     listas.current.set(slug, controle)
     try {
-      const itens = await buscarDispositivos(feita ?? parametros(q.trim()), slug, controle.signal)
+      const { itens } = await buscarDispositivos(feita ?? parametros(q.trim()), slug, controle.signal)
       if (!controle.signal.aborted) setAbertos((a) => ({ ...a, [slug]: itens }))
     } catch {
       if (controle.signal.aborted) return
