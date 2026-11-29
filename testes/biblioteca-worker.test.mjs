@@ -257,7 +257,7 @@ test('busca por sentido descarta as notas abaixo da mínima e mantém a ordem da
   assert.equal(r.nota_minima, NOTA_MINIMA);
   assert.deepEqual(r.sugestoes.map((s) => s.link), ['norma-b.html#art2', 'norma-a.html#art1']);
   assert.equal(chamadas.ai[0].modelo, '@cf/baai/bge-m3');
-  assert.deepEqual(chamadas.query[0], { topK: 20, returnMetadata: 'none', filter: { revogado: 0 } });
+  assert.deepEqual(chamadas.query[0], { topK: 20, returnValues: true, returnMetadata: 'none', filter: { revogado: 0 } });
   const ids = JSON.parse(chamadas.sql[0].args[0]);
   assert.deepEqual(ids, [20, 10]); // o 30 ficou abaixo da nota e nem vai ao D1
   assert.match(chamadas.sql[0].sql, /d\.revogado = 0/); // mesmos filtros das outras consultas
