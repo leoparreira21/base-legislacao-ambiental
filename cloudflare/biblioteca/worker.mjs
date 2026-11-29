@@ -382,7 +382,9 @@ export async function cargaCompleta(env) {
 // Notas do Vectorize para a pergunta, sem corte (o corte fica com quem chama).
 async function notasPorSentido(env, q, filtros, topK = TOPK_SENTIDO) {
   const [vetor] = await gerarVetores(env, [String(q).trim().slice(0, MAX_CARACTERES_INDEXADOS)]);
-  const opcoes = { topK, returnMetadata: 'none' };
+  // returnValues: true liga a nota exata. Sem ele o Vectorize devolve nota aproximada,
+  // 0,06 a 0,10 abaixo da real nas perguntas de calibração: com nota mínima fixa, só a exata serve.
+  const opcoes = { topK, returnValues: true, returnMetadata: 'none' };
   if (filtros.ocultarRevogados) opcoes.filter = { revogado: 0 };
   const { matches = [] } = await env.VECTORIZE.query(vetor, opcoes);
   return matches.map((m) => ({ id: Number(m.id), nota: m.score }));
