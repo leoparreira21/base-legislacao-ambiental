@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples, NOTA_MINIMA, textoIndexado, sincronizarVetores } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, NOTA_MINIMA, textoIndexado, sincronizarVetores, montarLotes } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -319,4 +319,13 @@ test('sincronização indexa só os pendentes e apaga os órfãos', async () => 
 test('/api/sentido-diagnostico exige o token', async () => {
   const r = await worker.fetch(new Request('https://biblioteca.test/api/sentido-diagnostico?q=x'), { LACUNAS_TOKEN: 'segredo' });
   assert.equal(r.status, 404);
+});
+
+test('lotes de vetores respeitam o número de textos e o total de caracteres', () => {
+  const longos = Array.from({ length: 50 }, () => 'a'.repeat(8000)); // 400 mil caracteres: estourava o modelo
+  const lotes = montarLotes(longos);
+  assert.ok(lotes.every((l) => l.reduce((s, t) => s + t.length, 0) <= 100000));
+  assert.equal(lotes.flat().length, 50);
+  const curtos = Array.from({ length: 120 }, () => 'b');
+  assert.deepEqual(montarLotes(curtos).map((l) => l.length), [50, 50, 20]);
 });

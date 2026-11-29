@@ -278,6 +278,24 @@ export const NOTA_MINIMA = 0.65; // provisória: calibrar com as perguntas de te
 const TOPK_SENTIDO = 20;
 const MAX_CARACTERES_INDEXADOS = 8000; // bge-m3 foi treinado até ~8 mil tokens; 28 dispositivos passam disso
 const LOTE_EMBEDDING = 50;             // textos por chamada ao Workers AI
+// O limite de 60 mil tokens do bge-m3 vale para a chamada inteira (soma dos textos do lote):
+// 50 textos longos deram 79 mil tokens (erro 8007). Texto jurídico com números rende ~2,5
+// caracteres por token; 100 mil caracteres ficam em ~40 mil tokens.
+const MAX_CARACTERES_LOTE = 100000;
+
+// Lotes de até LOTE_EMBEDDING textos e MAX_CARACTERES_LOTE caracteres somados
+export function montarLotes(itens, tamanho = (x) => x.length) {
+  const lotes = [];
+  let atual = [], soma = 0;
+  for (const item of itens) {
+    const n = tamanho(item);
+    if (atual.length && (atual.length >= LOTE_EMBEDDING || soma + n > MAX_CARACTERES_LOTE)) { lotes.push(atual); atual = []; soma = 0; }
+    atual.push(item);
+    soma += n;
+  }
+  if (atual.length) lotes.push(atual);
+  return lotes;
+}
 const MAX_POR_RODADA = 2000;           // dispositivos por rodada do cron (a cada 10 min)
 
 // Tabela de controle: o que já foi indexado, com a assinatura do conteúdo na época.
@@ -328,9 +346,10 @@ export async function sincronizarVetores(env, maximo = MAX_POR_RODADA) {
     WHERE v.dispositivo_id IS NULL OR v.assinatura <> ${SQL_ASSINATURA}
     ORDER BY d.id LIMIT ?`).bind(maximo).all();
 
-  for (let i = 0; i < pendentes.length; i += LOTE_EMBEDDING) {
-    const lote = pendentes.slice(i, i + LOTE_EMBEDDING);
-    const valores = await gerarVetores(env, lote.map(textoIndexado));
+  const comTexto = pendentes.map((r) => ({ r, texto: textoIndexado(r) }));
+  for (const grupo of montarLotes(comTexto, (x) => x.texto.length)) {
+    const lote = grupo.map((x) => x.r);
+    const valores = await gerarVetores(env, grupo.map((x) => x.texto));
     await env.VECTORIZE.upsert(lote.map((r, k) => ({
       id: String(r.id),
       values: valores[k],
