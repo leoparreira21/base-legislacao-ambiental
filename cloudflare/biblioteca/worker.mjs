@@ -278,20 +278,26 @@ export const NOTA_MINIMA = 0.65; // provisória: calibrar com as perguntas de te
 const TOPK_SENTIDO = 20;
 const MAX_CARACTERES_INDEXADOS = 8000; // bge-m3 foi treinado até ~8 mil tokens; 28 dispositivos passam disso
 const LOTE_EMBEDDING = 50;             // textos por chamada ao Workers AI
-// O limite de 60 mil tokens do bge-m3 vale para a chamada inteira (soma dos textos do lote):
-// 50 textos longos deram 79 mil tokens (erro 8007). Texto jurídico com números rende ~2,5
-// caracteres por token; 100 mil caracteres ficam em ~40 mil tokens.
-const MAX_CARACTERES_LOTE = 100000;
+// O limite de 60 mil tokens do bge-m3 vale para a chamada inteira, e o modelo conta cada
+// texto do lote pelo tamanho do MAIOR (completa os curtos até ele): 1 texto de 8 mil
+// caracteres + 49 curtos = 50 × 1.589 = 79.450 tokens (erro 8007). Por isso o custo de um
+// lote é (número de textos × maior texto) e os textos entram ordenados por tamanho, para
+// os longos irem juntos e os curtos não pagarem pelo tamanho deles.
+const MAX_CARACTERES_LOTE = 100000; // ~20 a 40 mil tokens
 
-// Lotes de até LOTE_EMBEDDING textos e MAX_CARACTERES_LOTE caracteres somados
+// Lotes de até LOTE_EMBEDDING textos com (textos × maior texto) <= MAX_CARACTERES_LOTE
 export function montarLotes(itens, tamanho = (x) => x.length) {
+  const ordenados = [...itens].sort((a, b) => tamanho(a) - tamanho(b));
   const lotes = [];
-  let atual = [], soma = 0;
-  for (const item of itens) {
+  let atual = [], maior = 0;
+  for (const item of ordenados) {
     const n = tamanho(item);
-    if (atual.length && (atual.length >= LOTE_EMBEDDING || soma + n > MAX_CARACTERES_LOTE)) { lotes.push(atual); atual = []; soma = 0; }
+    const novoMaior = Math.max(maior, n);
+    if (atual.length && (atual.length >= LOTE_EMBEDDING || (atual.length + 1) * novoMaior > MAX_CARACTERES_LOTE)) {
+      lotes.push(atual); atual = []; maior = 0;
+    }
     atual.push(item);
-    soma += n;
+    maior = Math.max(maior, n);
   }
   if (atual.length) lotes.push(atual);
   return lotes;

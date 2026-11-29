@@ -321,11 +321,15 @@ test('/api/sentido-diagnostico exige o token', async () => {
   assert.equal(r.status, 404);
 });
 
-test('lotes de vetores respeitam o número de textos e o total de caracteres', () => {
-  const longos = Array.from({ length: 50 }, () => 'a'.repeat(8000)); // 400 mil caracteres: estourava o modelo
-  const lotes = montarLotes(longos);
-  assert.ok(lotes.every((l) => l.reduce((s, t) => s + t.length, 0) <= 100000));
+test('lotes de vetores contam cada texto pelo maior do lote', () => {
+  const custo = (l) => l.length * Math.max(...l.map((t) => t.length));
+  // o caso que estourou: 1 texto longo e 49 curtos
+  const mistura = ['a'.repeat(8000), ...Array.from({ length: 49 }, () => 'b'.repeat(50))];
+  const lotes = montarLotes(mistura);
+  assert.ok(lotes.every((l) => custo(l) <= 100000));
   assert.equal(lotes.flat().length, 50);
-  const curtos = Array.from({ length: 120 }, () => 'b');
-  assert.deepEqual(montarLotes(curtos).map((l) => l.length), [50, 50, 20]);
+  assert.deepEqual(lotes.map((l) => l.length), [49, 1]); // curtos juntos, o longo sozinho
+  const longos = Array.from({ length: 50 }, () => 'a'.repeat(8000));
+  assert.ok(montarLotes(longos).every((l) => l.length <= 12));
+  assert.deepEqual(montarLotes(Array.from({ length: 120 }, () => 'b')).map((l) => l.length), [50, 50, 20]);
 });
