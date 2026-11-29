@@ -277,7 +277,11 @@ async function buscarNaNorma(env, expressao, filtros, slug, offset = 0) {
 export const deveSincronizar = (horario) => new Date(horario).getUTCMinutes() % 10 === 0;
 
 export const MODELO_EMBEDDING = '@cf/baai/bge-m3';
-export const NOTA_MINIMA = 0.65; // provisória: calibrar com as perguntas de teste
+// Calibrada em 29/11/2026 com 10 perguntas sobre licenciamento no PR (nota exata):
+// 0,65 só deixa passar sugestões pertinentes (4 das 10 perguntas tiveram sugestão);
+// 0,60 já trazia ruído (terminal portuário para "posto de gasolina") e 0,55, um artigo da CLT.
+// Decisão de Leo: manter 0,65 (precisão acima de volume).
+export const NOTA_MINIMA = 0.65;
 const TOPK_SENTIDO = 20;
 const MAX_CARACTERES_INDEXADOS = 8000; // bge-m3 foi treinado até ~8 mil tokens; 28 dispositivos passam disso
 const LOTE_EMBEDDING = 50;             // textos por chamada ao Workers AI
