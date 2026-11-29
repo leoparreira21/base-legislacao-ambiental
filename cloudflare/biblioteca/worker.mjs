@@ -273,6 +273,9 @@ async function buscarNaNorma(env, expressao, filtros, slug, offset = 0) {
 // Os resultados são SUGESTÕES: só entram os que passam de NOTA_MINIMA (similaridade de
 // cosseno). A nota é fixa; se nada passar dela, a lista volta vazia (é uma lacuna) e
 // nunca se afrouxa a nota para preencher a lista.
+// Rodada "normal" do cron: minutos múltiplos de 10 (as outras só rodam durante a carga)
+export const deveSincronizar = (horario) => new Date(horario).getUTCMinutes() % 10 === 0;
+
 export const MODELO_EMBEDDING = '@cf/baai/bge-m3';
 export const NOTA_MINIMA = 0.65; // provisória: calibrar com as perguntas de teste
 const TOPK_SENTIDO = 20;
@@ -302,7 +305,7 @@ export function montarLotes(itens, tamanho = (x) => x.length) {
   if (atual.length) lotes.push(atual);
   return lotes;
 }
-const MAX_POR_RODADA = 2000;           // dispositivos por rodada do cron (a cada 10 min)
+const MAX_POR_RODADA = 2000;           // dispositivos por rodada do cron (a cada 2 min na carga, 10 min depois)
 
 // Tabela de controle: o que já foi indexado, com a assinatura do conteúdo na época.
 // O cron reindexa só onde a assinatura mudou (texto, rótulo, estrutura, norma ou situação).
@@ -369,6 +372,13 @@ export async function sincronizarVetores(env, maximo = MAX_POR_RODADA) {
   return { removidos: orfaos.length, indexados: pendentes.length };
 }
 
+// Carga completa: todos os dispositivos do D1 já têm vetor registrado em `vetores`
+export async function cargaCompleta(env) {
+  await env.DB.prepare(SQL_TABELA_VETORES).run();
+  const r = await env.DB.prepare('SELECT (SELECT COUNT(*) FROM vetores) AS indexados, (SELECT COUNT(*) FROM dispositivos) AS total').first();
+  return !!r && r.indexados >= r.total;
+}
+
 // Notas do Vectorize para a pergunta, sem corte (o corte fica com quem chama).
 async function notasPorSentido(env, q, filtros, topK = TOPK_SENTIDO) {
   const [vetor] = await gerarVetores(env, [String(q).trim().slice(0, MAX_CARACTERES_INDEXADOS)]);
@@ -420,7 +430,8 @@ function filtrosParaRegistro(f) {
   return JSON.stringify(ativos);
 }
 
-function registrarLacuna(env, ctx, termo, modo, filtros) {
+// condicao (opcional): função assíncrona; a lacuna só é gravada se ela devolver true
+function registrarLacuna(env, ctx, termo, modo, filtros, condicao = null) {
   if (!ctx || typeof ctx.waitUntil !== 'function') return;
   const termoNormalizado = normalizar(termo); // minúsculas, sem acentos, espaços simples
   if (termoNormalizado.length < MIN_CARACTERES_LACUNA) return;
@@ -428,6 +439,7 @@ function registrarLacuna(env, ctx, termo, modo, filtros) {
   const filtrosJson = filtrosParaRegistro(filtros);
   ctx.waitUntil((async () => {
     try {
+      if (condicao && !(await condicao())) return;
       await env.DB.prepare(`INSERT INTO buscas_sem_resultado
         (termo_normalizado, termo_original, modo, filtros, ocorrencias, primeira_vez, ultima_vez, status)
         VALUES (?, ?, ?, ?, 1, datetime('now'), datetime('now'), 'pendente')
@@ -565,7 +577,9 @@ async function api(request, env, url, ctx) {
       if (!/[\p{L}\p{N}]{2}/u.test(q)) return Response.json({ erro: 'Escreva a pergunta ou o assunto que procura.' }, { status: 400 });
       const filtros = lerFiltros(Object.fromEntries(sp));
       const corpo = await buscarPorSentido(env, q, filtros);
-      if (corpo.total === 0) registrarLacuna(env, ctx, q, 'sentido', filtros);
+      // durante a carga inicial (ou depois de uma recarga do D1) "nenhuma sugestão" pode ser só
+      // falta de vetor: a lacuna só é gravada com a carga completa
+      if (corpo.total === 0) registrarLacuna(env, ctx, q, 'sentido', filtros, () => cargaCompleta(env));
       return Response.json({ modo: 'sentido', query: q, ...corpo });
     }
     const consulta = montarConsulta(sp.get('q'), sp.get('modo'));
@@ -748,10 +762,15 @@ export default {
     return env.ASSETS.fetch(request);
   },
 
-  // Cron (wrangler.jsonc, a cada 10 min): mantém os vetores iguais ao D1
+  // Cron (wrangler.jsonc, a cada 2 min): mantém os vetores iguais ao D1. Enquanto a carga
+  // não está completa (carga inicial ou recarga do D1), roda em toda chamada; depois, só nos
+  // minutos múltiplos de 10, para não ler o D1 inteiro a cada 2 minutos.
   async scheduled(controller, env, ctx) {
-    ctx.waitUntil(sincronizarVetores(env).then((r) => {
-      if (r.indexados || r.removidos) console.log(`vetores: ${r.indexados} indexados, ${r.removidos} removidos`);
-    }));
+    ctx.waitUntil((async () => {
+      if (deveSincronizar(controller.scheduledTime) || !(await cargaCompleta(env))) {
+        const r = await sincronizarVetores(env);
+        if (r.indexados || r.removidos) console.log(`vetores: ${r.indexados} indexados, ${r.removidos} removidos`);
+      }
+    })());
   },
 };

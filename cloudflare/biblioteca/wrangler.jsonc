@@ -27,7 +27,8 @@
     { "binding": "VECTORIZE", "index_name": "legislacao-dispositivos" }
   ],
   // O cron mantém os vetores iguais ao D1: reindexa só o que mudou (função scheduled do worker.mjs).
-  "triggers": { "crons": ["*/10 * * * *"] },
+  // A cada 2 min enquanto falta vetor (carga inicial ou recarga do D1); depois só a cada 10 min.
+  "triggers": { "crons": ["*/2 * * * *"] },
   "observability": {
     "enabled": true
   }
