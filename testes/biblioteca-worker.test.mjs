@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples, NOTA_MINIMA, textoIndexado, sincronizarVetores, montarLotes } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, NOTA_MINIMA, textoIndexado, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -332,4 +332,62 @@ test('lotes de vetores contam cada texto pelo maior do lote', () => {
   const longos = Array.from({ length: 50 }, () => 'a'.repeat(8000));
   assert.ok(montarLotes(longos).every((l) => l.length <= 12));
   assert.deepEqual(montarLotes(Array.from({ length: 120 }, () => 'b')).map((l) => l.length), [50, 50, 20]);
+});
+
+function ambienteLacunaSentido(indexados, total) {
+  const gravadas = [];
+  const promessas = [];
+  const env = {
+    AI: { async run(_m, { text }) { return { data: text.map(() => [0, 0, 1]) }; } },
+    VECTORIZE: { async query() { return { matches: [] }; } },
+    DB: { prepare(sql) {
+      const exec = (args) => ({
+        async run() { if (/INSERT INTO buscas_sem_resultado/.test(sql)) gravadas.push(args); return {}; },
+        async first() { return { indexados, total }; },
+        async all() { return { results: [] }; },
+      });
+      return { bind: (...args) => exec(args), run: () => exec([]).run(), first: () => exec([]).first(), all: () => exec([]).all() };
+    } },
+  };
+  const ctx = { waitUntil: (p) => promessas.push(p) };
+  return { env, ctx, gravadas, esperar: async () => { while (promessas.length) await promessas.shift(); } };
+}
+
+test('busca por sentido sem resultado não vira lacuna enquanto a carga não terminou', async () => {
+  const a = ambienteLacunaSentido(2000, 119916);
+  await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=licen%C3%A7a%20para%20areia'), a.env, a.ctx);
+  await a.esperar();
+  assert.equal(a.gravadas.length, 0);
+});
+
+test('busca por sentido sem resultado vira lacuna com a carga completa', async () => {
+  const a = ambienteLacunaSentido(119916, 119916);
+  await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=licen%C3%A7a%20para%20areia'), a.env, a.ctx);
+  await a.esperar();
+  assert.equal(a.gravadas.length, 1);
+  assert.equal(a.gravadas[0][2], 'sentido');
+});
+
+test('cron roda sempre na carga e só nos múltiplos de 10 min depois', async () => {
+  assert.equal(deveSincronizar(Date.UTC(2026, 10, 29, 2, 10)), true);
+  assert.equal(deveSincronizar(Date.UTC(2026, 10, 29, 2, 12)), false);
+  let rodou = 0;
+  const ctx = { promessas: [], waitUntil(p) { this.promessas.push(p); } };
+  const env = (indexados, total) => ({
+    AI: { async run(_m, { text }) { return { data: text.map(() => [1]) }; } },
+    VECTORIZE: { async upsert() {}, async deleteByIds() {} },
+    DB: { prepare(sql) {
+      const exec = () => ({
+        async run() { return {}; },
+        async first() { return { indexados, total }; },
+        async all() { if (/LEFT JOIN vetores v/.test(sql)) rodou++; return { results: [] }; },
+      });
+      return { bind: () => exec(), run: () => exec().run(), first: () => exec().first(), all: () => exec().all() };
+    }, async batch() {} },
+  });
+  const disparar = async (e, minuto) => { await worker.scheduled({ scheduledTime: Date.UTC(2026, 10, 29, 2, minuto) }, e, ctx); while (ctx.promessas.length) await ctx.promessas.shift(); };
+  await disparar(env(10, 100), 12); // carga incompleta: roda fora do múltiplo de 10
+  await disparar(env(100, 100), 12); // completa: pula
+  await disparar(env(100, 100), 20); // completa, múltiplo de 10: roda
+  assert.equal(rodou, 2);
 });
