@@ -131,8 +131,9 @@ def classificar_inicio(ln, corpo=12.0):
         return None
     primeiro = sp[0][0].strip()
     m = re.match(r'^(\d+(?:\.\d+)*)\.?(?:\s|$)', primeiro)
-    if m and sp[0][1]:
-        return ('num', m.group(1))
+    if m and (sp[0][1] or (m.group(1).count('.') >= 1 and re.match(r'^\d+(?:\.\d+)+\.?(?:\s+\S|$)', primeiro))):
+        # número em negrito; anexos de NR (ex.: NR-09, NR-10) trazem o número fora do negrito
+        return ('num', m.group(1), bool(sp[0][1]))
     if all(s[2] and s[3] < corpo - 0.8 for s in sp):      # linha só de anotação: "2025)" não é marcador
         return None
     texto = ''.join(s[0] for s in ln['spans']).strip()
@@ -175,6 +176,10 @@ def blocos(linhas, corpo):
         negrito = todo_negrito(ln)
         anot = todo_anotacao(ln, corpo)
         salto = ult is not None and ln['pag'] == ult['pag'] and ln['y'] - ult['y'] > corpo * 1.45
+        if ini and ini[0] == 'num' and len(ini) > 2 and not ini[2] and atual is not None and not salto \
+                and ult is not None and ln['pag'] == ult['pag'] \
+                and not re.search(r'[.;:]\s*' + ANOT_FIM + r'?\s*$', atual['texto']):
+            ini = None      # número fora do negrito no começo de uma linha de continuação (remissão: "36.2.1 desta NR")
         novo = atual is None or salto or ini is not None
         if atual is not None and ult is not None and ln['pag'] != ult['pag'] and not novo:
             # quebra de página: parágrafo terminado em pontuação e linha nova com maiúscula = novo parágrafo

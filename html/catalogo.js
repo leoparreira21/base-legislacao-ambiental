@@ -14089,6 +14089,24 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "norma-regulamentadora-federal-10-1978",
+"norma": "Norma Regulamentadora nº 10 (NR-10)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Segurança em instalações e serviços em eletricidade.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"instalacao-eletrica": "",
+"redacao-alterada": "ite10-5-1_alie",
+"revogado": "ite10-13-1",
+"seguranca-trabalho": "",
+"treinamento": ""
+}
+},
+{
 "arquivo": "norma-regulamentadora-federal-13-1978",
 "norma": "Norma Regulamentadora nº 13 (NR-13)",
 "tipo": "norma-regulamentadora",
@@ -14153,6 +14171,66 @@ window.CATALOGO_NORMAS = [
 "saude-ocupacional": "",
 "seguranca-trabalho": "",
 "servico-saude": "",
+"substancia-perigosa": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-36-2013",
+"norma": "Norma Regulamentadora nº 36 (NR-36)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 2013,
+"ementa": "Segurança e Saúde no Trabalho nas Organizações de Abate e Processamento de Carnes e Derivados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"avaliacao-risco": "",
+"ergonomia": "",
+"frigorifico": "",
+"patogeno": "",
+"pgr": "",
+"qualidade-ar": "",
+"ruido": "",
+"saude-ocupacional": "",
+"seguranca-trabalho": "",
+"substancia-perigosa": "",
+"treinamento": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-8-1978",
+"norma": "Norma Regulamentadora nº 8 (NR-08)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Edificações.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"edificacao": "",
+"seguranca-trabalho": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-9-1978",
+"norma": "Norma Regulamentadora nº 9 (NR-09)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Avaliação e controle das exposições ocupacionais a agentes físicos, químicos e biológicos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"avaliacao-risco": "",
+"incluido": "anexo1",
+"patogeno": "",
+"pgr": "",
+"redacao-alterada": "anexo3_ite4-2-2_alic",
+"saude-ocupacional": "",
+"seguranca-trabalho": "",
 "substancia-perigosa": ""
 }
 },
