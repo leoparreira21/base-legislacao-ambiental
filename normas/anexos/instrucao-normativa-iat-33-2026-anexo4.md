@@ -18,7 +18,7 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 109 a 110
 
 ## Texto do anexo {#texto-anexo}
 
-- **Anexo IV, linha 1** {#anexo4_lin1} MEMORIAL DE ATIVIDADES DE PESQUISA MINERAL (MAPM) O Memorial de Atividades de Pesquisa Mineral tem como objetivo apresentar as atividades que serão desenvolvidas durante a fase de pesquisa mineral e para embasar a necessidade de supressão vegetal, abertura de trincheiras e caminhos, movimentação de solo para instalação de equipamento de sondagem, e demais atividades que de alguma forma causarão algum impacto ambiental.
+- **Anexo IV, linha 1** {#anexo4_lin1} O Memorial de Atividades de Pesquisa Mineral tem como objetivo apresentar as atividades que serão desenvolvidas durante a fase de pesquisa mineral e para embasar a necessidade de supressão vegetal, abertura de trincheiras e caminhos, movimentação de solo para instalação de equipamento de sondagem, e demais atividades que de alguma forma causarão algum impacto ambiental.
 - **Anexo IV, linha 2** {#anexo4_lin2} As diretrizes técnicas constantes deste Termo de Referência dizem respeito ao conteúdo mínimo a ser abordado no Memorial de Atividades de Pesquisa Mineral, o que não exclui a possibilidade de solicitação de novas informações que se julguem necessárias por ocasião da análise do processo.
 - **Anexo IV, linha 3** {#anexo4_lin3} 1. IDENTIFICAÇÃO DO EMPREENDEDOR
 - **Anexo IV, linha 4** {#anexo4_lin4} 1.1. Nome/Razão Social;

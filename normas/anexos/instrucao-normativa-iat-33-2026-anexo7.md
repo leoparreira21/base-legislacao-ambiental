@@ -18,7 +18,7 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 121 a 127
 
 ## Texto do anexo {#texto-anexo}
 
-- **Anexo VII, linha 1** {#anexo7_lin1} PLANO DE CONTROLE AMBIENTAL (PCA) O Plano de Controle Ambiental (PCA) objetiva a apresentação das informações necessárias à avaliação prévia dos impactos ambientais resultantes da implantação e operação do empreendimento. As informações apresentadas no Plano de Controle Ambiental deverão obrigatoriamente estar em concordância com àquelas contidas no Cadastro de Empreendimentos Minerários (CEM) apresentado.
+- **Anexo VII, linha 1** {#anexo7_lin1} O Plano de Controle Ambiental (PCA) objetiva a apresentação das informações necessárias à avaliação prévia dos impactos ambientais resultantes da implantação e operação do empreendimento. As informações apresentadas no Plano de Controle Ambiental deverão obrigatoriamente estar em concordância com àquelas contidas no Cadastro de Empreendimentos Minerários (CEM) apresentado.
 - **Anexo VII, linha 2** {#anexo7_lin2} As diretrizes técnicas constantes deste Termo de Referência dizem respeito ao conteúdo mínimo a ser abordado no PCA, o que não exclui a possibilidade de solicitação de novas informações que se julguem necessárias por ocasião da análise do processo.
 - **Anexo VII, linha 3** {#anexo7_lin3} 1. IDENTIFICAÇÃO DO EMPREENDEDOR
 - **Anexo VII, linha 4** {#anexo7_lin4} 1.1. Nome/Razão Social;
@@ -75,35 +75,34 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 121 a 127
 - **Anexo VII, linha 55** {#anexo7_lin55} 4.2.2. Fauna: Caracterizar a fauna local na Área Diretamente Afetada e nas de Influência Direta e Indireta do empreendimento, indicando as espécies cujos hábitos possam ser afetados pelo desenvolvimento da atividade, com a apresentação das medidas para mitigação de tal impacto;
 - **Anexo VII, linha 56** {#anexo7_lin56} 4.3. Meio Socioeconômico:
 - **Anexo VII, linha 57** {#anexo7_lin57} 4.3.1. Deverá ser caracterizado o uso e ocupação do solo nas Área Diretamente Afetada e de Influência Direta do empreendimento, através de levantamentos de campo e a utilização de dados oficiais, com informações acerca da existência de rodovias, estradas, ferrovias, oleodutos, gasodutos, linhas de transmissão, edificações, núcleos urbanos, dentre outros.
-- **Anexo VII, linha 58** {#anexo7_lin58} 5. MEDIDAS DE CONTROLE E MITIGAÇÃO DOS IMPACTOS AMBIENTAIS A
-- **Anexo VII, linha 59** {#anexo7_lin59} SEREM GERADOS Deverão ser caracterizados todos os impactos ambientais a serem gerados nas fases de implantação e operação do empreendimento, na Área Diretamente Afetada e nas de Influência Direta e Indireta do empreendimento, com a indicação das medidas mitigadoras a serem implementadas para minimização de tais impactos, incluindo aquelas referentes ao controle de emissão de poeiras e ruídos, manuseio de óleos e graxas, contenção dos finos carreados pelas águas pluviais ou utilizadas no processo, sistema de drenagem das águas pluviais, tratamento e destinação dos efluentes sanitários, coleta e destinação de resíduos sólidos, estabilidade dos taludes e aquelas destinadas à conscientização ambiental e mudança comportamental dos envolvidos na atividade.
-- **Anexo VII, linha 60** {#anexo7_lin60} 5.1. No caso de extração em leito de rio, definir as medidas adotadas para garantia da estabilidade das margens;
-- **Anexo VII, linha 61** {#anexo7_lin61} 5.2. No caso de utilização de material explosivo, deverá ser elaborado um plano de monitoramento sísmico/acústico.
-- **Anexo VII, linha 62** {#anexo7_lin62} 6. RECUPERAÇÃO DA ÁREA DEGRADADA
-- **Anexo VII, linha 63** {#anexo7_lin63} 6.1. Detalhamento das ações de recuperação a serem desenvolvidas nas áreas exauridas de forma concomitante à lavra em atividade, devendo ser apresentado um cronograma de execução;
-- **Anexo VII, linha 64** {#anexo7_lin64} 6.2. Programa de Desativação da Atividade:
-- **Anexo VII, linha 65** {#anexo7_lin65} 6.2.1. Apresentar proposta de recuperação da área minerada, da área de estocagem do minério, da área do beneficiamento, do bota-fora, das vias de acesso e a previsão de uso futuro da área do empreendimento, consolidada em cronograma de execução.
-- **Anexo VII, linha 66** {#anexo7_lin66} 7. CONCLUSÃO Deverá ser apresentada manifestação conclusiva acerca das características da atividade e do meio ambiente, bem como as medidas de controle e recuperação previstas, comprovando a viabilidade ambiental para implantação e operação do empreendimento.
-- **Anexo VII, linha 67** {#anexo7_lin67} 8. BIBLIOGRAFIA Indicar a bibliografia consultada para a realização dos estudos e projetos apresentados.
-- **Anexo VII, linha 68** {#anexo7_lin68} 9. CRONOGRAMA FÍSICO Deverá ser apresentado um cronograma executivo de todas as etapas de implantação e operação do empreendimento.
-- **Anexo VII, linha 69** {#anexo7_lin69} 10. ANEXOS Deverão ser apresentados mapas, cartas imagens, tabelas e documentação fotográfica que permitam uma visualização da área do empreendimento.
-- **Anexo VII, linha 70** {#anexo7_lin70} Os mapas e cartas imagens deverão ser apresentados em escalas adequadas ao tamanho da área, balizados com coordenadas UTM, com todos os documentos devendo ser assinados pelos responsáveis técnicos.
-- **Anexo VII, linha 71** {#anexo7_lin71} 10.1. Mapas de Localização: Deverá ser georreferenciado com coordenadas UTM, em escala adequada, indicando a localização do empreendimento;
-- **Anexo VII, linha 72** {#anexo7_lin72} 10.2. Mapas de Detalhe: Deverão ser apresentados em escalas compatíveis com as informações, georreferenciados, contemplando, no mínimo os seguintes itens:
-- **Anexo VII, linha 73** {#anexo7_lin73} 10.2.1. Elementos de superfície do terreno com a indicação das vias de acesso existentes e projetadas;
-- **Anexo VII, linha 74** {#anexo7_lin74} 10.2.2. Poligonais da Agência Nacional de Mineração;
-- **Anexo VII, linha 75** {#anexo7_lin75} 10.2.3. Delimitação da área do empreendimento, com a indicação da área a ser minerada, sentido de avanço da lavra e da planta de beneficiamento, caso houver;
-- **Anexo VII, linha 76** {#anexo7_lin76} 10.2.4. Localização dos depósitos de solo, estéril e minério;
-- **Anexo VII, linha 77** {#anexo7_lin77} 10.2.5. Áreas de servidão a serem utilizadas;
-- **Anexo VII, linha 78** {#anexo7_lin78} 10.2.6. Indicação do pit final de lavra;
-- **Anexo VII, linha 79** {#anexo7_lin79} 10.2.7. Rede hídrica local, bacias hidrográficas;
-- **Anexo VII, linha 80** {#anexo7_lin80} 10.2.8. Pontos de captação de água e lançamento de efluentes;
-- **Anexo VII, linha 81** {#anexo7_lin81} 10.2.9. Áreas de Preservação Permanente com a indicação, através de legenda, da sua condição de conservação;
-- **Anexo VII, linha 82** {#anexo7_lin82} 10.2.10. Indicação dos limites dos imóveis incidentes na área do empreendimento com delimitação de suas respectivas áreas de Reserva Legal;
-- **Anexo VII, linha 83** {#anexo7_lin83} 10.2.11. Indicação da existência, na Área Diretamente Afetada e nas de Influência Direta e Indireta do empreendimento, de Unidades de Conservação federais, estaduais, municipais ou privadas, de uso sustentável ou de proteção integral;
-- **Anexo VII, linha 84** {#anexo7_lin84} 10.2.12. Indicação do uso e ocupação do solo da área do empreendimento, com ênfase na indicação da cobertura vegetal e definição da sua tipologia;
-- **Anexo VII, linha 85** {#anexo7_lin85} 10.2.13. Localização das cavidades naturais nas áreas de Influência Direta e Indireta, para empreendimentos inseridos em região com potencial espeleológico;
-- **Anexo VII, linha 86** {#anexo7_lin86} 10.2.14. Identificação dos locais de fragilidade e/ou restrição, tais como: edificações, fontes de captação de água, estações de tratamento de água e de esgoto, aterros sanitários, estradas, pontes, linhas férreas, gasoduto/oleoduto, linhas de transmissão de energia, dentre outros.
+- **Anexo VII, linha 58** {#anexo7_lin58} 5. MEDIDAS DE CONTROLE E MITIGAÇÃO DOS IMPACTOS AMBIENTAIS A SEREM GERADOS Deverão ser caracterizados todos os impactos ambientais a serem gerados nas fases de implantação e operação do empreendimento, na Área Diretamente Afetada e nas de Influência Direta e Indireta do empreendimento, com a indicação das medidas mitigadoras a serem implementadas para minimização de tais impactos, incluindo aquelas referentes ao controle de emissão de poeiras e ruídos, manuseio de óleos e graxas, contenção dos finos carreados pelas águas pluviais ou utilizadas no processo, sistema de drenagem das águas pluviais, tratamento e destinação dos efluentes sanitários, coleta e destinação de resíduos sólidos, estabilidade dos taludes e aquelas destinadas à conscientização ambiental e mudança comportamental dos envolvidos na atividade.
+- **Anexo VII, linha 59** {#anexo7_lin59} 5.1. No caso de extração em leito de rio, definir as medidas adotadas para garantia da estabilidade das margens;
+- **Anexo VII, linha 60** {#anexo7_lin60} 5.2. No caso de utilização de material explosivo, deverá ser elaborado um plano de monitoramento sísmico/acústico.
+- **Anexo VII, linha 61** {#anexo7_lin61} 6. RECUPERAÇÃO DA ÁREA DEGRADADA
+- **Anexo VII, linha 62** {#anexo7_lin62} 6.1. Detalhamento das ações de recuperação a serem desenvolvidas nas áreas exauridas de forma concomitante à lavra em atividade, devendo ser apresentado um cronograma de execução;
+- **Anexo VII, linha 63** {#anexo7_lin63} 6.2. Programa de Desativação da Atividade:
+- **Anexo VII, linha 64** {#anexo7_lin64} 6.2.1. Apresentar proposta de recuperação da área minerada, da área de estocagem do minério, da área do beneficiamento, do bota-fora, das vias de acesso e a previsão de uso futuro da área do empreendimento, consolidada em cronograma de execução.
+- **Anexo VII, linha 65** {#anexo7_lin65} 7. CONCLUSÃO Deverá ser apresentada manifestação conclusiva acerca das características da atividade e do meio ambiente, bem como as medidas de controle e recuperação previstas, comprovando a viabilidade ambiental para implantação e operação do empreendimento.
+- **Anexo VII, linha 66** {#anexo7_lin66} 8. BIBLIOGRAFIA Indicar a bibliografia consultada para a realização dos estudos e projetos apresentados.
+- **Anexo VII, linha 67** {#anexo7_lin67} 9. CRONOGRAMA FÍSICO Deverá ser apresentado um cronograma executivo de todas as etapas de implantação e operação do empreendimento.
+- **Anexo VII, linha 68** {#anexo7_lin68} 10. ANEXOS Deverão ser apresentados mapas, cartas imagens, tabelas e documentação fotográfica que permitam uma visualização da área do empreendimento.
+- **Anexo VII, linha 69** {#anexo7_lin69} Os mapas e cartas imagens deverão ser apresentados em escalas adequadas ao tamanho da área, balizados com coordenadas UTM, com todos os documentos devendo ser assinados pelos responsáveis técnicos.
+- **Anexo VII, linha 70** {#anexo7_lin70} 10.1. Mapas de Localização: Deverá ser georreferenciado com coordenadas UTM, em escala adequada, indicando a localização do empreendimento;
+- **Anexo VII, linha 71** {#anexo7_lin71} 10.2. Mapas de Detalhe: Deverão ser apresentados em escalas compatíveis com as informações, georreferenciados, contemplando, no mínimo os seguintes itens:
+- **Anexo VII, linha 72** {#anexo7_lin72} 10.2.1. Elementos de superfície do terreno com a indicação das vias de acesso existentes e projetadas;
+- **Anexo VII, linha 73** {#anexo7_lin73} 10.2.2. Poligonais da Agência Nacional de Mineração;
+- **Anexo VII, linha 74** {#anexo7_lin74} 10.2.3. Delimitação da área do empreendimento, com a indicação da área a ser minerada, sentido de avanço da lavra e da planta de beneficiamento, caso houver;
+- **Anexo VII, linha 75** {#anexo7_lin75} 10.2.4. Localização dos depósitos de solo, estéril e minério;
+- **Anexo VII, linha 76** {#anexo7_lin76} 10.2.5. Áreas de servidão a serem utilizadas;
+- **Anexo VII, linha 77** {#anexo7_lin77} 10.2.6. Indicação do pit final de lavra;
+- **Anexo VII, linha 78** {#anexo7_lin78} 10.2.7. Rede hídrica local, bacias hidrográficas;
+- **Anexo VII, linha 79** {#anexo7_lin79} 10.2.8. Pontos de captação de água e lançamento de efluentes;
+- **Anexo VII, linha 80** {#anexo7_lin80} 10.2.9. Áreas de Preservação Permanente com a indicação, através de legenda, da sua condição de conservação;
+- **Anexo VII, linha 81** {#anexo7_lin81} 10.2.10. Indicação dos limites dos imóveis incidentes na área do empreendimento com delimitação de suas respectivas áreas de Reserva Legal;
+- **Anexo VII, linha 82** {#anexo7_lin82} 10.2.11. Indicação da existência, na Área Diretamente Afetada e nas de Influência Direta e Indireta do empreendimento, de Unidades de Conservação federais, estaduais, municipais ou privadas, de uso sustentável ou de proteção integral;
+- **Anexo VII, linha 83** {#anexo7_lin83} 10.2.12. Indicação do uso e ocupação do solo da área do empreendimento, com ênfase na indicação da cobertura vegetal e definição da sua tipologia;
+- **Anexo VII, linha 84** {#anexo7_lin84} 10.2.13. Localização das cavidades naturais nas áreas de Influência Direta e Indireta, para empreendimentos inseridos em região com potencial espeleológico;
+- **Anexo VII, linha 85** {#anexo7_lin85} 10.2.14. Identificação dos locais de fragilidade e/ou restrição, tais como: edificações, fontes de captação de água, estações de tratamento de água e de esgoto, aterros sanitários, estradas, pontes, linhas férreas, gasoduto/oleoduto, linhas de transmissão de energia, dentre outros.
 
 ## Síntese do conversor (não é texto normativo) {#sintese}
 
@@ -171,31 +170,33 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 121 a 127
 - Conferir **4.2.2. Fauna: Caracterizar a fauna local na Área Diretamente Afetada e nas de Influência Direta e Indireta do empreendimento, indicando as espécies cujos hábitos possam ser afetados pelo desenvolvimento da atividade, com a apresentação das medidas para mitigação de tal impacto;** ([[#anexo7_lin55|linha 55]]).
 - Conferir **4.3. Meio Socioeconômico:** ([[#anexo7_lin56|linha 56]]).
 - Conferir **4.3.1. Deverá ser caracterizado o uso e ocupação do solo nas Área Diretamente Afetada e de Influência Direta do empreendimento, através de levantamentos de campo e a utilização de dados oficiais, com informações acerca da existência de rodovias, estradas, ferrovias, oleodutos, gasodutos, linhas de transmissão, edificações, núcleos urbanos, dentre outros.** ([[#anexo7_lin57|linha 57]]).
-- Conferir **5. MEDIDAS DE CONTROLE E MITIGAÇÃO DOS IMPACTOS AMBIENTAIS A** ([[#anexo7_lin58|linha 58]]).
-- Conferir **5.1. No caso de extração em leito de rio, definir as medidas adotadas para garantia da estabilidade das margens;** ([[#anexo7_lin60|linha 60]]).
-- Conferir **5.2. No caso de utilização de material explosivo, deverá ser elaborado um plano de monitoramento sísmico/acústico.** ([[#anexo7_lin61|linha 61]]).
-- Conferir **6. RECUPERAÇÃO DA ÁREA DEGRADADA** ([[#anexo7_lin62|linha 62]]).
-- Conferir **6.1. Detalhamento das ações de recuperação a serem desenvolvidas nas áreas exauridas de forma concomitante à lavra em atividade, devendo ser apresentado um cronograma de execução;** ([[#anexo7_lin63|linha 63]]).
-- Conferir **6.2. Programa de Desativação da Atividade:** ([[#anexo7_lin64|linha 64]]).
-- Conferir **6.2.1. Apresentar proposta de recuperação da área minerada, da área de estocagem do minério, da área do beneficiamento, do bota-fora, das vias de acesso e a previsão de uso futuro da área do empreendimento, consolidada em cronograma de execução.** ([[#anexo7_lin65|linha 65]]).
-- Conferir **7. CONCLUSÃO Deverá ser apresentada manifestação conclusiva acerca das características da atividade e do meio ambiente, bem como as medidas de controle e recuperação previstas, comprovando a viabilidade ambiental para implantação e operação do empreendimento.** ([[#anexo7_lin66|linha 66]]).
-- Conferir **8. BIBLIOGRAFIA Indicar a bibliografia consultada para a realização dos estudos e projetos apresentados.** ([[#anexo7_lin67|linha 67]]).
-- Conferir **9. CRONOGRAMA FÍSICO Deverá ser apresentado um cronograma executivo de todas as etapas de implantação e operação do empreendimento.** ([[#anexo7_lin68|linha 68]]).
-- Conferir **10. ANEXOS Deverão ser apresentados mapas, cartas imagens, tabelas e documentação fotográfica que permitam uma visualização da área do empreendimento.** ([[#anexo7_lin69|linha 69]]).
-- Conferir **10.1. Mapas de Localização: Deverá ser georreferenciado com coordenadas UTM, em escala adequada, indicando a localização do empreendimento;** ([[#anexo7_lin71|linha 71]]).
-- Conferir **10.2. Mapas de Detalhe: Deverão ser apresentados em escalas compatíveis com as informações, georreferenciados, contemplando, no mínimo os seguintes itens:** ([[#anexo7_lin72|linha 72]]).
-- Conferir **10.2.1. Elementos de superfície do terreno com a indicação das vias de acesso existentes e projetadas;** ([[#anexo7_lin73|linha 73]]).
-- Conferir **10.2.2. Poligonais da Agência Nacional de Mineração;** ([[#anexo7_lin74|linha 74]]).
-- Conferir **10.2.3. Delimitação da área do empreendimento, com a indicação da área a ser minerada, sentido de avanço da lavra e da planta de beneficiamento, caso houver;** ([[#anexo7_lin75|linha 75]]).
-- Conferir **10.2.4. Localização dos depósitos de solo, estéril e minério;** ([[#anexo7_lin76|linha 76]]).
-- Conferir **10.2.5. Áreas de servidão a serem utilizadas;** ([[#anexo7_lin77|linha 77]]).
-- Conferir **10.2.6. Indicação do pit final de lavra;** ([[#anexo7_lin78|linha 78]]).
-- Conferir **10.2.7. Rede hídrica local, bacias hidrográficas;** ([[#anexo7_lin79|linha 79]]).
-- Conferir **10.2.8. Pontos de captação de água e lançamento de efluentes;** ([[#anexo7_lin80|linha 80]]).
-- Conferir **10.2.9. Áreas de Preservação Permanente com a indicação, através de legenda, da sua condição de conservação;** ([[#anexo7_lin81|linha 81]]).
-- Conferir **10.2.10. Indicação dos limites dos imóveis incidentes na área do empreendimento com delimitação de suas respectivas áreas de Reserva Legal;** ([[#anexo7_lin82|linha 82]]).
-- Conferir **10.2.11. Indicação da existência, na Área Diretamente Afetada e nas de Influência Direta e Indireta do empreendimento, de Unidades de Conservação federais, estaduais, municipais ou privadas, de uso sustentável ou de proteção integral;** ([[#anexo7_lin83|linha 83]]).
-- Conferir **10.2.12. Indicação do uso e ocupação do solo da área do empreendimento, com ênfase na indicação da cobertura vegetal e definição da sua tipologia;** ([[#anexo7_lin84|linha 84]]).
+- Conferir **5. MEDIDAS DE CONTROLE E MITIGAÇÃO DOS IMPACTOS AMBIENTAIS A SEREM GERADOS Deverão ser caracterizados todos os impactos ambientais a serem gerados nas fases de implantação e operação do empreendimento, na Área Diretamente Afetada e nas de Influência Direta e Indireta do empreendimento, com a indicação das medidas mitigadoras a serem implementadas para minimização de tais impactos, incluindo aquelas referentes ao controle de emissão de poeiras e ruídos, manuseio de óleos e graxas, contenção dos finos carreados pelas águas pluviais ou utilizadas no processo, sistema de drenagem das águas pluviais, tratamento e destinação dos efluentes sanitários, coleta e destinação de resíduos sólidos, estabilidade dos taludes e aquelas destinadas à conscientização ambiental e mudança comportamental dos envolvidos na atividade.** ([[#anexo7_lin58|linha 58]]).
+- Conferir **5.1. No caso de extração em leito de rio, definir as medidas adotadas para garantia da estabilidade das margens;** ([[#anexo7_lin59|linha 59]]).
+- Conferir **5.2. No caso de utilização de material explosivo, deverá ser elaborado um plano de monitoramento sísmico/acústico.** ([[#anexo7_lin60|linha 60]]).
+- Conferir **6. RECUPERAÇÃO DA ÁREA DEGRADADA** ([[#anexo7_lin61|linha 61]]).
+- Conferir **6.1. Detalhamento das ações de recuperação a serem desenvolvidas nas áreas exauridas de forma concomitante à lavra em atividade, devendo ser apresentado um cronograma de execução;** ([[#anexo7_lin62|linha 62]]).
+- Conferir **6.2. Programa de Desativação da Atividade:** ([[#anexo7_lin63|linha 63]]).
+- Conferir **6.2.1. Apresentar proposta de recuperação da área minerada, da área de estocagem do minério, da área do beneficiamento, do bota-fora, das vias de acesso e a previsão de uso futuro da área do empreendimento, consolidada em cronograma de execução.** ([[#anexo7_lin64|linha 64]]).
+- Conferir **7. CONCLUSÃO Deverá ser apresentada manifestação conclusiva acerca das características da atividade e do meio ambiente, bem como as medidas de controle e recuperação previstas, comprovando a viabilidade ambiental para implantação e operação do empreendimento.** ([[#anexo7_lin65|linha 65]]).
+- Conferir **8. BIBLIOGRAFIA Indicar a bibliografia consultada para a realização dos estudos e projetos apresentados.** ([[#anexo7_lin66|linha 66]]).
+- Conferir **9. CRONOGRAMA FÍSICO Deverá ser apresentado um cronograma executivo de todas as etapas de implantação e operação do empreendimento.** ([[#anexo7_lin67|linha 67]]).
+- Conferir **10. ANEXOS Deverão ser apresentados mapas, cartas imagens, tabelas e documentação fotográfica que permitam uma visualização da área do empreendimento.** ([[#anexo7_lin68|linha 68]]).
+- Conferir **10.1. Mapas de Localização: Deverá ser georreferenciado com coordenadas UTM, em escala adequada, indicando a localização do empreendimento;** ([[#anexo7_lin70|linha 70]]).
+- Conferir **10.2. Mapas de Detalhe: Deverão ser apresentados em escalas compatíveis com as informações, georreferenciados, contemplando, no mínimo os seguintes itens:** ([[#anexo7_lin71|linha 71]]).
+- Conferir **10.2.1. Elementos de superfície do terreno com a indicação das vias de acesso existentes e projetadas;** ([[#anexo7_lin72|linha 72]]).
+- Conferir **10.2.2. Poligonais da Agência Nacional de Mineração;** ([[#anexo7_lin73|linha 73]]).
+- Conferir **10.2.3. Delimitação da área do empreendimento, com a indicação da área a ser minerada, sentido de avanço da lavra e da planta de beneficiamento, caso houver;** ([[#anexo7_lin74|linha 74]]).
+- Conferir **10.2.4. Localização dos depósitos de solo, estéril e minério;** ([[#anexo7_lin75|linha 75]]).
+- Conferir **10.2.5. Áreas de servidão a serem utilizadas;** ([[#anexo7_lin76|linha 76]]).
+- Conferir **10.2.6. Indicação do pit final de lavra;** ([[#anexo7_lin77|linha 77]]).
+- Conferir **10.2.7. Rede hídrica local, bacias hidrográficas;** ([[#anexo7_lin78|linha 78]]).
+- Conferir **10.2.8. Pontos de captação de água e lançamento de efluentes;** ([[#anexo7_lin79|linha 79]]).
+- Conferir **10.2.9. Áreas de Preservação Permanente com a indicação, através de legenda, da sua condição de conservação;** ([[#anexo7_lin80|linha 80]]).
+- Conferir **10.2.10. Indicação dos limites dos imóveis incidentes na área do empreendimento com delimitação de suas respectivas áreas de Reserva Legal;** ([[#anexo7_lin81|linha 81]]).
+- Conferir **10.2.11. Indicação da existência, na Área Diretamente Afetada e nas de Influência Direta e Indireta do empreendimento, de Unidades de Conservação federais, estaduais, municipais ou privadas, de uso sustentável ou de proteção integral;** ([[#anexo7_lin82|linha 82]]).
+- Conferir **10.2.12. Indicação do uso e ocupação do solo da área do empreendimento, com ênfase na indicação da cobertura vegetal e definição da sua tipologia;** ([[#anexo7_lin83|linha 83]]).
+- Conferir **10.2.13. Localização das cavidades naturais nas áreas de Influência Direta e Indireta, para empreendimentos inseridos em região com potencial espeleológico;** ([[#anexo7_lin84|linha 84]]).
+- Conferir **10.2.14. Identificação dos locais de fragilidade e/ou restrição, tais como: edificações, fontes de captação de água, estações de tratamento de água e de esgoto, aterros sanitários, estradas, pontes, linhas férreas, gasoduto/oleoduto, linhas de transmissão de energia, dentre outros.** ([[#anexo7_lin85|linha 85]]).
 
 ### Referências normativas e técnicas citadas
 
