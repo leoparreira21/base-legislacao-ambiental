@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, prepararConfig, ambitosCitados, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -228,10 +228,12 @@ test('POST /api/lacunas grava status e observação', async () => {
 
 // ── Busca por sentido ───────────────────────────────────────────────────────────────────
 // matches: índice de dispositivos; normasHits: índice de normas; linhas: dispositivos do D1;
-// normas: legislacoes do D1; guardados: vetores do índice de normas (getByIds)
-function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = [], guardados = [], chamadas = {} } = {}) {
+// normas: legislacoes do D1; guardados: vetores do índice de normas (getByIds);
+// config: /sentido/config.json servido pelos ASSETS (sem ela, todas as normas são "ambos")
+function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = [], guardados = [], chamadas = {}, config = null } = {}) {
   chamadas.sql = []; chamadas.query = []; chamadas.queryNormas = []; chamadas.ai = []; chamadas.getByIds = [];
   return {
+    ASSETS: { async fetch(req) { return config && new URL(req.url).pathname === '/sentido/config.json' ? Response.json(config) : new Response('', { status: 404 }); } },
     AI: { async run(modelo, entrada) { chamadas.ai.push({ modelo, entrada }); return { shape: [entrada.text.length, 3], data: entrada.text.map(() => [1, 0, 0]) }; } },
     VECTORIZE: { async query(vetor, opcoes) { chamadas.query.push(opcoes); return { count: matches.length, matches }; } },
     VECTORIZE_NORMAS: {
@@ -247,7 +249,7 @@ function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = 
     } },
   };
 }
-const SQL_NORMAS = /FROM legislacoes l\s+WHERE l\.id IN/;
+const SQL_NORMAS = /FROM legislacoes l\s+WHERE \(l\.id IN/;
 
 test('busca por sentido agrupa por norma e ordena pela nota da norma', async () => {
   const chamadas = {};
@@ -309,7 +311,7 @@ test('norma ainda sem vetor entra pelo dispositivo, sem nota, depois das que tê
   const normas = [{ id: 1, legislacao_slug: 'a' }, { id: 2, legislacao_slug: 'b' }];
   const notas = new Map([[2, 0.7]]);
   const disps = [{ legislacao_id: 1, nota: 0.9, link: 'a.html#art1' }];
-  assert.deepEqual(agruparPorNorma(normas, notas, disps).map((n) => [n.legislacao_slug, n.nota]), [['b', 0.7], ['a', null]]);
+  assert.deepEqual(agruparPorNorma(normas, notas, disps).normas.map((n) => [n.legislacao_slug, n.nota]), [['b', 0.7], ['a', null]]);
 });
 
 test('busca por sentido sem nota suficiente volta vazia e não consulta o D1', async () => {
@@ -356,13 +358,20 @@ test('sincronização indexa só os pendentes e apaga os órfãos, nos dois índ
     { id: 1, slug: 'n', nome: 'Norma', situacao: 'vigente', estrutura: null, rotulo: 'Art. 1º', id_html: 'art1', texto: 'a', revogado: 0, assinatura: 's1' },
     { id: 2, slug: 'n', nome: 'Norma', situacao: 'revogada', estrutura: null, rotulo: 'Art. 2º', id_html: 'art2', texto: 'b', revogado: 0, assinatura: 's2' },
   ];
+  const assinatura = (...partes) => partes.join('\x1f');
   const normasPendentes = [
-    { id: 5, slug: 'n', nome: 'Norma', ementa: 'Dispõe sobre o licenciamento.', situacao: 'revogada', assinatura: 'n5' },
+    { id: 5, slug: 'n', nome: 'Norma', ementa: 'Dispõe sobre o licenciamento.', situacao: 'revogada', atual: null },
+    // já indexada com a assinatura atual: fica como está
+    { id: 6, slug: 'm', nome: 'Outra', ementa: 'Sem mudança.', situacao: 'vigente', atual: assinatura('m', 'Outra', 'Sem mudança.', 'vigente', '') },
+    // indexada antes do âmbito: a assinatura muda e o vetor é refeito com o âmbito
+    { id: 7, slug: 'in-ind', nome: 'IN 65', ementa: 'Licenciamento industrial.', situacao: 'vigente', atual: assinatura('in-ind', 'IN 65', 'Licenciamento industrial.', 'vigente', '') },
   ];
+  const config = { normas: { 'in-ind': { uso: 'norma', ambito: ['industria', 'industrial'] } }, sinonimos: {} };
   const env = {
     AI: { async run(_m, { text }) { textos.push(...text); return { data: text.map(() => [1, 0, 0]) }; } },
     VECTORIZE: { async upsert(v) { lotes.push(v); }, async deleteByIds(ids) { apagados.push(...ids); } },
     VECTORIZE_NORMAS: { async upsert(v) { lotesNormas.push(v); }, async deleteByIds(ids) { apagadasNormas.push(...ids); } },
+    ASSETS: { async fetch() { return Response.json(config); } },
     DB: {
       prepare(sql) {
         const resultado = () => {
@@ -382,14 +391,82 @@ test('sincronização indexa só os pendentes e apaga os órfãos, nos dois índ
     },
   };
   const r = await sincronizarVetores(env);
-  assert.deepEqual(r, { removidos: 1, indexados: 2, normas_removidas: 1, normas_indexadas: 1 });
+  assert.deepEqual(r, { removidos: 1, indexados: 2, normas_removidas: 1, normas_indexadas: 2 });
   assert.deepEqual(apagados, ['99']);
   assert.deepEqual(apagadasNormas, ['77']);
   assert.deepEqual(lotes[0].map((v) => [v.id, v.metadata]), [['1', { norma: 'n', revogado: 0 }], ['2', { norma: 'n', revogado: 1 }]]);
-  assert.deepEqual(lotesNormas[0].map((v) => [v.id, v.metadata]), [['5', { norma: 'n', revogado: 1 }]]);
+  assert.deepEqual(lotesNormas.flat().map((v) => [v.id, v.metadata]).sort(), [['5', { norma: 'n', revogado: 1 }], ['7', { norma: 'in-ind', revogado: 0 }]]);
   assert.ok(textos.includes('Norma\nDispõe sobre o licenciamento.')); // vetor da norma: nome + súmula
-  assert.deepEqual(escritas.map((s) => s.args), [[1, 's1'], [2, 's2'], [5, 'n5']]);
+  assert.ok(textos.includes('IN 65\nLicenciamento industrial.\nÂmbito: industria; industrial')); // + âmbito
+  assert.deepEqual(escritas.slice(0, 2).map((s) => s.args), [[1, 's1'], [2, 's2']]);
+  assert.deepEqual(escritas.slice(2).map((s) => s.args).sort(), [
+    [5, assinatura('n', 'Norma', 'Dispõe sobre o licenciamento.', 'revogada', '')],
+    [7, assinatura('in-ind', 'IN 65', 'Licenciamento industrial.', 'vigente', 'industria|industrial')],
+  ]);
   assert.match(escritas[2].sql, /INSERT INTO vetores_normas/);
+});
+
+test('âmbito citado: todas as palavras da expressão, pelo radical, com os sinônimos', () => {
+  const cfg = prepararConfig({
+    normas: {
+      'in-ind': { uso: 'norma', ambito: ['industria', 'industrial'] },
+      'in-agro': { uso: 'norma', ambito: ['agrotoxico'] },
+      'in-patio': { uso: 'ambos', ambito: ['estacionamento caminhao'] },
+      'pnrs': { uso: 'dispositivo', ambito: ['residuo'] }, // norma geral: âmbito não conta
+    },
+    sinonimos: { defensivo: ['agrotoxico'] },
+  });
+  const citados = (q) => Object.fromEntries(ambitosCitados(q, cfg));
+  assert.deepEqual(citados('licenciamento de atividades industriais'), { 'in-ind': ['industrial'] });
+  assert.deepEqual(citados('defensivos agrícolas'), { 'in-agro': ['agrotoxico'] });
+  assert.deepEqual(citados('estacionamento de caminhões'), { 'in-patio': ['estacionamento caminhao'] });
+  assert.deepEqual(citados('caminhões'), {}); // falta "estacionamento"
+  assert.deepEqual(citados('resíduos sólidos'), {});
+  assert.equal(cfg.usoDe('pnrs'), 'dispositivo');
+  assert.equal(cfg.usoDe('fora-da-planilha'), 'ambos');
+});
+
+test('busca por sentido: norma geral vai para os dispositivos gerais e âmbito citado vem primeiro', async () => {
+  const chamadas = {};
+  const env = ambienteSentido({
+    chamadas,
+    config: {
+      normas: {
+        'in-industria': { uso: 'norma', ambito: ['industria', 'industrial'] },
+        'in-mineracao': { uso: 'norma', ambito: ['mineracao'] },
+        'pnrs': { uso: 'dispositivo', ambito: [] },
+      },
+      sinonimos: {},
+    },
+    matches: [{ id: '20', score: 0.69 }, { id: '40', score: 0.68 }, { id: '41', score: 0.66 }],
+    normasHits: [{ id: '2', score: 0.61 }],
+    linhas: [
+      { dispositivo_id: 20, legislacao_id: 2, legislacao_slug: 'in-mineracao', dispositivo_id_html: 'art4_cpt_inc7' },
+      { dispositivo_id: 40, legislacao_id: 4, legislacao_slug: 'pnrs', dispositivo_id_html: 'art20' },
+      { dispositivo_id: 41, legislacao_id: 4, legislacao_slug: 'pnrs', dispositivo_id_html: 'art21' },
+    ],
+    normas: [
+      { id: 2, legislacao_slug: 'in-mineracao' },
+      { id: 4, legislacao_slug: 'pnrs' },
+      { id: 1, legislacao_slug: 'in-industria' }, // veio só pelo âmbito citado
+    ],
+    guardados: [{ id: '1', values: [1, 1, 0] }, { id: '4', values: [0, 1, 0] }],
+  });
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=licenciamento%20de%20atividades%20industriais'), env)).json();
+  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.ambito_citado]), [['in-industria', ['industrial']], ['in-mineracao', []]]);
+  assert.equal(r.normas[0].nota, Math.round(1000 / Math.sqrt(2)) / 1000); // nota exata pelo vetor guardado
+  assert.deepEqual(r.normas[0].dispositivos, []);
+  assert.deepEqual(r.dispositivos_gerais.map((d) => d.link), ['pnrs.html#art20', 'pnrs.html#art21']);
+  assert.equal(r.total, 4);
+  const sqlNormas = chamadas.sql.find((c) => SQL_NORMAS.test(c.sql));
+  assert.deepEqual(JSON.parse(sqlNormas.args[1]), ['in-industria']); // pedida pelo slug
+});
+
+test('lacuna=0 não grava a busca vazia (avaliação pelo gabarito)', async () => {
+  const a = ambienteLacunaSentido(119916, 119916);
+  await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=licen%C3%A7a%20para%20areia&lacuna=0'), a.env, a.ctx);
+  await a.esperar();
+  assert.equal(a.gravadas.length, 0);
 });
 
 test('/api/sentido-diagnostico exige o token', async () => {

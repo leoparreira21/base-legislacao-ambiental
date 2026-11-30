@@ -295,6 +295,7 @@ const TOPK_SENTIDO = 50;               // dispositivos lidos do índice (máximo
 const TOPK_NORMAS = 50;                // normas lidas do índice
 const MAX_NORMAS_SENTIDO = 20;         // normas devolvidas
 const MAX_DISPOSITIVOS_POR_NORMA = 3;  // dispositivos mostrados abaixo de cada norma
+const MAX_DISPOSITIVOS_GERAIS = 10;    // dispositivos de normas gerais (uso "dispositivo")
 const MAX_CARACTERES_INDEXADOS = 8000; // bge-m3 foi treinado até ~8 mil tokens; 28 dispositivos passam disso
 const LOTE_EMBEDDING = 50;             // textos por chamada ao Workers AI
 // O limite de 60 mil tokens do bge-m3 vale para a chamada inteira, e o modelo conta cada
@@ -339,8 +340,6 @@ const SQL_TABELA_VETORES_NORMAS = `CREATE TABLE IF NOT EXISTS vetores_normas (
   assinatura     TEXT NOT NULL,
   atualizado_em  TEXT NOT NULL DEFAULT (datetime('now'))
 )`;
-const SQL_ASSINATURA_NORMA = `l.slug || char(31) || l.nome || char(31) || COALESCE(l.ementa, '') || char(31)
-  || COALESCE(l.situacao, 'vigente')`;
 
 // Revogado para o filtro do Vectorize: o dispositivo ou a norma inteira (mesma regra de whereFiltros)
 const revogadoNoVetor = (r) => (r.revogado || r.situacao === 'revogada' ? 1 : 0);
@@ -351,9 +350,75 @@ export function textoIndexado(r) {
   return partes.join('\n').slice(0, MAX_CARACTERES_INDEXADOS);
 }
 
-// Texto do vetor da norma: nome + súmula
-export function textoNorma(r) {
-  return [r.nome, r.ementa].map((p) => String(p ?? '').trim()).filter(Boolean).join('\n').slice(0, MAX_CARACTERES_INDEXADOS);
+// Texto do vetor da norma: nome + súmula + âmbito (normas setoriais)
+export function textoNorma(r, ambito = []) {
+  const partes = [r.nome, r.ementa, ambito.length ? `Âmbito: ${ambito.join('; ')}` : '']
+    .map((p) => String(p ?? '').trim()).filter(Boolean);
+  return partes.join('\n').slice(0, MAX_CARACTERES_INDEXADOS);
+}
+const assinaturaNorma = (r, ambito) => [r.slug, r.nome, r.ementa ?? '', r.situacao ?? 'vigente', ambito.join('|')].join('\x1f');
+
+// ── Uso e âmbito das normas (consultas/uso-normas.csv + ambitos.json + sinonimos.json) ──
+// montar_biblioteca.py publica tudo em /sentido/config.json; o Worker lê pelos ASSETS.
+// uso "norma": o resultado é a norma inteira (normas de tema definido, como as INs do IAT);
+// uso "dispositivo": o resultado é o dispositivo (políticas, normas gerais); "ambos" ou
+// norma fora da planilha: como "norma". Âmbito citado na pergunta segue a regra da busca
+// do site (motor.js): todas as palavras da expressão, pelo radical, com os sinônimos.
+// as mesmas palavras vazias do motor.js (a lista de cima é a da consulta simples)
+const VAZIAS_AMBITO = new Set('a o e as os de da do das dos em no na nos nas um uma uns umas por para pelo pela pelos pelas com sem que se ou ao aos à às sua seu suas seus como mais menos ser sao esta este isso essa esse entre sobre ate apos tipo outro outra outros outras qual quais'.split(' '));
+const palavrasNormalizadas = (t) => String(t ?? '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().match(/[a-z0-9]+/g) || [];
+export function radical(w) {
+  if (/^\d/.test(w) || w.length <= 3) return w;
+  if (w.endsWith('oes') || w.endsWith('aes')) w = w.slice(0, -3) + 'ao';
+  else if (w.endsWith('ais')) w = w.slice(0, -3) + 'al';
+  else if (w.endsWith('eis')) w = w.slice(0, -3) + 'el';
+  else if (w.endsWith('ns')) w = w.slice(0, -2) + 'm';
+  else if (w.endsWith('res') || w.endsWith('zes')) w = w.slice(0, -2);
+  else if (w.endsWith('s') && !w.endsWith('ss')) w = w.slice(0, -1);
+  if (w.length > 4 && /[aoe]$/.test(w)) w = w.slice(0, -1);
+  return w;
+}
+const radicais = (t) => palavrasNormalizadas(t).filter((w) => !VAZIAS_AMBITO.has(w)).map(radical);
+
+export function prepararConfig(bruta = {}) {
+  const normas = bruta.normas ?? {};
+  const setores = {};
+  for (const [slug, n] of Object.entries(normas)) {
+    if (n.uso !== 'dispositivo' && n.ambito?.length) setores[slug] = n.ambito.map((rot) => ({ rot, t: radicais(rot) })).filter((p) => p.t.length);
+  }
+  const sinonimos = Object.entries(bruta.sinonimos ?? {}).map(([chave, alts]) => ({ chave: radicais(chave), alts: alts.flatMap(radicais) }));
+  return {
+    usoDe: (slug) => normas[slug]?.uso ?? 'ambos',
+    ambitoDe: (slug) => normas[slug]?.ambito ?? [],
+    setores, sinonimos,
+  };
+}
+
+// slug → expressões do âmbito que a pergunta cita
+export function ambitosCitados(q, cfg) {
+  const ref = new Set(radicais(q));
+  for (const s of cfg.sinonimos) if (s.chave.length && s.chave.every((w) => ref.has(w))) s.alts.forEach((w) => ref.add(w));
+  const citados = new Map();
+  for (const [slug, frases] of Object.entries(cfg.setores)) {
+    const achadas = frases.filter((p) => p.t.every((w) => ref.has(w))).map((p) => p.rot);
+    if (achadas.length) citados.set(slug, achadas);
+  }
+  return citados;
+}
+
+// Lida uma vez por isolate (renovada a cada 10 min); sem o arquivo, todas as normas viram "ambos"
+const CONFIG_CACHE = new WeakMap();
+export async function lerConfigSentido(env) {
+  const chave = env.ASSETS ?? env;
+  const c = CONFIG_CACHE.get(chave);
+  if (c && Date.now() - c.em < 600000) return c.cfg;
+  let cfg = prepararConfig();
+  try {
+    const r = await env.ASSETS?.fetch(new Request('https://biblioteca.local/sentido/config.json'));
+    if (r?.ok) cfg = prepararConfig(await r.json());
+  } catch { /* fica a configuração vazia */ }
+  CONFIG_CACHE.set(chave, { cfg, em: Date.now() });
+  return cfg;
 }
 
 // Similaridade de cosseno (a mesma métrica dos índices), para normas que só vieram por um dispositivo
@@ -420,13 +485,19 @@ async function sincronizarNormas(env) {
     await env.DB.prepare('DELETE FROM vetores_normas WHERE legislacao_id IN (SELECT value FROM json_each(?))')
       .bind(JSON.stringify(ids)).run();
   }
-  const { results: pendentes } = await env.DB.prepare(`SELECT l.id, l.slug, l.nome, l.ementa, l.situacao,
-      ${SQL_ASSINATURA_NORMA} AS assinatura
+  // A assinatura inclui o âmbito, que vem da configuração (fora do D1): compara aqui.
+  const cfg = await lerConfigSentido(env);
+  const { results: todas } = await env.DB.prepare(`SELECT l.id, l.slug, l.nome, l.ementa, l.situacao, v.assinatura AS atual
     FROM legislacoes l
     LEFT JOIN vetores_normas v ON v.legislacao_id = l.id
-    WHERE v.legislacao_id IS NULL OR v.assinatura <> ${SQL_ASSINATURA_NORMA}
-    ORDER BY l.id LIMIT ?`).bind(MAX_POR_RODADA).all();
-  const comTexto = pendentes.map((r) => ({ r, texto: textoNorma(r) }));
+    ORDER BY l.id`).all();
+  const pendentes = [];
+  for (const r of todas) {
+    const ambito = cfg.ambitoDe(r.slug);
+    const assinatura = assinaturaNorma(r, ambito);
+    if (r.atual !== assinatura && pendentes.length < MAX_POR_RODADA) pendentes.push({ ...r, ambito, assinatura });
+  }
+  const comTexto = pendentes.map((r) => ({ r, texto: textoNorma(r, r.ambito) }));
   for (const grupo of montarLotes(comTexto, (x) => x.texto.length)) {
     const lote = grupo.map((x) => x.r);
     const valores = await gerarVetores(env, grupo.map((x) => x.texto));
@@ -496,46 +567,60 @@ function whereFiltrosNorma(f) {
   return { sql, args };
 }
 
-async function normasPorId(env, ids, filtros) {
-  if (!ids.length) return [];
+// Normas pelo id (vindas dos índices) ou pelo slug (âmbito citado na pergunta)
+async function normasPorId(env, ids, filtros, slugs = []) {
+  if (!ids.length && !slugs.length) return [];
   const f = whereFiltrosNorma(filtros);
   const { results } = await env.DB.prepare(`SELECT l.id, l.nome AS legislacao_nome, l.slug AS legislacao_slug,
       l.ementa AS legislacao_ementa, l.tipo_norma AS legislacao_tipo_norma, l.esfera AS legislacao_esfera,
       l.ano AS legislacao_ano, l.situacao AS legislacao_situacao
     FROM legislacoes l
-    WHERE l.id IN (SELECT value FROM json_each(?))${f.sql}`).bind(JSON.stringify(ids), ...f.args).all();
+    WHERE (l.id IN (SELECT value FROM json_each(?)) OR l.slug IN (SELECT value FROM json_each(?)))${f.sql}`)
+    .bind(JSON.stringify(ids), JSON.stringify(slugs), ...f.args).all();
   return results;
 }
 
-// Junta as duas listas numa lista de normas. Entra a norma cuja nota passa de
-// NOTA_MINIMA_NORMA ou que tem dispositivo acima de NOTA_MINIMA. Ordem: nota da norma
-// (sem nota, ainda sem vetor, vai para o fim) e, no empate, o melhor dispositivo.
-export function agruparPorNorma(normas, notaNorma, dispositivos) {
+// Monta a resposta a partir das normas candidatas e dos dispositivos que passaram da nota.
+// - Norma de uso "dispositivo" (normas gerais): não vira linha; os dispositivos dela vão
+//   para `dispositivos_gerais`, em ordem de nota.
+// - As demais viram linha se o âmbito delas foi citado na pergunta, se a nota da norma
+//   passa de NOTA_MINIMA_NORMA ou se têm dispositivo acima de NOTA_MINIMA. Ordem: âmbito
+//   citado primeiro; depois a nota da norma (sem nota, ainda sem vetor, no fim); no
+//   empate, o melhor dispositivo.
+export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararConfig(), citados = new Map()) {
   const porNorma = new Map();
   for (const d of dispositivos) {
     if (!porNorma.has(d.legislacao_id)) porNorma.set(d.legislacao_id, []);
     porNorma.get(d.legislacao_id).push(d);
   }
   const lista = [];
+  const gerais = [];
   for (const n of normas) {
     const nota = notaNorma.has(n.id) ? arredondar(notaNorma.get(n.id)) : null;
     const disps = (porNorma.get(n.id) ?? []).sort((a, b) => b.nota - a.nota);
-    if (!disps.length && !(nota !== null && nota >= NOTA_MINIMA_NORMA)) continue;
+    const uso = cfg.usoDe(n.legislacao_slug);
+    if (uso === 'dispositivo') { gerais.push(...disps); continue; }
+    const ambito = citados.get(n.legislacao_slug) ?? [];
+    if (!ambito.length && !disps.length && !(nota !== null && nota >= NOTA_MINIMA_NORMA)) continue;
     const { id, ...campos } = n;
     lista.push({
       ...campos,
       nota,
+      uso,
+      ambito_citado: ambito,
       link: `${n.legislacao_slug}.html`,
       total_dispositivos: disps.length,
       dispositivos: disps.slice(0, MAX_DISPOSITIVOS_POR_NORMA),
     });
   }
   const chave = (x) => (x.nota ?? -1);
-  return lista.sort((a, b) => chave(b) - chave(a) || (b.dispositivos[0]?.nota ?? 0) - (a.dispositivos[0]?.nota ?? 0));
+  lista.sort((a, b) => (b.ambito_citado.length > 0) - (a.ambito_citado.length > 0)
+    || chave(b) - chave(a) || (b.dispositivos[0]?.nota ?? 0) - (a.dispositivos[0]?.nota ?? 0));
+  return { normas: lista, dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
 }
 
-// Notas das normas para a pergunta: as do índice e, para as que só vieram por um
-// dispositivo e ficaram fora do topK, a nota exata pelo vetor guardado.
+// Notas das normas para a pergunta: as do índice e, para as que ficaram fora do topK
+// (vindas por dispositivo ou por âmbito citado), a nota exata pelo vetor guardado.
 async function notasDasNormas(env, vetor, hits, ids) {
   const notaNorma = new Map(hits.map((h) => [h.id, h.nota]));
   const faltam = ids.filter((id) => !notaNorma.has(id));
@@ -547,16 +632,23 @@ async function notasDasNormas(env, vetor, hits, ids) {
 }
 
 export async function buscarPorSentido(env, q, filtros) {
-  const vetor = await vetorDaPergunta(env, q);
+  const [cfg, vetor] = await Promise.all([lerConfigSentido(env), vetorDaPergunta(env, q)]);
+  const citados = ambitosCitados(q, cfg);
   const [hitsNormas, hitsDisp] = await Promise.all([notasDeNormas(env, vetor), notasPorSentido(env, vetor, filtros)]);
   const dispositivos = await dispositivosPorId(env, hitsDisp.filter((n) => n.nota >= NOTA_MINIMA), filtros);
   const ids = [...new Set([
     ...hitsNormas.filter((h) => h.nota >= NOTA_MINIMA_NORMA).map((h) => h.id),
     ...dispositivos.map((d) => d.legislacao_id),
   ])];
-  const [normas, notaNorma] = await Promise.all([normasPorId(env, ids, filtros), notasDasNormas(env, vetor, hitsNormas, ids)]);
-  const lista = agruparPorNorma(normas, notaNorma, dispositivos).slice(0, MAX_NORMAS_SENTIDO);
-  return { nota_minima: NOTA_MINIMA, nota_minima_norma: NOTA_MINIMA_NORMA, total: lista.length, normas: lista };
+  const normas = await normasPorId(env, ids, filtros, [...citados.keys()]);
+  const notaNorma = await notasDasNormas(env, vetor, hitsNormas, normas.map((n) => n.id));
+  const r = agruparPorNorma(normas, notaNorma, dispositivos, cfg, citados);
+  const lista = r.normas.slice(0, MAX_NORMAS_SENTIDO);
+  const gerais = r.dispositivos_gerais.slice(0, MAX_DISPOSITIVOS_GERAIS);
+  return {
+    nota_minima: NOTA_MINIMA, nota_minima_norma: NOTA_MINIMA_NORMA,
+    total: lista.length + gerais.length, normas: lista, dispositivos_gerais: gerais,
+  };
 }
 
 const ERRO_SIMPLES = 'Informe ao menos um termo com 2 caracteres ou mais.';const DICA_AVANCADA = 'Na consulta avançada use AND, OR, NOT, NEAR(termo1 termo2, 10), "frase exata", prefixo* e parênteses. '
@@ -732,7 +824,8 @@ async function api(request, env, url, ctx) {
       const corpo = await buscarPorSentido(env, q, filtros);
       // durante a carga inicial (ou depois de uma recarga do D1) "nenhuma sugestão" pode ser só
       // falta de vetor: a lacuna só é gravada com a carga completa
-      if (corpo.total === 0) registrarLacuna(env, ctx, q, 'sentido', filtros, () => cargaCompleta(env));
+      // lacuna=0: avaliação pelo gabarito (scripts/avaliar_sentido.py), que não é lacuna da base
+      if (corpo.total === 0 && sp.get('lacuna') !== '0') registrarLacuna(env, ctx, q, 'sentido', filtros, () => cargaCompleta(env));
       return Response.json({ modo: 'sentido', query: q, ...corpo });
     }
     const consulta = montarConsulta(sp.get('q'), sp.get('modo'));
@@ -825,13 +918,15 @@ async function api(request, env, url, ctx) {
     if (!tokenValido(token, env.LACUNAS_TOKEN)) return new Response('Não encontrado', { status: 404 });
     const q = String(url.searchParams.get('q') ?? '').trim();
     const filtros = lerFiltros(Object.fromEntries(url.searchParams));
-    let primeiras = [], normas = [];
+    let primeiras = [], normas = [], ambitos = {};
     if (q) {
+      const cfg = await lerConfigSentido(env);
+      ambitos = Object.fromEntries(ambitosCitados(q, cfg));
       const vetor = await vetorDaPergunta(env, q);
       const [hitsNormas, hitsDisp] = await Promise.all([notasDeNormas(env, vetor, 10), notasPorSentido(env, vetor, filtros, 5)]);
       primeiras = await dispositivosPorId(env, hitsDisp, { ...filtros, ocultarRevogados: false });
       const porId = new Map((await normasPorId(env, hitsNormas.map((h) => h.id), { ...filtros, ocultarRevogados: false })).map((n) => [n.id, n]));
-      normas = hitsNormas.filter((h) => porId.has(h.id)).map((h) => ({ nota: arredondar(h.nota), passa: h.nota >= NOTA_MINIMA_NORMA, norma: porId.get(h.id).legislacao_slug, ementa: porId.get(h.id).legislacao_ementa }));
+      normas = hitsNormas.filter((h) => porId.has(h.id)).map((h) => ({ nota: arredondar(h.nota), passa: h.nota >= NOTA_MINIMA_NORMA, norma: porId.get(h.id).legislacao_slug, uso: cfg.usoDe(porId.get(h.id).legislacao_slug), ementa: porId.get(h.id).legislacao_ementa }));
     }
     await env.DB.prepare(SQL_TABELA_VETORES).run();
     await env.DB.prepare(SQL_TABELA_VETORES_NORMAS).run();
@@ -839,6 +934,7 @@ async function api(request, env, url, ctx) {
       (SELECT COUNT(*) FROM vetores_normas) AS normas_indexadas, (SELECT COUNT(*) FROM legislacoes) AS normas`).first();
     return Response.json({
       query: q, nota_minima: NOTA_MINIMA, nota_minima_norma: NOTA_MINIMA_NORMA, cobertura,
+      ambitos_citados: ambitos,
       normas,
       primeiras: primeiras.map((r) => ({ nota: r.nota, passa: r.nota >= NOTA_MINIMA, norma: r.legislacao_slug, dispositivo: r.dispositivo_rotulo, link: r.link, texto: String(r.dispositivo_texto ?? '').slice(0, 200) })),
     }, { headers: { 'Cache-Control': 'no-store' } });
@@ -892,7 +988,7 @@ async function api(request, env, url, ctx) {
       consulta: {
         simples: 'Termos separados por espaço. Acentos e palavras vazias (de, para, com...) são removidos e todos os termos restantes, no singular ou no plural, precisam aparecer no dispositivo. A expressão inteira e os termos próximos vêm primeiro.',
         avancado: 'Expressão FTS5 livre: AND, OR, NOT, NEAR(a b, N), "frase", prefixo*, parênteses.',
-        sentido: `Sugestões por semelhança de sentido (vetores bge-m3), uma linha por norma, ordenada pela nota da norma (nome + súmula), com os dispositivos dela abaixo; entra a norma com nota >= ${NOTA_MINIMA_NORMA} ou com dispositivo de nota >= ${NOTA_MINIMA}.`,
+        sentido: `Sugestões por semelhança de sentido (vetores bge-m3). normas: uma linha por norma de tema definido (uso "norma" ou "ambos"), com âmbito citado na pergunta primeiro e depois pela nota da norma (nome + súmula + âmbito), e os dispositivos dela abaixo; entra a norma com âmbito citado, nota >= ${NOTA_MINIMA_NORMA} ou dispositivo de nota >= ${NOTA_MINIMA}. dispositivos_gerais: dispositivos de normas gerais (uso "dispositivo") com nota >= ${NOTA_MINIMA}. lacuna=0 não grava a busca vazia nas lacunas.`,
       },
       endpoints: {
         'GET /api/buscar?q=termos': 'Consulta (params: modo=simples|avancado|sentido, tipo_norma, esfera, ano, tipo, ocultar_revogados, limit, agrupar=norma, slug, offset)',

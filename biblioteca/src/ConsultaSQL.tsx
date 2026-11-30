@@ -21,9 +21,12 @@ type NormaSentido = {
   legislacao_nome: string
   legislacao_ementa: string | null
   nota: number | null
+  ambito_citado?: string[] // expressões do âmbito da norma citadas na pergunta
   total_dispositivos: number
   dispositivos: Sugestao[]
 }
+// normas: de tema definido (uma linha por norma); gerais: dispositivos de normas gerais
+type RespostaSentido = { normas: NormaSentido[]; gerais: Sugestao[] }
 // "sentido" é só da faixa: o leitor e o localizador continuam com simples/avançada
 type ModoFaixa = ModoConsulta | 'sentido'
 
@@ -66,9 +69,10 @@ const AJUDA: Record<ModoFaixa, ReactNode> = {
     elas (palavras como “de” e “para” são ignoradas); os que trazem a expressão inteira vêm primeiro.</>,
   avancado: <>Combine com <code>AND</code>, <code>OR</code>, <code>NOT</code> (em maiúsculas), <code>NEAR(a b, 10)</code>{' '}
     para palavras próximas, aspas para expressão exata, <code>*</code> para prefixo (<code>resid*</code>) e parênteses.</>,
-  sentido: <>Escreva a pergunta ou o assunto com suas palavras. Aparecem normas com sentido parecido, mesmo sem as
-    mesmas palavras, ordenadas pela nota da súmula, com os dispositivos mais próximos abaixo; só entram as que passam
-    de uma nota mínima fixa. Confira sempre o texto.</>,
+  sentido: <>Escreva a pergunta ou o assunto com suas palavras. Aparecem as normas do tema, mesmo sem as mesmas
+    palavras (primeiro as que têm o âmbito citado na pergunta, depois pela nota da súmula), com os dispositivos mais
+    próximos abaixo; das normas gerais, como as políticas nacionais e estaduais, aparecem só os dispositivos. Só entra
+    o que passa de uma nota mínima fixa. Confira sempre o texto.</>,
 }
 
 export async function apiDisponivel(): Promise<boolean> {
@@ -110,7 +114,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
   const [vigentes, setVigentes] = useState(true)
   const [opcoes, setOpcoes] = useState<Filtros | null>(null)
   const [res, setRes] = useState<PorNorma[] | null>(null)
-  const [sugestoes, setSugestoes] = useState<NormaSentido[] | null>(null)
+  const [sugestoes, setSugestoes] = useState<RespostaSentido | null>(null)
   const [erro, setErro] = useState('')
   const [carregando, setCarregando] = useState(false)
   const [abertos, setAbertos] = useState<Record<string, Resultado[] | 'carregando'>>({})
@@ -197,7 +201,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
         const d = await r.json().catch(() => ({ erro: `Erro ${r.status} no servidor.` }))
         if (!r.ok || d.erro) throw new Error(d.erro || `Erro ${r.status} no servidor.`)
         if (controle.signal.aborted) return
-        setSugestoes((d.normas ?? []) as NormaSentido[])
+        setSugestoes({ normas: (d.normas ?? []) as NormaSentido[], gerais: (d.dispositivos_gerais ?? []) as Sugestao[] })
         setFeita(parametros(termo))
         setTermos([])
         return
@@ -420,21 +424,27 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
             {modo === 'avancado' && ' Confira os operadores ou tente a consulta simples.'}
           </p>
         )}
-        {sugestoes && (
+        {sugestoes && (() => {
+          const normasVis = sugestoes.normas.filter((n) => esferaDe(n.legislacao_slug) !== undefined)
+          const geraisVis = sugestoes.gerais.filter((x) => esferaDe(x.legislacao_slug) !== undefined)
+          return (
           <section aria-label="Sugestões por sentido" className="m-3 rounded-md border border-dashed border-primary/60 bg-secondary/40">
             <p className="border-b border-dashed border-primary/40 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-primary">
-              Sugestões por sentido · {sugestoes.length}
+              Sugestões por sentido · {normasVis.length + geraisVis.length}
             </p>
             <p className="px-3 pt-1.5 text-[11px] leading-snug text-muted-foreground">
               Sugestões por semelhança de sentido, não por palavra: confira o texto antes de usar.
             </p>
-            {!sugestoes.length && (
+            {!normasVis.length && !geraisVis.length && (
               <p className="px-3 py-3 text-sm text-muted-foreground">
                 Nenhuma sugestão passou da nota mínima{filtrosAtivos ? ' nesses filtros' : ''}. Pode ser uma lacuna da base; tente também a consulta simples.
               </p>
             )}
+            {normasVis.length > 0 && geraisVis.length > 0 && (
+              <p className="px-3 pt-2 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Normas do tema · {normasVis.length}</p>
+            )}
             <ul className="divide-y divide-dashed">
-              {sugestoes.filter((n) => esferaDe(n.legislacao_slug) !== undefined).map((n) => {
+              {normasVis.map((n) => {
                 const ementa = ementaDe(n.legislacao_slug) ?? n.legislacao_ementa
                 return (
                   <li key={n.legislacao_slug} className="py-1">
@@ -450,6 +460,11 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
                           </span>
                         )}
                       </span>
+                      {!!n.ambito_citado?.length && (
+                        <span className="mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title="A pergunta cita o âmbito desta norma (consultas/ambitos.json)">
+                          âmbito: {n.ambito_citado.join(', ')}
+                        </span>
+                      )}
                       {ementa && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-muted-foreground">{ementa}</span>}
                     </button>
                     {n.dispositivos.length > 0 && (
@@ -480,8 +495,34 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
                 )
               })}
             </ul>
+            {geraisVis.length > 0 && (
+              <section aria-label="Dispositivos em normas gerais" className="border-t border-dashed border-primary/40">
+                <p className="px-3 pt-2 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Dispositivos em normas gerais · {geraisVis.length}</p>
+                <ul className="divide-y divide-dashed">
+                  {geraisVis.map((x) => (
+                    <li key={x.link}>
+                      <button
+                        onClick={() => abrir(x.legislacao_slug, x.dispositivo_id_html ?? '')}
+                        className={`block w-full px-3 py-1.5 text-left transition-colors ${ativoEm(x) ? 'bg-accent' : 'hover:bg-muted'}`}
+                      >
+                        <span className="flex items-start justify-between gap-2">
+                          <span className="serif text-[12px] font-semibold leading-snug">{nomeDe(x.legislacao_slug) ?? x.legislacao_nome}</span>
+                          <span className="shrink-0 text-[10px] tabular-nums text-muted-foreground" title="Semelhança de sentido entre a pergunta e o dispositivo (0 a 1)">{x.nota.toFixed(2)}</span>
+                        </span>
+                        <span className="flex flex-wrap items-center gap-1.5 text-xs">
+                          <span className="font-medium text-primary"><RotuloDispositivo rotulo={x.dispositivo_rotulo} /></span>
+                          {revogado(x)}
+                        </span>
+                        {x.dispositivo_texto && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-foreground/85">{x.dispositivo_texto}</span>}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
           </section>
-        )}
+          )
+        })()}
         {!res && !sugestoes && !erro && (
           <p className="p-4 text-sm leading-relaxed text-muted-foreground">
             Procura a expressão dentro de artigos, parágrafos, incisos e alíneas de todas as normas. Cada norma aparece uma

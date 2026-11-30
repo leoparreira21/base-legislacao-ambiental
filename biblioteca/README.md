@@ -76,8 +76,10 @@ norma, esfera, ano, tipo de dispositivo, ocultar revogados) vão ao D1 como `tip
 os `termos` devolvidos pela API. Lista da norma e localizador repetem o mesmo modo e os mesmos filtros.
 
 Busca por sentido (28/11/2026; por norma desde 29/11/2026): a terceira opção do seletor, "Por sentido", manda `modo=sentido`
-para `/api/buscar` e recebe `normas` (uma por norma, com `nota` de 0 a 1 da súmula e até 3 `dispositivos`, cada um com a
-sua `nota`, mais `total_dispositivos`). Elas saem num bloco próprio, "Sugestões por sentido", com borda tracejada e o
-aviso de conferir o texto: nome, nota e súmula da norma; abaixo, recuados, os dispositivos com rótulo, nota e trecho, e
-"e mais N" quando há outros. Sem sugestão acima da nota mínima, o bloco diz que nenhuma passou. Não há destaque de
+para `/api/buscar` e recebe `normas` (uma por norma, com `nota` de 0 a 1 da súmula, `ambito_citado` e até 3
+`dispositivos`, cada um com a sua `nota`, mais `total_dispositivos`) e `dispositivos_gerais` (dispositivos das normas
+gerais, de uso `dispositivo` em `consultas/uso-normas.csv`). Elas saem num bloco próprio, "Sugestões por sentido", com borda tracejada e o
+aviso de conferir o texto: nome, nota, âmbito citado ("âmbito: industrial") e súmula da norma; abaixo, recuados, os
+dispositivos com rótulo, nota e trecho, e "e mais N" quando há outros. Os dispositivos das normas gerais vêm depois,
+num bloco próprio, "Dispositivos em normas gerais", com o nome da norma em cada um. Sem sugestão acima da nota mínima, o bloco diz que nenhuma passou. Não há destaque de
 termos nem localizador nesse modo: o clique na norma abre a norma; o clique no dispositivo abre a norma nele.

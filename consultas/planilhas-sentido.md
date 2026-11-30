@@ -1,6 +1,8 @@
 # Planilhas da busca por sentido
 
-Três planilhas para aproximar a busca por sentido do jeito como a base é consultada. Abrem no Excel (UTF-8, separador `;`). Vieram pré-preenchidas em 30/11/2026; a revisão é de Leo. Salve sempre como CSV com `;`, sem mudar a ordem nem o nome das colunas.
+Três planilhas para aproximar a busca por sentido do jeito como a base é consultada. Abrem no Excel (UTF-8, separador `;`). Vieram pré-preenchidas em 30/11/2026 e foram aceitas por Leo sem mudanças. Salve sempre como CSV com `;`, sem mudar a ordem nem o nome das colunas.
+
+Em uso: `uso-normas.csv` (colunas `uso` e `ambito`), lida pelo Worker por meio de `scripts/montar_biblioteca.py` (vale depois do deploy), e `gabarito-sentido.csv`, lida por `scripts/avaliar_sentido.py`. `termos.csv` ainda não é usada: entra quando houver `sentido_na_base` preenchido.
 
 ## 1. `uso-normas.csv`: como cada norma é consultada
 

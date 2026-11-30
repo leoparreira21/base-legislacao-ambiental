@@ -90,8 +90,11 @@ class BibliotecaUI(unittest.TestCase):
             disps = [{**i, 'nota': 0.7, 'link': f"{i['legislacao_slug']}.html#{i['dispositivo_id_html']}"} for i in itens]
             normas = [{'legislacao_slug': itens[0]['legislacao_slug'], 'legislacao_nome': itens[0]['legislacao_nome'],
                        'legislacao_ementa': 'Súmula da API.', 'nota': 0.812, 'link': f"{itens[0]['legislacao_slug']}.html",
+                       'ambito_citado': ['posto de combustivel'],
                        'total_dispositivos': len(disps), 'dispositivos': disps[:3]}] if itens else []
-            route.fulfill(json={'modo': 'sentido', 'nota_minima': 0.65, 'nota_minima_norma': 0.65, 'total': len(normas), 'normas': normas})
+            gerais = [{**CF, 'nota': 0.671, 'link': f"{CF['legislacao_slug']}.html#{CF['dispositivo_id_html']}"}] if itens else []
+            route.fulfill(json={'modo': 'sentido', 'nota_minima': 0.65, 'nota_minima_norma': 0.65,
+                                'total': len(normas) + len(gerais), 'normas': normas, 'dispositivos_gerais': gerais})
             return
         if q == 'falha':
             route.fulfill(status=500, json={'erro': 'Falha de teste.'})
@@ -275,8 +278,13 @@ class BibliotecaUI(unittest.TestCase):
         expect(self.painel.locator('li').first).to_be_visible()
         self.painel.get_by_role('button', name='Por sentido', exact=True).click()
         sugestoes = self.painel.get_by_role('region', name='Sugestões por sentido')
-        expect(sugestoes).to_contain_text('Sugestões por sentido · 1')
+        expect(sugestoes).to_contain_text('Sugestões por sentido · 2')
         expect(sugestoes).to_contain_text('nota 0.81')  # nota da norma (súmula)
+        expect(sugestoes).to_contain_text('âmbito: posto de combustivel')
+        # dispositivo de norma geral, em bloco próprio
+        gerais = sugestoes.get_by_role('region', name='Dispositivos em normas gerais')
+        expect(gerais).to_contain_text('Dispositivos em normas gerais · 1')
+        expect(gerais).to_contain_text('0.67')
         expect(sugestoes).to_contain_text('e mais 1 dispositivo com sentido parecido')  # 4 dispositivos, 3 mostrados
         self.assertEqual(self.pedidos[-1]['modo'], ['sentido'])
         self.assertNotIn('agrupar', self.pedidos[-1])
