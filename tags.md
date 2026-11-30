@@ -137,7 +137,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#conservacao-solo` | 14 |
 | `#consorcio-intermunicipal` | 5 |
 | `#consorcio-publico` | 6 |
-| `#construcao-civil` | 2 |
+| `#construcao-civil` | 3 |
 | `#consulta-previa` | 2 |
 | `#conteiner` | 1 |
 | `#contratacao-terceiro` | 6 |
@@ -173,7 +173,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#dejeto-animal` | 10 |
 | `#delegacao-atribuicao` | 1 |
 | `#delegacao-competencia` | 2 |
-| `#demolicao` | 3 |
+| `#demolicao` | 4 |
 | `#deposito-rejeito-radioativo` | 2 |
 | `#desapropriacao` | 2 |
 | `#desmembramento` | 3 |
@@ -324,7 +324,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#infracao-sanitaria` | 2 |
 | `#injecao` | 1 |
 | `#inspecao-seguranca` | 1 |
-| `#instalacao-eletrica` | 1 |
+| `#instalacao-eletrica` | 2 |
 | `#instalacao-nuclear` | 3 |
 | `#instalacao-radiativa` | 5 |
 | `#instrucao-processual` | 1 |
@@ -433,7 +433,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#motivacao` | 1 |
 | `#motor-estacionario` | 1 |
 | `#motosserra` | 1 |
-| `#movimentacao-solo` | 15 |
+| `#movimentacao-solo` | 16 |
 | `#mtr` | 11 |
 | `#mudanca-uso` | 1 |
 | `#multa` | 16 |
@@ -506,7 +506,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#petroleo` | 7 |
 | `#pev` | 4 |
 | `#pfnm` | 1 |
-| `#pgr` | 15 |
+| `#pgr` | 16 |
 | `#pgrcc` | 17 |
 | `#pgrss` | 10 |
 | `#pilha-bateria` | 6 |
@@ -663,7 +663,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#segrh` | 3 |
 | `#seguranca-hidrica` | 2 |
 | `#seguranca-instalacao` | 7 |
-| `#seguranca-trabalho` | 11 |
+| `#seguranca-trabalho` | 12 |
 | `#semente` | 1 |
 | `#serflor` | 10 |
 | `#serraria` | 1 |
@@ -675,7 +675,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sicar` | 3 |
 | `#siderurgia` | 1 |
 | `#sinaflor` | 16 |
-| `#sinalizacao-seguranca` | 1 |
+| `#sinalizacao-seguranca` | 2 |
 | `#singreh` | 2 |
 | `#sinima` | 2 |
 | `#sinir` | 12 |
@@ -731,6 +731,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tombamento` | 3 |
 | `#topo-morro` | 1 |
 | `#toxicidade` | 1 |
+| `#trabalho-altura` | 1 |
 | `#transbordo-residuos` | 8 |
 | `#transferencia-direito-construir` | 1 |
 | `#transferencia-titularidade` | 3 |
@@ -744,7 +745,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tratamento-residuo` | 13 |
 | `#tratamento-semente` | 2 |
 | `#tratamento-superficie` | 2 |
-| `#treinamento` | 5 |
+| `#treinamento` | 6 |
 | `#triagem` | 11 |
 | `#tubulacao` | 1 |
 | `#turbidez` | 2 |
