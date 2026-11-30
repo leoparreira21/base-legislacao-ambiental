@@ -87,8 +87,11 @@ class BibliotecaUI(unittest.TestCase):
         if p.get('tipo') == ['caput']:
             itens = []
         if p.get('modo') == ['sentido']:
-            sugestoes = [{**itens[0], 'nota': 0.812, 'link': f"{itens[0]['legislacao_slug']}.html#{itens[0]['dispositivo_id_html']}"}] if itens else []
-            route.fulfill(json={'modo': 'sentido', 'nota_minima': 0.65, 'total': len(sugestoes), 'sugestoes': sugestoes})
+            disps = [{**i, 'nota': 0.7, 'link': f"{i['legislacao_slug']}.html#{i['dispositivo_id_html']}"} for i in itens]
+            normas = [{'legislacao_slug': itens[0]['legislacao_slug'], 'legislacao_nome': itens[0]['legislacao_nome'],
+                       'legislacao_ementa': 'Súmula da API.', 'nota': 0.812, 'link': f"{itens[0]['legislacao_slug']}.html",
+                       'total_dispositivos': len(disps), 'dispositivos': disps[:3]}] if itens else []
+            route.fulfill(json={'modo': 'sentido', 'nota_minima': 0.65, 'nota_minima_norma': 0.65, 'total': len(normas), 'normas': normas})
             return
         if q == 'falha':
             route.fulfill(status=500, json={'erro': 'Falha de teste.'})
@@ -248,19 +251,42 @@ class BibliotecaUI(unittest.TestCase):
         self.painel.get_by_role('button', name='Limpar filtros').click()
         expect(self.painel.get_by_role('combobox', name='Ano')).to_have_value('')
 
+    def test_consulta_no_centro_sem_norma_aberta(self):
+        largura = lambda: self.painel.bounding_box()['width']
+        self.buscar()
+        expect(self.painel.get_by_role('button', name='Ver os 4 dispositivos')).to_be_visible()
+        # sem norma aberta: a consulta ocupa a área central, sem o texto de boas-vindas do leitor
+        self.assertGreater(largura(), 600)
+        expect(self.page.get_by_text('Escolha uma norma na lista para ler o texto aqui.')).to_be_hidden()
+        expect(self.page.get_by_role('button', name='Consulta no texto dos dispositivos')).to_be_hidden()
+        # norma aberta: os resultados vão para a coluna da direita
+        self.abrir()
+        self.assertLessEqual(largura(), 400)
+        expect(self.painel.get_by_role('button', name='Ver os 4 dispositivos')).to_be_visible()
+        # norma fechada: voltam ao centro, com a mesma consulta
+        self.page.get_by_role('button', name='Fechar documento').click()
+        expect(self.page.locator('iframe')).to_have_count(0)
+        self.assertGreater(largura(), 600)
+        expect(self.painel.get_by_role('textbox')).to_have_value('efluentes')
+        expect(self.painel.get_by_role('button', name='Ver os 4 dispositivos')).to_be_visible()
+
     def test_modo_sentido_mostra_sugestoes_separadas(self):
         self.buscar()
         expect(self.painel.locator('li').first).to_be_visible()
         self.painel.get_by_role('button', name='Por sentido', exact=True).click()
         sugestoes = self.painel.get_by_role('region', name='Sugestões por sentido')
         expect(sugestoes).to_contain_text('Sugestões por sentido · 1')
-        expect(sugestoes).to_contain_text('nota 0.81')
+        expect(sugestoes).to_contain_text('nota 0.81')  # nota da norma (súmula)
+        expect(sugestoes).to_contain_text('e mais 1 dispositivo com sentido parecido')  # 4 dispositivos, 3 mostrados
         self.assertEqual(self.pedidos[-1]['modo'], ['sentido'])
         self.assertNotIn('agrupar', self.pedidos[-1])
         # a lista por norma da consulta simples não aparece junto
         expect(self.painel.get_by_role('button', name='Ver os 4 dispositivos')).to_have_count(0)
-        sugestoes.locator('li > button').first.click()
+        sugestoes.locator('li > button').first.click()  # a norma
         expect(self.page.locator('iframe')).to_have_attribute('title', re.compile(r'28/2026'))
+        dispositivo = sugestoes.locator('li li > button').first  # o dispositivo, abaixo dela
+        dispositivo.click()
+        expect(dispositivo).to_have_class(re.compile(r'\bbg-accent\b'))  # aberto nesse dispositivo
         self.painel.get_by_role('textbox').fill('assunto sem norma')
         self.painel.get_by_role('button', name='Buscar', exact=True).click()
         expect(sugestoes).to_contain_text('Nenhuma sugestão passou da nota mínima')

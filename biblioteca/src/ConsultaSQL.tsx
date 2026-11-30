@@ -14,6 +14,16 @@ import type { ConsultaPublicada, Filtros, ModoConsulta, ParametrosConsulta, Resu
 
 type PorNorma = Resultado & { ocorrencias: number }
 type Sugestao = Resultado & { nota: number; link: string }
+// Busca por sentido: uma linha por norma. nota = semelhança com nome + súmula (null: norma
+// ainda sem vetor); dispositivos = os dela que passaram da nota mínima (até 3).
+type NormaSentido = {
+  legislacao_slug: string
+  legislacao_nome: string
+  legislacao_ementa: string | null
+  nota: number | null
+  total_dispositivos: number
+  dispositivos: Sugestao[]
+}
 // "sentido" é só da faixa: o leitor e o localizador continuam com simples/avançada
 type ModoFaixa = ModoConsulta | 'sentido'
 
@@ -25,6 +35,7 @@ type Props = {
   abrir: (slug: string, ancora: string) => void
   aberto: { arquivo: string; ancora: string }
   fechar?: () => void
+  central?: boolean // na área central (sem norma aberta): coluna mais larga, centrada
 }
 
 const TIPOS_DISP: [string, string][] = [
@@ -55,8 +66,9 @@ const AJUDA: Record<ModoFaixa, ReactNode> = {
     elas (palavras como “de” e “para” são ignoradas); os que trazem a expressão inteira vêm primeiro.</>,
   avancado: <>Combine com <code>AND</code>, <code>OR</code>, <code>NOT</code> (em maiúsculas), <code>NEAR(a b, 10)</code>{' '}
     para palavras próximas, aspas para expressão exata, <code>*</code> para prefixo (<code>resid*</code>) e parênteses.</>,
-  sentido: <>Escreva a pergunta ou o assunto com suas palavras. Aparecem sugestões de dispositivos com sentido
-    parecido, mesmo sem as mesmas palavras; só entram as que passam de uma nota mínima fixa. Confira sempre o texto.</>,
+  sentido: <>Escreva a pergunta ou o assunto com suas palavras. Aparecem normas com sentido parecido, mesmo sem as
+    mesmas palavras, ordenadas pela nota da súmula, com os dispositivos mais próximos abaixo; só entram as que passam
+    de uma nota mínima fixa. Confira sempre o texto.</>,
 }
 
 export async function apiDisponivel(): Promise<boolean> {
@@ -86,7 +98,7 @@ function destacar(texto: string, lista: string[]) {
   return partes
 }
 
-export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsulta, abrir, aberto, fechar }: Props) {
+export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsulta, abrir, aberto, fechar, central = false }: Props) {
   const [q, setQ] = useState('')
   const [modo, setModo] = useState<ModoFaixa>('simples')
   const [feita, setFeita] = useState<ParametrosConsulta | null>(null)
@@ -98,7 +110,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
   const [vigentes, setVigentes] = useState(true)
   const [opcoes, setOpcoes] = useState<Filtros | null>(null)
   const [res, setRes] = useState<PorNorma[] | null>(null)
-  const [sugestoes, setSugestoes] = useState<Sugestao[] | null>(null)
+  const [sugestoes, setSugestoes] = useState<NormaSentido[] | null>(null)
   const [erro, setErro] = useState('')
   const [carregando, setCarregando] = useState(false)
   const [abertos, setAbertos] = useState<Record<string, Resultado[] | 'carregando'>>({})
@@ -179,13 +191,13 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
     requisicao.current = controle
     try {
       if (modo === 'sentido') {
-        // sugestões por sentido: um item por dispositivo, sem destaque de termos nem localizador
+        // sugestões por sentido: uma linha por norma, com os dispositivos dela; sem destaque de termos nem localizador
         const { modo: _, ...filtros } = parametrosBusca(parametros(termo))
         const r = await fetch('/api/buscar?' + new URLSearchParams({ ...filtros, modo: 'sentido' }), { signal: controle.signal })
         const d = await r.json().catch(() => ({ erro: `Erro ${r.status} no servidor.` }))
         if (!r.ok || d.erro) throw new Error(d.erro || `Erro ${r.status} no servidor.`)
         if (controle.signal.aborted) return
-        setSugestoes(d.sugestoes as Sugestao[])
+        setSugestoes((d.normas ?? []) as NormaSentido[])
         setFeita(parametros(termo))
         setTermos([])
         return
@@ -298,7 +310,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
   const sel = 'h-8 rounded-md border bg-card px-2 text-xs text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring'
 
   return (
-    <div className="flex h-full min-h-0 flex-col">
+    <div className={`flex h-full min-h-0 flex-col ${central ? 'mx-auto w-full max-w-4xl' : ''}`}>
       <header className="space-y-2.5 border-b px-4 pb-3 pt-4">
         <div className="flex items-baseline justify-between gap-2">
           <h2 className="serif text-lg font-bold leading-tight">Consulta no texto</h2>
@@ -422,29 +434,51 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
               </p>
             )}
             <ul className="divide-y divide-dashed">
-              {sugestoes.filter((x) => esferaDe(x.legislacao_slug) !== undefined).map((x) => (
-                <li key={x.link}>
-                  <button
-                    onClick={() => abrir(x.legislacao_slug, x.dispositivo_id_html ?? '')}
-                    className={`block w-full px-3 py-2 text-left transition-colors ${ativoEm(x) ? 'bg-accent' : 'hover:bg-muted'}`}
-                  >
-                    <span className="flex items-start justify-between gap-2">
-                      <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(x.legislacao_slug) ?? x.legislacao_nome}</span>
-                      <span className="shrink-0 rounded-full border border-primary/40 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-primary" title="Semelhança de sentido (0 a 1)">
-                        nota {x.nota.toFixed(2)}
+              {sugestoes.filter((n) => esferaDe(n.legislacao_slug) !== undefined).map((n) => {
+                const ementa = ementaDe(n.legislacao_slug) ?? n.legislacao_ementa
+                return (
+                  <li key={n.legislacao_slug} className="py-1">
+                    <button
+                      onClick={() => abrir(n.legislacao_slug, '')}
+                      className={`block w-full px-3 py-1.5 text-left transition-colors ${aberto.arquivo === n.legislacao_slug && !aberto.ancora ? 'bg-accent' : 'hover:bg-muted'}`}
+                    >
+                      <span className="flex items-start justify-between gap-2">
+                        <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(n.legislacao_slug) ?? n.legislacao_nome}</span>
+                        {n.nota !== null && (
+                          <span className="shrink-0 rounded-full border border-primary/40 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-primary" title="Semelhança de sentido entre a pergunta e o nome + súmula da norma (0 a 1)">
+                            nota {n.nota.toFixed(2)}
+                          </span>
+                        )}
                       </span>
-                    </span>
-                    <span className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs">
-                      <span className="font-medium text-primary"><RotuloDispositivo rotulo={x.dispositivo_rotulo} /></span>
-                      {revogado(x)}
-                    </span>
-                    {x.dispositivo_texto && <span className="mt-0.5 line-clamp-3 block text-[12px] leading-snug text-foreground/85">{x.dispositivo_texto}</span>}
-                    {x.dispositivo_estrutura && (
-                      <span className="block truncate text-[11px] text-muted-foreground" title={x.dispositivo_estrutura}>{nivel(x.dispositivo_estrutura)}</span>
+                      {ementa && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-muted-foreground">{ementa}</span>}
+                    </button>
+                    {n.dispositivos.length > 0 && (
+                      <ul className="ml-3 border-l border-primary/30">
+                        {n.dispositivos.map((x) => (
+                          <li key={x.link}>
+                            <button
+                              onClick={() => abrir(x.legislacao_slug, x.dispositivo_id_html ?? '')}
+                              className={`block w-full px-2 py-1 text-left transition-colors ${ativoEm(x) ? 'bg-accent' : 'hover:bg-muted'}`}
+                            >
+                              <span className="flex flex-wrap items-center gap-1.5 text-xs">
+                                <span className="font-medium text-primary"><RotuloDispositivo rotulo={x.dispositivo_rotulo} /></span>
+                                <span className="text-[10px] tabular-nums text-muted-foreground" title="Semelhança de sentido entre a pergunta e o dispositivo (0 a 1)">{x.nota.toFixed(2)}</span>
+                                {revogado(x)}
+                              </span>
+                              {x.dispositivo_texto && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-foreground/85">{x.dispositivo_texto}</span>}
+                            </button>
+                          </li>
+                        ))}
+                        {n.total_dispositivos > n.dispositivos.length && (
+                          <li className="px-2 py-0.5 text-[11px] text-muted-foreground">
+                            e mais {n.total_dispositivos - n.dispositivos.length} dispositivo{n.total_dispositivos - n.dispositivos.length === 1 ? '' : 's'} com sentido parecido
+                          </li>
+                        )}
+                      </ul>
                     )}
-                  </button>
-                </li>
-              ))}
+                  </li>
+                )
+              })}
             </ul>
           </section>
         )}
@@ -452,6 +486,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
           <p className="p-4 text-sm leading-relaxed text-muted-foreground">
             Procura a expressão dentro de artigos, parágrafos, incisos e alíneas de todas as normas. Cada norma aparece uma
             vez, com o número de dispositivos em que a expressão aparece. Clique para abrir a norma no trecho mais relevante.
+            {central && <> Para ler uma norma inteira, escolha-a na lista à esquerda; ao abri-la, os resultados passam para a coluna da direita.</>}
           </p>
         )}
         <ul>

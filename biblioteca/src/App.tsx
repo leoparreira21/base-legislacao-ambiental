@@ -205,6 +205,11 @@ export default function App() {
   }, [filtradas])
 
   const atual = normas?.find((n) => n.arquivo === sel.arquivo)
+  // Sem norma aberta, a consulta no texto ocupa a área central (a partir de md); com uma
+  // norma aberta, volta para a coluna da direita (xl) ou para o painel sobreposto.
+  // É o mesmo componente o tempo todo: a consulta e os resultados não se perdem na troca.
+  const central = api && !!normas && !atual
+  useEffect(() => { if (!atual) setPainel(false) }, [atual])
   const parametrosLeitor = trilha ? { q: trilha.tema, tipo: '', soVigentes: false }
     : atual && consulta?.slugs.includes(atual.arquivo) ? consulta.parametros : null
   const filtrosAtivos = q || esfera !== 'todas' || situacao !== 'todas' || tipos.length
@@ -299,7 +304,7 @@ export default function App() {
             </div>
           </div>
           {api && (
-            <Button variant="outline" size="sm" className="w-full justify-start xl:hidden" onClick={() => setPainel(true)}>
+            <Button variant="outline" size="sm" className={`w-full justify-start ${central ? 'md:hidden' : 'xl:hidden'}`} onClick={() => setPainel(true)}>
               <TextSearch className="h-4 w-4" /> Consulta no texto dos dispositivos
             </Button>
           )}
@@ -424,7 +429,7 @@ export default function App() {
       )}
 
       {/* Leitor */}
-      <main className={`${atual ? 'flex' : 'hidden md:flex'} min-h-0 min-w-0 flex-1 flex-col`}>
+      <main className={`${atual ? 'flex' : central ? 'hidden' : 'hidden md:flex'} min-h-0 min-w-0 flex-1 flex-col`}>
         {atual ? (
           <>
             <div className="flex items-center gap-2 border-b bg-card px-2 py-2 md:px-4">
@@ -502,11 +507,14 @@ export default function App() {
         )}
       </main>
 
-      {/* Consulta no texto (D1): coluna à direita em telas largas, painel sobreposto nas menores */}
+      {/* Consulta no texto (D1): área central sem norma aberta (md+); com norma aberta, coluna
+          à direita em telas largas e painel sobreposto nas menores */}
       {api && normas && (
         <aside
           aria-label="Consulta no texto"
-          className={`consulta-panel ${painel ? 'fixed inset-0 z-30 flex md:left-auto md:w-[400px] md:shadow-2xl' : 'hidden'} min-h-0 flex-col border-l bg-background xl:static xl:z-auto xl:flex xl:w-[360px] xl:flex-none xl:shadow-none 2xl:w-[400px]`}
+          className={`consulta-panel min-h-0 min-w-0 flex-col bg-background ${central
+            ? `${painel ? 'fixed inset-0 z-30 flex' : 'hidden'} md:static md:z-auto md:flex md:flex-1`
+            : `${painel ? 'fixed inset-0 z-30 flex md:left-auto md:w-[400px] md:shadow-2xl' : 'hidden'} border-l xl:static xl:z-auto xl:flex xl:w-[360px] xl:flex-none xl:shadow-none 2xl:w-[400px]`}`}
         >
           <ConsultaSQL
             esferaDe={(s) => normas.find((n) => n.arquivo === s)?.esfera}
@@ -515,6 +523,7 @@ export default function App() {
             publicarConsulta={setConsulta}
             abrir={abrirDaConsulta}
             aberto={sel}
+            central={central}
             fechar={painel ? () => setPainel(false) : undefined}
           />
         </aside>

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples, NOTA_MINIMA, textoIndexado, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -227,48 +227,97 @@ test('POST /api/lacunas grava status e observação', async () => {
 });
 
 // ── Busca por sentido ───────────────────────────────────────────────────────────────────
-function ambienteSentido({ matches = [], linhas = [], chamadas = {} } = {}) {
-  chamadas.sql = []; chamadas.query = []; chamadas.ai = [];
+// matches: índice de dispositivos; normasHits: índice de normas; linhas: dispositivos do D1;
+// normas: legislacoes do D1; guardados: vetores do índice de normas (getByIds)
+function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = [], guardados = [], chamadas = {} } = {}) {
+  chamadas.sql = []; chamadas.query = []; chamadas.queryNormas = []; chamadas.ai = []; chamadas.getByIds = [];
   return {
-    AI: { async run(modelo, entrada) { chamadas.ai.push({ modelo, entrada }); return { shape: [entrada.text.length, 3], data: entrada.text.map(() => [0.1, 0.2, 0.3]) }; } },
+    AI: { async run(modelo, entrada) { chamadas.ai.push({ modelo, entrada }); return { shape: [entrada.text.length, 3], data: entrada.text.map(() => [1, 0, 0]) }; } },
     VECTORIZE: { async query(vetor, opcoes) { chamadas.query.push(opcoes); return { count: matches.length, matches }; } },
+    VECTORIZE_NORMAS: {
+      async query(vetor, opcoes) { chamadas.queryNormas.push(opcoes); return { count: normasHits.length, matches: normasHits }; },
+      async getByIds(ids) { chamadas.getByIds.push(ids); return guardados.filter((g) => ids.includes(g.id)); },
+    },
     DB: { prepare(sql) {
       const exec = (args) => ({
-        async all() { chamadas.sql.push({ sql, args }); return { results: linhas }; },
+        async all() { chamadas.sql.push({ sql, args }); return { results: SQL_NORMAS.test(sql) ? normas : linhas }; },
         async run() { chamadas.sql.push({ sql, args }); return {}; },
       });
       return { bind: (...args) => exec(args), all: () => exec([]).all(), run: () => exec([]).run() };
     } },
   };
 }
+const SQL_NORMAS = /FROM legislacoes l\s+WHERE l\.id IN/;
 
-test('busca por sentido descarta as notas abaixo da mínima e mantém a ordem da nota', async () => {
+test('busca por sentido agrupa por norma e ordena pela nota da norma', async () => {
   const chamadas = {};
   const env = ambienteSentido({
     chamadas,
-    matches: [{ id: '20', score: NOTA_MINIMA + 0.2 }, { id: '10', score: NOTA_MINIMA }, { id: '30', score: NOTA_MINIMA - 0.01 }],
+    // dispositivos: o 20 (norma 2, mineração) tem nota um pouco maior que o 10 (norma 1, indústria)
+    matches: [{ id: '20', score: NOTA_MINIMA + 0.04 }, { id: '10', score: NOTA_MINIMA + 0.03 }, { id: '11', score: NOTA_MINIMA + 0.01 }, { id: '30', score: NOTA_MINIMA - 0.01 }],
+    // normas: a súmula da norma 1 é a mais próxima; a 3 passa só pela súmula; a 4 não passa
+    normasHits: [{ id: '1', score: 0.84 }, { id: '3', score: 0.7 }, { id: '4', score: NOTA_MINIMA_NORMA - 0.1 }, { id: '2', score: 0.62 }],
     linhas: [
-      { dispositivo_id: 10, legislacao_slug: 'norma-a', dispositivo_id_html: 'art1' },
-      { dispositivo_id: 20, legislacao_slug: 'norma-b', dispositivo_id_html: 'art2' },
+      { dispositivo_id: 10, legislacao_id: 1, legislacao_slug: 'in-industria', dispositivo_id_html: 'art4_cpt_inc8' },
+      { dispositivo_id: 11, legislacao_id: 1, legislacao_slug: 'in-industria', dispositivo_id_html: 'art4' },
+      { dispositivo_id: 20, legislacao_id: 2, legislacao_slug: 'in-mineracao', dispositivo_id_html: 'art4_cpt_inc7' },
+    ],
+    normas: [
+      { id: 2, legislacao_slug: 'in-mineracao', legislacao_ementa: 'licenciamento de empreendimentos minerários' },
+      { id: 1, legislacao_slug: 'in-industria', legislacao_ementa: 'licenciamento de empreendimentos industriais' },
+      { id: 3, legislacao_slug: 'res-geral', legislacao_ementa: 'licenciamento ambiental' },
     ],
   });
-  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=preciso%20de%20licen%C3%A7a%20para%20dragar%20areia'), env)).json();
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=licenciamento%20de%20atividades%20industriais'), env)).json();
   assert.equal(r.modo, 'sentido');
   assert.equal(r.nota_minima, NOTA_MINIMA);
-  assert.deepEqual(r.sugestoes.map((s) => s.link), ['norma-b.html#art2', 'norma-a.html#art1']);
+  assert.equal(r.nota_minima_norma, NOTA_MINIMA_NORMA);
+  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.nota]), [['in-industria', 0.84], ['res-geral', 0.7], ['in-mineracao', 0.62]]);
+  const [industria, geral, mineracao] = r.normas;
+  assert.equal(industria.link, 'in-industria.html');
+  assert.equal(industria.total_dispositivos, 2);
+  assert.deepEqual(industria.dispositivos.map((d) => d.link), ['in-industria.html#art4_cpt_inc8', 'in-industria.html#art4']);
+  assert.deepEqual(geral.dispositivos, []); // entrou só pela súmula
+  assert.equal(mineracao.dispositivos.length, 1); // entrou só pelo dispositivo
+  assert.equal(chamadas.ai.length, 1); // um vetor só para os dois índices
   assert.equal(chamadas.ai[0].modelo, '@cf/baai/bge-m3');
-  assert.deepEqual(chamadas.query[0], { topK: 20, returnValues: true, returnMetadata: 'none', filter: { revogado: 0 } });
-  const ids = JSON.parse(chamadas.sql[0].args[0]);
-  assert.deepEqual(ids, [20, 10]); // o 30 ficou abaixo da nota e nem vai ao D1
+  assert.deepEqual(chamadas.query[0], { topK: 50, returnValues: true, returnMetadata: 'none', filter: { revogado: 0 } });
+  assert.deepEqual(chamadas.queryNormas[0], { topK: 50, returnValues: true, returnMetadata: 'none' });
+  assert.deepEqual(JSON.parse(chamadas.sql[0].args[0]), [20, 10, 11]); // o 30 ficou abaixo da nota e nem vai ao D1
   assert.match(chamadas.sql[0].sql, /d\.revogado = 0/); // mesmos filtros das outras consultas
+  const sqlNormas = chamadas.sql.find((c) => SQL_NORMAS.test(c.sql));
+  assert.deepEqual(JSON.parse(sqlNormas.args[0]).sort(), [1, 2, 3]); // a 4 não passou e nem vai ao D1
+  assert.match(sqlNormas.sql, /situacao, 'vigente'\) <> 'revogada'/);
+  assert.equal(chamadas.getByIds.length, 0); // todas as notas vieram do índice
+});
+
+test('norma que veio só por dispositivo, fora do topK das normas, recebe a nota exata pelo vetor guardado', async () => {
+  const chamadas = {};
+  const env = ambienteSentido({
+    chamadas,
+    matches: [{ id: '7', score: NOTA_MINIMA + 0.02 }],
+    linhas: [{ dispositivo_id: 7, legislacao_id: 9, legislacao_slug: 'norma-x', dispositivo_id_html: 'art1' }],
+    normas: [{ id: 9, legislacao_slug: 'norma-x' }],
+    guardados: [{ id: '9', values: [1, 1, 0] }],
+  });
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=assunto'), env)).json();
+  assert.deepEqual(chamadas.getByIds, [['9']]);
+  assert.equal(r.normas[0].nota, Math.round(1000 / Math.sqrt(2)) / 1000); // cosseno de [1,0,0] e [1,1,0]
+});
+
+test('norma ainda sem vetor entra pelo dispositivo, sem nota, depois das que têm nota', () => {
+  const normas = [{ id: 1, legislacao_slug: 'a' }, { id: 2, legislacao_slug: 'b' }];
+  const notas = new Map([[2, 0.7]]);
+  const disps = [{ legislacao_id: 1, nota: 0.9, link: 'a.html#art1' }];
+  assert.deepEqual(agruparPorNorma(normas, notas, disps).map((n) => [n.legislacao_slug, n.nota]), [['b', 0.7], ['a', null]]);
 });
 
 test('busca por sentido sem nota suficiente volta vazia e não consulta o D1', async () => {
   const chamadas = {};
-  const env = ambienteSentido({ chamadas, matches: [{ id: '1', score: NOTA_MINIMA - 0.05 }] });
+  const env = ambienteSentido({ chamadas, matches: [{ id: '1', score: NOTA_MINIMA - 0.05 }], normasHits: [{ id: '1', score: NOTA_MINIMA_NORMA - 0.05 }] });
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=assunto%20sem%20norma&ocultar_revogados=false'), env)).json();
   assert.equal(r.total, 0);
-  assert.deepEqual(r.sugestoes, []);
+  assert.deepEqual(r.normas, []);
   assert.equal(chamadas.sql.length, 0);
   assert.equal(chamadas.query[0].filter, undefined); // revogados à mostra: sem filtro no Vectorize
 });
@@ -280,27 +329,50 @@ test('busca por sentido vazia não gera vetor', async () => {
   assert.equal(chamadas.ai.length, 0);
 });
 
+test('texto da norma junta nome e súmula', () => {
+  assert.equal(textoNorma({ nome: 'IN IAT 65/2025', ementa: 'Estabelece critérios para o licenciamento de Empreendimentos Industriais.' }),
+    'IN IAT 65/2025\nEstabelece critérios para o licenciamento de Empreendimentos Industriais.');
+  assert.equal(textoNorma({ nome: 'Lei X', ementa: null }), 'Lei X');
+});
+
+test('cosseno', () => {
+  assert.equal(cosseno([1, 0], [1, 0]), 1);
+  assert.equal(cosseno([1, 0], [0, 1]), 0);
+  assert.equal(cosseno([0, 0], [1, 0]), 0);
+});
+
 test('texto indexado junta norma, estrutura, rótulo completo e texto', () => {
   assert.equal(textoIndexado({ nome: 'IN IAT 28/2026', estrutura: 'CAPÍTULO II – DA LI', rotulo: 'alínea "j"', id_html: 'art19_cpt_inc6_alij', texto: 'plano de controle' }),
     'IN IAT 28/2026\nCAPÍTULO II – DA LI\nArt. 19, caput, inciso VI, alínea "j"\nplano de controle');
   assert.equal(textoIndexado({ nome: 'X', texto: 'a'.repeat(9000) }).length, 8000);
 });
 
-test('sincronização indexa só os pendentes e apaga os órfãos', async () => {
-  const lotes = [];
-  const apagados = [];
+test('sincronização indexa só os pendentes e apaga os órfãos, nos dois índices', async () => {
+  const lotes = [], lotesNormas = [];
+  const apagados = [], apagadasNormas = [];
   const escritas = [];
+  const textos = [];
   const pendentes = [
     { id: 1, slug: 'n', nome: 'Norma', situacao: 'vigente', estrutura: null, rotulo: 'Art. 1º', id_html: 'art1', texto: 'a', revogado: 0, assinatura: 's1' },
     { id: 2, slug: 'n', nome: 'Norma', situacao: 'revogada', estrutura: null, rotulo: 'Art. 2º', id_html: 'art2', texto: 'b', revogado: 0, assinatura: 's2' },
   ];
+  const normasPendentes = [
+    { id: 5, slug: 'n', nome: 'Norma', ementa: 'Dispõe sobre o licenciamento.', situacao: 'revogada', assinatura: 'n5' },
+  ];
   const env = {
-    AI: { async run(_m, { text }) { return { data: text.map(() => [1, 0, 0]) }; } },
+    AI: { async run(_m, { text }) { textos.push(...text); return { data: text.map(() => [1, 0, 0]) }; } },
     VECTORIZE: { async upsert(v) { lotes.push(v); }, async deleteByIds(ids) { apagados.push(...ids); } },
+    VECTORIZE_NORMAS: { async upsert(v) { lotesNormas.push(v); }, async deleteByIds(ids) { apagadasNormas.push(...ids); } },
     DB: {
       prepare(sql) {
+        const resultado = () => {
+          if (/LEFT JOIN dispositivos d ON d\.id = v\.dispositivo_id/.test(sql)) return [{ id: 99 }];
+          if (/LEFT JOIN legislacoes l ON l\.id = v\.legislacao_id/.test(sql)) return [{ id: 77 }];
+          if (/LEFT JOIN vetores_normas v/.test(sql)) return normasPendentes;
+          return pendentes;
+        };
         const exec = (args) => ({
-          async all() { return { results: /LEFT JOIN dispositivos d ON d\.id = v\.dispositivo_id/.test(sql) ? [{ id: 99 }] : pendentes }; },
+          async all() { return { results: resultado() }; },
           async run() { return {}; },
           sql, args,
         });
@@ -310,10 +382,14 @@ test('sincronização indexa só os pendentes e apaga os órfãos', async () => 
     },
   };
   const r = await sincronizarVetores(env);
-  assert.deepEqual(r, { removidos: 1, indexados: 2 });
+  assert.deepEqual(r, { removidos: 1, indexados: 2, normas_removidas: 1, normas_indexadas: 1 });
   assert.deepEqual(apagados, ['99']);
+  assert.deepEqual(apagadasNormas, ['77']);
   assert.deepEqual(lotes[0].map((v) => [v.id, v.metadata]), [['1', { norma: 'n', revogado: 0 }], ['2', { norma: 'n', revogado: 1 }]]);
-  assert.deepEqual(escritas.map((s) => s.args), [[1, 's1'], [2, 's2']]);
+  assert.deepEqual(lotesNormas[0].map((v) => [v.id, v.metadata]), [['5', { norma: 'n', revogado: 1 }]]);
+  assert.ok(textos.includes('Norma\nDispõe sobre o licenciamento.')); // vetor da norma: nome + súmula
+  assert.deepEqual(escritas.map((s) => s.args), [[1, 's1'], [2, 's2'], [5, 'n5']]);
+  assert.match(escritas[2].sql, /INSERT INTO vetores_normas/);
 });
 
 test('/api/sentido-diagnostico exige o token', async () => {
@@ -340,6 +416,7 @@ function ambienteLacunaSentido(indexados, total) {
   const env = {
     AI: { async run(_m, { text }) { return { data: text.map(() => [0, 0, 1]) }; } },
     VECTORIZE: { async query() { return { matches: [] }; } },
+    VECTORIZE_NORMAS: { async query() { return { matches: [] }; } },
     DB: { prepare(sql) {
       const exec = (args) => ({
         async run() { if (/INSERT INTO buscas_sem_resultado/.test(sql)) gravadas.push(args); return {}; },
@@ -376,6 +453,7 @@ test('cron roda sempre na carga e só nos múltiplos de 10 min depois', async ()
   const env = (indexados, total) => ({
     AI: { async run(_m, { text }) { return { data: text.map(() => [1]) }; } },
     VECTORIZE: { async upsert() {}, async deleteByIds() {} },
+    VECTORIZE_NORMAS: { async upsert() {}, async deleteByIds() {} },
     DB: { prepare(sql) {
       const exec = () => ({
         async run() { return {}; },
