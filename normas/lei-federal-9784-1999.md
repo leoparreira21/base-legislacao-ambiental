@@ -13,7 +13,7 @@ orgao: Presidência da República
 ementa: "Regula o processo administrativo no âmbito da Administração Pública Federal."
 apelido: Lei do Processo Administrativo Federal
 situacao: vigente
-texto: compilado (última alteração anotada: Lei nº 14.210/2021)
+texto: "compilado (última alteração anotada: Lei nº 14.210/2021)"
 regulamenta: []
 regulamentado_por: []
 altera: []
