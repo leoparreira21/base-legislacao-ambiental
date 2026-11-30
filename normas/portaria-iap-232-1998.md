@@ -9,7 +9,7 @@ numero: 232
 ano: 1998
 data_assinatura: 1998-11-04
 data_publicacao: 1998-11-12
-publicacao: "D.O.E.PR. de 12/11/1998 (o PDF indica o número "0000")"
+publicacao: "D.O.E.PR. de 12/11/1998 (o PDF indica o número \"0000\")"
 ementa: "Disciplina o reconhecimento de Reserva Particular do Patrimônio Natural – RPPN no Estado do Paraná (ementa do conversor; a Portaria não tem ementa própria)."
 situacao: vigente
 atividades: [rppn]

@@ -11,6 +11,7 @@ Uso:
 Verificações (erro = código de saída 1):
   - nenhuma tag temática no corpo (só #revogado, #redacao-alterada, #incluido, #anexo-pendente)
   - frontmatter com os campos obrigatórios e 'situacao' válida (normas/, normas/anexos/ e normas/comentarios/)
+  - frontmatter em YAML válido (só com PyYAML instalado: pip install pyyaml); o GitHub não exibe o arquivo se não for
   - comentários oficiais (normas/comentarios/): cada ID "X_coment" corresponde a um dispositivo X da norma_mae
   - nome do arquivo igual ao campo 'arquivo'
   - IDs {#...} únicos no arquivo
@@ -21,6 +22,10 @@ Avisos (não bloqueiam):
   - normas citadas que ainda não estão na base (links pendentes)
 """
 import re, sys, glob, os, collections
+try:
+    import yaml  # PyYAML, opcional: confere se o frontmatter é YAML válido (o GitHub recusa o arquivo se não for)
+except ImportError:
+    yaml = None
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PASTA = os.path.join(RAIZ, "normas")
@@ -54,7 +59,15 @@ def carregar():
             m = re.match(r"^([a-z_]+): ?(.*)$", linha)
             if m:
                 fm[m.group(1)] = m.group(2)
-        normas[os.path.basename(f)[:-3]] = {"fm": fm, "corpo": corpo, "erro_fm": False}
+        erro_yaml = None
+        if yaml:
+            try:
+                yaml.safe_load(fm_txt)
+            except yaml.YAMLError as e:
+                erro_yaml = str(getattr(e, "problem", None) or e).strip()
+                if getattr(e, "problem_mark", None):
+                    erro_yaml += f" (linha {e.problem_mark.line + 2} do arquivo)"
+        normas[os.path.basename(f)[:-3]] = {"fm": fm, "corpo": corpo, "erro_fm": False, "erro_yaml": erro_yaml}
     return normas
 
 
@@ -73,6 +86,8 @@ def validar(normas):
         fm, corpo = d["fm"], d["corpo"]
         if d["erro_fm"]:
             erros.append(f"{n}: sem frontmatter"); continue
+        if d.get("erro_yaml"):
+            erros.append(f"{n}: frontmatter não é YAML válido ({d['erro_yaml']}); valor com ': ' ou com aspas internas vai entre aspas, com as internas escapadas (\\\")")
         e_coment = fm.get("tipo_documento") == "comentario"
         e_anexo = "norma_mae" in fm and not e_coment
         for c in (OBRIGATORIOS_COMENT if e_coment else OBRIGATORIOS_ANEXO if e_anexo else OBRIGATORIOS):

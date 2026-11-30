@@ -13,7 +13,7 @@ orgao: Presidência da República
 ementa: "Regulamenta os arts. 182 e 183 da Constituição Federal, estabelece diretrizes gerais da política urbana e dá outras providências."
 apelido: Estatuto da Cidade
 situacao: vigente
-texto: compilado (última alteração anotada: Lei nº 15.333/2026)
+texto: "compilado (última alteração anotada: Lei nº 15.333/2026)"
 regulamenta: ["[[constituicao-federal-1988]]"]
 regulamentado_por: []
 altera: []

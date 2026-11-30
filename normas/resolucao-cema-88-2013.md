@@ -21,7 +21,7 @@ revoga: []
 revogado_por: ["[[resolucao-cema-110-2021]]"]
 cita: ["[[lei-federal-6938-1981]]"]
 tags: [consorcio-publico, impacto-local, impacto-regional, licenciamento-municipal, municipio-capacitado, outorga, prazo, tipologia, transicao, unidade-conservacao]
-fonte: "Impressão de página da internet em PDF, enviada por Leo; o rodapé traz "Este texto não substitui o publicado no Diário Oficial do Estado"."
+fonte: "Impressão de página da internet em PDF, enviada por Leo; o rodapé traz \"Este texto não substitui o publicado no Diário Oficial do Estado\"."
 ---
 
 # Resolução CEMA nº 88, de 27 de agosto de 2013 {#resolucao-cema-88-2013}

@@ -13,7 +13,7 @@ orgao: Presidência da República
 ementa: "Institui o novo Código Florestal."
 apelido: Código Florestal de 1965 (revogado)
 situacao: revogada
-texto: compilado até a revogação (última alteração anotada: Lei nº 11.934/2009)
+texto: "compilado até a revogação (última alteração anotada: Lei nº 11.934/2009)"
 regulamenta: []
 regulamentado_por: ["[[resolucao-conama-303-2002]]"]
 altera: []

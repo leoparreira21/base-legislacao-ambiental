@@ -20,6 +20,8 @@ jobs:
         with:
           node-version: '22'
       - name: Validar a base
-        run: python scripts/validar.py
+        run: |
+          pip install pyyaml
+          python scripts/validar.py
       - name: Testar scripts e consultas
         run: python -m unittest discover -s testes -v
