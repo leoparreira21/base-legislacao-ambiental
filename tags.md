@@ -71,7 +71,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#automonitoramento` | 30 |
 | `#autorizacao-ambiental` | 76 |
 | `#autorizacao-florestal` | 22 |
-| `#avaliacao-risco` | 3 |
+| `#avaliacao-risco` | 5 |
 | `#averbacao` | 6 |
 | `#avicultura` | 4 |
 | `#bacia-hidrografica` | 14 |
@@ -199,6 +199,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#dominialidade` | 19 |
 | `#dominio-uniao` | 3 |
 | `#dragagem` | 1 |
+| `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
 | `#educacao-ambiental` | 13 |
 | `#efluente` | 107 |
@@ -217,6 +218,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ensaio-percolacao` | 2 |
 | `#episodio-critico` | 3 |
 | `#eprotocolo` | 2 |
+| `#ergonomia` | 1 |
 | `#erosao` | 3 |
 | `#ert` | 1 |
 | `#escopo` | 1 |
@@ -254,7 +256,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#forno-crematorio` | 2 |
 | `#fosforo` | 6 |
 | `#frequencia-monitoramento` | 6 |
-| `#frigorifico` | 2 |
+| `#frigorifico` | 3 |
 | `#funai` | 5 |
 | `#fundicao` | 2 |
 | `#fundicao-chumbo` | 5 |
@@ -290,7 +292,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#incendio-florestal` | 2 |
 | `#incentivo` | 6 |
 | `#incineracao` | 6 |
-| `#incluido` | 31 |
+| `#incluido` | 32 |
 | `#inconstitucional` | 1 |
 | `#incra` | 1 |
 | `#indeferimento` | 4 |
@@ -322,6 +324,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#infracao-sanitaria` | 2 |
 | `#injecao` | 1 |
 | `#inspecao-seguranca` | 1 |
+| `#instalacao-eletrica` | 1 |
 | `#instalacao-nuclear` | 3 |
 | `#instalacao-radiativa` | 5 |
 | `#instrucao-processual` | 1 |
@@ -480,7 +483,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pastagem` | 3 |
 | `#patio-caminhao` | 9 |
 | `#patio-container` | 9 |
-| `#patogeno` | 5 |
+| `#patogeno` | 7 |
 | `#patrimonio-cultural` | 1 |
 | `#pavimentacao` | 1 |
 | `#pba` | 6 |
@@ -503,7 +506,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#petroleo` | 7 |
 | `#pev` | 4 |
 | `#pfnm` | 1 |
-| `#pgr` | 13 |
+| `#pgr` | 15 |
 | `#pgrcc` | 17 |
 | `#pgrss` | 10 |
 | `#pilha-bateria` | 6 |
@@ -582,7 +585,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#publicacao-dioe` | 30 |
 | `#publicacao-licenca` | 1 |
 | `#publicidade` | 3 |
-| `#qualidade-ar` | 8 |
+| `#qualidade-ar` | 9 |
 | `#qualidade-solo` | 2 |
 | `#qualificacao` | 1 |
 | `#queima-ceu-aberto` | 5 |
@@ -602,7 +605,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#recuperacao-energetica` | 2 |
 | `#recurso-hidrico` | 58 |
 | `#recursos-hidricos` | 3 |
-| `#redacao-alterada` | 33 |
+| `#redacao-alterada` | 35 |
 | `#rede-eletrica` | 2 |
 | `#rede-esgoto` | 4 |
 | `#refinaria` | 3 |
@@ -647,20 +650,20 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#restricao-locacional` | 1 |
 | `#restricao-temporaria` | 4 |
 | `#reutilizacao` | 13 |
-| `#revogado` | 27 |
+| `#revogado` | 28 |
 | `#risco-ambiental` | 11 |
 | `#rppn` | 1 |
-| `#ruido` | 5 |
+| `#ruido` | 6 |
 | `#sancao` | 89 |
 | `#saneamento` | 24 |
 | `#saneante-desinfestante` | 1 |
-| `#saude-ocupacional` | 9 |
+| `#saude-ocupacional` | 11 |
 | `#segregacao` | 13 |
 | `#segregacao-residuo` | 2 |
 | `#segrh` | 3 |
 | `#seguranca-hidrica` | 2 |
 | `#seguranca-instalacao` | 7 |
-| `#seguranca-trabalho` | 5 |
+| `#seguranca-trabalho` | 9 |
 | `#semente` | 1 |
 | `#serflor` | 10 |
 | `#serraria` | 1 |
@@ -691,7 +694,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sox` | 1 |
 | `#spie` | 1 |
 | `#substancia-inorganica` | 2 |
-| `#substancia-perigosa` | 5 |
+| `#substancia-perigosa` | 7 |
 | `#substituicao` | 1 |
 | `#substrato-plantas` | 2 |
 | `#sucroalcooleira` | 3 |
@@ -740,7 +743,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tratamento-residuo` | 13 |
 | `#tratamento-semente` | 2 |
 | `#tratamento-superficie` | 2 |
-| `#treinamento` | 2 |
+| `#treinamento` | 4 |
 | `#triagem` | 11 |
 | `#tubulacao` | 1 |
 | `#turbidez` | 2 |
