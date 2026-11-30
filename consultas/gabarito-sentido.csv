@@ -1,0 +1,26 @@
+﻿pergunta;normas_esperadas;dispositivos_esperados;nao_deveria_aparecer;observacao;origem
+licenciamento de atividades industriais;instrucao-normativa-iat-65-2025;;instrucao-normativa-iat-33-2026;teste de 29/11/2026: a IN 33/2026 (mineração) veio em 1º;Leo (29/11/2026)
+licenciamento para transporte de resíduos;;;;teste de 29/11/2026: preencher o esperado;Leo (29/11/2026)
+atraso ao cadastrar requerimento de licença;;;;lacuna do modo por sentido (D1, 29/11/2026): preencher o esperado;lacunas
+atividade médica ambulatorial com recursos para realização de exames complementares;"portaria-iap-26-2006 ; rdc-anvisa-222-2018";decreto-estadual-9541-2025#art121_cpt;;"cenário: Clínica ambulatorial com exames; RLO/SGA; água e esgoto em rede; condicionantes desconhecidas.";casos-auditoria.json (saude-rlo), revisar
+exames complementares;rdc-anvisa-222-2018;resolucao-conama-430-2011#art1_par1u;;cenário: Laboratório clínico lança resíduos líquidos em rede coletora.;casos-auditoria.json (saude-liquidos), revisar
+clinica radiologica;rdc-anvisa-222-2018;;;cenário: Clínica com radiologia convencional e fixadores/reveladores.;casos-auditoria.json (radiologia), revisar
+dispensa pgrss;rdc-anvisa-222-2018;;;cenário: Serviço de saúde declara gerar exclusivamente Grupo D.;casos-auditoria.json (grupo-d), revisar
+clinica veterinaria;"instrucao-normativa-iat-11-2026 ; portaria-iap-26-2006";;;"cenário: Clínica veterinária; avaliar baixo risco, 30 L/dia versus 30 L/semana.";casos-auditoria.json (veterinaria), revisar
+estudio de tatuagem;rdc-anvisa-222-2018;;;cenário: Estúdio de tatuagem com perfurocortantes.;casos-auditoria.json (tatuagem), revisar
+industria renovacao;instrucao-normativa-iat-65-2025;;;cenário: Indústria em RLO com resíduos, efluente e emissões.;casos-auditoria.json (industria-rlo), revisar
+fecularia;instrucao-normativa-iat-65-2025;;;cenário: Fecularia com lançamento de águas de lavagem segregadas e/ou sem segregação.;casos-auditoria.json (mandioca), revisar
+rede publica;instrucao-normativa-iat-65-2025;;;cenário: Indústria pretende lançar efluente tratado em galeria pluvial.;casos-auditoria.json (industria-galeria), revisar
+renovacao industria;instrucao-normativa-iat-65-2025;;;cenário: Indústria quer ampliar durante a renovação.;casos-auditoria.json (industria-ampliacao), revisar
+estacionamento caminhoes;instrucao-normativa-iat-25-2025;;;cenário: Pátio de caminhões com carga perigosa e lavagem, renovando LO.;casos-auditoria.json (patio-rlo), revisar
+defensivos agricolas;instrucao-normativa-iat-28-2025;;;cenário: Distribuidora de agrotóxicos em renovação com estoque e resíduos.;casos-auditoria.json (agrotoxicos-rlo), revisar
+deposito rural;instrucao-normativa-iat-28-2025;;;cenário: Depósito rural para uso próprio ou armazenamento de fertilizantes.;casos-auditoria.json (agrotoxicos-exclusoes), revisar
+armazem agrotoxicos;"instrucao-normativa-iat-28-2025 ; instrucao-normativa-iat-65-2025";;;cenário: Armazém de produto acabado dentro da fábrica de agrotóxicos.;casos-auditoria.json (agrotoxicos-industria), revisar
+poco renovacao;instrucao-normativa-iat-9-2026;;;cenário: Indústria com poço, licença existente e sem outorga, solicita renovação.;casos-auditoria.json (poco-renovacao), revisar
+regularizacao poco;instrucao-normativa-iat-9-2026;decreto-estadual-9541-2025#art104_cpt;;cenário: Empreendimento sem licença e sem outorga com captação subterrânea.;casos-auditoria.json (poco-conflito), revisar
+renovacao industria;instrucao-normativa-iat-29-2026;;;cenário: Indústria existente em bacia de manancial, RLO e lançamento em rio.;casos-auditoria.json (manancial-rlo), revisar
+sumidouro;instrucao-normativa-iat-29-2026;resolucao-conama-430-2011#art2_cpt;;"cenário: Novo empreendimento em ADA, esgoto doméstico tratado e solo; geologia desconhecida.";casos-auditoria.json (manancial-infiltracao), revisar
+loteamento;instrucao-normativa-iat-29-2026;;;cenário: Novo loteamento em manancial com avaliação de suporte territorial.;casos-auditoria.json (loteamento-manancial), revisar
+renovacao licenca;;"decreto-estadual-9541-2025#art121_par4 ; decreto-estadual-9541-2025#art124_cpt ; decreto-estadual-9541-2025#art173_cpt ; decreto-estadual-9541-2025#art173_par1";;cenário: LO com protocolo anterior ao regime novo ou renovação perto do vencimento.;casos-auditoria.json (transicao-prazos), revisar
+destinacao terceirizada;;"lei-federal-12305-2010#art20_cpt ; lei-federal-12305-2010#art21_cpt ; lei-federal-12305-2010#art24_cpt ; lei-federal-12305-2010#art27_par1 ; lei-estadual-20607-2021#art4_cpt";;cenário: Gerador terceiriza destinação e precisa verificar PGRS e responsabilidade.;casos-auditoria.json (residuos-transversal), revisar
+tratamento esgoto;;"resolucao-conama-430-2011#art21_cpt ; resolucao-conama-357-2005#art42_cpt";;cenário: ETE com lançamento direto em rio doce sem enquadramento aprovado.;casos-auditoria.json (qualidade-receptor), revisar

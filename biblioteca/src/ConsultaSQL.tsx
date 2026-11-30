@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { Input } from '@/components/ui/input'
 import { Button } from '@/components/ui/button'
 import { Search, X } from 'lucide-react'
@@ -21,9 +22,12 @@ type NormaSentido = {
   legislacao_nome: string
   legislacao_ementa: string | null
   nota: number | null
+  ambito_citado?: string[] // expressões do âmbito da norma citadas na pergunta
   total_dispositivos: number
   dispositivos: Sugestao[]
 }
+// normas: de tema definido (uma linha por norma); gerais: dispositivos de normas gerais
+type RespostaSentido = { normas: NormaSentido[]; gerais: Sugestao[] }
 // "sentido" é só da faixa: o leitor e o localizador continuam com simples/avançada
 type ModoFaixa = ModoConsulta | 'sentido'
 
@@ -35,7 +39,9 @@ type Props = {
   abrir: (slug: string, ancora: string) => void
   aberto: { arquivo: string; ancora: string }
   fechar?: () => void
-  central?: boolean // na área central (sem norma aberta): coluna mais larga, centrada
+  // Área central (sem norma aberta, tela larga): os resultados vão para lá; a caixa de busca fica aqui
+  destino?: HTMLElement | null
+  aoMudarResultados?: (tem: boolean) => void
 }
 
 const TIPOS_DISP: [string, string][] = [
@@ -66,9 +72,10 @@ const AJUDA: Record<ModoFaixa, ReactNode> = {
     elas (palavras como “de” e “para” são ignoradas); os que trazem a expressão inteira vêm primeiro.</>,
   avancado: <>Combine com <code>AND</code>, <code>OR</code>, <code>NOT</code> (em maiúsculas), <code>NEAR(a b, 10)</code>{' '}
     para palavras próximas, aspas para expressão exata, <code>*</code> para prefixo (<code>resid*</code>) e parênteses.</>,
-  sentido: <>Escreva a pergunta ou o assunto com suas palavras. Aparecem normas com sentido parecido, mesmo sem as
-    mesmas palavras, ordenadas pela nota da súmula, com os dispositivos mais próximos abaixo; só entram as que passam
-    de uma nota mínima fixa. Confira sempre o texto.</>,
+  sentido: <>Escreva a pergunta ou o assunto com suas palavras. Aparecem as normas do tema, mesmo sem as mesmas
+    palavras (primeiro as que têm o âmbito citado na pergunta, depois pela nota da súmula), com os dispositivos mais
+    próximos abaixo; das normas gerais, como as políticas nacionais e estaduais, aparecem só os dispositivos. Só entra
+    o que passa de uma nota mínima fixa. Confira sempre o texto.</>,
 }
 
 export async function apiDisponivel(): Promise<boolean> {
@@ -98,7 +105,7 @@ function destacar(texto: string, lista: string[]) {
   return partes
 }
 
-export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsulta, abrir, aberto, fechar, central = false }: Props) {
+export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsulta, abrir, aberto, fechar, destino = null, aoMudarResultados }: Props) {
   const [q, setQ] = useState('')
   const [modo, setModo] = useState<ModoFaixa>('simples')
   const [feita, setFeita] = useState<ParametrosConsulta | null>(null)
@@ -110,7 +117,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
   const [vigentes, setVigentes] = useState(true)
   const [opcoes, setOpcoes] = useState<Filtros | null>(null)
   const [res, setRes] = useState<PorNorma[] | null>(null)
-  const [sugestoes, setSugestoes] = useState<NormaSentido[] | null>(null)
+  const [sugestoes, setSugestoes] = useState<RespostaSentido | null>(null)
   const [erro, setErro] = useState('')
   const [carregando, setCarregando] = useState(false)
   const [abertos, setAbertos] = useState<Record<string, Resultado[] | 'carregando'>>({})
@@ -197,7 +204,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
         const d = await r.json().catch(() => ({ erro: `Erro ${r.status} no servidor.` }))
         if (!r.ok || d.erro) throw new Error(d.erro || `Erro ${r.status} no servidor.`)
         if (controle.signal.aborted) return
-        setSugestoes((d.normas ?? []) as NormaSentido[])
+        setSugestoes({ normas: (d.normas ?? []) as NormaSentido[], gerais: (d.dispositivos_gerais ?? []) as Sugestao[] })
         setFeita(parametros(termo))
         setTermos([])
         return
@@ -307,10 +314,165 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
     )
   }
 
+  // Resultados (lista por norma ou sugestões por sentido): na coluna, abaixo da caixa, ou na
+  // área central quando a página passa `destino` (sem norma aberta, tela larga).
+  const temResultados = !!res || !!sugestoes
+  useEffect(() => { aoMudarResultados?.(temResultados) }, [temResultados])
+  const resultados = (
+      <section aria-label="Resultados da consulta" className="min-h-0 flex-1 overflow-y-auto" aria-live="polite">
+        {res && (
+          <p className="border-b px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+            {visiveis.length} norma{visiveis.length === 1 ? '' : 's'} · {totalDispositivos} dispositivo{totalDispositivos === 1 ? '' : 's'}
+          </p>
+        )}
+        {res && !visiveis.length && !erro && (
+          <p className="p-4 text-sm text-muted-foreground">
+            Nenhuma norma com “{feita?.q}”{filtrosAtivos ? ' nesses filtros' : ''}.
+            {modo === 'avancado' && ' Confira os operadores ou tente a consulta simples.'}
+          </p>
+        )}
+        {sugestoes && (() => {
+          const normasVis = sugestoes.normas.filter((n) => esferaDe(n.legislacao_slug) !== undefined)
+          const geraisVis = sugestoes.gerais.filter((x) => esferaDe(x.legislacao_slug) !== undefined)
+          return (
+          <section aria-label="Sugestões por sentido" className="m-3 rounded-md border border-dashed border-primary/60 bg-secondary/40">
+            <p className="border-b border-dashed border-primary/40 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-primary">
+              Sugestões por sentido · {normasVis.length + geraisVis.length}
+            </p>
+            <p className="px-3 pt-1.5 text-[11px] leading-snug text-muted-foreground">
+              Sugestões por semelhança de sentido, não por palavra: confira o texto antes de usar.
+            </p>
+            {!normasVis.length && !geraisVis.length && (
+              <p className="px-3 py-3 text-sm text-muted-foreground">
+                Nenhuma sugestão passou da nota mínima{filtrosAtivos ? ' nesses filtros' : ''}. Pode ser uma lacuna da base; tente também a consulta simples.
+              </p>
+            )}
+            {normasVis.length > 0 && geraisVis.length > 0 && (
+              <p className="px-3 pt-2 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Normas do tema · {normasVis.length}</p>
+            )}
+            <ul className="divide-y divide-dashed">
+              {normasVis.map((n) => {
+                const ementa = ementaDe(n.legislacao_slug) ?? n.legislacao_ementa
+                return (
+                  <li key={n.legislacao_slug} className="py-1">
+                    <button
+                      onClick={() => abrir(n.legislacao_slug, '')}
+                      className={`block w-full px-3 py-1.5 text-left transition-colors ${aberto.arquivo === n.legislacao_slug && !aberto.ancora ? 'bg-accent' : 'hover:bg-muted'}`}
+                    >
+                      <span className="flex items-start justify-between gap-2">
+                        <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(n.legislacao_slug) ?? n.legislacao_nome}</span>
+                        {n.nota !== null && (
+                          <span className="shrink-0 rounded-full border border-primary/40 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-primary" title="Semelhança de sentido entre a pergunta e o nome + súmula da norma (0 a 1)">
+                            nota {n.nota.toFixed(2)}
+                          </span>
+                        )}
+                      </span>
+                      {!!n.ambito_citado?.length && (
+                        <span className="mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title="A pergunta cita o âmbito desta norma (consultas/ambitos.json)">
+                          âmbito: {n.ambito_citado.join(', ')}
+                        </span>
+                      )}
+                      {ementa && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-muted-foreground">{ementa}</span>}
+                    </button>
+                    {n.dispositivos.length > 0 && (
+                      <ul className="ml-3 border-l border-primary/30">
+                        {n.dispositivos.map((x) => (
+                          <li key={x.link}>
+                            <button
+                              onClick={() => abrir(x.legislacao_slug, x.dispositivo_id_html ?? '')}
+                              className={`block w-full px-2 py-1 text-left transition-colors ${ativoEm(x) ? 'bg-accent' : 'hover:bg-muted'}`}
+                            >
+                              <span className="flex flex-wrap items-center gap-1.5 text-xs">
+                                <span className="font-medium text-primary"><RotuloDispositivo rotulo={x.dispositivo_rotulo} /></span>
+                                <span className="text-[10px] tabular-nums text-muted-foreground" title="Semelhança de sentido entre a pergunta e o dispositivo (0 a 1)">{x.nota.toFixed(2)}</span>
+                                {revogado(x)}
+                              </span>
+                              {x.dispositivo_texto && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-foreground/85">{x.dispositivo_texto}</span>}
+                            </button>
+                          </li>
+                        ))}
+                        {n.total_dispositivos > n.dispositivos.length && (
+                          <li className="px-2 py-0.5 text-[11px] text-muted-foreground">
+                            e mais {n.total_dispositivos - n.dispositivos.length} dispositivo{n.total_dispositivos - n.dispositivos.length === 1 ? '' : 's'} com sentido parecido
+                          </li>
+                        )}
+                      </ul>
+                    )}
+                  </li>
+                )
+              })}
+            </ul>
+            {geraisVis.length > 0 && (
+              <section aria-label="Dispositivos em normas gerais" className="border-t border-dashed border-primary/40">
+                <p className="px-3 pt-2 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Dispositivos em normas gerais · {geraisVis.length}</p>
+                <ul className="divide-y divide-dashed">
+                  {geraisVis.map((x) => (
+                    <li key={x.link}>
+                      <button
+                        onClick={() => abrir(x.legislacao_slug, x.dispositivo_id_html ?? '')}
+                        className={`block w-full px-3 py-1.5 text-left transition-colors ${ativoEm(x) ? 'bg-accent' : 'hover:bg-muted'}`}
+                      >
+                        <span className="flex items-start justify-between gap-2">
+                          <span className="serif text-[12px] font-semibold leading-snug">{nomeDe(x.legislacao_slug) ?? x.legislacao_nome}</span>
+                          <span className="shrink-0 text-[10px] tabular-nums text-muted-foreground" title="Semelhança de sentido entre a pergunta e o dispositivo (0 a 1)">{x.nota.toFixed(2)}</span>
+                        </span>
+                        <span className="flex flex-wrap items-center gap-1.5 text-xs">
+                          <span className="font-medium text-primary"><RotuloDispositivo rotulo={x.dispositivo_rotulo} /></span>
+                          {revogado(x)}
+                        </span>
+                        {x.dispositivo_texto && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-foreground/85">{x.dispositivo_texto}</span>}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+          </section>
+          )
+        })()}
+        <ul>
+          {visiveis.map((r) => {
+            const lista = abertos[r.legislacao_slug]
+            return (
+              <li key={r.legislacao_slug} className={`border-b border-l-[3px] ${aberto.arquivo === r.legislacao_slug ? 'border-l-primary' : 'border-l-transparent'}`}>
+                <button
+                  onClick={() => abrir(r.legislacao_slug, r.dispositivo_id_html ?? '')}
+                  className={`block w-full px-4 pb-1.5 pt-2.5 text-left transition-colors ${ativoEm(r) ? 'bg-accent' : 'hover:bg-muted'}`}
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(r.legislacao_slug) ?? r.legislacao_nome}</span>
+                    <span
+                      className="shrink-0 rounded-full bg-secondary px-2 py-0.5 text-[11px] font-semibold tabular-nums text-secondary-foreground"
+                      title="Dispositivos desta norma em que a busca aparece"
+                    >
+                      {r.ocorrencias} {r.ocorrencias === 1 ? 'ocorrência' : 'ocorrências'}
+                    </span>
+                  </div>
+                  <p className="mt-1 text-[13px] leading-snug text-muted-foreground">{ementaDe(r.legislacao_slug) || r.legislacao_ementa || 'Súmula não informada.'}</p>
+                </button>
+                {r.ocorrencias > 0 && (
+                  <div className="px-4 pb-2">
+                    <button
+                      onClick={() => alternarLista(r.legislacao_slug)}
+                      aria-expanded={!!lista}
+                      className="text-xs font-medium text-primary underline-offset-2 hover:underline"
+                    >
+                      {lista === 'carregando' ? 'Carregando…' : lista ? 'Ocultar a lista' : r.ocorrencias === 1 ? 'Ver o dispositivo' : `Ver os ${r.ocorrencias} dispositivos`}
+                    </button>
+                    {lista && lista !== 'carregando' && listaDaNorma(lista)}
+                  </div>
+                )}
+              </li>
+            )
+          })}
+        </ul>
+      </section>
+  )
+
   const sel = 'h-8 rounded-md border bg-card px-2 text-xs text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring'
 
   return (
-    <div className={`flex h-full min-h-0 flex-col ${central ? 'mx-auto w-full max-w-4xl' : ''}`}>
+    <div className="flex h-full min-h-0 flex-col">
       <header className="space-y-2.5 border-b px-4 pb-3 pt-4">
         <div className="flex items-baseline justify-between gap-2">
           <h2 className="serif text-lg font-bold leading-tight">Consulta no texto</h2>
@@ -407,125 +569,20 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
         <p className="text-[11px] leading-snug text-muted-foreground">{AJUDA[modo]}</p>
       </header>
 
-      <div className="min-h-0 flex-1 overflow-y-auto" aria-live="polite">
-        {erro && <p className="p-4 text-sm text-destructive">{erro}</p>}
-        {res && (
-          <p className="border-b px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
-            {visiveis.length} norma{visiveis.length === 1 ? '' : 's'} · {totalDispositivos} dispositivo{totalDispositivos === 1 ? '' : 's'}
-          </p>
-        )}
-        {res && !visiveis.length && !erro && (
-          <p className="p-4 text-sm text-muted-foreground">
-            Nenhuma norma com “{feita?.q}”{filtrosAtivos ? ' nesses filtros' : ''}.
-            {modo === 'avancado' && ' Confira os operadores ou tente a consulta simples.'}
-          </p>
-        )}
-        {sugestoes && (
-          <section aria-label="Sugestões por sentido" className="m-3 rounded-md border border-dashed border-primary/60 bg-secondary/40">
-            <p className="border-b border-dashed border-primary/40 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-primary">
-              Sugestões por sentido · {sugestoes.length}
-            </p>
-            <p className="px-3 pt-1.5 text-[11px] leading-snug text-muted-foreground">
-              Sugestões por semelhança de sentido, não por palavra: confira o texto antes de usar.
-            </p>
-            {!sugestoes.length && (
-              <p className="px-3 py-3 text-sm text-muted-foreground">
-                Nenhuma sugestão passou da nota mínima{filtrosAtivos ? ' nesses filtros' : ''}. Pode ser uma lacuna da base; tente também a consulta simples.
-              </p>
-            )}
-            <ul className="divide-y divide-dashed">
-              {sugestoes.filter((n) => esferaDe(n.legislacao_slug) !== undefined).map((n) => {
-                const ementa = ementaDe(n.legislacao_slug) ?? n.legislacao_ementa
-                return (
-                  <li key={n.legislacao_slug} className="py-1">
-                    <button
-                      onClick={() => abrir(n.legislacao_slug, '')}
-                      className={`block w-full px-3 py-1.5 text-left transition-colors ${aberto.arquivo === n.legislacao_slug && !aberto.ancora ? 'bg-accent' : 'hover:bg-muted'}`}
-                    >
-                      <span className="flex items-start justify-between gap-2">
-                        <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(n.legislacao_slug) ?? n.legislacao_nome}</span>
-                        {n.nota !== null && (
-                          <span className="shrink-0 rounded-full border border-primary/40 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-primary" title="Semelhança de sentido entre a pergunta e o nome + súmula da norma (0 a 1)">
-                            nota {n.nota.toFixed(2)}
-                          </span>
-                        )}
-                      </span>
-                      {ementa && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-muted-foreground">{ementa}</span>}
-                    </button>
-                    {n.dispositivos.length > 0 && (
-                      <ul className="ml-3 border-l border-primary/30">
-                        {n.dispositivos.map((x) => (
-                          <li key={x.link}>
-                            <button
-                              onClick={() => abrir(x.legislacao_slug, x.dispositivo_id_html ?? '')}
-                              className={`block w-full px-2 py-1 text-left transition-colors ${ativoEm(x) ? 'bg-accent' : 'hover:bg-muted'}`}
-                            >
-                              <span className="flex flex-wrap items-center gap-1.5 text-xs">
-                                <span className="font-medium text-primary"><RotuloDispositivo rotulo={x.dispositivo_rotulo} /></span>
-                                <span className="text-[10px] tabular-nums text-muted-foreground" title="Semelhança de sentido entre a pergunta e o dispositivo (0 a 1)">{x.nota.toFixed(2)}</span>
-                                {revogado(x)}
-                              </span>
-                              {x.dispositivo_texto && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-foreground/85">{x.dispositivo_texto}</span>}
-                            </button>
-                          </li>
-                        ))}
-                        {n.total_dispositivos > n.dispositivos.length && (
-                          <li className="px-2 py-0.5 text-[11px] text-muted-foreground">
-                            e mais {n.total_dispositivos - n.dispositivos.length} dispositivo{n.total_dispositivos - n.dispositivos.length === 1 ? '' : 's'} com sentido parecido
-                          </li>
-                        )}
-                      </ul>
-                    )}
-                  </li>
-                )
-              })}
-            </ul>
-          </section>
-        )}
-        {!res && !sugestoes && !erro && (
-          <p className="p-4 text-sm leading-relaxed text-muted-foreground">
-            Procura a expressão dentro de artigos, parágrafos, incisos e alíneas de todas as normas. Cada norma aparece uma
-            vez, com o número de dispositivos em que a expressão aparece. Clique para abrir a norma no trecho mais relevante.
-            {central && <> Para ler uma norma inteira, escolha-a na lista à esquerda; ao abri-la, os resultados passam para a coluna da direita.</>}
-          </p>
-        )}
-        <ul>
-          {visiveis.map((r) => {
-            const lista = abertos[r.legislacao_slug]
-            return (
-              <li key={r.legislacao_slug} className={`border-b border-l-[3px] ${aberto.arquivo === r.legislacao_slug ? 'border-l-primary' : 'border-l-transparent'}`}>
-                <button
-                  onClick={() => abrir(r.legislacao_slug, r.dispositivo_id_html ?? '')}
-                  className={`block w-full px-4 pb-1.5 pt-2.5 text-left transition-colors ${ativoEm(r) ? 'bg-accent' : 'hover:bg-muted'}`}
-                >
-                  <div className="flex items-start justify-between gap-2">
-                    <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(r.legislacao_slug) ?? r.legislacao_nome}</span>
-                    <span
-                      className="shrink-0 rounded-full bg-secondary px-2 py-0.5 text-[11px] font-semibold tabular-nums text-secondary-foreground"
-                      title="Dispositivos desta norma em que a busca aparece"
-                    >
-                      {r.ocorrencias} {r.ocorrencias === 1 ? 'ocorrência' : 'ocorrências'}
-                    </span>
-                  </div>
-                  <p className="mt-1 text-[13px] leading-snug text-muted-foreground">{ementaDe(r.legislacao_slug) || r.legislacao_ementa || 'Súmula não informada.'}</p>
-                </button>
-                {r.ocorrencias > 0 && (
-                  <div className="px-4 pb-2">
-                    <button
-                      onClick={() => alternarLista(r.legislacao_slug)}
-                      aria-expanded={!!lista}
-                      className="text-xs font-medium text-primary underline-offset-2 hover:underline"
-                    >
-                      {lista === 'carregando' ? 'Carregando…' : lista ? 'Ocultar a lista' : r.ocorrencias === 1 ? 'Ver o dispositivo' : `Ver os ${r.ocorrencias} dispositivos`}
-                    </button>
-                    {lista && lista !== 'carregando' && listaDaNorma(lista)}
-                  </div>
-                )}
-              </li>
-            )
-          })}
-        </ul>
-      </div>
+      {erro && <p className="p-4 text-sm text-destructive">{erro}</p>}
+      {!temResultados && !erro && (
+        <p className="p-4 text-sm leading-relaxed text-muted-foreground">
+          Procura a expressão dentro de artigos, parágrafos, incisos e alíneas de todas as normas. Cada norma aparece uma
+          vez, com o número de dispositivos em que a expressão aparece. Clique para abrir a norma no trecho mais relevante.
+        </p>
+      )}
+      {temResultados && destino && (
+        <p className="p-4 text-xs leading-relaxed text-muted-foreground">
+          Os resultados estão na área central. Ao abrir uma norma, eles passam para esta coluna.
+        </p>
+      )}
+      {destino ? temResultados && createPortal(resultados, destino) : resultados}
     </div>
   )
 }
+
