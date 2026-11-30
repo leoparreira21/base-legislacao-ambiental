@@ -14128,6 +14128,46 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "norma-regulamentadora-federal-26-1978",
+"norma": "Norma Regulamentadora nº 26 (NR-26)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Sinalização de segurança.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"fispq": "",
+"substancia-perigosa": "",
+"treinamento": "",
+"sinalizacao-seguranca": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-28-1978",
+"norma": "Norma Regulamentadora nº 28 (NR-28)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Fiscalização e penalidades.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"fiscalizacao": "",
+"embargo": "",
+"multa": "",
+"auto-infracao": "",
+"reincidencia": "",
+"sancao": "",
+"redacao-alterada": "ite28-1-1",
+"incluido": "ite28-3-2"
+}
+},
+{
 "arquivo": "norma-regulamentadora-federal-31-2005",
 "norma": "Norma Regulamentadora nº 31 (NR-31)",
 "tipo": "norma-regulamentadora",
