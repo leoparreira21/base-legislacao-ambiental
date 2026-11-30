@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NR 26 - SINALIZAÇÃO DE SEGURANÇA</title>
+<style>
+:root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#0D2238;--texto:#F6F7F5;--suave:#C6D5DE;--linha:#4B6A7C;--realce:#A6D36A;--realce-fundo:#1B4B3E;--revogado:#A7B9C4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
+header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
+.situacao{display:inline-block;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border-radius:4px;padding:2px 8px;margin-bottom:8px}
+.barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
+.barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
+.barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
+details{margin:2px 0}
+summary{cursor:pointer;list-style:none;padding:3px 6px;border-radius:4px;font-family:system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--suave);margin:0 .5em 1px .1em;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:var(--realce-fundo)}
+.corpo{margin-left:1.1em;padding-left:10px;border-left:1px solid var(--linha)}
+.sec>summary{font-weight:700;text-transform:none}
+.sec.n2>summary{font-size:1.05rem}
+.sec.extra>summary{font-weight:500;color:var(--suave)}
+.sec.anexo>summary{font-weight:700;color:var(--texto)}
+.art>summary{font-weight:600;color:var(--realce)}
+.disp>summary{display:inline-block;font-size:.92rem;color:var(--realce)}
+.disp[open]>summary{float:left;margin-right:6px;line-height:1.6;padding-top:0;padding-bottom:0}
+.disp[open]>.corpo{margin-left:0;padding-left:0;border-left:none;display:flow-root}
+.disp[open]>.corpo>.texto:first-child{margin-top:0}
+.disp[open]>.corpo>details{margin-left:1.6em}
+p{margin:4px 0}
+.texto{margin:2px 0 6px}
+.lin{margin:3px 0}
+.nota{font:.8rem/1.4 system-ui,sans-serif;color:var(--suave);margin:6px 0}
+.item{padding-left:1em}
+.item.r1{padding-left:2em}.item.r2{padding-left:3em}.item.r3{padding-left:4em}.item.r4{padding-left:5em}
+.revogado>summary,.revogado .texto{color:var(--revogado)}
+del{color:var(--revogado)}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--linha);color:var(--suave)}
+a{color:var(--realce)}
+.pendente{border-bottom:1px dotted var(--suave)}
+.extra{font-weight:400;font-size:.85rem}
+.tabela{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+th,td{border:1px solid var(--linha);padding:4px 8px;vertical-align:top;text-align:left}
+th{background:var(--realce-fundo);font-weight:600}
+tr.revogado td{color:var(--revogado);text-decoration:line-through}
+td.alvo,tr.alvo td{background:var(--marca)}
+img{max-width:100%;height:auto}
+code{font-size:.85em}
+.alvo{background:var(--marca);color:var(--marca-texto);border-radius:4px}
+.alvo summary,.alvo a,.alvo .texto,.alvo del{color:var(--marca-texto)}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-thumb{background:var(--scrollbar);border:2px solid var(--fundo);border-radius:6px}
+*::-webkit-scrollbar-thumb:hover{background:var(--suave)}
+:focus-visible{outline:2px solid var(--realce);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important}}
+@media(forced-colors:active){*{scrollbar-color:auto}.alvo{background:Highlight;color:HighlightText}.alvo summary,.alvo a,.alvo .texto,.alvo del{color:HighlightText}}
+.niveis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0 8px;font:.78rem system-ui,sans-serif;color:var(--suave)}
+.niveis span{margin-right:2px}
+.niveis button{font:inherit;padding:2px 8px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--suave);cursor:pointer}
+.niveis button:hover{border-color:var(--realce);color:var(--realce)}
+.niveis button.ativo{background:var(--realce-fundo);border-color:var(--realce);color:var(--realce);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="norma-regulamentadora-federal-26-1978">NR 26 - SINALIZAÇÃO DE SEGURANÇA</h1><p class="ementa">Sinalização de segurança. Aprovada pela Portaria MTb n.º 3.214, de 08 de junho de 1978, DOU de 06/07/78, e alterada pelas portarias listadas no histórico.</p><p class="ementa"><em>(Redação dada pela <span class="pendente" title="Norma ainda não incluída na base: portaria-mtp-2770-2022">Portaria MTP nº 2.770, de 05 de setembro de 2022</span>)</em></p></header>
+<div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
+<details class="sec estrutura n2" id="ite26-1"><summary>26.1 Objetivo</summary><div class="corpo"><details class="disp" id="ite26-1-1"><summary title="Item 26.1.1">item 26.1.1</summary><div class="corpo"><p class="texto">Esta Norma Regulamentadora - NR estabelece medidas quanto à sinalização e identificação de segurança a serem adotadas nos locais de trabalho.</p></div></details></div></details><details class="sec estrutura n2" id="ite26-2"><summary>26.2 Campo de aplicação</summary><div class="corpo"><details class="disp" id="ite26-2-1"><summary title="Item 26.2.1">item 26.2.1</summary><div class="corpo"><p class="texto">As medidas de prevenção estabelecidas nesta NR se aplicam aos estabelecimentos ou locais de trabalho.</p></div></details></div></details><details class="sec estrutura n2" id="ite26-3"><summary>26.3 Sinalização por cor</summary><div class="corpo"><details class="disp" id="ite26-3-1"><summary title="Item 26.3.1">item 26.3.1</summary><div class="corpo"><p class="texto">Devem ser adotadas cores para comunicação de segurança em estabelecimentos ou locais de trabalho, a fim de indicar e advertir acerca dos perigos e riscos existentes.</p></div></details><details class="disp" id="ite26-3-2"><summary title="Item 26.3.2">item 26.3.2</summary><div class="corpo"><p class="texto">As cores utilizadas para identificar os equipamentos de segurança, delimitar áreas, identificar tubulações empregadas para a condução de líquidos e gases e advertir contra riscos devem atender ao disposto nas normas técnicas oficiais.</p></div></details><details class="disp" id="ite26-3-3"><summary title="Item 26.3.3">item 26.3.3</summary><div class="corpo"><p class="texto">A utilização de cores não dispensa o emprego de outras formas de prevenção de acidentes.</p></div></details><details class="disp" id="ite26-3-4"><summary title="Item 26.3.4">item 26.3.4</summary><div class="corpo"><p class="texto">O uso de cores deve ser o mais reduzido possível a fim de não ocasionar distração, confusão e fadiga ao trabalhador.</p></div></details></div></details><details class="sec estrutura n2" id="ite26-4"><summary>26.4 Identificação de produto químico</summary><div class="corpo"><details class="sec estrutura n3" id="ite26-4-1"><summary>26.4.1 Classificação</summary><div class="corpo"><details class="disp" id="ite26-4-1-1"><summary title="Item 26.4.1.1">item 26.4.1.1</summary><div class="corpo"><p class="texto">O produto químico utilizado no local de trabalho deve ser classificado quanto aos perigos para a segurança e a saúde dos trabalhadores, de acordo com os critérios estabelecidos pelo Sistema Globalmente Harmonizado de Classificação e Rotulagem de Produtos Químicos - GHS, da Organização das Nações Unidas.</p><details class="disp" id="ite26-4-1-1-1" data-p="1"><summary title="Item 26.4.1.1.1">item 26.4.1.1.1</summary><div class="corpo"><p class="texto">A classificação de substâncias perigosas deve ser baseada em lista de classificação harmonizada ou com a realização de ensaios exigidos pelo processo de classificação.</p><details class="disp" id="ite26-4-1-1-1-1" data-p="2"><summary title="Item 26.4.1.1.1.1">item 26.4.1.1.1.1</summary><div class="corpo"><p class="texto">Na ausência de lista nacional de classificação harmonizada de substâncias perigosas, pode ser utilizada lista internacional.</p></div></details></div></details><details class="disp" id="ite26-4-1-1-2" data-p="1"><summary title="Item 26.4.1.1.2">item 26.4.1.1.2</summary><div class="corpo"><p class="texto">Os aspectos relativos à classificação devem atender ao disposto em norma técnica oficial.</p></div></details></div></details></div></details><details class="sec estrutura n3" id="ite26-4-2"><summary>26.4.2 Rotulagem Preventiva</summary><div class="corpo"><details class="disp" id="ite26-4-2-1"><summary title="Item 26.4.2.1">item 26.4.2.1</summary><div class="corpo"><p class="texto">A rotulagem preventiva é um conjunto de elementos com informações escritas, impressas ou gráficas, relativas a um produto químico, que deve ser afixada, impressa ou anexada à embalagem que contém o produto.</p><details class="disp" id="ite26-4-2-1-1" data-p="1"><summary title="Item 26.4.2.1.1">item 26.4.2.1.1</summary><div class="corpo"><p class="texto">Os aspectos relativos à rotulagem preventiva devem atender ao disposto em norma técnica oficial.</p></div></details></div></details><details class="disp" id="ite26-4-2-2"><summary title="Item 26.4.2.2">item 26.4.2.2</summary><div class="corpo"><p class="texto">A rotulagem preventiva do produto químico classificado como perigoso à segurança e à saúde dos trabalhadores deve utilizar procedimentos definidos pelo GHS, contendo os seguintes elementos:</p><details class="disp" id="ite26-4-2-2_alia" data-p="1"><summary title="Item 26.4.2.2, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">identificação e composição do produto químico;</p></div></details><details class="disp" id="ite26-4-2-2_alib" data-p="1"><summary title="Item 26.4.2.2, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">pictograma(s) de perigo;</p></div></details><details class="disp" id="ite26-4-2-2_alic" data-p="1"><summary title="Item 26.4.2.2, alínea &quot;c&quot;">c)</summary><div class="corpo"><p class="texto">palavra de advertência;</p></div></details><details class="disp" id="ite26-4-2-2_alid" data-p="1"><summary title="Item 26.4.2.2, alínea &quot;d&quot;">d)</summary><div class="corpo"><p class="texto">frase(s) de perigo;</p></div></details><details class="disp" id="ite26-4-2-2_alie" data-p="1"><summary title="Item 26.4.2.2, alínea &quot;e&quot;">e)</summary><div class="corpo"><p class="texto">frase(s) de precaução; e</p></div></details><details class="disp" id="ite26-4-2-2_alif" data-p="1"><summary title="Item 26.4.2.2, alínea &quot;f&quot;">f)</summary><div class="corpo"><p class="texto">informações suplementares.</p></div></details></div></details><details class="disp" id="ite26-4-2-3"><summary title="Item 26.4.2.3">item 26.4.2.3</summary><div class="corpo"><p class="texto">O produto químico não classificado como perigoso à segurança e saúde dos trabalhadores, conforme o GHS, deve dispor de rotulagem preventiva simplificada que contenha, no mínimo, a indicação do nome, a informação de que se trata de produto não classificado como perigoso e recomendações de precaução.</p></div></details><details class="disp" id="ite26-4-2-4"><summary title="Item 26.4.2.4">item 26.4.2.4</summary><div class="corpo"><p class="texto">Os produtos notificados ou registrados como saneantes na Agência Nacional de Vigilância Sanitária - Anvisa estão dispensados do cumprimento das obrigações de rotulagem preventiva estabelecidas pelos subitens <a href="#ite26-4-2-1">26.4.2.1</a>, <a href="#ite26-4-2-1-1">26.4.2.1.1</a> e <a href="#ite26-4-2-2">26.4.2.2</a>.</p></div></details></div></details><details class="sec estrutura n3" id="ite26-4-3"><summary>26.4.3 Ficha com dados de segurança</summary><div class="corpo"><details class="disp" id="ite26-4-3-1"><summary title="Item 26.4.3.1">item 26.4.3.1</summary><div class="corpo"><p class="texto">O fabricante ou, no caso de importação, o fornecedor no mercado nacional, deve elaborar e tornar disponível ficha com dados de segurança do produto químico para todo produto químico classificado como perigoso.</p><details class="disp" id="ite26-4-3-1-1" data-p="1"><summary title="Item 26.4.3.1.1">item 26.4.3.1.1</summary><div class="corpo"><p class="texto">O formato e conteúdo da ficha com dados de segurança do produto químico devem seguir o estabelecido pelo GHS.</p><details class="disp" id="ite26-4-3-1-1-1" data-p="2"><summary title="Item 26.4.3.1.1.1">item 26.4.3.1.1.1</summary><div class="corpo"><p class="texto">No caso de mistura, deve ser explicitado na ficha com dados de segurança o nome e a concentração, ou faixa de concentração, das substâncias que:</p><details class="disp" id="ite26-4-3-1-1-1_alia" data-p="3"><summary title="Item 26.4.3.1.1.1, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">representam perigo para a saúde dos trabalhadores, se estiverem presentes em concentração igual ou superior aos valores de corte/limites de concentração estabelecidos pelo GHS para cada classe/categoria de perigo; e</p></div></details><details class="disp" id="ite26-4-3-1-1-1_alib" data-p="3"><summary title="Item 26.4.3.1.1.1, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">possuam limite de exposição ocupacional estabelecidos.</p></div></details></div></details></div></details></div></details><details class="disp" id="ite26-4-3-2"><summary title="Item 26.4.3.2">item 26.4.3.2</summary><div class="corpo"><p class="texto">Os aspectos relativos à ficha com dados de segurança devem atender ao disposto em norma técnica oficial.</p></div></details><details class="disp" id="ite26-4-3-3"><summary title="Item 26.4.3.3">item 26.4.3.3</summary><div class="corpo"><p class="texto">O disposto no subitem <a href="#ite26-4-3-1">26.4.3.1</a> se aplica também a produto químico não classificado como perigoso, mas cujos usos previstos ou recomendados derem origem a riscos à segurança e à saúde dos trabalhadores.</p></div></details></div></details></div></details><details class="sec estrutura n2" id="ite26-5"><summary>26.5 Informações e treinamentos em segurança e saúde no trabalho</summary><div class="corpo"><details class="disp" id="ite26-5-1"><summary title="Item 26.5.1">item 26.5.1</summary><div class="corpo"><p class="texto">A organização deve assegurar o acesso dos trabalhadores às fichas com dados de segurança dos produtos químicos que utilizam no local de trabalho.</p></div></details><details class="disp" id="ite26-5-2"><summary title="Item 26.5.2">item 26.5.2</summary><div class="corpo"><p class="texto">Os trabalhadores devem receber treinamento:</p><details class="disp" id="ite26-5-2_alia" data-p="1"><summary title="Item 26.5.2, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">para compreender a rotulagem preventiva e a ficha com dados de segurança do produto químico; e</p></div></details><details class="disp" id="ite26-5-2_alib" data-p="1"><summary title="Item 26.5.2, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">sobre os perigos, os riscos, as medidas preventivas para o uso seguro e os procedimentos para atuação em situações de emergência com o produto químico.</p></div></details></div></details></div></details><details class="sec extra n2" id="historico-alteracoes"><summary>Histórico de alterações</summary><div class="corpo"><div class="tabela"><table><thead><tr><th>Norma</th><th>DOU</th><th>Alteração</th></tr></thead><tbody><tr><td><span class="pendente" title="Norma ainda não incluída na base: portaria-mtb-3214-1978">Portaria MTb nº 3.214, de 08 de junho de 1978</span></td><td>06/07/78</td><td>Aprovação da NR</td></tr><tr><td><span class="pendente" title="Norma ainda não incluída na base: portaria-sit-229-2011">Portaria SIT nº 229, de 24 de maio de 2011</span></td><td>27/05/11</td><td>Alteração</td></tr><tr><td><span class="pendente" title="Norma ainda não incluída na base: portaria-mte-704-2015">Portaria MTE nº 704, de 28 de maio de 2015</span></td><td>29/05/15</td><td>Alteração</td></tr><tr><td><span class="pendente" title="Norma ainda não incluída na base: portaria-mtp-2770-2022">Portaria MTP nº 2.770, de 05 de setembro de 2022</span></td><td>06/09/22</td><td>Alteração; redação dada ao texto da NR (ver Notas)</td></tr></tbody></table></div><p>Convenção: só o texto em vigor é transcrito (decisão de Leo, 06/10/2026).</p></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p>Fonte: PDF do Ministério do Trabalho e Emprego, texto atualizado em 2022, 3 páginas, enviado por Leo. O texto foi mantido como publicado; os pontos abaixo são do original ou decisões de conversão.</p><p class="item r0"><strong>Redação do texto:</strong> a capa traz "Redação dada pela Portaria MTP nº 2.770, de 05 de setembro de 2022" para o texto da NR inteiro; foi registrada logo abaixo do título e no histórico, sem repetição em cada item. Os itens não têm anotações individuais.</p><p class="item r0"><strong>Item 26.4.3.1:</strong> o texto passa de uma página para a seguinte no meio da frase ("deve" / "elaborar e tornar disponível..."); as duas partes foram reunidas num só item.</p><p class="item r0"><strong>Títulos:</strong> os itens 26.1 a 26.5 e 26.4.1 a 26.4.3 só dão nome a grupos e viraram cabeçalhos, conforme o README.</p><p class="item r0"><strong>Capa:</strong> a data "06/07/78" do DOU é a da Portaria MTb nº 3.214/1978, como impresso; a portaria de aprovação consta só do histórico.</p><p class="item r0">A NR-26 não tem anexos.</p><p class="item r0">Cabeçalho institucional e rodapé ("Este texto não substitui o publicado no DOU") não foram transcritos.</p></div></details>
+</main>
+<script>
+(function(){
+  // O estado fica no próprio botão (data-estado): a página salva pelo navegador
+  // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
+  // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var btn=document.getElementById('alternar');
+  var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
+  function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
+  btn.textContent=rotulos[estado()];
+  btn.addEventListener('click',function(){
+    var e=estado(), todos=document.querySelectorAll('main details');
+    if(e===0){todos.forEach(function(d){d.open=true;});}
+    else if(e===1){todos.forEach(function(d){d.open=d.classList.contains('estrutura');});}
+    else{todos.forEach(function(d){d.open=false;});}
+    e=(e+1)%3; btn.setAttribute('data-estado',e); btn.textContent=rotulos[e];
+  });
+  // abrir um artigo abre todos os dispositivos dele, com os textos
+  function nivel(art,n){
+    art.querySelectorAll('details.disp[data-p]').forEach(function(d){d.open=n<0||(+d.dataset.p)<=n;});
+    art.querySelectorAll('.niveis button').forEach(function(b){
+      var bn=+b.dataset.nivel, max=art.querySelectorAll('.niveis button').length-1;
+      b.classList.toggle('ativo', n<0 ? bn===max : bn===n);
+    });
+  }
+  // Refaz o layout de cada bloco recém-aberto no quadro seguinte. Alguns navegadores
+  // calculavam o espaço dos subitens antes de abri-los (sobravam vãos vazios até o
+  // usuário fechar e reabrir); display:none e de volta recria as caixas, como esse
+  // fechar/abrir, sem mudar o que está aberto.
+  var pendentes=[];
+  function reajustar(){
+    var lista=pendentes, x=window.scrollX, y=window.scrollY; pendentes=[];
+    lista.forEach(function(d){
+      for(var p=d.parentElement; p; p=p.parentElement){ if(lista.indexOf(p)>=0) return; }
+      d.style.display='none'; void d.offsetHeight; d.style.display=''; if(!d.getAttribute('style')) d.removeAttribute('style');
+    });
+    window.scrollTo(x,y);
+  }
+  document.addEventListener('toggle',function(e){
+    var d=e.target; if(!d.tagName||d.tagName!=='DETAILS'||!d.open) return;
+    if(d.classList.contains('art')&&!document.documentElement.dataset.localizarOcorrencias) nivel(d,-1);
+    if(!pendentes.length) requestAnimationFrame(reajustar);
+    pendentes.push(d);
+  },true);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.niveis button'); if(!b) return;
+    nivel(b.closest('details.art'),+b.dataset.nivel);
+  });
+  function irPara(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    for(var p=el; p; p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    document.querySelectorAll('.alvo').forEach(function(e){e.classList.remove('alvo');});
+    el.classList.add('alvo'); el.scrollIntoView({block:'center'});
+    // abrir o artigo também abre os incisos dele (evento toggle, depois desta função),
+    // o que empurra o alvo para baixo: rola de novo quando tudo já abriu
+    setTimeout(function(){ requestAnimationFrame(function(){ el.scrollIntoView({block:'center'}); }); },0);
+  }
+  window.addEventListener('hashchange',irPara); irPara();
+})();
+</script>
+</body>
+</html>

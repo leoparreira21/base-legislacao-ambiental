@@ -1,0 +1,6228 @@
+---
+norma: Norma Regulamentadora nº 28 (NR-28)
+arquivo: norma-regulamentadora-federal-28-1978
+tipo: norma-regulamentadora
+esfera: federal
+numero: 28
+ano: 1978
+data_assinatura: 1978-06-08
+publicacao: "Portaria MTb n.º 3.214, de 08 de junho de 1978; DOU de 06/07/78"
+orgao: Ministério do Trabalho e Emprego
+ementa: "Fiscalização e penalidades."
+situacao: vigente
+regulamenta: []
+altera: []
+alterado_por: ["[[portaria-ssmt-7-1983]]", "[[portaria-ssmt-12-1983]]", "[[portaria-ssmt-18-1983]]", "[[portaria-ssmt-19-1983]]", "[[portaria-ssmt-8-1985]]", "[[portaria-mtb-3032-1990]]", "[[portaria-dnsst-3-1992]]", "[[portaria-dnsst-7-1992]]", "[[portaria-ssst-13-1993]]", "[[portaria-ssst-23-1994]]", "[[portaria-ssst-24-1994]]", "[[portaria-ssst-6-1995]]", "[[portaria-ssst-8-1996]]", "[[portaria-ssst-17-1996]]", "[[portaria-ssst-8-1997]]", "[[portaria-ssst-12-1997]]", "[[portaria-ssst-18-1998]]", "[[portaria-ssst-20-1998]]", "[[portaria-ssst-26-1998]]", "[[portaria-sit-4-1999]]", "[[portaria-sit-35-2000]]", "[[portaria-sit-8-2001]]", "[[portaria-sit-31-2001]]", "[[portaria-sit-1-2002]]", "[[portaria-sit-18-2002]]", "[[portaria-sit-70-2004]]", "[[portaria-sit-82-2004]]", "[[portaria-sit-94-2004]]", "[[portaria-sit-114-2005]]", "[[portaria-sit-126-2005]]", "[[portaria-sit-127-2005]]", "[[portaria-sit-160-2006]]", "[[portaria-sit-166-2006]]", "[[portaria-sit-178-2006]]", "[[portaria-sit-38-2008]]", "[[portaria-sit-44-2008]]", "[[portaria-mte-191-2008]]", "[[portaria-sit-277-2011]]", "[[portaria-sit-298-2012]]", "[[portaria-sit-319-2012]]", "[[portaria-sit-2033-2012]]", "[[portaria-mte-591-2014]]", "[[portaria-mte-11-2015]]", "[[portaria-mte-882-2015]]", "[[portaria-mtps-507-2016]]", "[[portaria-mtb-167-2017]]", "[[portaria-seprt-1067-2019]]", "[[portaria-seprt-1358-2019]]", "[[portaria-seprt-1359-2019]]", "[[portaria-seprt-1360-2019]]", "[[portaria-seprt-9384-2020]]", "[[portaria-mtp-698-2022]]", "[[portaria-mtp-4406-2022]]", "[[portaria-mtp-3563-2023]]", "[[portaria-mte-553-2024]]", "[[portaria-mte-1794-2024]]", "[[portaria-mte-104-2026]]", "[[portaria-mte-1758-2026]]"]
+revoga: []
+revogado_por: []
+texto: "compilado (atualizado até a Portaria MTE nº 1.758/2026)"
+cita: ["[[decreto-federal-4552-2002]]", "[[decreto-lei-federal-5452-1943]]", "[[lei-federal-5889-1973]]", "[[lei-federal-7855-1989]]", "[[lei-federal-13467-2017]]", "[[norma-regulamentadora-federal-1-1978]]", "[[norma-regulamentadora-federal-3-1978]]", "[[norma-regulamentadora-federal-4-1978]]", "[[norma-regulamentadora-federal-5-1978]]", "[[norma-regulamentadora-federal-6-1978]]", "[[norma-regulamentadora-federal-7-1978]]", "[[norma-regulamentadora-federal-8-1978]]", "[[norma-regulamentadora-federal-9-1978]]", "[[norma-regulamentadora-federal-10-1978]]", "[[norma-regulamentadora-federal-11-1978]]", "[[norma-regulamentadora-federal-12-1978]]", "[[norma-regulamentadora-federal-13-1978]]", "[[norma-regulamentadora-federal-14-1978]]", "[[norma-regulamentadora-federal-15-1978]]", "[[norma-regulamentadora-federal-16-1978]]", "[[norma-regulamentadora-federal-17-1978]]", "[[norma-regulamentadora-federal-18-1978]]", "[[norma-regulamentadora-federal-19-1978]]", "[[norma-regulamentadora-federal-20-1978]]", "[[norma-regulamentadora-federal-21-1978]]", "[[norma-regulamentadora-federal-22-1978]]", "[[norma-regulamentadora-federal-23-1978]]", "[[norma-regulamentadora-federal-24-1978]]", "[[norma-regulamentadora-federal-25-1978]]", "[[norma-regulamentadora-federal-26-1978]]", "[[norma-regulamentadora-federal-29-1997]]", "[[norma-regulamentadora-federal-30-2002]]", "[[norma-regulamentadora-federal-31-2005]]", "[[norma-regulamentadora-federal-32-2005]]", "[[norma-regulamentadora-federal-33-2006]]", "[[norma-regulamentadora-federal-34-2011]]", "[[norma-regulamentadora-federal-35-2012]]", "[[norma-regulamentadora-federal-36-2013]]", "[[norma-regulamentadora-federal-37-2018]]", "[[norma-regulamentadora-federal-38-2022]]", "[[portaria-mte-1751-2026]]"]
+tags: [seguranca-trabalho, fiscalizacao, embargo, multa, auto-infracao, reincidencia, sancao]
+fonte: "Ministério do Trabalho e Emprego, \"NR 28 - Fiscalização e Penalidades\" (texto atualizado até a Portaria MTE nº 1.758/2026, 158 páginas), enviado por Leo"
+---
+
+# NR 28 - FISCALIZAÇÃO E PENALIDADES {#norma-regulamentadora-federal-28-1978}
+
+> Fiscalização e penalidades. Aprovada pela Portaria MTb n.º 3.214, de 08 de junho de 1978, DOU de 06/07/78, e alterada pelas portarias listadas no histórico.
+
+*(Redação dada pela [[portaria-dnsst-3-1992|Portaria DNSST nº 3, de 1º de julho de 1992]])*
+
+## 28.1 FISCALIZAÇÃO {#ite28-1}
+
+**Item 28.1.1** {#ite28-1-1} #redacao-alterada A fiscalização do cumprimento das disposições legais e/ou regulamentares sobre segurança e saúde do trabalhador será efetuada obedecendo ao disposto no [[decreto-federal-4552-2002|Decreto nº 4.552, de 27 de dezembro de 2002]], no [[decreto-lei-federal-5452-1943|Título VII da Consolidação das Leis do Trabalho - CLT]] e na [[lei-federal-5889-1973|Lei nº 5.889, de 8 de junho de 1973]], sem prejuízo da aplicação de outras disposições pertinentes ao tema. *(Alterado pela [[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]])*
+
+**Item 28.1.2** {#ite28-1-2} Aos processos resultantes da ação fiscalizadora é facultado anexar quaisquer documentos, quer de pormenorização de fatos circunstanciais, quer comprobatórios, podendo, no exercício das funções de inspeção do trabalho, o agente de inspeção do trabalho usar de todos os meios, inclusive audiovisuais, necessários à comprovação da infração.
+
+**Item 28.1.3** {#ite28-1-3} #redacao-alterada O agente da inspeção do trabalho deverá lavrar o respectivo auto de infração à vista de descumprimento dos preceitos legais e/ou regulamentares contidos nas Normas Regulamentadoras considerando o critério da dupla visita, elencado no Decreto nº 4.552, de 2002, no Título VII da CLT e no [[lei-federal-7855-1989#art6_par3|§ 3º do art. 6º da Lei nº 7.855, de 24 de outubro de 1989]]. *(Alterado pela [[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]])*
+
+**Item 28.1.4** {#ite28-1-4} O agente da inspeção do trabalho, com base em critérios técnicos, poderá notificar os empregadores concedendo prazos para a correção das irregularidades encontradas.
+
+**Item 28.1.4.1** {#ite28-1-4-1} O prazo para cumprimento dos itens notificados deverá ser limitado a, no máximo, 60 (sessenta) dias.
+
+**Item 28.1.4.2** {#ite28-1-4-2} #redacao-alterada A autoridade regional competente, diante de solicitação escrita do notificado, acompanhada de exposição de motivos relevantes, apresentada no prazo de 10 dias do recebimento da notificação, poderá prorrogar por 120 (cento e vinte) dias, contados da data do Termo de Notificação, o prazo para seu cumprimento. *(Alterado pela [[portaria-dnsst-7-1992|Portaria DNSST nº 7, de 05 de outubro de 1992]])*
+
+**Item 28.1.4.3** {#ite28-1-4-3} #redacao-alterada A concessão de prazos superiores a 120 (cento e vinte) dias fica condicionada à prévia negociação entre o notificado e o sindicato representante da categoria dos empregados, com a presença da autoridade regional competente. *(Alterado pela [[portaria-dnsst-7-1992|Portaria DNSST nº 7, de 05 de outubro de 1992]])*
+
+**Item 28.1.4.4** {#ite28-1-4-4} A empresa poderá recorrer ou solicitar prorrogação de prazo de cada item notificado até no máximo 10 (dez) dias a contar da data de emissão da notificação.
+
+**Item 28.1.5** {#ite28-1-5} Poderão ainda os agentes da inspeção do trabalho lavrar auto de infração pelo descumprimento dos preceitos legais e/ou regulamentares sobre segurança e saúde do trabalhador, à vista de laudo técnico emitido por engenheiro de segurança do trabalho ou médico do trabalho, devidamente habilitado.
+
+## 28.2 EMBARGO OU INTERDIÇÃO. {#ite28-2}
+
+**Item 28.2.1** {#ite28-2-1} #redacao-alterada Quando o agente da inspeção do trabalho constatar situação de grave e iminente risco à saúde e/ou integridade física do trabalhador, com base em critérios técnicos, deverá propor de imediato à autoridade regional competente a interdição do estabelecimento, setor de serviço, máquina ou equipamento, ou o embargo parcial ou total da obra, determinando as medidas que deverão ser adotadas para a correção das situações de risco. *(Alterado pela [[portaria-dnsst-7-1992|Portaria DNSST nº 7, de 05 de outubro de 1992]])*
+
+**Item 28.2.2** {#ite28-2-2} #redacao-alterada A autoridade regional competente, à vista de novo laudo técnico do agente da inspeção do trabalho, procederá à suspensão ou não da interdição ou embargo. *(Alterado pela [[portaria-dnsst-7-1992|Portaria DNSST nº 7, de 05 de outubro de 1992]])*
+
+**Item 28.2.3** {#ite28-2-3} #redacao-alterada A autoridade regional competente, à vista de relatório circunstanciado, elaborado por agente da inspeção do trabalho que comprove o descumprimento reiterado das disposições legais e/ou regulamentares sobre segurança e saúde do trabalhador, poderá convocar representante legal da empresa para apurar o motivo da irregularidade e propor solução para corrigir as situações que estejam em desacordo com exigências legais. *(Alterado pela [[portaria-dnsst-7-1992|Portaria DNSST nº 7, de 05 de outubro de 1992]])*
+
+**Item 28.2.3.1** {#ite28-2-3-1} Entende-se por descumprimento reiterado a lavratura do auto de infração por 3 (três) vezes no tocante ao descumprimento do mesmo item de norma regulamentadora ou a negligência do empregador em cumprir as disposições legais e/ou regulamentares sobre segurança e saúde do trabalhador, violando-as reiteradamente, deixando de atender às advertências, intimações ou sanções e sob reiterada ação fiscal por parte dos agentes da inspeção do trabalho.
+
+## 28.3 PENALIDADES. {#ite28-3}
+
+**Item 28.3.1** {#ite28-3-1} #redacao-alterada As infrações aos preceitos legais e/ou regulamentadores sobre segurança e saúde do trabalhador terão as penalidades aplicadas conforme o disposto no quadro de gradação de multas ([[#anexo1|Anexo I]]), obedecendo às infrações previstas no quadro de classificação das infrações ([[#anexo2|Anexo II]]) desta Norma. *(Alterado pela [[portaria-dnsst-7-1992|Portaria DNSST nº 7, de 05 de outubro de 1992]])*
+
+**Item 28.3.1.1** {#ite28-3-1-1} #redacao-alterada Em caso de reincidência, embaraço ou resistência à fiscalização, emprego de artifício ou simulação com o objetivo de fraudar a lei, a multa será aplicada na forma do [[decreto-lei-federal-5452-1943#anexo1_art201_par1u|art. 201, parágrafo único, da CLT]], conforme os seguintes valores estabelecidos: *(Alterado pela [[portaria-dnsst-7-1992|Portaria DNSST nº 7, de 05 de outubro de 1992]])*
+
+**Item 28.3.1.1, Tabela 1** {#ite28-3-1-1_tab1} VALOR DA MULTA (em UFIR)
+
+- **Item 28.3.1.1, Tabela 1, linha 1** {#ite28-3-1-1_tab1_lin1} Segurança do Trabalho: 6.304 | Medicina do Trabalho: 3.782
+
+**Item 28.3.2** {#ite28-3-2} #incluido Nas atividades rurais, assim entendidas aquelas relacionadas à agricultura, pecuária, silvicultura, exploração florestal e aquicultura, bem como naquelas atividades previstas nos itens [[norma-regulamentadora-federal-31-2005#ite31-2-2|31.2.2]] e [[norma-regulamentadora-federal-31-2005#ite31-2-2-1|31.2.2.1]] da [[norma-regulamentadora-federal-31-2005|Norma Regulamentadora nº 31 (NR-31)]], as infrações aos preceitos de segurança e saúde do trabalhador, previstas no quadro de infrações ([[#anexo2|Anexo II]]) desta Norma, serão sancionadas conforme o critério de cálculo disposto no [[lei-federal-5889-1973#art18_cpt|art. 18, caput, da Lei nº 5.889, de 1973]], em relação aos autos de infração lavrados a partir da vigência desta Norma. *(Inserido pela [[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]])*
+
+**Item 28.3.3** {#ite28-3-3} #incluido Os valores de multas previstos nesta NR devem ser reajustados anualmente na forma do [[decreto-lei-federal-5452-1943#anexo1_art634_par2|art. 634, § 2º, da CLT]], com redação da [[lei-federal-13467-2017|Lei nº 13.467, de 13 de julho de 2017]], e conforme regulamentação da portaria que estipula os parâmetros para a aplicação das multas administrativas previstas na legislação trabalhista. *(Inserido pela [[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]])*
+
+## ANEXO I – GRADAÇÃO DE MULTAS (EM BTN) {#anexo1}
+
+*(Alterado pela [[portaria-dnsst-3-1992|Portaria DNSST nº 3, de 1º de julho de 1992]])* #redacao-alterada
+
+**Anexo I, Tabela 1** {#anexo1_tab1} GRADAÇÃO DE MULTAS (EM BTN)
+
+- **Anexo I, Tabela 1, linha 1** {#anexo1_tab1_lin1} Número de Empregados: 01-10 | Segurança do Trabalho — I1: 630-729 | Segurança do Trabalho — I2: 1129-1393 | Segurança do Trabalho — I3: 1691-2091 | Segurança do Trabalho — I4: 2252-2792 | Medicina do Trabalho — I1: 378-428 | Medicina do Trabalho — I2: 676-839 | Medicina do Trabalho — I3: 1015-1254 | Medicina do Trabalho — I4: 1350-1680
+- **Anexo I, Tabela 1, linha 2** {#anexo1_tab1_lin2} Número de Empregados: 11-25 | Segurança do Trabalho — I1: 730-830 | Segurança do Trabalho — I2: 1394-1664 | Segurança do Trabalho — I3: 2092-2495 | Segurança do Trabalho — I4: 2793-3334 | Medicina do Trabalho — I1: 429-498 | Medicina do Trabalho — I2: 840-1002 | Medicina do Trabalho — I3: 1255-1500 | Medicina do Trabalho — I4: 1681-1998
+- **Anexo I, Tabela 1, linha 3** {#anexo1_tab1_lin3} Número de Empregados: 26-50 | Segurança do Trabalho — I1: 831-936 | Segurança do Trabalho — I2: 1665-1935 | Segurança do Trabalho — I3: 2496-2898 | Segurança do Trabalho — I4: 3335-3876 | Medicina do Trabalho — I1: 499-580 | Medicina do Trabalho — I2: 1003-1166 | Medicina do Trabalho — I3: 1501-1746 | Medicina do Trabalho — I4: 1999-2320
+- **Anexo I, Tabela 1, linha 4** {#anexo1_tab1_lin4} Número de Empregados: 51-100 | Segurança do Trabalho — I1: 964-1104 | Segurança do Trabalho — I2: 1936-2200 | Segurança do Trabalho — I3: 2899-3302 | Segurança do Trabalho — I4: 3877-4418 | Medicina do Trabalho — I1: 581-662 | Medicina do Trabalho — I2: 1167-1324 | Medicina do Trabalho — I3: 1747-1986 | Medicina do Trabalho — I4: 2321-2648
+- **Anexo I, Tabela 1, linha 5** {#anexo1_tab1_lin5} Número de Empregados: 101-250 | Segurança do Trabalho — I1: 1105-1241 | Segurança do Trabalho — I2: 2201-2471 | Segurança do Trabalho — I3: 3303-3718 | Segurança do Trabalho — I4: 4419-4948 | Medicina do Trabalho — I1: 663-744 | Medicina do Trabalho — I2: 1325-1482 | Medicina do Trabalho — I3: 1987-2225 | Medicina do Trabalho — I4: 2649-2976
+- **Anexo I, Tabela 1, linha 6** {#anexo1_tab1_lin6} Número de Empregados: 251-500 | Segurança do Trabalho — I1: 1242-1374 | Segurança do Trabalho — I2: 2472-2748 | Segurança do Trabalho — I3: 3719-4121 | Segurança do Trabalho — I4: 4949-5490 | Medicina do Trabalho — I1: 745-826 | Medicina do Trabalho — I2: 1483-1646 | Medicina do Trabalho — I3: 2226-2471 | Medicina do Trabalho — I4: 2977-3297
+- **Anexo I, Tabela 1, linha 7** {#anexo1_tab1_lin7} Número de Empregados: 501-1000 | Segurança do Trabalho — I1: 1375-1507 | Segurança do Trabalho — I2: 2749-3020 | Segurança do Trabalho — I3: 4122-4525 | Segurança do Trabalho — I4: 5491-6033 | Medicina do Trabalho — I1: 827-906 | Medicina do Trabalho — I2: 1647-1810 | Medicina do Trabalho — I3: 2472-2717 | Medicina do Trabalho — I4: 3298-3618
+- **Anexo I, Tabela 1, linha 8** {#anexo1_tab1_lin8} Número de Empregados: Mais de 1000 | Segurança do Trabalho — I1: 1508-1646 | Segurança do Trabalho — I2: 3021-3284 | Segurança do Trabalho — I3: 4526-4929 | Segurança do Trabalho — I4: 6034-6304 | Medicina do Trabalho — I1: 907-990 | Medicina do Trabalho — I2: 1811-1973 | Medicina do Trabalho — I3: 2718-2957 | Medicina do Trabalho — I4: 3619-3782
+
+## ANEXO IA – Valor das multas específicas de trabalho portuário (NR-29) {#anexo1-a}
+
+*(Inserido pela [[portaria-sit-319-2012|Portaria SIT nº 319, de 15 de maio de 2012]])* #incluido
+
+**Anexo IA, Tabela 1** {#anexo1-a_tab1} GRADAÇÃO DAS MULTAS EM REAIS (R$) – SEGURANÇA DO TRABALHO
+
+- **Anexo IA, Tabela 1, linha 1** {#anexo1-a_tab1_lin1} Número de Empregados: 01-10 | I1 — Mínimo: 575,00 | I1 — Máximo: 665,36 | I2 — Mínimo: 1.030,44 | I2 — Máximo: 1.271,39 | I3 — Mínimo: 1.543,38 | I3 — Máximo: 1.908,46 | I4 — Mínimo: 2.055,40 | I4 — Máximo: 2.548,27
+- **Anexo IA, Tabela 1, linha 2** {#anexo1-a_tab1_lin2} Número de Empregados: 11-25 | I1 — Mínimo: 666,27 | I1 — Máximo: 757,54 | I2 — Mínimo: 1.272,31 | I2 — Máximo: 1.518,73 | I3 — Mínimo: 1.909,38 | I3 — Máximo: 2.277,19 | I4 — Mínimo: 2.549,18 | I4 — Máximo: 3.042,95
+- **Anexo IA, Tabela 1, linha 3** {#anexo1-a_tab1_lin3} Número de Empregados: 26-50 | I1 — Mínimo: 758,46 | I1 — Máximo: 878,93 | I2 — Mínimo: 1.519,65 | I2 — Máximo: 1.766,08 | I3 — Mínimo: 2.278,10 | I3 — Máximo: 2.645,01 | I4 — Mínimo: 3.043,86 | I4 — Máximo: 3.537,63
+- **Anexo IA, Tabela 1, linha 4** {#anexo1-a_tab1_lin4} Número de Empregados: 51-100 | I1 — Mínimo: 879,84 | I1 — Máximo: 1.007,63 | I2 — Mínimo: 1.766,99 | I2 — Máximo: 2.007,95 | I3 — Mínimo: 2.645,93 | I3 — Máximo: 3.013,75 | I4 — Mínimo: 3.538,55 | I4 — Máximo: 4.032,32
+- **Anexo IA, Tabela 1, linha 5** {#anexo1-a_tab1_lin5} Número de Empregados: 101-250 | I1 — Mínimo: 1.008,54 | I1 — Máximo: 1.132,67 | I2 — Mínimo: 2.008,85 | I2 — Máximo: 2.255,29 | I3 — Mínimo: 3.014,65 | I3 — Máximo: 3.393,42 | I4 — Mínimo: 4.033,23 | I4 — Máximo: 4.516,05
+- **Anexo IA, Tabela 1, linha 6** {#anexo1-a_tab1_lin6} Número de Empregados: 251-500 | I1 — Mínimo: 1.133,57 | I1 — Máximo: 1.254,05 | I2 — Mínimo: 2.256,20 | I2 — Máximo: 2.508,11 | I3 — Mínimo: 3.394,34 | I3 — Máximo: 3.761,25 | I4 — Mínimo: 4.516,96 | I4 — Máximo: 5.010,74
+- **Anexo IA, Tabela 1, linha 7** {#anexo1-a_tab1_lin7} Número de Empregados: 501-1000 | I1 — Mínimo: 1.254,97 | I1 — Máximo: 1.375,44 | I2 — Mínimo: 2.509,02 | I2 — Máximo: 2.756,36 | I3 — Mínimo: 3.762,16 | I3 — Máximo: 4.129,98 | I4 — Mínimo: 5.011,65 | I4 — Máximo: 5.506,34
+- **Anexo IA, Tabela 1, linha 8** {#anexo1-a_tab1_lin8} Número de Empregados: Mais de 1000 | I1 — Mínimo: 1.376,35 | I1 — Máximo: 1.502,31 | I2 — Mínimo: 2.757,28 | I2 — Máximo: 2.997,31 | I3 — Mínimo: 4.130,89 | I3 — Máximo: 4.498,71 | I4 — Mínimo: 5.507,25 | I4 — Máximo: 5.750,00
+
+**Anexo IA, Tabela 2** {#anexo1-a_tab2} GRADAÇÃO DAS MULTAS EM REAIS (R$) – MEDICINA DO TRABALHO
+
+- **Anexo IA, Tabela 2, linha 1** {#anexo1-a_tab2_lin1} Número de Empregados: 01-10 | I1 — Mínimo: 345,00 | I1 — Máximo: 390,63 | I2 — Mínimo: 616,98 | I2 — Máximo: 765,75 | I3 — Mínimo: 926,39 | I3 — Máximo: 1.144,52 | I4 — Mínimo: 1.232,15 | I4 — Máximo: 1.533,33
+- **Anexo IA, Tabela 2, linha 2** {#anexo1-a_tab2_lin2} Número de Empregados: 11-25 | I1 — Mínimo: 391,55 | I1 — Máximo: 454,52 | I2 — Mínimo: 766,66 | I2 — Máximo: 914,52 | I3 — Mínimo: 1.145,44 | I3 — Máximo: 1.369,05 | I4 — Mínimo: 1.534,24 | I4 — Máximo: 1.823,57
+- **Anexo IA, Tabela 2, linha 3** {#anexo1-a_tab2_lin3} Número de Empregados: 26-50 | I1 — Mínimo: 455,44 | I1 — Máximo: 529,37 | I2 — Mínimo: 915,43 | I2 — Máximo: 1.064,21 | I3 — Mínimo: 1.369,96 | I3 — Máximo: 1.593,57 | I4 — Mínimo: 1.824,49 | I4 — Máximo: 2.117,46
+- **Anexo IA, Tabela 2, linha 4** {#anexo1-a_tab2_lin4} Número de Empregados: 51-100 | I1 — Mínimo: 530,28 | I1 — Máximo: 604,20 | I2 — Mínimo: 1.065,11 | I2 — Máximo: 1.208,41 | I3 — Mínimo: 1.594,48 | I3 — Máximo: 1.812,62 | I4 — Mínimo: 2.118,38 | I4 — Máximo: 2.416,83
+- **Anexo IA, Tabela 2, linha 5** {#anexo1-a_tab2_lin5} Número de Empregados: 101-250 | I1 — Mínimo: 605,12 | I1 — Máximo: 679,05 | I2 — Mínimo: 1.209,32 | I2 — Máximo: 1.355,36 | I3 — Mínimo: 1.813,53 | I3 — Máximo: 2.030,75 | I4 — Mínimo: 2.417,74 | I4 — Máximo: 2.716,19
+- **Anexo IA, Tabela 2, linha 6** {#anexo1-a_tab2_lin6} Número de Empregados: 251-500 | I1 — Mínimo: 679,96 | I1 — Máximo: 753,89 | I2 — Mínimo: 1.353,53 | I2 — Máximo: 1.502,30 | I3 — Mínimo: 2.031,67 | I3 — Máximo: 2.255,28 | I4 — Mínimo: 2.717,11 | I4 — Máximo: 3.009,17
+- **Anexo IA, Tabela 2, linha 7** {#anexo1-a_tab2_lin7} Número de Empregados: 501-1000 | I1 — Mínimo: 754,80 | I1 — Máximo: 826,90 | I2 — Mínimo: 1.503,21 | I2 — Máximo: 1.651,98 | I3 — Mínimo: 2.256,19 | I3 — Máximo: 2.479,80 | I4 — Mínimo: 3.010,08 | I4 — Máximo: 3.302,14
+- **Anexo IA, Tabela 2, linha 8** {#anexo1-a_tab2_lin8} Número de Empregados: Mais de 1000 | I1 — Mínimo: 827,82 | I1 — Máximo: 903,57 | I2 — Mínimo: 1.652,90 | I2 — Máximo: 1.800,75 | I3 — Mínimo: 2.480,71 | I3 — Máximo: 2.698,84 | I4 — Mínimo: 3.303,06 | I4 — Máximo: 3.450,00
+
+## ANEXO II – NORMAS REGULAMENTADORAS - NR {#anexo2}
+
+**Anexo II, Tabela 1** {#anexo2_tab1} [[norma-regulamentadora-federal-1-1978|NR-1]] *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 1, linha 1** {#anexo2_tab1_lin1} Item/Subitem: 1.4.1, alínea "a" | Código: 101049-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 2** {#anexo2_tab1_lin2} Item/Subitem: 1.4.1, alínea "b", inciso I | Código: 101117-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 3** {#anexo2_tab1_lin3} Item/Subitem: 1.4.1, alínea "b", inciso II | Código: 101118-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 4** {#anexo2_tab1_lin4} Item/Subitem: 1.4.1, alínea "b", inciso III | Código: 101119-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 5** {#anexo2_tab1_lin5} Item/Subitem: 1.4.1, alínea "b", inciso IV | Código: 101120-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 6** {#anexo2_tab1_lin6} Item/Subitem: 1.4.1, alínea "c" | Código: 101051-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 7** {#anexo2_tab1_lin7} Item/Subitem: 1.4.1, alínea "d" | Código: 101052-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 8** {#anexo2_tab1_lin8} Item/Subitem: 1.4.1, alínea "e" | Código: 101053-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 9** {#anexo2_tab1_lin9} Item/Subitem: 1.4.1, alínea "f" | Código: 101121-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 10** {#anexo2_tab1_lin10} Item/Subitem: 1.4.1, alínea "g", incisos I, II, III e IV | Código: 101055-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 11** {#anexo2_tab1_lin11} Item/Subitem: 1.4.1.1, alínea "a" | Código: 101122-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 12** {#anexo2_tab1_lin12} Item/Subitem: 1.4.1.1, alínea "b" | Código: 101123-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 13** {#anexo2_tab1_lin13} Item/Subitem: 1.4.1.1, alínea "c" | Código: 101124-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 14** {#anexo2_tab1_lin14} Item/Subitem: 1.4.3.1 | Código: 101125-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 15** {#anexo2_tab1_lin15} Item/Subitem: 1.4.3.1 | Código: 101056-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 16** {#anexo2_tab1_lin16} Item/Subitem: 1.4.3.2 | Código: 101126-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 17** {#anexo2_tab1_lin17} Item/Subitem: 1.4.4, alínea "a" | Código: 101127-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 18** {#anexo2_tab1_lin18} Item/Subitem: 1.4.4, alínea "b" | Código: 101128-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 19** {#anexo2_tab1_lin19} Item/Subitem: 1.4.4, alínea "c" | Código: 101129-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 20** {#anexo2_tab1_lin20} Item/Subitem: 1.4.4, alínea "d" | Código: 101130-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 21** {#anexo2_tab1_lin21} Item/Subitem: 1.4.4, alínea "e" | Código: 101131-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 22** {#anexo2_tab1_lin22} Item/Subitem: 1.5.1 | Código: 101132-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 23** {#anexo2_tab1_lin23} Item/Subitem: 1.5.3.1, | Código: 101133-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 24** {#anexo2_tab1_lin24} Item/Subitem: 1.5.3.1.1 | Código: 101134-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 25** {#anexo2_tab1_lin25} Item/Subitem: 1.5.3.1.1 | Código: 101135-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 26** {#anexo2_tab1_lin26} Item/Subitem: 1.5.3.1.3 | Código: 101136-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 27** {#anexo2_tab1_lin27} Item/Subitem: 1.5.3.1.4 | Código: 101137-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 28** {#anexo2_tab1_lin28} Item/Subitem: 1.5.3.2, alínea "a", | Código: 101138-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 29** {#anexo2_tab1_lin29} Item/Subitem: 1.5.3.2, alínea "b", | Código: 101139-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 30** {#anexo2_tab1_lin30} Item/Subitem: 1.5.3.2, alínea "c", | Código: 101140-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 31** {#anexo2_tab1_lin31} Item/Subitem: 1.5.3.2, alínea "d", | Código: 101141-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 32** {#anexo2_tab1_lin32} Item/Subitem: 1.5.3.2, alínea "e" | Código: 101142-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 33** {#anexo2_tab1_lin33} Item/Subitem: 1.5.3.2, alínea "f" | Código: 101143-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 34** {#anexo2_tab1_lin34} Item/Subitem: 1.5.3.2.1 | Código: 101144-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 35** {#anexo2_tab1_lin35} Item/Subitem: 1.5.3.3, alínea "a" | Código: 101145-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 36** {#anexo2_tab1_lin36} Item/Subitem: 1.5.3.3, alínea "b" | Código: 101146-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 37** {#anexo2_tab1_lin37} Item/Subitem: 1.5.3.3, alínea "c" | Código: 101147-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 38** {#anexo2_tab1_lin38} Item/Subitem: 1.5.3.4 | Código: 101148-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 39** {#anexo2_tab1_lin39} Item/Subitem: 1.5.3.5 | Código: 101149-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 40** {#anexo2_tab1_lin40} Item/Subitem: 1.5.4.1 | Código: 101150-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 41** {#anexo2_tab1_lin41} Item/Subitem: 1.5.4.2.1, alínea "a" | Código: 101151-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 42** {#anexo2_tab1_lin42} Item/Subitem: 1.5.4.2.1, alínea "b" | Código: 101152-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 43** {#anexo2_tab1_lin43} Item/Subitem: 1.5.4.2.1, alínea "c" | Código: 101153-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 44** {#anexo2_tab1_lin44} Item/Subitem: 1.5.4.2.1.1, alínea "a" | Código: 101154-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 45** {#anexo2_tab1_lin45} Item/Subitem: 1.5.4.2.1.1, alínea "b" | Código: 101155-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 46** {#anexo2_tab1_lin46} Item/Subitem: 1.5.4.3.1, alínea "a" | Código: 101156-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 47** {#anexo2_tab1_lin47} Item/Subitem: 1.5.4.3.1, alínea "b" | Código: 101157-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 48** {#anexo2_tab1_lin48} Item/Subitem: 1.5.4.3.1, alínea "c" | Código: 101158-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 49** {#anexo2_tab1_lin49} Item/Subitem: 1.5.4.3.2 | Código: 101159-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 50** {#anexo2_tab1_lin50} Item/Subitem: 1.5.4.4.1 | Código: 101160-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 51** {#anexo2_tab1_lin51} Item/Subitem: 1.5.4.4.2 | Código: 101161-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 52** {#anexo2_tab1_lin52} Item/Subitem: 1.5.4.4.2.1 | Código: 101162-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 53** {#anexo2_tab1_lin53} Item/Subitem: 1.5.4.4.2.2 | Código: 101163-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 54** {#anexo2_tab1_lin54} Item/Subitem: 1.5.4.4.3 | Código: 101164-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 55** {#anexo2_tab1_lin55} Item/Subitem: 1.5.4.4.4 | Código: 101165-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 56** {#anexo2_tab1_lin56} Item/Subitem: 1.5.4.4.4.1 | Código: 101166-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 57** {#anexo2_tab1_lin57} Item/Subitem: 1.5.4.4.5 | Código: 101167-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 58** {#anexo2_tab1_lin58} Item/Subitem: 1.5.4.4.5.1 | Código: 101168-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 59** {#anexo2_tab1_lin59} Item/Subitem: 1.5.4.4.5.2 | Código: 101169-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 60** {#anexo2_tab1_lin60} Item/Subitem: 1.5.4.4.5.3 | Código: 101170-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 61** {#anexo2_tab1_lin61} Item/Subitem: 1.5.4.4.5.4 | Código: 101171-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 62** {#anexo2_tab1_lin62} Item/Subitem: 1.5.4.4.6, alínea "a" | Código: 101173-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 63** {#anexo2_tab1_lin63} Item/Subitem: 1.5.4.4.6, alínea "b" | Código: 101174-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 64** {#anexo2_tab1_lin64} Item/Subitem: 1.5.4.4.6, alínea "c" | Código: 101175-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 65** {#anexo2_tab1_lin65} Item/Subitem: 1.5.4.4.6, alínea "d" | Código: 101176-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 66** {#anexo2_tab1_lin66} Item/Subitem: 1.5.4.4.6, alínea "e" | Código: 101177-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 67** {#anexo2_tab1_lin67} Item/Subitem: 1.5.4.4.6, alínea "f" | Código: 101178-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 68** {#anexo2_tab1_lin68} Item/Subitem: 1.5.4.4.6, caput | Código: 101172-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 69** {#anexo2_tab1_lin69} Item/Subitem: 1.5.5.1.1, alínea "a" | Código: 101179-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 70** {#anexo2_tab1_lin70} Item/Subitem: 1.5.5.1.1, alínea "b" | Código: 101180-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 71** {#anexo2_tab1_lin71} Item/Subitem: 1.5.5.1.1, alínea "c" | Código: 101181-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 72** {#anexo2_tab1_lin72} Item/Subitem: 1.5.5.1.1, alínea "d" | Código: 101182-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 73** {#anexo2_tab1_lin73} Item/Subitem: 1.5.5.1.2, alíneas "a" e "b" | Código: 101183-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 74** {#anexo2_tab1_lin74} Item/Subitem: 1.5.5.1.3 | Código: 101184-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 75** {#anexo2_tab1_lin75} Item/Subitem: 1.5.5.2.1 | Código: 101185-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 76** {#anexo2_tab1_lin76} Item/Subitem: 1.5.5.2.1.1 | Código: 101186-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 77** {#anexo2_tab1_lin77} Item/Subitem: 1.5.5.2.2 | Código: 101187-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 78** {#anexo2_tab1_lin78} Item/Subitem: 1.5.5.3.1 | Código: 101188-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 79** {#anexo2_tab1_lin79} Item/Subitem: 1.5.5.3.2, alínea "a" | Código: 101189-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 80** {#anexo2_tab1_lin80} Item/Subitem: 1.5.5.3.2, alínea "b" | Código: 101190-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 81** {#anexo2_tab1_lin81} Item/Subitem: 1.5.5.3.2, alínea "c" | Código: 101191-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 82** {#anexo2_tab1_lin82} Item/Subitem: 1.5.5.3.2, alínea "d" | Código: 101192-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 83** {#anexo2_tab1_lin83} Item/Subitem: 1.5.5.3.2.1 | Código: 101193-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 84** {#anexo2_tab1_lin84} Item/Subitem: 1.5.5.4.1 | Código: 101194-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 85** {#anexo2_tab1_lin85} Item/Subitem: 1.5.5.4.2 | Código: 101195-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 86** {#anexo2_tab1_lin86} Item/Subitem: 1.5.5.5.1 | Código: 101196-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 87** {#anexo2_tab1_lin87} Item/Subitem: 1.5.5.5.2, alínea "a" | Código: 101198-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 88** {#anexo2_tab1_lin88} Item/Subitem: 1.5.5.5.2, alínea "b" | Código: 101199-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 89** {#anexo2_tab1_lin89} Item/Subitem: 1.5.5.5.2, alínea "c" | Código: 101200-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 90** {#anexo2_tab1_lin90} Item/Subitem: 1.5.5.5.2, caput, | Código: 101197-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 91** {#anexo2_tab1_lin91} Item/Subitem: 1.5.6.1 | Código: 101201-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 1, linha 92** {#anexo2_tab1_lin92} Item/Subitem: 1.5.6.2, alínea "a" | Código: 101202-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 93** {#anexo2_tab1_lin93} Item/Subitem: 1.5.6.2, alínea "b" | Código: 101203-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 94** {#anexo2_tab1_lin94} Item/Subitem: 1.5.6.3 | Código: 101204-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 95** {#anexo2_tab1_lin95} Item/Subitem: 1.5.6.3 | Código: 101205-3 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 1, linha 96** {#anexo2_tab1_lin96} Item/Subitem: 1.5.7.1, alínea "a" | Código: 101206-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 97** {#anexo2_tab1_lin97} Item/Subitem: 1.5.7.1, alínea "b" | Código: 101207-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 98** {#anexo2_tab1_lin98} Item/Subitem: 1.5.7.2 | Código: 101208-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 99** {#anexo2_tab1_lin99} Item/Subitem: 1.5.7.2.1 | Código: 101209-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 100** {#anexo2_tab1_lin100} Item/Subitem: 1.5.7.3.1 | Código: 101210-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 101** {#anexo2_tab1_lin101} Item/Subitem: 1.5.7.3.2, alínea "a" | Código: 101211-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 102** {#anexo2_tab1_lin102} Item/Subitem: 1.5.7.3.2, alínea "b" | Código: 101212-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 103** {#anexo2_tab1_lin103} Item/Subitem: 1.5.7.3.2, alínea "c" | Código: 101213-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 104** {#anexo2_tab1_lin104} Item/Subitem: 1.5.7.3.2, alínea "d" | Código: 101214-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 105** {#anexo2_tab1_lin105} Item/Subitem: 1.5.7.3.2, alínea "e" | Código: 101215-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 106** {#anexo2_tab1_lin106} Item/Subitem: 1.5.7.3.2, alínea "f" | Código: 101216-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 107** {#anexo2_tab1_lin107} Item/Subitem: 1.5.7.3.2, alínea "g" | Código: 101217-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 108** {#anexo2_tab1_lin108} Item/Subitem: 1.5.7.3.2, alínea "h" | Código: 101218-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 109** {#anexo2_tab1_lin109} Item/Subitem: 1.5.7.3.2, alínea "i" | Código: 101219-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 110** {#anexo2_tab1_lin110} Item/Subitem: 1.5.7.3.3 | Código: 101220-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 111** {#anexo2_tab1_lin111} Item/Subitem: 1.5.7.3.3.1 | Código: 101221-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 112** {#anexo2_tab1_lin112} Item/Subitem: 1.5.8.1 | Código: 101222-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 113** {#anexo2_tab1_lin113} Item/Subitem: 1.5.8.1.1 | Código: 101223-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 114** {#anexo2_tab1_lin114} Item/Subitem: 1.5.8.1.2 | Código: 101224-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 115** {#anexo2_tab1_lin115} Item/Subitem: 1.5.8.2 | Código: 101225-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 116** {#anexo2_tab1_lin116} Item/Subitem: 1.5.8.3 | Código: 101226-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 117** {#anexo2_tab1_lin117} Item/Subitem: 1.5.8.4 | Código: 101227-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 118** {#anexo2_tab1_lin118} Item/Subitem: 1.6.1 | Código: 101228-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 119** {#anexo2_tab1_lin119} Item/Subitem: 1.6.4 | Código: 101229-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 120** {#anexo2_tab1_lin120} Item/Subitem: 1.6.5 | Código: 101230-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 121** {#anexo2_tab1_lin121} Item/Subitem: 1.6.5.1 | Código: 101085-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 122** {#anexo2_tab1_lin122} Item/Subitem: 1.7.1 | Código: 101086-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 123** {#anexo2_tab1_lin123} Item/Subitem: 1.7.1.1 | Código: 101231-2 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 1, linha 124** {#anexo2_tab1_lin124} Item/Subitem: 1.7.1.2, alíneas "a", "b" e "c" | Código: 101232-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 125** {#anexo2_tab1_lin125} Item/Subitem: 1.7.1.2.1 | Código: 101233-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 126** {#anexo2_tab1_lin126} Item/Subitem: 1.7.1.2.2 | Código: 101234-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 127** {#anexo2_tab1_lin127} Item/Subitem: 1.7.1.2.3, alínea "a" | Código: 101235-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 128** {#anexo2_tab1_lin128} Item/Subitem: 1.7.1.2.3, alínea "b" | Código: 101236-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 129** {#anexo2_tab1_lin129} Item/Subitem: 1.7.1.2.3, alínea "c" | Código: 101237-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 130** {#anexo2_tab1_lin130} Item/Subitem: 1.7.1.2.3.1 | Código: 101238-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 131** {#anexo2_tab1_lin131} Item/Subitem: 1.7.2 | Código: 101239-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 132** {#anexo2_tab1_lin132} Item/Subitem: 1.7.3 | Código: 101240-1 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 1, linha 133** {#anexo2_tab1_lin133} Item/Subitem: 1.7.4 | Código: 101241-0 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 1, linha 134** {#anexo2_tab1_lin134} Item/Subitem: 1.7.5 | Código: 101092-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 135** {#anexo2_tab1_lin135} Item/Subitem: 1.7.6, alínea "a" | Código: 101242-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 136** {#anexo2_tab1_lin136} Item/Subitem: 1.7.6, alínea "b" | Código: 101243-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 137** {#anexo2_tab1_lin137} Item/Subitem: 1.7.6, alínea "c" | Código: 101244-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 138** {#anexo2_tab1_lin138} Item/Subitem: 1.7.6.1 | Código: 101245-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 139** {#anexo2_tab1_lin139} Item/Subitem: 1.7.6.1.1 | Código: 101246-0 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 1, linha 140** {#anexo2_tab1_lin140} Item/Subitem: 1.7.7.1, alínea "e" | Código: 101249-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 141** {#anexo2_tab1_lin141} Item/Subitem: 1.7.7.1, alíneas "a" e "b" | Código: 101247-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 142** {#anexo2_tab1_lin142} Item/Subitem: 1.7.7.1, alíneas "c" e "d" | Código: 101248-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 143** {#anexo2_tab1_lin143} Item/Subitem: 1.7.8 | Código: 101250-9 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 1, linha 144** {#anexo2_tab1_lin144} Item/Subitem: 1.7.8.1 | Código: 101251-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 1, linha 145** {#anexo2_tab1_lin145} Item/Subitem: 1.7.9.1 | Código: 101252-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 146** {#anexo2_tab1_lin146} Item/Subitem: 1.8.1.1 | Código: 101095-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 1, linha 147** {#anexo2_tab1_lin147} Item/Subitem: 1.8.4.1 | Código: 101096-4 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 2** {#anexo2_tab2} [[norma-regulamentadora-federal-1-1978|NR-1]] - Anexo II *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 2, linha 1** {#anexo2_tab2_lin1} Item/Subitem: 2.1.1 | Código: 101253-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 2, linha 2** {#anexo2_tab2_lin2} Item/Subitem: 2.2 | Código: 101098-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 2, linha 3** {#anexo2_tab2_lin3} Item/Subitem: 2.3 | Código: 101254-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 2, linha 4** {#anexo2_tab2_lin4} Item/Subitem: 2.4 | Código: 101255-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 2, linha 5** {#anexo2_tab2_lin5} Item/Subitem: 2.5 | Código: 101100-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 2, linha 6** {#anexo2_tab2_lin6} Item/Subitem: 3.1, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n" e "o" | Código: 101256-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 2, linha 7** {#anexo2_tab2_lin7} Item/Subitem: 3.3 | Código: 101257-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 2, linha 8** {#anexo2_tab2_lin8} Item/Subitem: 4.1 | Código: 101116-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 2, linha 9** {#anexo2_tab2_lin9} Item/Subitem: 4.1.1 | Código: 101103-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 2, linha 10** {#anexo2_tab2_lin10} Item/Subitem: 4.2 | Código: 101258-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 2, linha 11** {#anexo2_tab2_lin11} Item/Subitem: 4.3 | Código: 101259-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 2, linha 12** {#anexo2_tab2_lin12} Item/Subitem: 4.4 | Código: 101105-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 2, linha 13** {#anexo2_tab2_lin13} Item/Subitem: 4.5 | Código: 101106-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 2, linha 14** {#anexo2_tab2_lin14} Item/Subitem: 4.6 | Código: 101260-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 2, linha 15** {#anexo2_tab2_lin15} Item/Subitem: 4.6.1 | Código: 101261-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 2, linha 16** {#anexo2_tab2_lin16} Item/Subitem: 4.6.2 | Código: 101262-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 2, linha 17** {#anexo2_tab2_lin17} Item/Subitem: 4.6.3 | Código: 101263-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 2, linha 18** {#anexo2_tab2_lin18} Item/Subitem: 4.7 | Código: 101264-9 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 2, linha 19** {#anexo2_tab2_lin19} Item/Subitem: 4.7.1 | Código: 101265-7 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 2, linha 20** {#anexo2_tab2_lin20} Item/Subitem: 5.1 | Código: 101109-0 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 3** {#anexo2_tab3} [[norma-regulamentadora-federal-3-1978|NR-3]]
+
+- **Anexo II, Tabela 3, linha 1** {#anexo2_tab3_lin1} Item/Subitem: 3.2.2.1 | Código: 103008-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 3, linha 2** {#anexo2_tab3_lin2} Item/Subitem: 3.2.2.2 | Código: 103009-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 3, linha 3** {#anexo2_tab3_lin3} Item/Subitem: 3.5.4 | Código: 103010-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 3, linha 4** {#anexo2_tab3_lin4} Item/Subitem: 3.5.5 | Código: 103011-6 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 4** {#anexo2_tab4} [[norma-regulamentadora-federal-4-1978|NR-4]] *([[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]] - retificada)*
+
+- **Anexo II, Tabela 4, linha 1** {#anexo2_tab4_lin1} Item/Subitem: 4.2.1 | Código: 104044-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 4, linha 2** {#anexo2_tab4_lin2} Item/Subitem: 4.3.1, alínea "a" | Código: 104069-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 3** {#anexo2_tab4_lin3} Item/Subitem: 4.3.1, alínea "b" | Código: 104070-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 4** {#anexo2_tab4_lin4} Item/Subitem: 4.3.1, alínea "c" | Código: 104071-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 5** {#anexo2_tab4_lin5} Item/Subitem: 4.3.1, alínea "d" | Código: 104072-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 6** {#anexo2_tab4_lin6} Item/Subitem: 4.3.1, alínea "e" | Código: 104073-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 7** {#anexo2_tab4_lin7} Item/Subitem: 4.3.1, alínea "f" | Código: 104074-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 8** {#anexo2_tab4_lin8} Item/Subitem: 4.3.1, alínea "f" | Código: 104075-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 9** {#anexo2_tab4_lin9} Item/Subitem: 4.3.1, alínea "g" | Código: 104076-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 10** {#anexo2_tab4_lin10} Item/Subitem: 4.3.1, alínea "h" | Código: 104077-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 11** {#anexo2_tab4_lin11} Item/Subitem: 4.3.1, alínea "i" | Código: 104078-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 12** {#anexo2_tab4_lin12} Item/Subitem: 4.3.1, alínea "j" | Código: 104079-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 13** {#anexo2_tab4_lin13} Item/Subitem: 4.3.1, alínea "k" | Código: 104080-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 14** {#anexo2_tab4_lin14} Item/Subitem: 4.3.2 | Código: 104046-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 15** {#anexo2_tab4_lin15} Item/Subitem: 4.3.3 | Código: 104047-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 16** {#anexo2_tab4_lin16} Item/Subitem: 4.3.4 | Código: 104048-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 17** {#anexo2_tab4_lin17} Item/Subitem: 4.3.5 | Código: 104049-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 18** {#anexo2_tab4_lin18} Item/Subitem: 4.3.6 | Código: 104050-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 4, linha 19** {#anexo2_tab4_lin19} Item/Subitem: 4.3.7 | Código: 104051-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 20** {#anexo2_tab4_lin20} Item/Subitem: 4.3.7.1 | Código: 104081-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 21** {#anexo2_tab4_lin21} Item/Subitem: 4.3.8 | Código: 104052-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 22** {#anexo2_tab4_lin22} Item/Subitem: 4.3.9 | Código: 104053-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 23** {#anexo2_tab4_lin23} Item/Subitem: 4.4.1.1 | Código: 104054-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 24** {#anexo2_tab4_lin24} Item/Subitem: 4.4.2 | Código: 104055-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 25** {#anexo2_tab4_lin25} Item/Subitem: 4.4.3 | Código: 104056-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 26** {#anexo2_tab4_lin26} Item/Subitem: 4.4.4 | Código: 104057-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 27** {#anexo2_tab4_lin27} Item/Subitem: 4.4.5, 4.4.5.1 e 4.4.5.2 | Código: 104058-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 28** {#anexo2_tab4_lin28} Item/Subitem: 4.5.1 | Código: 104082-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 29** {#anexo2_tab4_lin29} Item/Subitem: 4.5.1.2.1 | Código: 104083-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 30** {#anexo2_tab4_lin30} Item/Subitem: 4.5.2 | Código: 104060-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 31** {#anexo2_tab4_lin31} Item/Subitem: 4.5.3 | Código: 104084-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 32** {#anexo2_tab4_lin32} Item/Subitem: 4.5.3.1 | Código: 104085-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 33** {#anexo2_tab4_lin33} Item/Subitem: 4.5.4 | Código: 104086-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 34** {#anexo2_tab4_lin34} Item/Subitem: 4.5.4.1, alínea "b" | Código: 104087-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 35** {#anexo2_tab4_lin35} Item/Subitem: 4.5.4.2 | Código: 104088-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 36** {#anexo2_tab4_lin36} Item/Subitem: 4.5.6 | Código: 104063-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 37** {#anexo2_tab4_lin37} Item/Subitem: 4.6.1 | Código: 104089-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 4, linha 38** {#anexo2_tab4_lin38} Item/Subitem: 4.6.1.1, alínea "a" | Código: 104090-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 4, linha 39** {#anexo2_tab4_lin39} Item/Subitem: 4.6.1.1, alínea "b" | Código: 104091-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 4, linha 40** {#anexo2_tab4_lin40} Item/Subitem: 4.6.1.1, alínea "c" | Código: 104092-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 4, linha 41** {#anexo2_tab4_lin41} Item/Subitem: 4.6.1.1, alínea "d" | Código: 104093-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 4, linha 42** {#anexo2_tab4_lin42} Item/Subitem: 4.7.1 | Código: 104065-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 43** {#anexo2_tab4_lin43} Item/Subitem: 4.7.2 | Código: 104066-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 4, linha 44** {#anexo2_tab4_lin44} Item/Subitem: 4.7.3 | Código: 104067-7 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 5** {#anexo2_tab5} [[norma-regulamentadora-federal-5-1978|NR-5]] *([[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]] - retificada)*
+
+- **Anexo II, Tabela 5, linha 1** {#anexo2_tab5_lin1} Item/Subitem: 5.2.1, 5.8.1, 5.8.1.1 | Código: 205113-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 5, linha 2** {#anexo2_tab5_lin2} Item/Subitem: 5.3.1, alínea "a" | Código: 205161-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 3** {#anexo2_tab5_lin3} Item/Subitem: 5.3.1, alínea "b" | Código: 205162-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 4** {#anexo2_tab5_lin4} Item/Subitem: 5.3.1, alínea "c" | Código: 205163-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 5** {#anexo2_tab5_lin5} Item/Subitem: 5.3.1, alínea "d" | Código: 205164-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 6** {#anexo2_tab5_lin6} Item/Subitem: 5.3.1, alínea "e" | Código: 205165-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 7** {#anexo2_tab5_lin7} Item/Subitem: 5.3.1, alínea "f" | Código: 205166-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 8** {#anexo2_tab5_lin8} Item/Subitem: 5.3.1, alínea "g" | Código: 205167-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 9** {#anexo2_tab5_lin9} Item/Subitem: 5.3.1, alínea "h" | Código: 205168-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 10** {#anexo2_tab5_lin10} Item/Subitem: 5.3.1, alínea "i" | Código: 205169-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 11** {#anexo2_tab5_lin11} Item/Subitem: 5.3.1, alínea "j" | Código: 205170-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 12** {#anexo2_tab5_lin12} Item/Subitem: 5.3.2, alínea "a" | Código: 205171-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 13** {#anexo2_tab5_lin13} Item/Subitem: 5.3.2, alínea "b" | Código: 205172-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 14** {#anexo2_tab5_lin14} Item/Subitem: 5.3.2, alínea "c" | Código: 205173-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 15** {#anexo2_tab5_lin15} Item/Subitem: 5.3.6, alínea "a" | Código: 205174-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 16** {#anexo2_tab5_lin16} Item/Subitem: 5.3.6, alínea "b" | Código: 205175-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 17** {#anexo2_tab5_lin17} Item/Subitem: 5.4.1 | Código: 205115-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 18** {#anexo2_tab5_lin18} Item/Subitem: 5.4.10 | Código: 205122-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 19** {#anexo2_tab5_lin19} Item/Subitem: 5.4.11, alínea "a" | Código: 205180-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 20** {#anexo2_tab5_lin20} Item/Subitem: 5.4.11, alínea "b" | Código: 205181-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 21** {#anexo2_tab5_lin21} Item/Subitem: 5.4.12 | Código: 205124-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 22** {#anexo2_tab5_lin22} Item/Subitem: 5.4.13, 5.4.14, 5.8.2 e 5.8.2.3 | Código: 205125-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 23** {#anexo2_tab5_lin23} Item/Subitem: 5.4.2 | Código: 205116-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 24** {#anexo2_tab5_lin24} Item/Subitem: 5.4.3 | Código: 205176-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 25** {#anexo2_tab5_lin25} Item/Subitem: 5.4.4 | Código: 205177-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 26** {#anexo2_tab5_lin26} Item/Subitem: 5.4.5 | Código: 205118-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 27** {#anexo2_tab5_lin27} Item/Subitem: 5.4.6 | Código: 205119-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 28** {#anexo2_tab5_lin28} Item/Subitem: 5.4.7 | Código: 205120-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 29** {#anexo2_tab5_lin29} Item/Subitem: 5.4.8 | Código: 205178-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 30** {#anexo2_tab5_lin30} Item/Subitem: 5.4.9 | Código: 205179-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 31** {#anexo2_tab5_lin31} Item/Subitem: 5.5.1 | Código: 205126-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 32** {#anexo2_tab5_lin32} Item/Subitem: 5.5.1.1 | Código: 205127-3 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 5, linha 33** {#anexo2_tab5_lin33} Item/Subitem: 5.5.2 e 5.5.2.1 | Código: 205128-1 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 5, linha 34** {#anexo2_tab5_lin34} Item/Subitem: 5.5.3, alínea "a" | Código: 205182-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 35** {#anexo2_tab5_lin35} Item/Subitem: 5.5.3, alínea "b" | Código: 205183-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 36** {#anexo2_tab5_lin36} Item/Subitem: 5.5.3, alínea "c" | Código: 205184-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 37** {#anexo2_tab5_lin37} Item/Subitem: 5.5.3, alínea "d" | Código: 205185-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 38** {#anexo2_tab5_lin38} Item/Subitem: 5.5.3, alínea "e" | Código: 205186-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 39** {#anexo2_tab5_lin39} Item/Subitem: 5.5.3, alínea "f" | Código: 205187-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 40** {#anexo2_tab5_lin40} Item/Subitem: 5.5.3, alínea "g" | Código: 205188-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 41** {#anexo2_tab5_lin41} Item/Subitem: 5.5.3, alínea "h" | Código: 205189-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 42** {#anexo2_tab5_lin42} Item/Subitem: 5.5.3, alínea "i" | Código: 205190-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 43** {#anexo2_tab5_lin43} Item/Subitem: 5.5.3, alínea "j" | Código: 205191-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 44** {#anexo2_tab5_lin44} Item/Subitem: 5.5.4, 5.5.4.1 | Código: 205192-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 45** {#anexo2_tab5_lin45} Item/Subitem: 5.5.4.2 | Código: 205193-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 46** {#anexo2_tab5_lin46} Item/Subitem: 5.5.5.2, 5.5.5.3 e 5.5.5.4 | Código: 205131-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 47** {#anexo2_tab5_lin47} Item/Subitem: 5.5.6 | Código: 205132-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 48** {#anexo2_tab5_lin48} Item/Subitem: 5.5.7 | Código: 205194-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 49** {#anexo2_tab5_lin49} Item/Subitem: 5.5.8 | Código: 205133-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 50** {#anexo2_tab5_lin50} Item/Subitem: 5.6.1, 5.6.2, 5.6.2.1, 5.6.3, 5.6.3.1, 5.6.3.2 e 5.6.5 | Código: 205134-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 51** {#anexo2_tab5_lin51} Item/Subitem: 5.6.4, alíneas "a" e "b" | Código: 205135-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 52** {#anexo2_tab5_lin52} Item/Subitem: 5.6.6 | Código: 205136-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 53** {#anexo2_tab5_lin53} Item/Subitem: 5.6.7 | Código: 205137-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 54** {#anexo2_tab5_lin54} Item/Subitem: 5.6.7.1, 5.6.7.1.1 e 5.6.7.1.2 | Código: 205138-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 55** {#anexo2_tab5_lin55} Item/Subitem: 5.6.7.2 | Código: 205139-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 56** {#anexo2_tab5_lin56} Item/Subitem: 5.6.7.4 | Código: 205140-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 57** {#anexo2_tab5_lin57} Item/Subitem: 5.6.7.5 | Código: 205141-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 58** {#anexo2_tab5_lin58} Item/Subitem: 5.7.1 | Código: 205195-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 59** {#anexo2_tab5_lin59} Item/Subitem: 5.7.1.1 | Código: 205196-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 60** {#anexo2_tab5_lin60} Item/Subitem: 5.7.2, alíneas "a" a "g", e 5.7.4.4 | Código: 205159-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 61** {#anexo2_tab5_lin61} Item/Subitem: 5.7.4, alíneas "a", "b", "c" e "d" | Código: 205197-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 62** {#anexo2_tab5_lin62} Item/Subitem: 5.7.4.1 | Código: 205198-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 63** {#anexo2_tab5_lin63} Item/Subitem: 5.7.4.2, alíneas "a" e "b" | Código: 205199-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 64** {#anexo2_tab5_lin64} Item/Subitem: 5.8.1.2 | Código: 205200-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 65** {#anexo2_tab5_lin65} Item/Subitem: 5.8.3, 5.8.3.1, 5.8.3.2 e 5.8.7.1 | Código: 205145-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 66** {#anexo2_tab5_lin66} Item/Subitem: 5.8.6 | Código: 205201-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 67** {#anexo2_tab5_lin67} Item/Subitem: 5.8.7 | Código: 205202-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 5, linha 68** {#anexo2_tab5_lin68} Item/Subitem: 5.9.1 | Código: 205147-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 5, linha 69** {#anexo2_tab5_lin69} Item/Subitem: 5.9.2 | Código: 205148-6 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 6** {#anexo2_tab6} [[norma-regulamentadora-federal-5-1978|NR-5]] - Anexo I *([[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]])*
+
+- **Anexo II, Tabela 6, linha 1** {#anexo2_tab6_lin1} Item/Subitem: 3.1 | Código: 205149-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 6, linha 2** {#anexo2_tab6_lin2} Item/Subitem: 3.1.1 e 3.1.3 | Código: 205150-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 6, linha 3** {#anexo2_tab6_lin3} Item/Subitem: 3.2 | Código: 205203-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 6, linha 4** {#anexo2_tab6_lin4} Item/Subitem: 3.2.1 | Código: 205204-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 6, linha 5** {#anexo2_tab6_lin5} Item/Subitem: 3.2.2 | Código: 205205-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 6, linha 6** {#anexo2_tab6_lin6} Item/Subitem: 3.2.3 | Código: 205152-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 6, linha 7** {#anexo2_tab6_lin7} Item/Subitem: 3.2.3.1 | Código: 205206-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 6, linha 8** {#anexo2_tab6_lin8} Item/Subitem: 3.2.3.1.1 | Código: 205207-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 6, linha 9** {#anexo2_tab6_lin9} Item/Subitem: 3.3 | Código: 205208-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 6, linha 10** {#anexo2_tab6_lin10} Item/Subitem: 3.3.1 | Código: 205209-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 6, linha 11** {#anexo2_tab6_lin11} Item/Subitem: 3.3.2 | Código: 205210-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 6, linha 12** {#anexo2_tab6_lin12} Item/Subitem: 3.4.1 | Código: 205211-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 6, linha 13** {#anexo2_tab6_lin13} Item/Subitem: 3.5 | Código: 205155-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 6, linha 14** {#anexo2_tab6_lin14} Item/Subitem: 3.5.1 | Código: 205212-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 6, linha 15** {#anexo2_tab6_lin15} Item/Subitem: 3.5.1, alíneas "a", "b" e "c" | Código: 205160-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 6, linha 16** {#anexo2_tab6_lin16} Item/Subitem: 3.6 | Código: 205213-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 6, linha 17** {#anexo2_tab6_lin17} Item/Subitem: 3.6.1 | Código: 205214-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 6, linha 18** {#anexo2_tab6_lin18} Item/Subitem: 3.7.2 | Código: 205158-3 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 7** {#anexo2_tab7} [[norma-regulamentadora-federal-6-1978|NR-6]] *([[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]])*
+
+- **Anexo II, Tabela 7, linha 1** {#anexo2_tab7_lin1} Item/Subitem: 6.3.1 | Código: 206076-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 2** {#anexo2_tab7_lin2} Item/Subitem: 6.5.1, alínea "a" | Código: 206048-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 3** {#anexo2_tab7_lin3} Item/Subitem: 6.5.1, alínea "b" | Código: 206049-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 7, linha 4** {#anexo2_tab7_lin4} Item/Subitem: 6.5.1, alínea "c" | Código: 206051-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 7, linha 5** {#anexo2_tab7_lin5} Item/Subitem: 6.5.1, alínea "d", e 6.5.1.1 | Código: 206052-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 7, linha 6** {#anexo2_tab7_lin6} Item/Subitem: 6.5.1, alínea "e" | Código: 206053-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 7, linha 7** {#anexo2_tab7_lin7} Item/Subitem: 6.5.1, alínea "f" | Código: 206054-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 7, linha 8** {#anexo2_tab7_lin8} Item/Subitem: 6.5.1, alínea "g" | Código: 206055-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 9** {#anexo2_tab7_lin9} Item/Subitem: 6.5.1, alínea "h" | Código: 206056-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 7, linha 10** {#anexo2_tab7_lin10} Item/Subitem: 6.5.1.2 e 6.5.1.2.1 | Código: 206077-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 11** {#anexo2_tab7_lin11} Item/Subitem: 6.5.1.3 | Código: 206059-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 12** {#anexo2_tab7_lin12} Item/Subitem: 6.5.2, alíneas "a", "b", "c", "d", "e", "f" e "g", e 6.5.2.3 | Código: 206060-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 7, linha 13** {#anexo2_tab7_lin13} Item/Subitem: 6.5.2.1 e 6.5.2.1.1 | Código: 206064-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 7, linha 14** {#anexo2_tab7_lin14} Item/Subitem: 6.5.2.2 | Código: 206062-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 15** {#anexo2_tab7_lin15} Item/Subitem: 6.5.3 | Código: 206063-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 16** {#anexo2_tab7_lin16} Item/Subitem: 6.5.4 | Código: 206065-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 17** {#anexo2_tab7_lin17} Item/Subitem: 6.7.2, alíneas "a", "b", "c", "d", "e" e "f" | Código: 206050-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 7, linha 18** {#anexo2_tab7_lin18} Item/Subitem: 6.8.1, alínea "a" | Código: 206066-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 19** {#anexo2_tab7_lin19} Item/Subitem: 6.8.1, alínea "b", e 6.8.1.1 | Código: 206067-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 20** {#anexo2_tab7_lin20} Item/Subitem: 6.8.1, alínea "c", e 6.9.3 | Código: 206068-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 21** {#anexo2_tab7_lin21} Item/Subitem: 6.8.1, alínea "d" | Código: 206069-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 22** {#anexo2_tab7_lin22} Item/Subitem: 6.8.1, alínea "e" | Código: 206070-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 23** {#anexo2_tab7_lin23} Item/Subitem: 6.8.1.2, alíneas "a", "b", "c", "d", "e" e "f" | Código: 206072-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 24** {#anexo2_tab7_lin24} Item/Subitem: 6.9.2.1 | Código: 206073-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 25** {#anexo2_tab7_lin25} Item/Subitem: 6.9.2.1.1 | Código: 206074-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 26** {#anexo2_tab7_lin26} Item/Subitem: 6.9.4 | Código: 206075-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 7, linha 27** {#anexo2_tab7_lin27} Item/Subitem: 6.9.4 | Código: 206078-7 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 8** {#anexo2_tab8} [[norma-regulamentadora-federal-7-1978|NR-7]] *([[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]])*
+
+- **Anexo II, Tabela 8, linha 1** {#anexo2_tab8_lin1} Item/Subitem: 7.3.2.1, alínea "a" | Código: 107159-9 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 2** {#anexo2_tab8_lin2} Item/Subitem: 7.3.2.1, alínea "b" | Código: 107160-2 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 3** {#anexo2_tab8_lin3} Item/Subitem: 7.3.2.2 | Código: 107100-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 4** {#anexo2_tab8_lin4} Item/Subitem: 7.4.1, alínea "a" | Código: 107101-7 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 8, linha 5** {#anexo2_tab8_lin5} Item/Subitem: 7.4.1, alínea "b" | Código: 107102-5 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 6** {#anexo2_tab8_lin6} Item/Subitem: 7.4.1, alínea "c" | Código: 107103-3 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 7** {#anexo2_tab8_lin7} Item/Subitem: 7.5.1 | Código: 107104-1 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 8, linha 8** {#anexo2_tab8_lin8} Item/Subitem: 7.5.10 | Código: 107119-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 9** {#anexo2_tab8_lin9} Item/Subitem: 7.5.11 | Código: 107120-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 10** {#anexo2_tab8_lin10} Item/Subitem: 7.5.12 | Código: 107121-1 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 11** {#anexo2_tab8_lin11} Item/Subitem: 7.5.12, alínea "a" | Código: 107168-8 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 12** {#anexo2_tab8_lin12} Item/Subitem: 7.5.12, alínea "b" | Código: 107169-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 13** {#anexo2_tab8_lin13} Item/Subitem: 7.5.12.1 | Código: 107170-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 14** {#anexo2_tab8_lin14} Item/Subitem: 7.5.12.2 | Código: 107171-8 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 15** {#anexo2_tab8_lin15} Item/Subitem: 7.5.13 | Código: 107124-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 16** {#anexo2_tab8_lin16} Item/Subitem: 7.5.14 | Código: 107125-4 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 17** {#anexo2_tab8_lin17} Item/Subitem: 7.5.16 | Código: 107172-6 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 18** {#anexo2_tab8_lin18} Item/Subitem: 7.5.17 | Código: 107127-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 19** {#anexo2_tab8_lin19} Item/Subitem: 7.5.18 | Código: 107173-4 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 20** {#anexo2_tab8_lin20} Item/Subitem: 7.5.19 | Código: 107128-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 21** {#anexo2_tab8_lin21} Item/Subitem: 7.5.19.1, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 107129-7 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 22** {#anexo2_tab8_lin22} Item/Subitem: 7.5.19.2 | Código: 107130-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 23** {#anexo2_tab8_lin23} Item/Subitem: 7.5.19.3 | Código: 107131-9 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 8, linha 24** {#anexo2_tab8_lin24} Item/Subitem: 7.5.19.4 | Código: 107132-7 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 25** {#anexo2_tab8_lin25} Item/Subitem: 7.5.19.5, alínea "a" | Código: 107174-2 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 8, linha 26** {#anexo2_tab8_lin26} Item/Subitem: 7.5.19.5, alínea "b" | Código: 107175-0 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 8, linha 27** {#anexo2_tab8_lin27} Item/Subitem: 7.5.19.5, alínea "c" | Código: 107176-9 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 8, linha 28** {#anexo2_tab8_lin28} Item/Subitem: 7.5.19.5, alínea "d" | Código: 107177-7 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 8, linha 29** {#anexo2_tab8_lin29} Item/Subitem: 7.5.19.6 | Código: 107178-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 30** {#anexo2_tab8_lin30} Item/Subitem: 7.5.19.6.1 | Código: 107179-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 31** {#anexo2_tab8_lin31} Item/Subitem: 7.5.3 | Código: 107105-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 32** {#anexo2_tab8_lin32} Item/Subitem: 7.5.4, alínea "a" | Código: 107106-8 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 33** {#anexo2_tab8_lin33} Item/Subitem: 7.5.4, alínea "b" | Código: 107161-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 34** {#anexo2_tab8_lin34} Item/Subitem: 7.5.4, alínea "c" | Código: 107162-9 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 35** {#anexo2_tab8_lin35} Item/Subitem: 7.5.4, alínea "d" | Código: 107108-4 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 36** {#anexo2_tab8_lin36} Item/Subitem: 7.5.4, alínea "e" | Código: 107163-7 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 37** {#anexo2_tab8_lin37} Item/Subitem: 7.5.5 | Código: 107109-2 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 38** {#anexo2_tab8_lin38} Item/Subitem: 7.5.6, alínea "a" | Código: 107110-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 39** {#anexo2_tab8_lin39} Item/Subitem: 7.5.6, alínea "b" | Código: 107111-4 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 40** {#anexo2_tab8_lin40} Item/Subitem: 7.5.6, alínea "c" | Código: 107112-2 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 41** {#anexo2_tab8_lin41} Item/Subitem: 7.5.6, alínea "d" | Código: 107113-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 42** {#anexo2_tab8_lin42} Item/Subitem: 7.5.6, alínea "e" | Código: 107114-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 43** {#anexo2_tab8_lin43} Item/Subitem: 7.5.8, inciso I | Código: 107115-7 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 44** {#anexo2_tab8_lin44} Item/Subitem: 7.5.8, inciso II, alínea "a", "1" | Código: 107165-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 45** {#anexo2_tab8_lin45} Item/Subitem: 7.5.8, inciso II, alínea "a", "2" | Código: 107166-1 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 46** {#anexo2_tab8_lin46} Item/Subitem: 7.5.8, inciso II, alínea "a", itens "1" e "2", e alínea "b" | Código: 107116-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 47** {#anexo2_tab8_lin47} Item/Subitem: 7.5.8, inciso II, alínea "b" | Código: 107167-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 48** {#anexo2_tab8_lin48} Item/Subitem: 7.5.8, inciso II, alíneas "a" e "b" | Código: 107164-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 49** {#anexo2_tab8_lin49} Item/Subitem: 7.5.9 | Código: 107117-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 50** {#anexo2_tab8_lin50} Item/Subitem: 7.5.9.1 | Código: 107118-1 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 51** {#anexo2_tab8_lin51} Item/Subitem: 7.6.1 | Código: 107135-1 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 52** {#anexo2_tab8_lin52} Item/Subitem: 7.6.1.1 | Código: 107136-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 53** {#anexo2_tab8_lin53} Item/Subitem: 7.6.1.2 | Código: 107180-7 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 54** {#anexo2_tab8_lin54} Item/Subitem: 7.6.1.3 | Código: 107181-5 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 8, linha 55** {#anexo2_tab8_lin55} Item/Subitem: 7.6.2 | Código: 107137-8 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 56** {#anexo2_tab8_lin56} Item/Subitem: 7.6.2, alínea "a" | Código: 107182-3 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 57** {#anexo2_tab8_lin57} Item/Subitem: 7.6.2, alínea "b" | Código: 107183-1 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 58** {#anexo2_tab8_lin58} Item/Subitem: 7.6.2, alínea "c" | Código: 107184-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 59** {#anexo2_tab8_lin59} Item/Subitem: 7.6.2, alínea "d" | Código: 107185-8 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 60** {#anexo2_tab8_lin60} Item/Subitem: 7.6.2, alínea "e" | Código: 107186-6 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 61** {#anexo2_tab8_lin61} Item/Subitem: 7.6.2, alínea "f" | Código: 107187-4 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 8, linha 62** {#anexo2_tab8_lin62} Item/Subitem: 7.6.3 | Código: 107188-2 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 63** {#anexo2_tab8_lin63} Item/Subitem: 7.6.4 | Código: 107189-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 64** {#anexo2_tab8_lin64} Item/Subitem: 7.6.5 | Código: 107139-4 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 65** {#anexo2_tab8_lin65} Item/Subitem: 7.7.1 | Código: 107140-8 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 8, linha 66** {#anexo2_tab8_lin66} Item/Subitem: 7.7.1.1, alíneas "a" e "b" | Código: 107141-6 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 8, linha 67** {#anexo2_tab8_lin67} Item/Subitem: 7.7.3 | Código: 107142-4 | Infração: 2 | Tipo: M
+
+**Anexo II, Tabela 9** {#anexo2_tab9} [[norma-regulamentadora-federal-7-1978|NR-7]] - Anexo II *([[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]])*
+
+- **Anexo II, Tabela 9, linha 1** {#anexo2_tab9_lin1} Item/Subitem: 2 | Código: 107143-2 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 9, linha 2** {#anexo2_tab9_lin2} Item/Subitem: 2.1, alíneas "a", "b", "c" e "d" | Código: 107190-4 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 3** {#anexo2_tab9_lin3} Item/Subitem: 3.1 | Código: 107191-2 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 4** {#anexo2_tab9_lin4} Item/Subitem: 3.2, incisos I, II e III | Código: 107192-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 5** {#anexo2_tab9_lin5} Item/Subitem: 3.2.1 | Código: 107193-9 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 9, linha 6** {#anexo2_tab9_lin6} Item/Subitem: 3.3 | Código: 107194-7 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 7** {#anexo2_tab9_lin7} Item/Subitem: 3.5, alíneas "a", "b", "c", "d", "e" e "f" | Código: 107195-5 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 8** {#anexo2_tab9_lin8} Item/Subitem: 3.6 | Código: 107196-3 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 9** {#anexo2_tab9_lin9} Item/Subitem: 3.6.1 | Código: 107197-1 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 10** {#anexo2_tab9_lin10} Item/Subitem: 4.1, alínea "a" | Código: 107198-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 9, linha 11** {#anexo2_tab9_lin11} Item/Subitem: 4.1, alínea "b" | Código: 107199-8 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 9, linha 12** {#anexo2_tab9_lin12} Item/Subitem: 4.1, alínea "c" | Código: 107200-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 9, linha 13** {#anexo2_tab9_lin13} Item/Subitem: 7 | Código: 107201-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 9, linha 14** {#anexo2_tab9_lin14} Item/Subitem: 9, alínea "a" | Código: 107202-1 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 9, linha 15** {#anexo2_tab9_lin15} Item/Subitem: 9, alínea "b" | Código: 107203-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 16** {#anexo2_tab9_lin16} Item/Subitem: 9, alínea "c" | Código: 107204-8 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 17** {#anexo2_tab9_lin17} Item/Subitem: 9, alínea "d" | Código: 107205-6 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 9, linha 18** {#anexo2_tab9_lin18} Item/Subitem: 10, alínea "a" | Código: 107206-4 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 19** {#anexo2_tab9_lin19} Item/Subitem: 10, alínea "b" | Código: 107207-2 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 20** {#anexo2_tab9_lin20} Item/Subitem: 10, alínea "c" | Código: 107208-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 9, linha 21** {#anexo2_tab9_lin21} Item/Subitem: 10, alínea "d" | Código: 107209-9 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 9, linha 22** {#anexo2_tab9_lin22} Item/Subitem: 10, alínea "d" | Código: 107210-2 | Infração: 1 | Tipo: M
+
+**Anexo II, Tabela 10** {#anexo2_tab10} [[norma-regulamentadora-federal-7-1978|NR-7]] - Anexo III *([[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]])*
+
+- **Anexo II, Tabela 10, linha 1** {#anexo2_tab10_lin1} Item/Subitem: 1, alínea "a", e Quadros 1 e 2 | Código: 107211-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 2** {#anexo2_tab10_lin2} Item/Subitem: 1, alínea "b" | Código: 107212-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 3** {#anexo2_tab10_lin3} Item/Subitem: 2.1 | Código: 107213-7 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 10, linha 4** {#anexo2_tab10_lin4} Item/Subitem: 2.2, alíneas "a", "b", "c", "d", "e" e "f" | Código: 107214-5 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 10, linha 5** {#anexo2_tab10_lin5} Item/Subitem: 2.2.2, alínea "a" | Código: 107215-3 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 10, linha 6** {#anexo2_tab10_lin6} Item/Subitem: 2.2.2, alínea "b" | Código: 107216-1 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 10, linha 7** {#anexo2_tab10_lin7} Item/Subitem: 2.2.2, alínea "c" | Código: 107217-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 10, linha 8** {#anexo2_tab10_lin8} Item/Subitem: 2.3, alíneas "a", "b", "c" e "d" | Código: 107218-8 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 10, linha 9** {#anexo2_tab10_lin9} Item/Subitem: 2.4 | Código: 107219-6 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 10, linha 10** {#anexo2_tab10_lin10} Item/Subitem: 2.5 | Código: 107220-0 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 10, linha 11** {#anexo2_tab10_lin11} Item/Subitem: 2.6 | Código: 107146-7 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 12** {#anexo2_tab10_lin12} Item/Subitem: 2.6.2 | Código: 107221-8 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 10, linha 13** {#anexo2_tab10_lin13} Item/Subitem: 2.7, alíneas "a" e "b" | Código: 107222-6 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 10, linha 14** {#anexo2_tab10_lin14} Item/Subitem: 2.9.2 | Código: 107223-4 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 10, linha 15** {#anexo2_tab10_lin15} Item/Subitem: 2.10, 2.10.1, 2.10.2, 2.10.3 e 2.10.4 | Código: 107224-2 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 10, linha 16** {#anexo2_tab10_lin16} Item/Subitem: 2.12 | Código: 107225-0 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 10, linha 17** {#anexo2_tab10_lin17} Item/Subitem: 2.13, alíneas "a" e "b" | Código: 107226-9 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 10, linha 18** {#anexo2_tab10_lin18} Item/Subitem: 2.14 | Código: 107227-7 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 10, linha 19** {#anexo2_tab10_lin19} Item/Subitem: 2.15 | Código: 107228-5 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 10, linha 20** {#anexo2_tab10_lin20} Item/Subitem: 2.17 | Código: 107229-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 21** {#anexo2_tab10_lin21} Item/Subitem: 2.17.1, alínea "a" | Código: 107230-7 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 22** {#anexo2_tab10_lin22} Item/Subitem: 2.17.1, alínea "b" | Código: 107231-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 23** {#anexo2_tab10_lin23} Item/Subitem: 2.17.1, alínea "c" | Código: 107232-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 24** {#anexo2_tab10_lin24} Item/Subitem: 2.17.2 | Código: 107233-1 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 10, linha 25** {#anexo2_tab10_lin25} Item/Subitem: 3.1 | Código: 107234-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 26** {#anexo2_tab10_lin26} Item/Subitem: 3.1 | Código: 107235-8 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 27** {#anexo2_tab10_lin27} Item/Subitem: 3.2 | Código: 107236-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 28** {#anexo2_tab10_lin28} Item/Subitem: 3.3 | Código: 107237-4 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 29** {#anexo2_tab10_lin29} Item/Subitem: 3.4, alíneas "a" e "b" | Código: 107238-2 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 30** {#anexo2_tab10_lin30} Item/Subitem: 3.5 | Código: 107239-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 10, linha 31** {#anexo2_tab10_lin31} Item/Subitem: 3.6 | Código: 107240-4 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 10, linha 32** {#anexo2_tab10_lin32} Item/Subitem: 3.7 | Código: 107241-2 | Infração: 2 | Tipo: M
+
+**Anexo II, Tabela 11** {#anexo2_tab11} [[norma-regulamentadora-federal-7-1978|NR-7]] - Anexo IV *([[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]])*
+
+- **Anexo II, Tabela 11, linha 1** {#anexo2_tab11_lin1} Item/Subitem: 1.2 | Código: 107242-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 11, linha 2** {#anexo2_tab11_lin2} Item/Subitem: 1.3 | Código: 107243-9 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 11, linha 3** {#anexo2_tab11_lin3} Item/Subitem: 1.4 | Código: 107244-7 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 4** {#anexo2_tab11_lin4} Item/Subitem: 1.5 | Código: 107245-5 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 5** {#anexo2_tab11_lin5} Item/Subitem: 1.6 | Código: 107246-3 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 6** {#anexo2_tab11_lin6} Item/Subitem: 1.7 | Código: 107247-1 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 7** {#anexo2_tab11_lin7} Item/Subitem: 1.8 | Código: 107248-0 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 8** {#anexo2_tab11_lin8} Item/Subitem: 1.9 | Código: 107249-8 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 11, linha 9** {#anexo2_tab11_lin9} Item/Subitem: 1.10 | Código: 107250-1 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 10** {#anexo2_tab11_lin10} Item/Subitem: 1.11 | Código: 107251-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 11, linha 11** {#anexo2_tab11_lin11} Item/Subitem: 1.12 | Código: 107252-8 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 12** {#anexo2_tab11_lin12} Item/Subitem: 1.13 | Código: 107253-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 13** {#anexo2_tab11_lin13} Item/Subitem: 1.14 | Código: 107254-4 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 14** {#anexo2_tab11_lin14} Item/Subitem: 1.14.1 | Código: 107255-2 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 15** {#anexo2_tab11_lin15} Item/Subitem: 1.15 | Código: 107256-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 11, linha 16** {#anexo2_tab11_lin16} Item/Subitem: 1.16 | Código: 107257-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 17** {#anexo2_tab11_lin17} Item/Subitem: 1.17 | Código: 107258-7 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 18** {#anexo2_tab11_lin18} Item/Subitem: 1.18, alínea "a" | Código: 107259-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 19** {#anexo2_tab11_lin19} Item/Subitem: 1.18, alínea "b" | Código: 107260-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 20** {#anexo2_tab11_lin20} Item/Subitem: 1.18, alínea "c" | Código: 107261-7 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 21** {#anexo2_tab11_lin21} Item/Subitem: 1.18, alínea "d" | Código: 107262-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 22** {#anexo2_tab11_lin22} Item/Subitem: 1.18, alínea "e" | Código: 107263-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 23** {#anexo2_tab11_lin23} Item/Subitem: 1.18, alínea "f" | Código: 107264-1 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 24** {#anexo2_tab11_lin24} Item/Subitem: 1.18, alínea "g" | Código: 107265-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 25** {#anexo2_tab11_lin25} Item/Subitem: 1.18, alínea "h" | Código: 107266-8 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 26** {#anexo2_tab11_lin26} Item/Subitem: 1.18, alínea "i" | Código: 107267-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 27** {#anexo2_tab11_lin27} Item/Subitem: 1.18.1 | Código: 107268-4 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 28** {#anexo2_tab11_lin28} Item/Subitem: 1.19 | Código: 107269-2 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 29** {#anexo2_tab11_lin29} Item/Subitem: 1.20 | Código: 107270-6 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 30** {#anexo2_tab11_lin30} Item/Subitem: 1.21 | Código: 107271-4 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 31** {#anexo2_tab11_lin31} Item/Subitem: 1.22 | Código: 107272-2 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 32** {#anexo2_tab11_lin32} Item/Subitem: 1.23, alínea "a" | Código: 107273-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 33** {#anexo2_tab11_lin33} Item/Subitem: 1.23, alínea "b" | Código: 107274-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 34** {#anexo2_tab11_lin34} Item/Subitem: 1.23, alínea "c" | Código: 107275-7 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 35** {#anexo2_tab11_lin35} Item/Subitem: 1.23, alínea "d" | Código: 107276-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 36** {#anexo2_tab11_lin36} Item/Subitem: 1.24 | Código: 107277-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 37** {#anexo2_tab11_lin37} Item/Subitem: 1.25 | Código: 107278-1 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 38** {#anexo2_tab11_lin38} Item/Subitem: 2.1 | Código: 107279-0 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 39** {#anexo2_tab11_lin39} Item/Subitem: 2.2 | Código: 107280-3 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 40** {#anexo2_tab11_lin40} Item/Subitem: 2.3 | Código: 107281-1 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 41** {#anexo2_tab11_lin41} Item/Subitem: 3.1 | Código: 107282-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 42** {#anexo2_tab11_lin42} Item/Subitem: 3.2 | Código: 107283-8 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 11, linha 43** {#anexo2_tab11_lin43} Item/Subitem: 3.3 | Código: 107284-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 44** {#anexo2_tab11_lin44} Item/Subitem: 3.4, alínea "a" | Código: 107285-4 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 45** {#anexo2_tab11_lin45} Item/Subitem: 3.4, alínea "b" | Código: 107286-2 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 46** {#anexo2_tab11_lin46} Item/Subitem: 3.4, alínea "c" | Código: 107287-0 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 47** {#anexo2_tab11_lin47} Item/Subitem: 3.4, alínea "d" | Código: 107288-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 48** {#anexo2_tab11_lin48} Item/Subitem: 3.5, alínea "a" | Código: 107289-7 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 49** {#anexo2_tab11_lin49} Item/Subitem: 3.5, alínea "b" | Código: 107290-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 50** {#anexo2_tab11_lin50} Item/Subitem: 3.5, alínea "c" | Código: 107291-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 51** {#anexo2_tab11_lin51} Item/Subitem: 3.5, alínea "d" | Código: 107292-7 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 52** {#anexo2_tab11_lin52} Item/Subitem: 3.5, alínea "e" | Código: 107293-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 53** {#anexo2_tab11_lin53} Item/Subitem: 3.5, alínea "f" | Código: 107294-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 54** {#anexo2_tab11_lin54} Item/Subitem: 3.5, alínea "g" | Código: 107295-1 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 55** {#anexo2_tab11_lin55} Item/Subitem: 3.5, alínea "h" | Código: 107296-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 56** {#anexo2_tab11_lin56} Item/Subitem: 3.5, alínea "i" | Código: 107297-8 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 57** {#anexo2_tab11_lin57} Item/Subitem: 3.5, alínea "j" | Código: 107298-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 58** {#anexo2_tab11_lin58} Item/Subitem: 3.5, alínea "k" | Código: 107299-4 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 59** {#anexo2_tab11_lin59} Item/Subitem: 3.5, alínea "l" | Código: 107300-1 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 60** {#anexo2_tab11_lin60} Item/Subitem: 3.6 | Código: 107301-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 61** {#anexo2_tab11_lin61} Item/Subitem: 3.7 | Código: 107302-8 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 62** {#anexo2_tab11_lin62} Item/Subitem: 3.8 | Código: 107303-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 63** {#anexo2_tab11_lin63} Item/Subitem: 3.9 | Código: 107304-4 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 64** {#anexo2_tab11_lin64} Item/Subitem: 3.10 | Código: 107305-2 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 11, linha 65** {#anexo2_tab11_lin65} Item/Subitem: 3.11 | Código: 107306-0 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 66** {#anexo2_tab11_lin66} Item/Subitem: 3.12 | Código: 107307-9 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 67** {#anexo2_tab11_lin67} Item/Subitem: 3.13 | Código: 107308-7 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 11, linha 68** {#anexo2_tab11_lin68} Item/Subitem: 3.14 | Código: 107309-5 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 11, linha 69** {#anexo2_tab11_lin69} Item/Subitem: 3.15 | Código: 107310-9 | Infração: 3 | Tipo: M
+
+**Anexo II, Tabela 12** {#anexo2_tab12} [[norma-regulamentadora-federal-7-1978|NR-7]] - Anexo V *([[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]])*
+
+- **Anexo II, Tabela 12, linha 1** {#anexo2_tab12_lin1} Item/Subitem: 3.1 | Código: 107152-1 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 12, linha 2** {#anexo2_tab12_lin2} Item/Subitem: 3.1.1 | Código: 107311-7 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 12, linha 3** {#anexo2_tab12_lin3} Item/Subitem: 4.1 | Código: 107153-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 12, linha 4** {#anexo2_tab12_lin4} Item/Subitem: 4.1.1 | Código: 107154-8 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 12, linha 5** {#anexo2_tab12_lin5} Item/Subitem: 4.2.1 | Código: 107312-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 12, linha 6** {#anexo2_tab12_lin6} Item/Subitem: 5.1 | Código: 107155-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 12, linha 7** {#anexo2_tab12_lin7} Item/Subitem: 5.1.1 | Código: 107313-3 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 12, linha 8** {#anexo2_tab12_lin8} Item/Subitem: 5.2 | Código: 107156-4 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 12, linha 9** {#anexo2_tab12_lin9} Item/Subitem: 5.3 | Código: 107157-2 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 12, linha 10** {#anexo2_tab12_lin10} Item/Subitem: 5.4 | Código: 107158-0 | Infração: 2 | Tipo: M
+
+**Anexo II, Tabela 13** {#anexo2_tab13} [[norma-regulamentadora-federal-8-1978|NR-8]] *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 13, linha 1** {#anexo2_tab13_lin1} Item/Subitem: 8.3.1 | Código: 108031-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 13, linha 2** {#anexo2_tab13_lin2} Item/Subitem: 8.3.2.1 | Código: 108032-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 13, linha 3** {#anexo2_tab13_lin3} Item/Subitem: 8.3.2.2 | Código: 108033-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 13, linha 4** {#anexo2_tab13_lin4} Item/Subitem: 8.3.2.3 | Código: 108034-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 13, linha 5** {#anexo2_tab13_lin5} Item/Subitem: 8.3.2.4 | Código: 108035-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 13, linha 6** {#anexo2_tab13_lin6} Item/Subitem: 8.3.2.5 | Código: 108036-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 13, linha 7** {#anexo2_tab13_lin7} Item/Subitem: 8.3.3.1 | Código: 108042-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 13, linha 8** {#anexo2_tab13_lin8} Item/Subitem: 8.3.3.2 | Código: 108027-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 13, linha 9** {#anexo2_tab13_lin9} Item/Subitem: 8.3.3.3 | Código: 108039-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 13, linha 10** {#anexo2_tab13_lin10} Item/Subitem: 8.3.3.4 | Código: 108040-7 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 14** {#anexo2_tab14} [[norma-regulamentadora-federal-9-1978|NR-9]]
+
+- **Anexo II, Tabela 14, linha 1** {#anexo2_tab14_lin1} Item/Subitem: 9.3.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 109183-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 14, linha 2** {#anexo2_tab14_lin2} Item/Subitem: 9.4.1 | Código: 109184-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 14, linha 3** {#anexo2_tab14_lin3} Item/Subitem: 9.4.2, alíneas "a", "b' e "c", e 9.4.2.1 | Código: 109185-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 14, linha 4** {#anexo2_tab14_lin4} Item/Subitem: 9.4.3 | Código: 109186-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 14, linha 5** {#anexo2_tab14_lin5} Item/Subitem: 9.4.4 (Port. nº 1.758/26) | Código: 109213-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 14, linha 6** {#anexo2_tab14_lin6} Item/Subitem: 9.5.2 | Código: 109187-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 14, linha 7** {#anexo2_tab14_lin7} Item/Subitem: 9.5.3 | Código: 109188-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 14, linha 8** {#anexo2_tab14_lin8} Item/Subitem: 9.6.1, alíneas "a", "b" e "c", e 9.6.1.1 | Código: 109189-1 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 15** {#anexo2_tab15} [[norma-regulamentadora-federal-9-1978|NR-9]] - Anexo I
+
+- **Anexo II, Tabela 15, linha 1** {#anexo2_tab15_lin1} Item/Subitem: 3.1 e 3.1.1 | Código: 109190-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 15, linha 2** {#anexo2_tab15_lin2} Item/Subitem: 3.2 | Código: 109191-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 15, linha 3** {#anexo2_tab15_lin3} Item/Subitem: 3.3 | Código: 109192-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 15, linha 4** {#anexo2_tab15_lin4} Item/Subitem: 4.1 | Código: 109193-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 15, linha 5** {#anexo2_tab15_lin5} Item/Subitem: 4.2 e 4.3 | Código: 109194-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 15, linha 6** {#anexo2_tab15_lin6} Item/Subitem: 5.1.1 | Código: 109195-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 15, linha 7** {#anexo2_tab15_lin7} Item/Subitem: 5.2.1 | Código: 109196-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 15, linha 8** {#anexo2_tab15_lin8} Item/Subitem: 5.2.4 e 5.2.5 | Código: 109197-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 15, linha 9** {#anexo2_tab15_lin9} Item/Subitem: 5.3.1 | Código: 109198-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 15, linha 10** {#anexo2_tab15_lin10} Item/Subitem: 5.3.4 e 5.3.5 | Código: 109199-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 15, linha 11** {#anexo2_tab15_lin11} Item/Subitem: 6.1, alíneas "a", "b", "c" e "d" | Código: 109200-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 15, linha 12** {#anexo2_tab15_lin12} Item/Subitem: 6.2, alíneas "a", "b", "c" e "d" | Código: 109201-4 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 16** {#anexo2_tab16} [[norma-regulamentadora-federal-9-1978|NR-9]] - Anexo III
+
+- **Anexo II, Tabela 16, linha 1** {#anexo2_tab16_lin1} Item/Subitem: 3.1 | Código: 109202-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 16, linha 2** {#anexo2_tab16_lin2} Item/Subitem: 3.1.1, alíneas "a", "b", "c", "d", "e" e "f", e 3.1.2 | Código: 109203-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 16, linha 3** {#anexo2_tab16_lin3} Item/Subitem: 3.2, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k" e "l" | Código: 109204-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 16, linha 4** {#anexo2_tab16_lin4} Item/Subitem: 3.2.1 e 3.2.1.1, alíneas "a", "b" e "c" | Código: 109205-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 16, linha 5** {#anexo2_tab16_lin5} Item/Subitem: 3.3, alíneas "a", "b", "c" e "d" | Código: 109212-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 16, linha 6** {#anexo2_tab16_lin6} Item/Subitem: 4.1.1, alíneas "a" e "b", e 4.1.2 | Código: 109207-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 16, linha 7** {#anexo2_tab16_lin7} Item/Subitem: 4.2.2, alíneas "a", "b" e "c", e 4.2.2.1, alíneas "a", "b", "c", "d" e "e" | Código: 109208-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 16, linha 8** {#anexo2_tab16_lin8} Item/Subitem: 4.2.3 | Código: 109209-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 16, linha 9** {#anexo2_tab16_lin9} Item/Subitem: 5.1 e 5.2 | Código: 109210-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 16, linha 10** {#anexo2_tab16_lin10} Item/Subitem: 6.1, alíneas "a" e "b" | Código: 109211-1 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 17** {#anexo2_tab17} [[norma-regulamentadora-federal-10-1978|NR-10]]
+
+- **Anexo II, Tabela 17, linha 1** {#anexo2_tab17_lin1} Item/Subitem: 10.2.1 | Código: 210122-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 17, linha 2** {#anexo2_tab17_lin2} Item/Subitem: 10.2.2 | Código: 210002-9 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 17, linha 3** {#anexo2_tab17_lin3} Item/Subitem: 10.2.3 | Código: 210003-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 4** {#anexo2_tab17_lin4} Item/Subitem: 10.2.4, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 210178-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 17, linha 5** {#anexo2_tab17_lin5} Item/Subitem: 10.2.5 | Código: 210012-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 17, linha 6** {#anexo2_tab17_lin6} Item/Subitem: 10.2.5, alínea a | Código: 210127-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 17, linha 7** {#anexo2_tab17_lin7} Item/Subitem: 10.2.5, alínea b | Código: 210128-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 17, linha 8** {#anexo2_tab17_lin8} Item/Subitem: 10.2.6 | Código: 210016-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 9** {#anexo2_tab17_lin9} Item/Subitem: 10.2.7 | Código: 210017-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 17, linha 10** {#anexo2_tab17_lin10} Item/Subitem: 10.2.8.1, 10.2.8.2, 10.2.8.2.1 e 10.2.8.3 | Código: 210179-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 17, linha 11** {#anexo2_tab17_lin11} Item/Subitem: 10.2.9.1, 10.2.9.2 e 10.2.9.3 | Código: 210180-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 17, linha 12** {#anexo2_tab17_lin12} Item/Subitem: 10.3.1, 10.3.2, 10.3.3, 10.3.3.1, 10.3.4, 10.3.5 e 10.3.6 | Código: 210181-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 13** {#anexo2_tab17_lin13} Item/Subitem: 10.3.7 | Código: 210138-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 14** {#anexo2_tab17_lin14} Item/Subitem: 10.3.8 | Código: 210033-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 17, linha 15** {#anexo2_tab17_lin15} Item/Subitem: 10.3.9, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 210182-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 16** {#anexo2_tab17_lin16} Item/Subitem: 10.3.10 | Código: 210041-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 17, linha 17** {#anexo2_tab17_lin17} Item/Subitem: 10.4.1 | Código: 210042-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 17, linha 18** {#anexo2_tab17_lin18} Item/Subitem: 10.4.2 | Código: 210043-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 17, linha 19** {#anexo2_tab17_lin19} Item/Subitem: 10.4.3 e 10.4.3.1 | Código: 210183-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 20** {#anexo2_tab17_lin20} Item/Subitem: 10.4.4 | Código: 210046-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 21** {#anexo2_tab17_lin21} Item/Subitem: 10.4.4.1 | Código: 210047-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 17, linha 22** {#anexo2_tab17_lin22} Item/Subitem: 10.4.5 | Código: 210146-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 23** {#anexo2_tab17_lin23} Item/Subitem: 10.4.6 | Código: 210049-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 24** {#anexo2_tab17_lin24} Item/Subitem: 10.5.1, 10.5.2 e 10.5.4 | Código: 210184-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 17, linha 25** {#anexo2_tab17_lin25} Item/Subitem: 10.6.1 e 16.6.1.1 | Código: 210185-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 17, linha 26** {#anexo2_tab17_lin26} Item/Subitem: 10.6.2 | Código: 210171-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 27** {#anexo2_tab17_lin27} Item/Subitem: 10.6.3 e 10.6.5 | Código: 210186-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 17, linha 28** {#anexo2_tab17_lin28} Item/Subitem: 10.6.4 | Código: 210067-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 29** {#anexo2_tab17_lin29} Item/Subitem: 10.7.1, 10.7.2, 10.7.3, 10.7.4, 10.7.5, 10.7.6, 10.7.7, 10.7.7.1, 10.7.8 e 10.7.9 | Código: 210187-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 17, linha 30** {#anexo2_tab17_lin30} Item/Subitem: 10.8.5, 10.8.6 | Código: 210188-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 17, linha 31** {#anexo2_tab17_lin31} Item/Subitem: 10.8.7 | Código: 210156-4 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 17, linha 32** {#anexo2_tab17_lin32} Item/Subitem: 10.8.8, 10.8.8.1, 10.8.8.2, 10.8.8.3 e 10.8.8.4 | Código: 210189-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 33** {#anexo2_tab17_lin33} Item/Subitem: 10.8.9 | Código: 210090-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 17, linha 34** {#anexo2_tab17_lin34} Item/Subitem: 10.9.1 | Código: 210091-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 35** {#anexo2_tab17_lin35} Item/Subitem: 10.9.2 | Código: 210161-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 36** {#anexo2_tab17_lin36} Item/Subitem: 10.9.3 | Código: 210162-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 37** {#anexo2_tab17_lin37} Item/Subitem: 10.9.4 | Código: 210094-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 38** {#anexo2_tab17_lin38} Item/Subitem: 10.9.5 | Código: 210163-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 39** {#anexo2_tab17_lin39} Item/Subitem: 10.10.1, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 210190-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 40** {#anexo2_tab17_lin40} Item/Subitem: 10.11.1, 10.11.2, 10.11.3 e 10.11.4 | Código: 210191-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 41** {#anexo2_tab17_lin41} Item/Subitem: 10.11.5 | Código: 210177-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 42** {#anexo2_tab17_lin42} Item/Subitem: 10.11.6 e 10.11.7 | Código: 210192-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 43** {#anexo2_tab17_lin43} Item/Subitem: 10.11.8 | Código: 210166-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 44** {#anexo2_tab17_lin44} Item/Subitem: 10.12.1, 10.12.2, 10.12.3 e 10.12.4 | Código: 210193-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 17, linha 45** {#anexo2_tab17_lin45} Item/Subitem: 10.13.2 e 10.13.3 | Código: 210194-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 17, linha 46** {#anexo2_tab17_lin46} Item/Subitem: 10.14.2 e 10.14.4 | Código: 210195-5 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 18** {#anexo2_tab18} [[norma-regulamentadora-federal-11-1978|NR-11]]
+
+- **Anexo II, Tabela 18, linha 1** {#anexo2_tab18_lin1} Item/Subitem: 11.1.1 | Código: 111036-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 18, linha 2** {#anexo2_tab18_lin2} Item/Subitem: 11.1.2 | Código: 111037-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 18, linha 3** {#anexo2_tab18_lin3} Item/Subitem: 11.1.3 | Código: 111038-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 18, linha 4** {#anexo2_tab18_lin4} Item/Subitem: 11.1.3.1 | Código: 111039-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 18, linha 5** {#anexo2_tab18_lin5} Item/Subitem: 11.1.3.2 | Código: 111040-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 18, linha 6** {#anexo2_tab18_lin6} Item/Subitem: 11.1.3.3 | Código: 111041-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 18, linha 7** {#anexo2_tab18_lin7} Item/Subitem: 11.1.4 | Código: 111042-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 18, linha 8** {#anexo2_tab18_lin8} Item/Subitem: 11.1.5, 11.1.6 e 11.1.6.1 | Código: 111126-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 18, linha 9** {#anexo2_tab18_lin9} Item/Subitem: 11.1.7 | Código: 111046-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 18, linha 10** {#anexo2_tab18_lin10} Item/Subitem: 11.1.8 | Código: 111047-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 18, linha 11** {#anexo2_tab18_lin11} Item/Subitem: 11.1.9 e 11.1.10 | Código: 111127-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 18, linha 12** {#anexo2_tab18_lin12} Item/Subitem: 11.2.2, 11.2.2.1, 11.2.3, 11.2.3.1 e 11.2.10 | Código: 111128-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 18, linha 13** {#anexo2_tab18_lin13} Item/Subitem: 11.2.4 | Código: 111054-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 18, linha 14** {#anexo2_tab18_lin14} Item/Subitem: 11.2.5 | Código: 111055-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 18, linha 15** {#anexo2_tab18_lin15} Item/Subitem: 11.2.8 | Código: 111056-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 18, linha 16** {#anexo2_tab18_lin16} Item/Subitem: 11.2.9 | Código: 111057-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 18, linha 17** {#anexo2_tab18_lin17} Item/Subitem: 11.2.11 | Código: 111050-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 18, linha 18** {#anexo2_tab18_lin18} Item/Subitem: 11.3.1 | Código: 111058-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 18, linha 19** {#anexo2_tab18_lin19} Item/Subitem: 11.3.2, 11.3.3, 11.3.4 e 11.3.5 | Código: 111129-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 18, linha 20** {#anexo2_tab18_lin20} Item/Subitem: 11.4.1 | Código: 111035-7 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 19** {#anexo2_tab19} [[norma-regulamentadora-federal-11-1978|NR-11]] - ANEXO I
+
+- **Anexo II, Tabela 19, linha 1** {#anexo2_tab19_lin1} Item/Subitem: 1.2, 1.2.1, 1.2.1.1 e 1.2.2 | Código: 111130-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 2** {#anexo2_tab19_lin2} Item/Subitem: 1.3, 1.3.1, 1.3.2 e 1.3.3 | Código: 111131-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 3** {#anexo2_tab19_lin3} Item/Subitem: 1.4 e 1.4.1 | Código: 111132-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 4** {#anexo2_tab19_lin4} Item/Subitem: 2.1.1, 2.1.1.1, 2.1.2, 2.1.2.1, 2.1.3 e 2.1.4 | Código: 111133-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 5** {#anexo2_tab19_lin5} Item/Subitem: 2.2.1, 2.2.2, 2.2.3 e 2.2.4 | Código: 111134-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 6** {#anexo2_tab19_lin6} Item/Subitem: 2.3.1, alíneas "a" e"b" | Código: 111135-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 7** {#anexo2_tab19_lin7} Item/Subitem: 2.4.1 | Código: 111084-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 8** {#anexo2_tab19_lin8} Item/Subitem: 2.5.1 e 2.5.2 | Código: 111136-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 9** {#anexo2_tab19_lin9} Item/Subitem: 2.6.1, 2.6.1.1, 2.6.2, 2.6.3 e 2.6.4 | Código: 111137-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 10** {#anexo2_tab19_lin10} Item/Subitem: 3.1, 3.1.1, 3.1.1.1, 3.1.1.1.1 e 3.2 | Código: 111138-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 11** {#anexo2_tab19_lin11} Item/Subitem: 3.3 e 3.3.1 | Código: 111139-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 12** {#anexo2_tab19_lin12} Item/Subitem: 4.1, 4.1.1 e 4.1.1.1 | Código: 111140-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 13** {#anexo2_tab19_lin13} Item/Subitem: 4.2 | Código: 111103-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 14** {#anexo2_tab19_lin14} Item/Subitem: 4.3 | Código: 111104-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 15** {#anexo2_tab19_lin15} Item/Subitem: 4.4, 4.5, 4.6 e 4.7 | Código: 111141-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 16** {#anexo2_tab19_lin16} Item/Subitem: 5.1, 5.2, 5.2.1, 5.3, 5.4, 5.4.1, 5.4.2, 5.4.2.1, 5.4.3, 5.4.3.1, 5.4.4, 5.5 e 5.6 | Código: 111142-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 17** {#anexo2_tab19_lin17} Item/Subitem: 6.1 | Código: 111122-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 18** {#anexo2_tab19_lin18} Item/Subitem: 6.2 | Código: 111123-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 19** {#anexo2_tab19_lin19} Item/Subitem: 6.3 | Código: 111124-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 19, linha 20** {#anexo2_tab19_lin20} Item/Subitem: 6.4 | Código: 111125-6 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 20** {#anexo2_tab20} [[norma-regulamentadora-federal-12-1978|NR-12]]
+
+- **Anexo II, Tabela 20, linha 1** {#anexo2_tab20_lin1} Item/Subitem: 12.1.7 | Código: 312309-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 2** {#anexo2_tab20_lin2} Item/Subitem: 12.1.8 | Código: 312310-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 3** {#anexo2_tab20_lin3} Item/Subitem: 12.1.9 e 12.1.9.1 | Código: 312311-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 4** {#anexo2_tab20_lin4} Item/Subitem: 12.1.12 | Código: 312312-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 5** {#anexo2_tab20_lin5} Item/Subitem: 12.2.1 e 12.2.1.2 | Código: 312313-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 6** {#anexo2_tab20_lin6} Item/Subitem: 12.2.2 | Código: 312314-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 7** {#anexo2_tab20_lin7} Item/Subitem: 12.2.3 | Código: 312315-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 8** {#anexo2_tab20_lin8} Item/Subitem: 12.2.4 | Código: 312316-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 9** {#anexo2_tab20_lin9} Item/Subitem: 12.2.5 | Código: 312317-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 10** {#anexo2_tab20_lin10} Item/Subitem: 12.2.6 e 12.2.6.1. | Código: 312318-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 11** {#anexo2_tab20_lin11} Item/Subitem: 12.2.7 | Código: 312319-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 12** {#anexo2_tab20_lin12} Item/Subitem: 12.2.8 | Código: 312320-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 13** {#anexo2_tab20_lin13} Item/Subitem: 12.2.8.1 | Código: 312321-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 14** {#anexo2_tab20_lin14} Item/Subitem: 12.3.1 | Código: 312322-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 15** {#anexo2_tab20_lin15} Item/Subitem: 12.3.2 | Código: 312323-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 16** {#anexo2_tab20_lin16} Item/Subitem: 12.3.3 | Código: 312324-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 17** {#anexo2_tab20_lin17} Item/Subitem: 12.3.4, alíneas "a", "b", "c", "d", "e" e "f" | Código: 312325-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 18** {#anexo2_tab20_lin18} Item/Subitem: 12.3.5, alínea "a" (Port. nº 1.758/26) | Código: 412090-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 19** {#anexo2_tab20_lin19} Item/Subitem: 12.3.5, alínea "b" | Código: 312327-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 20** {#anexo2_tab20_lin20} Item/Subitem: 12.3.5, alínea "c" | Código: 312328-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 21** {#anexo2_tab20_lin21} Item/Subitem: 12.3.5, alínea "d" | Código: 312329-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 22** {#anexo2_tab20_lin22} Item/Subitem: 12.3.5, alínea "e" | Código: 312330-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 23** {#anexo2_tab20_lin23} Item/Subitem: 12.3.6 | Código: 312331-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 24** {#anexo2_tab20_lin24} Item/Subitem: 12.3.7 | Código: 312332-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 25** {#anexo2_tab20_lin25} Item/Subitem: 12.3.7.1 | Código: 312333-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 26** {#anexo2_tab20_lin26} Item/Subitem: 12.3.7.2 | Código: 312334-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 27** {#anexo2_tab20_lin27} Item/Subitem: 12.3.8, alínea "a" (Port. nº 1.758/26) | Código: 312335-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 28** {#anexo2_tab20_lin28} Item/Subitem: 12.3.8, alínea "b" (Port. nº 1.758/26) | Código: 312336-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 29** {#anexo2_tab20_lin29} Item/Subitem: 12.3.8, alínea "c" (Port. nº 1.758/26) | Código: 312337-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 30** {#anexo2_tab20_lin30} Item/Subitem: 12.3.9, alíneas "a", "b" e "c" | Código: 312338-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 31** {#anexo2_tab20_lin31} Item/Subitem: 12.3.10 | Código: 312339-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 32** {#anexo2_tab20_lin32} Item/Subitem: 12.4.1, alíneas "a", "b", "c", "d" e "e" | Código: 312340-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 33** {#anexo2_tab20_lin33} Item/Subitem: 12.4.2 | Código: 312341-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 34** {#anexo2_tab20_lin34} Item/Subitem: 12.4.3, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 312342-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 35** {#anexo2_tab20_lin35} Item/Subitem: 12.4.5, alíneas "a", "b" e "c" | Código: 312343-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 36** {#anexo2_tab20_lin36} Item/Subitem: 12.4.6, alíneas "a" e "b" | Código: 312344-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 37** {#anexo2_tab20_lin37} Item/Subitem: 12.4.7 | Código: 312345-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 38** {#anexo2_tab20_lin38} Item/Subitem: 12.4.7.1 | Código: 312346-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 39** {#anexo2_tab20_lin39} Item/Subitem: 12.4.7.2 | Código: 312347-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 40** {#anexo2_tab20_lin40} Item/Subitem: 12.4.7.3 | Código: 312348-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 41** {#anexo2_tab20_lin41} Item/Subitem: 12.4.8, alíneas "a", "b", "c" e "d" | Código: 312349-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 42** {#anexo2_tab20_lin42} Item/Subitem: 12.4.9 | Código: 312350-2 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 20, linha 43** {#anexo2_tab20_lin43} Item/Subitem: 12.4.10 | Código: 312351-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 44** {#anexo2_tab20_lin44} Item/Subitem: 12.4.11 | Código: 312352-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 45** {#anexo2_tab20_lin45} Item/Subitem: 12.4.12 | Código: 312353-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 46** {#anexo2_tab20_lin46} Item/Subitem: 12.4.13, alíneas "a" e "b" | Código: 312354-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 47** {#anexo2_tab20_lin47} Item/Subitem: 12.4.13.1, alíneas "a" e "b" | Código: 312355-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 48** {#anexo2_tab20_lin48} Item/Subitem: 12.4.14, alíneas "a", "b" e "c" | Código: 312356-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 49** {#anexo2_tab20_lin49} Item/Subitem: 12.4.14.1 | Código: 312357-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 50** {#anexo2_tab20_lin50} Item/Subitem: 12.5.1 | Código: 312358-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 51** {#anexo2_tab20_lin51} Item/Subitem: 12.5.1.1 | Código: 312359-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 52** {#anexo2_tab20_lin52} Item/Subitem: 12.5.2, alínea "a" | Código: 312360-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 53** {#anexo2_tab20_lin53} Item/Subitem: 12.5.2, alínea "b" | Código: 312361-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 54** {#anexo2_tab20_lin54} Item/Subitem: 12.5.2, alínea "c" | Código: 312362-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 55** {#anexo2_tab20_lin55} Item/Subitem: 12.5.2, alínea "d" | Código: 312363-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 56** {#anexo2_tab20_lin56} Item/Subitem: 12.5.2, alínea "e" | Código: 312364-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 57** {#anexo2_tab20_lin57} Item/Subitem: 12.5.2, alínea "f" | Código: 312365-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 58** {#anexo2_tab20_lin58} Item/Subitem: 12.5.2.1 | Código: 312366-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 59** {#anexo2_tab20_lin59} Item/Subitem: 12.5.3 e 12.5.3.1 | Código: 312367-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 60** {#anexo2_tab20_lin60} Item/Subitem: 12.5.5 | Código: 312368-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 61** {#anexo2_tab20_lin61} Item/Subitem: 12.5.6 | Código: 312369-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 62** {#anexo2_tab20_lin62} Item/Subitem: 12.5.6, alínea "a" | Código: 312370-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 63** {#anexo2_tab20_lin63} Item/Subitem: 12.5.6, alínea "b" | Código: 312371-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 64** {#anexo2_tab20_lin64} Item/Subitem: 12.5.6.1 | Código: 312372-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 65** {#anexo2_tab20_lin65} Item/Subitem: 12.5.7, alíneas "a", "b" e "c" | Código: 312373-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 66** {#anexo2_tab20_lin66} Item/Subitem: 12.5.7.1 | Código: 312374-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 67** {#anexo2_tab20_lin67} Item/Subitem: 12.5.8, alíneas "a", "b" e "c" | Código: 312375-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 68** {#anexo2_tab20_lin68} Item/Subitem: 12.5.8.1 | Código: 312376-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 69** {#anexo2_tab20_lin69} Item/Subitem: 12.5.9 e 12.5.9.1 | Código: 312377-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 70** {#anexo2_tab20_lin70} Item/Subitem: 12.5.9.2 | Código: 312378-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 71** {#anexo2_tab20_lin71} Item/Subitem: 12.5.10 | Código: 312379-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 72** {#anexo2_tab20_lin72} Item/Subitem: 12.5.11, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k" e "l" | Código: 312380-4 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 20, linha 73** {#anexo2_tab20_lin73} Item/Subitem: 12.5.12 | Código: 312381-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 74** {#anexo2_tab20_lin74} Item/Subitem: 12.5.13, 12.5.13.1, 12.5.13.2 e 12.5.13.3 (Port. nº 1.758/26) | Código: 312382-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 75** {#anexo2_tab20_lin75} Item/Subitem: 12.5.14 | Código: 312383-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 76** {#anexo2_tab20_lin76} Item/Subitem: 12.5.15 | Código: 312384-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 77** {#anexo2_tab20_lin77} Item/Subitem: 12.5.16 | Código: 312385-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 78** {#anexo2_tab20_lin78} Item/Subitem: 12.5.17 | Código: 312386-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 79** {#anexo2_tab20_lin79} Item/Subitem: 12.6.1 | Código: 312387-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 80** {#anexo2_tab20_lin80} Item/Subitem: 12.6.1.1 | Código: 312388-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 81** {#anexo2_tab20_lin81} Item/Subitem: 12.6.2 | Código: 312389-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 82** {#anexo2_tab20_lin82} Item/Subitem: 12.6.3, alínea "a", 12.6.3, alínea "b", 12.6.3, alínea "c", 12.6.3, alínea "d", 12.6.3, alínea "e", 12.6.3, alínea "f" | Código: 312390-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 83** {#anexo2_tab20_lin83} Item/Subitem: 12.6.3, alínea "b" | Código: 312391-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 84** {#anexo2_tab20_lin84} Item/Subitem: 12.6.3, alínea "c" | Código: 312392-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 85** {#anexo2_tab20_lin85} Item/Subitem: 12.6.3, alínea "d" | Código: 312393-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 86** {#anexo2_tab20_lin86} Item/Subitem: 12.6.3, alínea "e" | Código: 312394-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 87** {#anexo2_tab20_lin87} Item/Subitem: 12.6.3, alínea "f" | Código: 312395-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 88** {#anexo2_tab20_lin88} Item/Subitem: 12.6.4 | Código: 312396-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 89** {#anexo2_tab20_lin89} Item/Subitem: 12.6.5 e 12.6.5.1 | Código: 312397-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 90** {#anexo2_tab20_lin90} Item/Subitem: 12.6.6, alínea "a", 12.6.6, alínea "b", 12.6.6, alínea "c" | Código: 312398-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 91** {#anexo2_tab20_lin91} Item/Subitem: 12.6.7 e 12.6.7.1 | Código: 312401-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 92** {#anexo2_tab20_lin92} Item/Subitem: 12.6.8 e 12.6.8.1 | Código: 312402-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 93** {#anexo2_tab20_lin93} Item/Subitem: 12.7.1 | Código: 312403-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 94** {#anexo2_tab20_lin94} Item/Subitem: 12.7.2 | Código: 312404-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 95** {#anexo2_tab20_lin95} Item/Subitem: 12.7.3 | Código: 312405-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 96** {#anexo2_tab20_lin96} Item/Subitem: 12.7.4, alínea "a", 12.7.4, alínea "b" | Código: 312406-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 97** {#anexo2_tab20_lin97} Item/Subitem: 12.7.5 | Código: 312408-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 98** {#anexo2_tab20_lin98} Item/Subitem: 12.7.6 | Código: 312409-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 99** {#anexo2_tab20_lin99} Item/Subitem: 12.7.7, alíneas "a" e "b" | Código: 312410-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 100** {#anexo2_tab20_lin100} Item/Subitem: 12.7.8.1 | Código: 312411-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 101** {#anexo2_tab20_lin101} Item/Subitem: 12.8.1 | Código: 312412-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 102** {#anexo2_tab20_lin102} Item/Subitem: 12.8.1.1 | Código: 312413-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 103** {#anexo2_tab20_lin103} Item/Subitem: 12.8.1.2 | Código: 312414-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 104** {#anexo2_tab20_lin104} Item/Subitem: 12.8.2 | Código: 312415-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 105** {#anexo2_tab20_lin105} Item/Subitem: 12.8.2.1 | Código: 312416-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 106** {#anexo2_tab20_lin106} Item/Subitem: 12.8.3 | Código: 312417-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 107** {#anexo2_tab20_lin107} Item/Subitem: 12.8.4 | Código: 312418-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 108** {#anexo2_tab20_lin108} Item/Subitem: 12.8.5 | Código: 312419-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 109** {#anexo2_tab20_lin109} Item/Subitem: 12.8.6 e 12.8.6.1 | Código: 312420-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 110** {#anexo2_tab20_lin110} Item/Subitem: 12.8.7 | Código: 312421-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 111** {#anexo2_tab20_lin111} Item/Subitem: 12.8.8 | Código: 312422-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 112** {#anexo2_tab20_lin112} Item/Subitem: 12.8.9 e 12.8.9.1 | Código: 312423-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 113** {#anexo2_tab20_lin113} Item/Subitem: 12.8.9.2.1 | Código: 312424-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 114** {#anexo2_tab20_lin114} Item/Subitem: 12.8.9.3 | Código: 312425-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 115** {#anexo2_tab20_lin115} Item/Subitem: 12.9.1 | Código: 312426-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 116** {#anexo2_tab20_lin116} Item/Subitem: 12.9.2 | Código: 312427-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 117** {#anexo2_tab20_lin117} Item/Subitem: 12.10.2 | Código: 412087-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 118** {#anexo2_tab20_lin118} Item/Subitem: 12.10.3 | Código: 312429-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 119** {#anexo2_tab20_lin119} Item/Subitem: 12.10.4 | Código: 312430-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 120** {#anexo2_tab20_lin120} Item/Subitem: 12.11.1 | Código: 312431-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 121** {#anexo2_tab20_lin121} Item/Subitem: 12.11.2, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 312432-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 122** {#anexo2_tab20_lin122} Item/Subitem: 12.11.2.1 | Código: 412088-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 123** {#anexo2_tab20_lin123} Item/Subitem: 12.11.2.2, alínea "a" 12.11.2.2, alínea "b" | Código: 312434-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 124** {#anexo2_tab20_lin124} Item/Subitem: 12.11.3 | Código: 312436-3 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 20, linha 125** {#anexo2_tab20_lin125} Item/Subitem: 12.11.3, alínea "a" | Código: 312437-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 126** {#anexo2_tab20_lin126} Item/Subitem: 12.11.3, alínea "b" | Código: 312438-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 127** {#anexo2_tab20_lin127} Item/Subitem: 12.11.3, alínea "c" | Código: 312439-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 128** {#anexo2_tab20_lin128} Item/Subitem: 12.11.3, alínea "d" | Código: 312440-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 129** {#anexo2_tab20_lin129} Item/Subitem: 12.11.3, alínea "e" | Código: 312441-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 130** {#anexo2_tab20_lin130} Item/Subitem: 12.11.3.1, alínea "a" | Código: 312442-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 131** {#anexo2_tab20_lin131} Item/Subitem: 12.11.3.1, alínea "b" | Código: 312443-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 132** {#anexo2_tab20_lin132} Item/Subitem: 12.11.3.1, alínea "c" | Código: 312444-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 133** {#anexo2_tab20_lin133} Item/Subitem: 12.11.3.1, alínea "d" | Código: 312445-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 134** {#anexo2_tab20_lin134} Item/Subitem: 12.11.3.1, alínea "e" | Código: 312446-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 135** {#anexo2_tab20_lin135} Item/Subitem: 12.11.3.1, alínea "f" | Código: 312447-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 136** {#anexo2_tab20_lin136} Item/Subitem: 12.11.3.2 | Código: 312448-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 137** {#anexo2_tab20_lin137} Item/Subitem: 12.11.3.3 | Código: 312449-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 138** {#anexo2_tab20_lin138} Item/Subitem: 12.11.4.1 | Código: 312450-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 139** {#anexo2_tab20_lin139} Item/Subitem: 12.11.5 | Código: 312451-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 140** {#anexo2_tab20_lin140} Item/Subitem: 12.12.1 | Código: 312452-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 141** {#anexo2_tab20_lin141} Item/Subitem: 12.12.1.2 | Código: 312453-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 142** {#anexo2_tab20_lin142} Item/Subitem: 12.12.1.3 | Código: 312454-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 143** {#anexo2_tab20_lin143} Item/Subitem: 12.12.2, alíneas "a", "b" e "c" | Código: 312455-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 144** {#anexo2_tab20_lin144} Item/Subitem: 12.12.3 | Código: 312456-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 145** {#anexo2_tab20_lin145} Item/Subitem: 12.12.4 e 12.12.4.1 | Código: 312457-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 146** {#anexo2_tab20_lin146} Item/Subitem: 12.12.5 | Código: 312458-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 147** {#anexo2_tab20_lin147} Item/Subitem: 12.12.6, alíneas "a" e "b" | Código: 312459-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 148** {#anexo2_tab20_lin148} Item/Subitem: 12.12.7, alíneas "a", "b", "c", "d" e "e" | Código: 312460-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 149** {#anexo2_tab20_lin149} Item/Subitem: 12.12.7.1, alíneas "a" e "b" | Código: 312461-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 150** {#anexo2_tab20_lin150} Item/Subitem: 12.12.8 e 12.12.8.1 | Código: 312462-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 151** {#anexo2_tab20_lin151} Item/Subitem: 12.13.1, 12.13.2, alíneas "a", "b", "c" e "d", e 12.13.3 | Código: 312463-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 152** {#anexo2_tab20_lin152} Item/Subitem: 12.13.4, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o" e "p | Código: 312464-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 153** {#anexo2_tab20_lin153} Item/Subitem: 12.13.5 e 12.13.5.1 | Código: 312465-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 154** {#anexo2_tab20_lin154} Item/Subitem: 12.13.5.3, alíneas "a", "b", "c", "d", "e" e "f" | Código: 312466-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 155** {#anexo2_tab20_lin155} Item/Subitem: 12.14.1 | Código: 312467-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 156** {#anexo2_tab20_lin156} Item/Subitem: 12.14.2 | Código: 312468-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 157** {#anexo2_tab20_lin157} Item/Subitem: 12.14.3 | Código: 312469-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 158** {#anexo2_tab20_lin158} Item/Subitem: 12.15.1 | Código: 312470-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 159** {#anexo2_tab20_lin159} Item/Subitem: 12.15.1.1 | Código: 312471-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 160** {#anexo2_tab20_lin160} Item/Subitem: 12.15.1.2 | Código: 312472-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 161** {#anexo2_tab20_lin161} Item/Subitem: 12.15.1.3 | Código: 312473-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 20, linha 162** {#anexo2_tab20_lin162} Item/Subitem: 12.15.2 | Código: 312474-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 163** {#anexo2_tab20_lin163} Item/Subitem: 12.16.1 | Código: 312475-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 164** {#anexo2_tab20_lin164} Item/Subitem: 12.16.2 | Código: 312476-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 165** {#anexo2_tab20_lin165} Item/Subitem: 12.16.3 | Código: 312477-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 166** {#anexo2_tab20_lin166} Item/Subitem: 12.16.3.1.1 | Código: 312478-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 167** {#anexo2_tab20_lin167} Item/Subitem: 12.16.3.1.2 | Código: 312479-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 168** {#anexo2_tab20_lin168} Item/Subitem: 12.16.4 | Código: 312480-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 169** {#anexo2_tab20_lin169} Item/Subitem: 12.16.5 | Código: 312481-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 170** {#anexo2_tab20_lin170} Item/Subitem: 12.16.6 | Código: 312482-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 171** {#anexo2_tab20_lin171} Item/Subitem: 12.16.8 e 12.16.8.1 | Código: 312483-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 172** {#anexo2_tab20_lin172} Item/Subitem: 12.16.9 | Código: 312484-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 173** {#anexo2_tab20_lin173} Item/Subitem: 12.16.10 | Código: 312485-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 174** {#anexo2_tab20_lin174} Item/Subitem: 12.16.11 | Código: 312486-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 175** {#anexo2_tab20_lin175} Item/Subitem: 12.16.11.1 e 12.16.11.2 | Código: 312487-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 176** {#anexo2_tab20_lin176} Item/Subitem: 12.17.1 e 12.17.2 | Código: 312488-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 177** {#anexo2_tab20_lin177} Item/Subitem: 12.17.3 | Código: 312489-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 178** {#anexo2_tab20_lin178} Item/Subitem: 12.17.4 | Código: 312490-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 179** {#anexo2_tab20_lin179} Item/Subitem: 12.17.4.1 | Código: 312491-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 180** {#anexo2_tab20_lin180} Item/Subitem: 12.17.4.2 | Código: 312492-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 181** {#anexo2_tab20_lin181} Item/Subitem: 12.17.4.3 | Código: 312493-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 20, linha 182** {#anexo2_tab20_lin182} Item/Subitem: 12.18.1 | Código: 312494-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 20, linha 183** {#anexo2_tab20_lin183} Item/Subitem: 12.18.2 | Código: 312495-9 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 21** {#anexo2_tab21} [[norma-regulamentadora-federal-12-1978|NR-12]] - ANEXO I
+
+- **Anexo II, Tabela 21, linha 1** {#anexo2_tab21_lin1} Item/Subitem: 1, alínea B | Código: 312496-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 21, linha 2** {#anexo2_tab21_lin2} Item/Subitem: 1.1, alínea B | Código: 312497-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 21, linha 3** {#anexo2_tab21_lin3} Item/Subitem: 2, alínea B | Código: 312498-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 21, linha 4** {#anexo2_tab21_lin4} Item/Subitem: 2.1, alínea B | Código: 312499-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 21, linha 5** {#anexo2_tab21_lin5} Item/Subitem: 2.2, alínea B | Código: 312500-9 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 22** {#anexo2_tab22} [[norma-regulamentadora-federal-12-1978|NR-12]] - ANEXO III
+
+- **Anexo II, Tabela 22, linha 1** {#anexo2_tab22_lin1} Item/Subitem: 1 | Código: 312501-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 2** {#anexo2_tab22_lin2} Item/Subitem: 1.4 | Código: 312502-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 3** {#anexo2_tab22_lin3} Item/Subitem: 3 | Código: 312503-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 4** {#anexo2_tab22_lin4} Item/Subitem: 4 | Código: 312504-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 5** {#anexo2_tab22_lin5} Item/Subitem: 5, alínea "a", 5, alínea "b", 5, alínea "c", 5, alínea "d" | Código: 312505-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 6** {#anexo2_tab22_lin6} Item/Subitem: 6 | Código: 312509-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 7** {#anexo2_tab22_lin7} Item/Subitem: 6.1 | Código: 312510-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 8** {#anexo2_tab22_lin8} Item/Subitem: 6.2 | Código: 312511-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 9** {#anexo2_tab22_lin9} Item/Subitem: 7, alínea "a", 7, alínea "b", 7, alínea "c", 7, alínea "d", 7, alínea "e" | Código: 312512-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 10** {#anexo2_tab22_lin10} Item/Subitem: 8 | Código: 312518-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 11** {#anexo2_tab22_lin11} Item/Subitem: 8.1 | Código: 312519-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 12** {#anexo2_tab22_lin12} Item/Subitem: 10, alíneas "a" e "b" | Código: 312520-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 13** {#anexo2_tab22_lin13} Item/Subitem: 10.2 | Código: 312521-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 22, linha 14** {#anexo2_tab22_lin14} Item/Subitem: 11, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 312522-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 22, linha 15** {#anexo2_tab22_lin15} Item/Subitem: 11.2 | Código: 312523-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 22, linha 16** {#anexo2_tab22_lin16} Item/Subitem: 12, alíneas "a", "b", "c", "d" e "e" | Código: 312524-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 22, linha 17** {#anexo2_tab22_lin17} Item/Subitem: 12.2 | Código: 312525-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 22, linha 18** {#anexo2_tab22_lin18} Item/Subitem: 13 | Código: 312526-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 22, linha 19** {#anexo2_tab22_lin19} Item/Subitem: 13.1, alínea "a", 13.1, alínea "b" | Código: 312527-0 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 23** {#anexo2_tab23} [[norma-regulamentadora-federal-12-1978|NR-12]] - ANEXO V
+
+- **Anexo II, Tabela 23, linha 1** {#anexo2_tab23_lin1} Item/Subitem: 1, alíneas "a", "b", "c", "d" e "e" | Código: 312530-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 23, linha 2** {#anexo2_tab23_lin2} Item/Subitem: 1.1 | Código: 312531-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 23, linha 3** {#anexo2_tab23_lin3} Item/Subitem: 2 | Código: 312532-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 23, linha 4** {#anexo2_tab23_lin4} Item/Subitem: 3, alíneas "a", "b", "c" e "d" | Código: 312533-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 23, linha 5** {#anexo2_tab23_lin5} Item/Subitem: 4 | Código: 312534-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 23, linha 6** {#anexo2_tab23_lin6} Item/Subitem: 4.1 | Código: 312535-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 23, linha 7** {#anexo2_tab23_lin7} Item/Subitem: 4.2 | Código: 312536-0 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 23, linha 8** {#anexo2_tab23_lin8} Item/Subitem: 5 | Código: 312537-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 23, linha 9** {#anexo2_tab23_lin9} Item/Subitem: 6 | Código: 312538-6 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 24** {#anexo2_tab24} [[norma-regulamentadora-federal-12-1978|NR-12]] - ANEXO VI
+
+- **Anexo II, Tabela 24, linha 1** {#anexo2_tab24_lin1} Item/Subitem: 1.2.1 | Código: 312539-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 2** {#anexo2_tab24_lin2} Item/Subitem: 2.2 | Código: 312540-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 3** {#anexo2_tab24_lin3} Item/Subitem: 2.3 | Código: 312541-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 4** {#anexo2_tab24_lin4} Item/Subitem: 2.4 | Código: 312542-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 5** {#anexo2_tab24_lin5} Item/Subitem: 2.5 | Código: 312543-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 6** {#anexo2_tab24_lin6} Item/Subitem: 2.6 | Código: 312544-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 24, linha 7** {#anexo2_tab24_lin7} Item/Subitem: 2.7, alíneas "a" e "b" | Código: 312545-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 8** {#anexo2_tab24_lin8} Item/Subitem: 3.2 | Código: 312546-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 9** {#anexo2_tab24_lin9} Item/Subitem: 3.3 | Código: 312547-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 10** {#anexo2_tab24_lin10} Item/Subitem: 3.4 | Código: 312548-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 24, linha 11** {#anexo2_tab24_lin11} Item/Subitem: 3.5 | Código: 312549-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 24, linha 12** {#anexo2_tab24_lin12} Item/Subitem: 3.6 | Código: 312550-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 24, linha 13** {#anexo2_tab24_lin13} Item/Subitem: 3.7 | Código: 312551-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 14** {#anexo2_tab24_lin14} Item/Subitem: 3.8 | Código: 312552-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 15** {#anexo2_tab24_lin15} Item/Subitem: 3.9 | Código: 312553-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 24, linha 16** {#anexo2_tab24_lin16} Item/Subitem: 3.10 | Código: 312554-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 24, linha 17** {#anexo2_tab24_lin17} Item/Subitem: 3.11 | Código: 312555-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 24, linha 18** {#anexo2_tab24_lin18} Item/Subitem: 3.11.1 | Código: 312556-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 24, linha 19** {#anexo2_tab24_lin19} Item/Subitem: 3.11.2 | Código: 312557-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 24, linha 20** {#anexo2_tab24_lin20} Item/Subitem: 4.2 | Código: 312558-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 21** {#anexo2_tab24_lin21} Item/Subitem: 4.3 | Código: 312559-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 22** {#anexo2_tab24_lin22} Item/Subitem: 4.4 | Código: 312560-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 23** {#anexo2_tab24_lin23} Item/Subitem: 4.4.1 | Código: 312561-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 24** {#anexo2_tab24_lin24} Item/Subitem: 4.4.2 | Código: 312562-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 25** {#anexo2_tab24_lin25} Item/Subitem: 4.5 | Código: 312563-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 26** {#anexo2_tab24_lin26} Item/Subitem: 4.6 | Código: 312564-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 27** {#anexo2_tab24_lin27} Item/Subitem: 5.1.1 | Código: 312565-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 28** {#anexo2_tab24_lin28} Item/Subitem: 6.2 | Código: 312566-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 29** {#anexo2_tab24_lin29} Item/Subitem: 6.2.1 | Código: 312567-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 30** {#anexo2_tab24_lin30} Item/Subitem: 6.2.1.1 | Código: 312568-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 31** {#anexo2_tab24_lin31} Item/Subitem: 6.2.1.2 | Código: 312569-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 32** {#anexo2_tab24_lin32} Item/Subitem: 6.3 | Código: 312570-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 33** {#anexo2_tab24_lin33} Item/Subitem: 7.2 | Código: 312571-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 34** {#anexo2_tab24_lin34} Item/Subitem: 7.2.1 | Código: 312572-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 35** {#anexo2_tab24_lin35} Item/Subitem: 7.2.1.1 | Código: 312573-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 36** {#anexo2_tab24_lin36} Item/Subitem: 7.2.1.2 | Código: 312574-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 24, linha 37** {#anexo2_tab24_lin37} Item/Subitem: 7.3 | Código: 312575-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 38** {#anexo2_tab24_lin38} Item/Subitem: 8.2 | Código: 312576-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 39** {#anexo2_tab24_lin39} Item/Subitem: 8.2.1 | Código: 312577-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 40** {#anexo2_tab24_lin40} Item/Subitem: 8.2.1.1 | Código: 312578-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 41** {#anexo2_tab24_lin41} Item/Subitem: 8.2.3 | Código: 312579-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 24, linha 42** {#anexo2_tab24_lin42} Item/Subitem: 9.2 | Código: 312580-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 43** {#anexo2_tab24_lin43} Item/Subitem: 9.2.1 | Código: 312581-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 44** {#anexo2_tab24_lin44} Item/Subitem: 9.2.2 | Código: 312582-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 45** {#anexo2_tab24_lin45} Item/Subitem: 9.2.2.1 | Código: 312583-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 46** {#anexo2_tab24_lin46} Item/Subitem: 9.3 | Código: 312584-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 24, linha 47** {#anexo2_tab24_lin47} Item/Subitem: 9.3.1 | Código: 312585-8 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 25** {#anexo2_tab25} [[norma-regulamentadora-federal-12-1978|NR-12]] - ANEXO VII
+
+- **Anexo II, Tabela 25, linha 1** {#anexo2_tab25_lin1} Item/Subitem: 1.1.1 | Código: 312586-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 2** {#anexo2_tab25_lin2} Item/Subitem: 1.5 | Código: 312587-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 3** {#anexo2_tab25_lin3} Item/Subitem: 2.2 | Código: 312588-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 4** {#anexo2_tab25_lin4} Item/Subitem: 2.3 | Código: 312589-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 5** {#anexo2_tab25_lin5} Item/Subitem: 2.3.1 | Código: 312590-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 6** {#anexo2_tab25_lin6} Item/Subitem: 2.4 | Código: 312591-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 7** {#anexo2_tab25_lin7} Item/Subitem: 2.5 | Código: 312592-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 8** {#anexo2_tab25_lin8} Item/Subitem: 2.5.1 | Código: 312593-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 9** {#anexo2_tab25_lin9} Item/Subitem: 2.5.2 | Código: 312594-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 10** {#anexo2_tab25_lin10} Item/Subitem: 2.6 | Código: 312595-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 11** {#anexo2_tab25_lin11} Item/Subitem: 2.7 | Código: 312596-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 12** {#anexo2_tab25_lin12} Item/Subitem: 2.8 | Código: 312597-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 13** {#anexo2_tab25_lin13} Item/Subitem: 2.9 | Código: 312598-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 25, linha 14** {#anexo2_tab25_lin14} Item/Subitem: 2.10 | Código: 312599-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 15** {#anexo2_tab25_lin15} Item/Subitem: 3.2 | Código: 312600-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 16** {#anexo2_tab25_lin16} Item/Subitem: 3.3 | Código: 312601-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 17** {#anexo2_tab25_lin17} Item/Subitem: 3.4 | Código: 312602-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 18** {#anexo2_tab25_lin18} Item/Subitem: 4.2 | Código: 312603-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 19** {#anexo2_tab25_lin19} Item/Subitem: 4.3 | Código: 312604-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 25, linha 20** {#anexo2_tab25_lin20} Item/Subitem: 4.4 | Código: 312605-6 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 26** {#anexo2_tab26} [[norma-regulamentadora-federal-12-1978|NR-12]] - ANEXO VIII
+
+- **Anexo II, Tabela 26, linha 1** {#anexo2_tab26_lin1} Item/Subitem: 1.3.1, alínea "a" | Código: 312606-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 2** {#anexo2_tab26_lin2} Item/Subitem: 1.3.1, alínea "b" | Código: 312607-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 3** {#anexo2_tab26_lin3} Item/Subitem: 1.3.1, alínea "c" | Código: 312608-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 4** {#anexo2_tab26_lin4} Item/Subitem: 1.3.1, alínea "d" | Código: 312609-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 5** {#anexo2_tab26_lin5} Item/Subitem: 1.5 | Código: 312610-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 6** {#anexo2_tab26_lin6} Item/Subitem: 2.1, alínea "a" | Código: 312611-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 7** {#anexo2_tab26_lin7} Item/Subitem: 2.1, alínea "b" | Código: 312612-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 8** {#anexo2_tab26_lin8} Item/Subitem: 2.1, alínea "c" | Código: 312613-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 9** {#anexo2_tab26_lin9} Item/Subitem: 2.1.1 | Código: 312614-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 10** {#anexo2_tab26_lin10} Item/Subitem: 2.1.2 | Código: 312615-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 11** {#anexo2_tab26_lin11} Item/Subitem: 2.1.3 | Código: 312616-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 12** {#anexo2_tab26_lin12} Item/Subitem: 2.1.4 | Código: 312617-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 13** {#anexo2_tab26_lin13} Item/Subitem: 2.1.4.1 | Código: 312618-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 14** {#anexo2_tab26_lin14} Item/Subitem: 2.2, alíneas "a" e "b" | Código: 312619-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 15** {#anexo2_tab26_lin15} Item/Subitem: 2.3, alíneas "a", "b" e "c" | Código: 312620-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 16** {#anexo2_tab26_lin16} Item/Subitem: 2.4 | Código: 312621-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 17** {#anexo2_tab26_lin17} Item/Subitem: 2.4.1 | Código: 312622-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 18** {#anexo2_tab26_lin18} Item/Subitem: 2.4.1.1 | Código: 312623-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 19** {#anexo2_tab26_lin19} Item/Subitem: 2.4.2 | Código: 312624-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 20** {#anexo2_tab26_lin20} Item/Subitem: 2.4.3 | Código: 312625-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 21** {#anexo2_tab26_lin21} Item/Subitem: 2.4.4 | Código: 312626-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 22** {#anexo2_tab26_lin22} Item/Subitem: 2.4.6 | Código: 312627-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 23** {#anexo2_tab26_lin23} Item/Subitem: 2.5 e 2.5.1 | Código: 312628-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 24** {#anexo2_tab26_lin24} Item/Subitem: 2.5.2 | Código: 312629-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 25** {#anexo2_tab26_lin25} Item/Subitem: 2.5.2.1 | Código: 312630-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 26** {#anexo2_tab26_lin26} Item/Subitem: 2.5.3 | Código: 312631-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 27** {#anexo2_tab26_lin27} Item/Subitem: 2.5.4 | Código: 312632-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 28** {#anexo2_tab26_lin28} Item/Subitem: 2.5.5 | Código: 312633-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 29** {#anexo2_tab26_lin29} Item/Subitem: 2.6 | Código: 312634-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 30** {#anexo2_tab26_lin30} Item/Subitem: 2.6.1 | Código: 312635-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 31** {#anexo2_tab26_lin31} Item/Subitem: 2.6.2 | Código: 312636-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 32** {#anexo2_tab26_lin32} Item/Subitem: 2.6.3 | Código: 312637-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 33** {#anexo2_tab26_lin33} Item/Subitem: 2.6.4 | Código: 312638-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 34** {#anexo2_tab26_lin34} Item/Subitem: 2.6.4.1 | Código: 312639-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 35** {#anexo2_tab26_lin35} Item/Subitem: 2.6.5 | Código: 312640-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 36** {#anexo2_tab26_lin36} Item/Subitem: 2.7 | Código: 312641-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 37** {#anexo2_tab26_lin37} Item/Subitem: 2.7.1 | Código: 312642-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 38** {#anexo2_tab26_lin38} Item/Subitem: 2.7.2 | Código: 312643-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 39** {#anexo2_tab26_lin39} Item/Subitem: 2.7.3 | Código: 312644-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 40** {#anexo2_tab26_lin40} Item/Subitem: 2.8 | Código: 312645-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 41** {#anexo2_tab26_lin41} Item/Subitem: 2.8.1 | Código: 312646-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 42** {#anexo2_tab26_lin42} Item/Subitem: 2.8.1.1 | Código: 312647-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 43** {#anexo2_tab26_lin43} Item/Subitem: 2.8.2 | Código: 312648-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 44** {#anexo2_tab26_lin44} Item/Subitem: 2.9 | Código: 312649-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 45** {#anexo2_tab26_lin45} Item/Subitem: 2.9.1 | Código: 312650-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 46** {#anexo2_tab26_lin46} Item/Subitem: 2.9.2 | Código: 312651-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 47** {#anexo2_tab26_lin47} Item/Subitem: 2.9.3 | Código: 312652-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 48** {#anexo2_tab26_lin48} Item/Subitem: 2.9.3.1 | Código: 312653-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 49** {#anexo2_tab26_lin49} Item/Subitem: 2.10 | Código: 312654-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 50** {#anexo2_tab26_lin50} Item/Subitem: 2.10.1 | Código: 312655-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 51** {#anexo2_tab26_lin51} Item/Subitem: 2.10.2 | Código: 312656-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 52** {#anexo2_tab26_lin52} Item/Subitem: 2.11 | Código: 312657-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 53** {#anexo2_tab26_lin53} Item/Subitem: 2.11.1 | Código: 312658-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 54** {#anexo2_tab26_lin54} Item/Subitem: 2.11.2, alíneas "a", "b" e "c" | Código: 312659-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 55** {#anexo2_tab26_lin55} Item/Subitem: 2.11.3 | Código: 312660-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 56** {#anexo2_tab26_lin56} Item/Subitem: 2.12, alíneas "a", "b", "c", "d" e "e" | Código: 312661-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 57** {#anexo2_tab26_lin57} Item/Subitem: 2.12.1 | Código: 312662-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 58** {#anexo2_tab26_lin58} Item/Subitem: 3.1.1 | Código: 312663-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 59** {#anexo2_tab26_lin59} Item/Subitem: 3.1.2 | Código: 312664-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 60** {#anexo2_tab26_lin60} Item/Subitem: 3.2.1 | Código: 312665-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 61** {#anexo2_tab26_lin61} Item/Subitem: 3.3.1, 2.4 e 2.5 | Código: 312666-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 62** {#anexo2_tab26_lin62} Item/Subitem: 3.3.1.1 | Código: 312667-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 63** {#anexo2_tab26_lin63} Item/Subitem: 3.3.1.2 | Código: 312668-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 64** {#anexo2_tab26_lin64} Item/Subitem: 3.3.1.3 | Código: 312669-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 65** {#anexo2_tab26_lin65} Item/Subitem: 3.3.1.4 | Código: 312670-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 66** {#anexo2_tab26_lin66} Item/Subitem: 3.3.2 | Código: 312671-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 67** {#anexo2_tab26_lin67} Item/Subitem: 3.3.2.1 | Código: 312672-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 68** {#anexo2_tab26_lin68} Item/Subitem: 3.3.2.1.1 | Código: 312673-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 69** {#anexo2_tab26_lin69} Item/Subitem: 3.3.2.2 | Código: 312674-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 70** {#anexo2_tab26_lin70} Item/Subitem: 3.3.2.3 | Código: 312675-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 71** {#anexo2_tab26_lin71} Item/Subitem: 3.3.2.3.1 | Código: 312676-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 72** {#anexo2_tab26_lin72} Item/Subitem: 3.3.2.4 | Código: 312677-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 73** {#anexo2_tab26_lin73} Item/Subitem: 4.1.1 | Código: 312678-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 74** {#anexo2_tab26_lin74} Item/Subitem: 4.1.2 | Código: 312679-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 75** {#anexo2_tab26_lin75} Item/Subitem: 4.1.2.1 | Código: 312680-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 76** {#anexo2_tab26_lin76} Item/Subitem: 4.1.2.1, alínea "a" | Código: 312681-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 77** {#anexo2_tab26_lin77} Item/Subitem: 4.1.2.1, alínea "b" | Código: 312682-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 78** {#anexo2_tab26_lin78} Item/Subitem: 4.1.2.1.1 | Código: 312683-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 79** {#anexo2_tab26_lin79} Item/Subitem: 4.1.2.1.1.1 | Código: 312684-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 80** {#anexo2_tab26_lin80} Item/Subitem: 4.1.2.1.1.2 | Código: 312685-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 81** {#anexo2_tab26_lin81} Item/Subitem: 4.1.2.1.1.3 | Código: 312686-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 82** {#anexo2_tab26_lin82} Item/Subitem: 4.1.2.1.1.4 | Código: 312687-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 83** {#anexo2_tab26_lin83} Item/Subitem: 4.1.2.1.1.5, alínea "a" | Código: 312688-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 84** {#anexo2_tab26_lin84} Item/Subitem: 4.1.2.1.1.5, alínea "b" | Código: 312689-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 85** {#anexo2_tab26_lin85} Item/Subitem: 4.1.2.1.1.5, alínea "c" | Código: 312690-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 86** {#anexo2_tab26_lin86} Item/Subitem: 4.1.2.1.1.5, alínea "d" | Código: 312691-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 87** {#anexo2_tab26_lin87} Item/Subitem: 4.1.2.1.1.6 | Código: 312692-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 88** {#anexo2_tab26_lin88} Item/Subitem: 4.1.2.1.1.7 | Código: 312693-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 89** {#anexo2_tab26_lin89} Item/Subitem: 4.1.2.1.1.8 | Código: 312694-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 90** {#anexo2_tab26_lin90} Item/Subitem: 4.1.2.1.1.8.1, alíneas "a", "b", "c" e "d" | Código: 312695-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 91** {#anexo2_tab26_lin91} Item/Subitem: 4.1.2.1.1.8.2 | Código: 312696-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 92** {#anexo2_tab26_lin92} Item/Subitem: 4.1.2.1.1.9 | Código: 312697-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 93** {#anexo2_tab26_lin93} Item/Subitem: 4.1.2.1.1.10 | Código: 312698-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 94** {#anexo2_tab26_lin94} Item/Subitem: 4.1.2.1.1.10.1 | Código: 312699-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 26, linha 95** {#anexo2_tab26_lin95} Item/Subitem: 4.1.2.1.1.11 | Código: 312700-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 96** {#anexo2_tab26_lin96} Item/Subitem: 4.1.2.1.2 | Código: 312701-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 97** {#anexo2_tab26_lin97} Item/Subitem: 4.1.2.2, alíneas "a", "b" e "c" | Código: 312702-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 98** {#anexo2_tab26_lin98} Item/Subitem: 4.1.2.3 | Código: 312703-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 99** {#anexo2_tab26_lin99} Item/Subitem: 4.1.2.4 | Código: 312704-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 100** {#anexo2_tab26_lin100} Item/Subitem: 4.1.2.5 | Código: 312705-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 101** {#anexo2_tab26_lin101} Item/Subitem: 4.1.3 | Código: 312706-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 102** {#anexo2_tab26_lin102} Item/Subitem: 4.2 | Código: 312707-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 103** {#anexo2_tab26_lin103} Item/Subitem: 4.3 | Código: 312708-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 104** {#anexo2_tab26_lin104} Item/Subitem: 5.2, alíneas "a", "b" e "c" | Código: 312709-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 105** {#anexo2_tab26_lin105} Item/Subitem: 5.2.1 | Código: 312710-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 106** {#anexo2_tab26_lin106} Item/Subitem: 5.3.1 | Código: 312711-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 107** {#anexo2_tab26_lin107} Item/Subitem: 5.3.2 | Código: 312712-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 108** {#anexo2_tab26_lin108} Item/Subitem: 5.4, alínea "a" | Código: 312713-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 109** {#anexo2_tab26_lin109} Item/Subitem: 5.4, alínea "b" | Código: 312714-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 110** {#anexo2_tab26_lin110} Item/Subitem: 5.4, alínea "c" | Código: 312715-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 111** {#anexo2_tab26_lin111} Item/Subitem: 5.5, alínea "a" | Código: 312716-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 112** {#anexo2_tab26_lin112} Item/Subitem: 5.5, alínea "b" | Código: 312717-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 113** {#anexo2_tab26_lin113} Item/Subitem: 5.5, alínea "c" | Código: 312718-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 114** {#anexo2_tab26_lin114} Item/Subitem: 6.2 | Código: 312719-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 115** {#anexo2_tab26_lin115} Item/Subitem: 6.2.1 | Código: 312720-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 116** {#anexo2_tab26_lin116} Item/Subitem: 6.2.2 | Código: 312721-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 117** {#anexo2_tab26_lin117} Item/Subitem: 6.3 | Código: 312722-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 118** {#anexo2_tab26_lin118} Item/Subitem: 6.4 | Código: 312723-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 119** {#anexo2_tab26_lin119} Item/Subitem: 6.4.1 | Código: 312724-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 120** {#anexo2_tab26_lin120} Item/Subitem: 6.4.1.1 | Código: 312725-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 121** {#anexo2_tab26_lin121} Item/Subitem: 6.4.2 | Código: 312726-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 122** {#anexo2_tab26_lin122} Item/Subitem: 6.4.3 | Código: 312727-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 123** {#anexo2_tab26_lin123} Item/Subitem: 7.2 | Código: 312728-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 124** {#anexo2_tab26_lin124} Item/Subitem: 7.3 | Código: 312729-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 125** {#anexo2_tab26_lin125} Item/Subitem: 7.3.1 | Código: 312730-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 126** {#anexo2_tab26_lin126} Item/Subitem: 7.3.2 | Código: 312731-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 127** {#anexo2_tab26_lin127} Item/Subitem: 7.4, alínea "a" | Código: 312732-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 128** {#anexo2_tab26_lin128} Item/Subitem: 7.4, alínea "b" | Código: 312733-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 129** {#anexo2_tab26_lin129} Item/Subitem: 7.4, alínea "c" | Código: 312734-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 130** {#anexo2_tab26_lin130} Item/Subitem: 7.5 | Código: 312735-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 131** {#anexo2_tab26_lin131} Item/Subitem: 8.1, alíneas "a", "b" e "c" | Código: 312736-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 26, linha 132** {#anexo2_tab26_lin132} Item/Subitem: 9.1 | Código: 312737-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 133** {#anexo2_tab26_lin133} Item/Subitem: 9.2 | Código: 312738-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 26, linha 134** {#anexo2_tab26_lin134} Item/Subitem: 9.3 | Código: 312739-7 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 27** {#anexo2_tab27} [[norma-regulamentadora-federal-12-1978|NR-12]] - ANEXO IX
+
+- **Anexo II, Tabela 27, linha 1** {#anexo2_tab27_lin1} Item/Subitem: 1.2.1.1 | Código: 312740-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 2** {#anexo2_tab27_lin2} Item/Subitem: 1.2.1.1.1 | Código: 312741-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 3** {#anexo2_tab27_lin3} Item/Subitem: 1.2.1.2 | Código: 312742-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 4** {#anexo2_tab27_lin4} Item/Subitem: 1.2.1.2.1 | Código: 312743-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 5** {#anexo2_tab27_lin5} Item/Subitem: 1.2.1.3 | Código: 312744-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 6** {#anexo2_tab27_lin6} Item/Subitem: 1.2.1.4 | Código: 312745-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 7** {#anexo2_tab27_lin7} Item/Subitem: 1.2.1.4.1 | Código: 312746-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 8** {#anexo2_tab27_lin8} Item/Subitem: 1.2.1.5 | Código: 312747-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 9** {#anexo2_tab27_lin9} Item/Subitem: 1.2.1.6 | Código: 312748-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 10** {#anexo2_tab27_lin10} Item/Subitem: 1.2.1.6.1 | Código: 312749-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 11** {#anexo2_tab27_lin11} Item/Subitem: 1.2.1.6.2 | Código: 312750-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 12** {#anexo2_tab27_lin12} Item/Subitem: 1.2.1.6.3.1 | Código: 312751-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 13** {#anexo2_tab27_lin13} Item/Subitem: 1.2.1.6.3.2 | Código: 312752-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 14** {#anexo2_tab27_lin14} Item/Subitem: 1.2.1.7, alínea "a" | Código: 312753-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 15** {#anexo2_tab27_lin15} Item/Subitem: 1.2.1.7, alínea "b" | Código: 312754-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 16** {#anexo2_tab27_lin16} Item/Subitem: 1.2.1.7, alínea "c" | Código: 312755-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 17** {#anexo2_tab27_lin17} Item/Subitem: 1.2.1.7, alínea "d" | Código: 312756-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 18** {#anexo2_tab27_lin18} Item/Subitem: 1.2.1.8.2, alíneas "a", "b" e "c" | Código: 312757-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 19** {#anexo2_tab27_lin19} Item/Subitem: 1.2.1.8.3 | Código: 312758-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 20** {#anexo2_tab27_lin20} Item/Subitem: 1.2.1.8.3.1 | Código: 312759-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 21** {#anexo2_tab27_lin21} Item/Subitem: 1.2.1.8.4 | Código: 312760-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 22** {#anexo2_tab27_lin22} Item/Subitem: 1.2.1.8.4.1, alínea "a" | Código: 312761-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 23** {#anexo2_tab27_lin23} Item/Subitem: 1.2.1.8.4.1, alínea "b" | Código: 312762-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 24** {#anexo2_tab27_lin24} Item/Subitem: 1.2.1.8.4.1, alínea "c" | Código: 312763-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 25** {#anexo2_tab27_lin25} Item/Subitem: 1.2.1.8.5 | Código: 312764-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 26** {#anexo2_tab27_lin26} Item/Subitem: 1.2.1.8.5.1 | Código: 312765-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 27** {#anexo2_tab27_lin27} Item/Subitem: 1.2.2.1 | Código: 312766-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 28** {#anexo2_tab27_lin28} Item/Subitem: 1.2.2.2 | Código: 312767-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 29** {#anexo2_tab27_lin29} Item/Subitem: 1.2.2.3 | Código: 312768-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 30** {#anexo2_tab27_lin30} Item/Subitem: 1.2.3.1 | Código: 312769-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 31** {#anexo2_tab27_lin31} Item/Subitem: 1.2.3.2 | Código: 312770-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 32** {#anexo2_tab27_lin32} Item/Subitem: 1.2.3.3 | Código: 312771-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 33** {#anexo2_tab27_lin33} Item/Subitem: 1.2.3.4 | Código: 312772-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 34** {#anexo2_tab27_lin34} Item/Subitem: 1.2.4.1 | Código: 312773-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 35** {#anexo2_tab27_lin35} Item/Subitem: 1.2.4.3 | Código: 312774-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 36** {#anexo2_tab27_lin36} Item/Subitem: 1.2.4.3.1 | Código: 312775-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 37** {#anexo2_tab27_lin37} Item/Subitem: 1.2.4.4 | Código: 312776-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 38** {#anexo2_tab27_lin38} Item/Subitem: 1.2.5.1 | Código: 312777-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 39** {#anexo2_tab27_lin39} Item/Subitem: 1.2.5.1.1 | Código: 312778-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 40** {#anexo2_tab27_lin40} Item/Subitem: 1.2.6.2 | Código: 312779-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 41** {#anexo2_tab27_lin41} Item/Subitem: 1.2.6.2.1 | Código: 312780-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 42** {#anexo2_tab27_lin42} Item/Subitem: 1.2.6.2.2 | Código: 312781-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 43** {#anexo2_tab27_lin43} Item/Subitem: 1.2.6.3 | Código: 312782-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 44** {#anexo2_tab27_lin44} Item/Subitem: 1.2.6.3.1 | Código: 312783-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 45** {#anexo2_tab27_lin45} Item/Subitem: 1.2.6.3.2 | Código: 312784-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 46** {#anexo2_tab27_lin46} Item/Subitem: 1.2.6.3.3, alínea "a" | Código: 312785-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 47** {#anexo2_tab27_lin47} Item/Subitem: 1.2.6.3.3, alínea "b" | Código: 312786-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 48** {#anexo2_tab27_lin48} Item/Subitem: 1.2.6.3.3, alínea "c" | Código: 312787-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 49** {#anexo2_tab27_lin49} Item/Subitem: 1.2.6.3.4 | Código: 312788-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 50** {#anexo2_tab27_lin50} Item/Subitem: 1.2.6.3.5 | Código: 312789-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 51** {#anexo2_tab27_lin51} Item/Subitem: 1.2.7.1 | Código: 312790-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 52** {#anexo2_tab27_lin52} Item/Subitem: 1.2.7.1.1 | Código: 312791-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 53** {#anexo2_tab27_lin53} Item/Subitem: 1.2.7.2 | Código: 312792-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 54** {#anexo2_tab27_lin54} Item/Subitem: 1.2.7.2.1 | Código: 312793-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 55** {#anexo2_tab27_lin55} Item/Subitem: 1.2.7.2.1.1 | Código: 312794-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 56** {#anexo2_tab27_lin56} Item/Subitem: 1.2.7.2.1.2 | Código: 312795-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 57** {#anexo2_tab27_lin57} Item/Subitem: 1.2.7.3, alíneas "a" e "b" | Código: 312796-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 58** {#anexo2_tab27_lin58} Item/Subitem: 1.2.8.1 | Código: 312797-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 59** {#anexo2_tab27_lin59} Item/Subitem: 1.2.8.2 | Código: 312798-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 60** {#anexo2_tab27_lin60} Item/Subitem: 1.2.9.1 | Código: 312799-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 61** {#anexo2_tab27_lin61} Item/Subitem: 1.2.9.2 | Código: 312800-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 62** {#anexo2_tab27_lin62} Item/Subitem: 1.2.10.1 | Código: 312801-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 63** {#anexo2_tab27_lin63} Item/Subitem: 1.2.10.2 | Código: 312802-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 27, linha 64** {#anexo2_tab27_lin64} Item/Subitem: 1.2.11.1, alínea "a" | Código: 312803-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 65** {#anexo2_tab27_lin65} Item/Subitem: 1.2.11.1, alínea "b" | Código: 312804-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 66** {#anexo2_tab27_lin66} Item/Subitem: 1.2.11.1, alínea "c" | Código: 312805-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 27, linha 67** {#anexo2_tab27_lin67} Item/Subitem: 1.2.11.1, alínea "d" | Código: 312806-7 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 28** {#anexo2_tab28} [[norma-regulamentadora-federal-12-1978|NR-12]] - ANEXO X
+
+- **Anexo II, Tabela 28, linha 1** {#anexo2_tab28_lin1} Item/Subitem: 2.1, alíneas "a", "b" e "c" | Código: 312807-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 2** {#anexo2_tab28_lin2} Item/Subitem: 2.2, alíneas "a", "b", "c", "d" e "e" | Código: 312808-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 3** {#anexo2_tab28_lin3} Item/Subitem: 3.1, alíneas "a", "b", "c", "d" e "e" | Código: 312809-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 4** {#anexo2_tab28_lin4} Item/Subitem: 3.2 | Código: 312810-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 5** {#anexo2_tab28_lin5} Item/Subitem: 3.3 | Código: 312811-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 6** {#anexo2_tab28_lin6} Item/Subitem: 4.1, alíneas "a", "b", "c" e "d" | Código: 312812-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 7** {#anexo2_tab28_lin7} Item/Subitem: 4.2 | Código: 312813-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 8** {#anexo2_tab28_lin8} Item/Subitem: 5.1, alíneas "a" e "b" | Código: 312814-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 9** {#anexo2_tab28_lin9} Item/Subitem: 5.3 | Código: 312815-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 10** {#anexo2_tab28_lin10} Item/Subitem: 5.5 | Código: 312816-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 11** {#anexo2_tab28_lin11} Item/Subitem: 5.6 | Código: 312817-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 12** {#anexo2_tab28_lin12} Item/Subitem: 6.1, alíneas "a", "b" e "c" | Código: 312818-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 13** {#anexo2_tab28_lin13} Item/Subitem: 7.1, alíneas "a" e "b" | Código: 312819-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 14** {#anexo2_tab28_lin14} Item/Subitem: 7.3 | Código: 312820-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 15** {#anexo2_tab28_lin15} Item/Subitem: 8.1, alíneas "a", "b", "c", "d" e "e" | Código: 312821-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 16** {#anexo2_tab28_lin16} Item/Subitem: 8.2 | Código: 312822-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 17** {#anexo2_tab28_lin17} Item/Subitem: 8.3 | Código: 312823-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 18** {#anexo2_tab28_lin18} Item/Subitem: 9.1, alíneas "a", "b" e "c" | Código: 312824-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 19** {#anexo2_tab28_lin19} Item/Subitem: 9.2 | Código: 312825-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 20** {#anexo2_tab28_lin20} Item/Subitem: 10.1, alíneas "a", "b", "c" e "d" | Código: 312826-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 21** {#anexo2_tab28_lin21} Item/Subitem: 10.2 | Código: 312827-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 22** {#anexo2_tab28_lin22} Item/Subitem: 11.1, alíneas "a", "b", "c", "d" e "e" | Código: 312828-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 23** {#anexo2_tab28_lin23} Item/Subitem: 12.1, alíneas "a", "b" e "c" | Código: 312829-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 24** {#anexo2_tab28_lin24} Item/Subitem: 13.1, alíneas "a", "b", "c" e "d" | Código: 312830-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 25** {#anexo2_tab28_lin25} Item/Subitem: 14.1, alíneas "a", "b", "c" e "d" | Código: 312831-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 26** {#anexo2_tab28_lin26} Item/Subitem: 14.1.1 | Código: 312832-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 27** {#anexo2_tab28_lin27} Item/Subitem: 15.1, alíneas "a", "b", "c", "d" e "e" | Código: 312833-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 28** {#anexo2_tab28_lin28} Item/Subitem: 16.1, alíneas "a", "b", "c" e "d" | Código: 312834-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 29** {#anexo2_tab28_lin29} Item/Subitem: 16.2 | Código: 312835-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 30** {#anexo2_tab28_lin30} Item/Subitem: 17.1.1, alíneas "a", "b", "c" e "d" | Código: 312836-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 31** {#anexo2_tab28_lin31} Item/Subitem: 17.1.2, alíneas "a", "b" e "c" | Código: 312837-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 32** {#anexo2_tab28_lin32} Item/Subitem: 17.3 | Código: 312838-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 33** {#anexo2_tab28_lin33} Item/Subitem: 17.5 | Código: 312839-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 34** {#anexo2_tab28_lin34} Item/Subitem: 17.7 | Código: 312840-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 35** {#anexo2_tab28_lin35} Item/Subitem: 17.8 | Código: 312841-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 36** {#anexo2_tab28_lin36} Item/Subitem: 18.1, alíneas "a" e "b" | Código: 312842-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 37** {#anexo2_tab28_lin37} Item/Subitem: 18.2 | Código: 312843-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 38** {#anexo2_tab28_lin38} Item/Subitem: 19.1, alíneas "a", "b" e "c" | Código: 312844-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 39** {#anexo2_tab28_lin39} Item/Subitem: 19.2, alíneas "a" e "b" | Código: 312845-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 40** {#anexo2_tab28_lin40} Item/Subitem: 19.3 | Código: 312846-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 28, linha 41** {#anexo2_tab28_lin41} Item/Subitem: 19.4, alíneas "a" e "b" | Código: 312847-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 42** {#anexo2_tab28_lin42} Item/Subitem: 20.1, alíneas "a", "b", "c" e "d" | Código: 312848-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 43** {#anexo2_tab28_lin43} Item/Subitem: 20.3.1 | Código: 312849-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 44** {#anexo2_tab28_lin44} Item/Subitem: 21.1, alíneas "a", "b" e "c" | Código: 312850-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 45** {#anexo2_tab28_lin45} Item/Subitem: 22.1, alíneas "a" e "b" | Código: 312851-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 46** {#anexo2_tab28_lin46} Item/Subitem: 23.1, alíneas "a" e "b" | Código: 312852-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 47** {#anexo2_tab28_lin47} Item/Subitem: 23.3 | Código: 312853-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 48** {#anexo2_tab28_lin48} Item/Subitem: 24.1, alíneas "a", "b" e "c" | Código: 312854-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 49** {#anexo2_tab28_lin49} Item/Subitem: 24.2 | Código: 312855-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 50** {#anexo2_tab28_lin50} Item/Subitem: 25.1, alíneas "a", "b" e "c" | Código: 312856-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 51** {#anexo2_tab28_lin51} Item/Subitem: 26.1, alíneas "a", "b" e "c" | Código: 312857-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 52** {#anexo2_tab28_lin52} Item/Subitem: 27.1, alíneas "a" e "b" | Código: 312858-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 53** {#anexo2_tab28_lin53} Item/Subitem: 27.2 | Código: 312859-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 54** {#anexo2_tab28_lin54} Item/Subitem: 27.3.1 | Código: 312860-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 55** {#anexo2_tab28_lin55} Item/Subitem: 27.3.2 | Código: 312861-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 56** {#anexo2_tab28_lin56} Item/Subitem: 28.1 | Código: 312862-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 57** {#anexo2_tab28_lin57} Item/Subitem: 28.2, alíneas "a" e "b" | Código: 312863-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 58** {#anexo2_tab28_lin58} Item/Subitem: 29.1, alíneas "a", "b", "c" e "d" | Código: 312864-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 59** {#anexo2_tab28_lin59} Item/Subitem: 30.1 | Código: 312865-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 60** {#anexo2_tab28_lin60} Item/Subitem: 30.3 | Código: 312866-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 61** {#anexo2_tab28_lin61} Item/Subitem: 30.4 | Código: 312867-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 62** {#anexo2_tab28_lin62} Item/Subitem: 31.1, alíneas "a", "b" e "c" | Código: 312868-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 28, linha 63** {#anexo2_tab28_lin63} Item/Subitem: 31.2 | Código: 312869-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 64** {#anexo2_tab28_lin64} Item/Subitem: 32.1 | Código: 312870-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 28, linha 65** {#anexo2_tab28_lin65} Item/Subitem: 32.2 | Código: 312871-7 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 29** {#anexo2_tab29} [[norma-regulamentadora-federal-12-1978|NR-12]] - ANEXO XI
+
+- **Anexo II, Tabela 29, linha 1** {#anexo2_tab29_lin1} Item/Subitem: 2 | Código: 312872-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 2** {#anexo2_tab29_lin2} Item/Subitem: 3, alíneas "a", "b", "c", "d" e "e" | Código: 312873-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 3** {#anexo2_tab29_lin3} Item/Subitem: 4 | Código: 312874-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 4** {#anexo2_tab29_lin4} Item/Subitem: 5 | Código: 312875-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 5** {#anexo2_tab29_lin5} Item/Subitem: 6 e 6.1 | Código: 312876-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 6** {#anexo2_tab29_lin6} Item/Subitem: 6.1.1 | Código: 312877-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 7** {#anexo2_tab29_lin7} Item/Subitem: 6.3.1 | Código: 312878-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 8** {#anexo2_tab29_lin8} Item/Subitem: 6.4, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l" e "m", e 6.4.1 | Código: 312879-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 9** {#anexo2_tab29_lin9} Item/Subitem: 6.5, alíneas "a" e "b", e 6.5.1 | Código: 312880-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 10** {#anexo2_tab29_lin10} Item/Subitem: 6.5.2, alíneas "a", "b" e "c", e 6.5.2.1 | Código: 312881-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 11** {#anexo2_tab29_lin11} Item/Subitem: 6.5.4, alíneas "a", "b" e "c", e 6.5.4.1 | Código: 312882-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 12** {#anexo2_tab29_lin12} Item/Subitem: 6.6 e 6.6.1 | Código: 312883-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 13** {#anexo2_tab29_lin13} Item/Subitem: 6.6.1.1 | Código: 312884-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 14** {#anexo2_tab29_lin14} Item/Subitem: 6.6.2, alíneas "a", "b", "c" e "d" | Código: 312885-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 15** {#anexo2_tab29_lin15} Item/Subitem: 6.7 | Código: 312886-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 16** {#anexo2_tab29_lin16} Item/Subitem: 6.8 e 6.8.1 | Código: 312887-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 17** {#anexo2_tab29_lin17} Item/Subitem: 6.9 | Código: 312888-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 18** {#anexo2_tab29_lin18} Item/Subitem: 6.10 | Código: 312889-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 19** {#anexo2_tab29_lin19} Item/Subitem: 6.11 | Código: 312890-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 20** {#anexo2_tab29_lin20} Item/Subitem: 6.12 | Código: 312891-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 21** {#anexo2_tab29_lin21} Item/Subitem: 6.12.1 | Código: 312892-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 22** {#anexo2_tab29_lin22} Item/Subitem: 6.13 | Código: 312893-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 23** {#anexo2_tab29_lin23} Item/Subitem: 6.13.1 | Código: 312894-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 24** {#anexo2_tab29_lin24} Item/Subitem: 6.14 | Código: 312895-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 25** {#anexo2_tab29_lin25} Item/Subitem: 7, alíneas "a", "b" e "c" | Código: 312896-2 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 29, linha 26** {#anexo2_tab29_lin26} Item/Subitem: 8 | Código: 312897-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 27** {#anexo2_tab29_lin27} Item/Subitem: 9 e 10 | Código: 312898-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 28** {#anexo2_tab29_lin28} Item/Subitem: 11 | Código: 312899-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 29** {#anexo2_tab29_lin29} Item/Subitem: 12 | Código: 312900-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 30** {#anexo2_tab29_lin30} Item/Subitem: 12.1 | Código: 312901-2 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 29, linha 31** {#anexo2_tab29_lin31} Item/Subitem: 12.2 | Código: 312902-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 32** {#anexo2_tab29_lin32} Item/Subitem: 13, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 312903-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 33** {#anexo2_tab29_lin33} Item/Subitem: 14 | Código: 312904-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 34** {#anexo2_tab29_lin34} Item/Subitem: 14.1, alíneas "a", "b", "c" e "d", e 14.2, "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m" e "n" | Código: 312905-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 35** {#anexo2_tab29_lin35} Item/Subitem: 15 | Código: 312906-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 36** {#anexo2_tab29_lin36} Item/Subitem: 15.1.2 e 15.1.2.1 | Código: 312907-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 37** {#anexo2_tab29_lin37} Item/Subitem: 15.2 | Código: 312908-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 38** {#anexo2_tab29_lin38} Item/Subitem: 15.3, 15.4, 15.5 e 15.6 | Código: 312909-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 39** {#anexo2_tab29_lin39} Item/Subitem: 15.7, alíneas "a", "b", "c", "d" e "e", 15.7.1, 15.7.1.1, 15.7.2 e 15.8 | Código: 312910-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 29, linha 40** {#anexo2_tab29_lin40} Item/Subitem: 15.9, alíneas "a", "b", "c" e "d" | Código: 312911-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 41** {#anexo2_tab29_lin41} Item/Subitem: 15.10 e 15.11 | Código: 312912-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 42** {#anexo2_tab29_lin42} Item/Subitem: 15.12, alíneas "a", "b" e "c", e 15.12.1 | Código: 312913-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 43** {#anexo2_tab29_lin43} Item/Subitem: 15.13, alíneas "a", "b", "c", "d" e "e" | Código: 312914-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 44** {#anexo2_tab29_lin44} Item/Subitem: 15.14, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 312915-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 45** {#anexo2_tab29_lin45} Item/Subitem: 15.15, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k" e "l" | Código: 312916-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 46** {#anexo2_tab29_lin46} Item/Subitem: 15.15.1, alíneas "a" e "b" | Código: 312917-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 47** {#anexo2_tab29_lin47} Item/Subitem: 15.16, alíneas "a", "b" e "c" | Código: 312918-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 48** {#anexo2_tab29_lin48} Item/Subitem: 15.18 e 15.19 | Código: 312919-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 49** {#anexo2_tab29_lin49} Item/Subitem: 15.20 | Código: 312920-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 50** {#anexo2_tab29_lin50} Item/Subitem: 15.17, 15.21, alíneas "a", "b", "c", "d", "e" e "f", e 15.21.1 | Código: 312921-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 51** {#anexo2_tab29_lin51} Item/Subitem: 15.22, alíneas "a" e "b", 15.22.1, alíneas "a", "b", "c", "d", "e", "f", "g" e "h", e 15.22.3 | Código: 312922-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 52** {#anexo2_tab29_lin52} Item/Subitem: 15.23, 15.23.1 e 15.23.1.1 | Código: 312923-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 29, linha 53** {#anexo2_tab29_lin53} Item/Subitem: 15.24, alíneas "a", "b", "c", "d" e "e", e 15.24.1 | Código: 312924-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 54** {#anexo2_tab29_lin54} Item/Subitem: 15.25, 15.25.1 e 15.25.2 | Código: 312925-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 29, linha 55** {#anexo2_tab29_lin55} Item/Subitem: 17, alíneas "a", "b" e "c" | Código: 312926-8 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 30** {#anexo2_tab30} [[norma-regulamentadora-federal-12-1978|NR-12]] - ANEXO XII
+
+- **Anexo II, Tabela 30, linha 1** {#anexo2_tab30_lin1} Item/Subitem: 2.1, alíneas "a" a "p", e 2.2 | Código: 312927-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 2** {#anexo2_tab30_lin2} Item/Subitem: 2.2.1, alínea "a" | Código: 312944-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 3** {#anexo2_tab30_lin3} Item/Subitem: 2.2.1, alínea "b" | Código: 312945-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 4** {#anexo2_tab30_lin4} Item/Subitem: 2.2.1, alínea "c" | Código: 312946-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 5** {#anexo2_tab30_lin5} Item/Subitem: 2.2.2, alínea "a" | Código: 312947-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 6** {#anexo2_tab30_lin6} Item/Subitem: 2.2.2, alínea "b" | Código: 312948-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 7** {#anexo2_tab30_lin7} Item/Subitem: 2.3 | Código: 312949-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 8** {#anexo2_tab30_lin8} Item/Subitem: 2.4 | Código: 312950-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 9** {#anexo2_tab30_lin9} Item/Subitem: 2.5 | Código: 312951-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 10** {#anexo2_tab30_lin10} Item/Subitem: 2.6, alínea "a" | Código: 312952-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 11** {#anexo2_tab30_lin11} Item/Subitem: 2.6, alínea "b" | Código: 312953-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 12** {#anexo2_tab30_lin12} Item/Subitem: 2.6, alínea "c" | Código: 312954-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 13** {#anexo2_tab30_lin13} Item/Subitem: 2.7 | Código: 312955-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 14** {#anexo2_tab30_lin14} Item/Subitem: 2.8 | Código: 312956-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 15** {#anexo2_tab30_lin15} Item/Subitem: 2.9 | Código: 312957-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 16** {#anexo2_tab30_lin16} Item/Subitem: 2.10 | Código: 312958-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 17** {#anexo2_tab30_lin17} Item/Subitem: 2.11 | Código: 312959-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 18** {#anexo2_tab30_lin18} Item/Subitem: 2.12, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n" e "o" | Código: 312960-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 19** {#anexo2_tab30_lin19} Item/Subitem: 2.13, alíneas "a", "b" e "c" | Código: 312961-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 20** {#anexo2_tab30_lin20} Item/Subitem: 2.14 | Código: 312962-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 21** {#anexo2_tab30_lin21} Item/Subitem: 2.15 | Código: 312963-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 22** {#anexo2_tab30_lin22} Item/Subitem: 2.16 | Código: 312964-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 23** {#anexo2_tab30_lin23} Item/Subitem: 2.17 | Código: 312965-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 24** {#anexo2_tab30_lin24} Item/Subitem: 3.1, alíneas "a" a "q", do | Código: 312966-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 25** {#anexo2_tab30_lin25} Item/Subitem: 3.1, alínea "c" | Código: 312968-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 26** {#anexo2_tab30_lin26} Item/Subitem: 3.1, alínea "e" | Código: 312970-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 27** {#anexo2_tab30_lin27} Item/Subitem: 3.1, alínea "g" | Código: 312972-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 28** {#anexo2_tab30_lin28} Item/Subitem: 3.1, alínea "h" | Código: 312973-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 29** {#anexo2_tab30_lin29} Item/Subitem: 3.1, alínea "n" | Código: 312979-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 30** {#anexo2_tab30_lin30} Item/Subitem: 3.1, alínea "p" | Código: 312981-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 31** {#anexo2_tab30_lin31} Item/Subitem: 3.1, alínea "q" | Código: 312982-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 32** {#anexo2_tab30_lin32} Item/Subitem: 3.2 | Código: 312983-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 33** {#anexo2_tab30_lin33} Item/Subitem: 3.2.1 | Código: 312984-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 34** {#anexo2_tab30_lin34} Item/Subitem: 3.2.2, alínea "a" | Código: 312985-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 35** {#anexo2_tab30_lin35} Item/Subitem: 3.2.2, alínea "b" | Código: 312986-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 36** {#anexo2_tab30_lin36} Item/Subitem: 3.2.2, alínea "c" | Código: 312987-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 37** {#anexo2_tab30_lin37} Item/Subitem: 3.2.2, alínea "d" | Código: 312988-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 38** {#anexo2_tab30_lin38} Item/Subitem: 3.2.2, alínea "e" | Código: 312989-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 39** {#anexo2_tab30_lin39} Item/Subitem: 3.3 | Código: 312990-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 40** {#anexo2_tab30_lin40} Item/Subitem: 3.4 | Código: 312991-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 41** {#anexo2_tab30_lin41} Item/Subitem: 3.5, alínea "a" | Código: 312992-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 42** {#anexo2_tab30_lin42} Item/Subitem: 3.5, alínea "b" | Código: 312993-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 43** {#anexo2_tab30_lin43} Item/Subitem: 3.5, alínea "c" | Código: 312994-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 44** {#anexo2_tab30_lin44} Item/Subitem: 3.6 | Código: 312995-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 45** {#anexo2_tab30_lin45} Item/Subitem: 3.6.1 | Código: 312996-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 46** {#anexo2_tab30_lin46} Item/Subitem: 3.7 | Código: 312997-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 47** {#anexo2_tab30_lin47} Item/Subitem: 3.8 | Código: 312998-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 48** {#anexo2_tab30_lin48} Item/Subitem: 3.9 | Código: 312999-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 49** {#anexo2_tab30_lin49} Item/Subitem: 3.10 | Código: 412001-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 50** {#anexo2_tab30_lin50} Item/Subitem: 3.11 | Código: 412002-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 51** {#anexo2_tab30_lin51} Item/Subitem: 3.12 | Código: 412003-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 52** {#anexo2_tab30_lin52} Item/Subitem: 3.13 | Código: 412004-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 53** {#anexo2_tab30_lin53} Item/Subitem: 3.14, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 412005-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 54** {#anexo2_tab30_lin54} Item/Subitem: 3.15 | Código: 412006-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 55** {#anexo2_tab30_lin55} Item/Subitem: 3.16 | Código: 412007-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 56** {#anexo2_tab30_lin56} Item/Subitem: 3.16.1 | Código: 412008-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 57** {#anexo2_tab30_lin57} Item/Subitem: 3.17 | Código: 412009-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 58** {#anexo2_tab30_lin58} Item/Subitem: 4.1, alíneas "a" e "b" | Código: 412010-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 59** {#anexo2_tab30_lin59} Item/Subitem: 4.2 | Código: 412011-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 60** {#anexo2_tab30_lin60} Item/Subitem: 4.3 | Código: 412012-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 61** {#anexo2_tab30_lin61} Item/Subitem: 4.4 | Código: 412013-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 62** {#anexo2_tab30_lin62} Item/Subitem: 4.5 | Código: 412014-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 63** {#anexo2_tab30_lin63} Item/Subitem: 4.6 | Código: 412015-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 64** {#anexo2_tab30_lin64} Item/Subitem: 4.7, alíneas "a", "b", "c", "d" e "e" | Código: 412016-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 65** {#anexo2_tab30_lin65} Item/Subitem: 4.8 | Código: 412017-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 66** {#anexo2_tab30_lin66} Item/Subitem: 4.9 | Código: 412018-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 67** {#anexo2_tab30_lin67} Item/Subitem: 4.10 | Código: 412019-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 68** {#anexo2_tab30_lin68} Item/Subitem: 4.11 | Código: 412020-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 69** {#anexo2_tab30_lin69} Item/Subitem: 4.12 | Código: 412021-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 70** {#anexo2_tab30_lin70} Item/Subitem: 4.13 | Código: 412022-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 71** {#anexo2_tab30_lin71} Item/Subitem: 4.15 | Código: 412023-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 72** {#anexo2_tab30_lin72} Item/Subitem: 4.16 | Código: 412024-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 73** {#anexo2_tab30_lin73} Item/Subitem: 4.17, alíneas "a", "b" e "c" | Código: 412025-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 74** {#anexo2_tab30_lin74} Item/Subitem: 4.18, alíneas "a" a "g", do | Código: 412026-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 75** {#anexo2_tab30_lin75} Item/Subitem: 4.19, alíneas "a", "b", "c", "d" e "e" | Código: 412033-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 76** {#anexo2_tab30_lin76} Item/Subitem: 4.20 | Código: 412034-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 77** {#anexo2_tab30_lin77} Item/Subitem: 4.21 | Código: 412035-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 78** {#anexo2_tab30_lin78} Item/Subitem: 4.22 | Código: 412036-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 79** {#anexo2_tab30_lin79} Item/Subitem: 4.23 | Código: 412037-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 80** {#anexo2_tab30_lin80} Item/Subitem: 4.24, alíneas "a", "b", "c", "d", "e", "f", "g", "h" e "i" | Código: 412038-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 81** {#anexo2_tab30_lin81} Item/Subitem: 4.25 | Código: 412039-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 82** {#anexo2_tab30_lin82} Item/Subitem: 4.26, alínea "a" | Código: 412040-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 83** {#anexo2_tab30_lin83} Item/Subitem: 4.26, alínea "b" | Código: 412041-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 84** {#anexo2_tab30_lin84} Item/Subitem: 4.26, alínea "c" | Código: 412042-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 85** {#anexo2_tab30_lin85} Item/Subitem: 4.26, alínea "d" | Código: 412043-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 86** {#anexo2_tab30_lin86} Item/Subitem: 4.26, alínea "e" | Código: 412044-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 87** {#anexo2_tab30_lin87} Item/Subitem: 4.26, alínea "f" | Código: 412045-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 88** {#anexo2_tab30_lin88} Item/Subitem: 4.26, alínea "g" | Código: 412046-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 89** {#anexo2_tab30_lin89} Item/Subitem: 4.26, alínea "h" | Código: 412047-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 90** {#anexo2_tab30_lin90} Item/Subitem: 4.26, alínea "i" | Código: 412048-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 91** {#anexo2_tab30_lin91} Item/Subitem: 4.26, alínea "j" | Código: 412049-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 92** {#anexo2_tab30_lin92} Item/Subitem: 4.26, alínea "k" | Código: 412050-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 93** {#anexo2_tab30_lin93} Item/Subitem: 4.27, alínea "a" | Código: 412051-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 94** {#anexo2_tab30_lin94} Item/Subitem: 4.27, alínea "b" | Código: 412052-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 95** {#anexo2_tab30_lin95} Item/Subitem: 4.27, alínea "c" | Código: 412053-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 96** {#anexo2_tab30_lin96} Item/Subitem: 4.27, alínea "d" | Código: 412054-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 97** {#anexo2_tab30_lin97} Item/Subitem: 4.27, alínea "e" | Código: 412055-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 98** {#anexo2_tab30_lin98} Item/Subitem: 4.27, alínea "f" | Código: 412056-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 99** {#anexo2_tab30_lin99} Item/Subitem: 4.27, alínea "g" | Código: 412057-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 100** {#anexo2_tab30_lin100} Item/Subitem: 4.27, alínea "h" | Código: 412058-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 101** {#anexo2_tab30_lin101} Item/Subitem: 4.27, alínea "i" | Código: 412059-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 102** {#anexo2_tab30_lin102} Item/Subitem: 4.27, alínea "j" | Código: 412060-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 103** {#anexo2_tab30_lin103} Item/Subitem: 4.27, alínea "k" | Código: 412061-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 104** {#anexo2_tab30_lin104} Item/Subitem: 4.27, alínea "l" | Código: 412062-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 105** {#anexo2_tab30_lin105} Item/Subitem: 4.27, alínea "m" | Código: 412063-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 106** {#anexo2_tab30_lin106} Item/Subitem: 4.27, alínea "n" | Código: 412064-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 107** {#anexo2_tab30_lin107} Item/Subitem: 4.27, alínea "o" | Código: 412065-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 108** {#anexo2_tab30_lin108} Item/Subitem: 4.27, alínea "p" | Código: 412066-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 109** {#anexo2_tab30_lin109} Item/Subitem: 4.27, alínea "q" | Código: 412067-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 110** {#anexo2_tab30_lin110} Item/Subitem: 4.28, alíneas "a", "b", "c" e "d" | Código: 412068-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 111** {#anexo2_tab30_lin111} Item/Subitem: 4.29, alíneas "a", "b", "c" e "d" | Código: 412069-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 112** {#anexo2_tab30_lin112} Item/Subitem: 4.31 | Código: 412070-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 113** {#anexo2_tab30_lin113} Item/Subitem: 4.32 | Código: 412071-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 114** {#anexo2_tab30_lin114} Item/Subitem: 4.33 | Código: 412072-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 115** {#anexo2_tab30_lin115} Item/Subitem: 4.34 | Código: 412073-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 116** {#anexo2_tab30_lin116} Item/Subitem: 4.35 | Código: 412074-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 117** {#anexo2_tab30_lin117} Item/Subitem: 4.36 | Código: 412075-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 118** {#anexo2_tab30_lin118} Item/Subitem: 4.37 | Código: 412076-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 119** {#anexo2_tab30_lin119} Item/Subitem: 4.38 | Código: 412077-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 120** {#anexo2_tab30_lin120} Item/Subitem: 4.39 | Código: 412078-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 121** {#anexo2_tab30_lin121} Item/Subitem: 4.40 | Código: 412079-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 122** {#anexo2_tab30_lin122} Item/Subitem: 4.41 | Código: 412080-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 123** {#anexo2_tab30_lin123} Item/Subitem: 4.42 | Código: 412081-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 30, linha 124** {#anexo2_tab30_lin124} Item/Subitem: 6 | Código: 412089-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 30, linha 125** {#anexo2_tab30_lin125} Item/Subitem: 7 | Código: 412083-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 126** {#anexo2_tab30_lin126} Item/Subitem: 7.1 | Código: 412084-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 127** {#anexo2_tab30_lin127} Item/Subitem: 7.2 | Código: 412085-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 30, linha 128** {#anexo2_tab30_lin128} Item/Subitem: 7.3, alínea "a", "b", "c", "d" | Código: 412086-8 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 31** {#anexo2_tab31} [[norma-regulamentadora-federal-13-1978|NR-13]]
+
+- **Anexo II, Tabela 31, linha 1** {#anexo2_tab31_lin1} Item/Subitem: 13.2.3 | Código: 213494-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 2** {#anexo2_tab31_lin2} Item/Subitem: 13.3.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 213495-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 3** {#anexo2_tab31_lin3} Item/Subitem: 13.3.1.1 | Código: 213496-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 4** {#anexo2_tab31_lin4} Item/Subitem: 13.3.1.1.1 | Código: 213497-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 31, linha 5** {#anexo2_tab31_lin5} Item/Subitem: 13.3.3 | Código: 213593-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 6** {#anexo2_tab31_lin6} Item/Subitem: 13.3.4 e 13.3.4.1 | Código: 213498-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 7** {#anexo2_tab31_lin7} Item/Subitem: 13.3.4.2 | Código: 213499-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 8** {#anexo2_tab31_lin8} Item/Subitem: 13.3.5 | Código: 213500-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 9** {#anexo2_tab31_lin9} Item/Subitem: 13.3.6 | Código: 213501-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 10** {#anexo2_tab31_lin10} Item/Subitem: 13.3.7, alíneas "a", "b", "c" e "d" | Código: 213502-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 11** {#anexo2_tab31_lin11} Item/Subitem: 13.3.7.3, alíneas "a" e "b" | Código: 213504-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 12** {#anexo2_tab31_lin12} Item/Subitem: 13.3.7.4, alíneas "a", "b" e "c" | Código: 213505-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 13** {#anexo2_tab31_lin13} Item/Subitem: 13.3.7.5 | Código: 213506-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 14** {#anexo2_tab31_lin14} Item/Subitem: 13.3.8 e 13.3.8.1 | Código: 213507-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 15** {#anexo2_tab31_lin15} Item/Subitem: 13.3.8.2 | Código: 213508-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 16** {#anexo2_tab31_lin16} Item/Subitem: 13.3.9 e 13.3.9.1 | Código: 213509-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 17** {#anexo2_tab31_lin17} Item/Subitem: 13.3.10 | Código: 213510-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 18** {#anexo2_tab31_lin18} Item/Subitem: 13.3.11, alíneas "a", "b" e "c", 13.3.11.1, alíneas "a", "b", "c", "d", "e" e "f", e 13.3.11.2 | Código: 213511-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 19** {#anexo2_tab31_lin19} Item/Subitem: 13.3.12 | Código: 213512-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 20** {#anexo2_tab31_lin20} Item/Subitem: 13.3.13 | Código: 213513-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 21** {#anexo2_tab31_lin21} Item/Subitem: 13.4.1.2, alíneas "a", "b", "c", "d" e "e" | Código: 213514-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 22** {#anexo2_tab31_lin22} Item/Subitem: 13.4.1.3, alíneas "a", "b", "c", "d", "e", "f" e "g", e 13.4.1.4 | Código: 213515-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 23** {#anexo2_tab31_lin23} Item/Subitem: 13.4.1.5, alínea "a", incisos "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX" e "X", e alíneas "b", "c", "d", "e" e "f" | Código: 213516-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 24** {#anexo2_tab31_lin24} Item/Subitem: 13.4.1.6 | Código: 213517-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 25** {#anexo2_tab31_lin25} Item/Subitem: 13.4.1.8, alíneas "a" e "b" | Código: 213518-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 26** {#anexo2_tab31_lin26} Item/Subitem: 13.4.1.9 | Código: 213519-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 27** {#anexo2_tab31_lin27} Item/Subitem: 13.4.2.1 | Código: 213520-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 28** {#anexo2_tab31_lin28} Item/Subitem: 13.4.2.2 | Código: 213521-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 29** {#anexo2_tab31_lin29} Item/Subitem: 13.4.2.3 | Código: 213522-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 30** {#anexo2_tab31_lin30} Item/Subitem: 13.4.2.4 | Código: 213523-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 31** {#anexo2_tab31_lin31} Item/Subitem: 13.4.2.5 | Código: 213524-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 32** {#anexo2_tab31_lin32} Item/Subitem: 13.4.2.6 | Código: 213525-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 33** {#anexo2_tab31_lin33} Item/Subitem: 13.4.3.1, alíneas "a", "b", "c" e "d" | Código: 213526-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 34** {#anexo2_tab31_lin34} Item/Subitem: 13.4.3.2 | Código: 213527-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 35** {#anexo2_tab31_lin35} Item/Subitem: 13.4.3.3 | Código: 213528-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 36** {#anexo2_tab31_lin36} Item/Subitem: 13.4.4.2 | Código: 213529-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 37** {#anexo2_tab31_lin37} Item/Subitem: 13.4.4.3 e 13.4.4.3.1, alíneas "a" e "b" | Código: 213530-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 38** {#anexo2_tab31_lin38} Item/Subitem: 13.4.4.4, alíneas "a", "b", "c" e "d", e 13.4.4.5, alíneas "a", "b", "c" e "d" | Código: 213531-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 39** {#anexo2_tab31_lin39} Item/Subitem: 13.4.4.6 | Código: 213532-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 40** {#anexo2_tab31_lin40} Item/Subitem: 13.4.4.7 | Código: 213533-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 41** {#anexo2_tab31_lin41} Item/Subitem: 13.4.4.7.1 | Código: 213534-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 42** {#anexo2_tab31_lin42} Item/Subitem: 13.4.4.8 | Código: 213535-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 43** {#anexo2_tab31_lin43} Item/Subitem: 13.4.4.9 | Código: 213536-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 44** {#anexo2_tab31_lin44} Item/Subitem: 13.4.4.10, alíneas "a", "b", "c" e "d" | Código: 213537-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 45** {#anexo2_tab31_lin45} Item/Subitem: 13.4.4.11, 13.4.4.11.1 e 13.4.4.11.2 | Código: 213538-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 31, linha 46** {#anexo2_tab31_lin46} Item/Subitem: 13.4.4.13 | Código: 213539-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 47** {#anexo2_tab31_lin47} Item/Subitem: 13.5.1.2, alíneas "a", "b", "c" e "d" | Código: 213540-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 48** {#anexo2_tab31_lin48} Item/Subitem: 13.5.1.3, alíneas "a", "b", "c", "d" e "e", e 13.5.1.4 | Código: 213541-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 49** {#anexo2_tab31_lin49} Item/Subitem: 13.5.1.5, alíneas "a", incisos I, II, III, IV, V, VI, VII, VIII, IX, X e XI, "b", "c", "d" e "e" | Código: 213542-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 50** {#anexo2_tab31_lin50} Item/Subitem: 13.5.1.6 | Código: 213543-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 51** {#anexo2_tab31_lin51} Item/Subitem: 13.5.1.6.1, alíneas "a" e "b" | Código: 213544-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 52** {#anexo2_tab31_lin52} Item/Subitem: 13.5.1.6.2, alíneas "a" e "b" | Código: 213545-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 53** {#anexo2_tab31_lin53} Item/Subitem: 13.5.1.6.3 | Código: 213546-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 54** {#anexo2_tab31_lin54} Item/Subitem: 13.5.1.7 | Código: 213547-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 55** {#anexo2_tab31_lin55} Item/Subitem: 13.5.1.7.1 | Código: 213548-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 56** {#anexo2_tab31_lin56} Item/Subitem: 13.5.2.1 | Código: 213549-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 57** {#anexo2_tab31_lin57} Item/Subitem: 13.5.2.2, alíneas "a", "b", "c", "d", "e", 13.5.2.3 e 13.5.2.5 (Port. nº 1.758/26) | Código: 213550-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 58** {#anexo2_tab31_lin58} Item/Subitem: 13.5.2.4 | Código: 213551-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 59** {#anexo2_tab31_lin59} Item/Subitem: 13.5.3.1, alíneas "a", "b", "c" e "d" | Código: 213552-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 60** {#anexo2_tab31_lin60} Item/Subitem: 13.5.3.2 | Código: 213553-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 61** {#anexo2_tab31_lin61} Item/Subitem: 13.5.4.2 | Código: 213554-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 62** {#anexo2_tab31_lin62} Item/Subitem: 13.5.4.3 | Código: 213555-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 63** {#anexo2_tab31_lin63} Item/Subitem: 13.5.4.4.1 | Código: 213556-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 64** {#anexo2_tab31_lin64} Item/Subitem: 13.5.4.5 | Código: 213557-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 65** {#anexo2_tab31_lin65} Item/Subitem: 13.5.4.5.1 e 13.5.4.5.2 | Código: 213558-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 66** {#anexo2_tab31_lin66} Item/Subitem: 13.5.4.5.4 | Código: 213559-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 67** {#anexo2_tab31_lin67} Item/Subitem: 13.5.4.6 | Código: 213560-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 68** {#anexo2_tab31_lin68} Item/Subitem: 13.5.4.7 | Código: 213561-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 69** {#anexo2_tab31_lin69} Item/Subitem: 13.5.4.8 | Código: 213562-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 70** {#anexo2_tab31_lin70} Item/Subitem: 13.5.4.9 | Código: 213563-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 71** {#anexo2_tab31_lin71} Item/Subitem: 13.5.4.10, alíneas "a", "b", "c" e "d" | Código: 213564-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 72** {#anexo2_tab31_lin72} Item/Subitem: 13.5.4.11, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", ""j", "k", "l", "m" e "n" | Código: 213565-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 73** {#anexo2_tab31_lin73} Item/Subitem: 13.5.4.12 | Código: 213566-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 74** {#anexo2_tab31_lin74} Item/Subitem: 13.6.1.1, alíneas "a", "b", "c", "d" e "e", 13.6.1.2 e 13.6.1.3 | Código: 213567-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 75** {#anexo2_tab31_lin75} Item/Subitem: 13.6.1.4, alíneas "a", "b", "c", "d" e "e", 13.6.1.5 e 13.6.2.5, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j" e "k" | Código: 213568-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 76** {#anexo2_tab31_lin76} Item/Subitem: 13.6.2.1, 13.6.2.1.1 e 13.6.2.1.2 | Código: 213569-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 77** {#anexo2_tab31_lin77} Item/Subitem: 13.6.2.2 e 13.6.2.2.1 | Código: 213570-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 78** {#anexo2_tab31_lin78} Item/Subitem: 13.6.2.3.1 | Código: 213571-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 79** {#anexo2_tab31_lin79} Item/Subitem: 13.6.2.4, alíneas "a", "b" e "c" | Código: 213572-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 80** {#anexo2_tab31_lin80} Item/Subitem: 13.6.2.6 | Código: 213573-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 81** {#anexo2_tab31_lin81} Item/Subitem: 13.6.2.7 | Código: 213574-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 82** {#anexo2_tab31_lin82} Item/Subitem: 13.7.1.1, alíneas "a", "b", "c" e "d" | Código: 213575-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 83** {#anexo2_tab31_lin83} Item/Subitem: 13.7.1.2, alíneas "a", "b", "c", "d" e "e", e 13.7.3.4, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k" e "l" (Port. nº 1.758/26) | Código: 213576-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 84** {#anexo2_tab31_lin84} Item/Subitem: 13.7.1.3, alíneas "a" e "b", e 13.7.1.4 | Código: 213577-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 85** {#anexo2_tab31_lin85} Item/Subitem: 13.7.1.4 | Código: 213578-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 86** {#anexo2_tab31_lin86} Item/Subitem: 13.7.2.1 (Port. nº 1.758/26) | Código: 213578-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 87** {#anexo2_tab31_lin87} Item/Subitem: 13.7.2.2 | Código: 213579-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 88** {#anexo2_tab31_lin88} Item/Subitem: 13.7.2.3 | Código: 213580-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 31, linha 89** {#anexo2_tab31_lin89} Item/Subitem: 13.7.3.1 | Código: 213581-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 90** {#anexo2_tab31_lin90} Item/Subitem: 13.7.3.2 | Código: 213582-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 31, linha 91** {#anexo2_tab31_lin91} Item/Subitem: 13.7.3.3, alíneas "a", "b", "c" e "d" | Código: 213583-3 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 32** {#anexo2_tab32} [[norma-regulamentadora-federal-13-1978|NR-13]] - ANEXO I
+
+- **Anexo II, Tabela 32, linha 1** {#anexo2_tab32_lin1} Item/Subitem: 1.3, alíneas "a", "b", "c", "d", "e" e "f" do Anexo I | Código: 213584-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 32, linha 2** {#anexo2_tab32_lin2} Item/Subitem: 1.5, alíneas "a" e "b", 1.8 e 1.9 do Anexo I | Código: 213585-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 32, linha 3** {#anexo2_tab32_lin3} Item/Subitem: 1.6, alíneas "a", "b" e "c", do Anexo I | Código: 213586-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 32, linha 4** {#anexo2_tab32_lin4} Item/Subitem: 1.7, alíneas "a", "b" e "c", do Anexo I | Código: 213587-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 32, linha 5** {#anexo2_tab32_lin5} Item/Subitem: 2.6 do Anexo I | Código: 213589-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 32, linha 6** {#anexo2_tab32_lin6} Item/Subitem: 2.7 do Anexo I | Código: 213590-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 32, linha 7** {#anexo2_tab32_lin7} Item/Subitem: 2.7, alíneas "a", "b" e "c", do Anexo I | Código: 213591-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 32, linha 8** {#anexo2_tab32_lin8} Item/Subitem: 2.9 do Anexo I | Código: 213592-2 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 33** {#anexo2_tab33} [[norma-regulamentadora-federal-14-1978|NR-14]]
+
+- **Anexo II, Tabela 33, linha 1** {#anexo2_tab33_lin1} Item/Subitem: 14.3.1 | Código: 114015-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 33, linha 2** {#anexo2_tab33_lin2} Item/Subitem: 14.3.2, alíneas "a", "b" e "c" | Código: 114016-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 33, linha 3** {#anexo2_tab33_lin3} Item/Subitem: 14.3.2.1 | Código: 114017-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 33, linha 4** {#anexo2_tab33_lin4} Item/Subitem: 14.3.3, alíneas "a" e "b" | Código: 114018-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 33, linha 5** {#anexo2_tab33_lin5} Item/Subitem: 14.3.4 | Código: 114019-1 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 34** {#anexo2_tab34} [[norma-regulamentadora-federal-15-1978|NR-15]]
+
+- **Anexo II, Tabela 34, linha 1** {#anexo2_tab34_lin1} Item/Subitem: 15.2 | Código: 115001-4 | Infração: 1 | Tipo: S
+
+**Anexo II, Tabela 35** {#anexo2_tab35} [[norma-regulamentadora-federal-15-1978|NR-15]] - ANEXO 1
+
+- **Anexo II, Tabela 35, linha 1** {#anexo2_tab35_lin1} Item/Subitem: 3 e 5 | Código: 115221-1 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 36** {#anexo2_tab36} [[norma-regulamentadora-federal-15-1978|NR-15]] - ANEXO 2
+
+- **Anexo II, Tabela 36, linha 1** {#anexo2_tab36_lin1} Item/Subitem: 4 | Código: 115052-9 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 37** {#anexo2_tab37} [[norma-regulamentadora-federal-15-1978|NR-15]] - ANEXO 3
+
+- **Anexo II, Tabela 37, linha 1** {#anexo2_tab37_lin1} Item/Subitem: 2.1 | Código: 115238-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 37, linha 2** {#anexo2_tab37_lin2} Item/Subitem: 3.1, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 115239-4 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 38** {#anexo2_tab38} [[norma-regulamentadora-federal-15-1978|NR-15]] - ANEXO 5
+
+- **Anexo II, Tabela 38, linha 1** {#anexo2_tab38_lin1} Item/Subitem: Anexo 5 | Código: 115054-5 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 39** {#anexo2_tab39} [[norma-regulamentadora-federal-15-1978|NR-15]] - ANEXO 6
+
+- **Anexo II, Tabela 39, linha 1** {#anexo2_tab39_lin1} Item/Subitem: 1.3.1 | Código: 115055-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 39, linha 2** {#anexo2_tab39_lin2} Item/Subitem: 2.2.1, alínea "a", "b" e "c", | Código: 115222-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 39, linha 3** {#anexo2_tab39_lin3} Item/Subitem: 2.3.1, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "l", "m", "n" e "o", | Código: 115223-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 39, linha 4** {#anexo2_tab39_lin4} Item/Subitem: 2.4.1 e 2.5.1 | Código: 115224-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 39, linha 5** {#anexo2_tab39_lin5} Item/Subitem: 2.8.1, 2.8.2, 2.8.3, 2.8.4, 2.8.5, 2.8.6 e 2.8.7 | Código: 115225-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 39, linha 6** {#anexo2_tab39_lin6} Item/Subitem: 2.9.1, 2.9.2 (alíneas "a" e "b"), 2.9.3, 2.9.4, 2.9.5, 2.9.6 (alíneas "a", "b" e "c"), 2.9.7 (alíneas "a", "b", "c", "d" e "e"), 2.9.7.1 e 2.9.8 | Código: 115226-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 39, linha 7** {#anexo2_tab39_lin7} Item/Subitem: 2.10.1 a 2.10.21 e respectivos subitens | Código: 115236-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 39, linha 8** {#anexo2_tab39_lin8} Item/Subitem: 2.11.1, 2.11.2, 2.11.3, 2.11.7, 2.11.8, 2.11.9, 2.11.10, 2.11.11, 2.11.12, 2.11.13, 2.11.14, 2.11.15, 2.11.16, 2.11.17, 2.11.18 e alíneas, 2.11.19 e alíneas, 2.11.20 e alíneas e 2.11.21 e alíneas | Código: 115237-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 39, linha 9** {#anexo2_tab39_lin9} Item/Subitem: 2.12.1, 2.12.1.1 e 2.12.2 | Código: 115227-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 39, linha 10** {#anexo2_tab39_lin10} Item/Subitem: 2.14.1 | Código: 115220-3 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 40** {#anexo2_tab40} [[norma-regulamentadora-federal-15-1978|NR-15]] - ANEXO 8
+
+- **Anexo II, Tabela 40, linha 1** {#anexo2_tab40_lin1} Item/Subitem: 2.5 | Código: 115110-0 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 41** {#anexo2_tab41} [[norma-regulamentadora-federal-15-1978|NR-15]] - ANEXO 11
+
+- **Anexo II, Tabela 41, linha 1** {#anexo2_tab41_lin1} Item/Subitem: 3 | Código: 115057-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 41, linha 2** {#anexo2_tab41_lin2} Item/Subitem: 4 | Código: 115058-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 41, linha 3** {#anexo2_tab41_lin3} Item/Subitem: 7 | Código: 115059-6 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 42** {#anexo2_tab42} [[norma-regulamentadora-federal-15-1978|NR-15]] - ANEXO 12
+
+- **Anexo II, Tabela 42, linha 1** {#anexo2_tab42_lin1} Item/Subitem: 2.1 | Código: 115016-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 42, linha 2** {#anexo2_tab42_lin2} Item/Subitem: 3 | Código: 115060-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 3** {#anexo2_tab42_lin3} Item/Subitem: 4 e 5 | Código: 115228-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 42, linha 4** {#anexo2_tab42_lin4} Item/Subitem: 6 | Código: 115020-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 42, linha 5** {#anexo2_tab42_lin5} Item/Subitem: 7 | Código: 115021-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 6** {#anexo2_tab42_lin6} Item/Subitem: 7.2 e 7.3 | Código: 115229-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 7** {#anexo2_tab42_lin7} Item/Subitem: 8 | Código: 115024-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 8** {#anexo2_tab42_lin8} Item/Subitem: 9 | Código: 115025-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 9** {#anexo2_tab42_lin9} Item/Subitem: 9.1 e 9.2 | Código: 115230-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 42, linha 10** {#anexo2_tab42_lin10} Item/Subitem: 10 | Código: 115028-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 11** {#anexo2_tab42_lin11} Item/Subitem: 11 e subitem 11.1 | Código: 115231-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 12** {#anexo2_tab42_lin12} Item/Subitem: 11.2 | Código: 115065-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 42, linha 13** {#anexo2_tab42_lin13} Item/Subitem: 11.4 | Código: 115066-9 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 42, linha 14** {#anexo2_tab42_lin14} Item/Subitem: 14, 14.1 e 14.2 | Código: 115232-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 15** {#anexo2_tab42_lin15} Item/Subitem: 15 e 16 | Código: 115233-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 42, linha 16** {#anexo2_tab42_lin16} Item/Subitem: 17 | Código: 115071-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 17** {#anexo2_tab42_lin17} Item/Subitem: 18 | Código: 115072-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 42, linha 18** {#anexo2_tab42_lin18} Item/Subitem: 18.2 | Código: 115041-3 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 42, linha 19** {#anexo2_tab42_lin19} Item/Subitem: 19, 19.1 (alíneas "a", "b" e "c") e 19.2 | Código: 115234-3 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 42, linha 20** {#anexo2_tab42_lin20} Item/Subitem: 20 | Código: 115099-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 21** {#anexo2_tab42_lin21} Item/Subitem: 20.1 | Código: 115077-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 42, linha 22** {#anexo2_tab42_lin22} Item/Subitem: "Manganês" | Código: 115078-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 23** {#anexo2_tab42_lin23} Item/Subitem: 7 do item "Sílica" | Código: 115079-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 42, linha 24** {#anexo2_tab42_lin24} Item/Subitem: 8 do item "Sílica" | Código: 115093-6 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 43** {#anexo2_tab43} [[norma-regulamentadora-federal-15-1978|NR-15]] - ANEXO 13
+
+- **Anexo II, Tabela 43, linha 1** {#anexo2_tab43_lin1} Item/Subitem: "Substâncias Cancerígenas" | Código: 115080-4 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 44** {#anexo2_tab44} [[norma-regulamentadora-federal-15-1978|NR-15]] - ANEXO 13-A
+
+- **Anexo II, Tabela 44, linha 1** {#anexo2_tab44_lin1} Item/Subitem: 4 | Código: 115095-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 44, linha 2** {#anexo2_tab44_lin2} Item/Subitem: 4.1.2.1 | Código: 115098-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 44, linha 3** {#anexo2_tab44_lin3} Item/Subitem: 4.3 | Código: 115082-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 44, linha 4** {#anexo2_tab44_lin4} Item/Subitem: 4.4 | Código: 115083-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 44, linha 5** {#anexo2_tab44_lin5} Item/Subitem: 4.6 | Código: 115097-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 44, linha 6** {#anexo2_tab44_lin6} Item/Subitem: 5.3 e 5.4 | Código: 115240-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 44, linha 7** {#anexo2_tab44_lin7} Item/Subitem: 6 | Código: 115087-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 44, linha 8** {#anexo2_tab44_lin8} Item/Subitem: 9 | Código: 115088-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 44, linha 9** {#anexo2_tab44_lin9} Item/Subitem: 10 | Código: 115089-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 44, linha 10** {#anexo2_tab44_lin10} Item/Subitem: 11 | Código: 115090-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 44, linha 11** {#anexo2_tab44_lin11} Item/Subitem: 12 | Código: 115091-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 44, linha 12** {#anexo2_tab44_lin12} Item/Subitem: 14 | Código: 115092-8 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 45** {#anexo2_tab45} [[norma-regulamentadora-federal-16-1978|NR-16]] *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 45, linha 1** {#anexo2_tab45_lin1} Item/Subitem: 16.2 | Código: 116001-0 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 45, linha 2** {#anexo2_tab45_lin2} Item/Subitem: 16.3 | Código: 116030-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 45, linha 3** {#anexo2_tab45_lin3} Item/Subitem: 16.3.1 | Código: 116031-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 45, linha 4** {#anexo2_tab45_lin4} Item/Subitem: 16.8 | Código: 116029-0 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 46** {#anexo2_tab46} [[norma-regulamentadora-federal-16-1978|NR-16]] - ANEXO V *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 46, linha 1** {#anexo2_tab46_lin1} Item/Subitem: 4.1 | Código: 116032-0 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 47** {#anexo2_tab47} [[norma-regulamentadora-federal-16-1978|NR-16]] - ANEXO VI *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 47, linha 1** {#anexo2_tab47_lin1} Item/Subitem: 3.2 | Código: 116033-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 47, linha 2** {#anexo2_tab47_lin2} Item/Subitem: 3.2.1 | Código: 116034-6 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 48** {#anexo2_tab48} [[norma-regulamentadora-federal-17-1978|NR-17]]
+
+- **Anexo II, Tabela 48, linha 1** {#anexo2_tab48_lin1} Item/Subitem: 17.3.1 | Código: 117242-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 48, linha 2** {#anexo2_tab48_lin2} Item/Subitem: 17.3.1.2.1 | Código: 117243-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 3** {#anexo2_tab48_lin3} Item/Subitem: 17.3.2, alíneas "a", "b", "c" e "d", e 17.3.3, alíneas "a", "b", "c", "d", "e" e "f" | Código: 117244-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 48, linha 4** {#anexo2_tab48_lin4} Item/Subitem: 17.3.5, alíneas "a" e "b" | Código: 117245-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 5** {#anexo2_tab48_lin5} Item/Subitem: 17.3.6, alíneas "a" e "b" | Código: 117246-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 6** {#anexo2_tab48_lin6} Item/Subitem: 17.3.7 | Código: 117247-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 7** {#anexo2_tab48_lin7} Item/Subitem: 17.3.8 | Código: 117248-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 48, linha 8** {#anexo2_tab48_lin8} Item/Subitem: 17.4.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 117249-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 48, linha 9** {#anexo2_tab48_lin9} Item/Subitem: 17.4.2 | Código: 117250-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 48, linha 10** {#anexo2_tab48_lin10} Item/Subitem: 17.4.3, alíneas "a", "b", "c", "d", "e" e "f" | Código: 117251-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 48, linha 11** {#anexo2_tab48_lin11} Item/Subitem: 17.4.3.1, alíneas "a", "b", "c" e "d", e 17.4.3.1.1 | Código: 117252-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 48, linha 12** {#anexo2_tab48_lin12} Item/Subitem: 17.4.3.2, alíneas "a" e "b" | Código: 117253-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 13** {#anexo2_tab48_lin13} Item/Subitem: 17.4.3.3 | Código: 117254-9 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 48, linha 14** {#anexo2_tab48_lin14} Item/Subitem: 17.4.4 | Código: 117255-7 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 48, linha 15** {#anexo2_tab48_lin15} Item/Subitem: 17.4.5 | Código: 117256-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 48, linha 16** {#anexo2_tab48_lin16} Item/Subitem: 17.4.6 | Código: 117257-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 17** {#anexo2_tab48_lin17} Item/Subitem: 17.4.7, alíneas "a", "b", "c" e "d" | Código: 117258-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 18** {#anexo2_tab48_lin18} Item/Subitem: 17.5.1 e 17.5.1.1 | Código: 117259-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 48, linha 19** {#anexo2_tab48_lin19} Item/Subitem: 17.5.2 e 17.5.2.1 | Código: 117260-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 48, linha 20** {#anexo2_tab48_lin20} Item/Subitem: 17.5.3 | Código: 117261-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 48, linha 21** {#anexo2_tab48_lin21} Item/Subitem: 17.5.4, alíneas "a", "b", "c", "d" e "e" | Código: 117262-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 48, linha 22** {#anexo2_tab48_lin22} Item/Subitem: 17.5.5 | Código: 117263-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 23** {#anexo2_tab48_lin23} Item/Subitem: 17.6.1 | Código: 117264-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 48, linha 24** {#anexo2_tab48_lin24} Item/Subitem: 17.6.2 | Código: 117265-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 48, linha 25** {#anexo2_tab48_lin25} Item/Subitem: 17.6.3, alíneas "a", "b", "c", "d" e "e", e 17.6.3.1 | Código: 117266-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 26** {#anexo2_tab48_lin26} Item/Subitem: 17.6.5 | Código: 117267-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 27** {#anexo2_tab48_lin27} Item/Subitem: 17.6.6, alíneas "a", "b", "c", "d" e "e", e 17.6.7 | Código: 117268-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 28** {#anexo2_tab48_lin28} Item/Subitem: 17.7.2 e 17.7.2.1 | Código: 117269-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 48, linha 29** {#anexo2_tab48_lin29} Item/Subitem: 17.7.3, 17.7.3.1 e 17.7.3.2 | Código: 117270-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 30** {#anexo2_tab48_lin30} Item/Subitem: 17.7.4 | Código: 117271-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 48, linha 31** {#anexo2_tab48_lin31} Item/Subitem: 17.7.5, alíneas "a" e "b", e 17.7.6 | Código: 117272-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 48, linha 32** {#anexo2_tab48_lin32} Item/Subitem: 17.8.1 e 17.8.2 | Código: 117273-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 48, linha 33** {#anexo2_tab48_lin33} Item/Subitem: 17.8.3 | Código: 117274-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 48, linha 34** {#anexo2_tab48_lin34} Item/Subitem: 17.8.4, 17.8.4.1, 17.8.4.1.1, 17.8.4.1.2, 17.8.4.2 e 17.8.4.2.1 | Código: 117275-1 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 49** {#anexo2_tab49} [[norma-regulamentadora-federal-17-1978|NR-17]] - ANEXO I
+
+- **Anexo II, Tabela 49, linha 1** {#anexo2_tab49_lin1} Item/Subitem: 3.1, alíneas "a", "b", "c", "d", "e", "f", "g", "h" e "i" | Código: 117276-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 49, linha 2** {#anexo2_tab49_lin2} Item/Subitem: 3.2, alíneas "a", "b", "c" e "d" | Código: 117277-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 49, linha 3** {#anexo2_tab49_lin3} Item/Subitem: 3.3, alíneas "a", "b" e "c" | Código: 117278-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 49, linha 4** {#anexo2_tab49_lin4} Item/Subitem: 3.4 | Código: 117279-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 49, linha 5** {#anexo2_tab49_lin5} Item/Subitem: 4.1, alíneas "a", "b", "c", "d" e "e" | Código: 117280-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 49, linha 6** {#anexo2_tab49_lin6} Item/Subitem: 4.2 | Código: 117281-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 49, linha 7** {#anexo2_tab49_lin7} Item/Subitem: 4.3, alíneas "a", "b" e "c" | Código: 117282-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 49, linha 8** {#anexo2_tab49_lin8} Item/Subitem: 4.4, alíneas "a", "b", "c", "d" e "e" | Código: 117283-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 49, linha 9** {#anexo2_tab49_lin9} Item/Subitem: 4.5 | Código: 117284-0 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 49, linha 10** {#anexo2_tab49_lin10} Item/Subitem: 5.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 117285-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 49, linha 11** {#anexo2_tab49_lin11} Item/Subitem: 5.2 | Código: 117286-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 49, linha 12** {#anexo2_tab49_lin12} Item/Subitem: 5.3 | Código: 117287-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 49, linha 13** {#anexo2_tab49_lin13} Item/Subitem: 5.4 | Código: 117288-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 49, linha 14** {#anexo2_tab49_lin14} Item/Subitem: 6.1 e 6.2 | Código: 117289-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 49, linha 15** {#anexo2_tab49_lin15} Item/Subitem: 7.1, 7.2, alíneas "a", "b", "c", "d" e "e", 7.2.1, 7.3, 7.4 e 7.6 | Código: 117321-9 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 50** {#anexo2_tab50} [[norma-regulamentadora-federal-17-1978|NR-17]] - ANEXO II
+
+- **Anexo II, Tabela 50, linha 1** {#anexo2_tab50_lin1} Item/Subitem: 3.1, alíneas "a", "b", "c", "d", "e", "f", "g", 'h" e "i" | Código: 117291-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 50, linha 2** {#anexo2_tab50_lin2} Item/Subitem: 3.1, alínea "j", incisos I, II, III, IV, V, VI, VII, VIII, IX e X | Código: 117292-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 50, linha 3** {#anexo2_tab50_lin3} Item/Subitem: 4.1, 4.1.1, 4.1.2, alíneas "a", "b", "c" e "d", 4.2, 4.3 e 4.4 | Código: 117293-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 50, linha 4** {#anexo2_tab50_lin4} Item/Subitem: 5.1, 5.2, 5.2.1, 5.3, 5.3.1 e 5.3.2 | Código: 117294-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 50, linha 5** {#anexo2_tab50_lin5} Item/Subitem: 6.1.2.1 | Código: 117295-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 50, linha 6** {#anexo2_tab50_lin6} Item/Subitem: 6.2 e 6.2.1 | Código: 117296-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 50, linha 7** {#anexo2_tab50_lin7} Item/Subitem: 6.3 | Código: 117297-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 50, linha 8** {#anexo2_tab50_lin8} Item/Subitem: 6.3.1 | Código: 117298-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 50, linha 9** {#anexo2_tab50_lin9} Item/Subitem: 6.4, 6.4.1, alíneas "a", "b" e "c", 6.4.2 e 6.4.3 | Código: 117299-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 50, linha 10** {#anexo2_tab50_lin10} Item/Subitem: 6.4.4, 6.4.4.1 e 6.4.4.2 | Código: 117300-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 50, linha 11** {#anexo2_tab50_lin11} Item/Subitem: 6.4.5 | Código: 117301-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 50, linha 12** {#anexo2_tab50_lin12} Item/Subitem: 6.5 | Código: 117302-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 50, linha 13** {#anexo2_tab50_lin13} Item/Subitem: 6.6 | Código: 117303-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 50, linha 14** {#anexo2_tab50_lin14} Item/Subitem: 6.7 | Código: 117304-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 50, linha 15** {#anexo2_tab50_lin15} Item/Subitem: 6.8 | Código: 117305-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 50, linha 16** {#anexo2_tab50_lin16} Item/Subitem: 6.9 | Código: 117306-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 50, linha 17** {#anexo2_tab50_lin17} Item/Subitem: 6.10, alíneas, "a", "b", "c", "d" e "e" | Código: 117307-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 50, linha 18** {#anexo2_tab50_lin18} Item/Subitem: 6.11, alíneas "a" e "b", e 6.12 | Código: 117308-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 50, linha 19** {#anexo2_tab50_lin19} Item/Subitem: 6.13 | Código: 117309-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 50, linha 20** {#anexo2_tab50_lin20} Item/Subitem: 6.14 | Código: 117310-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 50, linha 21** {#anexo2_tab50_lin21} Item/Subitem: 6.15 | Código: 117311-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 50, linha 22** {#anexo2_tab50_lin22} Item/Subitem: 6.16 | Código: 117312-0 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 50, linha 23** {#anexo2_tab50_lin23} Item/Subitem: 7.1, 7.1.1, 7.1.2, alíneas "a", "b", "c" e "d", 7.1.2.1, 7.1.2.2, 7.1.2.3, 7.2 e 7.3, alíneas "a", "b", "c", "d", "e" e "f" | Código: 117322-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 50, linha 24** {#anexo2_tab50_lin24} Item/Subitem: 8.1, 8.2 e 8.3 | Código: 117314-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 50, linha 25** {#anexo2_tab50_lin25} Item/Subitem: 9.1 | Código: 117315-4 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 50, linha 26** {#anexo2_tab50_lin26} Item/Subitem: 9.2 | Código: 117316-2 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 50, linha 27** {#anexo2_tab50_lin27} Item/Subitem: 9.2.1, alíneas "a", "b" e "c" | Código: 117317-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 50, linha 28** {#anexo2_tab50_lin28} Item/Subitem: 9.3 | Código: 117318-9 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 50, linha 29** {#anexo2_tab50_lin29} Item/Subitem: 9.4, alíneas "a", "b" e incisos de I a VIII, "c", "d", "e" e "f" e 9.4.1 | Código: 117319-7 | Infração: 4 | Tipo: M
+- **Anexo II, Tabela 50, linha 30** {#anexo2_tab50_lin30} Item/Subitem: 10.1 e 10.2 | Código: 117320-0 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 51** {#anexo2_tab51} [[norma-regulamentadora-federal-18-1978|NR-18]]
+
+- **Anexo II, Tabela 51, linha 1** {#anexo2_tab51_lin1} Item/Subitem: 18.3.1, alínea "a" | Código: 318139-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 2** {#anexo2_tab51_lin2} Item/Subitem: 18.3.1, alínea "b" | Código: 318140-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 3** {#anexo2_tab51_lin3} Item/Subitem: 18.4.1 e 18.4.5 | Código: 318141-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 4** {#anexo2_tab51_lin4} Item/Subitem: 18.4.2 e 18.4.3.1 | Código: 318142-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 5** {#anexo2_tab51_lin5} Item/Subitem: 18.4.3, alíneas "a", "b", "c", "d" e "e" | Código: 318143-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 6** {#anexo2_tab51_lin6} Item/Subitem: 18.4.4 | Código: 318144-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 7** {#anexo2_tab51_lin7} Item/Subitem: 18.4.6, alíneas "a", "b" e "c" | Código: 318145-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 8** {#anexo2_tab51_lin8} Item/Subitem: 18.4.6.1 | Código: 318146-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 9** {#anexo2_tab51_lin9} Item/Subitem: 18.4.6.2 | Código: 318147-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 10** {#anexo2_tab51_lin10} Item/Subitem: 18.4.6.3 | Código: 318148-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 11** {#anexo2_tab51_lin11} Item/Subitem: 18.5.1 | Código: 318149-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 12** {#anexo2_tab51_lin12} Item/Subitem: 18.5.1, alínea "a" | Código: 318150-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 13** {#anexo2_tab51_lin13} Item/Subitem: 18.5.1, alínea "b" | Código: 318151-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 14** {#anexo2_tab51_lin14} Item/Subitem: 18.5.1, alínea "c" | Código: 318152-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 15** {#anexo2_tab51_lin15} Item/Subitem: 18.5.1, alínea "d", 18.5.4, alíneas "a", "b", "c", "d" e "e" | Código: 318153-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 16** {#anexo2_tab51_lin16} Item/Subitem: 18.5.3 | Código: 318154-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 17** {#anexo2_tab51_lin17} Item/Subitem: 18.5.5 | Código: 318155-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 18** {#anexo2_tab51_lin18} Item/Subitem: 18.5.6 e 18.5.6.1 | Código: 318156-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 19** {#anexo2_tab51_lin19} Item/Subitem: 18.5.7, alíneas "a" e "b", e 18.5.7.1 | Código: 318157-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 20** {#anexo2_tab51_lin20} Item/Subitem: 18.6.2 | Código: 318158-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 21** {#anexo2_tab51_lin21} Item/Subitem: 18.6.3 | Código: 318159-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 22** {#anexo2_tab51_lin22} Item/Subitem: 18.6.4 | Código: 318160-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 23** {#anexo2_tab51_lin23} Item/Subitem: 18.6.5, alíneas "a", "b", "c" e "d" | Código: 318161-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 24** {#anexo2_tab51_lin24} Item/Subitem: 18.6.6 | Código: 318162-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 25** {#anexo2_tab51_lin25} Item/Subitem: 18.6.7 | Código: 318163-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 26** {#anexo2_tab51_lin26} Item/Subitem: 18.6.8 | Código: 318164-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 27** {#anexo2_tab51_lin27} Item/Subitem: 18.6.9 | Código: 318165-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 28** {#anexo2_tab51_lin28} Item/Subitem: 18.6.10, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 318166-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 29** {#anexo2_tab51_lin29} Item/Subitem: 18.6.11 | Código: 318167-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 30** {#anexo2_tab51_lin30} Item/Subitem: 18.6.12, alíneas "a", "b" e "c" | Código: 318168-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 31** {#anexo2_tab51_lin31} Item/Subitem: 18.6.13 | Código: 318169-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 32** {#anexo2_tab51_lin32} Item/Subitem: 18.6.14 | Código: 318170-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 33** {#anexo2_tab51_lin33} Item/Subitem: 18.6.15 | Código: 318171-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 34** {#anexo2_tab51_lin34} Item/Subitem: 18.6.16 | Código: 318172-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 35** {#anexo2_tab51_lin35} Item/Subitem: 18.6.17 | Código: 318173-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 36** {#anexo2_tab51_lin36} Item/Subitem: 18.6.18 | Código: 318174-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 37** {#anexo2_tab51_lin37} Item/Subitem: 18.6.19 | Código: 318175-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 38** {#anexo2_tab51_lin38} Item/Subitem: 18.6.20 | Código: 318176-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 39** {#anexo2_tab51_lin39} Item/Subitem: 18.7.1.1 | Código: 318177-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 40** {#anexo2_tab51_lin40} Item/Subitem: 18.7.1.2, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 318178-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 41** {#anexo2_tab51_lin41} Item/Subitem: 18.7.2.1 | Código: 318179-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 42** {#anexo2_tab51_lin42} Item/Subitem: 18.7.2.2 e 18.7.2.2.1 | Código: 318180-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 43** {#anexo2_tab51_lin43} Item/Subitem: 18.7.2.3 | Código: 318181-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 44** {#anexo2_tab51_lin44} Item/Subitem: 18.7.2.4 | Código: 318182-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 45** {#anexo2_tab51_lin45} Item/Subitem: 18.7.2.5 | Código: 318183-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 46** {#anexo2_tab51_lin46} Item/Subitem: 18.7.2.6 | Código: 318184-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 47** {#anexo2_tab51_lin47} Item/Subitem: 18.7.2.7 | Código: 318185-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 48** {#anexo2_tab51_lin48} Item/Subitem: 18.7.2.8 | Código: 318186-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 49** {#anexo2_tab51_lin49} Item/Subitem: 18.7.2.8.1 | Código: 318187-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 50** {#anexo2_tab51_lin50} Item/Subitem: 18.7.2.9 | Código: 318188-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 51** {#anexo2_tab51_lin51} Item/Subitem: 18.7.2.10 | Código: 318189-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 52** {#anexo2_tab51_lin52} Item/Subitem: 18.7.2.11 | Código: 318190-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 53** {#anexo2_tab51_lin53} Item/Subitem: 18.7.2.12 | Código: 318191-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 54** {#anexo2_tab51_lin54} Item/Subitem: 18.7.2.13 | Código: 318192-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 55** {#anexo2_tab51_lin55} Item/Subitem: 18.7.2.14 | Código: 318193-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 56** {#anexo2_tab51_lin56} Item/Subitem: 18.7.2.15 | Código: 318194-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 57** {#anexo2_tab51_lin57} Item/Subitem: 18.7.2.16 e 18.7.2.17, alíneas "a", "b" e "c" | Código: 318195-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 58** {#anexo2_tab51_lin58} Item/Subitem: 18.7.2.17.1 | Código: 318196-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 59** {#anexo2_tab51_lin59} Item/Subitem: 18.7.2.18 | Código: 318197-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 60** {#anexo2_tab51_lin60} Item/Subitem: 18.7.2.19 | Código: 318198-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 61** {#anexo2_tab51_lin61} Item/Subitem: 18.7.2.19 | Código: 318199-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 51, linha 62** {#anexo2_tab51_lin62} Item/Subitem: 18.7.2.20 | Código: 318200-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 63** {#anexo2_tab51_lin63} Item/Subitem: 18.7.2.21, alíneas "a" e "b" | Código: 318201-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 64** {#anexo2_tab51_lin64} Item/Subitem: 18.7.2.22, alíneas "a", "b", "c", "d", "e" e "f" | Código: 318202-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 65** {#anexo2_tab51_lin65} Item/Subitem: 18.7.2.22.1, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 318203-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 66** {#anexo2_tab51_lin66} Item/Subitem: 18.7.2.23 | Código: 318204-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 67** {#anexo2_tab51_lin67} Item/Subitem: 18.7.2.24 | Código: 318205-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 68** {#anexo2_tab51_lin68} Item/Subitem: 18.7.2.25 | Código: 318206-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 69** {#anexo2_tab51_lin69} Item/Subitem: 18.7.2.26 | Código: 318207-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 70** {#anexo2_tab51_lin70} Item/Subitem: 18.7.2.27 | Código: 318208-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 71** {#anexo2_tab51_lin71} Item/Subitem: 18.7.2.28 | Código: 318209-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 72** {#anexo2_tab51_lin72} Item/Subitem: 18.7.2.29 | Código: 318210-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 73** {#anexo2_tab51_lin73} Item/Subitem: 18.7.2.30 | Código: 318211-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 74** {#anexo2_tab51_lin74} Item/Subitem: 18.7.2.31 | Código: 318212-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 75** {#anexo2_tab51_lin75} Item/Subitem: 18.7.2.32 | Código: 318213-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 76** {#anexo2_tab51_lin76} Item/Subitem: 18.7.2.33 | Código: 318214-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 77** {#anexo2_tab51_lin77} Item/Subitem: 18.7.2.34 | Código: 318215-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 78** {#anexo2_tab51_lin78} Item/Subitem: 18.7.3.1, alíneas "a", "b", "c" e "d" | Código: 318216-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 79** {#anexo2_tab51_lin79} Item/Subitem: 18.7.3.2 | Código: 318217-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 80** {#anexo2_tab51_lin80} Item/Subitem: 18.7.3.3 | Código: 318218-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 81** {#anexo2_tab51_lin81} Item/Subitem: 18.7.3.4 | Código: 318219-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 82** {#anexo2_tab51_lin82} Item/Subitem: 18.7.3.5 | Código: 318220-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 83** {#anexo2_tab51_lin83} Item/Subitem: 18.7.3.6 | Código: 318221-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 84** {#anexo2_tab51_lin84} Item/Subitem: 18.7.4.1 | Código: 318222-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 85** {#anexo2_tab51_lin85} Item/Subitem: 18.7.4.2 | Código: 318223-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 86** {#anexo2_tab51_lin86} Item/Subitem: 18.7.4.3, alíneas "a", "b", "c", "d" e "e" | Código: 318224-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 87** {#anexo2_tab51_lin87} Item/Subitem: 18.7.4.4 | Código: 318225-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 88** {#anexo2_tab51_lin88} Item/Subitem: 18.7.4.5 | Código: 318226-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 89** {#anexo2_tab51_lin89} Item/Subitem: 18.7.5.1, 18.7.5.2 e 18.7.5.3 | Código: 318227-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 90** {#anexo2_tab51_lin90} Item/Subitem: 18.7.6.2, alíneas "a" e "b" | Código: 318228-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 91** {#anexo2_tab51_lin91} Item/Subitem: 18.7.6.3 e 18.7.6.4 | Código: 318229-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 92** {#anexo2_tab51_lin92} Item/Subitem: 18.7.6.5, alíneas "a" e "b" | Código: 318230-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 93** {#anexo2_tab51_lin93} Item/Subitem: 18.7.6.6, alíneas "a", "b", "c" e "d" | Código: 318231-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 94** {#anexo2_tab51_lin94} Item/Subitem: 18.7.6.7, alíneas "a" e "b" | Código: 318232-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 95** {#anexo2_tab51_lin95} Item/Subitem: 18.7.6.8 | Código: 318233-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 96** {#anexo2_tab51_lin96} Item/Subitem: 18.7.6.9, alíneas "a", "b", "c", "d" e "e" | Código: 318234-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 97** {#anexo2_tab51_lin97} Item/Subitem: 18.7.6.10 | Código: 318235-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 98** {#anexo2_tab51_lin98} Item/Subitem: 18.7.6.11 | Código: 318236-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 99** {#anexo2_tab51_lin99} Item/Subitem: 18.7.6.12 | Código: 318237-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 100** {#anexo2_tab51_lin100} Item/Subitem: 18.7.6.13, alíneas "a", "b", "c", "d" e "e" | Código: 318238-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 101** {#anexo2_tab51_lin101} Item/Subitem: 18.7.6.14 | Código: 318239-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 102** {#anexo2_tab51_lin102} Item/Subitem: 18.7.6.15 | Código: 318240-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 103** {#anexo2_tab51_lin103} Item/Subitem: 18.7.6.16 | Código: 318241-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 104** {#anexo2_tab51_lin104} Item/Subitem: 18.7.6.17 | Código: 318242-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 105** {#anexo2_tab51_lin105} Item/Subitem: 18.7.7.1 | Código: 318243-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 106** {#anexo2_tab51_lin106} Item/Subitem: 18.7.7.2, alíneas "a", "b", "c" e "d" | Código: 318244-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 107** {#anexo2_tab51_lin107} Item/Subitem: 18.7.7.3, alíneas "a", "b", "c" e "d" | Código: 318245-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 108** {#anexo2_tab51_lin108} Item/Subitem: 18.7.7.4 | Código: 318246-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 109** {#anexo2_tab51_lin109} Item/Subitem: 18.7.7.5, alíneas "a", "b", "c" e "d" | Código: 318247-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 110** {#anexo2_tab51_lin110} Item/Subitem: 18.7.7.6 | Código: 318248-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 111** {#anexo2_tab51_lin111} Item/Subitem: 18.7.7.7 | Código: 318249-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 112** {#anexo2_tab51_lin112} Item/Subitem: 18.7.7.8 | Código: 318250-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 113** {#anexo2_tab51_lin113} Item/Subitem: 18.7.7.9 | Código: 318251-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 114** {#anexo2_tab51_lin114} Item/Subitem: 18.7.8.1.1 | Código: 318252-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 115** {#anexo2_tab51_lin115} Item/Subitem: 18.7.8.2, alíneas "a", "b", "c", "d" e "e" | Código: 318253-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 116** {#anexo2_tab51_lin116} Item/Subitem: 18.8.1 | Código: 318254-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 117** {#anexo2_tab51_lin117} Item/Subitem: 18.8.2 | Código: 318255-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 118** {#anexo2_tab51_lin118} Item/Subitem: 18.8.3 | Código: 318256-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 119** {#anexo2_tab51_lin119} Item/Subitem: 18.8.4 | Código: 318257-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 120** {#anexo2_tab51_lin120} Item/Subitem: 18.8.5 | Código: 318258-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 121** {#anexo2_tab51_lin121} Item/Subitem: 18.8.6.1, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 318259-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 122** {#anexo2_tab51_lin122} Item/Subitem: 18.8.6.2, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j" e "k" | Código: 318260-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 123** {#anexo2_tab51_lin123} Item/Subitem: 18.8.6.3 | Código: 318261-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 124** {#anexo2_tab51_lin124} Item/Subitem: 18.8.6.4 | Código: 318262-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 125** {#anexo2_tab51_lin125} Item/Subitem: 18.8.6.5, 18.8.6.6, alíneas "a", "b" e "c" e 18.8.6.7, alíneas "a", "b", "c" e "d" | Código: 318263-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 126** {#anexo2_tab51_lin126} Item/Subitem: 18.8.6.8, alíneas "a", "b" e "c" | Código: 318264-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 127** {#anexo2_tab51_lin127} Item/Subitem: 18.8.6.9 | Código: 318265-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 128** {#anexo2_tab51_lin128} Item/Subitem: 18.8.6.10 | Código: 318266-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 129** {#anexo2_tab51_lin129} Item/Subitem: 18.8.6.11 | Código: 318267-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 130** {#anexo2_tab51_lin130} Item/Subitem: 18.8.6.12 | Código: 318268-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 131** {#anexo2_tab51_lin131} Item/Subitem: 18.8.6.13, alíneas "a", "b" e "c", 18.8.6.14 e 18.8.6.15 | Código: 318269-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 132** {#anexo2_tab51_lin132} Item/Subitem: 18.8.6.16, alíneas "a", "b" e "c", e 18.8.6.17 | Código: 318270-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 133** {#anexo2_tab51_lin133} Item/Subitem: 18.8.6.18, alíneas "a", "b", "c", "d" e "e", e 18.8.6.19 | Código: 318271-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 134** {#anexo2_tab51_lin134} Item/Subitem: 18.8.7.1, alíneas "a", "b", "c", "d" e "e", e 18.8.7.2 | Código: 318272-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 135** {#anexo2_tab51_lin135} Item/Subitem: 18.9.1 | Código: 318273-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 136** {#anexo2_tab51_lin136} Item/Subitem: 18.9.2, alíneas "a" e "b" | Código: 318274-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 137** {#anexo2_tab51_lin137} Item/Subitem: 18.9.3 | Código: 318275-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 138** {#anexo2_tab51_lin138} Item/Subitem: 18.9.4 e 18.9.4.1 | Código: 318276-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 139** {#anexo2_tab51_lin139} Item/Subitem: 18.9.4.2 | Código: 318277-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 140** {#anexo2_tab51_lin140} Item/Subitem: 18.9.4.3, alíneas "a", "b" e "c" | Código: 318278-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 141** {#anexo2_tab51_lin141} Item/Subitem: 18.9.4.4 | Código: 318279-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 142** {#anexo2_tab51_lin142} Item/Subitem: 18.9.4.4.1 | Código: 318280-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 143** {#anexo2_tab51_lin143} Item/Subitem: 18.9.4.4.2 | Código: 318281-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 144** {#anexo2_tab51_lin144} Item/Subitem: 18.9.4.4.3 e 18.9.4.4.4 | Código: 318282-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 145** {#anexo2_tab51_lin145} Item/Subitem: 18.9.4.4.5 | Código: 318283-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 146** {#anexo2_tab51_lin146} Item/Subitem: 18.9.4.4.6 | Código: 318284-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 147** {#anexo2_tab51_lin147} Item/Subitem: 18.9.4.4.7 | Código: 318285-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 148** {#anexo2_tab51_lin148} Item/Subitem: 18.10.1.2 | Código: 318286-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 149** {#anexo2_tab51_lin149} Item/Subitem: 18.10.1.3 | Código: 318287-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 150** {#anexo2_tab51_lin150} Item/Subitem: 18.10.1.4 | Código: 318288-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 151** {#anexo2_tab51_lin151} Item/Subitem: 18.10.1.4.1 | Código: 318289-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 152** {#anexo2_tab51_lin152} Item/Subitem: 18.10.1.5, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 318290-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 153** {#anexo2_tab51_lin153} Item/Subitem: 18.10.1.6, alíneas "a", "b", "c", "d", "e", "f", "g", "h" e "i" | Código: 318291-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 154** {#anexo2_tab51_lin154} Item/Subitem: 18.10.1.7 | Código: 318292-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 155** {#anexo2_tab51_lin155} Item/Subitem: 18.10.1.8 | Código: 318293-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 156** {#anexo2_tab51_lin156} Item/Subitem: 18.10.1.9 | Código: 318294-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 157** {#anexo2_tab51_lin157} Item/Subitem: 18.10.1.10 | Código: 318295-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 158** {#anexo2_tab51_lin158} Item/Subitem: 18.10.1.11 | Código: 318296-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 159** {#anexo2_tab51_lin159} Item/Subitem: 18.10.1.12 | Código: 318297-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 160** {#anexo2_tab51_lin160} Item/Subitem: 18.10.1.13 | Código: 318298-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 161** {#anexo2_tab51_lin161} Item/Subitem: 18.10.1.14 | Código: 318299-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 162** {#anexo2_tab51_lin162} Item/Subitem: 18.10.1.16 | Código: 318300-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 163** {#anexo2_tab51_lin163} Item/Subitem: 18.10.1.17, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i" e "j" | Código: 318301-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 164** {#anexo2_tab51_lin164} Item/Subitem: 18.10.1.17.1 | Código: 318302-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 165** {#anexo2_tab51_lin165} Item/Subitem: 18.10.1.18 | Código: 318303-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 166** {#anexo2_tab51_lin166} Item/Subitem: 18.10.1.19 | Código: 318304-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 167** {#anexo2_tab51_lin167} Item/Subitem: 18.10.1.20 | Código: 318305-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 168** {#anexo2_tab51_lin168} Item/Subitem: 18.10.1.21 | Código: 318306-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 169** {#anexo2_tab51_lin169} Item/Subitem: 18.10.1.22 | Código: 318307-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 170** {#anexo2_tab51_lin170} Item/Subitem: 18.10.1.23, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 318308-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 171** {#anexo2_tab51_lin171} Item/Subitem: 18.10.1.24, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 318309-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 172** {#anexo2_tab51_lin172} Item/Subitem: 18.10.1.25, alíneas "a", "b", "c", "d", "e" e "f" | Código: 318310-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 173** {#anexo2_tab51_lin173} Item/Subitem: 18.10.1.26, alíneas "a", "b" e "c" | Código: 318311-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 174** {#anexo2_tab51_lin174} Item/Subitem: 18.10.1.27 alíneas a, b, c | Código: 318312-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 175** {#anexo2_tab51_lin175} Item/Subitem: 18.10.1.28 | Código: 318313-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 176** {#anexo2_tab51_lin176} Item/Subitem: 18.10.1.29, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 318314-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 177** {#anexo2_tab51_lin177} Item/Subitem: 18.10.1.30 e 18.10.1.31 | Código: 318315-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 178** {#anexo2_tab51_lin178} Item/Subitem: 18.10.1.32, alíneas "a", "b" e "c | Código: 318316-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 179** {#anexo2_tab51_lin179} Item/Subitem: 18.10.1.33, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i" e "j" | Código: 318317-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 180** {#anexo2_tab51_lin180} Item/Subitem: 18.10.1.34, alíneas "a", "b" e "c | Código: 318318-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 181** {#anexo2_tab51_lin181} Item/Subitem: 18.10.1.35 | Código: 318319-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 182** {#anexo2_tab51_lin182} Item/Subitem: 18.10.1.36, alíneas "a" e "b" | Código: 318320-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 183** {#anexo2_tab51_lin183} Item/Subitem: 18.10.1.37 | Código: 318321-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 184** {#anexo2_tab51_lin184} Item/Subitem: 18.10.1.38, alíneas "a" e "b" | Código: 318322-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 185** {#anexo2_tab51_lin185} Item/Subitem: 18.10.1.39, alíneas "a", "b", "c", "d" e "e" | Código: 318323-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 186** {#anexo2_tab51_lin186} Item/Subitem: 18.10.1.40, alíneas "a", "b", "c" e "d" | Código: 318324-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 187** {#anexo2_tab51_lin187} Item/Subitem: 18.10.1.41 e 18.10.1.41.1 | Código: 318325-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 188** {#anexo2_tab51_lin188} Item/Subitem: 18.10.1.43, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i" e "j", "k" e "l" | Código: 318326-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 189** {#anexo2_tab51_lin189} Item/Subitem: 18.10.1.44, alíneas "a" e "b" | Código: 318327-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 190** {#anexo2_tab51_lin190} Item/Subitem: 18.10.1.45, alíneas "a", "b", "c", "d", "e" e "f" | Código: 318328-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 191** {#anexo2_tab51_lin191} Item/Subitem: 18.10.2.1 | Código: 318329-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 192** {#anexo2_tab51_lin192} Item/Subitem: 18.10.2.2 e 18.10.2.3 | Código: 318330-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 193** {#anexo2_tab51_lin193} Item/Subitem: 18.10.2.4 | Código: 318331-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 194** {#anexo2_tab51_lin194} Item/Subitem: 18.10.2.5 | Código: 318332-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 51, linha 195** {#anexo2_tab51_lin195} Item/Subitem: 18.10.2.6 | Código: 318333-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 196** {#anexo2_tab51_lin196} Item/Subitem: 18.10.2.7 | Código: 318334-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 197** {#anexo2_tab51_lin197} Item/Subitem: 18.10.2.8 | Código: 318335-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 198** {#anexo2_tab51_lin198} Item/Subitem: 18.10.2.9 | Código: 318336-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 199** {#anexo2_tab51_lin199} Item/Subitem: 18.10.2.10 | Código: 318337-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 200** {#anexo2_tab51_lin200} Item/Subitem: 18.10.2.11 | Código: 318338-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 201** {#anexo2_tab51_lin201} Item/Subitem: 18.10.2.12, alíneas a, b | Código: 318339-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 202** {#anexo2_tab51_lin202} Item/Subitem: 18.10.2.13 e 18.10.2.14, alíneas "a" e "b" | Código: 318340-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 203** {#anexo2_tab51_lin203} Item/Subitem: 18.10.2.15 | Código: 318341-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 204** {#anexo2_tab51_lin204} Item/Subitem: 18.10.2.16 | Código: 318342-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 205** {#anexo2_tab51_lin205} Item/Subitem: 18.10.2.17 | Código: 318343-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 206** {#anexo2_tab51_lin206} Item/Subitem: 18.10.2.18 | Código: 318344-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 207** {#anexo2_tab51_lin207} Item/Subitem: 18.10.2.19 | Código: 318345-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 208** {#anexo2_tab51_lin208} Item/Subitem: 18.10.2.20 | Código: 318346-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 209** {#anexo2_tab51_lin209} Item/Subitem: 18.11.2 | Código: 318347-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 210** {#anexo2_tab51_lin210} Item/Subitem: 18.11.3 | Código: 318348-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 211** {#anexo2_tab51_lin211} Item/Subitem: 18.11.4 | Código: 318349-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 212** {#anexo2_tab51_lin212} Item/Subitem: 18.11.5 | Código: 318350-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 213** {#anexo2_tab51_lin213} Item/Subitem: 18.11.7, alíneas "a", "b", "c", "d", "e", "f", "g" e "h | Código: 318351-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 214** {#anexo2_tab51_lin214} Item/Subitem: 18.11.8 | Código: 318352-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 215** {#anexo2_tab51_lin215} Item/Subitem: 18.11.9 | Código: 318353-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 216** {#anexo2_tab51_lin216} Item/Subitem: 18.11.10, alíneas "a", "b" e "c" | Código: 318354-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 217** {#anexo2_tab51_lin217} Item/Subitem: 18.11.11 | Código: 318355-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 218** {#anexo2_tab51_lin218} Item/Subitem: 18.11.12 e 18.11.2.1 | Código: 318356-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 219** {#anexo2_tab51_lin219} Item/Subitem: 18.11.13 | Código: 318357-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 220** {#anexo2_tab51_lin220} Item/Subitem: 18.11.13.1 | Código: 318358-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 221** {#anexo2_tab51_lin221} Item/Subitem: 18.11.14 | Código: 318359-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 222** {#anexo2_tab51_lin222} Item/Subitem: 18.11.15, alíneas "a", "b", "c" e "d" | Código: 318360-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 223** {#anexo2_tab51_lin223} Item/Subitem: 18.11.16 | Código: 318361-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 224** {#anexo2_tab51_lin224} Item/Subitem: 18.11.17 | Código: 318362-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 225** {#anexo2_tab51_lin225} Item/Subitem: 18.11.18, alíneas "a", "b", "c", "d" e "e" | Código: 318363-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 226** {#anexo2_tab51_lin226} Item/Subitem: 18.11.19, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 318364-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 227** {#anexo2_tab51_lin227} Item/Subitem: 18.11.20 | Código: 318365-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 228** {#anexo2_tab51_lin228} Item/Subitem: 18.11.21 | Código: 318366-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 229** {#anexo2_tab51_lin229} Item/Subitem: 18.11.21.1 | Código: 318367-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 230** {#anexo2_tab51_lin230} Item/Subitem: 18.11.22 | Código: 318368-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 231** {#anexo2_tab51_lin231} Item/Subitem: 18.11.23 | Código: 318369-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 232** {#anexo2_tab51_lin232} Item/Subitem: 18.11.24, alíneas "a", "b", "c", "d" e "e" | Código: 318370-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 233** {#anexo2_tab51_lin233} Item/Subitem: 18.12.1, alíneas "a", "b", "c", "d" e "e" | Código: 318371-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 234** {#anexo2_tab51_lin234} Item/Subitem: 18.12.2 | Código: 318372-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 235** {#anexo2_tab51_lin235} Item/Subitem: 18.12.2.1 | Código: 318373-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 236** {#anexo2_tab51_lin236} Item/Subitem: 18.12.2.2 | Código: 318374-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 237** {#anexo2_tab51_lin237} Item/Subitem: 18.12.3 | Código: 318375-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 238** {#anexo2_tab51_lin238} Item/Subitem: 18.12.4 | Código: 318376-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 239** {#anexo2_tab51_lin239} Item/Subitem: 18.12.5 | Código: 318377-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 240** {#anexo2_tab51_lin240} Item/Subitem: 18.12.6, alíneas "a", "b", "c" e "d" | Código: 318378-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 241** {#anexo2_tab51_lin241} Item/Subitem: 18.12.7 | Código: 318379-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 242** {#anexo2_tab51_lin242} Item/Subitem: 18.12.8, alíneas "a", "b" e "c" | Código: 318380-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 243** {#anexo2_tab51_lin243} Item/Subitem: 18.12.9 | Código: 318381-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 244** {#anexo2_tab51_lin244} Item/Subitem: 18.12.10 | Código: 318382-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 245** {#anexo2_tab51_lin245} Item/Subitem: 18.12.11 | Código: 318383-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 246** {#anexo2_tab51_lin246} Item/Subitem: 18.12.12 | Código: 318384-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 247** {#anexo2_tab51_lin247} Item/Subitem: 18.12.12.1 | Código: 318385-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 248** {#anexo2_tab51_lin248} Item/Subitem: 18.12.12.2, alíneas "a", "b", "c" e "d" | Código: 318386-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 249** {#anexo2_tab51_lin249} Item/Subitem: 18.12.12.2.1 | Código: 318387-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 250** {#anexo2_tab51_lin250} Item/Subitem: 18.12.12.3, alíneas "a", "b", "c", "d", "e", "f"e "g" | Código: 318388-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 251** {#anexo2_tab51_lin251} Item/Subitem: 18.12.13, alíneas "a" e "b" | Código: 318389-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 252** {#anexo2_tab51_lin252} Item/Subitem: 18.12.14, alíneas "a" e "b" | Código: 318390-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 253** {#anexo2_tab51_lin253} Item/Subitem: 18.12.15 e 18.12.15.1 | Código: 318391-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 254** {#anexo2_tab51_lin254} Item/Subitem: 18.12.16, alíneas "a", "b" e "c" | Código: 318392-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 255** {#anexo2_tab51_lin255} Item/Subitem: 18.12.17 | Código: 318393-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 256** {#anexo2_tab51_lin256} Item/Subitem: 18.12.18 | Código: 318394-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 257** {#anexo2_tab51_lin257} Item/Subitem: 18.12.19 | Código: 318395-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 258** {#anexo2_tab51_lin258} Item/Subitem: 18.12.20 | Código: 318396-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 259** {#anexo2_tab51_lin259} Item/Subitem: 18.12.21, alíneas "a", "b", "c", "d", "e" e "f" | Código: 318397-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 260** {#anexo2_tab51_lin260} Item/Subitem: 18.12.21.1 | Código: 318398-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 261** {#anexo2_tab51_lin261} Item/Subitem: 18.12.22, alíneas "a", "b", "c", "d" | Código: 318399-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 262** {#anexo2_tab51_lin262} Item/Subitem: 18.12.23, alíneas "a", "b" e "c", e 18.12.23.1 | Código: 318400-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 263** {#anexo2_tab51_lin263} Item/Subitem: 18.12.24, alíneas "a", "b" e "c" | Código: 318401-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 264** {#anexo2_tab51_lin264} Item/Subitem: 18.12.25, alíneas "a" e "b" | Código: 318402-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 265** {#anexo2_tab51_lin265} Item/Subitem: 18.12.26 | Código: 318403-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 266** {#anexo2_tab51_lin266} Item/Subitem: 18.12.27 | Código: 318404-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 267** {#anexo2_tab51_lin267} Item/Subitem: 18.12.28, alíneas "a", "b", "c", "d" e "e" | Código: 318405-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 268** {#anexo2_tab51_lin268} Item/Subitem: 18.12.29, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l" e "m" | Código: 318406-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 269** {#anexo2_tab51_lin269} Item/Subitem: 18.12.30, alíneas "a", "b", "c" e "d" | Código: 318407-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 270** {#anexo2_tab51_lin270} Item/Subitem: 18.12.31 | Código: 318408-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 271** {#anexo2_tab51_lin271} Item/Subitem: 18.12.32 | Código: 318409-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 272** {#anexo2_tab51_lin272} Item/Subitem: 18.12.33 | Código: 318410-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 273** {#anexo2_tab51_lin273} Item/Subitem: 18.12.34 | Código: 318411-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 274** {#anexo2_tab51_lin274} Item/Subitem: 18.12.35, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 318412-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 275** {#anexo2_tab51_lin275} Item/Subitem: 18.12.36 | Código: 318413-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 276** {#anexo2_tab51_lin276} Item/Subitem: 18.12.37 | Código: 318414-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 277** {#anexo2_tab51_lin277} Item/Subitem: 18.12.38, alíneas "a", "b", "c", "d", "e", "f", "g", "h" e "i" | Código: 318415-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 278** {#anexo2_tab51_lin278} Item/Subitem: 18.12.39, alíneas "a", "b", "c", "d" e "e" | Código: 318416-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 279** {#anexo2_tab51_lin279} Item/Subitem: 18.12.40, alíneas "a", "b", "c" e "d" | Código: 318417-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 280** {#anexo2_tab51_lin280} Item/Subitem: 18.12.41 | Código: 318418-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 281** {#anexo2_tab51_lin281} Item/Subitem: 18.12.42 | Código: 318419-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 282** {#anexo2_tab51_lin282} Item/Subitem: 18.12.43 | Código: 318420-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 283** {#anexo2_tab51_lin283} Item/Subitem: 18.12.44 | Código: 318421-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 284** {#anexo2_tab51_lin284} Item/Subitem: 18.12.45, alíneas "a", "b", "c" e "d" | Código: 318422-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 285** {#anexo2_tab51_lin285} Item/Subitem: 18.12.46 | Código: 318423-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 286** {#anexo2_tab51_lin286} Item/Subitem: 18.12.47 | Código: 318424-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 287** {#anexo2_tab51_lin287} Item/Subitem: 18.13.1, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 318425-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 288** {#anexo2_tab51_lin288} Item/Subitem: 18.13.2 | Código: 318426-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 289** {#anexo2_tab51_lin289} Item/Subitem: 18.14.1.1 | Código: 318427-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 290** {#anexo2_tab51_lin290} Item/Subitem: 18.14.2 | Código: 318428-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 291** {#anexo2_tab51_lin291} Item/Subitem: 18.14.3, 18.14.4 e 18.14.5 | Código: 318429-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 292** {#anexo2_tab51_lin292} Item/Subitem: 18.15.1, alíneas "a" e "b" | Código: 318430-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 293** {#anexo2_tab51_lin293} Item/Subitem: 18.15.2 | Código: 318431-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 294** {#anexo2_tab51_lin294} Item/Subitem: 18.15.3 e 18.15.4 | Código: 318432-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 295** {#anexo2_tab51_lin295} Item/Subitem: 18.15.5 | Código: 318433-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 296** {#anexo2_tab51_lin296} Item/Subitem: 18.15.6 e 18.15.8 | Código: 318434-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 297** {#anexo2_tab51_lin297} Item/Subitem: 18.15.7 | Código: 318435-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 298** {#anexo2_tab51_lin298} Item/Subitem: 18.15.9 | Código: 318436-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 299** {#anexo2_tab51_lin299} Item/Subitem: 18.15.10 | Código: 318437-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 300** {#anexo2_tab51_lin300} Item/Subitem: 18.15.11 | Código: 318438-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 301** {#anexo2_tab51_lin301} Item/Subitem: 18.15.12 | Código: 318439-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 302** {#anexo2_tab51_lin302} Item/Subitem: 18.15.13 | Código: 318440-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 303** {#anexo2_tab51_lin303} Item/Subitem: 18.16.4 | Código: 318441-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 304** {#anexo2_tab51_lin304} Item/Subitem: 18.16.4.1 | Código: 318442-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 305** {#anexo2_tab51_lin305} Item/Subitem: 18.16.5, alíneas "a", "b" e "c" | Código: 318443-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 306** {#anexo2_tab51_lin306} Item/Subitem: 18.16.6 e 18.16.7 | Código: 318444-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 307** {#anexo2_tab51_lin307} Item/Subitem: 18.16.8 | Código: 318445-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 308** {#anexo2_tab51_lin308} Item/Subitem: 18.16.9 | Código: 318446-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 309** {#anexo2_tab51_lin309} Item/Subitem: 18.16.10 | Código: 318447-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 310** {#anexo2_tab51_lin310} Item/Subitem: 18.16.11 | Código: 318448-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 311** {#anexo2_tab51_lin311} Item/Subitem: 18.16.12 e 18.16.13 | Código: 318449-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 312** {#anexo2_tab51_lin312} Item/Subitem: 18.16.14 | Código: 318450-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 313** {#anexo2_tab51_lin313} Item/Subitem: 18.16.15, 18.15.16 e 18.15.17 | Código: 318451-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 314** {#anexo2_tab51_lin314} Item/Subitem: 18.16.18 | Código: 318452-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 315** {#anexo2_tab51_lin315} Item/Subitem: 18.16.19 | Código: 318453-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 316** {#anexo2_tab51_lin316} Item/Subitem: 18.16.20 | Código: 318454-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 317** {#anexo2_tab51_lin317} Item/Subitem: 18.16.21 | Código: 318455-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 51, linha 318** {#anexo2_tab51_lin318} Item/Subitem: 18.16.22 | Código: 318456-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 319** {#anexo2_tab51_lin319} Item/Subitem: 18.16.23, alíneas "a", "b" e "c" | Código: 318457-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 51, linha 320** {#anexo2_tab51_lin320} Item/Subitem: 18.17.2 | Código: 318458-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 321** {#anexo2_tab51_lin321} Item/Subitem: 18.17.3, alíneas "a", "b", "c", "d", "e", "f", "g", "h" e "i" | Código: 318459-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 322** {#anexo2_tab51_lin322} Item/Subitem: 18.17.4 | Código: 318460-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 51, linha 323** {#anexo2_tab51_lin323} Item/Subitem: 18.17.5 | Código: 318461-7 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 51, linha 324** {#anexo2_tab51_lin324} Item/Subitem: 18.17.6, alíneas "a", "b", "c" e "d" | Código: 318462-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 51, linha 325** {#anexo2_tab51_lin325} Item/Subitem: 18.17.7 | Código: 318463-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 326** {#anexo2_tab51_lin326} Item/Subitem: 18.17.8, alíneas "a", "b", "c", "d", "e" e "f" | Código: 318464-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 327** {#anexo2_tab51_lin327} Item/Subitem: 18.17.9 | Código: 318465-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 328** {#anexo2_tab51_lin328} Item/Subitem: 18.17.10, alíneas "a", "b", "c" e "d" | Código: 318466-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 329** {#anexo2_tab51_lin329} Item/Subitem: 18.17.12 e 18.17.13 | Código: 318467-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 51, linha 330** {#anexo2_tab51_lin330} Item/Subitem: 18.17.15 | Código: 318468-4 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 51, linha 331** {#anexo2_tab51_lin331} Item/Subitem: 18.17.16 | Código: 318469-2 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 51, linha 332** {#anexo2_tab51_lin332} Item/Subitem: 18.17.17 | Código: 318470-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 51, linha 333** {#anexo2_tab51_lin333} Item/Subitem: 18.17.18 | Código: 318471-4 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 52** {#anexo2_tab52} [[norma-regulamentadora-federal-18-1978|NR-18]] - ANEXO I
+
+- **Anexo II, Tabela 52, linha 1** {#anexo2_tab52_lin1} Item/Subitem: 1.1 | Código: 318472-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 52, linha 2** {#anexo2_tab52_lin2} Item/Subitem: 2.2 | Código: 318473-0 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 53** {#anexo2_tab53} [[norma-regulamentadora-federal-18-1978|NR-18]] - ANEXO II
+
+- **Anexo II, Tabela 53, linha 1** {#anexo2_tab53_lin1} Item/Subitem: 1 | Código: 318474-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 53, linha 2** {#anexo2_tab53_lin2} Item/Subitem: 2 | Código: 318475-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 53, linha 3** {#anexo2_tab53_lin3} Item/Subitem: 3 | Código: 318476-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 53, linha 4** {#anexo2_tab53_lin4} Item/Subitem: 4 | Código: 318477-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 53, linha 5** {#anexo2_tab53_lin5} Item/Subitem: 5 | Código: 318478-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 53, linha 6** {#anexo2_tab53_lin6} Item/Subitem: 6 | Código: 318479-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 53, linha 7** {#anexo2_tab53_lin7} Item/Subitem: 7 | Código: 318480-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 53, linha 8** {#anexo2_tab53_lin8} Item/Subitem: 8 | Código: 318481-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 53, linha 9** {#anexo2_tab53_lin9} Item/Subitem: 9 | Código: 318482-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 53, linha 10** {#anexo2_tab53_lin10} Item/Subitem: 10 | Código: 318483-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 53, linha 11** {#anexo2_tab53_lin11} Item/Subitem: 11 | Código: 318484-6 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 54** {#anexo2_tab54} [[norma-regulamentadora-federal-19-1978|NR-19]]
+
+- **Anexo II, Tabela 54, linha 1** {#anexo2_tab54_lin1} Item/Subitem: 19.3.2 | Código: 119268-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 2** {#anexo2_tab54_lin2} Item/Subitem: 19.3.3 | Código: 119269-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 3** {#anexo2_tab54_lin3} Item/Subitem: 19.3.4 | Código: 119270-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 4** {#anexo2_tab54_lin4} Item/Subitem: 19.3.5 | Código: 119271-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 54, linha 5** {#anexo2_tab54_lin5} Item/Subitem: 19.4.1 | Código: 119272-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 6** {#anexo2_tab54_lin6} Item/Subitem: 19.4.2 e 19.5.3 | Código: 119273-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 7** {#anexo2_tab54_lin7} Item/Subitem: 19.4.3 | Código: 119274-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 8** {#anexo2_tab54_lin8} Item/Subitem: 19.4.3.1 | Código: 119275-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 9** {#anexo2_tab54_lin9} Item/Subitem: 19.4.4, alíneas "a", "b" e "f" | Código: 119276-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 10** {#anexo2_tab54_lin10} Item/Subitem: 19.4.4, alíneas "c", "d" e "e" | Código: 119277-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 11** {#anexo2_tab54_lin11} Item/Subitem: 19.4.5, alíneas "a", "b", "c" e "d" | Código: 119278-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 12** {#anexo2_tab54_lin12} Item/Subitem: 19.4.6 | Código: 119279-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 13** {#anexo2_tab54_lin13} Item/Subitem: 19.5.1 | Código: 119280-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 14** {#anexo2_tab54_lin14} Item/Subitem: 19.5.1.1 e 19.5.2, alíneas "a", "b" e "c" | Código: 119281-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 15** {#anexo2_tab54_lin15} Item/Subitem: 19.5.4 | Código: 119282-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 16** {#anexo2_tab54_lin16} Item/Subitem: 19.5.6, incisos "I", "II", "III" e "IV", e 19.5.6.1 | Código: 119283-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 17** {#anexo2_tab54_lin17} Item/Subitem: 19.5.7 | Código: 119284-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 18** {#anexo2_tab54_lin18} Item/Subitem: 19.5.8 | Código: 119285-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 19** {#anexo2_tab54_lin19} Item/Subitem: 19.5.9 | Código: 119286-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 20** {#anexo2_tab54_lin20} Item/Subitem: 19.5.10 | Código: 119287-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 21** {#anexo2_tab54_lin21} Item/Subitem: 19.5.11 | Código: 119288-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 22** {#anexo2_tab54_lin22} Item/Subitem: 19.5.12, incisos "I", "II" e "III" | Código: 119289-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 23** {#anexo2_tab54_lin23} Item/Subitem: 19.5.13.1 e 19.5.13.2 | Código: 119290-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 24** {#anexo2_tab54_lin24} Item/Subitem: 19.6.1, incisos "I", "II" e "III" | Código: 119291-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 25** {#anexo2_tab54_lin25} Item/Subitem: 19.6.2, alíneas "a", "b", "c", "e", "i" e "k" | Código: 119292-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 26** {#anexo2_tab54_lin26} Item/Subitem: 19.6.2, alíneas "d", "f", "g", "h", "j" e "l" | Código: 119293-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 27** {#anexo2_tab54_lin27} Item/Subitem: 19.6.3 | Código: 119294-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 28** {#anexo2_tab54_lin28} Item/Subitem: 19.6.4 | Código: 119295-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 29** {#anexo2_tab54_lin29} Item/Subitem: 19.6.4.2, alíneas "a", "b", "c" e "d", 19.6.4.3 e 19.6.4.4 | Código: 119296-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 54, linha 30** {#anexo2_tab54_lin30} Item/Subitem: 19.6.5, incisos "I", "II", "III" e "IV" | Código: 119297-3 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 55** {#anexo2_tab55} [[norma-regulamentadora-federal-19-1978|NR-19]] - ANEXO I
+
+- **Anexo II, Tabela 55, linha 1** {#anexo2_tab55_lin1} Item/Subitem: 4.1 | Código: 119298-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 2** {#anexo2_tab55_lin2} Item/Subitem: 4.2, alíneas "a", "b", "c" e "d" | Código: 119299-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 3** {#anexo2_tab55_lin3} Item/Subitem: 4.3, alíneas "a", "b", e "c" | Código: 119300-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 4** {#anexo2_tab55_lin4} Item/Subitem: 4.4 | Código: 119301-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 5** {#anexo2_tab55_lin5} Item/Subitem: 4.5, alíneas "a", "b", e "c" | Código: 119302-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 6** {#anexo2_tab55_lin6} Item/Subitem: 4.6, alíneas "a", "b", "c" e "d" | Código: 119303-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 7** {#anexo2_tab55_lin7} Item/Subitem: 4.7, alíneas "a", "b", "c", "d" e "e" | Código: 119304-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 8** {#anexo2_tab55_lin8} Item/Subitem: 4.7.1, alíneas "a", "b", "c", "d" e "e" | Código: 119305-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 9** {#anexo2_tab55_lin9} Item/Subitem: 4.7.1.1 | Código: 119306-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 10** {#anexo2_tab55_lin10} Item/Subitem: 4.8 e 4.9 | Código: 119307-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 11** {#anexo2_tab55_lin11} Item/Subitem: 4.10 | Código: 119308-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 55, linha 12** {#anexo2_tab55_lin12} Item/Subitem: 5.1 | Código: 119309-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 13** {#anexo2_tab55_lin13} Item/Subitem: 5.2 | Código: 119310-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 14** {#anexo2_tab55_lin14} Item/Subitem: 5.3, alíneas "a", "b", "c" e "d" | Código: 119311-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 15** {#anexo2_tab55_lin15} Item/Subitem: 5.3.1, alíneas "a", "b" e "c" | Código: 119312-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 55, linha 16** {#anexo2_tab55_lin16} Item/Subitem: 5.3.2, alíneas "a" e "b" | Código: 119313-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 55, linha 17** {#anexo2_tab55_lin17} Item/Subitem: 5.4 e 5.4.1 | Código: 119314-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 18** {#anexo2_tab55_lin18} Item/Subitem: 5.5, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 119315-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 19** {#anexo2_tab55_lin19} Item/Subitem: 5.6, alíneas "a", "b" e "c" | Código: 119316-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 20** {#anexo2_tab55_lin20} Item/Subitem: item 5.6.1, alínea "a" ("I", "II", "III", "IV", "V"); alínea "b" ("I", "II", "III", "IV", "V"); e alínea "c" ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI") | Código: 119317-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 21** {#anexo2_tab55_lin21} Item/Subitem: 5.6.1.1 | Código: 119376-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 22** {#anexo2_tab55_lin22} Item/Subitem: 5.6.1.2 | Código: 119319-8 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 55, linha 23** {#anexo2_tab55_lin23} Item/Subitem: 5.6.1.3 | Código: 119320-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 24** {#anexo2_tab55_lin24} Item/Subitem: 6.1 e 6.2 | Código: 119321-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 55, linha 25** {#anexo2_tab55_lin25} Item/Subitem: 6.3 | Código: 119322-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 55, linha 26** {#anexo2_tab55_lin26} Item/Subitem: 6.4 | Código: 119323-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 55, linha 27** {#anexo2_tab55_lin27} Item/Subitem: 7.1 | Código: 119324-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 28** {#anexo2_tab55_lin28} Item/Subitem: 7.3 | Código: 119325-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 29** {#anexo2_tab55_lin29} Item/Subitem: 7.4 | Código: 119326-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 30** {#anexo2_tab55_lin30} Item/Subitem: 8.1 | Código: 119327-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 31** {#anexo2_tab55_lin31} Item/Subitem: 8.2 | Código: 119328-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 32** {#anexo2_tab55_lin32} Item/Subitem: 8.3 | Código: 119329-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 33** {#anexo2_tab55_lin33} Item/Subitem: 8.4 | Código: 119330-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 34** {#anexo2_tab55_lin34} Item/Subitem: 8.5 e 8.5.1 | Código: 119331-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 35** {#anexo2_tab55_lin35} Item/Subitem: 8.6 | Código: 119332-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 36** {#anexo2_tab55_lin36} Item/Subitem: 8.7 | Código: 119333-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 37** {#anexo2_tab55_lin37} Item/Subitem: 8.7.1 | Código: 119334-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 38** {#anexo2_tab55_lin38} Item/Subitem: 8.7.2 | Código: 119335-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 39** {#anexo2_tab55_lin39} Item/Subitem: 8.8 | Código: 119336-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 40** {#anexo2_tab55_lin40} Item/Subitem: 8.9 | Código: 119337-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 41** {#anexo2_tab55_lin41} Item/Subitem: 9.1 | Código: 119338-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 42** {#anexo2_tab55_lin42} Item/Subitem: 9.1.1 | Código: 119339-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 43** {#anexo2_tab55_lin43} Item/Subitem: 9.2 | Código: 119340-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 44** {#anexo2_tab55_lin44} Item/Subitem: 10.1 | Código: 119341-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 45** {#anexo2_tab55_lin45} Item/Subitem: 10.1.1 | Código: 119342-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 46** {#anexo2_tab55_lin46} Item/Subitem: 10.1.2 | Código: 119343-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 47** {#anexo2_tab55_lin47} Item/Subitem: 10.2, 10.2.1 e 10.2.1.1 | Código: 119344-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 48** {#anexo2_tab55_lin48} Item/Subitem: 11.1 | Código: 119345-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 49** {#anexo2_tab55_lin49} Item/Subitem: 11.2 | Código: 119346-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 50** {#anexo2_tab55_lin50} Item/Subitem: 11.2.1 e 11.2.2 | Código: 119347-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 51** {#anexo2_tab55_lin51} Item/Subitem: 12.1 | Código: 119348-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 52** {#anexo2_tab55_lin52} Item/Subitem: 12.2 | Código: 119349-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 53** {#anexo2_tab55_lin53} Item/Subitem: 12.3 | Código: 119350-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 54** {#anexo2_tab55_lin54} Item/Subitem: 13.1 | Código: 119351-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 55, linha 55** {#anexo2_tab55_lin55} Item/Subitem: 13.2 | Código: 119352-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 55, linha 56** {#anexo2_tab55_lin56} Item/Subitem: 13.2.1 | Código: 119353-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 57** {#anexo2_tab55_lin57} Item/Subitem: 13.3 e 13.3.1 | Código: 119354-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 58** {#anexo2_tab55_lin58} Item/Subitem: 13.4.1 | Código: 119355-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 59** {#anexo2_tab55_lin59} Item/Subitem: 13.5 | Código: 119356-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 60** {#anexo2_tab55_lin60} Item/Subitem: 14.1, alíneas "a", "b", "c", "d" e "e" | Código: 119357-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 61** {#anexo2_tab55_lin61} Item/Subitem: 14.1.1, 14.1.2, 14.1.3 e 14.1.4 | Código: 119358-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 62** {#anexo2_tab55_lin62} Item/Subitem: 15.1 | Código: 119359-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 63** {#anexo2_tab55_lin63} Item/Subitem: 15.2, alíneas "a", "b", "c" e "d" | Código: 119360-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 64** {#anexo2_tab55_lin64} Item/Subitem: 16.1 e 16.1.1 | Código: 119361-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 65** {#anexo2_tab55_lin65} Item/Subitem: 17.3 | Código: 119362-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 66** {#anexo2_tab55_lin66} Item/Subitem: 17.3.1 | Código: 119363-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 67** {#anexo2_tab55_lin67} Item/Subitem: 17.4 | Código: 119364-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 68** {#anexo2_tab55_lin68} Item/Subitem: 17.5 | Código: 119365-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 69** {#anexo2_tab55_lin69} Item/Subitem: 17.6 e 17.7 | Código: 119366-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 70** {#anexo2_tab55_lin70} Item/Subitem: 17.8 e 17.8.1 | Código: 119367-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 71** {#anexo2_tab55_lin71} Item/Subitem: 17.9 | Código: 119368-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 72** {#anexo2_tab55_lin72} Item/Subitem: 17.10 | Código: 119369-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 55, linha 73** {#anexo2_tab55_lin73} Item/Subitem: 18.1 | Código: 119370-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 74** {#anexo2_tab55_lin74} Item/Subitem: 18.2 | Código: 119371-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 75** {#anexo2_tab55_lin75} Item/Subitem: 18.3 | Código: 119372-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 76** {#anexo2_tab55_lin76} Item/Subitem: 18.4 | Código: 119373-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 77** {#anexo2_tab55_lin77} Item/Subitem: 18.5 | Código: 119374-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 55, linha 78** {#anexo2_tab55_lin78} Item/Subitem: 18.6 e 18.7 | Código: 119375-9 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 56** {#anexo2_tab56} [[norma-regulamentadora-federal-20-1978|NR-20]]
+
+- **Anexo II, Tabela 56, linha 1** {#anexo2_tab56_lin1} Item/Subitem: 20.5.1 | Código: 220218-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 2** {#anexo2_tab56_lin2} Item/Subitem: 20.5.2, alínea "a", "b", "c", "d", "e" e "f" | Código: 220219-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 3** {#anexo2_tab56_lin3} Item/Subitem: 20.5.2.1 | Código: 220220-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 4** {#anexo2_tab56_lin4} Item/Subitem: 20.5.2.2 | Código: 220221-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 5** {#anexo2_tab56_lin5} Item/Subitem: 20.5.3 | Código: 220222-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 6** {#anexo2_tab56_lin6} Item/Subitem: 20.5.4 | Código: 220223-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 7** {#anexo2_tab56_lin7} Item/Subitem: 20.5.5 | Código: 220224-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 8** {#anexo2_tab56_lin8} Item/Subitem: 20.5.6, alíneas "a" e "b" | Código: 220225-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 9** {#anexo2_tab56_lin9} Item/Subitem: 20.6.1, alíneas "a", "b", "c", "d" e "e" | Código: 220226-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 10** {#anexo2_tab56_lin10} Item/Subitem: 20.6.2 e 20.6.2.1 | Código: 220227-1 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 56, linha 11** {#anexo2_tab56_lin11} Item/Subitem: 20.6.3 e 20.6.3.1 | Código: 220228-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 12** {#anexo2_tab56_lin12} Item/Subitem: 20.7.1 e 20.7.2 | Código: 220229-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 13** {#anexo2_tab56_lin13} Item/Subitem: 20.7.2.1 e 20.7.2.2 | Código: 220230-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 14** {#anexo2_tab56_lin14} Item/Subitem: 20.7.3, 20.7.4 e 20.7.4.1 | Código: 220231-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 15** {#anexo2_tab56_lin15} Item/Subitem: 20.7.5, alíneas "a", "b", "c", "d" e "e" | Código: 220232-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 16** {#anexo2_tab56_lin16} Item/Subitem: 20.7.6 e 20.7.6.1 | Código: 220301-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 17** {#anexo2_tab56_lin17} Item/Subitem: 20.8.1 | Código: 220233-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 18** {#anexo2_tab56_lin18} Item/Subitem: 20.8.2 | Código: 220234-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 19** {#anexo2_tab56_lin19} Item/Subitem: 20.8.3 | Código: 220235-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 20** {#anexo2_tab56_lin20} Item/Subitem: 20.9.1 e 20.9.2, alíneas "a", "b", "c", "d" e "e" | Código: 220236-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 21** {#anexo2_tab56_lin21} Item/Subitem: 20.9.1.1 | Código: 220237-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 22** {#anexo2_tab56_lin22} Item/Subitem: 20.9.3 e 20.9.3.1 | Código: 220238-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 23** {#anexo2_tab56_lin23} Item/Subitem: 20.10.1 | Código: 220239-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 24** {#anexo2_tab56_lin24} Item/Subitem: 20.10.2, alíneas "a", "b", "c", "d", "e" e "f" | Código: 220240-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 25** {#anexo2_tab56_lin25} Item/Subitem: 20.10.3 | Código: 220241-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 26** {#anexo2_tab56_lin26} Item/Subitem: 20.10.4, alíneas "a", "b", "c", "d" e "e" | Código: 220242-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 27** {#anexo2_tab56_lin27} Item/Subitem: 20.10.5 | Código: 220243-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 28** {#anexo2_tab56_lin28} Item/Subitem: 20.10.6 e 20.10.6.1 | Código: 220244-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 29** {#anexo2_tab56_lin29} Item/Subitem: 20.10.7 e 20.10.7.1 | Código: 220245-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 30** {#anexo2_tab56_lin30} Item/Subitem: 20.10.8 | Código: 220246-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 31** {#anexo2_tab56_lin31} Item/Subitem: 20.10.9 | Código: 220247-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 32** {#anexo2_tab56_lin32} Item/Subitem: 20.10.10 | Código: 220248-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 33** {#anexo2_tab56_lin33} Item/Subitem: 20.11.1 | Código: 220249-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 34** {#anexo2_tab56_lin34} Item/Subitem: 20.11.2 | Código: 220250-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 35** {#anexo2_tab56_lin35} Item/Subitem: 20.11.3 e 20.11.3.1 | Código: 220251-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 36** {#anexo2_tab56_lin36} Item/Subitem: 20.11.4 | Código: 220252-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 37** {#anexo2_tab56_lin37} Item/Subitem: 20.12.1 | Código: 220253-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 38** {#anexo2_tab56_lin38} Item/Subitem: 20.12.2 e 20.12.3 | Código: 220254-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 39** {#anexo2_tab56_lin39} Item/Subitem: 20.12.3.1 | Código: 220255-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 40** {#anexo2_tab56_lin40} Item/Subitem: 20.12.4 | Código: 220256-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 41** {#anexo2_tab56_lin41} Item/Subitem: 20.12.5 | Código: 220257-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 42** {#anexo2_tab56_lin42} Item/Subitem: 20.12.6 | Código: 220258-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 43** {#anexo2_tab56_lin43} Item/Subitem: 20.12.7 | Código: 220259-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 44** {#anexo2_tab56_lin44} Item/Subitem: 20.12.8 | Código: 220260-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 45** {#anexo2_tab56_lin45} Item/Subitem: 20.12.9 e 20.12.9.1, alíneas "a", "b", "c" e "d" | Código: 220261-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 46** {#anexo2_tab56_lin46} Item/Subitem: 20.12.10, 20.12.11 e 20.12.12 | Código: 220262-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 47** {#anexo2_tab56_lin47} Item/Subitem: 20.12.13 | Código: 220263-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 48** {#anexo2_tab56_lin48} Item/Subitem: 20.12.14 | Código: 220264-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 49** {#anexo2_tab56_lin49} Item/Subitem: 20.12.15 | Código: 220265-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 50** {#anexo2_tab56_lin50} Item/Subitem: 20.13.1 | Código: 220266-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 51** {#anexo2_tab56_lin51} Item/Subitem: 20.13.2 | Código: 220267-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 52** {#anexo2_tab56_lin52} Item/Subitem: 20.13.3 | Código: 220268-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 53** {#anexo2_tab56_lin53} Item/Subitem: 20.13.4 | Código: 220269-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 54** {#anexo2_tab56_lin54} Item/Subitem: 20.13.5 | Código: 220270-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 55** {#anexo2_tab56_lin55} Item/Subitem: 20.14.1 e 20.14.2, alíneas "a", "b" e "c" | Código: 220271-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 56** {#anexo2_tab56_lin56} Item/Subitem: 20.14.3 | Código: 220272-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 57** {#anexo2_tab56_lin57} Item/Subitem: 20.14.4 e 20.14.4.1 | Código: 220273-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 58** {#anexo2_tab56_lin58} Item/Subitem: 20.14.5 | Código: 220274-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 59** {#anexo2_tab56_lin59} Item/Subitem: 20.15.1 | Código: 220275-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 60** {#anexo2_tab56_lin60} Item/Subitem: 20.15.2 | Código: 220276-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 61** {#anexo2_tab56_lin61} Item/Subitem: 20.15.3 | Código: 220277-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 62** {#anexo2_tab56_lin62} Item/Subitem: 20.15.4 | Código: 220278-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 63** {#anexo2_tab56_lin63} Item/Subitem: 20.15.5, 20.15.5.1, 20.15.5.2 e 20.15.5.2.1 | Código: 220279-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 64** {#anexo2_tab56_lin64} Item/Subitem: 20.15.6 | Código: 220280-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 65** {#anexo2_tab56_lin65} Item/Subitem: 20.15.7 | Código: 220302-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 56, linha 66** {#anexo2_tab56_lin66} Item/Subitem: 20.16.1, alíneas "a", "b" e "c", e 20.16.1.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 220303-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 67** {#anexo2_tab56_lin67} Item/Subitem: 20.16.2 | Código: 220281-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 68** {#anexo2_tab56_lin68} Item/Subitem: 20.17.2.1 | Código: 220282-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 69** {#anexo2_tab56_lin69} Item/Subitem: 20.17.2.2 | Código: 220283-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 56, linha 70** {#anexo2_tab56_lin70} Item/Subitem: 20.17.2.3 | Código: 220284-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 71** {#anexo2_tab56_lin71} Item/Subitem: 20.17.3.1 | Código: 220285-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 56, linha 72** {#anexo2_tab56_lin72} Item/Subitem: 20.17.3.2 | Código: 220286-7 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 57** {#anexo2_tab57} [[norma-regulamentadora-federal-20-1978|NR-20]] - Anexo II
+
+- **Anexo II, Tabela 57, linha 1** {#anexo2_tab57_lin1} Item/Subitem: 1, alíneas "a", "b", "c" e "d" | Código: 220335-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 57, linha 2** {#anexo2_tab57_lin2} Item/Subitem: 1.1 | Código: 220287-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 57, linha 3** {#anexo2_tab57_lin3} Item/Subitem: 2, alíneas "a", "b", "c" e "d" | Código: 220336-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 57, linha 4** {#anexo2_tab57_lin4} Item/Subitem: 2.1 | Código: 220289-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 57, linha 5** {#anexo2_tab57_lin5} Item/Subitem: 3.1 | Código: 220290-5 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 58** {#anexo2_tab58} [[norma-regulamentadora-federal-20-1978|NR-20]] - Anexo III
+
+- **Anexo II, Tabela 58, linha 1** {#anexo2_tab58_lin1} Item/Subitem: 1 | Código: 220291-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 58, linha 2** {#anexo2_tab58_lin2} Item/Subitem: 2.1 | Código: 220292-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 58, linha 3** {#anexo2_tab58_lin3} Item/Subitem: 2.1, alínea "a" | Código: 220293-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 58, linha 4** {#anexo2_tab58_lin4} Item/Subitem: 2.1, alínea "b" | Código: 220294-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 58, linha 5** {#anexo2_tab58_lin5} Item/Subitem: 2.1, alínea "c" | Código: 220295-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 58, linha 6** {#anexo2_tab58_lin6} Item/Subitem: 2.1, alínea "d" | Código: 220296-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 58, linha 7** {#anexo2_tab58_lin7} Item/Subitem: 2.1, alíneas "e", "f", "g", "h", "i", "j", "k" e "l" | Código: 220297-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 58, linha 8** {#anexo2_tab58_lin8} Item/Subitem: 2.2 | Código: 220298-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 58, linha 9** {#anexo2_tab58_lin9} Item/Subitem: 2.3 | Código: 220299-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 58, linha 10** {#anexo2_tab58_lin10} Item/Subitem: 3 | Código: 220300-6 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 59** {#anexo2_tab59} [[norma-regulamentadora-federal-20-1978|NR-20]] - ANEXO IV
+
+- **Anexo II, Tabela 59, linha 1** {#anexo2_tab59_lin1} Item/Subitem: 3.1, alínea "a" | Código: 220305-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 59, linha 2** {#anexo2_tab59_lin2} Item/Subitem: 3.1, alínea "b" | Código: 220306-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 59, linha 3** {#anexo2_tab59_lin3} Item/Subitem: 3.1, alíneas "c", "d" e "f" | Código: 220307-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 59, linha 4** {#anexo2_tab59_lin4} Item/Subitem: 3.1, alínea "e" | Código: 220308-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 59, linha 5** {#anexo2_tab59_lin5} Item/Subitem: 4.1 | Código: 220309-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 6** {#anexo2_tab59_lin6} Item/Subitem: 5.1, 5.1.1, alíneas "a", "b", "c", "d", "e", "f" e "g", 5.1.1.1, "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o" e "p", e 5.2 | Código: 220310-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 7** {#anexo2_tab59_lin7} Item/Subitem: 6.1, 6.1.1 e 6.7 | Código: 220311-1 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 59, linha 8** {#anexo2_tab59_lin8} Item/Subitem: 6.2, 6.3 e 6.4 | Código: 220312-0 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 59, linha 9** {#anexo2_tab59_lin9} Item/Subitem: 6.5 e 6.6 | Código: 220313-8 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 59, linha 10** {#anexo2_tab59_lin10} Item/Subitem: 7.1 | Código: 220314-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 11** {#anexo2_tab59_lin11} Item/Subitem: 7.1.1 | Código: 220315-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 12** {#anexo2_tab59_lin12} Item/Subitem: 8.1, 8.2 e 8.3 | Código: 220316-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 59, linha 13** {#anexo2_tab59_lin13} Item/Subitem: 9.1 | Código: 220317-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 14** {#anexo2_tab59_lin14} Item/Subitem: 9.2 | Código: 220318-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 15** {#anexo2_tab59_lin15} Item/Subitem: 9.2.1.2, 9.2.1.3 e 9.2.1.4 | Código: 220319-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 16** {#anexo2_tab59_lin16} Item/Subitem: 9.3 e 9.3.1 | Código: 220320-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 17** {#anexo2_tab59_lin17} Item/Subitem: 9.4 | Código: 220321-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 18** {#anexo2_tab59_lin18} Item/Subitem: 9.5, alínea "a", "b", "c", "d", "e", "f" e "g" | Código: 220322-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 19** {#anexo2_tab59_lin19} Item/Subitem: 9.6 e 9.7 | Código: 220323-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 20** {#anexo2_tab59_lin20} Item/Subitem: 9.8 e 9.8.1 | Código: 220324-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 21** {#anexo2_tab59_lin21} Item/Subitem: 9.9 e 9.9.1 | Código: 220325-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 59, linha 22** {#anexo2_tab59_lin22} Item/Subitem: 10.1 | Código: 220326-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 23** {#anexo2_tab59_lin23} Item/Subitem: 10.2 e 10.2.1 | Código: 220327-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 59, linha 24** {#anexo2_tab59_lin24} Item/Subitem: 11.1 e 11.3 | Código: 220328-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 25** {#anexo2_tab59_lin25} Item/Subitem: 11.2 | Código: 220329-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 26** {#anexo2_tab59_lin26} Item/Subitem: 12.1 e 12.1.1.3 | Código: 220330-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 27** {#anexo2_tab59_lin27} Item/Subitem: 12.1.1 e 12.1.1.1 | Código: 220331-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 59, linha 28** {#anexo2_tab59_lin28} Item/Subitem: 13.1 | Código: 220332-4 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 59, linha 29** {#anexo2_tab59_lin29} Item/Subitem: 14.1 | Código: 220333-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 59, linha 30** {#anexo2_tab59_lin30} Item/Subitem: 14.3 | Código: 220334-0 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 60** {#anexo2_tab60} [[norma-regulamentadora-federal-21-1978|NR-21]]
+
+- **Anexo II, Tabela 60, linha 1** {#anexo2_tab60_lin1} Item/Subitem: 21.1 | Código: 121032-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 60, linha 2** {#anexo2_tab60_lin2} Item/Subitem: 21.2 | Código: 121033-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 60, linha 3** {#anexo2_tab60_lin3} Item/Subitem: 21.3 | Código: 121034-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 60, linha 4** {#anexo2_tab60_lin4} Item/Subitem: 21.4 | Código: 121004-1 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 60, linha 5** {#anexo2_tab60_lin5} Item/Subitem: 21.5 | Código: 121035-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 60, linha 6** {#anexo2_tab60_lin6} Item/Subitem: 21.6, 21.7, alíneas “b” e “c”, 21.8, 21.9, 21.11 e 21.12 | Código: 121046-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 60, linha 7** {#anexo2_tab60_lin7} Item/Subitem: 21.6.1 | Código: 121037-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 60, linha 8** {#anexo2_tab60_lin8} Item/Subitem: 21.7, alínea “a” | Código: 121038-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 60, linha 9** {#anexo2_tab60_lin9} Item/Subitem: 21.10 | Código: 121042-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 60, linha 10** {#anexo2_tab60_lin10} Item/Subitem: 21.13 e 21.14 | Código: 121047-5 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 61** {#anexo2_tab61} [[norma-regulamentadora-federal-22-1978|NR-22]] *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 61, linha 1** {#anexo2_tab61_lin1} Item/Subitem: 22.3.1, alínea "c" | Código: 322020-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 2** {#anexo2_tab61_lin2} Item/Subitem: 22.3.1, alínea a" | Código: 322018-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 3** {#anexo2_tab61_lin3} Item/Subitem: 22.3.1, alínea b" | Código: 322019-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 4** {#anexo2_tab61_lin4} Item/Subitem: 22.3.2 | Código: 322021-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 5** {#anexo2_tab61_lin5} Item/Subitem: 22.3.2.1 | Código: 322022-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 6** {#anexo2_tab61_lin6} Item/Subitem: 22.4.1.2 | Código: 322023-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 7** {#anexo2_tab61_lin7} Item/Subitem: 22.4.1.2.1, alínea "c" | Código: 322026-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 8** {#anexo2_tab61_lin8} Item/Subitem: 22.4.1.2.1, alínea "d" | Código: 322027-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 9** {#anexo2_tab61_lin9} Item/Subitem: 22.4.1.2.1, alínea "e" | Código: 322028-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 10** {#anexo2_tab61_lin10} Item/Subitem: 22.4.1.2.1, alínea "f" | Código: 322029-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 11** {#anexo2_tab61_lin11} Item/Subitem: 22.4.1.2.1, alínea "g" | Código: 322030-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 12** {#anexo2_tab61_lin12} Item/Subitem: 22.4.1.2.1, alínea "h" | Código: 322031-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 13** {#anexo2_tab61_lin13} Item/Subitem: 22.4.1.2.1, alínea a" | Código: 322024-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 14** {#anexo2_tab61_lin14} Item/Subitem: 22.4.1.2.1, alínea b" | Código: 322025-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 15** {#anexo2_tab61_lin15} Item/Subitem: 22.4.2, alínea "c" | Código: 322034-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 16** {#anexo2_tab61_lin16} Item/Subitem: 22.4.2, alínea "d" | Código: 322035-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 17** {#anexo2_tab61_lin17} Item/Subitem: 22.4.2, alínea "e" | Código: 322036-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 18** {#anexo2_tab61_lin18} Item/Subitem: 22.4.2, alínea a" | Código: 322032-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 19** {#anexo2_tab61_lin19} Item/Subitem: 22.4.2, alínea b" | Código: 322033-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 20** {#anexo2_tab61_lin20} Item/Subitem: 22.4.3, alínea "b", inciso "I" | Código: 322038-9 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 61, linha 21** {#anexo2_tab61_lin21} Item/Subitem: 22.4.3, alínea "b", inciso "II" | Código: 322039-7 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 61, linha 22** {#anexo2_tab61_lin22} Item/Subitem: 22.4.3, alínea "b", inciso "III" | Código: 322040-0 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 61, linha 23** {#anexo2_tab61_lin23} Item/Subitem: 22.4.3, alínea a" | Código: 322037-0 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 61, linha 24** {#anexo2_tab61_lin24} Item/Subitem: 22.5.1 | Código: 322041-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 25** {#anexo2_tab61_lin25} Item/Subitem: 22.6.1 | Código: 322042-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 26** {#anexo2_tab61_lin26} Item/Subitem: 22.6.2 | Código: 322043-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 27** {#anexo2_tab61_lin27} Item/Subitem: 22.6.3, alínea "a", inciso "I" | Código: 322044-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 28** {#anexo2_tab61_lin28} Item/Subitem: 22.6.3, alínea "a", inciso "II" | Código: 322045-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 29** {#anexo2_tab61_lin29} Item/Subitem: 22.6.3, alínea "a", inciso "III" | Código: 322046-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 30** {#anexo2_tab61_lin30} Item/Subitem: 22.6.3, alínea "a", inciso "IV" | Código: 322047-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 31** {#anexo2_tab61_lin31} Item/Subitem: 22.6.3, alínea "a", inciso "V" | Código: 322048-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 32** {#anexo2_tab61_lin32} Item/Subitem: 22.6.3, alínea b" | Código: 322049-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 33** {#anexo2_tab61_lin33} Item/Subitem: 22.6.3.1 | Código: 322050-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 34** {#anexo2_tab61_lin34} Item/Subitem: 22.6.3.2 | Código: 322051-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 35** {#anexo2_tab61_lin35} Item/Subitem: 22.6.4, alínea "a" | Código: 322052-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 36** {#anexo2_tab61_lin36} Item/Subitem: 22.6.4, alínea "b" | Código: 322053-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 37** {#anexo2_tab61_lin37} Item/Subitem: 22.6.4, alínea "c" | Código: 322054-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 38** {#anexo2_tab61_lin38} Item/Subitem: 22.6.4, alínea "d" | Código: 322055-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 39** {#anexo2_tab61_lin39} Item/Subitem: 22.6.4.1 | Código: 322056-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 40** {#anexo2_tab61_lin40} Item/Subitem: 22.6.5, alínea "a" | Código: 322057-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 41** {#anexo2_tab61_lin41} Item/Subitem: 22.6.5, alínea "c" | Código: 322059-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 42** {#anexo2_tab61_lin42} Item/Subitem: 22.6.5, alínea "d" | Código: 322060-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 43** {#anexo2_tab61_lin43} Item/Subitem: 22.6.5, alínea "e" | Código: 322061-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 44** {#anexo2_tab61_lin44} Item/Subitem: 22.6.5, alínea b" | Código: 322058-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 45** {#anexo2_tab61_lin45} Item/Subitem: 22.6.6 | Código: 322062-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 46** {#anexo2_tab61_lin46} Item/Subitem: 22.7.1 | Código: 322063-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 47** {#anexo2_tab61_lin47} Item/Subitem: 22.7.1.1, alíneas "a" | Código: 322064-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 48** {#anexo2_tab61_lin48} Item/Subitem: 22.7.1.1, alíneas "b" | Código: 322065-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 49** {#anexo2_tab61_lin49} Item/Subitem: 22.7.1.1, alíneas "c" | Código: 322066-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 50** {#anexo2_tab61_lin50} Item/Subitem: 22.7.10 | Código: 322083-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 51** {#anexo2_tab61_lin51} Item/Subitem: 22.7.11 | Código: 322084-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 52** {#anexo2_tab61_lin52} Item/Subitem: 22.7.12 | Código: 322085-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 53** {#anexo2_tab61_lin53} Item/Subitem: 22.7.13 | Código: 322086-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 54** {#anexo2_tab61_lin54} Item/Subitem: 22.7.14 | Código: 322087-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 55** {#anexo2_tab61_lin55} Item/Subitem: 22.7.16, alínea "a" | Código: 322089-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 56** {#anexo2_tab61_lin56} Item/Subitem: 22.7.16, alínea "b" | Código: 322090-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 57** {#anexo2_tab61_lin57} Item/Subitem: 22.7.16, alínea "c" | Código: 322091-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 58** {#anexo2_tab61_lin58} Item/Subitem: 22.7.16, alínea "d" | Código: 322092-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 59** {#anexo2_tab61_lin59} Item/Subitem: 22.7.16, alínea "e" | Código: 322093-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 60** {#anexo2_tab61_lin60} Item/Subitem: 22.7.16.1 | Código: 322094-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 61** {#anexo2_tab61_lin61} Item/Subitem: 22.7.17 | Código: 322095-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 62** {#anexo2_tab61_lin62} Item/Subitem: 22.7.17.1, alínea "a" | Código: 322096-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 63** {#anexo2_tab61_lin63} Item/Subitem: 22.7.17.1, alínea "b" | Código: 322097-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 64** {#anexo2_tab61_lin64} Item/Subitem: 22.7.17.1, alínea "c" | Código: 322098-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 65** {#anexo2_tab61_lin65} Item/Subitem: 22.7.17.1, alínea "d" | Código: 322099-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 66** {#anexo2_tab61_lin66} Item/Subitem: 22.7.17.1, alínea "e" | Código: 322100-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 67** {#anexo2_tab61_lin67} Item/Subitem: 22.7.17.1.1 | Código: 322101-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 68** {#anexo2_tab61_lin68} Item/Subitem: 22.7.18 | Código: 322102-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 69** {#anexo2_tab61_lin69} Item/Subitem: 22.7.19 | Código: 322103-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 70** {#anexo2_tab61_lin70} Item/Subitem: 22.7.2 | Código: 322067-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 71** {#anexo2_tab61_lin71} Item/Subitem: 22.7.2.1 | Código: 322068-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 72** {#anexo2_tab61_lin72} Item/Subitem: 22.7.2.2 | Código: 322069-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 73** {#anexo2_tab61_lin73} Item/Subitem: 22.7.20, alínea "c" | Código: 322106-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 74** {#anexo2_tab61_lin74} Item/Subitem: 22.7.20, alínea "d" | Código: 322786-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 75** {#anexo2_tab61_lin75} Item/Subitem: 22.7.20, alínea "e" | Código: 322108-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 76** {#anexo2_tab61_lin76} Item/Subitem: 22.7.20, alínea "f" | Código: 322109-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 77** {#anexo2_tab61_lin77} Item/Subitem: 22.7.20, alínea "g" | Código: 322110-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 78** {#anexo2_tab61_lin78} Item/Subitem: 22.7.20, alínea "h" | Código: 322111-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 79** {#anexo2_tab61_lin79} Item/Subitem: 22.7.20, alínea "i" | Código: 322112-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 80** {#anexo2_tab61_lin80} Item/Subitem: 22.7.20, alínea "j" | Código: 322113-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 81** {#anexo2_tab61_lin81} Item/Subitem: 22.7.20, alínea "k" | Código: 322787-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 82** {#anexo2_tab61_lin82} Item/Subitem: 22.7.20, alínea a" | Código: 322104-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 83** {#anexo2_tab61_lin83} Item/Subitem: 22.7.20, alínea b" | Código: 322105-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 84** {#anexo2_tab61_lin84} Item/Subitem: 22.7.20.1, alínea "c" | Código: 322117-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 85** {#anexo2_tab61_lin85} Item/Subitem: 22.7.20.1, alínea "d" | Código: 322118-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 86** {#anexo2_tab61_lin86} Item/Subitem: 22.7.20.1, alínea "e" | Código: 322119-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 87** {#anexo2_tab61_lin87} Item/Subitem: 22.7.20.1, alínea "f" | Código: 322120-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 88** {#anexo2_tab61_lin88} Item/Subitem: 22.7.20.1, alínea "g" | Código: 322788-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 89** {#anexo2_tab61_lin89} Item/Subitem: 22.7.20.1, alínea a" | Código: 322115-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 90** {#anexo2_tab61_lin90} Item/Subitem: 22.7.20.1, alínea b" | Código: 322116-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 91** {#anexo2_tab61_lin91} Item/Subitem: 22.7.20.1.1 | Código: 322121-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 92** {#anexo2_tab61_lin92} Item/Subitem: 22.7.21, alínea "c" | Código: 322124-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 93** {#anexo2_tab61_lin93} Item/Subitem: 22.7.21, alínea "d" | Código: 322125-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 94** {#anexo2_tab61_lin94} Item/Subitem: 22.7.21, alínea a" | Código: 322122-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 95** {#anexo2_tab61_lin95} Item/Subitem: 22.7.21, alínea b" | Código: 322123-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 96** {#anexo2_tab61_lin96} Item/Subitem: 22.7.22, alínea "c" | Código: 322128-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 97** {#anexo2_tab61_lin97} Item/Subitem: 22.7.22, alínea "d" | Código: 322129-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 98** {#anexo2_tab61_lin98} Item/Subitem: 22.7.22, alínea "e" | Código: 322130-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 99** {#anexo2_tab61_lin99} Item/Subitem: 22.7.22, alínea "f" | Código: 322131-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 100** {#anexo2_tab61_lin100} Item/Subitem: 22.7.22, alínea a" | Código: 322126-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 101** {#anexo2_tab61_lin101} Item/Subitem: 22.7.22, alínea b" | Código: 322127-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 102** {#anexo2_tab61_lin102} Item/Subitem: 22.7.3 | Código: 322070-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 103** {#anexo2_tab61_lin103} Item/Subitem: 22.7.4 | Código: 322071-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 104** {#anexo2_tab61_lin104} Item/Subitem: 22.7.5 | Código: 322073-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 105** {#anexo2_tab61_lin105} Item/Subitem: 22.7.6, alínea "c" | Código: 322076-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 106** {#anexo2_tab61_lin106} Item/Subitem: 22.7.6, alínea "d" | Código: 322077-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 107** {#anexo2_tab61_lin107} Item/Subitem: 22.7.6, alínea a" | Código: 322074-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 108** {#anexo2_tab61_lin108} Item/Subitem: 22.7.6, alínea b" | Código: 322075-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 109** {#anexo2_tab61_lin109} Item/Subitem: 22.7.6.1 | Código: 322078-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 110** {#anexo2_tab61_lin110} Item/Subitem: 22.7.7 | Código: 322079-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 111** {#anexo2_tab61_lin111} Item/Subitem: 22.7.8 | Código: 322080-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 112** {#anexo2_tab61_lin112} Item/Subitem: 22.7.9 | Código: 322081-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 113** {#anexo2_tab61_lin113} Item/Subitem: 22.7.9.1 | Código: 322082-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 114** {#anexo2_tab61_lin114} Item/Subitem: 22.8.1 | Código: 322132-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 115** {#anexo2_tab61_lin115} Item/Subitem: 22.8.1.1 | Código: 322133-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 116** {#anexo2_tab61_lin116} Item/Subitem: 22.8.10 (parte final) | Código: 322147-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 117** {#anexo2_tab61_lin117} Item/Subitem: 22.8.10 (parte inicial) | Código: 322146-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 118** {#anexo2_tab61_lin118} Item/Subitem: 22.8.11 | Código: 322148-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 119** {#anexo2_tab61_lin119} Item/Subitem: 22.8.12, alínea "c" | Código: 322151-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 120** {#anexo2_tab61_lin120} Item/Subitem: 22.8.12, alínea "d" | Código: 322152-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 121** {#anexo2_tab61_lin121} Item/Subitem: 22.8.12, alínea a" | Código: 322149-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 122** {#anexo2_tab61_lin122} Item/Subitem: 22.8.12, alínea b" | Código: 322150-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 123** {#anexo2_tab61_lin123} Item/Subitem: 22.8.2 | Código: 322134-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 124** {#anexo2_tab61_lin124} Item/Subitem: 22.8.3 | Código: 322135-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 125** {#anexo2_tab61_lin125} Item/Subitem: 22.8.4, alínea "c" | Código: 322138-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 126** {#anexo2_tab61_lin126} Item/Subitem: 22.8.4, alínea "d" | Código: 322139-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 127** {#anexo2_tab61_lin127} Item/Subitem: 22.8.4, alínea a" | Código: 322136-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 128** {#anexo2_tab61_lin128} Item/Subitem: 22.8.4, alínea b" | Código: 322137-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 129** {#anexo2_tab61_lin129} Item/Subitem: 22.8.5 | Código: 322140-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 130** {#anexo2_tab61_lin130} Item/Subitem: 22.8.5.1 | Código: 322141-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 131** {#anexo2_tab61_lin131} Item/Subitem: 22.8.6 | Código: 322142-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 132** {#anexo2_tab61_lin132} Item/Subitem: 22.8.8 | Código: 322144-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 133** {#anexo2_tab61_lin133} Item/Subitem: 22.8.9 | Código: 322145-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 134** {#anexo2_tab61_lin134} Item/Subitem: 22.9.1, alínea "a" | Código: 322789-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 135** {#anexo2_tab61_lin135} Item/Subitem: 22.9.1, alínea "b" | Código: 322790-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 136** {#anexo2_tab61_lin136} Item/Subitem: 22.9.1, alínea "c" | Código: 322791-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 137** {#anexo2_tab61_lin137} Item/Subitem: 22.9.2 | Código: 322792-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 138** {#anexo2_tab61_lin138} Item/Subitem: 22.9.2.1 | Código: 322794-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 139** {#anexo2_tab61_lin139} Item/Subitem: 22.9.2.2 | Código: 322793-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 140** {#anexo2_tab61_lin140} Item/Subitem: 22.9.3 | Código: 322795-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 141** {#anexo2_tab61_lin141} Item/Subitem: 22.9.3 | Código: 322161-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 142** {#anexo2_tab61_lin142} Item/Subitem: 22.9.3.1 | Código: 322796-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 143** {#anexo2_tab61_lin143} Item/Subitem: 22.9.4 | Código: 322797-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 144** {#anexo2_tab61_lin144} Item/Subitem: 22.9.5 | Código: 322798-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 145** {#anexo2_tab61_lin145} Item/Subitem: 22.9.5 | Código: 322162-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 146** {#anexo2_tab61_lin146} Item/Subitem: 22.9.6 | Código: 322799-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 147** {#anexo2_tab61_lin147} Item/Subitem: 22.10.1, alínea "c" | Código: 322165-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 148** {#anexo2_tab61_lin148} Item/Subitem: 22.10.1, alínea "d" | Código: 322166-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 149** {#anexo2_tab61_lin149} Item/Subitem: 22.10.1, alínea "e" | Código: 322167-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 150** {#anexo2_tab61_lin150} Item/Subitem: 22.10.1, alínea a" | Código: 322163-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 151** {#anexo2_tab61_lin151} Item/Subitem: 22.10.1, alínea b" | Código: 322164-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 152** {#anexo2_tab61_lin152} Item/Subitem: 22.10.1.1, alínea "c" | Código: 322170-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 153** {#anexo2_tab61_lin153} Item/Subitem: 22.10.1.1, alínea "d" | Código: 322171-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 154** {#anexo2_tab61_lin154} Item/Subitem: 22.10.1.1, alínea a" | Código: 322168-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 155** {#anexo2_tab61_lin155} Item/Subitem: 22.10.1.1, alínea b" | Código: 322169-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 156** {#anexo2_tab61_lin156} Item/Subitem: 22.10.1.2, alínea "c" | Código: 322174-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 157** {#anexo2_tab61_lin157} Item/Subitem: 22.10.1.2, alínea "d" | Código: 322175-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 158** {#anexo2_tab61_lin158} Item/Subitem: 22.10.1.2, alínea "e" | Código: 322800-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 159** {#anexo2_tab61_lin159} Item/Subitem: 22.10.1.2, alínea a" | Código: 322172-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 160** {#anexo2_tab61_lin160} Item/Subitem: 22.10.1.2, alínea b" | Código: 322173-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 161** {#anexo2_tab61_lin161} Item/Subitem: 22.10.1.3, alínea "c" | Código: 322178-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 162** {#anexo2_tab61_lin162} Item/Subitem: 22.10.1.3, alínea "d" | Código: 322179-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 163** {#anexo2_tab61_lin163} Item/Subitem: 22.10.1.3, alínea "e" | Código: 322180-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 164** {#anexo2_tab61_lin164} Item/Subitem: 22.10.1.3, alínea "f" | Código: 322181-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 165** {#anexo2_tab61_lin165} Item/Subitem: 22.10.1.3, alínea "g" | Código: 322182-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 166** {#anexo2_tab61_lin166} Item/Subitem: 22.10.1.3, alínea "h" | Código: 322183-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 167** {#anexo2_tab61_lin167} Item/Subitem: 22.10.1.3, alínea a" | Código: 322176-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 168** {#anexo2_tab61_lin168} Item/Subitem: 22.10.1.3, alínea b" | Código: 322177-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 169** {#anexo2_tab61_lin169} Item/Subitem: 22.10.2 | Código: 322184-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 170** {#anexo2_tab61_lin170} Item/Subitem: 22.10.3, alínea "c" | Código: 322187-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 171** {#anexo2_tab61_lin171} Item/Subitem: 22.10.3, alínea "d" | Código: 322188-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 172** {#anexo2_tab61_lin172} Item/Subitem: 22.10.3, alínea "e" | Código: 322189-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 173** {#anexo2_tab61_lin173} Item/Subitem: 22.10.3, alínea a" | Código: 322185-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 174** {#anexo2_tab61_lin174} Item/Subitem: 22.10.3, alínea b" | Código: 322186-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 175** {#anexo2_tab61_lin175} Item/Subitem: 22.10.4 | Código: 322190-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 176** {#anexo2_tab61_lin176} Item/Subitem: 22.10.5 | Código: 322191-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 177** {#anexo2_tab61_lin177} Item/Subitem: 22.11.1, alínea a" | Código: 322801-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 178** {#anexo2_tab61_lin178} Item/Subitem: 22.11.1, alínea b" | Código: 322802-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 179** {#anexo2_tab61_lin179} Item/Subitem: 22.11.1.1 | Código: 322803-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 180** {#anexo2_tab61_lin180} Item/Subitem: 22.11.2, alínea "c" | Código: 322806-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 181** {#anexo2_tab61_lin181} Item/Subitem: 22.11.2, alínea "d" | Código: 322807-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 182** {#anexo2_tab61_lin182} Item/Subitem: 22.11.2, alínea "e" | Código: 322808-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 183** {#anexo2_tab61_lin183} Item/Subitem: 22.11.2, alínea "f" | Código: 322809-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 184** {#anexo2_tab61_lin184} Item/Subitem: 22.11.2, alínea "g" | Código: 322810-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 185** {#anexo2_tab61_lin185} Item/Subitem: 22.11.2, alínea a" | Código: 322804-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 186** {#anexo2_tab61_lin186} Item/Subitem: 22.11.2, alínea b" | Código: 322805-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 187** {#anexo2_tab61_lin187} Item/Subitem: 22.11.2.1, alínea "c" | Código: 322813-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 188** {#anexo2_tab61_lin188} Item/Subitem: 22.11.2.1, alínea "d" | Código: 322814-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 189** {#anexo2_tab61_lin189} Item/Subitem: 22.11.2.1, alínea a" | Código: 322811-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 190** {#anexo2_tab61_lin190} Item/Subitem: 22.11.2.1, alínea b" | Código: 322812-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 191** {#anexo2_tab61_lin191} Item/Subitem: 22.11.2.2 | Código: 322815-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 192** {#anexo2_tab61_lin192} Item/Subitem: 22.12.10 | Código: 322219-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 193** {#anexo2_tab61_lin193} Item/Subitem: 22.12.11 | Código: 322220-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 194** {#anexo2_tab61_lin194} Item/Subitem: 22.12.11.1 | Código: 322221-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 195** {#anexo2_tab61_lin195} Item/Subitem: 22.12.12 | Código: 322222-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 196** {#anexo2_tab61_lin196} Item/Subitem: 22.12.13 | Código: 322816-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 197** {#anexo2_tab61_lin197} Item/Subitem: 22.12.14 | Código: 322224-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 198** {#anexo2_tab61_lin198} Item/Subitem: 22.12.15 | Código: 322225-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 199** {#anexo2_tab61_lin199} Item/Subitem: 22.12.16 | Código: 322817-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 200** {#anexo2_tab61_lin200} Item/Subitem: 22.12.17 | Código: 322227-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 201** {#anexo2_tab61_lin201} Item/Subitem: 22.12.18 | Código: 322818-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 202** {#anexo2_tab61_lin202} Item/Subitem: 22.12.19 | Código: 322229-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 203** {#anexo2_tab61_lin203} Item/Subitem: 22.12.2 | Código: 322210-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 204** {#anexo2_tab61_lin204} Item/Subitem: 22.12.20 | Código: 322230-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 205** {#anexo2_tab61_lin205} Item/Subitem: 22.12.20 | Código: 322230-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 206** {#anexo2_tab61_lin206} Item/Subitem: 22.12.21 | Código: 322231-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 207** {#anexo2_tab61_lin207} Item/Subitem: 22.12.22 | Código: 322232-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 208** {#anexo2_tab61_lin208} Item/Subitem: 22.12.23 | Código: 322233-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 209** {#anexo2_tab61_lin209} Item/Subitem: 22.12.24 | Código: 322234-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 210** {#anexo2_tab61_lin210} Item/Subitem: 22.12.25 | Código: 322235-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 211** {#anexo2_tab61_lin211} Item/Subitem: 22.12.26 | Código: 322236-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 212** {#anexo2_tab61_lin212} Item/Subitem: 22.12.27 | Código: 322237-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 213** {#anexo2_tab61_lin213} Item/Subitem: 22.12.28 | Código: 322238-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 214** {#anexo2_tab61_lin214} Item/Subitem: 22.12.29 | Código: 322239-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 215** {#anexo2_tab61_lin215} Item/Subitem: 22.12.3 | Código: 322211-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 216** {#anexo2_tab61_lin216} Item/Subitem: 22.12.30 | Código: 322240-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 217** {#anexo2_tab61_lin217} Item/Subitem: 22.12.31 | Código: 322241-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 218** {#anexo2_tab61_lin218} Item/Subitem: 22.12.32 | Código: 322242-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 219** {#anexo2_tab61_lin219} Item/Subitem: 22.12.33 | Código: 322243-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 220** {#anexo2_tab61_lin220} Item/Subitem: 22.12.34, alínea a" | Código: 322244-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 221** {#anexo2_tab61_lin221} Item/Subitem: 22.12.34, alínea b" | Código: 322245-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 222** {#anexo2_tab61_lin222} Item/Subitem: 22.12.35 | Código: 322246-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 223** {#anexo2_tab61_lin223} Item/Subitem: 22.12.36 | Código: 322247-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 224** {#anexo2_tab61_lin224} Item/Subitem: 22.12.37 | Código: 322248-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 225** {#anexo2_tab61_lin225} Item/Subitem: 22.12.38, alínea a" | Código: 322249-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 226** {#anexo2_tab61_lin226} Item/Subitem: 22.12.38, alínea b" | Código: 322250-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 227** {#anexo2_tab61_lin227} Item/Subitem: 22.12.39 | Código: 322251-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 228** {#anexo2_tab61_lin228} Item/Subitem: 22.12.39.1 | Código: 322252-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 229** {#anexo2_tab61_lin229} Item/Subitem: 22.12.4 | Código: 322212-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 230** {#anexo2_tab61_lin230} Item/Subitem: 22.12.40 | Código: 322253-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 231** {#anexo2_tab61_lin231} Item/Subitem: 22.12.42 | Código: 322254-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 232** {#anexo2_tab61_lin232} Item/Subitem: 22.12.43 | Código: 322255-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 233** {#anexo2_tab61_lin233} Item/Subitem: 22.12.44 | Código: 322256-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 234** {#anexo2_tab61_lin234} Item/Subitem: 22.12.45 | Código: 322257-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 235** {#anexo2_tab61_lin235} Item/Subitem: 22.12.5, alínea a" | Código: 322213-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 236** {#anexo2_tab61_lin236} Item/Subitem: 22.12.5, alínea b" | Código: 322214-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 237** {#anexo2_tab61_lin237} Item/Subitem: 22.12.6 | Código: 322215-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 238** {#anexo2_tab61_lin238} Item/Subitem: 22.12.7 | Código: 322216-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 239** {#anexo2_tab61_lin239} Item/Subitem: 22.12.8 | Código: 322217-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 240** {#anexo2_tab61_lin240} Item/Subitem: 22.12.9 | Código: 322218-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 241** {#anexo2_tab61_lin241} Item/Subitem: 22.13.1 | Código: 322258-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 242** {#anexo2_tab61_lin242} Item/Subitem: 22.13.2 | Código: 322259-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 243** {#anexo2_tab61_lin243} Item/Subitem: 22.13.2, alínea "c" | Código: 322262-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 244** {#anexo2_tab61_lin244} Item/Subitem: 22.13.2, alínea "d" | Código: 322263-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 245** {#anexo2_tab61_lin245} Item/Subitem: 22.13.2, alínea "e" | Código: 322264-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 246** {#anexo2_tab61_lin246} Item/Subitem: 22.13.2, alínea a" | Código: 322260-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 247** {#anexo2_tab61_lin247} Item/Subitem: 22.13.2, alínea b" | Código: 322261-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 248** {#anexo2_tab61_lin248} Item/Subitem: 22.13.2.1 | Código: 322265-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 249** {#anexo2_tab61_lin249} Item/Subitem: 22.13.3 | Código: 322266-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 250** {#anexo2_tab61_lin250} Item/Subitem: 22.13.3.2 | Código: 322267-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 251** {#anexo2_tab61_lin251} Item/Subitem: 22.13.3.2.1 | Código: 322268-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 252** {#anexo2_tab61_lin252} Item/Subitem: 22.13.4 | Código: 322269-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 253** {#anexo2_tab61_lin253} Item/Subitem: 22.13.5 | Código: 322270-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 254** {#anexo2_tab61_lin254} Item/Subitem: 22.14.1 | Código: 322271-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 255** {#anexo2_tab61_lin255} Item/Subitem: 22.14.1.1 | Código: 322272-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 256** {#anexo2_tab61_lin256} Item/Subitem: 22.14.1.2 | Código: 322273-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 257** {#anexo2_tab61_lin257} Item/Subitem: 22.14.1.3 | Código: 322274-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 258** {#anexo2_tab61_lin258} Item/Subitem: 22.14.1.4 | Código: 322275-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 259** {#anexo2_tab61_lin259} Item/Subitem: 22.14.10 | Código: 322286-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 260** {#anexo2_tab61_lin260} Item/Subitem: 22.14.11 | Código: 322287-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 261** {#anexo2_tab61_lin261} Item/Subitem: 22.14.12 | Código: 322288-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 262** {#anexo2_tab61_lin262} Item/Subitem: 22.14.13 | Código: 322289-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 263** {#anexo2_tab61_lin263} Item/Subitem: 22.14.13.1 | Código: 322290-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 264** {#anexo2_tab61_lin264} Item/Subitem: 22.14.13.2 | Código: 322291-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 265** {#anexo2_tab61_lin265} Item/Subitem: 22.14.14 | Código: 322292-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 266** {#anexo2_tab61_lin266} Item/Subitem: 22.14.2 | Código: 322276-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 267** {#anexo2_tab61_lin267} Item/Subitem: 22.14.3 | Código: 322819-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 268** {#anexo2_tab61_lin268} Item/Subitem: 22.14.4 | Código: 322278-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 269** {#anexo2_tab61_lin269} Item/Subitem: 22.14.5 | Código: 322279-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 270** {#anexo2_tab61_lin270} Item/Subitem: 22.14.6 | Código: 322280-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 271** {#anexo2_tab61_lin271} Item/Subitem: 22.14.7 | Código: 322281-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 272** {#anexo2_tab61_lin272} Item/Subitem: 22.14.7.1 | Código: 322282-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 273** {#anexo2_tab61_lin273} Item/Subitem: 22.14.7.2 | Código: 322283-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 274** {#anexo2_tab61_lin274} Item/Subitem: 22.14.8 | Código: 322284-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 275** {#anexo2_tab61_lin275} Item/Subitem: 22.14.9 | Código: 322285-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 276** {#anexo2_tab61_lin276} Item/Subitem: 22.15.1 | Código: 322820-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 277** {#anexo2_tab61_lin277} Item/Subitem: 22.15.1.1 | Código: 322821-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 278** {#anexo2_tab61_lin278} Item/Subitem: 22.16.1 | Código: 322304-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 279** {#anexo2_tab61_lin279} Item/Subitem: 22.16.2 | Código: 322305-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 280** {#anexo2_tab61_lin280} Item/Subitem: 22.16.2.2 | Código: 322306-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 281** {#anexo2_tab61_lin281} Item/Subitem: 22.16.3 | Código: 322307-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 282** {#anexo2_tab61_lin282} Item/Subitem: 22.16.4 | Código: 322308-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 283** {#anexo2_tab61_lin283} Item/Subitem: 22.16.5 | Código: 322309-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 284** {#anexo2_tab61_lin284} Item/Subitem: 22.16.5.1 | Código: 322310-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 285** {#anexo2_tab61_lin285} Item/Subitem: 22.16.6 | Código: 322311-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 286** {#anexo2_tab61_lin286} Item/Subitem: 22.17.1 | Código: 322312-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 287** {#anexo2_tab61_lin287} Item/Subitem: 22.17.2, alínea "c" | Código: 322315-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 288** {#anexo2_tab61_lin288} Item/Subitem: 22.17.2, alínea a" | Código: 322313-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 289** {#anexo2_tab61_lin289} Item/Subitem: 22.17.2, alínea b" | Código: 322314-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 290** {#anexo2_tab61_lin290} Item/Subitem: 22.17.2.1 | Código: 322316-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 291** {#anexo2_tab61_lin291} Item/Subitem: 22.17.3 | Código: 322317-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 292** {#anexo2_tab61_lin292} Item/Subitem: 22.18.10, | Código: 322826-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 293** {#anexo2_tab61_lin293} Item/Subitem: 22.18.11 | Código: 322827-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 294** {#anexo2_tab61_lin294} Item/Subitem: 22.18.12 | Código: 322828-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 295** {#anexo2_tab61_lin295} Item/Subitem: 22.18.15 | Código: 322829-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 296** {#anexo2_tab61_lin296} Item/Subitem: 22.18.2 | Código: 322319-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 297** {#anexo2_tab61_lin297} Item/Subitem: 22.18.3 | Código: 322320-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 298** {#anexo2_tab61_lin298} Item/Subitem: 22.18.3.1 | Código: 322822-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 299** {#anexo2_tab61_lin299} Item/Subitem: 22.18.3.2 | Código: 322823-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 300** {#anexo2_tab61_lin300} Item/Subitem: 22.18.4, alínea "c" | Código: 322323-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 301** {#anexo2_tab61_lin301} Item/Subitem: 22.18.4, alínea "d" | Código: 322324-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 302** {#anexo2_tab61_lin302} Item/Subitem: 22.18.4, alínea "e" | Código: 322325-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 303** {#anexo2_tab61_lin303} Item/Subitem: 22.18.4, alínea a" | Código: 322321-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 304** {#anexo2_tab61_lin304} Item/Subitem: 22.18.4, alínea b" | Código: 322322-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 305** {#anexo2_tab61_lin305} Item/Subitem: 22.18.5 | Código: 322326-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 306** {#anexo2_tab61_lin306} Item/Subitem: 22.18.6, alínea "c" | Código: 322329-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 307** {#anexo2_tab61_lin307} Item/Subitem: 22.18.6, alínea "d" | Código: 322330-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 308** {#anexo2_tab61_lin308} Item/Subitem: 22.18.6, alínea "e" | Código: 322331-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 309** {#anexo2_tab61_lin309} Item/Subitem: 22.18.6, alínea "f" | Código: 322332-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 310** {#anexo2_tab61_lin310} Item/Subitem: 22.18.6, alínea "g" | Código: 322333-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 311** {#anexo2_tab61_lin311} Item/Subitem: 22.18.6, alínea "h" | Código: 322334-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 312** {#anexo2_tab61_lin312} Item/Subitem: 22.18.6, alínea a" | Código: 322327-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 313** {#anexo2_tab61_lin313} Item/Subitem: 22.18.6, alínea b" | Código: 322328-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 314** {#anexo2_tab61_lin314} Item/Subitem: 22.18.7 | Código: 322335-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 315** {#anexo2_tab61_lin315} Item/Subitem: 22.18.7, alínea "c" | Código: 322825-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 316** {#anexo2_tab61_lin316} Item/Subitem: 22.18.7, alínea a" | Código: 322336-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 317** {#anexo2_tab61_lin317} Item/Subitem: 22.18.7, alínea b" | Código: 322824-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 318** {#anexo2_tab61_lin318} Item/Subitem: 22.18.8 | Código: 322337-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 319** {#anexo2_tab61_lin319} Item/Subitem: 22.19.1 | Código: 322351-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 320** {#anexo2_tab61_lin320} Item/Subitem: 22.19.10 | Código: 322847-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 321** {#anexo2_tab61_lin321} Item/Subitem: 22.19.11 | Código: 322848-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 322** {#anexo2_tab61_lin322} Item/Subitem: 22.19.11.1 | Código: 322849-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 323** {#anexo2_tab61_lin323} Item/Subitem: 22.19.12 | Código: 322396-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 324** {#anexo2_tab61_lin324} Item/Subitem: 22.19.12.1 | Código: 322397-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 325** {#anexo2_tab61_lin325} Item/Subitem: 22.19.13 | Código: 322398-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 326** {#anexo2_tab61_lin326} Item/Subitem: 22.19.14 | Código: 322399-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 327** {#anexo2_tab61_lin327} Item/Subitem: 22.19.14.1 | Código: 322400-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 328** {#anexo2_tab61_lin328} Item/Subitem: 22.19.15 | Código: 322401-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 329** {#anexo2_tab61_lin329} Item/Subitem: 22.19.16 | Código: 322850-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 330** {#anexo2_tab61_lin330} Item/Subitem: 22.19.17 | Código: 322403-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 331** {#anexo2_tab61_lin331} Item/Subitem: 22.19.18 | Código: 322404-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 332** {#anexo2_tab61_lin332} Item/Subitem: 22.19.19 | Código: 322405-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 333** {#anexo2_tab61_lin333} Item/Subitem: 22.19.2 | Código: 322352-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 334** {#anexo2_tab61_lin334} Item/Subitem: 22.19.2, alínea "c" | Código: 322830-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 335** {#anexo2_tab61_lin335} Item/Subitem: 22.19.2, alínea "d" | Código: 322831-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 336** {#anexo2_tab61_lin336} Item/Subitem: 22.19.2, alínea "e" | Código: 322357-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 337** {#anexo2_tab61_lin337} Item/Subitem: 22.19.2, alínea "f" | Código: 322358-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 338** {#anexo2_tab61_lin338} Item/Subitem: 22.19.2, alínea "g" | Código: 322359-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 339** {#anexo2_tab61_lin339} Item/Subitem: 22.19.2, alínea "h" | Código: 322360-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 340** {#anexo2_tab61_lin340} Item/Subitem: 22.19.2, alínea "i" | Código: 322361-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 341** {#anexo2_tab61_lin341} Item/Subitem: 22.19.2, alínea a" | Código: 322353-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 342** {#anexo2_tab61_lin342} Item/Subitem: 22.19.2, alínea b" | Código: 322354-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 343** {#anexo2_tab61_lin343} Item/Subitem: 22.19.2.1 | Código: 322362-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 344** {#anexo2_tab61_lin344} Item/Subitem: 22.19.20 | Código: 322406-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 345** {#anexo2_tab61_lin345} Item/Subitem: 22.19.21 | Código: 322407-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 346** {#anexo2_tab61_lin346} Item/Subitem: 22.19.22 | Código: 322408-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 347** {#anexo2_tab61_lin347} Item/Subitem: 22.19.23 | Código: 322409-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 348** {#anexo2_tab61_lin348} Item/Subitem: 22.19.24 | Código: 322410-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 349** {#anexo2_tab61_lin349} Item/Subitem: 22.19.25 | Código: 322411-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 350** {#anexo2_tab61_lin350} Item/Subitem: 22.19.26, alínea "c" | Código: 322414-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 351** {#anexo2_tab61_lin351} Item/Subitem: 22.19.26, alínea "d" | Código: 322415-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 352** {#anexo2_tab61_lin352} Item/Subitem: 22.19.26, alínea "e" | Código: 322416-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 353** {#anexo2_tab61_lin353} Item/Subitem: 22.19.26, alínea "f" | Código: 322417-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 354** {#anexo2_tab61_lin354} Item/Subitem: 22.19.26, alínea a" | Código: 322412-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 355** {#anexo2_tab61_lin355} Item/Subitem: 22.19.26, alínea b" | Código: 322413-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 356** {#anexo2_tab61_lin356} Item/Subitem: 22.19.27 | Código: 322851-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 357** {#anexo2_tab61_lin357} Item/Subitem: 22.19.29, alínea "c" | Código: 322425-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 358** {#anexo2_tab61_lin358} Item/Subitem: 22.19.29, alínea "d" | Código: 322426-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 359** {#anexo2_tab61_lin359} Item/Subitem: 22.19.29, alínea a" | Código: 322423-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 360** {#anexo2_tab61_lin360} Item/Subitem: 22.19.29, alínea b" | Código: 322424-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 361** {#anexo2_tab61_lin361} Item/Subitem: 22.19.3 | Código: 322363-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 362** {#anexo2_tab61_lin362} Item/Subitem: 22.19.30, alínea "c" | Código: 322429-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 363** {#anexo2_tab61_lin363} Item/Subitem: 22.19.30, alínea a" | Código: 322427-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 364** {#anexo2_tab61_lin364} Item/Subitem: 22.19.30, alínea b" | Código: 322428-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 365** {#anexo2_tab61_lin365} Item/Subitem: 22.19.30.1 | Código: 322430-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 366** {#anexo2_tab61_lin366} Item/Subitem: 22.19.31 | Código: 322431-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 367** {#anexo2_tab61_lin367} Item/Subitem: 22.19.34 | Código: 322434-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 368** {#anexo2_tab61_lin368} Item/Subitem: 22.19.4 | Código: 322364-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 369** {#anexo2_tab61_lin369} Item/Subitem: 22.19.5, alínea "c" | Código: 322833-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 370** {#anexo2_tab61_lin370} Item/Subitem: 22.19.5, alínea "d" | Código: 322368-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 371** {#anexo2_tab61_lin371} Item/Subitem: 22.19.5, alínea "e" | Código: 322834-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 372** {#anexo2_tab61_lin372} Item/Subitem: 22.19.5, alínea "f" | Código: 322835-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 373** {#anexo2_tab61_lin373} Item/Subitem: 22.19.5, alínea "g" | Código: 322371-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 374** {#anexo2_tab61_lin374} Item/Subitem: 22.19.5, alínea a" | Código: 322365-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 375** {#anexo2_tab61_lin375} Item/Subitem: 22.19.5, alínea b" | Código: 322832-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 376** {#anexo2_tab61_lin376} Item/Subitem: 22.19.5.1, alínea "c" | Código: 322374-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 377** {#anexo2_tab61_lin377} Item/Subitem: 22.19.5.1, alínea a" | Código: 322836-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 378** {#anexo2_tab61_lin378} Item/Subitem: 22.19.5.1, alínea b" | Código: 322373-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 379** {#anexo2_tab61_lin379} Item/Subitem: 22.19.5.1.1, alínea "c" | Código: 322377-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 380** {#anexo2_tab61_lin380} Item/Subitem: 22.19.5.1.1, alínea a" | Código: 322375-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 381** {#anexo2_tab61_lin381} Item/Subitem: 22.19.5.1.1, alínea b" | Código: 322376-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 382** {#anexo2_tab61_lin382} Item/Subitem: 22.19.5.2, alínea "c" | Código: 322380-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 383** {#anexo2_tab61_lin383} Item/Subitem: 22.19.5.2, alínea a" | Código: 322378-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 384** {#anexo2_tab61_lin384} Item/Subitem: 22.19.5.2, alínea b" | Código: 322379-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 385** {#anexo2_tab61_lin385} Item/Subitem: 22.19.5.3 | Código: 322381-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 386** {#anexo2_tab61_lin386} Item/Subitem: 22.19.6 | Código: 322382-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 387** {#anexo2_tab61_lin387} Item/Subitem: 22.19.6.1 | Código: 322837-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 388** {#anexo2_tab61_lin388} Item/Subitem: 22.19.7 | Código: 322383-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 389** {#anexo2_tab61_lin389} Item/Subitem: 22.19.8, alínea "c" | Código: 322840-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 390** {#anexo2_tab61_lin390} Item/Subitem: 22.19.8, alínea "d" | Código: 322841-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 391** {#anexo2_tab61_lin391} Item/Subitem: 22.19.8, alínea "e" | Código: 322842-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 392** {#anexo2_tab61_lin392} Item/Subitem: 22.19.8, alínea "f" | Código: 322843-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 393** {#anexo2_tab61_lin393} Item/Subitem: 22.19.8, alínea a" | Código: 322838-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 394** {#anexo2_tab61_lin394} Item/Subitem: 22.19.8, alínea b" | Código: 322839-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 395** {#anexo2_tab61_lin395} Item/Subitem: 22.19.8.1 | Código: 322844-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 396** {#anexo2_tab61_lin396} Item/Subitem: 22.19.9 | Código: 322845-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 397** {#anexo2_tab61_lin397} Item/Subitem: 22.19.9.1 | Código: 322846-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 398** {#anexo2_tab61_lin398} Item/Subitem: 22.20.1, alínea "c" | Código: 322437-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 399** {#anexo2_tab61_lin399} Item/Subitem: 22.20.1, alínea "d" | Código: 322438-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 400** {#anexo2_tab61_lin400} Item/Subitem: 22.20.1, alínea "e" | Código: 322439-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 401** {#anexo2_tab61_lin401} Item/Subitem: 22.20.1, alínea a" | Código: 322435-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 402** {#anexo2_tab61_lin402} Item/Subitem: 22.20.1, alínea b" | Código: 322436-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 403** {#anexo2_tab61_lin403} Item/Subitem: 22.21.1 | Código: 322440-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 404** {#anexo2_tab61_lin404} Item/Subitem: 22.21.2 | Código: 322441-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 405** {#anexo2_tab61_lin405} Item/Subitem: 22.21.3 | Código: 322442-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 406** {#anexo2_tab61_lin406} Item/Subitem: 22.21.4, alínea "c" | Código: 322445-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 407** {#anexo2_tab61_lin407} Item/Subitem: 22.21.4, alínea a" | Código: 322443-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 408** {#anexo2_tab61_lin408} Item/Subitem: 22.21.4, alínea b" | Código: 322444-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 409** {#anexo2_tab61_lin409} Item/Subitem: 22.22.1 | Código: 322852-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 410** {#anexo2_tab61_lin410} Item/Subitem: 22.22.1.1 | Código: 322447-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 411** {#anexo2_tab61_lin411} Item/Subitem: 22.22.10 | Código: 322472-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 412** {#anexo2_tab61_lin412} Item/Subitem: 22.22.11 | Código: 322473-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 413** {#anexo2_tab61_lin413} Item/Subitem: 22.22.12 | Código: 322474-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 414** {#anexo2_tab61_lin414} Item/Subitem: 22.22.12, alínea "a" | Código: 322475-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 415** {#anexo2_tab61_lin415} Item/Subitem: 22.22.12, alínea "b" | Código: 322476-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 416** {#anexo2_tab61_lin416} Item/Subitem: 22.22.12, alínea "c" | Código: 322477-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 417** {#anexo2_tab61_lin417} Item/Subitem: 22.22.12, alínea "d" | Código: 322478-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 418** {#anexo2_tab61_lin418} Item/Subitem: 22.22.12, alínea "e" | Código: 322479-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 419** {#anexo2_tab61_lin419} Item/Subitem: 22.22.13 | Código: 322480-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 420** {#anexo2_tab61_lin420} Item/Subitem: 22.22.14 | Código: 322481-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 421** {#anexo2_tab61_lin421} Item/Subitem: 22.22.15 | Código: 322482-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 422** {#anexo2_tab61_lin422} Item/Subitem: 22.22.15.1 | Código: 322483-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 423** {#anexo2_tab61_lin423} Item/Subitem: 22.22.15.2 | Código: 322484-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 424** {#anexo2_tab61_lin424} Item/Subitem: 22.22.15.3 | Código: 322485-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 425** {#anexo2_tab61_lin425} Item/Subitem: 22.22.16 | Código: 322486-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 426** {#anexo2_tab61_lin426} Item/Subitem: 22.22.17 | Código: 322487-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 427** {#anexo2_tab61_lin427} Item/Subitem: 22.22.18 | Código: 322488-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 428** {#anexo2_tab61_lin428} Item/Subitem: 22.22.18.1 | Código: 322489-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 429** {#anexo2_tab61_lin429} Item/Subitem: 22.22.18.2 | Código: 322490-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 430** {#anexo2_tab61_lin430} Item/Subitem: 22.22.19 | Código: 322491-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 431** {#anexo2_tab61_lin431} Item/Subitem: 22.22.19.1 | Código: 322492-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 432** {#anexo2_tab61_lin432} Item/Subitem: 22.22.19.2 | Código: 322493-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 433** {#anexo2_tab61_lin433} Item/Subitem: 22.22.2 | Código: 322448-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 434** {#anexo2_tab61_lin434} Item/Subitem: 22.22.2, alínea "c" | Código: 322451-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 435** {#anexo2_tab61_lin435} Item/Subitem: 22.22.2, alínea a" | Código: 322449-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 436** {#anexo2_tab61_lin436} Item/Subitem: 22.22.2, alínea b" | Código: 322450-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 437** {#anexo2_tab61_lin437} Item/Subitem: 22.22.2.1, alínea a" | Código: 322853-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 438** {#anexo2_tab61_lin438} Item/Subitem: 22.22.2.1, alínea b" | Código: 322854-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 439** {#anexo2_tab61_lin439} Item/Subitem: 22.22.20, | Código: 322858-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 440** {#anexo2_tab61_lin440} Item/Subitem: 22.22.20.1 | Código: 322859-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 441** {#anexo2_tab61_lin441} Item/Subitem: 22.22.21 | Código: 322496-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 442** {#anexo2_tab61_lin442} Item/Subitem: 22.22.22 | Código: 322497-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 443** {#anexo2_tab61_lin443} Item/Subitem: 22.22.23 | Código: 322498-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 444** {#anexo2_tab61_lin444} Item/Subitem: 22.22.24 | Código: 322499-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 445** {#anexo2_tab61_lin445} Item/Subitem: 22.22.25 | Código: 322500-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 446** {#anexo2_tab61_lin446} Item/Subitem: 22.22.25.2 | Código: 322501-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 447** {#anexo2_tab61_lin447} Item/Subitem: 22.22.26 | Código: 322502-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 448** {#anexo2_tab61_lin448} Item/Subitem: 22.22.27 | Código: 322503-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 449** {#anexo2_tab61_lin449} Item/Subitem: 22.22.27.1, alínea "a" | Código: 322504-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 450** {#anexo2_tab61_lin450} Item/Subitem: 22.22.27.1, alínea "b" | Código: 322505-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 451** {#anexo2_tab61_lin451} Item/Subitem: 22.22.28 | Código: 322860-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 452** {#anexo2_tab61_lin452} Item/Subitem: 22.22.29 | Código: 322507-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 453** {#anexo2_tab61_lin453} Item/Subitem: 22.22.3, alínea "c" | Código: 322454-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 454** {#anexo2_tab61_lin454} Item/Subitem: 22.22.3, alínea "d" inciso "I" | Código: 322455-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 455** {#anexo2_tab61_lin455} Item/Subitem: 22.22.3, alínea "d" inciso "II" | Código: 322456-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 456** {#anexo2_tab61_lin456} Item/Subitem: 22.22.3, alínea a" | Código: 322452-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 457** {#anexo2_tab61_lin457} Item/Subitem: 22.22.3, alínea b" | Código: 322453-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 458** {#anexo2_tab61_lin458} Item/Subitem: 22.22.3.1 | Código: 322457-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 459** {#anexo2_tab61_lin459} Item/Subitem: 22.22.30, | Código: 322508-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 460** {#anexo2_tab61_lin460} Item/Subitem: 22.22.30, alínea "a" | Código: 322509-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 461** {#anexo2_tab61_lin461} Item/Subitem: 22.22.30, alínea "b" | Código: 322510-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 462** {#anexo2_tab61_lin462} Item/Subitem: 22.22.30, alínea "c" | Código: 322511-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 463** {#anexo2_tab61_lin463} Item/Subitem: 22.22.30.1 | Código: 322512-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 464** {#anexo2_tab61_lin464} Item/Subitem: 22.22.31 | Código: 322861-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 465** {#anexo2_tab61_lin465} Item/Subitem: 22.22.4 | Código: 322855-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 466** {#anexo2_tab61_lin466} Item/Subitem: 22.22.5 | Código: 322856-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 467** {#anexo2_tab61_lin467} Item/Subitem: 22.22.5.1 | Código: 322460-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 468** {#anexo2_tab61_lin468} Item/Subitem: 22.22.6 | Código: 322857-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 469** {#anexo2_tab61_lin469} Item/Subitem: 22.22.6.1 | Código: 322462-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 470** {#anexo2_tab61_lin470} Item/Subitem: 22.22.6.1, alínea "a" | Código: 322463-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 471** {#anexo2_tab61_lin471} Item/Subitem: 22.22.6.1, alínea "b" | Código: 322464-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 472** {#anexo2_tab61_lin472} Item/Subitem: 22.22.6.1, alínea "c" | Código: 322465-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 473** {#anexo2_tab61_lin473} Item/Subitem: 22.22.6.1.1 | Código: 322466-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 474** {#anexo2_tab61_lin474} Item/Subitem: 22.22.7 | Código: 322467-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 475** {#anexo2_tab61_lin475} Item/Subitem: 22.22.8 | Código: 322468-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 476** {#anexo2_tab61_lin476} Item/Subitem: 22.22.8.1 | Código: 322469-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 477** {#anexo2_tab61_lin477} Item/Subitem: 22.22.8.1.1 | Código: 322470-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 478** {#anexo2_tab61_lin478} Item/Subitem: 22.22.9 | Código: 322471-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 479** {#anexo2_tab61_lin479} Item/Subitem: 22.23.1 | Código: 322516-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 480** {#anexo2_tab61_lin480} Item/Subitem: 22.23.2, alínea "a" | Código: 322517-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 481** {#anexo2_tab61_lin481} Item/Subitem: 22.23.2, alínea "b" | Código: 322518-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 482** {#anexo2_tab61_lin482} Item/Subitem: 22.23.3, alínea "a" | Código: 322519-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 483** {#anexo2_tab61_lin483} Item/Subitem: 22.23.3, alínea "b" | Código: 322520-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 484** {#anexo2_tab61_lin484} Item/Subitem: 22.23.3, alínea "c" | Código: 322521-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 485** {#anexo2_tab61_lin485} Item/Subitem: 22.23.3, alínea "d" | Código: 322522-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 486** {#anexo2_tab61_lin486} Item/Subitem: 22.23.3, alínea "e" | Código: 322523-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 487** {#anexo2_tab61_lin487} Item/Subitem: 22.23.3, alínea "f" | Código: 322524-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 488** {#anexo2_tab61_lin488} Item/Subitem: 22.23.3, alínea "g" | Código: 322525-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 489** {#anexo2_tab61_lin489} Item/Subitem: 22.23.3, alínea "h" | Código: 322526-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 490** {#anexo2_tab61_lin490} Item/Subitem: 22.23.3, alínea "i" | Código: 322527-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 491** {#anexo2_tab61_lin491} Item/Subitem: 22.23.3.1.1 | Código: 322528-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 492** {#anexo2_tab61_lin492} Item/Subitem: 22.23.4 | Código: 322862-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 493** {#anexo2_tab61_lin493} Item/Subitem: 22.23.5, alínea "a" | Código: 322530-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 494** {#anexo2_tab61_lin494} Item/Subitem: 22.23.5, alínea "b" | Código: 322531-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 495** {#anexo2_tab61_lin495} Item/Subitem: 22.23.5, alínea "c" | Código: 322532-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 496** {#anexo2_tab61_lin496} Item/Subitem: 22.23.6 | Código: 322533-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 497** {#anexo2_tab61_lin497} Item/Subitem: 22.23.6.1 | Código: 322534-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 498** {#anexo2_tab61_lin498} Item/Subitem: 22.23.6.1.1 | Código: 322535-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 499** {#anexo2_tab61_lin499} Item/Subitem: 22.23.7 | Código: 322536-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 500** {#anexo2_tab61_lin500} Item/Subitem: 22.23.7.1 | Código: 322863-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 501** {#anexo2_tab61_lin501} Item/Subitem: 22.24.1 | Código: 322864-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 502** {#anexo2_tab61_lin502} Item/Subitem: 22.24.10 | Código: 322873-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 503** {#anexo2_tab61_lin503} Item/Subitem: 22.24.11 | Código: 322874-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 504** {#anexo2_tab61_lin504} Item/Subitem: 22.24.12, | Código: 322875-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 505** {#anexo2_tab61_lin505} Item/Subitem: 22.24.13 | Código: 322876-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 506** {#anexo2_tab61_lin506} Item/Subitem: 22.24.14 | Código: 322877-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 507** {#anexo2_tab61_lin507} Item/Subitem: 22.24.15 | Código: 322878-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 508** {#anexo2_tab61_lin508} Item/Subitem: 22.24.2 | Código: 322865-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 509** {#anexo2_tab61_lin509} Item/Subitem: 22.24.3 | Código: 322866-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 510** {#anexo2_tab61_lin510} Item/Subitem: 22.24.4 | Código: 322867-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 511** {#anexo2_tab61_lin511} Item/Subitem: 22.24.5 | Código: 322868-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 512** {#anexo2_tab61_lin512} Item/Subitem: 22.24.6 | Código: 322869-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 513** {#anexo2_tab61_lin513} Item/Subitem: 22.24.8, alíneas "a" "b", "c" e "d" | Código: 322870-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 514** {#anexo2_tab61_lin514} Item/Subitem: 22.24.8.1 | Código: 322871-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 515** {#anexo2_tab61_lin515} Item/Subitem: 22.24.9 | Código: 322872-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 516** {#anexo2_tab61_lin516} Item/Subitem: 22.25.1 | Código: 322553-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 517** {#anexo2_tab61_lin517} Item/Subitem: 22.25.1.1, alínea "a" | Código: 322554-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 518** {#anexo2_tab61_lin518} Item/Subitem: 22.25.1.1, alínea "b" | Código: 322555-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 519** {#anexo2_tab61_lin519} Item/Subitem: 22.25.1.1, alínea "c" | Código: 322556-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 520** {#anexo2_tab61_lin520} Item/Subitem: 22.25.1.1, alínea "d" | Código: 322557-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 521** {#anexo2_tab61_lin521} Item/Subitem: 22.25.1.1, alínea "e" | Código: 322558-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 522** {#anexo2_tab61_lin522} Item/Subitem: 22.25.1.1, alínea "f' | Código: 322559-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 523** {#anexo2_tab61_lin523} Item/Subitem: 22.25.2 | Código: 322560-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 524** {#anexo2_tab61_lin524} Item/Subitem: 22.25.2, alínea "a" | Código: 322561-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 525** {#anexo2_tab61_lin525} Item/Subitem: 22.25.2, alínea "b" | Código: 322562-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 526** {#anexo2_tab61_lin526} Item/Subitem: 22.25.2, alínea "c" | Código: 322563-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 527** {#anexo2_tab61_lin527} Item/Subitem: 22.25.2, alínea "d" | Código: 322564-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 528** {#anexo2_tab61_lin528} Item/Subitem: 22.25.2.1 | Código: 322565-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 529** {#anexo2_tab61_lin529} Item/Subitem: 22.25.3, alínea "a" | Código: 322566-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 530** {#anexo2_tab61_lin530} Item/Subitem: 22.25.3, alínea "b" | Código: 322567-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 531** {#anexo2_tab61_lin531} Item/Subitem: 22.25.3, alínea "c" | Código: 322568-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 532** {#anexo2_tab61_lin532} Item/Subitem: 22.25.3, alínea "d" | Código: 322569-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 533** {#anexo2_tab61_lin533} Item/Subitem: 22.25.4 | Código: 322570-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 534** {#anexo2_tab61_lin534} Item/Subitem: 22.25.5 | Código: 322571-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 535** {#anexo2_tab61_lin535} Item/Subitem: 22.25.5.1 | Código: 322572-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 536** {#anexo2_tab61_lin536} Item/Subitem: 22.25.6, alínea "a" | Código: 322573-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 537** {#anexo2_tab61_lin537} Item/Subitem: 22.25.6, alínea "b" | Código: 322574-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 538** {#anexo2_tab61_lin538} Item/Subitem: 22.25.6.1 | Código: 322575-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 539** {#anexo2_tab61_lin539} Item/Subitem: 22.25.6.2 | Código: 322576-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 540** {#anexo2_tab61_lin540} Item/Subitem: 22.25.7 | Código: 322577-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 541** {#anexo2_tab61_lin541} Item/Subitem: 22.26.1 | Código: 322578-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 542** {#anexo2_tab61_lin542} Item/Subitem: 22.26.1.1 | Código: 322579-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 543** {#anexo2_tab61_lin543} Item/Subitem: 22.26.1.1, alínea "a" | Código: 322580-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 544** {#anexo2_tab61_lin544} Item/Subitem: 22.26.1.1, alínea "b" | Código: 322581-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 545** {#anexo2_tab61_lin545} Item/Subitem: 22.26.1.1, alínea "c" | Código: 322582-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 546** {#anexo2_tab61_lin546} Item/Subitem: 22.26.10 | Código: 322608-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 547** {#anexo2_tab61_lin547} Item/Subitem: 22.26.11 | Código: 322609-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 548** {#anexo2_tab61_lin548} Item/Subitem: 22.26.12 (parte final) | Código: 322611-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 549** {#anexo2_tab61_lin549} Item/Subitem: 22.26.13 | Código: 322612-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 550** {#anexo2_tab61_lin550} Item/Subitem: 22.26.14 | Código: 322613-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 551** {#anexo2_tab61_lin551} Item/Subitem: 22.26.15 | Código: 322614-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 552** {#anexo2_tab61_lin552} Item/Subitem: 22.26.16 | Código: 322615-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 553** {#anexo2_tab61_lin553} Item/Subitem: 22.26.2 | Código: 322583-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 554** {#anexo2_tab61_lin554} Item/Subitem: 22.26.2.1 | Código: 322584-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 555** {#anexo2_tab61_lin555} Item/Subitem: 22.26.2.1.1 | Código: 322585-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 556** {#anexo2_tab61_lin556} Item/Subitem: 22.26.2.2 | Código: 322586-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 557** {#anexo2_tab61_lin557} Item/Subitem: 22.26.3 | Código: 322587-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 558** {#anexo2_tab61_lin558} Item/Subitem: 22.26.3.1 | Código: 322588-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 559** {#anexo2_tab61_lin559} Item/Subitem: 22.26.4 | Código: 322589-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 560** {#anexo2_tab61_lin560} Item/Subitem: 22.26.5 | Código: 322590-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 561** {#anexo2_tab61_lin561} Item/Subitem: 22.26.5, alínea "a" | Código: 322591-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 562** {#anexo2_tab61_lin562} Item/Subitem: 22.26.5, alínea "b" | Código: 322592-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 563** {#anexo2_tab61_lin563} Item/Subitem: 22.26.5, alínea "c" | Código: 322593-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 564** {#anexo2_tab61_lin564} Item/Subitem: 22.26.5, alínea "d" | Código: 322594-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 565** {#anexo2_tab61_lin565} Item/Subitem: 22.26.5, alínea "e" | Código: 322595-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 566** {#anexo2_tab61_lin566} Item/Subitem: 22.26.5, alínea "f" | Código: 322596-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 567** {#anexo2_tab61_lin567} Item/Subitem: 22.26.5.2 | Código: 322879-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 568** {#anexo2_tab61_lin568} Item/Subitem: 22.26.5.3 | Código: 322598-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 569** {#anexo2_tab61_lin569} Item/Subitem: 22.26.6 | Código: 322599-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 570** {#anexo2_tab61_lin570} Item/Subitem: 22.26.6, alínea "a" | Código: 322600-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 571** {#anexo2_tab61_lin571} Item/Subitem: 22.26.6, alínea "b" | Código: 322601-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 572** {#anexo2_tab61_lin572} Item/Subitem: 22.26.6, alínea "c" | Código: 322602-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 573** {#anexo2_tab61_lin573} Item/Subitem: 22.26.6, alínea "d" | Código: 322603-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 574** {#anexo2_tab61_lin574} Item/Subitem: 22.26.6, alínea "e" | Código: 322604-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 575** {#anexo2_tab61_lin575} Item/Subitem: 22.26.7 | Código: 322605-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 576** {#anexo2_tab61_lin576} Item/Subitem: 22.26.8 | Código: 322606-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 577** {#anexo2_tab61_lin577} Item/Subitem: 22.26.9 | Código: 322607-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 578** {#anexo2_tab61_lin578} Item/Subitem: 22.27.1 | Código: 322880-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 579** {#anexo2_tab61_lin579} Item/Subitem: 22.27.1.2 | Código: 322617-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 580** {#anexo2_tab61_lin580} Item/Subitem: 22.28.1 | Código: 322618-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 581** {#anexo2_tab61_lin581} Item/Subitem: 22.28.1.1 | Código: 322619-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 582** {#anexo2_tab61_lin582} Item/Subitem: 22.28.1.1 alínea "c" | Código: 322622-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 583** {#anexo2_tab61_lin583} Item/Subitem: 22.28.1.1, alínea "a" | Código: 322620-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 584** {#anexo2_tab61_lin584} Item/Subitem: 22.28.1.1, alínea "b" | Código: 322621-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 585** {#anexo2_tab61_lin585} Item/Subitem: 22.29.1 | Código: 322623-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 586** {#anexo2_tab61_lin586} Item/Subitem: 22.29.2 | Código: 322624-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 587** {#anexo2_tab61_lin587} Item/Subitem: 22.29.3 | Código: 322625-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 588** {#anexo2_tab61_lin588} Item/Subitem: 22.29.4 | Código: 322626-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 589** {#anexo2_tab61_lin589} Item/Subitem: 22.30.1 | Código: 322627-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 590** {#anexo2_tab61_lin590} Item/Subitem: 22.30.1, alínea "a" | Código: 322628-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 591** {#anexo2_tab61_lin591} Item/Subitem: 22.30.1, alínea "b", inciso "I" | Código: 322629-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 592** {#anexo2_tab61_lin592} Item/Subitem: 22.30.1, alínea "b", inciso "II" | Código: 322630-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 593** {#anexo2_tab61_lin593} Item/Subitem: 22.30.1, alínea "b", inciso "III" | Código: 322631-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 594** {#anexo2_tab61_lin594} Item/Subitem: 22.30.1, alínea "b", inciso "IV" | Código: 322632-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 595** {#anexo2_tab61_lin595} Item/Subitem: 22.30.1, alínea "b", inciso "IX" | Código: 322637-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 596** {#anexo2_tab61_lin596} Item/Subitem: 22.30.1, alínea "b", inciso "V" | Código: 322633-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 597** {#anexo2_tab61_lin597} Item/Subitem: 22.30.1, alínea "b", inciso "VI" | Código: 322634-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 598** {#anexo2_tab61_lin598} Item/Subitem: 22.30.1, alínea "b", inciso "VII" | Código: 322635-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 599** {#anexo2_tab61_lin599} Item/Subitem: 22.30.1, alínea "b", inciso "VIII" | Código: 322636-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 600** {#anexo2_tab61_lin600} Item/Subitem: 22.30.1, alínea "c" | Código: 322638-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 601** {#anexo2_tab61_lin601} Item/Subitem: 22.30.1, alínea "d" | Código: 322639-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 602** {#anexo2_tab61_lin602} Item/Subitem: 22.30.1, alínea "e" | Código: 322640-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 603** {#anexo2_tab61_lin603} Item/Subitem: 22.30.1, alínea "g" | Código: 322642-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 604** {#anexo2_tab61_lin604} Item/Subitem: 22.30.1, alínea "h" | Código: 322643-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 605** {#anexo2_tab61_lin605} Item/Subitem: 22.30.1, alínea "i" | Código: 322644-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 606** {#anexo2_tab61_lin606} Item/Subitem: 22.30.1, alínea "j" | Código: 322645-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 607** {#anexo2_tab61_lin607} Item/Subitem: 22.30.2 | Código: 322646-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 608** {#anexo2_tab61_lin608} Item/Subitem: 22.30.3 | Código: 322647-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 609** {#anexo2_tab61_lin609} Item/Subitem: 22.31.1 | Código: 322881-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 610** {#anexo2_tab61_lin610} Item/Subitem: 22.31.1.1 | Código: 322882-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 611** {#anexo2_tab61_lin611} Item/Subitem: 22.31.3 | Código: 322651-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 612** {#anexo2_tab61_lin612} Item/Subitem: 22.31.4 | Código: 322652-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 613** {#anexo2_tab61_lin613} Item/Subitem: 22.31.5 | Código: 322653-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 614** {#anexo2_tab61_lin614} Item/Subitem: 22.31.6 | Código: 322654-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 615** {#anexo2_tab61_lin615} Item/Subitem: 22.31.6.1 | Código: 322655-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 616** {#anexo2_tab61_lin616} Item/Subitem: 22.32.1 | Código: 322656-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 617** {#anexo2_tab61_lin617} Item/Subitem: 22.32.2 | Código: 322657-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 618** {#anexo2_tab61_lin618} Item/Subitem: 22.32.3 | Código: 322658-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 619** {#anexo2_tab61_lin619} Item/Subitem: 22.33.1 | Código: 322659-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 620** {#anexo2_tab61_lin620} Item/Subitem: 22.33.2 | Código: 322660-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 621** {#anexo2_tab61_lin621} Item/Subitem: 22.33.2.1 | Código: 322661-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 622** {#anexo2_tab61_lin622} Item/Subitem: 22.33.2.1.1 | Código: 322662-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 623** {#anexo2_tab61_lin623} Item/Subitem: 22.33.2.2 | Código: 322663-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 624** {#anexo2_tab61_lin624} Item/Subitem: 22.33.3 | Código: 322664-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 625** {#anexo2_tab61_lin625} Item/Subitem: 22.33.3.1 | Código: 322665-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 626** {#anexo2_tab61_lin626} Item/Subitem: 22.33.3.1.1 | Código: 322666-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 627** {#anexo2_tab61_lin627} Item/Subitem: 22.33.3.3 | Código: 322667-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 628** {#anexo2_tab61_lin628} Item/Subitem: 22.33.3.4 | Código: 322668-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 629** {#anexo2_tab61_lin629} Item/Subitem: 22.33.3.5 | Código: 322669-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 630** {#anexo2_tab61_lin630} Item/Subitem: 22.33.5 | Código: 322670-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 631** {#anexo2_tab61_lin631} Item/Subitem: 22.33.6 | Código: 322671-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 632** {#anexo2_tab61_lin632} Item/Subitem: 22.33.7 | Código: 322672-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 633** {#anexo2_tab61_lin633} Item/Subitem: 22.34.2 | Código: 322883-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 634** {#anexo2_tab61_lin634} Item/Subitem: 22.34.2.1, alínea "c" | Código: 322886-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 635** {#anexo2_tab61_lin635} Item/Subitem: 22.34.2.1, alínea a" | Código: 322884-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 636** {#anexo2_tab61_lin636} Item/Subitem: 22.34.2.1, alínea b" | Código: 322885-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 637** {#anexo2_tab61_lin637} Item/Subitem: 22.34.2.1.1, alínea "c" | Código: 322889-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 638** {#anexo2_tab61_lin638} Item/Subitem: 22.34.2.1.1, alínea "d" | Código: 322890-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 639** {#anexo2_tab61_lin639} Item/Subitem: 22.34.2.1.1, alínea a" | Código: 322887-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 640** {#anexo2_tab61_lin640} Item/Subitem: 22.34.2.1.1, alínea b" | Código: 322888-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 641** {#anexo2_tab61_lin641} Item/Subitem: 22.34.3 | Código: 322675-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 642** {#anexo2_tab61_lin642} Item/Subitem: 22.34.4 | Código: 322676-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 643** {#anexo2_tab61_lin643} Item/Subitem: 22.34.5 | Código: 322891-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 644** {#anexo2_tab61_lin644} Item/Subitem: 22.34.6 | Código: 322678-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 645** {#anexo2_tab61_lin645} Item/Subitem: 22.35.1 | Código: 322679-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 646** {#anexo2_tab61_lin646} Item/Subitem: 22.35.2 | Código: 322680-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 61, linha 647** {#anexo2_tab61_lin647} Item/Subitem: 22.35.2.1 | Código: 322681-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 61, linha 648** {#anexo2_tab61_lin648} Item/Subitem: 22.35.2.2, alínea "a" | Código: 322682-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 649** {#anexo2_tab61_lin649} Item/Subitem: 22.35.2.2, alínea "b" | Código: 322683-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 61, linha 650** {#anexo2_tab61_lin650} Item/Subitem: 22.35.3, 22.35.3.1, 22.35.3.2 e 23.35.3.3 | Código: 322684-0 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 62** {#anexo2_tab62} [[norma-regulamentadora-federal-22-1978|NR-22]] - ANEXO I *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 62, linha 1** {#anexo2_tab62_lin1} Item/Subitem: 3.1 | Código: 322685-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 2** {#anexo2_tab62_lin2} Item/Subitem: 3.2 | Código: 322686-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 62, linha 3** {#anexo2_tab62_lin3} Item/Subitem: 3.3, alínea "a" | Código: 322687-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 4** {#anexo2_tab62_lin4} Item/Subitem: 3.3, alínea "b" | Código: 322688-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 5** {#anexo2_tab62_lin5} Item/Subitem: 3.3, alínea "c" | Código: 322689-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 6** {#anexo2_tab62_lin6} Item/Subitem: 3.3, alínea "d" | Código: 322690-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 7** {#anexo2_tab62_lin7} Item/Subitem: 3.3, alínea "e" | Código: 322691-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 8** {#anexo2_tab62_lin8} Item/Subitem: 3.3, alínea "f" | Código: 322692-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 9** {#anexo2_tab62_lin9} Item/Subitem: 3.3.1 | Código: 322693-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 10** {#anexo2_tab62_lin10} Item/Subitem: 3.4 | Código: 322694-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 11** {#anexo2_tab62_lin11} Item/Subitem: 3.5 | Código: 322695-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 12** {#anexo2_tab62_lin12} Item/Subitem: 3.6 | Código: 322696-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 13** {#anexo2_tab62_lin13} Item/Subitem: 3.7, alínea "a" | Código: 322697-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 14** {#anexo2_tab62_lin14} Item/Subitem: 3.7, alínea "b" | Código: 322698-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 15** {#anexo2_tab62_lin15} Item/Subitem: 3.7, alínea "c" | Código: 322699-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 16** {#anexo2_tab62_lin16} Item/Subitem: 3.7, alínea "d" | Código: 322700-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 17** {#anexo2_tab62_lin17} Item/Subitem: 3.7, alínea "e" | Código: 322701-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 18** {#anexo2_tab62_lin18} Item/Subitem: 3.7, alínea "f" | Código: 322702-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 19** {#anexo2_tab62_lin19} Item/Subitem: 3.7, alínea "g" | Código: 322703-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 20** {#anexo2_tab62_lin20} Item/Subitem: 3.7, alínea "h" | Código: 322704-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 21** {#anexo2_tab62_lin21} Item/Subitem: 3.7, alínea "i" | Código: 322705-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 22** {#anexo2_tab62_lin22} Item/Subitem: 3.7.1 | Código: 322706-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 23** {#anexo2_tab62_lin23} Item/Subitem: 3.7.1.1 | Código: 322707-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 24** {#anexo2_tab62_lin24} Item/Subitem: 3.7.2 | Código: 322708-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 25** {#anexo2_tab62_lin25} Item/Subitem: 3.8 | Código: 322709-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 26** {#anexo2_tab62_lin26} Item/Subitem: 3.10 | Código: 322710-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 27** {#anexo2_tab62_lin27} Item/Subitem: 3.11 | Código: 322711-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 28** {#anexo2_tab62_lin28} Item/Subitem: 3.12 | Código: 322712-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 29** {#anexo2_tab62_lin29} Item/Subitem: 3.13, alínea "a" | Código: 322713-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 30** {#anexo2_tab62_lin30} Item/Subitem: 3.13, alínea "b" | Código: 322714-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 31** {#anexo2_tab62_lin31} Item/Subitem: 3.13, alínea "c" | Código: 322715-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 32** {#anexo2_tab62_lin32} Item/Subitem: 3.13, alínea "d" | Código: 322716-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 33** {#anexo2_tab62_lin33} Item/Subitem: 3.13, alínea "e" | Código: 322717-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 34** {#anexo2_tab62_lin34} Item/Subitem: 3.14, alínea "a" | Código: 322718-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 35** {#anexo2_tab62_lin35} Item/Subitem: 3.14, alínea "b" | Código: 322719-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 36** {#anexo2_tab62_lin36} Item/Subitem: 3.15 | Código: 322720-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 37** {#anexo2_tab62_lin37} Item/Subitem: 3.1 | Código: 322685-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 38** {#anexo2_tab62_lin38} Item/Subitem: 3.2 | Código: 322686-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 62, linha 39** {#anexo2_tab62_lin39} Item/Subitem: 3.3, alínea "a" | Código: 322687-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 40** {#anexo2_tab62_lin40} Item/Subitem: 3.3, alínea "b" | Código: 322688-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 41** {#anexo2_tab62_lin41} Item/Subitem: 3.3, alínea "c" | Código: 322689-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 42** {#anexo2_tab62_lin42} Item/Subitem: 3.3, alínea "d" | Código: 322690-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 43** {#anexo2_tab62_lin43} Item/Subitem: 3.3, alínea "e" | Código: 322691-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 44** {#anexo2_tab62_lin44} Item/Subitem: 3.3, alínea "f" | Código: 322692-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 45** {#anexo2_tab62_lin45} Item/Subitem: 3.3.1 | Código: 322693-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 62, linha 46** {#anexo2_tab62_lin46} Item/Subitem: 3.4 | Código: 322694-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 47** {#anexo2_tab62_lin47} Item/Subitem: 3.5 | Código: 322695-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 48** {#anexo2_tab62_lin48} Item/Subitem: 3.6 | Código: 322696-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 49** {#anexo2_tab62_lin49} Item/Subitem: 3.7, alínea "a" | Código: 322697-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 50** {#anexo2_tab62_lin50} Item/Subitem: 3.7, alínea "b" | Código: 322698-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 51** {#anexo2_tab62_lin51} Item/Subitem: 3.7, alínea "c" | Código: 322699-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 62, linha 52** {#anexo2_tab62_lin52} Item/Subitem: 3.7, alínea "d" | Código: 322700-6 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 63** {#anexo2_tab63} [[norma-regulamentadora-federal-22-1978|NR-22]] - ANEXO II *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 63, linha 1** {#anexo2_tab63_lin1} Item/Subitem: 2.1.1, alíneas "a" e "b" | Código: 322722-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 2** {#anexo2_tab63_lin2} Item/Subitem: 2.2.2 | Código: 322732-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 3** {#anexo2_tab63_lin3} Item/Subitem: 2.1 | Código: 322721-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 4** {#anexo2_tab63_lin4} Item/Subitem: 2.1.1, alíneas "a" e "b" | Código: 322722-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 5** {#anexo2_tab63_lin5} Item/Subitem: 2.1.1.1 | Código: 322723-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 6** {#anexo2_tab63_lin6} Item/Subitem: 2.2, alínea "a" | Código: 322724-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 7** {#anexo2_tab63_lin7} Item/Subitem: 2.2, alínea "b" | Código: 322725-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 8** {#anexo2_tab63_lin8} Item/Subitem: 2.2.1, alínea "a" | Código: 322726-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 9** {#anexo2_tab63_lin9} Item/Subitem: 2.2.1, alínea "b" | Código: 322727-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 10** {#anexo2_tab63_lin10} Item/Subitem: 2.2.1, alínea "c" | Código: 322728-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 11** {#anexo2_tab63_lin11} Item/Subitem: 2.2.1, alínea "d" | Código: 322729-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 12** {#anexo2_tab63_lin12} Item/Subitem: 2.2.1, alínea "e" | Código: 322730-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 13** {#anexo2_tab63_lin13} Item/Subitem: 2.2.1, alínea "f" | Código: 322731-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 14** {#anexo2_tab63_lin14} Item/Subitem: 2.2.4 | Código: 322733-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 15** {#anexo2_tab63_lin15} Item/Subitem: 2.3 | Código: 322734-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 16** {#anexo2_tab63_lin16} Item/Subitem: 2.3.1, alínea "a" | Código: 322735-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 17** {#anexo2_tab63_lin17} Item/Subitem: 2.3.1, alínea "b" | Código: 322736-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 18** {#anexo2_tab63_lin18} Item/Subitem: 2.3.2 | Código: 322737-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 19** {#anexo2_tab63_lin19} Item/Subitem: 2.3.3, alínea "a" | Código: 322738-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 20** {#anexo2_tab63_lin20} Item/Subitem: 2.3.3, alínea "b" | Código: 322739-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 21** {#anexo2_tab63_lin21} Item/Subitem: 2.3.3, alínea "c" | Código: 322740-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 22** {#anexo2_tab63_lin22} Item/Subitem: 2.3.3, alínea "d" | Código: 322741-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 23** {#anexo2_tab63_lin23} Item/Subitem: 2.3.3, alínea "e" | Código: 322742-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 24** {#anexo2_tab63_lin24} Item/Subitem: 2.3.3, alínea "f" | Código: 322743-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 25** {#anexo2_tab63_lin25} Item/Subitem: 2.3.3, alínea "g" | Código: 322744-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 26** {#anexo2_tab63_lin26} Item/Subitem: 2.3.3, alínea "h" | Código: 322745-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 27** {#anexo2_tab63_lin27} Item/Subitem: 2.3.3, alínea "i" | Código: 322746-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 28** {#anexo2_tab63_lin28} Item/Subitem: 2.3.3, alínea "j" | Código: 322747-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 29** {#anexo2_tab63_lin29} Item/Subitem: 2.3.3, alínea "k" | Código: 322748-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 30** {#anexo2_tab63_lin30} Item/Subitem: 2.3.3, alínea "l" | Código: 322749-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 31** {#anexo2_tab63_lin31} Item/Subitem: 2.3.3, alínea "m" | Código: 322750-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 32** {#anexo2_tab63_lin32} Item/Subitem: 2.3.3, alínea "n" | Código: 322751-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 33** {#anexo2_tab63_lin33} Item/Subitem: 2.3.3, alínea "o" | Código: 322752-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 34** {#anexo2_tab63_lin34} Item/Subitem: 2.3.3.1 | Código: 322753-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 35** {#anexo2_tab63_lin35} Item/Subitem: 2.3.3.2 | Código: 322754-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 36** {#anexo2_tab63_lin36} Item/Subitem: 2.3.3.2.1 | Código: 322755-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 37** {#anexo2_tab63_lin37} Item/Subitem: 2.3.3.3 | Código: 322756-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 38** {#anexo2_tab63_lin38} Item/Subitem: 2.4, alínea "a" | Código: 322757-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 39** {#anexo2_tab63_lin39} Item/Subitem: 2.4, alínea "b" | Código: 322758-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 40** {#anexo2_tab63_lin40} Item/Subitem: 2.5 | Código: 322759-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 41** {#anexo2_tab63_lin41} Item/Subitem: 2.5.1 | Código: 322760-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 42** {#anexo2_tab63_lin42} Item/Subitem: 2.5.2 | Código: 322761-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 63, linha 43** {#anexo2_tab63_lin43} Item/Subitem: 2.6 | Código: 322762-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 44** {#anexo2_tab63_lin44} Item/Subitem: 2.7 | Código: 322763-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 63, linha 45** {#anexo2_tab63_lin45} Item/Subitem: 2.1.1, alíneas "a" e "b" | Código: 322722-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 46** {#anexo2_tab63_lin46} Item/Subitem: 2.2.2 | Código: 322732-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 47** {#anexo2_tab63_lin47} Item/Subitem: 2.1 | Código: 322721-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 48** {#anexo2_tab63_lin48} Item/Subitem: 2.1.1, alíneas "a" e "b" | Código: 322722-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 49** {#anexo2_tab63_lin49} Item/Subitem: 2.1.1.1 | Código: 322723-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 50** {#anexo2_tab63_lin50} Item/Subitem: 2.2, alínea "a" | Código: 322724-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 51** {#anexo2_tab63_lin51} Item/Subitem: 2.2, alínea "b" | Código: 322725-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 52** {#anexo2_tab63_lin52} Item/Subitem: 2.2.1, alínea "a" | Código: 322726-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 53** {#anexo2_tab63_lin53} Item/Subitem: 2.2.1, alínea "b" | Código: 322727-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 54** {#anexo2_tab63_lin54} Item/Subitem: 2.2.1, alínea "c" | Código: 322728-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 55** {#anexo2_tab63_lin55} Item/Subitem: 2.2.1, alínea "d" | Código: 322729-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 56** {#anexo2_tab63_lin56} Item/Subitem: 2.2.1, alínea "e" | Código: 322730-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 57** {#anexo2_tab63_lin57} Item/Subitem: 2.2.1, alínea "f" | Código: 322731-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 58** {#anexo2_tab63_lin58} Item/Subitem: 2.2.4 | Código: 322733-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 59** {#anexo2_tab63_lin59} Item/Subitem: 2.3 | Código: 322734-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 60** {#anexo2_tab63_lin60} Item/Subitem: 2.3.1, alínea "a" | Código: 322735-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 61** {#anexo2_tab63_lin61} Item/Subitem: 2.3.1, alínea "b" | Código: 322736-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 62** {#anexo2_tab63_lin62} Item/Subitem: 2.3.2 | Código: 322737-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 63** {#anexo2_tab63_lin63} Item/Subitem: 2.3.3, alínea "a" | Código: 322738-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 64** {#anexo2_tab63_lin64} Item/Subitem: 2.3.3, alínea "b" | Código: 322739-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 65** {#anexo2_tab63_lin65} Item/Subitem: 2.3.3, alínea "c" | Código: 322740-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 66** {#anexo2_tab63_lin66} Item/Subitem: 2.3.3, alínea "d" | Código: 322741-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 67** {#anexo2_tab63_lin67} Item/Subitem: 2.3.3, alínea "e" | Código: 322742-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 68** {#anexo2_tab63_lin68} Item/Subitem: 2.3.3, alínea "f" | Código: 322743-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 69** {#anexo2_tab63_lin69} Item/Subitem: 2.3.3, alínea "g" | Código: 322744-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 70** {#anexo2_tab63_lin70} Item/Subitem: 2.3.3, alínea "h" | Código: 322745-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 71** {#anexo2_tab63_lin71} Item/Subitem: 2.3.3, alínea "i" | Código: 322746-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 72** {#anexo2_tab63_lin72} Item/Subitem: 2.3.3, alínea "j" | Código: 322747-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 73** {#anexo2_tab63_lin73} Item/Subitem: 2.3.3, alínea "k" | Código: 322748-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 74** {#anexo2_tab63_lin74} Item/Subitem: 2.3.3, alínea "l" | Código: 322749-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 75** {#anexo2_tab63_lin75} Item/Subitem: 2.3.3, alínea "m" | Código: 322750-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 76** {#anexo2_tab63_lin76} Item/Subitem: 2.3.3, alínea "n" | Código: 322751-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 77** {#anexo2_tab63_lin77} Item/Subitem: 2.3.3, alínea "o" | Código: 322752-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 78** {#anexo2_tab63_lin78} Item/Subitem: 2.3.3.1 | Código: 322753-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 79** {#anexo2_tab63_lin79} Item/Subitem: 2.3.3.2 | Código: 322754-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 80** {#anexo2_tab63_lin80} Item/Subitem: 2.3.3.2.1 | Código: 322755-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 81** {#anexo2_tab63_lin81} Item/Subitem: 2.3.3.3 | Código: 322756-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 82** {#anexo2_tab63_lin82} Item/Subitem: 2.4, alínea "a" | Código: 322757-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 83** {#anexo2_tab63_lin83} Item/Subitem: 2.4, alínea "b" | Código: 322758-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 84** {#anexo2_tab63_lin84} Item/Subitem: 2.5 | Código: 322759-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 63, linha 85** {#anexo2_tab63_lin85} Item/Subitem: 2.5.1 | Código: 322760-0 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 64** {#anexo2_tab64} [[norma-regulamentadora-federal-22-1978|NR-22]] - ANEXO III *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 64, linha 1** {#anexo2_tab64_lin1} Item/Subitem: 3.1 | Código: 322764-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 2** {#anexo2_tab64_lin2} Item/Subitem: 3.2 | Código: 322765-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 3** {#anexo2_tab64_lin3} Item/Subitem: 4.1 | Código: 322766-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 4** {#anexo2_tab64_lin4} Item/Subitem: 5.1 | Código: 322767-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 5** {#anexo2_tab64_lin5} Item/Subitem: 5.2 | Código: 322768-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 6** {#anexo2_tab64_lin6} Item/Subitem: 6.1 | Código: 322769-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 7** {#anexo2_tab64_lin7} Item/Subitem: 6.2 e 6.3 | Código: 322770-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 8** {#anexo2_tab64_lin8} Item/Subitem: 6.2 e 6.3 | Código: 322770-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 9** {#anexo2_tab64_lin9} Item/Subitem: 7.1 | Código: 322771-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 10** {#anexo2_tab64_lin10} Item/Subitem: 8.1 | Código: 322772-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 11** {#anexo2_tab64_lin11} Item/Subitem: 9.1 | Código: 322773-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 12** {#anexo2_tab64_lin12} Item/Subitem: 10.1 | Código: 322774-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 13** {#anexo2_tab64_lin13} Item/Subitem: 11.1 | Código: 322775-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 14** {#anexo2_tab64_lin14} Item/Subitem: 11.2 | Código: 322776-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 15** {#anexo2_tab64_lin15} Item/Subitem: 12.1 | Código: 322777-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 16** {#anexo2_tab64_lin16} Item/Subitem: 13.1 | Código: 322778-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 17** {#anexo2_tab64_lin17} Item/Subitem: 14.1 | Código: 322779-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 18** {#anexo2_tab64_lin18} Item/Subitem: 15.1 | Código: 322780-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 19** {#anexo2_tab64_lin19} Item/Subitem: 16.1 | Código: 322781-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 20** {#anexo2_tab64_lin20} Item/Subitem: 17.1 | Código: 322782-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 64, linha 21** {#anexo2_tab64_lin21} Item/Subitem: 17.2 | Código: 322783-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 64, linha 22** {#anexo2_tab64_lin22} Item/Subitem: 18.1 | Código: 322784-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 64, linha 23** {#anexo2_tab64_lin23} Item/Subitem: 19.1 | Código: 322785-5 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 65** {#anexo2_tab65} [[norma-regulamentadora-federal-22-1978|NR-22]] - ANEXO V *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 65, linha 1** {#anexo2_tab65_lin1} Item/Subitem: 3.1 | Código: 322892-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 2** {#anexo2_tab65_lin2} Item/Subitem: 3.1, alínea "a" | Código: 322893-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 3** {#anexo2_tab65_lin3} Item/Subitem: 3.1, alínea "b" | Código: 322894-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 4** {#anexo2_tab65_lin4} Item/Subitem: 3.1, alínea "c" | Código: 322895-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 5** {#anexo2_tab65_lin5} Item/Subitem: 3.1, alínea "d" | Código: 322896-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 6** {#anexo2_tab65_lin6} Item/Subitem: 3.1, alínea "e" | Código: 322897-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 7** {#anexo2_tab65_lin7} Item/Subitem: 3.1, alínea "f" | Código: 322898-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 8** {#anexo2_tab65_lin8} Item/Subitem: 3.1, alínea "g" | Código: 322899-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 9** {#anexo2_tab65_lin9} Item/Subitem: 3.1, alínea "h" | Código: 322900-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 10** {#anexo2_tab65_lin10} Item/Subitem: 3.1, alínea "i" | Código: 322901-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 11** {#anexo2_tab65_lin11} Item/Subitem: 3.2, alíneas "a" e "b" | Código: 322902-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 12** {#anexo2_tab65_lin12} Item/Subitem: 4.1 | Código: 322903-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 13** {#anexo2_tab65_lin13} Item/Subitem: 4.2 | Código: 322904-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 14** {#anexo2_tab65_lin14} Item/Subitem: 4.2.1 | Código: 322905-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 15** {#anexo2_tab65_lin15} Item/Subitem: 4.2.1.1 | Código: 322906-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 16** {#anexo2_tab65_lin16} Item/Subitem: 4.2.1.2, incisos "a" e "b" | Código: 322907-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 17** {#anexo2_tab65_lin17} Item/Subitem: 4.2.2 | Código: 322908-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 18** {#anexo2_tab65_lin18} Item/Subitem: 4.2.2.1 | Código: 322909-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 19** {#anexo2_tab65_lin19} Item/Subitem: 4.3.1 | Código: 322910-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 20** {#anexo2_tab65_lin20} Item/Subitem: 4.3.2 | Código: 322911-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 21** {#anexo2_tab65_lin21} Item/Subitem: 4.4.1 | Código: 322912-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 22** {#anexo2_tab65_lin22} Item/Subitem: 4.5 | Código: 322913-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 23** {#anexo2_tab65_lin23} Item/Subitem: 5.2 | Código: 322914-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 24** {#anexo2_tab65_lin24} Item/Subitem: 5.2.1 | Código: 322915-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 25** {#anexo2_tab65_lin25} Item/Subitem: 5.2.2 | Código: 322916-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 26** {#anexo2_tab65_lin26} Item/Subitem: 5.3 | Código: 322917-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 27** {#anexo2_tab65_lin27} Item/Subitem: 5.4 | Código: 322918-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 28** {#anexo2_tab65_lin28} Item/Subitem: 5.5 | Código: 322919-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 29** {#anexo2_tab65_lin29} Item/Subitem: 5.5, alínea "a" | Código: 322920-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 30** {#anexo2_tab65_lin30} Item/Subitem: 5.5, alínea "b" | Código: 322921-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 31** {#anexo2_tab65_lin31} Item/Subitem: 5.5, alínea "c" | Código: 322922-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 32** {#anexo2_tab65_lin32} Item/Subitem: 7.1, alínea "a" | Código: 322923-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 33** {#anexo2_tab65_lin33} Item/Subitem: 7.1, alínea "b" | Código: 322924-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 34** {#anexo2_tab65_lin34} Item/Subitem: 7.1, alínea "c" | Código: 322925-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 35** {#anexo2_tab65_lin35} Item/Subitem: 7.1, alínea "d" | Código: 322926-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 36** {#anexo2_tab65_lin36} Item/Subitem: 7.1, alínea "e" | Código: 322927-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 37** {#anexo2_tab65_lin37} Item/Subitem: 7.1, alínea "f" | Código: 322928-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 38** {#anexo2_tab65_lin38} Item/Subitem: 7.1, alínea "g" | Código: 322929-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 39** {#anexo2_tab65_lin39} Item/Subitem: 7.1, alínea "h" | Código: 322930-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 40** {#anexo2_tab65_lin40} Item/Subitem: 7.1, alínea "i" | Código: 322931-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 41** {#anexo2_tab65_lin41} Item/Subitem: 7.1, alínea "j" | Código: 322932-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 42** {#anexo2_tab65_lin42} Item/Subitem: 7.1, alínea "k" | Código: 322933-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 43** {#anexo2_tab65_lin43} Item/Subitem: 7.1, alínea "l" | Código: 322934-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 44** {#anexo2_tab65_lin44} Item/Subitem: 7.2 | Código: 322935-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 45** {#anexo2_tab65_lin45} Item/Subitem: 8.1 | Código: 322936-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 46** {#anexo2_tab65_lin46} Item/Subitem: 8.2 | Código: 322937-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 65, linha 47** {#anexo2_tab65_lin47} Item/Subitem: 8.3 | Código: 322938-6 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 66** {#anexo2_tab66} [[norma-regulamentadora-federal-23-1978|NR-23]]
+
+- **Anexo II, Tabela 66, linha 1** {#anexo2_tab66_lin1} Item/Subitem: 23.1 | Código: 123093-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 66, linha 2** {#anexo2_tab66_lin2} Item/Subitem: 23.2 | Código: 123097-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 66, linha 3** {#anexo2_tab66_lin3} Item/Subitem: 23.3 | Código: 123098-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 66, linha 4** {#anexo2_tab66_lin4} Item/Subitem: 23.1.1, alíneas "a", "b" e "c" | Código: 123101-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 66, linha 5** {#anexo2_tab66_lin5} Item/Subitem: 23.4 e 23.5 | Código: 123102-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 66, linha 6** {#anexo2_tab66_lin6} Item/Subitem: 23.3.1 | Código: 123103-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 66, linha 7** {#anexo2_tab66_lin7} Item/Subitem: 23.3.2, alíneas "a", "b" e "c" | Código: 123104-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 66, linha 8** {#anexo2_tab66_lin8} Item/Subitem: 23.3.3 | Código: 123105-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 66, linha 9** {#anexo2_tab66_lin9} Item/Subitem: 23.3.4 e 23.3.4.1 | Código: 123106-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 66, linha 10** {#anexo2_tab66_lin10} Item/Subitem: 23.3.5 e 23.3.5.1 | Código: 123107-3 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 67** {#anexo2_tab67} [[norma-regulamentadora-federal-24-1978|NR-24]]
+
+- **Anexo II, Tabela 67, linha 1** {#anexo2_tab67_lin1} Item/Subitem: 24.2.1 | Código: 124250-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 2** {#anexo2_tab67_lin2} Item/Subitem: 24.2.1.1, alíneas "a" e "b" | Código: 124251-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 3** {#anexo2_tab67_lin3} Item/Subitem: 24.2.2 | Código: 124252-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 4** {#anexo2_tab67_lin4} Item/Subitem: 24.2.2.1 | Código: 124253-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 5** {#anexo2_tab67_lin5} Item/Subitem: 24.2.3, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 124254-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 6** {#anexo2_tab67_lin6} Item/Subitem: 24.3.1, alíneas "a", "b", "c", "d" e "e" | Código: 124255-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 7** {#anexo2_tab67_lin7} Item/Subitem: 24.3.2.3 | Código: 124256-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 8** {#anexo2_tab67_lin8} Item/Subitem: 24.3.4 | Código: 124257-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 9** {#anexo2_tab67_lin9} Item/Subitem: 24.3.5, alíneas "a" e "b", e 24.3.5.1 | Código: 124258-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 10** {#anexo2_tab67_lin10} Item/Subitem: 24.3.6, alíneas "a", "b", "c", "d", "e" e "f" | Código: 124259-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 11** {#anexo2_tab67_lin11} Item/Subitem: 24.4.1, alíneas "a" e "b" | Código: 124260-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 12** {#anexo2_tab67_lin12} Item/Subitem: 24.4.2 e 24.4.2.1 | Código: 124261-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 13** {#anexo2_tab67_lin13} Item/Subitem: 24.4.3 | Código: 124262-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 14** {#anexo2_tab67_lin14} Item/Subitem: 24.4.4 | Código: 124263-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 15** {#anexo2_tab67_lin15} Item/Subitem: 24.4.5 | Código: 124264-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 16** {#anexo2_tab67_lin16} Item/Subitem: 24.4.6 e 24.4.6.1 | Código: 124265-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 17** {#anexo2_tab67_lin17} Item/Subitem: 24.4.8 | Código: 124266-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 18** {#anexo2_tab67_lin18} Item/Subitem: 24.5.1 | Código: 124267-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 19** {#anexo2_tab67_lin19} Item/Subitem: 24.5.2, 24.5.2.1 e 24.5.3 | Código: 124268-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 20** {#anexo2_tab67_lin20} Item/Subitem: 24.6.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 124269-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 21** {#anexo2_tab67_lin21} Item/Subitem: 24.6.2 | Código: 124270-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 22** {#anexo2_tab67_lin22} Item/Subitem: 24.6.3 | Código: 124271-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 23** {#anexo2_tab67_lin23} Item/Subitem: 24.7.2, alíneas "a", "b", "c" e "d", e 24.7.2.1 | Código: 124272-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 24** {#anexo2_tab67_lin24} Item/Subitem: 24.7.3, 24.7.3.1 e 24.7.3.2 | Código: 124273-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 25** {#anexo2_tab67_lin25} Item/Subitem: 24.7.5.1 | Código: 124274-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 26** {#anexo2_tab67_lin26} Item/Subitem: 24.7.5.2 | Código: 124275-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 27** {#anexo2_tab67_lin27} Item/Subitem: 24.7.6 | Código: 124276-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 28** {#anexo2_tab67_lin28} Item/Subitem: 24.7.7 | Código: 124277-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 29** {#anexo2_tab67_lin29} Item/Subitem: 24.7.8 | Código: 124278-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 30** {#anexo2_tab67_lin30} Item/Subitem: 24.7.9, alínea “a” | Código: 124279-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 31** {#anexo2_tab67_lin31} Item/Subitem: 24.7.9, alínea “b” | Código: 124280-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 32** {#anexo2_tab67_lin32} Item/Subitem: 24.7.9, alínea “c” | Código: 124281-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 33** {#anexo2_tab67_lin33} Item/Subitem: 24.7.10 | Código: 124282-2 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 67, linha 34** {#anexo2_tab67_lin34} Item/Subitem: 24.8.2 | Código: 124283-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 35** {#anexo2_tab67_lin35} Item/Subitem: 24.8.4, alíneas "a", "b", "c" e "d", 24.8.4.1 e 24.8.5 | Código: 124284-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 36** {#anexo2_tab67_lin36} Item/Subitem: 24.9.1, 24.9.1.1 e 24.9.1.2 | Código: 124285-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 37** {#anexo2_tab67_lin37} Item/Subitem: 24.9.2 | Código: 124286-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 38** {#anexo2_tab67_lin38} Item/Subitem: 24.9.3 e 24.9.4 | Código: 124287-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 39** {#anexo2_tab67_lin39} Item/Subitem: 24.9.5 | Código: 124288-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 40** {#anexo2_tab67_lin40} Item/Subitem: 24.9.6 | Código: 124289-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 41** {#anexo2_tab67_lin41} Item/Subitem: 24.9.7 e 24.9.7.1 | Código: 124290-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 42** {#anexo2_tab67_lin42} Item/Subitem: 24.9.7.2 | Código: 124291-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 67, linha 43** {#anexo2_tab67_lin43} Item/Subitem: 24.9.8 | Código: 124292-0 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 68** {#anexo2_tab68} [[norma-regulamentadora-federal-24-1978|NR-24]] - ANEXO I
+
+- **Anexo II, Tabela 68, linha 1** {#anexo2_tab68_lin1} Item/Subitem: 2 | Código: 124293-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 68, linha 2** {#anexo2_tab68_lin2} Item/Subitem: 2.1 | Código: 124294-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 68, linha 3** {#anexo2_tab68_lin3} Item/Subitem: 2.2 | Código: 124295-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 68, linha 4** {#anexo2_tab68_lin4} Item/Subitem: 4 e 4.1 | Código: 124296-2 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 69** {#anexo2_tab69} [[norma-regulamentadora-federal-24-1978|NR-24]] - ANEXO II
+
+- **Anexo II, Tabela 69, linha 1** {#anexo2_tab69_lin1} Item/Subitem: 2.1 | Código: 124297-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 69, linha 2** {#anexo2_tab69_lin2} Item/Subitem: 3 | Código: 124298-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 69, linha 3** {#anexo2_tab69_lin3} Item/Subitem: 4 | Código: 124299-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 69, linha 4** {#anexo2_tab69_lin4} Item/Subitem: 5 | Código: 124300-4 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 70** {#anexo2_tab70} [[norma-regulamentadora-federal-24-1978|NR-24]] - ANEXO III
+
+- **Anexo II, Tabela 70, linha 1** {#anexo2_tab70_lin1} Item/Subitem: 4.1 | Código: 124301-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 70, linha 2** {#anexo2_tab70_lin2} Item/Subitem: 4.1.1 e 4.1.2 | Código: 124302-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 70, linha 3** {#anexo2_tab70_lin3} Item/Subitem: 4.2 | Código: 124303-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 70, linha 4** {#anexo2_tab70_lin4} Item/Subitem: 4.3 e 4.3.1 | Código: 124304-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 70, linha 5** {#anexo2_tab70_lin5} Item/Subitem: 4.6 | Código: 124305-5 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 71** {#anexo2_tab71} [[norma-regulamentadora-federal-25-1978|NR-25]]
+
+- **Anexo II, Tabela 71, linha 1** {#anexo2_tab71_lin1} Item/Subitem: 25.3.1 | Código: 125019-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 71, linha 2** {#anexo2_tab71_lin2} Item/Subitem: 25.3.2 | Código: 125020-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 71, linha 3** {#anexo2_tab71_lin3} Item/Subitem: 25.3.3 | Código: 125021-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 71, linha 4** {#anexo2_tab71_lin4} Item/Subitem: 25.3.4 | Código: 125022-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 71, linha 5** {#anexo2_tab71_lin5} Item/Subitem: 25.3.4.1 | Código: 125023-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 71, linha 6** {#anexo2_tab71_lin6} Item/Subitem: 25.3.5 e 25.3.5.1 | Código: 125024-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 71, linha 7** {#anexo2_tab71_lin7} Item/Subitem: 25.3.6 | Código: 125025-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 71, linha 8** {#anexo2_tab71_lin8} Item/Subitem: 25.3.7 | Código: 125026-4 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 72** {#anexo2_tab72} [[norma-regulamentadora-federal-26-1978|NR-26]]
+
+- **Anexo II, Tabela 72, linha 1** {#anexo2_tab72_lin1} Item/Subitem: 26.3.1, 26.3.2, 26.3.3 e 26.3.4 | Código: 126056-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 72, linha 2** {#anexo2_tab72_lin2} Item/Subitem: 26.4.1.1, 26.4.1.1.1, 26.4.1.1.1.1, 26.4.1.1.2, 26.4.2.1 e 26.4.2.1.1 | Código: 126057-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 72, linha 3** {#anexo2_tab72_lin3} Item/Subitem: 26.4.2.2, alíneas "a", "b", "c", "d", "e" e "f" | Código: 126058-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 72, linha 4** {#anexo2_tab72_lin4} Item/Subitem: 26.4.2.3 | Código: 126059-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 72, linha 5** {#anexo2_tab72_lin5} Item/Subitem: 26.4.3.1, 26.4.3.1.1, 26.4.3.1.1.1, alíneas "a" e "b", 26.4.3.2 e 26.4.3.3 | Código: 126060-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 72, linha 6** {#anexo2_tab72_lin6} Item/Subitem: 26.5.1 | Código: 126061-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 72, linha 7** {#anexo2_tab72_lin7} Item/Subitem: 26.5.2, alíneas "a" e "b" | Código: 126062-6 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 73** {#anexo2_tab73} [[norma-regulamentadora-federal-29-1997|NR-29]]
+
+- **Anexo II, Tabela 73, linha 1** {#anexo2_tab73_lin1} Item/Subitem: 29.1.4.1, alínea "a", 29.1.4.1, alínea "b", 29.1.4.1, alínea "d", 29.1.4.2, alínea "a", 29.1.4.2, alínea "b", 29.1.4.2, alínea "c" e 29.1.4.2, alínea "d" | Código: 329372-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 73, linha 2** {#anexo2_tab73_lin2} Item/Subitem: 29.3.1 | Código: 329374-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 3** {#anexo2_tab73_lin3} Item/Subitem: 29.3.3, alíneas "c" e "f" | Código: 329375-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 4** {#anexo2_tab73_lin4} Item/Subitem: 29.3.4.1 e 29.3.4.2 | Código: 329376-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 5** {#anexo2_tab73_lin5} Item/Subitem: 29.3.6 e 29.3.6.1 | Código: 329377-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 6** {#anexo2_tab73_lin6} Item/Subitem: 29.3.7 e 29.3.7.1 | Código: 329378-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 7** {#anexo2_tab73_lin7} Item/Subitem: 29.3.8 | Código: 329379-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 8** {#anexo2_tab73_lin8} Item/Subitem: 29.4.1, alíneas "a", "b" e "c" | Código: 329380-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 9** {#anexo2_tab73_lin9} Item/Subitem: 29.4.1.1 | Código: 329381-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 10** {#anexo2_tab73_lin10} Item/Subitem: 29.4.2, alíneas "a" e "b" | Código: 329382-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 11** {#anexo2_tab73_lin11} Item/Subitem: 29.4.4, alíneas "a" e "b" | Código: 329383-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 12** {#anexo2_tab73_lin12} Item/Subitem: 29.4.6, alíneas "a", "b", "c", "d", "e" e "f", 29.4.6.1 e 29.4.6.2 | Código: 329384-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 13** {#anexo2_tab73_lin13} Item/Subitem: 29.5.1, 29.5.4, 29.5.5 e 29.5.6 | Código: 329385-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 14** {#anexo2_tab73_lin14} Item/Subitem: 29.5.3.1 | Código: 329386-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 15** {#anexo2_tab73_lin15} Item/Subitem: 29.5.7 e 29.5.7.1, alíneas "a", "b" e "c" | Código: 329387-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 16** {#anexo2_tab73_lin16} Item/Subitem: 29.5.7.1.1, alíneas "a" e "b", 29.5.7.2 e 29.5.7.3 | Código: 329388-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 17** {#anexo2_tab73_lin17} Item/Subitem: 29.5.7.4 | Código: 329389-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 18** {#anexo2_tab73_lin18} Item/Subitem: 29.6.1 e 29.6.1.1, alíneas "a" e "b" | Código: 329390-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 19** {#anexo2_tab73_lin19} Item/Subitem: 29.6.2 | Código: 329391-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 20** {#anexo2_tab73_lin20} Item/Subitem: 29.7.1, 29.7.3 e 29.7.6 | Código: 329392-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 21** {#anexo2_tab73_lin21} Item/Subitem: 29.7.4, 29.7.5 e 29.7.8 | Código: 329393-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 73, linha 22** {#anexo2_tab73_lin22} Item/Subitem: 29.7.7 e 29.7.7.1 | Código: 329394-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 73, linha 23** {#anexo2_tab73_lin23} Item/Subitem: 29.7.9, 29.7.10 e 29.7.11 | Código: 329525-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 73, linha 24** {#anexo2_tab73_lin24} Item/Subitem: 29.7.14 e 29.7.14.1 | Código: 329396-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 73, linha 25** {#anexo2_tab73_lin25} Item/Subitem: 29.7.15, alíneas "a", "b", "c" e "d" | Código: 329397-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 26** {#anexo2_tab73_lin26} Item/Subitem: 29.7.16, alíneas "a", "b", "c" e "d", e 29.7.16.1 | Código: 329398-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 27** {#anexo2_tab73_lin27} Item/Subitem: 29.7.16.2 | Código: 329399-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 28** {#anexo2_tab73_lin28} Item/Subitem: 29.7.17 | Código: 329400-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 29** {#anexo2_tab73_lin29} Item/Subitem: 29.7.18, alíneas "a" e "b", e 29.7.18.1 | Código: 329401-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 30** {#anexo2_tab73_lin30} Item/Subitem: 29.7.19 | Código: 329402-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 31** {#anexo2_tab73_lin31} Item/Subitem: 29.7.21 | Código: 329403-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 32** {#anexo2_tab73_lin32} Item/Subitem: 29.8.1, alíneas "a", "b", "c", "d" e "e", 29.8.1.1 e 29.8.2 | Código: 329404-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 33** {#anexo2_tab73_lin33} Item/Subitem: 29.9.1, 29.9.2 e 29.9.3 | Código: 329405-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 34** {#anexo2_tab73_lin34} Item/Subitem: 29.9.4, alíneas "a" e "b" | Código: 329406-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 35** {#anexo2_tab73_lin35} Item/Subitem: 29.9.5, 29.9.5.1 e 29.9.5.2 | Código: 329407-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 36** {#anexo2_tab73_lin36} Item/Subitem: 29.9.6 | Código: 329408-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 37** {#anexo2_tab73_lin37} Item/Subitem: 29.9.7.1, 29.9.7.2, 29.9.7.2.1 e 29.9.7.3, alíneas "a", "b", "c", "d" e "e" | Código: 329409-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 38** {#anexo2_tab73_lin38} Item/Subitem: 29.9.8 e 29.9.9, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 329410-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 39** {#anexo2_tab73_lin39} Item/Subitem: 29.10.1, alíneas "a", "b", "c" e "d", 29.10.2 e 29.10.2.1 | Código: 329411-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 40** {#anexo2_tab73_lin40} Item/Subitem: 29.10.3, 29.10.4, 29.10.5 e 29.10.6, alíneas "a" e "b" | Código: 329412-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 41** {#anexo2_tab73_lin41} Item/Subitem: 29.11.1, 29.11.2 e 29.11.3 | Código: 329413-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 42** {#anexo2_tab73_lin42} Item/Subitem: 29.11.4, 29.11.5 e 29.11.6 | Código: 329414-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 43** {#anexo2_tab73_lin43} Item/Subitem: 29.11.7 e 29.11.8 | Código: 329415-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 44** {#anexo2_tab73_lin44} Item/Subitem: 29.11.9, 29.11.12, 29.11.12.1 e 29.11.12.2 | Código: 329416-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 45** {#anexo2_tab73_lin45} Item/Subitem: 29.11.10, 29.11.11 | Código: 329417-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 46** {#anexo2_tab73_lin46} Item/Subitem: 29.11.13, 29.11.14, 29.11.15. 29.11.16 e 29.11.16.1 | Código: 329418-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 47** {#anexo2_tab73_lin47} Item/Subitem: 29.11.17, 29.11.18 e 29.11.19, alíneas "a", "b", "c" e "d" | Código: 329419-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 48** {#anexo2_tab73_lin48} Item/Subitem: 29.11.20 | Código: 329420-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 49** {#anexo2_tab73_lin49} Item/Subitem: 29.11.21, 29.11.22, 29.11.22.1, 29.11.23 e 29.11.24 | Código: 329421-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 50** {#anexo2_tab73_lin50} Item/Subitem: 29.12.2 | Código: 329422-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 51** {#anexo2_tab73_lin51} Item/Subitem: 29.12.3, 29.12.4, alíneas "a", "b", "c", "d", "e", "f" e "g", e 29.12.5 | Código: 329423-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 52** {#anexo2_tab73_lin52} Item/Subitem: 29.13.2 e 29.13.2.1 | Código: 329424-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 53** {#anexo2_tab73_lin53} Item/Subitem: 29.13.3 | Código: 329425-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 54** {#anexo2_tab73_lin54} Item/Subitem: 29.13.4, 29.13.4.1 e 29.13.4.2 | Código: 329426-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 55** {#anexo2_tab73_lin55} Item/Subitem: 29.13.5, 29.13.6, 29.13.6.1 | Código: 329427-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 56** {#anexo2_tab73_lin56} Item/Subitem: 29.13.7 | Código: 329428-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 57** {#anexo2_tab73_lin57} Item/Subitem: 29.13.8, 29.13.9 e 29.13.10 | Código: 329429-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 58** {#anexo2_tab73_lin58} Item/Subitem: 29.13.11, alíneas "a", "b" e "c" | Código: 329430-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 59** {#anexo2_tab73_lin59} Item/Subitem: 29.13.12 | Código: 329431-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 60** {#anexo2_tab73_lin60} Item/Subitem: 29.13.13 | Código: 329432-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 61** {#anexo2_tab73_lin61} Item/Subitem: 29.13.14, 29.13.15, 29.13.16, 29.13.17 e 29.13.18 | Código: 329433-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 62** {#anexo2_tab73_lin62} Item/Subitem: 29.13.19 | Código: 329434-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 73, linha 63** {#anexo2_tab73_lin63} Item/Subitem: 29.14.1, alíneas "a", "b" e "c" | Código: 329435-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 64** {#anexo2_tab73_lin64} Item/Subitem: 29.14.1.1, alíneas "a" e "b", e 29.14.1.2 | Código: 329436-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 65** {#anexo2_tab73_lin65} Item/Subitem: 29.14.2 e 19.14.2.1 | Código: 329437-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 66** {#anexo2_tab73_lin66} Item/Subitem: 29.14.3 | Código: 329438-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 67** {#anexo2_tab73_lin67} Item/Subitem: 29.14.4, 29.14.5 e 29.14.5.1 | Código: 329439-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 68** {#anexo2_tab73_lin68} Item/Subitem: 29.14.6 | Código: 329440-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 69** {#anexo2_tab73_lin69} Item/Subitem: 29.15.1 | Código: 329441-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 70** {#anexo2_tab73_lin70} Item/Subitem: 29.15.2, alíneas "a", "b", "c" e "d" | Código: 329442-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 71** {#anexo2_tab73_lin71} Item/Subitem: 29.15.3, 29.15.3.1 e 19.15.4 | Código: 329443-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 72** {#anexo2_tab73_lin72} Item/Subitem: 29.15.5 | Código: 329444-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 73** {#anexo2_tab73_lin73} Item/Subitem: 29.15.6. 29.15.7, 29.15.8, 29.15.8.1 e 29.15.9 | Código: 329445-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 74** {#anexo2_tab73_lin74} Item/Subitem: 29.15.10 | Código: 329446-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 75** {#anexo2_tab73_lin75} Item/Subitem: 29.16.1, alíneas "a", "b" e "c" | Código: 329447-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 76** {#anexo2_tab73_lin76} Item/Subitem: 29.16.2 | Código: 329448-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 77** {#anexo2_tab73_lin77} Item/Subitem: 29.16.3, alíneas "a" e "b", 29.16.3.1, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" e 29.16.3.2 | Código: 329449-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 78** {#anexo2_tab73_lin78} Item/Subitem: 29.16.4 e 29.16.5 | Código: 329450-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 79** {#anexo2_tab73_lin79} Item/Subitem: 29.16.6 | Código: 329451-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 80** {#anexo2_tab73_lin80} Item/Subitem: 29.16.7 | Código: 329452-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 81** {#anexo2_tab73_lin81} Item/Subitem: 29.16.8 | Código: 329453-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 82** {#anexo2_tab73_lin82} Item/Subitem: 29.16.9 | Código: 329454-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 83** {#anexo2_tab73_lin83} Item/Subitem: 29.16.10, alíneas "a", "b", "c", "d" e "e", e 29.16.11 | Código: 329455-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 84** {#anexo2_tab73_lin84} Item/Subitem: 29.17.1, 29.17.2 e 29.17.2.1 | Código: 329456-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 85** {#anexo2_tab73_lin85} Item/Subitem: 29.17.3 | Código: 329457-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 86** {#anexo2_tab73_lin86} Item/Subitem: 29.17.4, alíneas "a", "b" e "c | Código: 329458-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 87** {#anexo2_tab73_lin87} Item/Subitem: 29.17.5 | Código: 329459-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 88** {#anexo2_tab73_lin88} Item/Subitem: 29.17.6, 29.17.6.1, 29.17.6.2, alíneas "a" e "b", e 29.17.6.3 | Código: 329460-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 89** {#anexo2_tab73_lin89} Item/Subitem: 29.17.7, 29.17.8, alíneas "a", "b", "c", "d", "e", "f" e "g", e 29.17.8.1 | Código: 329461-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 90** {#anexo2_tab73_lin90} Item/Subitem: 29.17.9 | Código: 329462-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 91** {#anexo2_tab73_lin91} Item/Subitem: 29.17.10 | Código: 329463-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 92** {#anexo2_tab73_lin92} Item/Subitem: 29.18.1, 29.18.1.1, 29.18.2 e 29.18.3 | Código: 329464-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 93** {#anexo2_tab73_lin93} Item/Subitem: 29.18.4, alíneas "a", "b", "c" e "d" | Código: 329465-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 94** {#anexo2_tab73_lin94} Item/Subitem: 29.18.5 | Código: 329466-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 95** {#anexo2_tab73_lin95} Item/Subitem: 29.18.6, 29.18.6.1 e 29.18.7 | Código: 329467-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 96** {#anexo2_tab73_lin96} Item/Subitem: 29.18.8 | Código: 329468-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 97** {#anexo2_tab73_lin97} Item/Subitem: 29.18.9 | Código: 329469-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 98** {#anexo2_tab73_lin98} Item/Subitem: 29.19.1 | Código: 329470-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 99** {#anexo2_tab73_lin99} Item/Subitem: 29.19.2, alíneas "a", "b", "c" e "d" | Código: 329471-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 100** {#anexo2_tab73_lin100} Item/Subitem: 29.19.3 | Código: 329472-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 101** {#anexo2_tab73_lin101} Item/Subitem: 29.19.4 e 29.19.4.1 | Código: 329473-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 102** {#anexo2_tab73_lin102} Item/Subitem: 29.20.1 | Código: 329474-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 103** {#anexo2_tab73_lin103} Item/Subitem: 29.20.2, 29.20.3, 29.20.3.1 e 29.20.3.2 | Código: 329475-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 104** {#anexo2_tab73_lin104} Item/Subitem: 29.21.1, 29.21.2 e 29.21.3 | Código: 329476-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 105** {#anexo2_tab73_lin105} Item/Subitem: 29.22.1 e 29.22.2 | Código: 329477-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 106** {#anexo2_tab73_lin106} Item/Subitem: 29.23.1 e 29.23.2 | Código: 329478-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 107** {#anexo2_tab73_lin107} Item/Subitem: 29.24.1, alíneas "a" e "b", e 29.24.2 | Código: 329479-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 108** {#anexo2_tab73_lin108} Item/Subitem: 29.25.1 e 29.25.2, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 329480-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 109** {#anexo2_tab73_lin109} Item/Subitem: 29.25.3 e 29.25.3.1 | Código: 329481-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 110** {#anexo2_tab73_lin110} Item/Subitem: 29.25.4 e 29.25.5 | Código: 329482-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 111** {#anexo2_tab73_lin111} Item/Subitem: 29.25.6 | Código: 329483-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 112** {#anexo2_tab73_lin112} Item/Subitem: 29.26.1 e 29.26.2 | Código: 329484-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 113** {#anexo2_tab73_lin113} Item/Subitem: 29.26.3 | Código: 329485-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 114** {#anexo2_tab73_lin114} Item/Subitem: 29.26.4 | Código: 329486-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 115** {#anexo2_tab73_lin115} Item/Subitem: 29.26.5 e 29.26.5.1 | Código: 329487-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 116** {#anexo2_tab73_lin116} Item/Subitem: 29.27.2 | Código: 329488-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 117** {#anexo2_tab73_lin117} Item/Subitem: 29.27.3, 29.27.3.1 e 29.27.3.1.1 | Código: 329489-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 118** {#anexo2_tab73_lin118} Item/Subitem: 29.27.4 | Código: 329490-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 119** {#anexo2_tab73_lin119} Item/Subitem: 29.27.5 e 29.27.6, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 329491-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 120** {#anexo2_tab73_lin120} Item/Subitem: 29.27.7, alíneas "a", "b" e "c", e 29.27.9 | Código: 329492-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 121** {#anexo2_tab73_lin121} Item/Subitem: 29.27.10, alíneas "a", "b" e "c", e 29.27.11 | Código: 329493-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 122** {#anexo2_tab73_lin122} Item/Subitem: 29.27.12, alíneas "a" e "b" | Código: 329494-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 123** {#anexo2_tab73_lin123} Item/Subitem: 29.27.13 | Código: 329495-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 124** {#anexo2_tab73_lin124} Item/Subitem: 29.27.14 e 29.27.15 | Código: 329496-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 125** {#anexo2_tab73_lin125} Item/Subitem: 29.27.16 | Código: 329497-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 126** {#anexo2_tab73_lin126} Item/Subitem: 29.27.17, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 329498-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 127** {#anexo2_tab73_lin127} Item/Subitem: 29.27.18 | Código: 329499-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 128** {#anexo2_tab73_lin128} Item/Subitem: 29.27.19, alíneas "a", "b", "c" e "d" | Código: 329500-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 129** {#anexo2_tab73_lin129} Item/Subitem: 29.27.20, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 329501-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 130** {#anexo2_tab73_lin130} Item/Subitem: 29.27.21, alíneas "a", "b", "c", "d", "e" e "f" | Código: 329502-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 131** {#anexo2_tab73_lin131} Item/Subitem: 29.27.22, alíneas "a", "b", "c" e "d" | Código: 329503-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 132** {#anexo2_tab73_lin132} Item/Subitem: 29.27.23, alíneas "a" e "b" | Código: 329504-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 133** {#anexo2_tab73_lin133} Item/Subitem: 29.27.24, alíneas "a", "b", "c" e "d", e 29.27.24.1 | Código: 329505-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 134** {#anexo2_tab73_lin134} Item/Subitem: 29.27.25, alíneas "a", "b" e "c" | Código: 329506-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 135** {#anexo2_tab73_lin135} Item/Subitem: 29.27.26 | Código: 329507-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 136** {#anexo2_tab73_lin136} Item/Subitem: 29.27.27 e 29.27.28, alíneas "a", "b", "c", "d", "e" e "f" | Código: 329508-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 137** {#anexo2_tab73_lin137} Item/Subitem: 29.27.29 e 29.27.30 | Código: 329509-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 138** {#anexo2_tab73_lin138} Item/Subitem: 29.27.31, 29.27.31.1, 29.27.32 | Código: 329510-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 139** {#anexo2_tab73_lin139} Item/Subitem: 29.27.33 | Código: 329511-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 140** {#anexo2_tab73_lin140} Item/Subitem: 29.27.34 | Código: 329512-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 141** {#anexo2_tab73_lin141} Item/Subitem: 29.27.35 | Código: 329513-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 142** {#anexo2_tab73_lin142} Item/Subitem: 29.27.36 e 29.27.36.1 | Código: 329514-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 143** {#anexo2_tab73_lin143} Item/Subitem: 29.27.37 | Código: 329515-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 144** {#anexo2_tab73_lin144} Item/Subitem: 29.28.1, alíneas "a", "b", "c", "d", "e", "f", 29.28.2, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", 29.28.2.1 e 29.28.3, alíneas "a", "b", "c" | Código: 329516-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 145** {#anexo2_tab73_lin145} Item/Subitem: 29.28.4, 29.28.5, alíneas "a" e "b", e 29.28.5.1 | Código: 329517-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 146** {#anexo2_tab73_lin146} Item/Subitem: 29.28.6 e 29.28.7 | Código: 329518-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 147** {#anexo2_tab73_lin147} Item/Subitem: 29.28.9 | Código: 329519-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 148** {#anexo2_tab73_lin148} Item/Subitem: 29.28.10 e 29.18.11 | Código: 329520-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 149** {#anexo2_tab73_lin149} Item/Subitem: 29.28.12, 29.28.13 e 29.28.14 | Código: 329521-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 150** {#anexo2_tab73_lin150} Item/Subitem: 29.29.1, 29.29.1.1 | Código: 329522-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 151** {#anexo2_tab73_lin151} Item/Subitem: 29.29.2 | Código: 329523-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 73, linha 152** {#anexo2_tab73_lin152} Item/Subitem: 29.29.3, 29.29.3.1, 29.29.4 e 29.29.5 | Código: 329524-9 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 74** {#anexo2_tab74} [[norma-regulamentadora-federal-30-2002|NR-30]]
+
+- **Anexo II, Tabela 74, linha 1** {#anexo2_tab74_lin1} Item/Subitem: 30.3.1 | Código: 130778-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 2** {#anexo2_tab74_lin2} Item/Subitem: 30.4.1 e 30.4.3 | Código: 130779-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 3** {#anexo2_tab74_lin3} Item/Subitem: 30.4.2, alíneas "a", "b", "c", "d", "e" e "f", 30.4.2.1 e 30.4.2.2 | Código: 130780-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 4** {#anexo2_tab74_lin4} Item/Subitem: 30.5.1 e 30.5.1.1 | Código: 130781-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 74, linha 5** {#anexo2_tab74_lin5} Item/Subitem: 30.5.2.1 | Código: 130782-7 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 74, linha 6** {#anexo2_tab74_lin6} Item/Subitem: 30.5.5 | Código: 130783-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 74, linha 7** {#anexo2_tab74_lin7} Item/Subitem: 30.5.6, alíneas "a", "b", "c" e "d", e 30.5.6.1 | Código: 130784-3 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 74, linha 8** {#anexo2_tab74_lin8} Item/Subitem: 30.5.6.2 | Código: 130785-1 | Infração: 2 | Tipo: M
+- **Anexo II, Tabela 74, linha 9** {#anexo2_tab74_lin9} Item/Subitem: 30.5.7, alíneas "a" e "b" | Código: 130786-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 74, linha 10** {#anexo2_tab74_lin10} Item/Subitem: 30.6.1 e 30.6.1.1 | Código: 130787-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 11** {#anexo2_tab74_lin11} Item/Subitem: 30.6.2, 30.6.2.1, 30.6.3, 30.6.3.1 e 30.6.4 | Código: 130788-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 12** {#anexo2_tab74_lin12} Item/Subitem: 30.7.1 | Código: 130789-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 74, linha 13** {#anexo2_tab74_lin13} Item/Subitem: 30.7.3.1, alíneas "a", "b", "d" e "e", 30.7.3.1.1, 30.7.3.2 e 30.7.3.3 | Código: 130790-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 14** {#anexo2_tab74_lin14} Item/Subitem: 30.7.4.1 e 30.7.5, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i" e "j" | Código: 130791-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 15** {#anexo2_tab74_lin15} Item/Subitem: 30.7.6.1, 30.7.6.1.1, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i" e "j", 30.7.6.2, alíneas "a", "b", "c" e "d", e 30.7.6.3 | Código: 130792-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 16** {#anexo2_tab74_lin16} Item/Subitem: 30.7.6.5 e 30.7.6.5.1 | Código: 130793-2 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 74, linha 17** {#anexo2_tab74_lin17} Item/Subitem: 30.7.6.6, 30.7.6.6.1 e 30.7.6.6.1.1 | Código: 130794-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 18** {#anexo2_tab74_lin18} Item/Subitem: 30.7.6.6.1.2 | Código: 130795-9 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 74, linha 19** {#anexo2_tab74_lin19} Item/Subitem: 30.7.6.7 | Código: 130796-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 20** {#anexo2_tab74_lin20} Item/Subitem: 30.7.7.1, alíneas "a", "b" e "c" | Código: 130797-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 21** {#anexo2_tab74_lin21} Item/Subitem: 30.7.7.2, alíneas "a", "b" e "c" | Código: 130798-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 22** {#anexo2_tab74_lin22} Item/Subitem: 30.8.1, alíneas "a", "b" e "c", 30.8.1.1 e 30.8.1.2 | Código: 130799-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 23** {#anexo2_tab74_lin23} Item/Subitem: 30.9.1, 30.9.2, 30.9.3, 30.9.4, 30.9.5 e 30.9.7 | Código: 130800-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 24** {#anexo2_tab74_lin24} Item/Subitem: 30.9.6, alíneas "a", "b", "c" e "d" | Código: 130801-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 25** {#anexo2_tab74_lin25} Item/Subitem: 30.9.8, alíneas "a", "b", "c", "d", "e", "f" e "g", e 30.9.8.1 | Código: 130802-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 26** {#anexo2_tab74_lin26} Item/Subitem: 30.9.9 | Código: 130803-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 74, linha 27** {#anexo2_tab74_lin27} Item/Subitem: 30.10.1, 30.10.1.1 e 30.10.2, alíneas "a", "b", "c" e "d" | Código: 130804-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 28** {#anexo2_tab74_lin28} Item/Subitem: 30.10.3 | Código: 130805-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 29** {#anexo2_tab74_lin29} Item/Subitem: 30.11.1 | Código: 130806-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 30** {#anexo2_tab74_lin30} Item/Subitem: 30.11.2, alíneas a" e "b", e 30.11.2.1 | Código: 130807-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 74, linha 31** {#anexo2_tab74_lin31} Item/Subitem: 30.11.3 | Código: 130808-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 32** {#anexo2_tab74_lin32} Item/Subitem: 30.12.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 130809-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 33** {#anexo2_tab74_lin33} Item/Subitem: 30.13.1, 30.13.1.1, 30.13.2 e 30.13.3 | Código: 130810-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 34** {#anexo2_tab74_lin34} Item/Subitem: 30.14.1.2 | Código: 130811-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 35** {#anexo2_tab74_lin35} Item/Subitem: 30.14.2, alíneas "a", "b", "c", "d" e "e" | Código: 130812-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 36** {#anexo2_tab74_lin36} Item/Subitem: 30.14.3, 30.14.3.1 e 30.14.3.2, alíneas "a", "b", "c" e "d" | Código: 130813-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 37** {#anexo2_tab74_lin37} Item/Subitem: 30.14.4, alíneas "a", "b" e "c", 30.14.4.1, 30.14.4.2 e 30.14.4.2.1 | Código: 130814-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 38** {#anexo2_tab74_lin38} Item/Subitem: 30.14.4 e 30.14.5 | Código: 130815-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 39** {#anexo2_tab74_lin39} Item/Subitem: 30.14.6 | Código: 130816-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 40** {#anexo2_tab74_lin40} Item/Subitem: 30.14.7, alíneas "a" e "b" | Código: 130817-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 41** {#anexo2_tab74_lin41} Item/Subitem: 30.14.7.1, alíneas "a", "b" e "c" | Código: 130818-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 42** {#anexo2_tab74_lin42} Item/Subitem: 30.15.1 e 30.15.1.1 | Código: 130819-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 43** {#anexo2_tab74_lin43} Item/Subitem: 30.15.2 | Código: 130820-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 44** {#anexo2_tab74_lin44} Item/Subitem: 30.15.3 alíneas "a", "b", "c" e "d" | Código: 130821-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 45** {#anexo2_tab74_lin45} Item/Subitem: 30.15.3.1 | Código: 130822-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 46** {#anexo2_tab74_lin46} Item/Subitem: 30.15.3.1.1, alíneas "a", "b" e "c" | Código: 130823-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 47** {#anexo2_tab74_lin47} Item/Subitem: 30.15.3.1.2 e 30.15.3.1.2.1, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 130824-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 48** {#anexo2_tab74_lin48} Item/Subitem: 30.15.3.2 | Código: 130825-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 49** {#anexo2_tab74_lin49} Item/Subitem: 30.16.1 | Código: 130826-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 50** {#anexo2_tab74_lin50} Item/Subitem: 30.16.2 e 30.16.2.3 | Código: 130827-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 51** {#anexo2_tab74_lin51} Item/Subitem: 30.17.1.1 | Código: 130828-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 52** {#anexo2_tab74_lin52} Item/Subitem: 30.17.2 | Código: 130829-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 53** {#anexo2_tab74_lin53} Item/Subitem: 30.17.3.1, alíneas "a" e "b", e 30.17.3.2 | Código: 130830-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 54** {#anexo2_tab74_lin54} Item/Subitem: 30.18.1 | Código: 130831-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 55** {#anexo2_tab74_lin55} Item/Subitem: 30.18.2.1, 30.18.2.2 e 30.18.2.2.1 | Código: 130832-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 56** {#anexo2_tab74_lin56} Item/Subitem: 30.18.2.3 | Código: 130833-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 57** {#anexo2_tab74_lin57} Item/Subitem: 30.18.2.4, alíneas "a", "b", "c" e "d", e 30.18.2.4.1, alíneas "a", "b", "c" e "d" | Código: 130834-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 58** {#anexo2_tab74_lin58} Item/Subitem: 30.18.2.4.2, alíneas "a", "b" e "c" | Código: 130835-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 59** {#anexo2_tab74_lin59} Item/Subitem: 30.18.2.5 | Código: 130836-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 60** {#anexo2_tab74_lin60} Item/Subitem: 30.18.2.6 | Código: 130837-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 61** {#anexo2_tab74_lin61} Item/Subitem: 30.18.2.7, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 130838-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 62** {#anexo2_tab74_lin62} Item/Subitem: 30.18.2.8 e 30.18.2.9 | Código: 130839-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 63** {#anexo2_tab74_lin63} Item/Subitem: 30.18.3.1 e 30.18.3.2 | Código: 130840-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 64** {#anexo2_tab74_lin64} Item/Subitem: 30.18.3.3 | Código: 130841-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 65** {#anexo2_tab74_lin65} Item/Subitem: 30.18.3.4 e 30.18.3.5, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j" e "k" | Código: 130842-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 66** {#anexo2_tab74_lin66} Item/Subitem: 30.18.3.6 | Código: 130843-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 67** {#anexo2_tab74_lin67} Item/Subitem: 30.18.3.7, alíneas "a", "b" e "c", e 30.18.3.8 | Código: 130844-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 68** {#anexo2_tab74_lin68} Item/Subitem: 30.19.1 | Código: 130845-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 69** {#anexo2_tab74_lin69} Item/Subitem: 30.19.1.1 | Código: 130846-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 70** {#anexo2_tab74_lin70} Item/Subitem: 30.19.2 e 30.19.2.1 | Código: 130847-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 71** {#anexo2_tab74_lin71} Item/Subitem: 30.19.3 | Código: 130848-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 72** {#anexo2_tab74_lin72} Item/Subitem: 30.19.4 e 30.19.4.1 | Código: 130849-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 73** {#anexo2_tab74_lin73} Item/Subitem: 30.19.5 e 30.19.5.1 | Código: 130850-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 74, linha 74** {#anexo2_tab74_lin74} Item/Subitem: 30.19.5 | Código: 130851-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 74, linha 75** {#anexo2_tab74_lin75} Item/Subitem: 30.19.6 (Port. nº 1.758/26) | Código: 130851-3 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 75** {#anexo2_tab75} [[norma-regulamentadora-federal-30-2002|NR-30]] - ANEXO I
+
+- **Anexo II, Tabela 75, linha 1** {#anexo2_tab75_lin1} Item/Subitem: 7 do Apêndice III | Código: 130852-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 2** {#anexo2_tab75_lin2} Item/Subitem: 7.3 do Apêndice II | Código: 130853-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 3** {#anexo2_tab75_lin3} Item/Subitem: 7.4 do Apêndice I | Código: 130854-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 4** {#anexo2_tab75_lin4} Item/Subitem: 7.4 do Apêndice II | Código: 130855-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 5** {#anexo2_tab75_lin5} Item/Subitem: 7.9 do Apêndice II | Código: 130856-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 6** {#anexo2_tab75_lin6} Item/Subitem: 8.1.1 do Apêndice I | Código: 130857-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 7** {#anexo2_tab75_lin7} Item/Subitem: 8.1.4 do Apêndice I | Código: 130858-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 8** {#anexo2_tab75_lin8} Item/Subitem: 8.1.5 do Apêndice I | Código: 130859-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 9** {#anexo2_tab75_lin9} Item/Subitem: 8.1.6 do Apêndice I | Código: 130860-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 10** {#anexo2_tab75_lin10} Item/Subitem: 8.1.7 do Apêndice I | Código: 130861-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 11** {#anexo2_tab75_lin11} Item/Subitem: 8.1.8 do Apêndice I | Código: 130862-9 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 75, linha 12** {#anexo2_tab75_lin12} Item/Subitem: 8.1.8 do Apêndice II | Código: 130863-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 13** {#anexo2_tab75_lin13} Item/Subitem: 8.1.9 do Apêndice I | Código: 130864-5 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 75, linha 14** {#anexo2_tab75_lin14} Item/Subitem: 8.1.10 do Apêndice I | Código: 130865-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 15** {#anexo2_tab75_lin15} Item/Subitem: 8.2.2 do Apêndice I | Código: 130866-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 16** {#anexo2_tab75_lin16} Item/Subitem: 8.3.1 do Apêndice I | Código: 130867-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 17** {#anexo2_tab75_lin17} Item/Subitem: 8.3.7 do Apêndice I | Código: 130868-8 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 75, linha 18** {#anexo2_tab75_lin18} Item/Subitem: 8.3.8 do Apêndice I | Código: 130869-6 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 75, linha 19** {#anexo2_tab75_lin19} Item/Subitem: 8.5.2 do Apêndice I | Código: 130870-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 20** {#anexo2_tab75_lin20} Item/Subitem: 8.5.3 do Apêndice I | Código: 130871-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 21** {#anexo2_tab75_lin21} Item/Subitem: 8.6.2 do Apêndice I | Código: 130872-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 22** {#anexo2_tab75_lin22} Item/Subitem: 8.6.3 do Apêndice I | Código: 130873-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 23** {#anexo2_tab75_lin23} Item/Subitem: 8.6.5 do Apêndice I | Código: 130874-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 24** {#anexo2_tab75_lin24} Item/Subitem: 8.6.6 do Apêndice I | Código: 130875-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 25** {#anexo2_tab75_lin25} Item/Subitem: 8.6.7 do Apêndice I | Código: 130876-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 26** {#anexo2_tab75_lin26} Item/Subitem: 9 do Apêndice III | Código: 130877-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 27** {#anexo2_tab75_lin27} Item/Subitem: 2 do Apêndice III | Código: 130878-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 75, linha 28** {#anexo2_tab75_lin28} Item/Subitem: 3 do Apêndice III | Código: 130879-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 29** {#anexo2_tab75_lin29} Item/Subitem: 3.1, alínea "a" | Código: 130880-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 30** {#anexo2_tab75_lin30} Item/Subitem: 3.1, alínea "b" | Código: 130881-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 31** {#anexo2_tab75_lin31} Item/Subitem: 3.1.2.2 do Apêndice I | Código: 130882-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 32** {#anexo2_tab75_lin32} Item/Subitem: 3.1.2.2 do Apêndice II | Código: 130883-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 33** {#anexo2_tab75_lin33} Item/Subitem: 3.1.4 do Apêndice I | Código: 130884-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 34** {#anexo2_tab75_lin34} Item/Subitem: 3.2.1 do Apêndice I | Código: 130885-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 35** {#anexo2_tab75_lin35} Item/Subitem: 3.2.3 do Apêndice I | Código: 130886-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 36** {#anexo2_tab75_lin36} Item/Subitem: 3.2.4 do Apêndice I | Código: 130887-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 37** {#anexo2_tab75_lin37} Item/Subitem: 3.2.5 do Apêndice I | Código: 130888-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 38** {#anexo2_tab75_lin38} Item/Subitem: 4.4, alínea "e" | Código: 130889-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 39** {#anexo2_tab75_lin39} Item/Subitem: 4.4, alínea "f" | Código: 130890-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 40** {#anexo2_tab75_lin40} Item/Subitem: 5.1, alínea "a" | Código: 130891-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 41** {#anexo2_tab75_lin41} Item/Subitem: 5.4 do Apêndice II | Código: 130892-0 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 75, linha 42** {#anexo2_tab75_lin42} Item/Subitem: 6 do Apêndice III | Código: 130893-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 43** {#anexo2_tab75_lin43} Item/Subitem: 6.1, alínea "a" | Código: 130894-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 44** {#anexo2_tab75_lin44} Item/Subitem: 6.1, alínea "b" | Código: 130895-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 45** {#anexo2_tab75_lin45} Item/Subitem: 6.1.3 do Apêndice II | Código: 130896-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 46** {#anexo2_tab75_lin46} Item/Subitem: 3.2, 3.2.1 e 3.2.2 | Código: 130897-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 47** {#anexo2_tab75_lin47} Item/Subitem: 4.4, alíneas "a" e "b" | Código: 130898-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 48** {#anexo2_tab75_lin48} Item/Subitem: 4.4, alíneas "c" e "d" | Código: 130899-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 75, linha 49** {#anexo2_tab75_lin49} Item/Subitem: 5.1, alíneas "b" e "c" | Código: 130900-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 50** {#anexo2_tab75_lin50} Item/Subitem: 5.2, 5.2.1, 5.2.2 e 5.2.3 | Código: 130901-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 51** {#anexo2_tab75_lin51} Item/Subitem: 2.1 do Apêndice I e 2.1 do Apêndice II | Código: 130902-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 52** {#anexo2_tab75_lin52} Item/Subitem: 2.2 e 2.4 do Apêndice I e 2.2 e 2.4 do Apêndice II | Código: 130903-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 53** {#anexo2_tab75_lin53} Item/Subitem: 2.3 do Apêndice I e 2.3 do Apêndice II | Código: 130904-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 54** {#anexo2_tab75_lin54} Item/Subitem: 3.1.1, alíneas "a", "b" e "c", do Apêndice I e 3.1.1, alíneas "a", "b" e "c", do Apêndice II | Código: 130905-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 55** {#anexo2_tab75_lin55} Item/Subitem: 3.1.2 e 3.1.2.1 do Apêndice I | Código: 130906-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 56** {#anexo2_tab75_lin56} Item/Subitem: 3.1.2 e 3.1.2.1 do Apêndice II | Código: 130907-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 57** {#anexo2_tab75_lin57} Item/Subitem: 3.1.3, alíneas "a", "b" e "c" do Apêndice I | Código: 130908-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 58** {#anexo2_tab75_lin58} Item/Subitem: 3.1.3 do Apêndice II | Código: 130909-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 59** {#anexo2_tab75_lin59} Item/Subitem: 3.2.2 do Apêndice I e 3.2.1 do Apêndice II | Código: 130910-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 60** {#anexo2_tab75_lin60} Item/Subitem: 3.2.6 e 3.2.6.1 do Apêndice I | Código: 130911-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 61** {#anexo2_tab75_lin61} Item/Subitem: 4.1, alíneas "a", "b" e "c" do Apêndice I, e 4.1, alíneas "a", "b" e "c", do Apêndice II | Código: 130912-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 75, linha 62** {#anexo2_tab75_lin62} Item/Subitem: 4.1.1 do Apêndice I e 4.1.1 do Apêndice II | Código: 130913-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 63** {#anexo2_tab75_lin63} Item/Subitem: 4.1.2 do Apêndice I e 4.3 e 4.3.1 do Apêndice II | Código: 130914-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 64** {#anexo2_tab75_lin64} Item/Subitem: 4.2 do Apêndice I e 4.2 do Apêndice II | Código: 130915-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 65** {#anexo2_tab75_lin65} Item/Subitem: 4.3, alíneas "a" e "b" do Apêndice I | Código: 130916-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 66** {#anexo2_tab75_lin66} Item/Subitem: 4.4 do Apêndice I e 4.4 do Apêndice II | Código: 130917-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 67** {#anexo2_tab75_lin67} Item/Subitem: 5.1 do Apêndice I e 5.1 do Apêndice II | Código: 130918-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 68** {#anexo2_tab75_lin68} Item/Subitem: 5.1.1, alínea "a" e "b" do Apêndice I e 5.1.1 do Apêndice II | Código: 130919-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 69** {#anexo2_tab75_lin69} Item/Subitem: 5.1.2 do Apêndice I e 5.1.2 do Apêndice II | Código: 130920-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 70** {#anexo2_tab75_lin70} Item/Subitem: 5.1.3 do Apêndice I e 5.1.3 do Apêndice II | Código: 130921-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 71** {#anexo2_tab75_lin71} Item/Subitem: 5.1.4 e 5.1.4.1 do Apêndice I e 5.1.4 e 5.1.4.1 do Apêndice II | Código: 130922-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 72** {#anexo2_tab75_lin72} Item/Subitem: 5.2 do Apêndice I e 5.2 do Apêndice II | Código: 130923-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 73** {#anexo2_tab75_lin73} Item/Subitem: 5.3 do Apêndice I e 5.3 do Apêndice II | Código: 130924-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 74** {#anexo2_tab75_lin74} Item/Subitem: 6.1.1 e 6.1.1.1 do Apêndice I e 6.1.1 e 6.1.1.1 do Apêndice II | Código: 130925-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 75** {#anexo2_tab75_lin75} Item/Subitem: 6.1.2 do Apêndice I e 6.1.2 do Apêndice II | Código: 130926-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 76** {#anexo2_tab75_lin76} Item/Subitem: 6.1.3 do Apêndice I e 6.1.5 do Apêndice II | Código: 130927-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 77** {#anexo2_tab75_lin77} Item/Subitem: 6.1.3.1 do Apêndice I e 6.1.6 do Apêndice II | Código: 130928-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 78** {#anexo2_tab75_lin78} Item/Subitem: 6.1.3.2 do Apêndice I e 6.1.7 e 6.1.7.1 do Apêndice II | Código: 130929-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 79** {#anexo2_tab75_lin79} Item/Subitem: 6.1.3.3 do Apêndice I e 6.1.4 do Apêndice II | Código: 130930-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 80** {#anexo2_tab75_lin80} Item/Subitem: 6.2.1 do Apêndice I e 6.2.1 do Apêndice II | Código: 130931-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 81** {#anexo2_tab75_lin81} Item/Subitem: 6.2.2 do Apêndice I e 6.2.2 do Apêndice II | Código: 130932-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 82** {#anexo2_tab75_lin82} Item/Subitem: 6.3.1 do Apêndice I e 6.3.1 do Apêndice II | Código: 130933-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 83** {#anexo2_tab75_lin83} Item/Subitem: 6.3.2 e 6.3.3 do Apêndice I e 6.3.2 e 6.3.3 do Apêndice II | Código: 130934-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 84** {#anexo2_tab75_lin84} Item/Subitem: 6.4.1 do Apêndice I e 6.4.1 do Apêndice II | Código: 130935-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 85** {#anexo2_tab75_lin85} Item/Subitem: 6.4.2 do Apêndice I e 6.4.2 do Apêndice II | Código: 130936-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 86** {#anexo2_tab75_lin86} Item/Subitem: 6.4.3 e 6.4.3.1 do Apêndice I e 6.4.3 e 6.4.3.1 do Apêndice II | Código: 130937-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 87** {#anexo2_tab75_lin87} Item/Subitem: 6.4.4 do Apêndice I e 6.4.4 do Apêndice II | Código: 130938-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 88** {#anexo2_tab75_lin88} Item/Subitem: 6.4.5 do Apêndice I e 6.4.5 do Apêndice II | Código: 130939-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 89** {#anexo2_tab75_lin89} Item/Subitem: 6.4.6 e 6.4.6.1 do Apêndice I e 6.4.6 e 6.4.6.1 do Apêndice II | Código: 130940-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 75, linha 90** {#anexo2_tab75_lin90} Item/Subitem: 7.1 do Apêndice I e 7.1 do Apêndice II | Código: 130941-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 91** {#anexo2_tab75_lin91} Item/Subitem: 7.1.1 do Apêndice I e 7.1.1 do Apêndice II | Código: 130942-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 92** {#anexo2_tab75_lin92} Item/Subitem: 7.2 e 7.2.1 do Apêndice I e 7.2 e 7.2.1 do Apêndice II | Código: 130943-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 93** {#anexo2_tab75_lin93} Item/Subitem: 7.3, alíneas "a", "b" e "c" do Apêndice I | Código: 130944-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 94** {#anexo2_tab75_lin94} Item/Subitem: 7.5 do Apêndice I e 7.5 do Apêndice II | Código: 130945-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 95** {#anexo2_tab75_lin95} Item/Subitem: 7.5.1 do Apêndice I e 7.5.1 do Apêndice II | Código: 130946-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 96** {#anexo2_tab75_lin96} Item/Subitem: 7.6 do Apêndice I e 7.6 do Apêndice II | Código: 130947-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 97** {#anexo2_tab75_lin97} Item/Subitem: 7.7 do Apêndice I e 7.7 do Apêndice II | Código: 130948-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 98** {#anexo2_tab75_lin98} Item/Subitem: 7.8 do Apêndice I e 7.8 do Apêndice II | Código: 130949-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 99** {#anexo2_tab75_lin99} Item/Subitem: 7.9, alíneas "a" e "b", do Apêndice I | Código: 130950-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 100** {#anexo2_tab75_lin100} Item/Subitem: 7.10 do Apêndice I e 7.10 do Apêndice II | Código: 130951-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 101** {#anexo2_tab75_lin101} Item/Subitem: 8.1.1 e 8.1.1.1 do Apêndice II | Código: 130952-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 102** {#anexo2_tab75_lin102} Item/Subitem: 8.1.2, 8.1.2.1 e 8.1.2.2 do Apêndice I | Código: 130953-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 103** {#anexo2_tab75_lin103} Item/Subitem: 8.1.3, 8.1.3.1 e 8.1.3.2 do Apêndice I | Código: 130954-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 104** {#anexo2_tab75_lin104} Item/Subitem: 8.1.7, alíneas "a", "b" e "c" do Apêndice II | Código: 130955-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 105** {#anexo2_tab75_lin105} Item/Subitem: 8.2.1 e 8.2.1.1 do Apêndice I | Código: 130956-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 106** {#anexo2_tab75_lin106} Item/Subitem: 8.2.3 e 8.2.3.1 do Apêndice I | Código: 130957-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 107** {#anexo2_tab75_lin107} Item/Subitem: 8.2.4 e 8.2.4.1 do Apêndice I | Código: 130958-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 108** {#anexo2_tab75_lin108} Item/Subitem: 8.2.5 e 8.2.5.1 do Apêndice I | Código: 130959-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 109** {#anexo2_tab75_lin109} Item/Subitem: 8.3.2, 8.3.2.1 e 8.3.2.2 do Apêndice I | Código: 130960-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 110** {#anexo2_tab75_lin110} Item/Subitem: 8.3.3 e 8.3.3.1 do Apêndice I, e 8.1.2 e 8.1.2.1 do Apêndice II | Código: 130961-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 111** {#anexo2_tab75_lin111} Item/Subitem: 8.3.4 do Apêndice I e 8.1.3 do Apêndice II | Código: 130962-5 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 75, linha 112** {#anexo2_tab75_lin112} Item/Subitem: 8.3.5 e 8.3.5.1 do Apêndice I, e 8.1.4 e 8.1.4.2 do Apêndice II | Código: 130963-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 113** {#anexo2_tab75_lin113} Item/Subitem: 8.3.6, 8.3.6.1 e 8.3.6.2 do Apêndice I | Código: 130964-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 114** {#anexo2_tab75_lin114} Item/Subitem: 8.1.5 e 8.1.6 do Apêndice II | Código: 130965-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 115** {#anexo2_tab75_lin115} Item/Subitem: 8.4.1, 8.4.1.1, alíneas "a", "b", "c" e "d", e 8.4.1.2 do Apêndice I | Código: 130966-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 116** {#anexo2_tab75_lin116} Item/Subitem: 8.2.1 e 8.2.1.1, alíneas "a", "b" e "c" do Apêndice II | Código: 130967-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 117** {#anexo2_tab75_lin117} Item/Subitem: 8.5.1 e 8.5.1.1 do Apêndice I | Código: 130968-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 118** {#anexo2_tab75_lin118} Item/Subitem: 8.6.1, 8.6.1.1 e 8.6.1.2 do Apêndice I | Código: 130969-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 119** {#anexo2_tab75_lin119} Item/Subitem: 8.6.4, 8.6.4.1 e 8.6.4.2 do Apêndice I | Código: 130970-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 120** {#anexo2_tab75_lin120} Item/Subitem: 8.7.1, 8.7.1.1 e 8.7.1.2 do Apêndice I | Código: 130971-4 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 75, linha 121** {#anexo2_tab75_lin121} Item/Subitem: 8.8.1 e 8.8.1.1 do Apêndice I | Código: 130972-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 122** {#anexo2_tab75_lin122} Item/Subitem: 8.8.2 do Apêndice I e 8.3.1 do Apêndice II | Código: 130973-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 123** {#anexo2_tab75_lin123} Item/Subitem: 9.1, 9.1.1 e 9.1.2 do Apêndice I | Código: 130974-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 124** {#anexo2_tab75_lin124} Item/Subitem: 4 e 5 do Apêndice III | Código: 130975-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 125** {#anexo2_tab75_lin125} Item/Subitem: 8 e 8.1 do Apêndice III | Código: 130976-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 75, linha 126** {#anexo2_tab75_lin126} Item/Subitem: 6.2 e 6.2.1 | Código: 130977-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 75, linha 127** {#anexo2_tab75_lin127} Item/Subitem: 6.3 e 6.3.1 | Código: 130978-1 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 76** {#anexo2_tab76} [[norma-regulamentadora-federal-31-2005|NR-31]] (sanções nos termos do [[#ite28-3-2|item 28.3.2]])
+
+- **Anexo II, Tabela 76, linha 1** {#anexo2_tab76_lin1} Item/Subitem: 31.2.1.1 | Código: 231083-0
+- **Anexo II, Tabela 76, linha 2** {#anexo2_tab76_lin2} Item/Subitem: 31.2.3, alínea "a" | Código: 231084-8
+- **Anexo II, Tabela 76, linha 3** {#anexo2_tab76_lin3} Item/Subitem: 31.2.3, alínea "b" | Código: 231085-6
+- **Anexo II, Tabela 76, linha 4** {#anexo2_tab76_lin4} Item/Subitem: 31.2.3, alínea "c" | Código: 231086-4
+- **Anexo II, Tabela 76, linha 5** {#anexo2_tab76_lin5} Item/Subitem: 31.2.3, alínea "d" | Código: 231087-2
+- **Anexo II, Tabela 76, linha 6** {#anexo2_tab76_lin6} Item/Subitem: 31.2.3, alínea "e" | Código: 231088-0
+- **Anexo II, Tabela 76, linha 7** {#anexo2_tab76_lin7} Item/Subitem: 31.2.3, alínea "f" | Código: 231089-9
+- **Anexo II, Tabela 76, linha 8** {#anexo2_tab76_lin8} Item/Subitem: 31.2.5, alínea "b" | Código: 231090-2
+- **Anexo II, Tabela 76, linha 9** {#anexo2_tab76_lin9} Item/Subitem: 31.2.5.1 | Código: 231091-0
+- **Anexo II, Tabela 76, linha 10** {#anexo2_tab76_lin10} Item/Subitem: 31.2.5.2 | Código: 231092-9
+- **Anexo II, Tabela 76, linha 11** {#anexo2_tab76_lin11} Item/Subitem: 31.2.6, alíneas "a", "b" e "c" | Código: 231093-7
+- **Anexo II, Tabela 76, linha 12** {#anexo2_tab76_lin12} Item/Subitem: 31.2.6.1.1 | Código: 231094-5
+- **Anexo II, Tabela 76, linha 13** {#anexo2_tab76_lin13} Item/Subitem: 31.2.6.2 | Código: 231095-3
+- **Anexo II, Tabela 76, linha 14** {#anexo2_tab76_lin14} Item/Subitem: 31.2.6.2.1 | Código: 231096-1
+- **Anexo II, Tabela 76, linha 15** {#anexo2_tab76_lin15} Item/Subitem: 31.2.6.4 | Código: 231097-0
+- **Anexo II, Tabela 76, linha 16** {#anexo2_tab76_lin16} Item/Subitem: 31.2.6.5 | Código: 231098-8
+- **Anexo II, Tabela 76, linha 17** {#anexo2_tab76_lin17} Item/Subitem: 31.2.6.6, alíneas "a", "b" e "c", 31.2.6.6.1 e 31.2.6.6.1.1 | Código: 231099-6
+- **Anexo II, Tabela 76, linha 18** {#anexo2_tab76_lin18} Item/Subitem: 31.2.6.7 e 31.2.6.7.1, alíneas "a", "b", "c", "d" e "e" | Código: 231100-3
+- **Anexo II, Tabela 76, linha 19** {#anexo2_tab76_lin19} Item/Subitem: 31.2.6.8 | Código: 231101-1
+- **Anexo II, Tabela 76, linha 20** {#anexo2_tab76_lin20} Item/Subitem: 31.2.6.8.1 | Código: 231102-0
+- **Anexo II, Tabela 76, linha 21** {#anexo2_tab76_lin21} Item/Subitem: 31.2.6.9 | Código: 231103-8
+- **Anexo II, Tabela 76, linha 22** {#anexo2_tab76_lin22} Item/Subitem: 31.2.6.9.1 | Código: 231104-6
+- **Anexo II, Tabela 76, linha 23** {#anexo2_tab76_lin23} Item/Subitem: 31.3.1 | Código: 231105-4
+- **Anexo II, Tabela 76, linha 24** {#anexo2_tab76_lin24} Item/Subitem: 31.3.1.3 | Código: 231106-2
+- **Anexo II, Tabela 76, linha 25** {#anexo2_tab76_lin25} Item/Subitem: 31.3.2 | Código: 231107-0
+- **Anexo II, Tabela 76, linha 26** {#anexo2_tab76_lin26} Item/Subitem: 31.3.3, alínea "a" | Código: 231108-9
+- **Anexo II, Tabela 76, linha 27** {#anexo2_tab76_lin27} Item/Subitem: 31.3.3, alínea "b" | Código: 231109-7
+- **Anexo II, Tabela 76, linha 28** {#anexo2_tab76_lin28} Item/Subitem: 31.3.3, alínea "c" | Código: 231110-0
+- **Anexo II, Tabela 76, linha 29** {#anexo2_tab76_lin29} Item/Subitem: 31.3.3, alínea "d" | Código: 231111-9
+- **Anexo II, Tabela 76, linha 30** {#anexo2_tab76_lin30} Item/Subitem: 31.3.3, alínea "e" | Código: 231112-7
+- **Anexo II, Tabela 76, linha 31** {#anexo2_tab76_lin31} Item/Subitem: 31.3.3, alínea "f" | Código: 231113-5
+- **Anexo II, Tabela 76, linha 32** {#anexo2_tab76_lin32} Item/Subitem: 31.3.3.1 | Código: 231114-3
+- **Anexo II, Tabela 76, linha 33** {#anexo2_tab76_lin33} Item/Subitem: 31.3.3.2, alínea "a" | Código: 231115-1
+- **Anexo II, Tabela 76, linha 34** {#anexo2_tab76_lin34} Item/Subitem: 31.3.3.2, alínea "b" | Código: 231116-0
+- **Anexo II, Tabela 76, linha 35** {#anexo2_tab76_lin35} Item/Subitem: 31.3.3.2.1, alínea "a" | Código: 231117-8
+- **Anexo II, Tabela 76, linha 36** {#anexo2_tab76_lin36} Item/Subitem: 31.3.3.2.1, alínea "b" | Código: 231118-6
+- **Anexo II, Tabela 76, linha 37** {#anexo2_tab76_lin37} Item/Subitem: 31.3.3.2.1, alínea "c" | Código: 231119-4
+- **Anexo II, Tabela 76, linha 38** {#anexo2_tab76_lin38} Item/Subitem: 31.3.3.2.1, alínea "d" | Código: 231120-8
+- **Anexo II, Tabela 76, linha 39** {#anexo2_tab76_lin39} Item/Subitem: 31.3.3.2.1, alínea "e" | Código: 231121-6
+- **Anexo II, Tabela 76, linha 40** {#anexo2_tab76_lin40} Item/Subitem: 31.3.3.2.1, alínea "f" | Código: 231122-4
+- **Anexo II, Tabela 76, linha 41** {#anexo2_tab76_lin41} Item/Subitem: 31.3.4 | Código: 231123-2
+- **Anexo II, Tabela 76, linha 42** {#anexo2_tab76_lin42} Item/Subitem: 31.3.5, alínea "a" | Código: 231124-0
+- **Anexo II, Tabela 76, linha 43** {#anexo2_tab76_lin43} Item/Subitem: 31.3.5, alínea "b" | Código: 231125-9
+- **Anexo II, Tabela 76, linha 44** {#anexo2_tab76_lin44} Item/Subitem: 31.3.5, alínea "c" | Código: 231126-7
+- **Anexo II, Tabela 76, linha 45** {#anexo2_tab76_lin45} Item/Subitem: 31.3.5, alínea "d" | Código: 231127-5
+- **Anexo II, Tabela 76, linha 46** {#anexo2_tab76_lin46} Item/Subitem: 31.3.5, alínea "e" | Código: 231128-3
+- **Anexo II, Tabela 76, linha 47** {#anexo2_tab76_lin47} Item/Subitem: 31.3.5, alínea "f" | Código: 231129-1
+- **Anexo II, Tabela 76, linha 48** {#anexo2_tab76_lin48} Item/Subitem: 31.3.6 | Código: 231130-5
+- **Anexo II, Tabela 76, linha 49** {#anexo2_tab76_lin49} Item/Subitem: 31.3.7, alínea "a" | Código: 231131-3
+- **Anexo II, Tabela 76, linha 50** {#anexo2_tab76_lin50} Item/Subitem: 31.3.7, alínea "b" | Código: 231132-1
+- **Anexo II, Tabela 76, linha 51** {#anexo2_tab76_lin51} Item/Subitem: 31.3.7, alínea "c" | Código: 231133-0
+- **Anexo II, Tabela 76, linha 52** {#anexo2_tab76_lin52} Item/Subitem: 31.3.7, alínea "d" | Código: 231134-8
+- **Anexo II, Tabela 76, linha 53** {#anexo2_tab76_lin53} Item/Subitem: 31.3.7, alínea "e" | Código: 231135-6
+- **Anexo II, Tabela 76, linha 54** {#anexo2_tab76_lin54} Item/Subitem: 31.3.7.1 | Código: 231136-4
+- **Anexo II, Tabela 76, linha 55** {#anexo2_tab76_lin55} Item/Subitem: 31.3.7.1.1, parte final | Código: 231138-0
+- **Anexo II, Tabela 76, linha 56** {#anexo2_tab76_lin56} Item/Subitem: 31.3.7.1.1, parte inicial | Código: 231137-2
+- **Anexo II, Tabela 76, linha 57** {#anexo2_tab76_lin57} Item/Subitem: 31.3.7.1.2 | Código: 231139-9
+- **Anexo II, Tabela 76, linha 58** {#anexo2_tab76_lin58} Item/Subitem: 31.3.8, alíneas "a", "b", 'c", "d" e "e" | Código: 231140-2
+- **Anexo II, Tabela 76, linha 59** {#anexo2_tab76_lin59} Item/Subitem: 31.3.8.1 | Código: 231141-0
+- **Anexo II, Tabela 76, linha 60** {#anexo2_tab76_lin60} Item/Subitem: 31.3.8.2 | Código: 231142-9
+- **Anexo II, Tabela 76, linha 61** {#anexo2_tab76_lin61} Item/Subitem: 31.3.9 e 31.3.9.1 | Código: 231143-7
+- **Anexo II, Tabela 76, linha 62** {#anexo2_tab76_lin62} Item/Subitem: 31.3.10 e 31.3.10.1 | Código: 231144-5
+- **Anexo II, Tabela 76, linha 63** {#anexo2_tab76_lin63} Item/Subitem: 31.3.11, alínea "a" | Código: 231145-3
+- **Anexo II, Tabela 76, linha 64** {#anexo2_tab76_lin64} Item/Subitem: 31.3.11, alínea "b" | Código: 231146-1
+- **Anexo II, Tabela 76, linha 65** {#anexo2_tab76_lin65} Item/Subitem: 31.3.11, alínea "c" | Código: 231147-0
+- **Anexo II, Tabela 76, linha 66** {#anexo2_tab76_lin66} Item/Subitem: 31.3.12, alíneas "a" e "b" | Código: 231148-8
+- **Anexo II, Tabela 76, linha 67** {#anexo2_tab76_lin67} Item/Subitem: 31.4.2, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 231149-6
+- **Anexo II, Tabela 76, linha 68** {#anexo2_tab76_lin68} Item/Subitem: 31.4.3 | Código: 231150-0
+- **Anexo II, Tabela 76, linha 69** {#anexo2_tab76_lin69} Item/Subitem: 31.4.6 | Código: 231151-8
+- **Anexo II, Tabela 76, linha 70** {#anexo2_tab76_lin70} Item/Subitem: 31.4.6.1 | Código: 231152-6
+- **Anexo II, Tabela 76, linha 71** {#anexo2_tab76_lin71} Item/Subitem: 31.4.8 | Código: 231153-4
+- **Anexo II, Tabela 76, linha 72** {#anexo2_tab76_lin72} Item/Subitem: 31.4.9 | Código: 231154-2
+- **Anexo II, Tabela 76, linha 73** {#anexo2_tab76_lin73} Item/Subitem: 31.4.10.1 e 31.4.10.2 | Código: 231155-0
+- **Anexo II, Tabela 76, linha 74** {#anexo2_tab76_lin74} Item/Subitem: 31.4.13 | Código: 231156-9
+- **Anexo II, Tabela 76, linha 75** {#anexo2_tab76_lin75} Item/Subitem: 31.4.14 | Código: 231157-7
+- **Anexo II, Tabela 76, linha 76** {#anexo2_tab76_lin76} Item/Subitem: 31.4.15 | Código: 231158-5
+- **Anexo II, Tabela 76, linha 77** {#anexo2_tab76_lin77} Item/Subitem: 31.4.16 | Código: 231159-3
+- **Anexo II, Tabela 76, linha 78** {#anexo2_tab76_lin78} Item/Subitem: 31.4.17 e 31.4.17.1 | Código: 231160-7
+- **Anexo II, Tabela 76, linha 79** {#anexo2_tab76_lin79} Item/Subitem: 31.4.18 | Código: 231161-5
+- **Anexo II, Tabela 76, linha 80** {#anexo2_tab76_lin80} Item/Subitem: 31.4.19 | Código: 231162-3
+- **Anexo II, Tabela 76, linha 81** {#anexo2_tab76_lin81} Item/Subitem: 31.4.20, alíneas "a", "b", "c", "d" e "e", 31.4.20.1 e 31.4.21 | Código: 231163-1
+- **Anexo II, Tabela 76, linha 82** {#anexo2_tab76_lin82} Item/Subitem: 31.4.22.1 | Código: 231164-0
+- **Anexo II, Tabela 76, linha 83** {#anexo2_tab76_lin83} Item/Subitem: 31.4.23 | Código: 231165-8
+- **Anexo II, Tabela 76, linha 84** {#anexo2_tab76_lin84} Item/Subitem: 31.4.24 | Código: 231166-6
+- **Anexo II, Tabela 76, linha 85** {#anexo2_tab76_lin85} Item/Subitem: 31.4.25 | Código: 231167-4
+- **Anexo II, Tabela 76, linha 86** {#anexo2_tab76_lin86} Item/Subitem: 31.4.26 | Código: 231168-2
+- **Anexo II, Tabela 76, linha 87** {#anexo2_tab76_lin87} Item/Subitem: 31.4.27 | Código: 231169-0
+- **Anexo II, Tabela 76, linha 88** {#anexo2_tab76_lin88} Item/Subitem: 31.5.2 | Código: 231170-4
+- **Anexo II, Tabela 76, linha 89** {#anexo2_tab76_lin89} Item/Subitem: 31.5.3 | Código: 231171-2
+- **Anexo II, Tabela 76, linha 90** {#anexo2_tab76_lin90} Item/Subitem: 31.5.4 | Código: 231172-0
+- **Anexo II, Tabela 76, linha 91** {#anexo2_tab76_lin91} Item/Subitem: 31.5.5 | Código: 231173-9
+- **Anexo II, Tabela 76, linha 92** {#anexo2_tab76_lin92} Item/Subitem: 31.5.6 | Código: 231174-7
+- **Anexo II, Tabela 76, linha 93** {#anexo2_tab76_lin93} Item/Subitem: 31.5.7 | Código: 231175-5
+- **Anexo II, Tabela 76, linha 94** {#anexo2_tab76_lin94} Item/Subitem: 31.5.8 | Código: 231176-3
+- **Anexo II, Tabela 76, linha 95** {#anexo2_tab76_lin95} Item/Subitem: 31.5.9 | Código: 231177-1
+- **Anexo II, Tabela 76, linha 96** {#anexo2_tab76_lin96} Item/Subitem: 31.5.11, alínea "a" | Código: 231178-0
+- **Anexo II, Tabela 76, linha 97** {#anexo2_tab76_lin97} Item/Subitem: 31.5.11, alínea "b" | Código: 231179-8
+- **Anexo II, Tabela 76, linha 98** {#anexo2_tab76_lin98} Item/Subitem: 31.5.11, alínea "c" | Código: 231180-1
+- **Anexo II, Tabela 76, linha 99** {#anexo2_tab76_lin99} Item/Subitem: 31.5.11, alínea "d" | Código: 231181-0
+- **Anexo II, Tabela 76, linha 100** {#anexo2_tab76_lin100} Item/Subitem: 31.5.11, alínea "e" | Código: 231182-8
+- **Anexo II, Tabela 76, linha 101** {#anexo2_tab76_lin101} Item/Subitem: 31.5.14 | Código: 231183-6
+- **Anexo II, Tabela 76, linha 102** {#anexo2_tab76_lin102} Item/Subitem: 31.5.14.1 | Código: 231184-4
+- **Anexo II, Tabela 76, linha 103** {#anexo2_tab76_lin103} Item/Subitem: 31.5.14.1.1 | Código: 231185-2
+- **Anexo II, Tabela 76, linha 104** {#anexo2_tab76_lin104} Item/Subitem: 31.5.14.10 e 31.5.14.10.1 | Código: 231200-0
+- **Anexo II, Tabela 76, linha 105** {#anexo2_tab76_lin105} Item/Subitem: 31.5.14.11 e 31.5.14.12 | Código: 231201-8
+- **Anexo II, Tabela 76, linha 106** {#anexo2_tab76_lin106} Item/Subitem: 31.5.14.2 e 31.5.14.3 | Código: 231186-0
+- **Anexo II, Tabela 76, linha 107** {#anexo2_tab76_lin107} Item/Subitem: 31.5.14.3.1 | Código: 231187-9
+- **Anexo II, Tabela 76, linha 108** {#anexo2_tab76_lin108} Item/Subitem: 31.5.14.4, alínea "a" | Código: 231188-7
+- **Anexo II, Tabela 76, linha 109** {#anexo2_tab76_lin109} Item/Subitem: 31.5.14.4, alínea "b" | Código: 231189-5
+- **Anexo II, Tabela 76, linha 110** {#anexo2_tab76_lin110} Item/Subitem: 31.5.14.4, alínea "c" | Código: 231190-9
+- **Anexo II, Tabela 76, linha 111** {#anexo2_tab76_lin111} Item/Subitem: 31.5.14.4, alínea "d" | Código: 231191-7
+- **Anexo II, Tabela 76, linha 112** {#anexo2_tab76_lin112} Item/Subitem: 31.5.14.4, alínea "e" | Código: 231192-5
+- **Anexo II, Tabela 76, linha 113** {#anexo2_tab76_lin113} Item/Subitem: 31.5.14.4, alínea "f" | Código: 231193-3
+- **Anexo II, Tabela 76, linha 114** {#anexo2_tab76_lin114} Item/Subitem: 31.5.14.4, alínea "g" | Código: 231194-1
+- **Anexo II, Tabela 76, linha 115** {#anexo2_tab76_lin115} Item/Subitem: 31.5.14.4, alínea "h" | Código: 231195-0
+- **Anexo II, Tabela 76, linha 116** {#anexo2_tab76_lin116} Item/Subitem: 31.5.14.4, alínea "i" | Código: 231196-8
+- **Anexo II, Tabela 76, linha 117** {#anexo2_tab76_lin117} Item/Subitem: 31.5.14.4, alínea "j" | Código: 231197-6
+- **Anexo II, Tabela 76, linha 118** {#anexo2_tab76_lin118} Item/Subitem: 31.5.14.5 | Código: 231198-4
+- **Anexo II, Tabela 76, linha 119** {#anexo2_tab76_lin119} Item/Subitem: 31.5.14.8 | Código: 231199-2
+- **Anexo II, Tabela 76, linha 120** {#anexo2_tab76_lin120} Item/Subitem: 31.5.15 | Código: 231202-6
+- **Anexo II, Tabela 76, linha 121** {#anexo2_tab76_lin121} Item/Subitem: 31.5.16 e 31.5.16.1 | Código: 231203-4
+- **Anexo II, Tabela 76, linha 122** {#anexo2_tab76_lin122} Item/Subitem: 31.5.17 | Código: 231204-2
+- **Anexo II, Tabela 76, linha 123** {#anexo2_tab76_lin123} Item/Subitem: 31.5.19 | Código: 231205-0
+- **Anexo II, Tabela 76, linha 124** {#anexo2_tab76_lin124} Item/Subitem: 31.5.20 | Código: 231206-9
+- **Anexo II, Tabela 76, linha 125** {#anexo2_tab76_lin125} Item/Subitem: 31.5.21, 31.5.21.1 e 31.5.21.2 | Código: 231207-7
+- **Anexo II, Tabela 76, linha 126** {#anexo2_tab76_lin126} Item/Subitem: 31.5.21.3 | Código: 231208-5
+- **Anexo II, Tabela 76, linha 127** {#anexo2_tab76_lin127} Item/Subitem: 31.5.21.4 | Código: 231209-3
+- **Anexo II, Tabela 76, linha 128** {#anexo2_tab76_lin128} Item/Subitem: 31.5.22 | Código: 231210-7
+- **Anexo II, Tabela 76, linha 129** {#anexo2_tab76_lin129} Item/Subitem: 31.5.23 | Código: 231211-5
+- **Anexo II, Tabela 76, linha 130** {#anexo2_tab76_lin130} Item/Subitem: 31.5.24, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i" e "j" | Código: 231212-3
+- **Anexo II, Tabela 76, linha 131** {#anexo2_tab76_lin131} Item/Subitem: 31.5.25 | Código: 231213-1
+- **Anexo II, Tabela 76, linha 132** {#anexo2_tab76_lin132} Item/Subitem: 31.5.26 | Código: 231214-0
+- **Anexo II, Tabela 76, linha 133** {#anexo2_tab76_lin133} Item/Subitem: 31.6.1 | Código: 231215-8
+- **Anexo II, Tabela 76, linha 134** {#anexo2_tab76_lin134} Item/Subitem: 31.6.2, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 231216-6
+- **Anexo II, Tabela 76, linha 135** {#anexo2_tab76_lin135} Item/Subitem: 31.6.2.1 | Código: 231217-4
+- **Anexo II, Tabela 76, linha 136** {#anexo2_tab76_lin136} Item/Subitem: 31.6.3 | Código: 231218-2
+- **Anexo II, Tabela 76, linha 137** {#anexo2_tab76_lin137} Item/Subitem: 31.6.4 | Código: 231219-0
+- **Anexo II, Tabela 76, linha 138** {#anexo2_tab76_lin138} Item/Subitem: 31.6.5 | Código: 231220-4
+- **Anexo II, Tabela 76, linha 139** {#anexo2_tab76_lin139} Item/Subitem: 31.7.1.2 | Código: 231221-2
+- **Anexo II, Tabela 76, linha 140** {#anexo2_tab76_lin140} Item/Subitem: 31.7.10, alínea "a" | Código: 231258-1
+- **Anexo II, Tabela 76, linha 141** {#anexo2_tab76_lin141} Item/Subitem: 31.7.10, alínea "b" | Código: 231259-0
+- **Anexo II, Tabela 76, linha 142** {#anexo2_tab76_lin142} Item/Subitem: 31.7.10, alínea "c" | Código: 231260-3
+- **Anexo II, Tabela 76, linha 143** {#anexo2_tab76_lin143} Item/Subitem: 31.7.10, alínea "d" | Código: 231261-1
+- **Anexo II, Tabela 76, linha 144** {#anexo2_tab76_lin144} Item/Subitem: 31.7.11 | Código: 231262-0
+- **Anexo II, Tabela 76, linha 145** {#anexo2_tab76_lin145} Item/Subitem: 31.7.12 | Código: 231263-8
+- **Anexo II, Tabela 76, linha 146** {#anexo2_tab76_lin146} Item/Subitem: 31.7.13 | Código: 231264-6
+- **Anexo II, Tabela 76, linha 147** {#anexo2_tab76_lin147} Item/Subitem: 31.7.14, alínea "a" | Código: 231265-4
+- **Anexo II, Tabela 76, linha 148** {#anexo2_tab76_lin148} Item/Subitem: 31.7.14, alínea "b" | Código: 231266-2
+- **Anexo II, Tabela 76, linha 149** {#anexo2_tab76_lin149} Item/Subitem: 31.7.14, alínea "c" | Código: 231267-0
+- **Anexo II, Tabela 76, linha 150** {#anexo2_tab76_lin150} Item/Subitem: 31.7.14, alínea "d" | Código: 231268-9
+- **Anexo II, Tabela 76, linha 151** {#anexo2_tab76_lin151} Item/Subitem: 31.7.14, alínea "e" | Código: 231269-7
+- **Anexo II, Tabela 76, linha 152** {#anexo2_tab76_lin152} Item/Subitem: 31.7.14, alínea "f" | Código: 231270-0
+- **Anexo II, Tabela 76, linha 153** {#anexo2_tab76_lin153} Item/Subitem: 31.7.14.1 | Código: 231271-9
+- **Anexo II, Tabela 76, linha 154** {#anexo2_tab76_lin154} Item/Subitem: 31.7.15, alínea "a" | Código: 231273-5
+- **Anexo II, Tabela 76, linha 155** {#anexo2_tab76_lin155} Item/Subitem: 31.7.15, alínea "b" | Código: 231274-3
+- **Anexo II, Tabela 76, linha 156** {#anexo2_tab76_lin156} Item/Subitem: 31.7.15, caput | Código: 231272-7
+- **Anexo II, Tabela 76, linha 157** {#anexo2_tab76_lin157} Item/Subitem: 31.7.16 | Código: 231275-1
+- **Anexo II, Tabela 76, linha 158** {#anexo2_tab76_lin158} Item/Subitem: 31.7.16, alínea "a" | Código: 231276-0
+- **Anexo II, Tabela 76, linha 159** {#anexo2_tab76_lin159} Item/Subitem: 31.7.16, alínea "b" | Código: 231277-8
+- **Anexo II, Tabela 76, linha 160** {#anexo2_tab76_lin160} Item/Subitem: 31.7.16, alínea "c" | Código: 231278-6
+- **Anexo II, Tabela 76, linha 161** {#anexo2_tab76_lin161} Item/Subitem: 31.7.17 | Código: 231279-4
+- **Anexo II, Tabela 76, linha 162** {#anexo2_tab76_lin162} Item/Subitem: 31.7.17.1 | Código: 231280-8
+- **Anexo II, Tabela 76, linha 163** {#anexo2_tab76_lin163} Item/Subitem: 31.7.2 | Código: 231222-0
+- **Anexo II, Tabela 76, linha 164** {#anexo2_tab76_lin164} Item/Subitem: 31.7.3, alínea "a" | Código: 231223-9
+- **Anexo II, Tabela 76, linha 165** {#anexo2_tab76_lin165} Item/Subitem: 31.7.3, alínea "c" | Código: 231225-5
+- **Anexo II, Tabela 76, linha 166** {#anexo2_tab76_lin166} Item/Subitem: 31.7.3, alínea "d" | Código: 231226-3
+- **Anexo II, Tabela 76, linha 167** {#anexo2_tab76_lin167} Item/Subitem: 31.7.3, alínea "e" | Código: 231227-1
+- **Anexo II, Tabela 76, linha 168** {#anexo2_tab76_lin168} Item/Subitem: 31.7.3, alínea "f" | Código: 231228-0
+- **Anexo II, Tabela 76, linha 169** {#anexo2_tab76_lin169} Item/Subitem: 31.7.3, alínea "g" | Código: 231229-8
+- **Anexo II, Tabela 76, linha 170** {#anexo2_tab76_lin170} Item/Subitem: 31.7.3, alínea "h" | Código: 231230-1
+- **Anexo II, Tabela 76, linha 171** {#anexo2_tab76_lin171} Item/Subitem: 31.7.3, alínea "i" | Código: 231231-0
+- **Anexo II, Tabela 76, linha 172** {#anexo2_tab76_lin172} Item/Subitem: 31.7.3, alínea "j" | Código: 231232-8
+- **Anexo II, Tabela 76, linha 173** {#anexo2_tab76_lin173} Item/Subitem: 31.7.3, alínea "k" | Código: 231233-6
+- **Anexo II, Tabela 76, linha 174** {#anexo2_tab76_lin174} Item/Subitem: 31.7.3, alínea "l" | Código: 231234-4
+- **Anexo II, Tabela 76, linha 175** {#anexo2_tab76_lin175} Item/Subitem: 31.7.3, alínea "m" | Código: 231235-2
+- **Anexo II, Tabela 76, linha 176** {#anexo2_tab76_lin176} Item/Subitem: 31.7.3, alínea b | Código: 231224-7
+- **Anexo II, Tabela 76, linha 177** {#anexo2_tab76_lin177} Item/Subitem: 31.7.4 | Código: 231236-0
+- **Anexo II, Tabela 76, linha 178** {#anexo2_tab76_lin178} Item/Subitem: 31.7.4.1 | Código: 231237-9
+- **Anexo II, Tabela 76, linha 179** {#anexo2_tab76_lin179} Item/Subitem: 31.7.4.2, alínea a | Código: 231238-7
+- **Anexo II, Tabela 76, linha 180** {#anexo2_tab76_lin180} Item/Subitem: 31.7.4.2, alínea b | Código: 231239-5
+- **Anexo II, Tabela 76, linha 181** {#anexo2_tab76_lin181} Item/Subitem: 31.7.4.2, alínea c | Código: 231240-9
+- **Anexo II, Tabela 76, linha 182** {#anexo2_tab76_lin182} Item/Subitem: 31.7.4.2, alínea d | Código: 231241-7
+- **Anexo II, Tabela 76, linha 183** {#anexo2_tab76_lin183} Item/Subitem: 31.7.4.2.1 | Código: 231242-5
+- **Anexo II, Tabela 76, linha 184** {#anexo2_tab76_lin184} Item/Subitem: 31.7.5 | Código: 231243-3
+- **Anexo II, Tabela 76, linha 185** {#anexo2_tab76_lin185} Item/Subitem: 31.7.5.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 231244-1
+- **Anexo II, Tabela 76, linha 186** {#anexo2_tab76_lin186} Item/Subitem: 31.7.5.2 | Código: 231245-0
+- **Anexo II, Tabela 76, linha 187** {#anexo2_tab76_lin187} Item/Subitem: 31.7.5.3 | Código: 231246-8
+- **Anexo II, Tabela 76, linha 188** {#anexo2_tab76_lin188} Item/Subitem: 31.7.6, alínea "a" | Código: 231247-6
+- **Anexo II, Tabela 76, linha 189** {#anexo2_tab76_lin189} Item/Subitem: 31.7.6, alínea "b" | Código: 231248-4
+- **Anexo II, Tabela 76, linha 190** {#anexo2_tab76_lin190} Item/Subitem: 31.7.6, alínea "c" | Código: 231249-2
+- **Anexo II, Tabela 76, linha 191** {#anexo2_tab76_lin191} Item/Subitem: 31.7.6, alínea "d" | Código: 231250-6
+- **Anexo II, Tabela 76, linha 192** {#anexo2_tab76_lin192} Item/Subitem: 31.7.6, alínea "e" | Código: 231251-4
+- **Anexo II, Tabela 76, linha 193** {#anexo2_tab76_lin193} Item/Subitem: 31.7.6, alínea "f" | Código: 231252-2
+- **Anexo II, Tabela 76, linha 194** {#anexo2_tab76_lin194} Item/Subitem: 31.7.6, alínea "g" | Código: 231253-0
+- **Anexo II, Tabela 76, linha 195** {#anexo2_tab76_lin195} Item/Subitem: 31.7.6.1 | Código: 231254-9
+- **Anexo II, Tabela 76, linha 196** {#anexo2_tab76_lin196} Item/Subitem: 31.7.7, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 231255-7
+- **Anexo II, Tabela 76, linha 197** {#anexo2_tab76_lin197} Item/Subitem: 31.7.8 | Código: 231256-5
+- **Anexo II, Tabela 76, linha 198** {#anexo2_tab76_lin198} Item/Subitem: 31.7.9 | Código: 231257-3
+- **Anexo II, Tabela 76, linha 199** {#anexo2_tab76_lin199} Item/Subitem: 31.8.1 | Código: 231281-6
+- **Anexo II, Tabela 76, linha 200** {#anexo2_tab76_lin200} Item/Subitem: 31.8.3 | Código: 231282-4
+- **Anexo II, Tabela 76, linha 201** {#anexo2_tab76_lin201} Item/Subitem: 31.8.3.1 | Código: 231283-2
+- **Anexo II, Tabela 76, linha 202** {#anexo2_tab76_lin202} Item/Subitem: 31.8.3.2 | Código: 231284-0
+- **Anexo II, Tabela 76, linha 203** {#anexo2_tab76_lin203} Item/Subitem: 31.8.4 | Código: 231285-9
+- **Anexo II, Tabela 76, linha 204** {#anexo2_tab76_lin204} Item/Subitem: 31.8.5 | Código: 231286-7
+- **Anexo II, Tabela 76, linha 205** {#anexo2_tab76_lin205} Item/Subitem: 31.8.6 | Código: 231287-5
+- **Anexo II, Tabela 76, linha 206** {#anexo2_tab76_lin206} Item/Subitem: 31.8.7 | Código: 231288-3
+- **Anexo II, Tabela 76, linha 207** {#anexo2_tab76_lin207} Item/Subitem: 31.8.8 | Código: 231289-1
+- **Anexo II, Tabela 76, linha 208** {#anexo2_tab76_lin208} Item/Subitem: 31.9.1, alínea "a" | Código: 231290-5
+- **Anexo II, Tabela 76, linha 209** {#anexo2_tab76_lin209} Item/Subitem: 31.9.1, alínea "b" | Código: 231291-3
+- **Anexo II, Tabela 76, linha 210** {#anexo2_tab76_lin210} Item/Subitem: 31.9.1, alínea "c" | Código: 231292-1
+- **Anexo II, Tabela 76, linha 211** {#anexo2_tab76_lin211} Item/Subitem: 31.9.1, alínea "d" | Código: 231293-0
+- **Anexo II, Tabela 76, linha 212** {#anexo2_tab76_lin212} Item/Subitem: 31.9.1, alínea "e" | Código: 231294-8
+- **Anexo II, Tabela 76, linha 213** {#anexo2_tab76_lin213} Item/Subitem: 31.9.1, alínea "f" | Código: 231295-6
+- **Anexo II, Tabela 76, linha 214** {#anexo2_tab76_lin214} Item/Subitem: 31.9.1.1 | Código: 231296-4
+- **Anexo II, Tabela 76, linha 215** {#anexo2_tab76_lin215} Item/Subitem: 31.9.2, alínea "a" | Código: 231298-0
+- **Anexo II, Tabela 76, linha 216** {#anexo2_tab76_lin216} Item/Subitem: 31.9.2, alínea "b" | Código: 231299-9
+- **Anexo II, Tabela 76, linha 217** {#anexo2_tab76_lin217} Item/Subitem: 31.9.2, alínea "c" | Código: 231300-6
+- **Anexo II, Tabela 76, linha 218** {#anexo2_tab76_lin218} Item/Subitem: 31.9.2, alínea "d" | Código: 231301-4
+- **Anexo II, Tabela 76, linha 219** {#anexo2_tab76_lin219} Item/Subitem: 31.9.2, alínea "e" | Código: 231302-2
+- **Anexo II, Tabela 76, linha 220** {#anexo2_tab76_lin220} Item/Subitem: 31.9.2, alínea "f" | Código: 231303-0
+- **Anexo II, Tabela 76, linha 221** {#anexo2_tab76_lin221} Item/Subitem: 31.9.2, alínea "g" | Código: 231304-9
+- **Anexo II, Tabela 76, linha 222** {#anexo2_tab76_lin222} Item/Subitem: 31.9.2, caput | Código: 231297-2
+- **Anexo II, Tabela 76, linha 223** {#anexo2_tab76_lin223} Item/Subitem: 31.10.1 | Código: 231305-7
+- **Anexo II, Tabela 76, linha 224** {#anexo2_tab76_lin224} Item/Subitem: 31.10.2, alínea "a" | Código: 231306-5
+- **Anexo II, Tabela 76, linha 225** {#anexo2_tab76_lin225} Item/Subitem: 31.10.2, alínea "b" | Código: 231307-3
+- **Anexo II, Tabela 76, linha 226** {#anexo2_tab76_lin226} Item/Subitem: 31.10.2, alínea "c" | Código: 231308-1
+- **Anexo II, Tabela 76, linha 227** {#anexo2_tab76_lin227} Item/Subitem: 31.10.2.1, alínea "a" | Código: 231309-0
+- **Anexo II, Tabela 76, linha 228** {#anexo2_tab76_lin228} Item/Subitem: 31.10.2.1, alínea "b" | Código: 231310-3
+- **Anexo II, Tabela 76, linha 229** {#anexo2_tab76_lin229} Item/Subitem: 31.10.2.1, alínea "c" | Código: 231311-1
+- **Anexo II, Tabela 76, linha 230** {#anexo2_tab76_lin230} Item/Subitem: 31.10.2.1, alínea "d" | Código: 231312-0
+- **Anexo II, Tabela 76, linha 231** {#anexo2_tab76_lin231} Item/Subitem: 31.10.2.1, alínea "e" | Código: 231313-8
+- **Anexo II, Tabela 76, linha 232** {#anexo2_tab76_lin232} Item/Subitem: 31.10.2.1, alínea "f" | Código: 231314-6
+- **Anexo II, Tabela 76, linha 233** {#anexo2_tab76_lin233} Item/Subitem: 31.10.2.1, alínea "g" | Código: 231315-4
+- **Anexo II, Tabela 76, linha 234** {#anexo2_tab76_lin234} Item/Subitem: 31.10.2.1, alínea "h" | Código: 231316-2
+- **Anexo II, Tabela 76, linha 235** {#anexo2_tab76_lin235} Item/Subitem: 31.10.2.1, alínea "i" | Código: 231317-0
+- **Anexo II, Tabela 76, linha 236** {#anexo2_tab76_lin236} Item/Subitem: 31.10.2.2 | Código: 231318-9
+- **Anexo II, Tabela 76, linha 237** {#anexo2_tab76_lin237} Item/Subitem: 31.10.2.3 | Código: 231319-7
+- **Anexo II, Tabela 76, linha 238** {#anexo2_tab76_lin238} Item/Subitem: 31.10.3 | Código: 231320-0
+- **Anexo II, Tabela 76, linha 239** {#anexo2_tab76_lin239} Item/Subitem: 31.10.4 | Código: 231321-9
+- **Anexo II, Tabela 76, linha 240** {#anexo2_tab76_lin240} Item/Subitem: 31.10.5 | Código: 231322-7
+- **Anexo II, Tabela 76, linha 241** {#anexo2_tab76_lin241} Item/Subitem: 31.10.6 | Código: 231323-5
+- **Anexo II, Tabela 76, linha 242** {#anexo2_tab76_lin242} Item/Subitem: 31.10.7 | Código: 231324-3
+- **Anexo II, Tabela 76, linha 243** {#anexo2_tab76_lin243} Item/Subitem: 31.10.8 | Código: 231325-1
+- **Anexo II, Tabela 76, linha 244** {#anexo2_tab76_lin244} Item/Subitem: 31.11.1 | Código: 231326-0
+- **Anexo II, Tabela 76, linha 245** {#anexo2_tab76_lin245} Item/Subitem: 31.11.2 | Código: 231327-8
+- **Anexo II, Tabela 76, linha 246** {#anexo2_tab76_lin246} Item/Subitem: 31.11.3 | Código: 231328-6
+- **Anexo II, Tabela 76, linha 247** {#anexo2_tab76_lin247} Item/Subitem: 31.11.4 | Código: 231329-4
+- **Anexo II, Tabela 76, linha 248** {#anexo2_tab76_lin248} Item/Subitem: 31.12.2 | Código: 231330-8
+- **Anexo II, Tabela 76, linha 249** {#anexo2_tab76_lin249} Item/Subitem: 31.12.3 | Código: 231331-6
+- **Anexo II, Tabela 76, linha 250** {#anexo2_tab76_lin250} Item/Subitem: 31.12.4 | Código: 231332-4
+- **Anexo II, Tabela 76, linha 251** {#anexo2_tab76_lin251} Item/Subitem: 31.12.5 | Código: 231333-2
+- **Anexo II, Tabela 76, linha 252** {#anexo2_tab76_lin252} Item/Subitem: 31.12.6 | Código: 231334-0
+- **Anexo II, Tabela 76, linha 253** {#anexo2_tab76_lin253} Item/Subitem: 31.12.7 | Código: 231335-9
+- **Anexo II, Tabela 76, linha 254** {#anexo2_tab76_lin254} Item/Subitem: 31.12.7.1 | Código: 231336-7
+- **Anexo II, Tabela 76, linha 255** {#anexo2_tab76_lin255} Item/Subitem: 31.12.8 | Código: 231337-5
+- **Anexo II, Tabela 76, linha 256** {#anexo2_tab76_lin256} Item/Subitem: 31.12.9, alínea "a" | Código: 231338-3
+- **Anexo II, Tabela 76, linha 257** {#anexo2_tab76_lin257} Item/Subitem: 31.12.9, alínea "b" | Código: 231339-1
+- **Anexo II, Tabela 76, linha 258** {#anexo2_tab76_lin258} Item/Subitem: 31.12.9, alínea "c" | Código: 231340-5
+- **Anexo II, Tabela 76, linha 259** {#anexo2_tab76_lin259} Item/Subitem: 31.12.9, alínea "d" | Código: 231341-3
+- **Anexo II, Tabela 76, linha 260** {#anexo2_tab76_lin260} Item/Subitem: 31.12.9, alínea "e" | Código: 231342-1
+- **Anexo II, Tabela 76, linha 261** {#anexo2_tab76_lin261} Item/Subitem: 31.12.10 | Código: 231343-0
+- **Anexo II, Tabela 76, linha 262** {#anexo2_tab76_lin262} Item/Subitem: 31.12.11 | Código: 231344-8
+- **Anexo II, Tabela 76, linha 263** {#anexo2_tab76_lin263} Item/Subitem: 31.12.12 | Código: 231345-6
+- **Anexo II, Tabela 76, linha 264** {#anexo2_tab76_lin264} Item/Subitem: 31.12.13 | Código: 231346-4
+- **Anexo II, Tabela 76, linha 265** {#anexo2_tab76_lin265} Item/Subitem: 31.12.14 | Código: 231347-2
+- **Anexo II, Tabela 76, linha 266** {#anexo2_tab76_lin266} Item/Subitem: 31.12.15, alínea "a" | Código: 231348-0
+- **Anexo II, Tabela 76, linha 267** {#anexo2_tab76_lin267} Item/Subitem: 31.12.15, alínea "b" | Código: 231349-9
+- **Anexo II, Tabela 76, linha 268** {#anexo2_tab76_lin268} Item/Subitem: 31.12.15, alínea "c" | Código: 231350-2
+- **Anexo II, Tabela 76, linha 269** {#anexo2_tab76_lin269} Item/Subitem: 31.12.15, alínea "d" | Código: 231351-0
+- **Anexo II, Tabela 76, linha 270** {#anexo2_tab76_lin270} Item/Subitem: 31.12.15, alínea "e" | Código: 231352-9
+- **Anexo II, Tabela 76, linha 271** {#anexo2_tab76_lin271} Item/Subitem: 31.12.15, alínea "f" | Código: 231353-7
+- **Anexo II, Tabela 76, linha 272** {#anexo2_tab76_lin272} Item/Subitem: 31.12.15.1 | Código: 231354-5
+- **Anexo II, Tabela 76, linha 273** {#anexo2_tab76_lin273} Item/Subitem: 31.12.16 | Código: 231355-3
+- **Anexo II, Tabela 76, linha 274** {#anexo2_tab76_lin274} Item/Subitem: 31.12.17 | Código: 231356-1
+- **Anexo II, Tabela 76, linha 275** {#anexo2_tab76_lin275} Item/Subitem: 31.12.19, alínea "a" | Código: 231357-0
+- **Anexo II, Tabela 76, linha 276** {#anexo2_tab76_lin276} Item/Subitem: 31.12.19, alínea "b" | Código: 231358-8
+- **Anexo II, Tabela 76, linha 277** {#anexo2_tab76_lin277} Item/Subitem: 31.12.19, alínea "c" | Código: 231359-6
+- **Anexo II, Tabela 76, linha 278** {#anexo2_tab76_lin278} Item/Subitem: 31.12.19, alínea "d" | Código: 231360-0
+- **Anexo II, Tabela 76, linha 279** {#anexo2_tab76_lin279} Item/Subitem: 31.12.19, alínea "e" | Código: 231361-8
+- **Anexo II, Tabela 76, linha 280** {#anexo2_tab76_lin280} Item/Subitem: 31.12.19, alínea "f" | Código: 231362-6
+- **Anexo II, Tabela 76, linha 281** {#anexo2_tab76_lin281} Item/Subitem: 31.12.19, alínea "g" | Código: 231363-4
+- **Anexo II, Tabela 76, linha 282** {#anexo2_tab76_lin282} Item/Subitem: 31.12.19, alínea "h" | Código: 231364-2
+- **Anexo II, Tabela 76, linha 283** {#anexo2_tab76_lin283} Item/Subitem: 31.12.19, alínea "i" | Código: 231365-0
+- **Anexo II, Tabela 76, linha 284** {#anexo2_tab76_lin284} Item/Subitem: 31.12.19, alínea "j" | Código: 231366-9
+- **Anexo II, Tabela 76, linha 285** {#anexo2_tab76_lin285} Item/Subitem: 31.12.19, alínea "k" | Código: 231367-7
+- **Anexo II, Tabela 76, linha 286** {#anexo2_tab76_lin286} Item/Subitem: 31.12.19, alínea "l" | Código: 231368-5
+- **Anexo II, Tabela 76, linha 287** {#anexo2_tab76_lin287} Item/Subitem: 31.12.19.1 | Código: 231369-3
+- **Anexo II, Tabela 76, linha 288** {#anexo2_tab76_lin288} Item/Subitem: 31.12.20 | Código: 231370-7
+- **Anexo II, Tabela 76, linha 289** {#anexo2_tab76_lin289} Item/Subitem: 31.12.21 | Código: 231371-5
+- **Anexo II, Tabela 76, linha 290** {#anexo2_tab76_lin290} Item/Subitem: 31.12.21, alínea "a" | Código: 231372-3
+- **Anexo II, Tabela 76, linha 291** {#anexo2_tab76_lin291} Item/Subitem: 31.12.21, alínea "b" | Código: 231373-1
+- **Anexo II, Tabela 76, linha 292** {#anexo2_tab76_lin292} Item/Subitem: 31.12.21.1 | Código: 231374-0
+- **Anexo II, Tabela 76, linha 293** {#anexo2_tab76_lin293} Item/Subitem: 31.12.22, alínea "a" | Código: 231375-8
+- **Anexo II, Tabela 76, linha 294** {#anexo2_tab76_lin294} Item/Subitem: 31.12.22, alínea "b" | Código: 231376-6
+- **Anexo II, Tabela 76, linha 295** {#anexo2_tab76_lin295} Item/Subitem: 31.12.22, alínea "c" | Código: 231377-4
+- **Anexo II, Tabela 76, linha 296** {#anexo2_tab76_lin296} Item/Subitem: 31.12.23, alínea "a" | Código: 231378-2
+- **Anexo II, Tabela 76, linha 297** {#anexo2_tab76_lin297} Item/Subitem: 31.12.23, alínea "b" | Código: 231379-0
+- **Anexo II, Tabela 76, linha 298** {#anexo2_tab76_lin298} Item/Subitem: 31.12.23, alínea "c" | Código: 231380-4
+- **Anexo II, Tabela 76, linha 299** {#anexo2_tab76_lin299} Item/Subitem: 31.12.24 | Código: 231381-2
+- **Anexo II, Tabela 76, linha 300** {#anexo2_tab76_lin300} Item/Subitem: 31.12.25 | Código: 231382-0
+- **Anexo II, Tabela 76, linha 301** {#anexo2_tab76_lin301} Item/Subitem: 31.12.26 | Código: 231383-9
+- **Anexo II, Tabela 76, linha 302** {#anexo2_tab76_lin302} Item/Subitem: 31.12.27 | Código: 231384-7
+- **Anexo II, Tabela 76, linha 303** {#anexo2_tab76_lin303} Item/Subitem: 31.12.28 | Código: 231385-5
+- **Anexo II, Tabela 76, linha 304** {#anexo2_tab76_lin304} Item/Subitem: 31.12.29 | Código: 231386-3
+- **Anexo II, Tabela 76, linha 305** {#anexo2_tab76_lin305} Item/Subitem: 31.12.30 | Código: 231387-1
+- **Anexo II, Tabela 76, linha 306** {#anexo2_tab76_lin306} Item/Subitem: 31.12.31 | Código: 231388-0
+- **Anexo II, Tabela 76, linha 307** {#anexo2_tab76_lin307} Item/Subitem: 31.12.32 | Código: 231389-8
+- **Anexo II, Tabela 76, linha 308** {#anexo2_tab76_lin308} Item/Subitem: 31.12.33 | Código: 231390-1
+- **Anexo II, Tabela 76, linha 309** {#anexo2_tab76_lin309} Item/Subitem: 31.12.34 | Código: 231391-0
+- **Anexo II, Tabela 76, linha 310** {#anexo2_tab76_lin310} Item/Subitem: 31.12.35 | Código: 231392-8
+- **Anexo II, Tabela 76, linha 311** {#anexo2_tab76_lin311} Item/Subitem: 31.12.36 | Código: 231393-6
+- **Anexo II, Tabela 76, linha 312** {#anexo2_tab76_lin312} Item/Subitem: 31.12.37 | Código: 231394-4
+- **Anexo II, Tabela 76, linha 313** {#anexo2_tab76_lin313} Item/Subitem: 31.12.37.1 | Código: 231395-2
+- **Anexo II, Tabela 76, linha 314** {#anexo2_tab76_lin314} Item/Subitem: 31.12.38 | Código: 231396-0
+- **Anexo II, Tabela 76, linha 315** {#anexo2_tab76_lin315} Item/Subitem: 31.12.38.1 | Código: 231397-9
+- **Anexo II, Tabela 76, linha 316** {#anexo2_tab76_lin316} Item/Subitem: 31.12.40, alínea "a" | Código: 231398-7
+- **Anexo II, Tabela 76, linha 317** {#anexo2_tab76_lin317} Item/Subitem: 31.12.40, alínea "b" | Código: 231399-5
+- **Anexo II, Tabela 76, linha 318** {#anexo2_tab76_lin318} Item/Subitem: 31.12.40, alínea "c" | Código: 231400-2
+- **Anexo II, Tabela 76, linha 319** {#anexo2_tab76_lin319} Item/Subitem: 31.12.41 | Código: 231401-0
+- **Anexo II, Tabela 76, linha 320** {#anexo2_tab76_lin320} Item/Subitem: 31.12.42 | Código: 231402-9
+- **Anexo II, Tabela 76, linha 321** {#anexo2_tab76_lin321} Item/Subitem: 31.12.43 | Código: 231403-7
+- **Anexo II, Tabela 76, linha 322** {#anexo2_tab76_lin322} Item/Subitem: 31.12.43.1 | Código: 231404-5
+- **Anexo II, Tabela 76, linha 323** {#anexo2_tab76_lin323} Item/Subitem: 31.12.43.2 | Código: 231405-3
+- **Anexo II, Tabela 76, linha 324** {#anexo2_tab76_lin324} Item/Subitem: 31.12.43.3 | Código: 231406-1
+- **Anexo II, Tabela 76, linha 325** {#anexo2_tab76_lin325} Item/Subitem: 31.12.44 | Código: 231407-0
+- **Anexo II, Tabela 76, linha 326** {#anexo2_tab76_lin326} Item/Subitem: 31.12.45, alínea "a", e 31.12.45.1 | Código: 231408-8
+- **Anexo II, Tabela 76, linha 327** {#anexo2_tab76_lin327} Item/Subitem: 31.12.45, alínea "b", e 31.12.45.1 | Código: 231409-6
+- **Anexo II, Tabela 76, linha 328** {#anexo2_tab76_lin328} Item/Subitem: 31.12.45, alínea "c", e 31.12.45.1 | Código: 231410-0
+- **Anexo II, Tabela 76, linha 329** {#anexo2_tab76_lin329} Item/Subitem: 31.12.45, alínea "d", e 31.12.45.1 | Código: 231411-8
+- **Anexo II, Tabela 76, linha 330** {#anexo2_tab76_lin330} Item/Subitem: 31.12.45, alínea "e", e 31.12.45.1 | Código: 231412-6
+- **Anexo II, Tabela 76, linha 331** {#anexo2_tab76_lin331} Item/Subitem: 31.12.45, alínea "f", e 31.12.45.1 | Código: 231413-4
+- **Anexo II, Tabela 76, linha 332** {#anexo2_tab76_lin332} Item/Subitem: 31.12.46, alíneas "a", "b" e "c" | Código: 231414-2
+- **Anexo II, Tabela 76, linha 333** {#anexo2_tab76_lin333} Item/Subitem: 31.12.46.1 | Código: 231415-0
+- **Anexo II, Tabela 76, linha 334** {#anexo2_tab76_lin334} Item/Subitem: 31.12.47 | Código: 231416-9
+- **Anexo II, Tabela 76, linha 335** {#anexo2_tab76_lin335} Item/Subitem: 31.12.48 | Código: 231417-7
+- **Anexo II, Tabela 76, linha 336** {#anexo2_tab76_lin336} Item/Subitem: 31.12.49 | Código: 231418-5
+- **Anexo II, Tabela 76, linha 337** {#anexo2_tab76_lin337} Item/Subitem: 31.12.50 | Código: 231419-3
+- **Anexo II, Tabela 76, linha 338** {#anexo2_tab76_lin338} Item/Subitem: 31.12.51 | Código: 231420-7
+- **Anexo II, Tabela 76, linha 339** {#anexo2_tab76_lin339} Item/Subitem: 31.12.52 | Código: 231421-5
+- **Anexo II, Tabela 76, linha 340** {#anexo2_tab76_lin340} Item/Subitem: 31.12.53 | Código: 231422-3
+- **Anexo II, Tabela 76, linha 341** {#anexo2_tab76_lin341} Item/Subitem: 31.12.54, alínea "a" | Código: 231424-0
+- **Anexo II, Tabela 76, linha 342** {#anexo2_tab76_lin342} Item/Subitem: 31.12.54, alínea "b" | Código: 231425-8
+- **Anexo II, Tabela 76, linha 343** {#anexo2_tab76_lin343} Item/Subitem: 31.12.54, caput | Código: 231423-1
+- **Anexo II, Tabela 76, linha 344** {#anexo2_tab76_lin344} Item/Subitem: 31.12.55 | Código: 231426-6
+- **Anexo II, Tabela 76, linha 345** {#anexo2_tab76_lin345} Item/Subitem: 31.12.55.1 | Código: 231427-4
+- **Anexo II, Tabela 76, linha 346** {#anexo2_tab76_lin346} Item/Subitem: 31.12.55.3 | Código: 231428-2
+- **Anexo II, Tabela 76, linha 347** {#anexo2_tab76_lin347} Item/Subitem: 31.12.56 | Código: 231429-0
+- **Anexo II, Tabela 76, linha 348** {#anexo2_tab76_lin348} Item/Subitem: 31.12.57 | Código: 231430-4
+- **Anexo II, Tabela 76, linha 349** {#anexo2_tab76_lin349} Item/Subitem: 31.12.58 | Código: 231431-2
+- **Anexo II, Tabela 76, linha 350** {#anexo2_tab76_lin350} Item/Subitem: 31.12.60 | Código: 231432-0
+- **Anexo II, Tabela 76, linha 351** {#anexo2_tab76_lin351} Item/Subitem: 31.12.61 | Código: 231433-9
+- **Anexo II, Tabela 76, linha 352** {#anexo2_tab76_lin352} Item/Subitem: 31.12.62 | Código: 231434-7
+- **Anexo II, Tabela 76, linha 353** {#anexo2_tab76_lin353} Item/Subitem: 31.12.63 | Código: 231435-5
+- **Anexo II, Tabela 76, linha 354** {#anexo2_tab76_lin354} Item/Subitem: 31.12.64 | Código: 231436-3
+- **Anexo II, Tabela 76, linha 355** {#anexo2_tab76_lin355} Item/Subitem: 31.12.65 | Código: 231437-1
+- **Anexo II, Tabela 76, linha 356** {#anexo2_tab76_lin356} Item/Subitem: 31.12.65.1 | Código: 231438-0
+- **Anexo II, Tabela 76, linha 357** {#anexo2_tab76_lin357} Item/Subitem: 31.12.65.2 | Código: 231439-8
+- **Anexo II, Tabela 76, linha 358** {#anexo2_tab76_lin358} Item/Subitem: 31.12.65.3 | Código: 231440-1
+- **Anexo II, Tabela 76, linha 359** {#anexo2_tab76_lin359} Item/Subitem: 31.12.66 | Código: 231441-0
+- **Anexo II, Tabela 76, linha 360** {#anexo2_tab76_lin360} Item/Subitem: 31.12.67, alínea "a" | Código: 231442-8
+- **Anexo II, Tabela 76, linha 361** {#anexo2_tab76_lin361} Item/Subitem: 31.12.67, alínea "b" | Código: 231443-6
+- **Anexo II, Tabela 76, linha 362** {#anexo2_tab76_lin362} Item/Subitem: 31.12.67, alínea "c" | Código: 231444-4
+- **Anexo II, Tabela 76, linha 363** {#anexo2_tab76_lin363} Item/Subitem: 31.12.67, alínea "d" | Código: 231445-2
+- **Anexo II, Tabela 76, linha 364** {#anexo2_tab76_lin364} Item/Subitem: 31.12.67, alínea "e" | Código: 231446-0
+- **Anexo II, Tabela 76, linha 365** {#anexo2_tab76_lin365} Item/Subitem: 31.12.68, alíneas "a", "b", "c", "d", "e", "f", "g", "h" e "i" | Código: 231447-9
+- **Anexo II, Tabela 76, linha 366** {#anexo2_tab76_lin366} Item/Subitem: 31.12.69, alíneas "a", "b", "c", "d", "e", "f", "g", "h" e "i" | Código: 231448-7
+- **Anexo II, Tabela 76, linha 367** {#anexo2_tab76_lin367} Item/Subitem: 31.12.70 | Código: 231449-5
+- **Anexo II, Tabela 76, linha 368** {#anexo2_tab76_lin368} Item/Subitem: 31.12.70.1 | Código: 231450-9
+- **Anexo II, Tabela 76, linha 369** {#anexo2_tab76_lin369} Item/Subitem: 31.12.71 | Código: 231451-7
+- **Anexo II, Tabela 76, linha 370** {#anexo2_tab76_lin370} Item/Subitem: 31.12.71.1 | Código: 231452-5
+- **Anexo II, Tabela 76, linha 371** {#anexo2_tab76_lin371} Item/Subitem: 31.12.72 | Código: 231453-3
+- **Anexo II, Tabela 76, linha 372** {#anexo2_tab76_lin372} Item/Subitem: 31.12.73 | Código: 231454-1
+- **Anexo II, Tabela 76, linha 373** {#anexo2_tab76_lin373} Item/Subitem: 31.12.73, alínea "a" | Código: 231455-0
+- **Anexo II, Tabela 76, linha 374** {#anexo2_tab76_lin374} Item/Subitem: 31.12.73, alínea "b" | Código: 231456-8
+- **Anexo II, Tabela 76, linha 375** {#anexo2_tab76_lin375} Item/Subitem: 31.12.73, alínea "c" | Código: 231457-6
+- **Anexo II, Tabela 76, linha 376** {#anexo2_tab76_lin376} Item/Subitem: 31.12.73, alínea "d" | Código: 231458-4
+- **Anexo II, Tabela 76, linha 377** {#anexo2_tab76_lin377} Item/Subitem: 31.12.73, alínea "e" | Código: 231459-2
+- **Anexo II, Tabela 76, linha 378** {#anexo2_tab76_lin378} Item/Subitem: 31.12.73, alínea "f" | Código: 231460-6
+- **Anexo II, Tabela 76, linha 379** {#anexo2_tab76_lin379} Item/Subitem: 31.13.1 | Código: 231461-4
+- **Anexo II, Tabela 76, linha 380** {#anexo2_tab76_lin380} Item/Subitem: 31.13.2, alínea "a" | Código: 231463-0
+- **Anexo II, Tabela 76, linha 381** {#anexo2_tab76_lin381} Item/Subitem: 31.13.2, alínea "b" | Código: 231464-9
+- **Anexo II, Tabela 76, linha 382** {#anexo2_tab76_lin382} Item/Subitem: 31.13.2, alínea "c" | Código: 231465-7
+- **Anexo II, Tabela 76, linha 383** {#anexo2_tab76_lin383} Item/Subitem: 31.13.2, alínea "d" | Código: 231466-5
+- **Anexo II, Tabela 76, linha 384** {#anexo2_tab76_lin384} Item/Subitem: 31.13.2, alínea "e" | Código: 231467-3
+- **Anexo II, Tabela 76, linha 385** {#anexo2_tab76_lin385} Item/Subitem: 31.13.2, caput | Código: 231462-2
+- **Anexo II, Tabela 76, linha 386** {#anexo2_tab76_lin386} Item/Subitem: 31.13.2.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 231468-1
+- **Anexo II, Tabela 76, linha 387** {#anexo2_tab76_lin387} Item/Subitem: 31.13.3, alínea "a" | Código: 231469-0
+- **Anexo II, Tabela 76, linha 388** {#anexo2_tab76_lin388} Item/Subitem: 31.13.3, alínea "b" | Código: 231470-3
+- **Anexo II, Tabela 76, linha 389** {#anexo2_tab76_lin389} Item/Subitem: 31.13.4 | Código: 231471-1
+- **Anexo II, Tabela 76, linha 390** {#anexo2_tab76_lin390} Item/Subitem: 31.13.4.1 | Código: 231472-0
+- **Anexo II, Tabela 76, linha 391** {#anexo2_tab76_lin391} Item/Subitem: 31.13.4.2 | Código: 231473-8
+- **Anexo II, Tabela 76, linha 392** {#anexo2_tab76_lin392} Item/Subitem: 31.13.5, alínea "a" | Código: 231474-6
+- **Anexo II, Tabela 76, linha 393** {#anexo2_tab76_lin393} Item/Subitem: 31.13.5, alínea "b" | Código: 231475-4
+- **Anexo II, Tabela 76, linha 394** {#anexo2_tab76_lin394} Item/Subitem: 31.13.5, alínea "c" | Código: 231476-2
+- **Anexo II, Tabela 76, linha 395** {#anexo2_tab76_lin395} Item/Subitem: 31.13.6, alínea "a" | Código: 231477-0
+- **Anexo II, Tabela 76, linha 396** {#anexo2_tab76_lin396} Item/Subitem: 31.13.6, alínea "b" | Código: 231478-9
+- **Anexo II, Tabela 76, linha 397** {#anexo2_tab76_lin397} Item/Subitem: 31.13.6, alínea "c" | Código: 231479-7
+- **Anexo II, Tabela 76, linha 398** {#anexo2_tab76_lin398} Item/Subitem: 31.13.6, alínea "d" | Código: 231480-0
+- **Anexo II, Tabela 76, linha 399** {#anexo2_tab76_lin399} Item/Subitem: 31.13.7 | Código: 231481-9
+- **Anexo II, Tabela 76, linha 400** {#anexo2_tab76_lin400} Item/Subitem: 31.13.8 | Código: 231482-7
+- **Anexo II, Tabela 76, linha 401** {#anexo2_tab76_lin401} Item/Subitem: 31.13.9 | Código: 231483-5
+- **Anexo II, Tabela 76, linha 402** {#anexo2_tab76_lin402} Item/Subitem: 31.13.10 | Código: 231484-3
+- **Anexo II, Tabela 76, linha 403** {#anexo2_tab76_lin403} Item/Subitem: 31.13.11 | Código: 231485-1
+- **Anexo II, Tabela 76, linha 404** {#anexo2_tab76_lin404} Item/Subitem: 31.13.12 | Código: 231486-0
+- **Anexo II, Tabela 76, linha 405** {#anexo2_tab76_lin405} Item/Subitem: 31.13.13.1 | Código: 231487-8
+- **Anexo II, Tabela 76, linha 406** {#anexo2_tab76_lin406} Item/Subitem: 31.13.13.2, alínea "a" | Código: 231488-6
+- **Anexo II, Tabela 76, linha 407** {#anexo2_tab76_lin407} Item/Subitem: 31.13.13.2, alínea "b" | Código: 231489-4
+- **Anexo II, Tabela 76, linha 408** {#anexo2_tab76_lin408} Item/Subitem: 31.13.13.2, alínea "c" | Código: 231490-8
+- **Anexo II, Tabela 76, linha 409** {#anexo2_tab76_lin409} Item/Subitem: 31.13.13.2, alínea "d" | Código: 231491-6
+- **Anexo II, Tabela 76, linha 410** {#anexo2_tab76_lin410} Item/Subitem: 31.13.13.2, alínea "e" | Código: 231492-4
+- **Anexo II, Tabela 76, linha 411** {#anexo2_tab76_lin411} Item/Subitem: 31.13.13.2, alínea "f" | Código: 231493-2
+- **Anexo II, Tabela 76, linha 412** {#anexo2_tab76_lin412} Item/Subitem: 31.13.13.2, alínea "g" | Código: 231494-0
+- **Anexo II, Tabela 76, linha 413** {#anexo2_tab76_lin413} Item/Subitem: 31.13.13.2, alínea "h" | Código: 231495-9
+- **Anexo II, Tabela 76, linha 414** {#anexo2_tab76_lin414} Item/Subitem: 31.13.13.3 | Código: 231496-7
+- **Anexo II, Tabela 76, linha 415** {#anexo2_tab76_lin415} Item/Subitem: 31.13.13.4 | Código: 231497-5
+- **Anexo II, Tabela 76, linha 416** {#anexo2_tab76_lin416} Item/Subitem: 31.13.13.5 | Código: 231498-3
+- **Anexo II, Tabela 76, linha 417** {#anexo2_tab76_lin417} Item/Subitem: 31.13.13.6, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k" e "l" | Código: 231499-1
+- **Anexo II, Tabela 76, linha 418** {#anexo2_tab76_lin418} Item/Subitem: 31.13.13.7 | Código: 231500-9
+- **Anexo II, Tabela 76, linha 419** {#anexo2_tab76_lin419} Item/Subitem: 31.13.13.8 | Código: 231501-7
+- **Anexo II, Tabela 76, linha 420** {#anexo2_tab76_lin420} Item/Subitem: 31.13.13.9 | Código: 231502-5
+- **Anexo II, Tabela 76, linha 421** {#anexo2_tab76_lin421} Item/Subitem: 31.13.13.10 | Código: 231503-3
+- **Anexo II, Tabela 76, linha 422** {#anexo2_tab76_lin422} Item/Subitem: 31.13.13.11 | Código: 231504-1
+- **Anexo II, Tabela 76, linha 423** {#anexo2_tab76_lin423} Item/Subitem: 31.13.13.12 | Código: 231505-0
+- **Anexo II, Tabela 76, linha 424** {#anexo2_tab76_lin424} Item/Subitem: 31.13.13.13 | Código: 231506-8
+- **Anexo II, Tabela 76, linha 425** {#anexo2_tab76_lin425} Item/Subitem: 31.14.1 | Código: 231507-6
+- **Anexo II, Tabela 76, linha 426** {#anexo2_tab76_lin426} Item/Subitem: 31.14.2 | Código: 231508-4
+- **Anexo II, Tabela 76, linha 427** {#anexo2_tab76_lin427} Item/Subitem: 31.14.2.1, alínea "a" | Código: 231509-2
+- **Anexo II, Tabela 76, linha 428** {#anexo2_tab76_lin428} Item/Subitem: 31.14.2.1, alínea "b" | Código: 231510-6
+- **Anexo II, Tabela 76, linha 429** {#anexo2_tab76_lin429} Item/Subitem: 31.14.2.1, alínea "c" | Código: 231511-4
+- **Anexo II, Tabela 76, linha 430** {#anexo2_tab76_lin430} Item/Subitem: 31.14.2.1, alínea "d" | Código: 231512-2
+- **Anexo II, Tabela 76, linha 431** {#anexo2_tab76_lin431} Item/Subitem: 31.14.3 | Código: 231513-0
+- **Anexo II, Tabela 76, linha 432** {#anexo2_tab76_lin432} Item/Subitem: 31.14.3.1 | Código: 231514-9
+- **Anexo II, Tabela 76, linha 433** {#anexo2_tab76_lin433} Item/Subitem: 31.14.4 | Código: 231515-7
+- **Anexo II, Tabela 76, linha 434** {#anexo2_tab76_lin434} Item/Subitem: 31.14.5 | Código: 231516-5
+- **Anexo II, Tabela 76, linha 435** {#anexo2_tab76_lin435} Item/Subitem: 31.14.6 | Código: 231517-3
+- **Anexo II, Tabela 76, linha 436** {#anexo2_tab76_lin436} Item/Subitem: 31.14.7 | Código: 231518-1
+- **Anexo II, Tabela 76, linha 437** {#anexo2_tab76_lin437} Item/Subitem: 31.14.8 | Código: 231519-0
+- **Anexo II, Tabela 76, linha 438** {#anexo2_tab76_lin438} Item/Subitem: 31.14.9 | Código: 231520-3
+- **Anexo II, Tabela 76, linha 439** {#anexo2_tab76_lin439} Item/Subitem: 31.14.10 | Código: 231521-1
+- **Anexo II, Tabela 76, linha 440** {#anexo2_tab76_lin440} Item/Subitem: 31.14.11 | Código: 231522-0
+- **Anexo II, Tabela 76, linha 441** {#anexo2_tab76_lin441} Item/Subitem: 31.14.12 | Código: 231523-8
+- **Anexo II, Tabela 76, linha 442** {#anexo2_tab76_lin442} Item/Subitem: 31.14.13 | Código: 231524-6
+- **Anexo II, Tabela 76, linha 443** {#anexo2_tab76_lin443} Item/Subitem: 31.14.14, alínea "a" | Código: 231525-4
+- **Anexo II, Tabela 76, linha 444** {#anexo2_tab76_lin444} Item/Subitem: 31.14.14, alínea "b" | Código: 231526-2
+- **Anexo II, Tabela 76, linha 445** {#anexo2_tab76_lin445} Item/Subitem: 31.14.14, alínea "c" | Código: 231527-0
+- **Anexo II, Tabela 76, linha 446** {#anexo2_tab76_lin446} Item/Subitem: 31.15.1.1 | Código: 231528-9
+- **Anexo II, Tabela 76, linha 447** {#anexo2_tab76_lin447} Item/Subitem: 31.15.2 | Código: 231529-7
+- **Anexo II, Tabela 76, linha 448** {#anexo2_tab76_lin448} Item/Subitem: 31.15.2.1 | Código: 231530-0
+- **Anexo II, Tabela 76, linha 449** {#anexo2_tab76_lin449} Item/Subitem: 31.15.3 | Código: 231531-9
+- **Anexo II, Tabela 76, linha 450** {#anexo2_tab76_lin450} Item/Subitem: 31.15.4, alínea "a" | Código: 231532-7
+- **Anexo II, Tabela 76, linha 451** {#anexo2_tab76_lin451} Item/Subitem: 31.15.4, alínea "b" | Código: 231533-5
+- **Anexo II, Tabela 76, linha 452** {#anexo2_tab76_lin452} Item/Subitem: 31.15.4, alínea "c" | Código: 231534-3
+- **Anexo II, Tabela 76, linha 453** {#anexo2_tab76_lin453} Item/Subitem: 31.15.5 | Código: 231535-1
+- **Anexo II, Tabela 76, linha 454** {#anexo2_tab76_lin454} Item/Subitem: 31.15.6 | Código: 231536-0
+- **Anexo II, Tabela 76, linha 455** {#anexo2_tab76_lin455} Item/Subitem: 31.15.7 | Código: 231537-8
+- **Anexo II, Tabela 76, linha 456** {#anexo2_tab76_lin456} Item/Subitem: 31.15.7.1 | Código: 231538-6
+- **Anexo II, Tabela 76, linha 457** {#anexo2_tab76_lin457} Item/Subitem: 31.15.8 | Código: 231539-4
+- **Anexo II, Tabela 76, linha 458** {#anexo2_tab76_lin458} Item/Subitem: 31.15.9, alíneas "a", "b", "c", "d", "e" e "f" | Código: 231540-8
+- **Anexo II, Tabela 76, linha 459** {#anexo2_tab76_lin459} Item/Subitem: 31.15.9.1 | Código: 231541-6
+- **Anexo II, Tabela 76, linha 460** {#anexo2_tab76_lin460} Item/Subitem: 31.15.9.2 | Código: 231542-4
+- **Anexo II, Tabela 76, linha 461** {#anexo2_tab76_lin461} Item/Subitem: 31.15.9.3 | Código: 231543-2
+- **Anexo II, Tabela 76, linha 462** {#anexo2_tab76_lin462} Item/Subitem: 31.15.10 | Código: 231544-0
+- **Anexo II, Tabela 76, linha 463** {#anexo2_tab76_lin463} Item/Subitem: 31.16.1 | Código: 231545-9
+- **Anexo II, Tabela 76, linha 464** {#anexo2_tab76_lin464} Item/Subitem: 31.16.2 | Código: 231546-7
+- **Anexo II, Tabela 76, linha 465** {#anexo2_tab76_lin465} Item/Subitem: 31.16.3 | Código: 231547-5
+- **Anexo II, Tabela 76, linha 466** {#anexo2_tab76_lin466} Item/Subitem: 31.16.4 | Código: 231548-3
+- **Anexo II, Tabela 76, linha 467** {#anexo2_tab76_lin467} Item/Subitem: 31.16.5 | Código: 231549-1
+- **Anexo II, Tabela 76, linha 468** {#anexo2_tab76_lin468} Item/Subitem: 31.16.6 | Código: 231550-5
+- **Anexo II, Tabela 76, linha 469** {#anexo2_tab76_lin469} Item/Subitem: 31.16.7, alínea "a" | Código: 231551-3
+- **Anexo II, Tabela 76, linha 470** {#anexo2_tab76_lin470} Item/Subitem: 31.16.7, alínea "b" | Código: 231552-1
+- **Anexo II, Tabela 76, linha 471** {#anexo2_tab76_lin471} Item/Subitem: 31.16.7, alínea "c" | Código: 231553-0
+- **Anexo II, Tabela 76, linha 472** {#anexo2_tab76_lin472} Item/Subitem: 31.16.7, alínea "d" | Código: 231554-8
+- **Anexo II, Tabela 76, linha 473** {#anexo2_tab76_lin473} Item/Subitem: 31.16.7, alínea "e" | Código: 231555-6
+- **Anexo II, Tabela 76, linha 474** {#anexo2_tab76_lin474} Item/Subitem: 31.16.8 | Código: 231556-4
+- **Anexo II, Tabela 76, linha 475** {#anexo2_tab76_lin475} Item/Subitem: 31.16.9 | Código: 231557-2
+- **Anexo II, Tabela 76, linha 476** {#anexo2_tab76_lin476} Item/Subitem: 31.17.1, alínea "a" | Código: 231558-0
+- **Anexo II, Tabela 76, linha 477** {#anexo2_tab76_lin477} Item/Subitem: 31.17.1, alínea "b" | Código: 231559-9
+- **Anexo II, Tabela 76, linha 478** {#anexo2_tab76_lin478} Item/Subitem: 31.17.1, alínea "c" | Código: 231560-2
+- **Anexo II, Tabela 76, linha 479** {#anexo2_tab76_lin479} Item/Subitem: 31.17.1, alínea "d" | Código: 231561-0
+- **Anexo II, Tabela 76, linha 480** {#anexo2_tab76_lin480} Item/Subitem: 31.17.1, alínea "e" | Código: 231562-9
+- **Anexo II, Tabela 76, linha 481** {#anexo2_tab76_lin481} Item/Subitem: 31.17.2, alínea "a", e 31.17.5.2 | Código: 231563-7
+- **Anexo II, Tabela 76, linha 482** {#anexo2_tab76_lin482} Item/Subitem: 31.17.2, alínea "b", e 31.17.5.2 | Código: 231564-5
+- **Anexo II, Tabela 76, linha 483** {#anexo2_tab76_lin483} Item/Subitem: 31.17.2, alínea "c", e 31.17.5.2 | Código: 231565-3
+- **Anexo II, Tabela 76, linha 484** {#anexo2_tab76_lin484} Item/Subitem: 31.17.2, alínea "d", e 31.17.5.2 | Código: 231566-1
+- **Anexo II, Tabela 76, linha 485** {#anexo2_tab76_lin485} Item/Subitem: 31.17.2, alínea "e", e 31.17.5.2 | Código: 231567-0
+- **Anexo II, Tabela 76, linha 486** {#anexo2_tab76_lin486} Item/Subitem: 31.17.2.1, alínea "a" | Código: 231568-8
+- **Anexo II, Tabela 76, linha 487** {#anexo2_tab76_lin487} Item/Subitem: 31.17.2.1, alínea "b" | Código: 231569-6
+- **Anexo II, Tabela 76, linha 488** {#anexo2_tab76_lin488} Item/Subitem: 31.17.2.1, alínea "c" | Código: 231570-0
+- **Anexo II, Tabela 76, linha 489** {#anexo2_tab76_lin489} Item/Subitem: 31.17.2.1.1 | Código: 231571-8
+- **Anexo II, Tabela 76, linha 490** {#anexo2_tab76_lin490} Item/Subitem: 31.17.3.1, alínea "a", 31.17.6.5 e 31.17.6.11 | Código: 231572-6
+- **Anexo II, Tabela 76, linha 491** {#anexo2_tab76_lin491} Item/Subitem: 31.17.3.1, alínea "b", 31.17.6.5 e 31.17.6.11 | Código: 231573-4
+- **Anexo II, Tabela 76, linha 492** {#anexo2_tab76_lin492} Item/Subitem: 31.17.3.1, alínea "c", 31.17.6.5 e 31.17.6.11 | Código: 231574-2
+- **Anexo II, Tabela 76, linha 493** {#anexo2_tab76_lin493} Item/Subitem: 31.17.3.1, alínea "d", 31.17.6.5 e 31.17.6.11 | Código: 231575-0
+- **Anexo II, Tabela 76, linha 494** {#anexo2_tab76_lin494} Item/Subitem: 31.17.3.2, 31.17.6.5 e 31.17.6.11 | Código: 231576-9
+- **Anexo II, Tabela 76, linha 495** {#anexo2_tab76_lin495} Item/Subitem: 31.17.3.3, alínea "a", 31.17.5.2, 31.17.5.3, 31.17.6.5 e 31.17.6.11 | Código: 231577-7
+- **Anexo II, Tabela 76, linha 496** {#anexo2_tab76_lin496} Item/Subitem: 31.17.3.3, alínea "b", 31.17.5.2, 31.17.5.3, 31.17.6.5 e 31.17.6.11 | Código: 231578-5
+- **Anexo II, Tabela 76, linha 497** {#anexo2_tab76_lin497} Item/Subitem: 31.17.3.3, alínea "c", 31.17.5.2, 31.17.5.3, 31.17.6.5 e 31.17.6.11 | Código: 231579-3
+- **Anexo II, Tabela 76, linha 498** {#anexo2_tab76_lin498} Item/Subitem: 31.17.3.3, alínea "d", 31.17.5.2, 31.17.5.3, 31.17.6.5 e 31.17.6.11 | Código: 231580-7
+- **Anexo II, Tabela 76, linha 499** {#anexo2_tab76_lin499} Item/Subitem: 31.17.3.3, alínea "e", 31.17.5.2, 31.17.5.3, 31.17.6.5 e 31.17.6.11 | Código: 231581-5
+- **Anexo II, Tabela 76, linha 500** {#anexo2_tab76_lin500} Item/Subitem: 31.17.3.3, alínea "f", 31.17.5.2, 31.17.5.3, 31.17.6.5 e 31.17.6.11 | Código: 231582-3
+- **Anexo II, Tabela 76, linha 501** {#anexo2_tab76_lin501} Item/Subitem: 31.17.3.3.1 e 31.17.3.3.1.1 | Código: 231583-1
+- **Anexo II, Tabela 76, linha 502** {#anexo2_tab76_lin502} Item/Subitem: 31.17.3.4, alínea "a", 31.17.6.5 e 31.17.6.11 | Código: 231584-0
+- **Anexo II, Tabela 76, linha 503** {#anexo2_tab76_lin503} Item/Subitem: 31.17.3.4, alínea "b", 31.17.6.5 e 31.17.6.11 | Código: 231585-8
+- **Anexo II, Tabela 76, linha 504** {#anexo2_tab76_lin504} Item/Subitem: 31.17.3.4, alínea "c", 31.17.6.5 e 31.17.6.11 | Código: 231586-6
+- **Anexo II, Tabela 76, linha 505** {#anexo2_tab76_lin505} Item/Subitem: 31.17.3.4, alínea "d", 31.17.6.5 e 31.17.6.11 | Código: 231587-4
+- **Anexo II, Tabela 76, linha 506** {#anexo2_tab76_lin506} Item/Subitem: 31.17.3.4.1, 31.17.6.5 e 31.17.6.11 | Código: 231588-2
+- **Anexo II, Tabela 76, linha 507** {#anexo2_tab76_lin507} Item/Subitem: 31.17.3.4.2, 31.17.6.5 e 31.17.6.11 | Código: 231589-0
+- **Anexo II, Tabela 76, linha 508** {#anexo2_tab76_lin508} Item/Subitem: 31.17.3.5, 31.17.6.5 e 31.17.6.11 | Código: 231590-4
+- **Anexo II, Tabela 76, linha 509** {#anexo2_tab76_lin509} Item/Subitem: 31.17.4.1, alínea "a", 31.17.5.4, 31.17.6.6 e 31.17.6.11 | Código: 231591-2
+- **Anexo II, Tabela 76, linha 510** {#anexo2_tab76_lin510} Item/Subitem: 31.17.4.1, alínea "b", 31.17.5.4, 31.17.6.6 e 31.17.6.11 | Código: 231592-0
+- **Anexo II, Tabela 76, linha 511** {#anexo2_tab76_lin511} Item/Subitem: 31.17.4.1, alínea "c", 31.17.5.4, 31.17.6.6 e 31.17.6.11 | Código: 231593-9
+- **Anexo II, Tabela 76, linha 512** {#anexo2_tab76_lin512} Item/Subitem: 31.17.4.1, alínea "d", 31.17.5.4, 31.17.6.6 e 31.17.6.11 | Código: 231594-7
+- **Anexo II, Tabela 76, linha 513** {#anexo2_tab76_lin513} Item/Subitem: 31.17.4.1, alínea "e", 31.17.5.4, 31.17.6.6 e 31.17.6.11 | Código: 231595-5
+- **Anexo II, Tabela 76, linha 514** {#anexo2_tab76_lin514} Item/Subitem: 31.17.4.1, alínea "f", 31.17.5.4, 31.17.6.6 e 31.17.6.11 | Código: 231596-3
+- **Anexo II, Tabela 76, linha 515** {#anexo2_tab76_lin515} Item/Subitem: 31.17.4.1, alínea "g", 31.17.5.4, 31.17.6.6 e 31.17.6.11 | Código: 231597-1
+- **Anexo II, Tabela 76, linha 516** {#anexo2_tab76_lin516} Item/Subitem: 31.17.5.1 | Código: 231598-0
+- **Anexo II, Tabela 76, linha 517** {#anexo2_tab76_lin517} Item/Subitem: 31.17.5.3, alínea "a" | Código: 231599-8
+- **Anexo II, Tabela 76, linha 518** {#anexo2_tab76_lin518} Item/Subitem: 31.17.5.3, alínea "b" | Código: 231600-5
+- **Anexo II, Tabela 76, linha 519** {#anexo2_tab76_lin519} Item/Subitem: 31.17.5.3, alínea "c" | Código: 231601-3
+- **Anexo II, Tabela 76, linha 520** {#anexo2_tab76_lin520} Item/Subitem: 31.17.5.3, alínea "d" | Código: 231602-1
+- **Anexo II, Tabela 76, linha 521** {#anexo2_tab76_lin521} Item/Subitem: 31.17.5.4 | Código: 231603-0
+- **Anexo II, Tabela 76, linha 522** {#anexo2_tab76_lin522} Item/Subitem: 31.17.5.5 | Código: 231604-8
+- **Anexo II, Tabela 76, linha 523** {#anexo2_tab76_lin523} Item/Subitem: 31.17.5.6 | Código: 231605-6
+- **Anexo II, Tabela 76, linha 524** {#anexo2_tab76_lin524} Item/Subitem: 31.17.6.1, alínea "a", e item 31.17.6.11 | Código: 231606-4
+- **Anexo II, Tabela 76, linha 525** {#anexo2_tab76_lin525} Item/Subitem: 31.17.6.1, alínea "b", e item 31.17.6.11 | Código: 231607-2
+- **Anexo II, Tabela 76, linha 526** {#anexo2_tab76_lin526} Item/Subitem: 31.17.6.1, alínea "c", e item 31.17.6.11 | Código: 231608-0
+- **Anexo II, Tabela 76, linha 527** {#anexo2_tab76_lin527} Item/Subitem: 31.17.6.1, alínea "d", e item 31.17.6.11 | Código: 231609-9
+- **Anexo II, Tabela 76, linha 528** {#anexo2_tab76_lin528} Item/Subitem: 31.17.6.1, alínea "e", e item 31.17.6.11 | Código: 231610-2
+- **Anexo II, Tabela 76, linha 529** {#anexo2_tab76_lin529} Item/Subitem: 31.17.6.1, alínea "f", e item 31.17.6.11 | Código: 231611-0
+- **Anexo II, Tabela 76, linha 530** {#anexo2_tab76_lin530} Item/Subitem: 31.17.6.1, alínea "g", e item 31.17.6.11 | Código: 231612-9
+- **Anexo II, Tabela 76, linha 531** {#anexo2_tab76_lin531} Item/Subitem: 31.17.6.1, alínea "h", e item 31.17.6.11 | Código: 231613-7
+- **Anexo II, Tabela 76, linha 532** {#anexo2_tab76_lin532} Item/Subitem: 31.17.6.1, alínea "i", e item 31.17.6.11 | Código: 231614-5
+- **Anexo II, Tabela 76, linha 533** {#anexo2_tab76_lin533} Item/Subitem: 31.17.6.2 e item 31.17.6.11 | Código: 231615-3
+- **Anexo II, Tabela 76, linha 534** {#anexo2_tab76_lin534} Item/Subitem: 31.17.6.3 e item 31.17.6.11 | Código: 231616-1
+- **Anexo II, Tabela 76, linha 535** {#anexo2_tab76_lin535} Item/Subitem: 31.17.6.4 e item 31.17.6.11 | Código: 231617-0
+- **Anexo II, Tabela 76, linha 536** {#anexo2_tab76_lin536} Item/Subitem: 31.17.6.7, alínea "a", e item 31.17.6.11 | Código: 231618-8
+- **Anexo II, Tabela 76, linha 537** {#anexo2_tab76_lin537} Item/Subitem: 31.17.6.7, alínea "b", e item 31.17.6.11 | Código: 231619-6
+- **Anexo II, Tabela 76, linha 538** {#anexo2_tab76_lin538} Item/Subitem: 31.17.6.7, alínea "c" | Código: 231620-0
+- **Anexo II, Tabela 76, linha 539** {#anexo2_tab76_lin539} Item/Subitem: 31.17.6.7, alínea "d" | Código: 231621-8
+- **Anexo II, Tabela 76, linha 540** {#anexo2_tab76_lin540} Item/Subitem: 31.17.6.8 e item 31.17.6.11 | Código: 231622-6
+- **Anexo II, Tabela 76, linha 541** {#anexo2_tab76_lin541} Item/Subitem: 31.17.6.9, alínea "a", e item 31.17.6.11 | Código: 231623-4
+- **Anexo II, Tabela 76, linha 542** {#anexo2_tab76_lin542} Item/Subitem: 31.17.6.9, alínea "b", e item 31.17.6.11 | Código: 231624-2
+- **Anexo II, Tabela 76, linha 543** {#anexo2_tab76_lin543} Item/Subitem: 31.17.6.10 e item 31.17.6.11 | Código: 231625-0
+- **Anexo II, Tabela 76, linha 544** {#anexo2_tab76_lin544} Item/Subitem: 31.17.7.1, alínea "a" | Código: 231626-9
+- **Anexo II, Tabela 76, linha 545** {#anexo2_tab76_lin545} Item/Subitem: 31.17.7.1, alínea "b" | Código: 231627-7
+- **Anexo II, Tabela 76, linha 546** {#anexo2_tab76_lin546} Item/Subitem: 31.17.7.1, alínea "c" | Código: 231628-5
+- **Anexo II, Tabela 76, linha 547** {#anexo2_tab76_lin547} Item/Subitem: 31.17.7.1, alínea "d" | Código: 231629-3
+- **Anexo II, Tabela 76, linha 548** {#anexo2_tab76_lin548} Item/Subitem: 31.17.7.1, alínea "e" | Código: 231630-7
+- **Anexo II, Tabela 76, linha 549** {#anexo2_tab76_lin549} Item/Subitem: 31.17.7.1, alínea "f" | Código: 231631-5
+- **Anexo II, Tabela 76, linha 550** {#anexo2_tab76_lin550} Item/Subitem: 31.17.7.1, alínea "g" | Código: 231632-3
+- **Anexo II, Tabela 76, linha 551** {#anexo2_tab76_lin551} Item/Subitem: 31.17.7.2 | Código: 231633-1
+- **Anexo II, Tabela 76, linha 552** {#anexo2_tab76_lin552} Item/Subitem: 31.17.7.3 | Código: 231634-0
+- **Anexo II, Tabela 76, linha 553** {#anexo2_tab76_lin553} Item/Subitem: 31.17.7.4 | Código: 231635-8
+- **Anexo II, Tabela 76, linha 554** {#anexo2_tab76_lin554} Item/Subitem: 31.17.8.1 | Código: 231636-6
+- **Anexo II, Tabela 76, linha 555** {#anexo2_tab76_lin555} Item/Subitem: 31.17.8.2 | Código: 231637-4
+- **Anexo II, Tabela 76, linha 556** {#anexo2_tab76_lin556} Item/Subitem: 31.17.8.3 | Código: 231638-2
+- **Anexo II, Tabela 76, linha 557** {#anexo2_tab76_lin557} Item/Subitem: 31.17.8.3.1, alínea "a" | Código: 231639-0
+- **Anexo II, Tabela 76, linha 558** {#anexo2_tab76_lin558} Item/Subitem: 31.17.8.3.1, alínea "b" | Código: 231640-4
+- **Anexo II, Tabela 76, linha 559** {#anexo2_tab76_lin559} Item/Subitem: 31.17.8.3.1, alínea "c" | Código: 231641-2
+- **Anexo II, Tabela 76, linha 560** {#anexo2_tab76_lin560} Item/Subitem: 31.17.8.3.2 | Código: 231642-0
+
+**Anexo II, Tabela 77** {#anexo2_tab77} [[norma-regulamentadora-federal-31-2005|NR-31]] - Anexo I (sanções nos termos do [[#ite28-3-2|item 28.3.2]])
+
+- **Anexo II, Tabela 77, linha 1** {#anexo2_tab77_lin1} Item/Subitem: 1 | Código: 231643-9
+- **Anexo II, Tabela 77, linha 2** {#anexo2_tab77_lin2} Item/Subitem: 3 | Código: 231644-7
+- **Anexo II, Tabela 77, linha 3** {#anexo2_tab77_lin3} Item/Subitem: 3.1.1 | Código: 231645-5
+- **Anexo II, Tabela 77, linha 4** {#anexo2_tab77_lin4} Item/Subitem: 4 | Código: 231646-3
+- **Anexo II, Tabela 77, linha 5** {#anexo2_tab77_lin5} Item/Subitem: 4.1 | Código: 231647-1
+- **Anexo II, Tabela 77, linha 6** {#anexo2_tab77_lin6} Item/Subitem: 4.2 | Código: 231648-0
+- **Anexo II, Tabela 77, linha 7** {#anexo2_tab77_lin7} Item/Subitem: 5 | Código: 231649-8
+- **Anexo II, Tabela 77, linha 8** {#anexo2_tab77_lin8} Item/Subitem: 6, alínea "a" | Código: 231650-1
+- **Anexo II, Tabela 77, linha 9** {#anexo2_tab77_lin9} Item/Subitem: 6, alínea "b" | Código: 231651-0
+- **Anexo II, Tabela 77, linha 10** {#anexo2_tab77_lin10} Item/Subitem: 6, alínea "c" | Código: 231652-8
+- **Anexo II, Tabela 77, linha 11** {#anexo2_tab77_lin11} Item/Subitem: 6, alínea "d" | Código: 231653-6
+- **Anexo II, Tabela 77, linha 12** {#anexo2_tab77_lin12} Item/Subitem: 6, alínea "e" | Código: 231654-4
+- **Anexo II, Tabela 77, linha 13** {#anexo2_tab77_lin13} Item/Subitem: 6.1 | Código: 231655-2
+- **Anexo II, Tabela 77, linha 14** {#anexo2_tab77_lin14} Item/Subitem: 6.2 | Código: 231656-0
+- **Anexo II, Tabela 77, linha 15** {#anexo2_tab77_lin15} Item/Subitem: 8.1 | Código: 231658-7
+- **Anexo II, Tabela 77, linha 16** {#anexo2_tab77_lin16} Item/Subitem: 8 | Código: 231657-9
+- **Anexo II, Tabela 77, linha 17** {#anexo2_tab77_lin17} Item/Subitem: 9 | Código: 231659-5
+- **Anexo II, Tabela 77, linha 18** {#anexo2_tab77_lin18} Item/Subitem: 10 | Código: 231660-9
+- **Anexo II, Tabela 77, linha 19** {#anexo2_tab77_lin19} Item/Subitem: 11 | Código: 231661-7
+- **Anexo II, Tabela 77, linha 20** {#anexo2_tab77_lin20} Item/Subitem: 11.1 | Código: 231662-5
+- **Anexo II, Tabela 77, linha 21** {#anexo2_tab77_lin21} Item/Subitem: 12, alínea "a" | Código: 231663-3
+- **Anexo II, Tabela 77, linha 22** {#anexo2_tab77_lin22} Item/Subitem: 12, alínea "b" | Código: 231664-1
+- **Anexo II, Tabela 77, linha 23** {#anexo2_tab77_lin23} Item/Subitem: 12.1 | Código: 231665-0
+- **Anexo II, Tabela 77, linha 24** {#anexo2_tab77_lin24} Item/Subitem: 13, alínea "a" | Código: 231666-8
+- **Anexo II, Tabela 77, linha 25** {#anexo2_tab77_lin25} Item/Subitem: 13, alínea "b" | Código: 231667-6
+- **Anexo II, Tabela 77, linha 26** {#anexo2_tab77_lin26} Item/Subitem: 13, alínea "c" | Código: 231668-4
+- **Anexo II, Tabela 77, linha 27** {#anexo2_tab77_lin27} Item/Subitem: 13, alínea "d" | Código: 231669-2
+- **Anexo II, Tabela 77, linha 28** {#anexo2_tab77_lin28} Item/Subitem: 13, alínea "e" | Código: 231670-6
+- **Anexo II, Tabela 77, linha 29** {#anexo2_tab77_lin29} Item/Subitem: 14, alínea "a" | Código: 231671-4
+- **Anexo II, Tabela 77, linha 30** {#anexo2_tab77_lin30} Item/Subitem: 14, alínea "b" | Código: 231672-2
+- **Anexo II, Tabela 77, linha 31** {#anexo2_tab77_lin31} Item/Subitem: 14, alínea "c" | Código: 231673-0
+- **Anexo II, Tabela 77, linha 32** {#anexo2_tab77_lin32} Item/Subitem: 14, alínea "d" | Código: 231674-9
+- **Anexo II, Tabela 77, linha 33** {#anexo2_tab77_lin33} Item/Subitem: 14, alínea "e" | Código: 231675-7
+- **Anexo II, Tabela 77, linha 34** {#anexo2_tab77_lin34} Item/Subitem: 14, alínea "f" | Código: 231676-5
+- **Anexo II, Tabela 77, linha 35** {#anexo2_tab77_lin35} Item/Subitem: 14, alínea "g" | Código: 231677-3
+- **Anexo II, Tabela 77, linha 36** {#anexo2_tab77_lin36} Item/Subitem: 15, alínea "a" | Código: 231678-1
+- **Anexo II, Tabela 77, linha 37** {#anexo2_tab77_lin37} Item/Subitem: 15, alínea "b" | Código: 231679-0
+- **Anexo II, Tabela 77, linha 38** {#anexo2_tab77_lin38} Item/Subitem: 15, alínea "c" | Código: 231680-3
+- **Anexo II, Tabela 77, linha 39** {#anexo2_tab77_lin39} Item/Subitem: 15, alínea "d" | Código: 231681-1
+- **Anexo II, Tabela 77, linha 40** {#anexo2_tab77_lin40} Item/Subitem: 15, alínea "e" | Código: 231682-0
+- **Anexo II, Tabela 77, linha 41** {#anexo2_tab77_lin41} Item/Subitem: 15, alínea "f" | Código: 231683-8
+- **Anexo II, Tabela 77, linha 42** {#anexo2_tab77_lin42} Item/Subitem: 15, alínea "g" | Código: 231684-6
+- **Anexo II, Tabela 77, linha 43** {#anexo2_tab77_lin43} Item/Subitem: 15, alínea "h" | Código: 231685-4
+- **Anexo II, Tabela 77, linha 44** {#anexo2_tab77_lin44} Item/Subitem: 15, alínea "i" | Código: 231686-2
+- **Anexo II, Tabela 77, linha 45** {#anexo2_tab77_lin45} Item/Subitem: 15, alínea "j" | Código: 231687-0
+- **Anexo II, Tabela 77, linha 46** {#anexo2_tab77_lin46} Item/Subitem: 15, alínea "k" | Código: 231688-9
+- **Anexo II, Tabela 77, linha 47** {#anexo2_tab77_lin47} Item/Subitem: 15, alínea "l" | Código: 231689-7
+- **Anexo II, Tabela 77, linha 48** {#anexo2_tab77_lin48} Item/Subitem: 15.1, caput | Código: 231690-0
+- **Anexo II, Tabela 77, linha 49** {#anexo2_tab77_lin49} Item/Subitem: 15.1, alínea "a" | Código: 231691-9
+- **Anexo II, Tabela 77, linha 50** {#anexo2_tab77_lin50} Item/Subitem: 15.1, alínea "b" | Código: 231692-7
+- **Anexo II, Tabela 77, linha 51** {#anexo2_tab77_lin51} Item/Subitem: 16 | Código: 231693-5
+- **Anexo II, Tabela 77, linha 52** {#anexo2_tab77_lin52} Item/Subitem: 17 | Código: 231694-3
+- **Anexo II, Tabela 77, linha 53** {#anexo2_tab77_lin53} Item/Subitem: 17.2 | Código: 231695-1
+- **Anexo II, Tabela 77, linha 54** {#anexo2_tab77_lin54} Item/Subitem: 18, alínea "a" | Código: 231697-8
+- **Anexo II, Tabela 77, linha 55** {#anexo2_tab77_lin55} Item/Subitem: 18, alínea "b" | Código: 231698-6
+- **Anexo II, Tabela 77, linha 56** {#anexo2_tab77_lin56} Item/Subitem: 18, alínea "c" | Código: 231699-4
+- **Anexo II, Tabela 77, linha 57** {#anexo2_tab77_lin57} Item/Subitem: 18, alínea "d" | Código: 231700-1
+- **Anexo II, Tabela 77, linha 58** {#anexo2_tab77_lin58} Item/Subitem: 18, alínea "e" | Código: 231701-0
+- **Anexo II, Tabela 77, linha 59** {#anexo2_tab77_lin59} Item/Subitem: 18, alínea "f" | Código: 231702-8
+- **Anexo II, Tabela 77, linha 60** {#anexo2_tab77_lin60} Item/Subitem: 18, caput | Código: 231696-0
+- **Anexo II, Tabela 77, linha 61** {#anexo2_tab77_lin61} Item/Subitem: 18.1 | Código: 231703-6
+- **Anexo II, Tabela 77, linha 62** {#anexo2_tab77_lin62} Item/Subitem: 18.2 | Código: 231704-4
+- **Anexo II, Tabela 77, linha 63** {#anexo2_tab77_lin63} Item/Subitem: 19 | Código: 231705-2
+- **Anexo II, Tabela 77, linha 64** {#anexo2_tab77_lin64} Item/Subitem: 19.1 | Código: 231706-0
+
+**Anexo II, Tabela 78** {#anexo2_tab78} [[norma-regulamentadora-federal-32-2005|NR-32]] *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 78, linha 1** {#anexo2_tab78_lin1} Item/Subitem: 32.2.2.1, inciso I | Código: 132489-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 2** {#anexo2_tab78_lin2} Item/Subitem: 32.2.2.1, inciso I, alínea "a" | Código: 132498-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 3** {#anexo2_tab78_lin3} Item/Subitem: 32.2.2.1, inciso I, alínea "b" | Código: 132499-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 4** {#anexo2_tab78_lin4} Item/Subitem: 32.2.2.1, inciso I, alínea "c" | Código: 132500-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 5** {#anexo2_tab78_lin5} Item/Subitem: 32.2.2.1, inciso I, alínea "d" | Código: 132501-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 6** {#anexo2_tab78_lin6} Item/Subitem: 32.2.2.1, inciso I, alínea "e" | Código: 132502-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 7** {#anexo2_tab78_lin7} Item/Subitem: 32.2.2.1, inciso I, alínea "f" | Código: 132503-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 8** {#anexo2_tab78_lin8} Item/Subitem: 32.2.2.1, inciso II | Código: 132382-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 9** {#anexo2_tab78_lin9} Item/Subitem: 32.2.2.1, inciso II, alínea "a" | Código: 132504-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 10** {#anexo2_tab78_lin10} Item/Subitem: 32.2.2.1, inciso II, alínea "b" | Código: 132505-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 11** {#anexo2_tab78_lin11} Item/Subitem: 32.2.2.1, inciso II, alínea "c" | Código: 132506-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 12** {#anexo2_tab78_lin12} Item/Subitem: 32.2.2.1, inciso II, alínea "d" | Código: 132507-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 13** {#anexo2_tab78_lin13} Item/Subitem: 32.2.2.1, inciso II, alínea "e" | Código: 132508-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 14** {#anexo2_tab78_lin14} Item/Subitem: 32.2.2.2, alínea "a" | Código: 132509-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 15** {#anexo2_tab78_lin15} Item/Subitem: 32.2.2.2, alínea "b" | Código: 132510-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 16** {#anexo2_tab78_lin16} Item/Subitem: 32.2.2.3 | Código: 132511-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 17** {#anexo2_tab78_lin17} Item/Subitem: 32.2.3.1, alínea "a" | Código: 132512-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 18** {#anexo2_tab78_lin18} Item/Subitem: 32.2.3.1, alínea "b" | Código: 132513-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 19** {#anexo2_tab78_lin19} Item/Subitem: 32.2.3.1, alínea "c" | Código: 132514-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 20** {#anexo2_tab78_lin20} Item/Subitem: 32.2.3.1, alínea "d" | Código: 132515-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 21** {#anexo2_tab78_lin21} Item/Subitem: 32.2.3.1, alínea "e" | Código: 132516-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 22** {#anexo2_tab78_lin22} Item/Subitem: 32.2.3.2 | Código: 132394-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 23** {#anexo2_tab78_lin23} Item/Subitem: 32.2.3.3, alínea "a" | Código: 132517-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 24** {#anexo2_tab78_lin24} Item/Subitem: 32.2.3.3, alínea "b" | Código: 132518-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 25** {#anexo2_tab78_lin25} Item/Subitem: 32.2.3.3, alínea "c" | Código: 132519-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 26** {#anexo2_tab78_lin26} Item/Subitem: 32.2.3.3, alínea "d" | Código: 132520-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 27** {#anexo2_tab78_lin27} Item/Subitem: 32.2.3.3, alínea "e" | Código: 132521-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 28** {#anexo2_tab78_lin28} Item/Subitem: 32.2.3.3, alínea "f" | Código: 132522-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 29** {#anexo2_tab78_lin29} Item/Subitem: 32.2.3.3, alínea "g" | Código: 132523-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 30** {#anexo2_tab78_lin30} Item/Subitem: 32.2.3.4 | Código: 132395-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 31** {#anexo2_tab78_lin31} Item/Subitem: 32.2.3.5 | Código: 132033-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 32** {#anexo2_tab78_lin32} Item/Subitem: 32.2.4.1 | Código: 132491-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 33** {#anexo2_tab78_lin33} Item/Subitem: 32.2.4.1.1 | Código: 132492-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 34** {#anexo2_tab78_lin34} Item/Subitem: 32.2.4.2 | Código: 132036-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 35** {#anexo2_tab78_lin35} Item/Subitem: 32.2.4.3 | Código: 132524-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 36** {#anexo2_tab78_lin36} Item/Subitem: 32.2.4.3.1 | Código: 132525-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 37** {#anexo2_tab78_lin37} Item/Subitem: 32.2.4.3.2 | Código: 132039-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 38** {#anexo2_tab78_lin38} Item/Subitem: 32.2.4.4 | Código: 132040-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 39** {#anexo2_tab78_lin39} Item/Subitem: 32.2.4.5, alínea "a" | Código: 132041-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 40** {#anexo2_tab78_lin40} Item/Subitem: 32.2.4.5, alínea "b" | Código: 132526-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 41** {#anexo2_tab78_lin41} Item/Subitem: 32.2.4.5, alínea "c" | Código: 132527-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 42** {#anexo2_tab78_lin42} Item/Subitem: 32.2.4.5, alínea "d" | Código: 132044-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 43** {#anexo2_tab78_lin43} Item/Subitem: 32.2.4.5, alínea "e" | Código: 132528-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 44** {#anexo2_tab78_lin44} Item/Subitem: 32.2.4.6 | Código: 132529-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 45** {#anexo2_tab78_lin45} Item/Subitem: 32.2.4.6.1 | Código: 132530-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 46** {#anexo2_tab78_lin46} Item/Subitem: 32.2.4.6.2 | Código: 132398-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 47** {#anexo2_tab78_lin47} Item/Subitem: 32.2.4.6.3 | Código: 132531-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 48** {#anexo2_tab78_lin48} Item/Subitem: 32.2.4.6.4 | Código: 132399-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 49** {#anexo2_tab78_lin49} Item/Subitem: 32.2.4.7 | Código: 132051-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 50** {#anexo2_tab78_lin50} Item/Subitem: 32.2.4.8, alínea "a" | Código: 132532-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 51** {#anexo2_tab78_lin51} Item/Subitem: 32.2.4.8, alínea "b" | Código: 132533-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 52** {#anexo2_tab78_lin52} Item/Subitem: 32.2.4.9, alínea "a" | Código: 132535-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 53** {#anexo2_tab78_lin53} Item/Subitem: 32.2.4.9, alínea "b" | Código: 132536-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 54** {#anexo2_tab78_lin54} Item/Subitem: 32.2.4.9, alínea "c" | Código: 132537-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 55** {#anexo2_tab78_lin55} Item/Subitem: 32.2.4.9 | Código: 132534-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 56** {#anexo2_tab78_lin56} Item/Subitem: 32.2.4.9.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 132538-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 57** {#anexo2_tab78_lin57} Item/Subitem: 32.2.4.9.2 | Código: 132539-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 58** {#anexo2_tab78_lin58} Item/Subitem: 32.2.4.10 | Código: 132540-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 59** {#anexo2_tab78_lin59} Item/Subitem: 32.2.4.10.1 | Código: 132541-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 60** {#anexo2_tab78_lin60} Item/Subitem: 32.2.4.12 | Código: 132405-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 61** {#anexo2_tab78_lin61} Item/Subitem: 32.2.4.13 | Código: 132406-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 62** {#anexo2_tab78_lin62} Item/Subitem: 32.2.4.13.1 | Código: 132542-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 63** {#anexo2_tab78_lin63} Item/Subitem: 32.2.4.15 | Código: 132071-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 64** {#anexo2_tab78_lin64} Item/Subitem: 32.2.4.16 | Código: 132436-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 65** {#anexo2_tab78_lin65} Item/Subitem: 32.2.4.16.2 | Código: 132437-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 66** {#anexo2_tab78_lin66} Item/Subitem: 32.2.4.17.1 | Código: 132543-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 67** {#anexo2_tab78_lin67} Item/Subitem: 32.2.4.17.2 | Código: 132544-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 68** {#anexo2_tab78_lin68} Item/Subitem: 32.2.4.17.3 | Código: 132545-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 69** {#anexo2_tab78_lin69} Item/Subitem: 32.2.4.17.4 | Código: 132546-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 70** {#anexo2_tab78_lin70} Item/Subitem: 32.2.4.17.5 | Código: 132547-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 71** {#anexo2_tab78_lin71} Item/Subitem: 32.2.4.17.6 | Código: 132548-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 72** {#anexo2_tab78_lin72} Item/Subitem: 32.2.4.17.7 | Código: 132549-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 73** {#anexo2_tab78_lin73} Item/Subitem: 32.3.1 | Código: 132407-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 74** {#anexo2_tab78_lin74} Item/Subitem: 32.3.2 | Código: 132080-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 75** {#anexo2_tab78_lin75} Item/Subitem: 32.3.3 | Código: 132081-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 76** {#anexo2_tab78_lin76} Item/Subitem: 32.3.4.1 | Código: 132493-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 77** {#anexo2_tab78_lin77} Item/Subitem: 32.3.4.1.1, alíneas "a", "b", "c", "d" e "e" | Código: 132083-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 78** {#anexo2_tab78_lin78} Item/Subitem: 32.3.4.1.2 | Código: 132408-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 79** {#anexo2_tab78_lin79} Item/Subitem: 32.3.5.1 | Código: 132090-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 80** {#anexo2_tab78_lin80} Item/Subitem: 32.3.6.1 | Código: 132550-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 81** {#anexo2_tab78_lin81} Item/Subitem: 32.3.6.1.1, alíneas "a", "b" e "c" | Código: 132551-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 82** {#anexo2_tab78_lin82} Item/Subitem: 32.3.7.1 | Código: 132552-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 83** {#anexo2_tab78_lin83} Item/Subitem: 32.3.7.1.1 | Código: 132553-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 84** {#anexo2_tab78_lin84} Item/Subitem: 32.3.7.1.3, alínea "a" | Código: 132554-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 85** {#anexo2_tab78_lin85} Item/Subitem: 32.3.7.1.3, alínea "b" | Código: 132555-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 86** {#anexo2_tab78_lin86} Item/Subitem: 32.3.7.1.3, alínea "c" | Código: 132556-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 87** {#anexo2_tab78_lin87} Item/Subitem: 32.3.7.1.3, alínea "d" | Código: 132557-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 88** {#anexo2_tab78_lin88} Item/Subitem: 32.3.7.1.3, alínea "e" | Código: 132558-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 89** {#anexo2_tab78_lin89} Item/Subitem: 32.3.7.1.3, alínea "f" | Código: 132559-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 90** {#anexo2_tab78_lin90} Item/Subitem: 32.3.7.2 | Código: 132103-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 91** {#anexo2_tab78_lin91} Item/Subitem: 32.3.7.3 | Código: 132104-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 92** {#anexo2_tab78_lin92} Item/Subitem: 32.3.7.4 | Código: 132105-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 93** {#anexo2_tab78_lin93} Item/Subitem: 32.3.7.5 | Código: 132106-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 94** {#anexo2_tab78_lin94} Item/Subitem: 32.3.7.6 | Código: 132560-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 95** {#anexo2_tab78_lin95} Item/Subitem: 32.3.7.6.1 | Código: 132561-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 96** {#anexo2_tab78_lin96} Item/Subitem: 32.3.8.1 | Código: 132562-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 97** {#anexo2_tab78_lin97} Item/Subitem: 32.3.8.1.1 | Código: 132563-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 98** {#anexo2_tab78_lin98} Item/Subitem: 32.3.8.2, alínea "a" | Código: 132564-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 99** {#anexo2_tab78_lin99} Item/Subitem: 32.3.8.2, alínea "b" | Código: 132565-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 100** {#anexo2_tab78_lin100} Item/Subitem: 32.3.8.2, alínea "c" | Código: 132566-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 101** {#anexo2_tab78_lin101} Item/Subitem: 32.3.8.2, alínea "d" | Código: 132567-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 102** {#anexo2_tab78_lin102} Item/Subitem: 32.3.8.2, alínea "e" | Código: 132568-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 103** {#anexo2_tab78_lin103} Item/Subitem: 32.3.8.2, alínea "f" | Código: 132569-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 104** {#anexo2_tab78_lin104} Item/Subitem: 32.3.8.2, alínea "g" | Código: 132570-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 105** {#anexo2_tab78_lin105} Item/Subitem: 32.3.8.2, alínea "h" | Código: 132571-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 106** {#anexo2_tab78_lin106} Item/Subitem: 32.3.8.2, alínea "i" | Código: 132572-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 107** {#anexo2_tab78_lin107} Item/Subitem: 32.3.8.2, alínea "j" | Código: 132573-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 108** {#anexo2_tab78_lin108} Item/Subitem: 32.3.8.3 | Código: 132121-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 109** {#anexo2_tab78_lin109} Item/Subitem: 32.3.8.4, alíneas "a", "b", "c" e "d" | Código: 132412-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 110** {#anexo2_tab78_lin110} Item/Subitem: 32.3.9.2 | Código: 132494-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 111** {#anexo2_tab78_lin111} Item/Subitem: 32.3.9.3.1 | Código: 132574-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 112** {#anexo2_tab78_lin112} Item/Subitem: 32.3.9.3.2 | Código: 132575-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 113** {#anexo2_tab78_lin113} Item/Subitem: 32.3.9.3.2.1 | Código: 132576-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 114** {#anexo2_tab78_lin114} Item/Subitem: 32.3.9.3.3 | Código: 132131-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 115** {#anexo2_tab78_lin115} Item/Subitem: 32.3.9.3.4 | Código: 132495-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 116** {#anexo2_tab78_lin116} Item/Subitem: 32.3.9.4.1, alínea "a" | Código: 132577-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 117** {#anexo2_tab78_lin117} Item/Subitem: 32.3.9.4.1, alínea "b" | Código: 132578-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 118** {#anexo2_tab78_lin118} Item/Subitem: 32.3.9.4.1, alínea "c" | Código: 132579-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 119** {#anexo2_tab78_lin119} Item/Subitem: 32.3.9.4.1, alínea "d" | Código: 132580-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 120** {#anexo2_tab78_lin120} Item/Subitem: 32.3.9.4.1 | Código: 132133-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 121** {#anexo2_tab78_lin121} Item/Subitem: 32.3.9.4.2, alínea "a" | Código: 132581-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 122** {#anexo2_tab78_lin122} Item/Subitem: 32.3.9.4.2, alínea "b" | Código: 132582-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 123** {#anexo2_tab78_lin123} Item/Subitem: 32.3.9.4.2, alínea "c" | Código: 132583-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 124** {#anexo2_tab78_lin124} Item/Subitem: 32.3.9.4.2, alínea "d" | Código: 132584-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 125** {#anexo2_tab78_lin125} Item/Subitem: 32.3.9.4.2, alínea "e" | Código: 132585-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 126** {#anexo2_tab78_lin126} Item/Subitem: 32.3.9.4.2, alínea "f" | Código: 132586-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 127** {#anexo2_tab78_lin127} Item/Subitem: 32.3.9.4.3 | Código: 132587-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 128** {#anexo2_tab78_lin128} Item/Subitem: 32.3.9.4.3.1 | Código: 132588-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 129** {#anexo2_tab78_lin129} Item/Subitem: 32.3.9.4.4 | Código: 132146-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 130** {#anexo2_tab78_lin130} Item/Subitem: 32.3.9.4.5, alínea "a" | Código: 132589-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 131** {#anexo2_tab78_lin131} Item/Subitem: 32.3.9.4.5, alínea "b" | Código: 132590-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 132** {#anexo2_tab78_lin132} Item/Subitem: 32.3.9.4.5 | Código: 132147-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 133** {#anexo2_tab78_lin133} Item/Subitem: 32.3.9.4.5.1, alínea "a" | Código: 132591-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 134** {#anexo2_tab78_lin134} Item/Subitem: 32.3.9.4.5.1, alínea "b" | Código: 132592-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 135** {#anexo2_tab78_lin135} Item/Subitem: 32.3.9.4.5.1, alínea "c" | Código: 132593-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 136** {#anexo2_tab78_lin136} Item/Subitem: 32.3.9.4.5.1, alínea "d" | Código: 132594-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 137** {#anexo2_tab78_lin137} Item/Subitem: 32.3.9.4.5.1, alínea "e" | Código: 132595-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 138** {#anexo2_tab78_lin138} Item/Subitem: 32.3.9.4.5.1, alínea "f" | Código: 132596-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 139** {#anexo2_tab78_lin139} Item/Subitem: 32.3.9.4.6, alínea "a" | Código: 132597-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 140** {#anexo2_tab78_lin140} Item/Subitem: 32.3.9.4.6, alínea "b" | Código: 132598-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 141** {#anexo2_tab78_lin141} Item/Subitem: 32.3.9.4.6, alínea "c" | Código: 132599-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 142** {#anexo2_tab78_lin142} Item/Subitem: 32.3.9.4.6, alínea "d" | Código: 132600-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 143** {#anexo2_tab78_lin143} Item/Subitem: 32.3.9.4.6, alínea "e" | Código: 132601-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 144** {#anexo2_tab78_lin144} Item/Subitem: 32.3.9.4.6, alínea "f" | Código: 132602-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 145** {#anexo2_tab78_lin145} Item/Subitem: 32.3.9.4.7, alínea "a" | Código: 132162-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 146** {#anexo2_tab78_lin146} Item/Subitem: 32.3.9.4.7, alínea "b" | Código: 132163-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 147** {#anexo2_tab78_lin147} Item/Subitem: 32.3.9.4.8, alínea "a" | Código: 132164-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 148** {#anexo2_tab78_lin148} Item/Subitem: 32.3.9.4.8, alínea "b" | Código: 132165-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 149** {#anexo2_tab78_lin149} Item/Subitem: 32.3.9.4.9.2 | Código: 132166-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 150** {#anexo2_tab78_lin150} Item/Subitem: 32.3.9.4.9.3 | Código: 132167-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 151** {#anexo2_tab78_lin151} Item/Subitem: 32.3.10.1, alíneas "a", "b", "c" e "d" | Código: 132603-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 152** {#anexo2_tab78_lin152} Item/Subitem: 32.3.10.1.1 | Código: 132604-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 153** {#anexo2_tab78_lin153} Item/Subitem: 32.4.2 | Código: 132605-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 154** {#anexo2_tab78_lin154} Item/Subitem: 32.4.2.1, alínea "a" | Código: 132606-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 155** {#anexo2_tab78_lin155} Item/Subitem: 32.4.2.1, alínea "b" | Código: 132607-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 156** {#anexo2_tab78_lin156} Item/Subitem: 32.4.2.1, alínea "c" | Código: 132608-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 157** {#anexo2_tab78_lin157} Item/Subitem: 32.4.2.1, alínea "d" | Código: 132609-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 158** {#anexo2_tab78_lin158} Item/Subitem: 32.4.2.1, alínea "e" | Código: 132610-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 159** {#anexo2_tab78_lin159} Item/Subitem: 32.4.3, alínea "a" | Código: 132611-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 160** {#anexo2_tab78_lin160} Item/Subitem: 32.4.3, alínea "b" | Código: 132612-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 161** {#anexo2_tab78_lin161} Item/Subitem: 32.4.3, alínea "c" | Código: 132613-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 162** {#anexo2_tab78_lin162} Item/Subitem: 32.4.3, alínea "d" | Código: 132614-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 163** {#anexo2_tab78_lin163} Item/Subitem: 32.4.3, alínea "e" | Código: 132615-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 164** {#anexo2_tab78_lin164} Item/Subitem: 32.4.4 | Código: 132185-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 165** {#anexo2_tab78_lin165} Item/Subitem: 32.4.5 | Código: 132616-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 166** {#anexo2_tab78_lin166} Item/Subitem: 32.4.5.1 | Código: 132617-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 167** {#anexo2_tab78_lin167} Item/Subitem: 32.4.5.2 | Código: 132618-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 168** {#anexo2_tab78_lin168} Item/Subitem: 32.4.5.3 | Código: 132619-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 169** {#anexo2_tab78_lin169} Item/Subitem: 32.4.5.4 | Código: 132620-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 170** {#anexo2_tab78_lin170} Item/Subitem: 32.4.5.5 | Código: 132621-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 171** {#anexo2_tab78_lin171} Item/Subitem: 32.4.5.6 | Código: 132622-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 172** {#anexo2_tab78_lin172} Item/Subitem: 32.4.6, alínea "a" | Código: 132623-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 173** {#anexo2_tab78_lin173} Item/Subitem: 32.4.6, alínea "b" | Código: 132624-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 174** {#anexo2_tab78_lin174} Item/Subitem: 32.4.6, alínea "c" | Código: 132625-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 175** {#anexo2_tab78_lin175} Item/Subitem: 32.4.6, alínea "d" | Código: 132626-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 176** {#anexo2_tab78_lin176} Item/Subitem: 32.4.6, alínea "e" | Código: 132627-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 177** {#anexo2_tab78_lin177} Item/Subitem: 32.4.6, alínea "f" | Código: 132628-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 178** {#anexo2_tab78_lin178} Item/Subitem: 32.4.7, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i" e "j" | Código: 132629-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 179** {#anexo2_tab78_lin179} Item/Subitem: 32.4.7.1 | Código: 132630-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 180** {#anexo2_tab78_lin180} Item/Subitem: 32.4.8 | Código: 132211-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 181** {#anexo2_tab78_lin181} Item/Subitem: 32.4.9 | Código: 132631-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 182** {#anexo2_tab78_lin182} Item/Subitem: 32.4.9.1 | Código: 132632-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 183** {#anexo2_tab78_lin183} Item/Subitem: 32.4.9.2, alínea "a", | Código: 132633-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 184** {#anexo2_tab78_lin184} Item/Subitem: 32.4.9.2, alínea "b" | Código: 132634-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 185** {#anexo2_tab78_lin185} Item/Subitem: 32.4.9.2, alínea "c" | Código: 132635-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 186** {#anexo2_tab78_lin186} Item/Subitem: 32.4.9.3 | Código: 132636-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 187** {#anexo2_tab78_lin187} Item/Subitem: 32.4.9.4 | Código: 132637-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 188** {#anexo2_tab78_lin188} Item/Subitem: 32.4.10 | Código: 132219-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 189** {#anexo2_tab78_lin189} Item/Subitem: 32.4.11 | Código: 132220-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 190** {#anexo2_tab78_lin190} Item/Subitem: 32.4.12 | Código: 132638-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 191** {#anexo2_tab78_lin191} Item/Subitem: 32.4.12, alínea "a" | Código: 132639-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 192** {#anexo2_tab78_lin192} Item/Subitem: 32.4.12, alínea "b" | Código: 132640-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 193** {#anexo2_tab78_lin193} Item/Subitem: 32.4.12, alínea "c" | Código: 132641-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 194** {#anexo2_tab78_lin194} Item/Subitem: 32.4.12, alínea "d" | Código: 132642-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 195** {#anexo2_tab78_lin195} Item/Subitem: 32.4.12, alínea "e" | Código: 132643-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 196** {#anexo2_tab78_lin196} Item/Subitem: 32.4.12, alínea "f" | Código: 132644-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 197** {#anexo2_tab78_lin197} Item/Subitem: 32.4.12, alínea "g" | Código: 132645-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 198** {#anexo2_tab78_lin198} Item/Subitem: 32.4.13.1 | Código: 132646-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 199** {#anexo2_tab78_lin199} Item/Subitem: 32.4.13.2, alínea "a" | Código: 132647-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 200** {#anexo2_tab78_lin200} Item/Subitem: 32.4.13.2, alínea "b" | Código: 132648-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 201** {#anexo2_tab78_lin201} Item/Subitem: 32.4.13.2, alínea "c" | Código: 132649-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 202** {#anexo2_tab78_lin202} Item/Subitem: 32.4.13.2.1, alínea "a" | Código: 132650-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 203** {#anexo2_tab78_lin203} Item/Subitem: 32.4.13.2.1, alínea "b" | Código: 132651-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 204** {#anexo2_tab78_lin204} Item/Subitem: 32.4.13.2.2, alínea "a" | Código: 132652-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 205** {#anexo2_tab78_lin205} Item/Subitem: 32.4.13.2.2, alínea "b" | Código: 132653-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 206** {#anexo2_tab78_lin206} Item/Subitem: 32.4.13.3 | Código: 132654-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 207** {#anexo2_tab78_lin207} Item/Subitem: 32.4.13.4 | Código: 132655-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 208** {#anexo2_tab78_lin208} Item/Subitem: 32.4.13.5 | Código: 132656-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 209** {#anexo2_tab78_lin209} Item/Subitem: 32.4.13.6, alínea "a" | Código: 132657-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 210** {#anexo2_tab78_lin210} Item/Subitem: 32.4.13.6, alínea "b" | Código: 132658-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 211** {#anexo2_tab78_lin211} Item/Subitem: 32.4.13.6, alínea "c" | Código: 132659-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 212** {#anexo2_tab78_lin212} Item/Subitem: 32.4.13.6, alínea "d" | Código: 132660-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 213** {#anexo2_tab78_lin213} Item/Subitem: 32.4.13.7, alínea "a" | Código: 132661-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 214** {#anexo2_tab78_lin214} Item/Subitem: 32.4.13.7, alínea "b" | Código: 132662-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 215** {#anexo2_tab78_lin215} Item/Subitem: 32.4.13.7, alínea "c" | Código: 132663-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 216** {#anexo2_tab78_lin216} Item/Subitem: 32.4.13.7, alínea "d" | Código: 132664-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 217** {#anexo2_tab78_lin217} Item/Subitem: 32.4.13.7, alínea "e" | Código: 132665-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 218** {#anexo2_tab78_lin218} Item/Subitem: 32.4.13.7, alínea "f" | Código: 132666-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 219** {#anexo2_tab78_lin219} Item/Subitem: 32.4.14.1, alínea "a" | Código: 132667-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 220** {#anexo2_tab78_lin220} Item/Subitem: 32.4.14.1, alínea "b" | Código: 132668-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 221** {#anexo2_tab78_lin221} Item/Subitem: 32.4.14.2.1 | Código: 132669-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 222** {#anexo2_tab78_lin222} Item/Subitem: 32.4.14.2.2 | Código: 132670-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 223** {#anexo2_tab78_lin223} Item/Subitem: 32.4.14.2.3 | Código: 132671-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 224** {#anexo2_tab78_lin224} Item/Subitem: 32.4.14.2.4 | Código: 132672-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 225** {#anexo2_tab78_lin225} Item/Subitem: 32.4.14.2.5 | Código: 132673-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 226** {#anexo2_tab78_lin226} Item/Subitem: 32.4.14.2.6 | Código: 132674-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 227** {#anexo2_tab78_lin227} Item/Subitem: 32.4.14.2.7 | Código: 132675-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 228** {#anexo2_tab78_lin228} Item/Subitem: 32.4.15.1 e 32.4.16.2 | Código: 132676-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 229** {#anexo2_tab78_lin229} Item/Subitem: 32.4.15.2, alínea "a", e 32.4.16.2 | Código: 132677-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 230** {#anexo2_tab78_lin230} Item/Subitem: 32.4.15.2, alínea "b", e 32.4.16.2 | Código: 132678-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 231** {#anexo2_tab78_lin231} Item/Subitem: 32.4.15.3, alínea "a", e 32.4.16.2 | Código: 132679-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 232** {#anexo2_tab78_lin232} Item/Subitem: 32.4.15.3, alínea "b", e 32.4.16.2 | Código: 132680-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 233** {#anexo2_tab78_lin233} Item/Subitem: 32.4.15.3.1 e 32.4.16.2 | Código: 132681-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 234** {#anexo2_tab78_lin234} Item/Subitem: 32.4.15.3.2 e 32.4.16.2 | Código: 132682-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 235** {#anexo2_tab78_lin235} Item/Subitem: 32.4.15.4, alínea "a", e 32.4.16.2 | Código: 132683-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 236** {#anexo2_tab78_lin236} Item/Subitem: 32.4.15.4, alínea "b", e 32.4.16.2 | Código: 132684-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 237** {#anexo2_tab78_lin237} Item/Subitem: 32.4.15.5 | Código: 132685-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 238** {#anexo2_tab78_lin238} Item/Subitem: 32.4.15.6 | Código: 132686-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 239** {#anexo2_tab78_lin239} Item/Subitem: 32.4.15.7 | Código: 132687-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 240** {#anexo2_tab78_lin240} Item/Subitem: 32.4.15.8, alínea "a", e 32.4.16.2 | Código: 132688-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 241** {#anexo2_tab78_lin241} Item/Subitem: 32.4.15.8, alínea "b", e 32.4.16.2 | Código: 132689-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 242** {#anexo2_tab78_lin242} Item/Subitem: 32.4.15.8, alínea "c", e 32.4.16.2 | Código: 132690-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 243** {#anexo2_tab78_lin243} Item/Subitem: 32.4.15.8, alínea "d", e 32.4.16.2 | Código: 132691-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 244** {#anexo2_tab78_lin244} Item/Subitem: 32.4.15.8.1 | Código: 132692-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 245** {#anexo2_tab78_lin245} Item/Subitem: 32.4.16.1, alínea "a" | Código: 132693-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 246** {#anexo2_tab78_lin246} Item/Subitem: 32.4.16.1, alínea "b" | Código: 132694-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 247** {#anexo2_tab78_lin247} Item/Subitem: 32.4.16.1, alínea "c" | Código: 132695-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 248** {#anexo2_tab78_lin248} Item/Subitem: 32.5.1, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 132423-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 249** {#anexo2_tab78_lin249} Item/Subitem: 32.5.2 | Código: 132696-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 250** {#anexo2_tab78_lin250} Item/Subitem: 32.5.2, alínea "a" | Código: 132697-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 251** {#anexo2_tab78_lin251} Item/Subitem: 32.5.2, alínea "b" | Código: 132698-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 252** {#anexo2_tab78_lin252} Item/Subitem: 32.5.2, alínea "c" | Código: 132699-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 253** {#anexo2_tab78_lin253} Item/Subitem: 32.5.2, alínea "d" | Código: 132700-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 254** {#anexo2_tab78_lin254} Item/Subitem: 32.5.3 | Código: 132701-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 255** {#anexo2_tab78_lin255} Item/Subitem: 32.5.3, alínea "a" | Código: 132702-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 256** {#anexo2_tab78_lin256} Item/Subitem: 32.5.3, alínea "b" | Código: 132703-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 257** {#anexo2_tab78_lin257} Item/Subitem: 32.5.3, alínea "c" | Código: 132704-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 258** {#anexo2_tab78_lin258} Item/Subitem: 32.5.3, alínea "d" | Código: 132705-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 259** {#anexo2_tab78_lin259} Item/Subitem: 32.5.3.2 | Código: 132706-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 260** {#anexo2_tab78_lin260} Item/Subitem: 32.5.3.2.1 | Código: 132707-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 261** {#anexo2_tab78_lin261} Item/Subitem: 32.5.4 | Código: 132300-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 262** {#anexo2_tab78_lin262} Item/Subitem: 32.5.5 | Código: 132301-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 263** {#anexo2_tab78_lin263} Item/Subitem: 32.5.6, inciso I, alínea "a", e 32.5.8.1 | Código: 132708-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 264** {#anexo2_tab78_lin264} Item/Subitem: 32.5.6, inciso I, alínea "b", e 32.5.8.1 | Código: 132709-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 265** {#anexo2_tab78_lin265} Item/Subitem: 32.5.6, inciso I, alínea "c", e 32.5.8.1 | Código: 132710-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 266** {#anexo2_tab78_lin266} Item/Subitem: 32.5.6, inciso I, alínea "d", e 32.5.8.1 | Código: 132711-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 267** {#anexo2_tab78_lin267} Item/Subitem: 32.5.6, inciso I, alínea "e", e 32.5.8.1 | Código: 132712-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 268** {#anexo2_tab78_lin268} Item/Subitem: 32.5.6, inciso I, alínea "f", e 32.5.8.1 | Código: 132713-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 269** {#anexo2_tab78_lin269} Item/Subitem: 32.5.6, inciso II | Código: 132714-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 270** {#anexo2_tab78_lin270} Item/Subitem: 32.5.6, inciso III, e 32.5.8.1 | Código: 132715-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 271** {#anexo2_tab78_lin271} Item/Subitem: 32.5.6, inciso IV, e 32.5.8.1 | Código: 132716-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 272** {#anexo2_tab78_lin272} Item/Subitem: 32.5.6, inciso V, e 32.5.8.1 | Código: 132717-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 273** {#anexo2_tab78_lin273} Item/Subitem: 32.5.7, alínea "a" | Código: 132718-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 274** {#anexo2_tab78_lin274} Item/Subitem: 32.5.7, alínea "b" | Código: 132719-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 275** {#anexo2_tab78_lin275} Item/Subitem: 32.5.7.1 | Código: 132720-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 276** {#anexo2_tab78_lin276} Item/Subitem: 32.5.8 | Código: 132721-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 277** {#anexo2_tab78_lin277} Item/Subitem: 32.5.8.1 | Código: 132722-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 278** {#anexo2_tab78_lin278} Item/Subitem: 32.5.9 | Código: 132317-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 279** {#anexo2_tab78_lin279} Item/Subitem: 32.6.2, alínea "a" | Código: 132723-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 280** {#anexo2_tab78_lin280} Item/Subitem: 32.6.2, alínea "b" | Código: 132724-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 281** {#anexo2_tab78_lin281} Item/Subitem: 32.6.2, alínea "c" | Código: 132725-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 282** {#anexo2_tab78_lin282} Item/Subitem: 32.6.2, alínea "d" | Código: 132726-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 283** {#anexo2_tab78_lin283} Item/Subitem: 32.6.2, alínea "e" | Código: 132727-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 284** {#anexo2_tab78_lin284} Item/Subitem: 32.6.2, alínea "f" | Código: 132728-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 285** {#anexo2_tab78_lin285} Item/Subitem: 32.6.2, alínea "g" | Código: 132729-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 286** {#anexo2_tab78_lin286} Item/Subitem: 32.6.3 | Código: 132730-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 287** {#anexo2_tab78_lin287} Item/Subitem: 32.7.1 | Código: 132731-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 288** {#anexo2_tab78_lin288} Item/Subitem: 32.7.2 | Código: 132732-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 289** {#anexo2_tab78_lin289} Item/Subitem: 32.7.2.1 | Código: 132733-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 290** {#anexo2_tab78_lin290} Item/Subitem: 32.7.3, alínea "a" | Código: 132734-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 291** {#anexo2_tab78_lin291} Item/Subitem: 32.7.3, alínea "b" | Código: 132735-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 292** {#anexo2_tab78_lin292} Item/Subitem: 32.7.3, alínea "c" | Código: 132736-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 293** {#anexo2_tab78_lin293} Item/Subitem: 32.7.4 | Código: 132737-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 294** {#anexo2_tab78_lin294} Item/Subitem: 32.8.1 | Código: 132738-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 295** {#anexo2_tab78_lin295} Item/Subitem: 32.8.1.1 | Código: 132739-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 296** {#anexo2_tab78_lin296} Item/Subitem: 32.8.2, alínea "a" | Código: 132740-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 297** {#anexo2_tab78_lin297} Item/Subitem: 32.8.2, alínea "b" | Código: 132741-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 298** {#anexo2_tab78_lin298} Item/Subitem: 32.8.2, alínea "c" | Código: 132742-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 299** {#anexo2_tab78_lin299} Item/Subitem: 32.8.2, alínea "d" | Código: 132743-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 300** {#anexo2_tab78_lin300} Item/Subitem: 32.9.1, alíneas "a", "b", "c", "d" e "e" | Código: 132339-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 301** {#anexo2_tab78_lin301} Item/Subitem: 32.9.2 | Código: 132744-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 302** {#anexo2_tab78_lin302} Item/Subitem: 32.9.2.1 | Código: 132745-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 303** {#anexo2_tab78_lin303} Item/Subitem: 32.9.3 | Código: 132746-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 304** {#anexo2_tab78_lin304} Item/Subitem: 32.9.3.1 | Código: 132747-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 305** {#anexo2_tab78_lin305} Item/Subitem: 32.9.3.3 | Código: 132748-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 306** {#anexo2_tab78_lin306} Item/Subitem: 32.9.4 | Código: 132350-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 307** {#anexo2_tab78_lin307} Item/Subitem: 32.9.5 | Código: 132351-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 308** {#anexo2_tab78_lin308} Item/Subitem: 32.9.6 | Código: 132352-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 309** {#anexo2_tab78_lin309} Item/Subitem: 32.10.1, alínea "a" | Código: 132749-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 310** {#anexo2_tab78_lin310} Item/Subitem: 32.10.1, alínea "b" | Código: 132750-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 311** {#anexo2_tab78_lin311} Item/Subitem: 32.10.1, alínea "c" | Código: 132751-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 312** {#anexo2_tab78_lin312} Item/Subitem: 32.10.1, alínea "d" | Código: 132752-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 313** {#anexo2_tab78_lin313} Item/Subitem: 32.10.2 | Código: 132497-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 314** {#anexo2_tab78_lin314} Item/Subitem: 32.10.3 | Código: 132359-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 315** {#anexo2_tab78_lin315} Item/Subitem: 32.10.4 | Código: 132360-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 316** {#anexo2_tab78_lin316} Item/Subitem: 32.10.5 | Código: 132361-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 317** {#anexo2_tab78_lin317} Item/Subitem: 32.10.6 | Código: 132362-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 318** {#anexo2_tab78_lin318} Item/Subitem: 32.10.7 | Código: 132363-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 319** {#anexo2_tab78_lin319} Item/Subitem: 32.10.8 | Código: 132364-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 320** {#anexo2_tab78_lin320} Item/Subitem: 32.10.9 | Código: 132365-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 321** {#anexo2_tab78_lin321} Item/Subitem: 32.10.10 | Código: 132366-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 322** {#anexo2_tab78_lin322} Item/Subitem: 32.10.11 | Código: 132367-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 323** {#anexo2_tab78_lin323} Item/Subitem: 32.10.12, alínea "a" | Código: 132753-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 324** {#anexo2_tab78_lin324} Item/Subitem: 32.10.12, alínea "b" | Código: 132754-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 325** {#anexo2_tab78_lin325} Item/Subitem: 32.10.13 | Código: 132370-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 78, linha 326** {#anexo2_tab78_lin326} Item/Subitem: 32.10.14 | Código: 132371-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 78, linha 327** {#anexo2_tab78_lin327} Item/Subitem: 32.10.15, alínea "a" | Código: 132755-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 328** {#anexo2_tab78_lin328} Item/Subitem: 32.10.15, alínea "b" | Código: 132756-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 78, linha 329** {#anexo2_tab78_lin329} Item/Subitem: 32.10.16 | Código: 132374-1 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 79** {#anexo2_tab79} [[norma-regulamentadora-federal-33-2006|NR-33]]
+
+- **Anexo II, Tabela 79, linha 1** {#anexo2_tab79_lin1} Item/Subitem: 33.3.1, alínea "c", 33.3.4 alíneas "a", "b", "c", "d", "e", "f", "g" e "h", 33.3.4.1, alíneas "a", "b", "c", "d" e "f", e 33.3.4.1.1 | Código: 133101-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 2** {#anexo2_tab79_lin2} Item/Subitem: 33.3.1, alínea "d", 33.5.13.1 e 33.5.13.2 | Código: 133116-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 3** {#anexo2_tab79_lin3} Item/Subitem: 33.3.1, alínea "g" | Código: 133099-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 4** {#anexo2_tab79_lin4} Item/Subitem: 33.3.1, alínea "h", e 33.5.20.3 | Código: 133134-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 5** {#anexo2_tab79_lin5} Item/Subitem: 33.3.1, alínea "i" | Código: 133100-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 6** {#anexo2_tab79_lin6} Item/Subitem: 33.3.1, alíneas "a" e "b" | Código: 133098-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 7** {#anexo2_tab79_lin7} Item/Subitem: 33.4.1.1, alíneas "a", "b' e "c" | Código: 133102-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 8** {#anexo2_tab79_lin8} Item/Subitem: 33.4.1.2, alíneas "a", "b" e "c" | Código: 133103-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 9** {#anexo2_tab79_lin9} Item/Subitem: 33.4.2, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 133104-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 10** {#anexo2_tab79_lin10} Item/Subitem: 33.4.3, alíneas "a" e "b" | Código: 133105-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 11** {#anexo2_tab79_lin11} Item/Subitem: 33.4.3, alínea "c" | Código: 133106-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 12** {#anexo2_tab79_lin12} Item/Subitem: 33.5 | Código: 133107-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 13** {#anexo2_tab79_lin13} Item/Subitem: 33.5.2, alíneas "a", "b" e "c", e 33.5.3 | Código: 133108-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 14** {#anexo2_tab79_lin14} Item/Subitem: 33.5.4 | Código: 133109-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 15** {#anexo2_tab79_lin15} Item/Subitem: 33.5.5, 33.5.6, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" e 33.5.21.5 | Código: 133142-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 16** {#anexo2_tab79_lin16} Item/Subitem: 33.5.7.1 | Código: 133143-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 17** {#anexo2_tab79_lin17} Item/Subitem: 33.5.7.2, alíneas "a" e "b" | Código: 133110-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 18** {#anexo2_tab79_lin18} Item/Subitem: 33.5.7.2.1, alíneas "a" e "b" | Código: 133111-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 19** {#anexo2_tab79_lin19} Item/Subitem: 33.5.8, 33.5.9 e 33.5.9.1 | Código: 133112-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 79, linha 20** {#anexo2_tab79_lin20} Item/Subitem: 33.5.10 | Código: 133113-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 21** {#anexo2_tab79_lin21} Item/Subitem: 33.5.11, 33.5.12.1, alíneas "a", "b", "c", "d", "e", "f" e "g", e 33.5.12.1.1 | Código: 133115-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 22** {#anexo2_tab79_lin22} Item/Subitem: 33.5.11, alíneas "a", "b", "c" e "d" | Código: 133114-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 23** {#anexo2_tab79_lin23} Item/Subitem: 33.5.13.4 | Código: 133117-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 24** {#anexo2_tab79_lin24} Item/Subitem: 33.5.14.1, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l" e "m" | Código: 133118-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 25** {#anexo2_tab79_lin25} Item/Subitem: 33.5.14.2, alíneas "a", "b", "c" e "d" | Código: 133119-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 26** {#anexo2_tab79_lin26} Item/Subitem: 33.5.14.3 | Código: 133120-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 27** {#anexo2_tab79_lin27} Item/Subitem: 33.5.14.4 | Código: 133121-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 28** {#anexo2_tab79_lin28} Item/Subitem: 33.5.15.1 | Código: 133122-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 29** {#anexo2_tab79_lin29} Item/Subitem: 33.5.15.3 | Código: 133123-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 30** {#anexo2_tab79_lin30} Item/Subitem: 33.5.15.4, alíneas "a", "b", "c", "d", "e", "f" e "g" e 33.5.15.6 | Código: 133124-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 31** {#anexo2_tab79_lin31} Item/Subitem: 33.5.15.5 e 33.5.15.5.1 | Código: 133125-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 32** {#anexo2_tab79_lin32} Item/Subitem: 33.5.16.1 | Código: 133126-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 33** {#anexo2_tab79_lin33} Item/Subitem: 33.5.16.2, alíneas "a" e "b" | Código: 133127-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 34** {#anexo2_tab79_lin34} Item/Subitem: 33.5.16.3 | Código: 133128-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 35** {#anexo2_tab79_lin35} Item/Subitem: 33.5.17.1 | Código: 133129-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 36** {#anexo2_tab79_lin36} Item/Subitem: 33.5.17.2 | Código: 133130-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 79, linha 37** {#anexo2_tab79_lin37} Item/Subitem: 33.5.18.1 | Código: 133131-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 38** {#anexo2_tab79_lin38} Item/Subitem: 33.5.19.1 e 33.5.19.2 | Código: 133132-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 39** {#anexo2_tab79_lin39} Item/Subitem: 33.5.20.1 e 33.5.20.2, alíneas "a", "b", "c", "d" e "e" | Código: 133133-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 40** {#anexo2_tab79_lin40} Item/Subitem: 33.5.21.1, alíneas "a", "b" e "c" | Código: 133135-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 41** {#anexo2_tab79_lin41} Item/Subitem: 33.5.21.2, alíneas "a", "b" e "c" | Código: 133136-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 42** {#anexo2_tab79_lin42} Item/Subitem: 33.5.21.3 | Código: 133137-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 43** {#anexo2_tab79_lin43} Item/Subitem: 33.5.21.4 | Código: 133138-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 44** {#anexo2_tab79_lin44} Item/Subitem: 33.5.21.5 | Código: 133139-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 79, linha 45** {#anexo2_tab79_lin45} Item/Subitem: 33.7.1, alíneas "a", "b", "c" e "d" | Código: 133141-8 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 80** {#anexo2_tab80} [[norma-regulamentadora-federal-33-2006|NR-33]] - ANEXO III
+
+- **Anexo II, Tabela 80, linha 1** {#anexo2_tab80_lin1} Item/Subitem: 33.6.1, 33.6.2, 33.6.3, 33.6.4 e 33.6.5 e Anexo III | Código: 133140- | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 81** {#anexo2_tab81} [[norma-regulamentadora-federal-34-2011|NR-34]]
+
+- **Anexo II, Tabela 81, linha 1** {#anexo2_tab81_lin1} Item/Subitem: 34.2.1, alínea "a" | Código: 134002-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 2** {#anexo2_tab81_lin2} Item/Subitem: 34.2.1, alínea "b" | Código: 134003-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 3** {#anexo2_tab81_lin3} Item/Subitem: 34.2.1, alínea "c" | Código: 134004-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 4** {#anexo2_tab81_lin4} Item/Subitem: 34.2.1, alínea "d" | Código: 134005-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 5** {#anexo2_tab81_lin5} Item/Subitem: 34.2.1, alínea "e" | Código: 134006-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 6** {#anexo2_tab81_lin6} Item/Subitem: 34.2.1, alínea "f" | Código: 134007-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 7** {#anexo2_tab81_lin7} Item/Subitem: 34.2.1, alínea "g" | Código: 134008-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 8** {#anexo2_tab81_lin8} Item/Subitem: 34.2.2 | Código: 134009-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 9** {#anexo2_tab81_lin9} Item/Subitem: 34.3.4, 34.3.4.1 e 34.3.4.2 | Código: 134586-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 10** {#anexo2_tab81_lin10} Item/Subitem: 34.3.5 | Código: 134013-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 11** {#anexo2_tab81_lin11} Item/Subitem: 34.3.5.1, 34.3.5.2, 34.3.5.3 e 34.3.6 | Código: 134587-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 12** {#anexo2_tab81_lin12} Item/Subitem: 34.4.1 | Código: 134677-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 13** {#anexo2_tab81_lin13} Item/Subitem: 34.4.2, alíneas "a", "b", "c" e "d" | Código: 134588-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 14** {#anexo2_tab81_lin14} Item/Subitem: 34.4.3 | Código: 134023-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 15** {#anexo2_tab81_lin15} Item/Subitem: 34.5.2.1, alíneas "a", "b" e "c" | Código: 134589-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 16** {#anexo2_tab81_lin16} Item/Subitem: 34.5.3.1, alíneas "a", "b", "c" e "d" | Código: 134590-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 17** {#anexo2_tab81_lin17} Item/Subitem: 34.5.4.1, alíneas "a" e "b" | Código: 134591-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 18** {#anexo2_tab81_lin18} Item/Subitem: 34.5.4.2 | Código: 134033-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 19** {#anexo2_tab81_lin19} Item/Subitem: 34.5.4.3 | Código: 134034-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 20** {#anexo2_tab81_lin20} Item/Subitem: 34.5.5.1, alíneas "a", "b" e "c" | Código: 134592-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 21** {#anexo2_tab81_lin21} Item/Subitem: 34.5.5.2 | Código: 134038-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 22** {#anexo2_tab81_lin22} Item/Subitem: 34.5.5.3 | Código: 134039-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 23** {#anexo2_tab81_lin23} Item/Subitem: 34.5.5.4, alíneas "a" e "b" | Código: 134593-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 24** {#anexo2_tab81_lin24} Item/Subitem: 34.5.5.5 | Código: 134042-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 25** {#anexo2_tab81_lin25} Item/Subitem: 34.5.5.6, alíneas "a", "b", "c" e "d" | Código: 134594-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 26** {#anexo2_tab81_lin26} Item/Subitem: 34.5.5.7 | Código: 134047-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 27** {#anexo2_tab81_lin27} Item/Subitem: 34.5.5.8 | Código: 134048-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 28** {#anexo2_tab81_lin28} Item/Subitem: 34.5.5.9 | Código: 134049-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 29** {#anexo2_tab81_lin29} Item/Subitem: 34.5.5.10 | Código: 134050-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 30** {#anexo2_tab81_lin30} Item/Subitem: 34.5.6.1 | Código: 134051-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 31** {#anexo2_tab81_lin31} Item/Subitem: 34.5.6.2 | Código: 134052-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 32** {#anexo2_tab81_lin32} Item/Subitem: 34.5.6.3 e 34.5.6.4 | Código: 134595-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 33** {#anexo2_tab81_lin33} Item/Subitem: 34.5.8 | Código: 134055-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 34** {#anexo2_tab81_lin34} Item/Subitem: 34.5.9 | Código: 134056-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 35** {#anexo2_tab81_lin35} Item/Subitem: 34.5.10 e 34.5.10.1 | Código: 134596-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 36** {#anexo2_tab81_lin36} Item/Subitem: 34.6.2.1, alíneas "a", "b", "c", "d" e "e" | Código: 134597-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 37** {#anexo2_tab81_lin37} Item/Subitem: 34.6.2.2, alíneas "a" e "b" | Código: 134598-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 38** {#anexo2_tab81_lin38} Item/Subitem: 34.6.3.1 | Código: 134417-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 39** {#anexo2_tab81_lin39} Item/Subitem: 34.6.3.2 | Código: 134418-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 40** {#anexo2_tab81_lin40} Item/Subitem: 34.6.3.3 | Código: 134419-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 41** {#anexo2_tab81_lin41} Item/Subitem: 34.6.3.4 | Código: 134420-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 42** {#anexo2_tab81_lin42} Item/Subitem: 34.6.3.5 | Código: 134421-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 43** {#anexo2_tab81_lin43} Item/Subitem: 34.6.3.6, alíneas "a", "b", "c", "d" e "e", 34.6.3.7 e 34.6.3.8 | Código: 134599-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 44** {#anexo2_tab81_lin44} Item/Subitem: 34.6.3.9 | Código: 134430-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 45** {#anexo2_tab81_lin45} Item/Subitem: 34.6.3.10 | Código: 134431-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 46** {#anexo2_tab81_lin46} Item/Subitem: 34.6.3.11, alíneas "a" e "b" | Código: 134600-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 47** {#anexo2_tab81_lin47} Item/Subitem: 34.6.3.12, 34.6.3.13, 34.6.3.14, 34.6.3.15 e 34.6.3.16 | Código: 134601-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 48** {#anexo2_tab81_lin48} Item/Subitem: 34.6.4.1, 34.6.4.2, 34.6.4.3, 34.6.4.4 e 34.6.4.5 | Código: 134602-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 49** {#anexo2_tab81_lin49} Item/Subitem: 34.6.5.1, 34.6.5.2 e 34.6.5.3 | Código: 134603-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 50** {#anexo2_tab81_lin50} Item/Subitem: 34.6.5.4 | Código: 134447-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 51** {#anexo2_tab81_lin51} Item/Subitem: 34.6.5.5, 34.6.5.6 e 34.6.5.7 | Código: 134604-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 52** {#anexo2_tab81_lin52} Item/Subitem: 34.6.5.8, 34.6.5.9 e 34.6.5.10 | Código: 134605-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 53** {#anexo2_tab81_lin53} Item/Subitem: 34.6.5.12 | Código: 134454-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 54** {#anexo2_tab81_lin54} Item/Subitem: 34.6.5.13, alíneas "a", "b" e "c" | Código: 134606-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 55** {#anexo2_tab81_lin55} Item/Subitem: 34.6.5.14 | Código: 134458-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 56** {#anexo2_tab81_lin56} Item/Subitem: 34.6.5.15 | Código: 134459-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 57** {#anexo2_tab81_lin57} Item/Subitem: 34.6.5.16 | Código: 134460-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 58** {#anexo2_tab81_lin58} Item/Subitem: 34.6.5.17 | Código: 134461-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 59** {#anexo2_tab81_lin59} Item/Subitem: 34.6.5.18 | Código: 134462-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 60** {#anexo2_tab81_lin60} Item/Subitem: 34.6.5.19 | Código: 134463-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 61** {#anexo2_tab81_lin61} Item/Subitem: 34.6.5.20 | Código: 134464-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 62** {#anexo2_tab81_lin62} Item/Subitem: 34.6.5.21 | Código: 134465-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 63** {#anexo2_tab81_lin63} Item/Subitem: 34.6.5.22 | Código: 134466-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 64** {#anexo2_tab81_lin64} Item/Subitem: 34.6.5.23 | Código: 134467-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 65** {#anexo2_tab81_lin65} Item/Subitem: 34.6.5.24 | Código: 134468-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 66** {#anexo2_tab81_lin66} Item/Subitem: 34.6.5.25 | Código: 134469-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 67** {#anexo2_tab81_lin67} Item/Subitem: 34.6.6.1 | Código: 134470-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 68** {#anexo2_tab81_lin68} Item/Subitem: 34.6.6.2 | Código: 134471-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 69** {#anexo2_tab81_lin69} Item/Subitem: 34.6.6.3 | Código: 134472-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 70** {#anexo2_tab81_lin70} Item/Subitem: 34.6.6.4 | Código: 134473-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 71** {#anexo2_tab81_lin71} Item/Subitem: 34.6.6.5 | Código: 134474-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 72** {#anexo2_tab81_lin72} Item/Subitem: 34.6.6.6, 34.6.6.7 e 34.6.6.8 | Código: 134607-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 73** {#anexo2_tab81_lin73} Item/Subitem: 34.6.6.9 | Código: 134478-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 74** {#anexo2_tab81_lin74} Item/Subitem: 34.6.6.9.1, alíneas "a" e "b" | Código: 134608-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 75** {#anexo2_tab81_lin75} Item/Subitem: 34.6.6.10 | Código: 134481-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 76** {#anexo2_tab81_lin76} Item/Subitem: 34.6.7.1, alíneas "a", "b", "c" e "d", 34.6.7.1.1 e 34.6.7.1.2, alíneas "a" e "b" | Código: 134609-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 77** {#anexo2_tab81_lin77} Item/Subitem: 34.7.1 | Código: 134568-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 78** {#anexo2_tab81_lin78} Item/Subitem: 34.7.2 | Código: 134569-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 79** {#anexo2_tab81_lin79} Item/Subitem: 34.7.3 | Código: 134570-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 80** {#anexo2_tab81_lin80} Item/Subitem: 34.7.4 | Código: 134571-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 81** {#anexo2_tab81_lin81} Item/Subitem: 34.7.5, alíneas "a", "b", "c", "d" e "e", e 34.7.6 | Código: 134610-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 82** {#anexo2_tab81_lin82} Item/Subitem: 34.7.7 e 34.7.8, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 134676-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 83** {#anexo2_tab81_lin83} Item/Subitem: 34.7.8.1 | Código: 134575-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 84** {#anexo2_tab81_lin84} Item/Subitem: 34.7.9 | Código: 134576-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 85** {#anexo2_tab81_lin85} Item/Subitem: 34.7.9.1 | Código: 134577-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 86** {#anexo2_tab81_lin86} Item/Subitem: 34.7.10 (Port. nº 1.758/26) | Código: 134578-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 87** {#anexo2_tab81_lin87} Item/Subitem: 34.7.10.1, alínea "a" | Código: 134579-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 88** {#anexo2_tab81_lin88} Item/Subitem: 34.7.10.1, alínea "b" | Código: 134580-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 89** {#anexo2_tab81_lin89} Item/Subitem: 34.7.10.2, alínea "a" | Código: 134581-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 90** {#anexo2_tab81_lin90} Item/Subitem: 34.7.10.2, alínea "b" | Código: 134582-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 91** {#anexo2_tab81_lin91} Item/Subitem: 34.7.11 | Código: 134583-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 92** {#anexo2_tab81_lin92} Item/Subitem: 34.7.12 | Código: 134584-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 93** {#anexo2_tab81_lin93} Item/Subitem: 34.7.12.1 | Código: 134585-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 94** {#anexo2_tab81_lin94} Item/Subitem: 34.8.1 e 34.8.1.1 | Código: 134613-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 95** {#anexo2_tab81_lin95} Item/Subitem: 34.8.1.2 | Código: 134185-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 96** {#anexo2_tab81_lin96} Item/Subitem: 34.8.2 | Código: 134186-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 97** {#anexo2_tab81_lin97} Item/Subitem: 34.8.3 | Código: 134187-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 98** {#anexo2_tab81_lin98} Item/Subitem: 34.8.4, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i" e "j" | Código: 134614-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 99** {#anexo2_tab81_lin99} Item/Subitem: 34.8.5 | Código: 134198-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 100** {#anexo2_tab81_lin100} Item/Subitem: 34.8.6 | Código: 134199-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 101** {#anexo2_tab81_lin101} Item/Subitem: 34.8.7 | Código: 134200-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 102** {#anexo2_tab81_lin102} Item/Subitem: 34.8.8 | Código: 134201-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 103** {#anexo2_tab81_lin103} Item/Subitem: 34.8.9 | Código: 134202-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 104** {#anexo2_tab81_lin104} Item/Subitem: 34.8.10 | Código: 134203-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 105** {#anexo2_tab81_lin105} Item/Subitem: 34.8.11 e 34.8.11.1 | Código: 134615-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 106** {#anexo2_tab81_lin106} Item/Subitem: 34.8.12 | Código: 134206-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 107** {#anexo2_tab81_lin107} Item/Subitem: 34.8.13 | Código: 134207-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 108** {#anexo2_tab81_lin108} Item/Subitem: 34.9.1, alíneas "a", "b", "c", "d", "e" e "f | Código: 134616-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 109** {#anexo2_tab81_lin109} Item/Subitem: 34.9.2 | Código: 134214-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 110** {#anexo2_tab81_lin110} Item/Subitem: 34.9.3 | Código: 134215-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 111** {#anexo2_tab81_lin111} Item/Subitem: 34.9.4 | Código: 134216-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 112** {#anexo2_tab81_lin112} Item/Subitem: 34.9.4.1 | Código: 134217-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 113** {#anexo2_tab81_lin113} Item/Subitem: 34.9.4.2 | Código: 134218-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 114** {#anexo2_tab81_lin114} Item/Subitem: 34.9.5 | Código: 134219-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 115** {#anexo2_tab81_lin115} Item/Subitem: 34.9.5.1 | Código: 134567-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 116** {#anexo2_tab81_lin116} Item/Subitem: 34.9.6, 34.9.7, 34.9.8, 34.9.9 | Código: 134617-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 117** {#anexo2_tab81_lin117} Item/Subitem: 34.9.10 | Código: 134225-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 118** {#anexo2_tab81_lin118} Item/Subitem: 34.9.11 | Código: 134226-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 119** {#anexo2_tab81_lin119} Item/Subitem: 34.9.12 | Código: 134227-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 120** {#anexo2_tab81_lin120} Item/Subitem: 34.9.13 | Código: 134228-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 121** {#anexo2_tab81_lin121} Item/Subitem: 34.9.14 | Código: 134229-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 122** {#anexo2_tab81_lin122} Item/Subitem: 34.9.15 | Código: 134230-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 123** {#anexo2_tab81_lin123} Item/Subitem: 34.9.16 | Código: 134231-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 124** {#anexo2_tab81_lin124} Item/Subitem: 34.9.17 | Código: 134232-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 125** {#anexo2_tab81_lin125} Item/Subitem: 34.10.1 | Código: 134233-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 126** {#anexo2_tab81_lin126} Item/Subitem: 34.10.2 | Código: 134234-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 127** {#anexo2_tab81_lin127} Item/Subitem: 34.10.3, alíneas "a", "b", "c", "d", "e" e "f" | Código: 134618-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 128** {#anexo2_tab81_lin128} Item/Subitem: 34.10.4 | Código: 134241-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 129** {#anexo2_tab81_lin129} Item/Subitem: 34.10.5 | Código: 134242-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 130** {#anexo2_tab81_lin130} Item/Subitem: 34.10.6, alíneas "a", "b" e "c", e 34.10.6.1, alíneas "a", "b" e "c" | Código: 134619-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 131** {#anexo2_tab81_lin131} Item/Subitem: 34.10.6.2 | Código: 134249-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 132** {#anexo2_tab81_lin132} Item/Subitem: 34.10.7 | Código: 134250-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 133** {#anexo2_tab81_lin133} Item/Subitem: 34.10.8 | Código: 134251-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 134** {#anexo2_tab81_lin134} Item/Subitem: 34.10.9 | Código: 134252-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 135** {#anexo2_tab81_lin135} Item/Subitem: 34.10.10 | Código: 134253-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 136** {#anexo2_tab81_lin136} Item/Subitem: 34.10.11, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n" e "o" | Código: 134620-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 137** {#anexo2_tab81_lin137} Item/Subitem: 34.10.12 | Código: 134269-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 138** {#anexo2_tab81_lin138} Item/Subitem: 34.10.12.1 | Código: 134270-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 139** {#anexo2_tab81_lin139} Item/Subitem: 34.10.13, alíneas "a", "b", "c" e "d" | Código: 134621-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 140** {#anexo2_tab81_lin140} Item/Subitem: 34.10.14 | Código: 134275-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 141** {#anexo2_tab81_lin141} Item/Subitem: 34.10.15, alíneas "a", "b", "c" e "d" | Código: 134622-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 142** {#anexo2_tab81_lin142} Item/Subitem: 34.10.16 | Código: 134280-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 143** {#anexo2_tab81_lin143} Item/Subitem: 34.10.17, 34.10.18, 34.10.18.1, 34.10.19 e 34.10.20 | Código: 134623-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 144** {#anexo2_tab81_lin144} Item/Subitem: 34.10.21 | Código: 134286-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 145** {#anexo2_tab81_lin145} Item/Subitem: 34.10.22 | Código: 134287-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 146** {#anexo2_tab81_lin146} Item/Subitem: 34.11.1 | Código: 134516-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 147** {#anexo2_tab81_lin147} Item/Subitem: 34.11.2, 34.11.3 e 34.11.4 | Código: 134624-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 148** {#anexo2_tab81_lin148} Item/Subitem: 34.11.5 | Código: 134520-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 149** {#anexo2_tab81_lin149} Item/Subitem: 34.11.5.1 | Código: 134521-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 150** {#anexo2_tab81_lin150} Item/Subitem: 34.11.6 | Código: 134522-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 151** {#anexo2_tab81_lin151} Item/Subitem: 34.11.7 | Código: 134523-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 152** {#anexo2_tab81_lin152} Item/Subitem: 34.11.8 | Código: 134524-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 153** {#anexo2_tab81_lin153} Item/Subitem: 34.11.9 | Código: 134525-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 154** {#anexo2_tab81_lin154} Item/Subitem: 34.11.10 | Código: 134526-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 155** {#anexo2_tab81_lin155} Item/Subitem: 34.11.11 | Código: 134527-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 156** {#anexo2_tab81_lin156} Item/Subitem: 34.11.12, alíneas "a" e "b" | Código: 134625-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 157** {#anexo2_tab81_lin157} Item/Subitem: 34.11.13 | Código: 134530-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 158** {#anexo2_tab81_lin158} Item/Subitem: 34.11.14, 34.11.14.1 e 34.11.15 | Código: 134626-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 159** {#anexo2_tab81_lin159} Item/Subitem: 34.11.16, 34.11.16.1 e 34.11.16.2 | Código: 134627-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 160** {#anexo2_tab81_lin160} Item/Subitem: 34.11.17 | Código: 134536-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 161** {#anexo2_tab81_lin161} Item/Subitem: 34.11.18, alíneas "a", "b" e "c" | Código: 134628-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 162** {#anexo2_tab81_lin162} Item/Subitem: 34.11.19 | Código: 134540-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 163** {#anexo2_tab81_lin163} Item/Subitem: 34.11.20 | Código: 134541-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 164** {#anexo2_tab81_lin164} Item/Subitem: 34.11.21, alíneas "a" e "b" | Código: 134629-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 165** {#anexo2_tab81_lin165} Item/Subitem: 34.11.22, alíneas "a", "b" e "c" | Código: 134630-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 166** {#anexo2_tab81_lin166} Item/Subitem: 34.11.23 | Código: 134545-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 167** {#anexo2_tab81_lin167} Item/Subitem: 34.11.24 e 34.11.25 | Código: 134631-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 168** {#anexo2_tab81_lin168} Item/Subitem: 34.11.25.1 | Código: 134632-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 169** {#anexo2_tab81_lin169} Item/Subitem: 34.11.25.1.1, alíneas "a" e "b" | Código: 134633-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 170** {#anexo2_tab81_lin170} Item/Subitem: 34.11.26 | Código: 134549-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 171** {#anexo2_tab81_lin171} Item/Subitem: 34.11.27, 34.11.28 e 34.11.29 | Código: 134634-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 172** {#anexo2_tab81_lin172} Item/Subitem: 34.11.30 | Código: 134553-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 173** {#anexo2_tab81_lin173} Item/Subitem: 34.11.30.1 | Código: 134554-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 174** {#anexo2_tab81_lin174} Item/Subitem: 34.11.31 , 34.11.32 e 34.11.33 | Código: 134635-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 175** {#anexo2_tab81_lin175} Item/Subitem: 34.12.1 | Código: 134330-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 176** {#anexo2_tab81_lin176} Item/Subitem: 34.12.2 | Código: 134331-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 177** {#anexo2_tab81_lin177} Item/Subitem: 34.12.3 | Código: 134332-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 178** {#anexo2_tab81_lin178} Item/Subitem: 34.12.4 | Código: 134333-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 179** {#anexo2_tab81_lin179} Item/Subitem: 34.12.5 | Código: 134334-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 180** {#anexo2_tab81_lin180} Item/Subitem: 34.12.6 | Código: 134335-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 181** {#anexo2_tab81_lin181} Item/Subitem: 34.12.7 | Código: 134336-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 182** {#anexo2_tab81_lin182} Item/Subitem: 34.12.8 | Código: 134337-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 183** {#anexo2_tab81_lin183} Item/Subitem: 34.12.9, alíneas "a", "b", "c" e "d" | Código: 134636-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 184** {#anexo2_tab81_lin184} Item/Subitem: 34.12.10, 34.12.11 e 34.12.12 | Código: 134637-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 185** {#anexo2_tab81_lin185} Item/Subitem: 34.12.13 | Código: 134345-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 186** {#anexo2_tab81_lin186} Item/Subitem: 34.12.14 | Código: 134346-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 187** {#anexo2_tab81_lin187} Item/Subitem: 34.12.14.1 | Código: 134347-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 188** {#anexo2_tab81_lin188} Item/Subitem: 34.13.1 | Código: 134348-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 189** {#anexo2_tab81_lin189} Item/Subitem: 34.13.2 | Código: 134349-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 190** {#anexo2_tab81_lin190} Item/Subitem: 34.13.3 | Código: 134350-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 191** {#anexo2_tab81_lin191} Item/Subitem: 34.13.4 | Código: 134351-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 192** {#anexo2_tab81_lin192} Item/Subitem: 34.13.5 | Código: 134352-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 193** {#anexo2_tab81_lin193} Item/Subitem: 34.13.6 | Código: 134353-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 194** {#anexo2_tab81_lin194} Item/Subitem: 34.13.7 | Código: 134354-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 195** {#anexo2_tab81_lin195} Item/Subitem: 34.13.8 | Código: 134355-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 196** {#anexo2_tab81_lin196} Item/Subitem: 34.13.8.2 | Código: 134356-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 197** {#anexo2_tab81_lin197} Item/Subitem: 34.13.9 | Código: 134357-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 198** {#anexo2_tab81_lin198} Item/Subitem: 34.13.10 | Código: 134358-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 199** {#anexo2_tab81_lin199} Item/Subitem: 34.13.10.1 | Código: 134359-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 200** {#anexo2_tab81_lin200} Item/Subitem: 34.14.2 | Código: 134407-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 201** {#anexo2_tab81_lin201} Item/Subitem: 34.14.2.2 e 34.14.2.3 | Código: 134638-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 202** {#anexo2_tab81_lin202} Item/Subitem: 34.14.3 | Código: 134361-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 203** {#anexo2_tab81_lin203} Item/Subitem: 34.14.4, 34.14.5 e 34.14.5.1 | Código: 134639-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 204** {#anexo2_tab81_lin204} Item/Subitem: 34.14.6, alíneas "a", "b", "c" e "d" | Código: 134640-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 205** {#anexo2_tab81_lin205} Item/Subitem: 34.14.7 | Código: 134369-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 206** {#anexo2_tab81_lin206} Item/Subitem: 34.14.8 | Código: 134370-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 207** {#anexo2_tab81_lin207} Item/Subitem: 34.14.9 | Código: 134371-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 208** {#anexo2_tab81_lin208} Item/Subitem: 34.14.10 | Código: 134372-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 209** {#anexo2_tab81_lin209} Item/Subitem: 34.14.11 | Código: 134373-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 210** {#anexo2_tab81_lin210} Item/Subitem: 34.14.12 | Código: 134374-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 211** {#anexo2_tab81_lin211} Item/Subitem: 34.14.13 | Código: 134375-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 212** {#anexo2_tab81_lin212} Item/Subitem: 34.14.14 | Código: 134376-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 213** {#anexo2_tab81_lin213} Item/Subitem: 34.14.15 | Código: 134377-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 214** {#anexo2_tab81_lin214} Item/Subitem: 34.15.1.2 | Código: 134489-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 215** {#anexo2_tab81_lin215} Item/Subitem: 34.15.1.3, alíneas "a" e "b" | Código: 134641-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 216** {#anexo2_tab81_lin216} Item/Subitem: 34.15.1.4 | Código: 134492-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 217** {#anexo2_tab81_lin217} Item/Subitem: 34.15.2 | Código: 134493-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 218** {#anexo2_tab81_lin218} Item/Subitem: 34.15.3 | Código: 134494-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 219** {#anexo2_tab81_lin219} Item/Subitem: 34.15.4 | Código: 134495-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 220** {#anexo2_tab81_lin220} Item/Subitem: 34.15.4.1 | Código: 134496-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 221** {#anexo2_tab81_lin221} Item/Subitem: 34.15.5 | Código: 134497-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 222** {#anexo2_tab81_lin222} Item/Subitem: 34.16.1 a 34.16.21 e subitens | Código: 134642-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 223** {#anexo2_tab81_lin223} Item/Subitem: 34.17.1, 34.17.2 e 34.17.3 | Código: 134660-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 224** {#anexo2_tab81_lin224} Item/Subitem: 34.17.3.1 e 34.17.3.2 | Código: 134661-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 225** {#anexo2_tab81_lin225} Item/Subitem: 34.17.4, 34.17.4.1, alíneas "a", "b" e "c", e 34.17.4.2 | Código: 134662-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 226** {#anexo2_tab81_lin226} Item/Subitem: 34.17.5, alíneas "a", "b" e "c", e 34.17.6 | Código: 134663-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 227** {#anexo2_tab81_lin227} Item/Subitem: 34.17.7 e 34.17.8 | Código: 134664-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 228** {#anexo2_tab81_lin228} Item/Subitem: 34.18.1 e 34.18.2 | Código: 134665-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 229** {#anexo2_tab81_lin229} Item/Subitem: 34.18.3 e 34.18.4 | Código: 134666-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 230** {#anexo2_tab81_lin230} Item/Subitem: 34.18.5, 34.18.5.1 e 34.18.5.2 | Código: 134667-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 81, linha 231** {#anexo2_tab81_lin231} Item/Subitem: 34.18.6 | Código: 134668-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 232** {#anexo2_tab81_lin232} Item/Subitem: 34.18.7 | Código: 134669-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 233** {#anexo2_tab81_lin233} Item/Subitem: 34.18.8, 34.18.8.1, 34.18.8.2 e 34.18.8.3 | Código: 134670-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 234** {#anexo2_tab81_lin234} Item/Subitem: 34.18.9, alíneas "a" e "b" | Código: 134671-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 235** {#anexo2_tab81_lin235} Item/Subitem: 34.18.10 | Código: 134672-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 236** {#anexo2_tab81_lin236} Item/Subitem: 34.18.11 | Código: 134673-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 237** {#anexo2_tab81_lin237} Item/Subitem: 34.18.12 | Código: 134674-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 81, linha 238** {#anexo2_tab81_lin238} Item/Subitem: 34.18.13.2, alíneas "a", "b" e "c", e 34.18.13.2.2 | Código: 134675-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 81, linha 239** {#anexo2_tab81_lin239} Item/Subitem: 34.18.13.2.3 | Código: 134562-1 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 82** {#anexo2_tab82} [[norma-regulamentadora-federal-35-2012|NR-35]] *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 20 de setembro de 2026]])*
+
+- **Anexo II, Tabela 82, linha 1** {#anexo2_tab82_lin1} Item/Subitem: 35.3.1, alínea "a" | Código: 135164-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 2** {#anexo2_tab82_lin2} Item/Subitem: 35.3.1, alínea "b" | Código: 135165-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 3** {#anexo2_tab82_lin3} Item/Subitem: 35.3.1, alínea "c" | Código: 135166-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 4** {#anexo2_tab82_lin4} Item/Subitem: 35.3.1, alínea "d" | Código: 135167-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 5** {#anexo2_tab82_lin5} Item/Subitem: 35.3.1, alínea "e" | Código: 135168-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 6** {#anexo2_tab82_lin6} Item/Subitem: 35.3.1, alínea "f" | Código: 135169-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 7** {#anexo2_tab82_lin7} Item/Subitem: 35.3.1, alínea "g" | Código: 135170-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 8** {#anexo2_tab82_lin8} Item/Subitem: 35.3.1, alínea "h" | Código: 135171-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 9** {#anexo2_tab82_lin9} Item/Subitem: 35.3.1, alínea "j" | Código: 135172-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 10** {#anexo2_tab82_lin10} Item/Subitem: 35.3.1, alínea “i" | Código: 135173-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 11** {#anexo2_tab82_lin11} Item/Subitem: 35.4.1 | Código: 135174-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 12** {#anexo2_tab82_lin12} Item/Subitem: 35.4.1.2, alínea "a" | Código: 135279-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 13** {#anexo2_tab82_lin13} Item/Subitem: 35.4.1.2, alínea "b" | Código: 135280-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 14** {#anexo2_tab82_lin14} Item/Subitem: 35.4.1.2, alínea "c" | Código: 135281-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 15** {#anexo2_tab82_lin15} Item/Subitem: 35.4.1.3 | Código: 135176-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 16** {#anexo2_tab82_lin16} Item/Subitem: 35.4.1.3.1 | Código: 135177-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 17** {#anexo2_tab82_lin17} Item/Subitem: 35.4.2.1, parte final | Código: 135282-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 18** {#anexo2_tab82_lin18} Item/Subitem: 35.4.2.1, parte inicial | Código: 135283-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 19** {#anexo2_tab82_lin19} Item/Subitem: 35.4.2.1, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 135284-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 20** {#anexo2_tab82_lin20} Item/Subitem: 35.4.2.2, parte inicial | Código: 135285-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 21** {#anexo2_tab82_lin21} Item/Subitem: 35.4.2.2, parte central | Código: 135286-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 22** {#anexo2_tab82_lin22} Item/Subitem: 35.4.2.2, parte final | Código: 135287-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 23** {#anexo2_tab82_lin23} Item/Subitem: 35.4.3 | Código: 135180-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 24** {#anexo2_tab82_lin24} Item/Subitem: 35.4.4 | Código: 135181-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 25** {#anexo2_tab82_lin25} Item/Subitem: 35.4.4.1 | Código: 135182-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 26** {#anexo2_tab82_lin26} Item/Subitem: 35.4.5 | Código: 135288-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 27** {#anexo2_tab82_lin27} Item/Subitem: 35.5.1 | Código: 135183-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 28** {#anexo2_tab82_lin28} Item/Subitem: 35.5.2, alíneas "a", "b" e "c" | Código: 135289-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 29** {#anexo2_tab82_lin29} Item/Subitem: 35.5.3 | Código: 135185-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 30** {#anexo2_tab82_lin30} Item/Subitem: 35.5.4 | Código: 135186-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 31** {#anexo2_tab82_lin31} Item/Subitem: 35.5.5 | Código: 135187-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 32** {#anexo2_tab82_lin32} Item/Subitem: 35.5.5.1, caput | Código: 135188-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 33** {#anexo2_tab82_lin33} Item/Subitem: 35.5.5.1, alínea "a" | Código: 135189-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 34** {#anexo2_tab82_lin34} Item/Subitem: 35.5.5.1, alínea "b" | Código: 135190-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 35** {#anexo2_tab82_lin35} Item/Subitem: 35.5.5.1, alínea "c" | Código: 135191-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 36** {#anexo2_tab82_lin36} Item/Subitem: 35.5.5.1, alínea "d" | Código: 135192-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 37** {#anexo2_tab82_lin37} Item/Subitem: 35.5.5.1, alínea "e" | Código: 135193-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 38** {#anexo2_tab82_lin38} Item/Subitem: 35.5.5.1, alínea "f" | Código: 135194-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 39** {#anexo2_tab82_lin39} Item/Subitem: 35.5.5.1, alínea "g" | Código: 135195-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 40** {#anexo2_tab82_lin40} Item/Subitem: 35.5.5.1, alínea "h" | Código: 135196-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 41** {#anexo2_tab82_lin41} Item/Subitem: 35.5.5.1, alínea "i" | Código: 135197-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 42** {#anexo2_tab82_lin42} Item/Subitem: 35.5.5.1, alínea "j" | Código: 135198-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 43** {#anexo2_tab82_lin43} Item/Subitem: 35.5.5.1, alínea "k" | Código: 135199-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 44** {#anexo2_tab82_lin44} Item/Subitem: 35.5.5.1, alínea "l" | Código: 135200-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 45** {#anexo2_tab82_lin45} Item/Subitem: 35.5.5.1, alínea "m" | Código: 135201-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 46** {#anexo2_tab82_lin46} Item/Subitem: 35.5.6.1, caput | Código: 135290-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 47** {#anexo2_tab82_lin47} Item/Subitem: 35.5.6.1, alínea "a" | Código: 135291-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 48** {#anexo2_tab82_lin48} Item/Subitem: 35.5.6.1, alínea "b" | Código: 135292-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 49** {#anexo2_tab82_lin49} Item/Subitem: 35.5.6.1, alínea "c" | Código: 135293-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 50** {#anexo2_tab82_lin50} Item/Subitem: 35.5.6.1, alínea "d" | Código: 135294-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 51** {#anexo2_tab82_lin51} Item/Subitem: 35.5.6.1, alínea "e" | Código: 135295-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 52** {#anexo2_tab82_lin52} Item/Subitem: 35.5.7 | Código: 135203-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 53** {#anexo2_tab82_lin53} Item/Subitem: 35.5.7.1 | Código: 135204-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 54** {#anexo2_tab82_lin54} Item/Subitem: 35.5.8 | Código: 135205-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 55** {#anexo2_tab82_lin55} Item/Subitem: 35.5.8, alínea "a" | Código: 135296-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 56** {#anexo2_tab82_lin56} Item/Subitem: 35.5.8, alínea "b" | Código: 135297-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 57** {#anexo2_tab82_lin57} Item/Subitem: 35.5.8, alínea "c" | Código: 135298-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 58** {#anexo2_tab82_lin58} Item/Subitem: 35.5.8.2 | Código: 135207-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 59** {#anexo2_tab82_lin59} Item/Subitem: 35.6.1 | Código: 135208-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 60** {#anexo2_tab82_lin60} Item/Subitem: 35.6.2, alínea "a" | Código: 135209-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 61** {#anexo2_tab82_lin61} Item/Subitem: 35.6.2, alínea "b" | Código: 135210-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 62** {#anexo2_tab82_lin62} Item/Subitem: 35.6.2, alínea "c" | Código: 135211-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 63** {#anexo2_tab82_lin63} Item/Subitem: 35.6.2, alínea "d" | Código: 135212-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 64** {#anexo2_tab82_lin64} Item/Subitem: 35.6.2, alínea "e" | Código: 135213-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 65** {#anexo2_tab82_lin65} Item/Subitem: 35.6.2, alínea "f" | Código: 135214-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 66** {#anexo2_tab82_lin66} Item/Subitem: 35.6.3, alíneas "a" e "b" | Código: 135215-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 67** {#anexo2_tab82_lin67} Item/Subitem: 35.6.3.1 | Código: 135216-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 68** {#anexo2_tab82_lin68} Item/Subitem: 35.6.5 | Código: 135217-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 69** {#anexo2_tab82_lin69} Item/Subitem: 35.6.6 | Código: 135218-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 70** {#anexo2_tab82_lin70} Item/Subitem: 35.6.6.3 | Código: 135219-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 71** {#anexo2_tab82_lin71} Item/Subitem: 35.6.6.4 | Código: 135220-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 72** {#anexo2_tab82_lin72} Item/Subitem: 35.6.6.5 | Código: 135221-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 73** {#anexo2_tab82_lin73} Item/Subitem: 35.6.7 | Código: 135222-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 74** {#anexo2_tab82_lin74} Item/Subitem: 35.6.8 | Código: 135223-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 75** {#anexo2_tab82_lin75} Item/Subitem: 35.6.8.1 | Código: 135224-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 76** {#anexo2_tab82_lin76} Item/Subitem: 35.6.9 | Código: 135225-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 77** {#anexo2_tab82_lin77} Item/Subitem: 35.6.9.1 | Código: 135226-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 78** {#anexo2_tab82_lin78} Item/Subitem: 35.6.9.1.1 | Código: 135227-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 79** {#anexo2_tab82_lin79} Item/Subitem: 35.6.10 | Código: 135228-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 80** {#anexo2_tab82_lin80} Item/Subitem: 35.6.10, alínea "a" | Código: 135229-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 81** {#anexo2_tab82_lin81} Item/Subitem: 35.6.10, alínea "b" | Código: 135230-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 82** {#anexo2_tab82_lin82} Item/Subitem: 35.6.11.1.1, alínea "a" | Código: 135233-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 83** {#anexo2_tab82_lin83} Item/Subitem: 35.6.11.1.1, alínea "b" | Código: 135234-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 84** {#anexo2_tab82_lin84} Item/Subitem: 35.6.9.1.1 | Código: 135299-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 85** {#anexo2_tab82_lin85} Item/Subitem: 35.6.11, alínea "a" | Código: 135300-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 86** {#anexo2_tab82_lin86} Item/Subitem: 35.6.11, alínea "b" | Código: 135301-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 87** {#anexo2_tab82_lin87} Item/Subitem: 35.6.11, alínea "c" | Código: 135302-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 88** {#anexo2_tab82_lin88} Item/Subitem: 35.6.11, alínea "d" | Código: 135303-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 89** {#anexo2_tab82_lin89} Item/Subitem: 35.6.11, alínea "e" | Código: 135304-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 90** {#anexo2_tab82_lin90} Item/Subitem: 35.6.11, alínea "f" | Código: 135305-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 91** {#anexo2_tab82_lin91} Item/Subitem: 35.6.11.1, alínea "a" | Código: 135306-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 92** {#anexo2_tab82_lin92} Item/Subitem: 35.6.11.1, alínea "b" | Código: 135307-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 93** {#anexo2_tab82_lin93} Item/Subitem: 35.7.1 | Código: 135308-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 94** {#anexo2_tab82_lin94} Item/Subitem: 35.7.1, alínea "a" | Código: 135309-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 95** {#anexo2_tab82_lin95} Item/Subitem: 35.7.1, alínea "b" | Código: 135310-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 96** {#anexo2_tab82_lin96} Item/Subitem: 35.7.1, alínea "c" | Código: 135311-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 97** {#anexo2_tab82_lin97} Item/Subitem: 35.7.1, alínea "d" | Código: 135312-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 82, linha 98** {#anexo2_tab82_lin98} Item/Subitem: 35.7.1.1 | Código: 135236-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 99** {#anexo2_tab82_lin99} Item/Subitem: 35.7.2 | Código: 135237-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 82, linha 100** {#anexo2_tab82_lin100} Item/Subitem: 35.7.3 | Código: 135238-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 82, linha 101** {#anexo2_tab82_lin101} Item/Subitem: 35.7.3.1 | Código: 135239-3 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 83** {#anexo2_tab83} [[norma-regulamentadora-federal-35-2012|NR-35]] - ANEXO I *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 83, linha 1** {#anexo2_tab83_lin1} Item/Subitem: 2.2 | Código: 135240-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 83, linha 2** {#anexo2_tab83_lin2} Item/Subitem: 3.1, alínea "a" | Código: 135241-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 3** {#anexo2_tab83_lin3} Item/Subitem: 3.1, alínea "b" | Código: 135242-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 4** {#anexo2_tab83_lin4} Item/Subitem: 3.1, alínea "c" | Código: 135243-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 5** {#anexo2_tab83_lin5} Item/Subitem: 3.2 | Código: 135244-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 6** {#anexo2_tab83_lin6} Item/Subitem: 3.2.1, alíneas "a" e "b" | Código: 135245-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 7** {#anexo2_tab83_lin7} Item/Subitem: 4.1 e 4.1.1 | Código: 135246-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 8** {#anexo2_tab83_lin8} Item/Subitem: 4.2 e 4.2.1 | Código: 135247-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 9** {#anexo2_tab83_lin9} Item/Subitem: 4.3 | Código: 135248-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 83, linha 10** {#anexo2_tab83_lin10} Item/Subitem: 4.3.1, alíneas "a" e "b", e 4.3.1.1 | Código: 135249-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 83, linha 11** {#anexo2_tab83_lin11} Item/Subitem: 4.3.2 | Código: 135250-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 83, linha 12** {#anexo2_tab83_lin12} Item/Subitem: 4.3.3, alíneas "a", "b" e "c" | Código: 135251-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 83, linha 13** {#anexo2_tab83_lin13} Item/Subitem: 4.4 | Código: 135252-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 83, linha 14** {#anexo2_tab83_lin14} Item/Subitem: 4.4.1 | Código: 135253-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 15** {#anexo2_tab83_lin15} Item/Subitem: 4.4.2 | Código: 135254-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 16** {#anexo2_tab83_lin16} Item/Subitem: 4.5 | Código: 135255-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 83, linha 17** {#anexo2_tab83_lin17} Item/Subitem: 5.1 | Código: 135256-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 83, linha 18** {#anexo2_tab83_lin18} Item/Subitem: 5.2 | Código: 135257-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 83, linha 19** {#anexo2_tab83_lin19} Item/Subitem: 6.1 | Código: 135258-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 20** {#anexo2_tab83_lin20} Item/Subitem: 6.2, alínea "a" | Código: 135259-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 21** {#anexo2_tab83_lin21} Item/Subitem: 6.2, alínea "b" | Código: 135260-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 22** {#anexo2_tab83_lin22} Item/Subitem: 6.2, alínea "c" | Código: 135261-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 83, linha 23** {#anexo2_tab83_lin23} Item/Subitem: 6.2, alínea "d" | Código: 135262-8 | Infração: 4 | Tipo: S
+
+**Anexo II, Tabela 84** {#anexo2_tab84} [[norma-regulamentadora-federal-35-2012|NR-35]] - ANEXO II *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 84, linha 1** {#anexo2_tab84_lin1} Item/Subitem: 3.1.1 | Código: 135263-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 84, linha 2** {#anexo2_tab84_lin2} Item/Subitem: 3.2, alínea "a" | Código: 135264-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 84, linha 3** {#anexo2_tab84_lin3} Item/Subitem: 3.2, alínea "b" | Código: 135265-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 84, linha 4** {#anexo2_tab84_lin4} Item/Subitem: 3.2.1, alíneas "a", "b" e "c" | Código: 135313-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 84, linha 5** {#anexo2_tab84_lin5} Item/Subitem: 3.2.1.1 | Código: 135314-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 84, linha 6** {#anexo2_tab84_lin6} Item/Subitem: 3.2.1.1.1 | Código: 135315-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 84, linha 7** {#anexo2_tab84_lin7} Item/Subitem: 3.3, alíneas "a", "b" e "c" | Código: 135267-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 84, linha 8** {#anexo2_tab84_lin8} Item/Subitem: 4.1.2 | Código: 135271-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 84, linha 9** {#anexo2_tab84_lin9} Item/Subitem: 4.2.1 | Código: 135274-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 84, linha 10** {#anexo2_tab84_lin10} Item/Subitem: 4.3 | Código: 135275-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 84, linha 11** {#anexo2_tab84_lin11} Item/Subitem: 5.1, alínea "a" | Código: 135316-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 84, linha 12** {#anexo2_tab84_lin12} Item/Subitem: 5.1, alínea "b" | Código: 135317-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 84, linha 13** {#anexo2_tab84_lin13} Item/Subitem: 5.1, alínea "c" | Código: 135318-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 84, linha 14** {#anexo2_tab84_lin14} Item/Subitem: 5.1, alínea "d" | Código: 135319-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 84, linha 15** {#anexo2_tab84_lin15} Item/Subitem: 5.1.1, alíneas "a", "b" e "c" | Código: 135277-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 84, linha 16** {#anexo2_tab84_lin16} Item/Subitem: 6.1, caput | Código: 135320-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 84, linha 17** {#anexo2_tab84_lin17} Item/Subitem: 6.1, alínea "a" | Código: 135321-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 84, linha 18** {#anexo2_tab84_lin18} Item/Subitem: 6.1, alínea "b" | Código: 135322-5 | Infração: 2 | Tipo: S
+
+**Anexo II, Tabela 85** {#anexo2_tab85} [[norma-regulamentadora-federal-35-2012|NR-35]] - ANEXO III *([[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 85, linha 1** {#anexo2_tab85_lin1} Item/Subitem: 4.1.1 | Código: 135323-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 2** {#anexo2_tab85_lin2} Item/Subitem: 4.1.1 | Código: 135324-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 3** {#anexo2_tab85_lin3} Item/Subitem: 4.1.1.1 | Código: 135325-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 4** {#anexo2_tab85_lin4} Item/Subitem: 4.1.2 | Código: 135326-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 85, linha 5** {#anexo2_tab85_lin5} Item/Subitem: 4.1.2.1 | Código: 135327-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 6** {#anexo2_tab85_lin6} Item/Subitem: 4.2.1 | Código: 135328-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 7** {#anexo2_tab85_lin7} Item/Subitem: 4.2.1.1 | Código: 135329-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 8** {#anexo2_tab85_lin8} Item/Subitem: 5.1.1 | Código: 135330-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 9** {#anexo2_tab85_lin9} Item/Subitem: 5.1.2, alínea "a" | Código: 135331-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 85, linha 10** {#anexo2_tab85_lin10} Item/Subitem: 5.1.2, alínea "b" | Código: 135332-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 11** {#anexo2_tab85_lin11} Item/Subitem: 5.1.2, alínea "c" | Código: 135333-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 85, linha 12** {#anexo2_tab85_lin12} Item/Subitem: 5.1.2, alínea "d" | Código: 135334-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 85, linha 13** {#anexo2_tab85_lin13} Item/Subitem: 5.1.3 | Código: 135335-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 14** {#anexo2_tab85_lin14} Item/Subitem: 5.1.4 | Código: 135336-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 85, linha 15** {#anexo2_tab85_lin15} Item/Subitem: 5.1.4.1 | Código: 135337-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 16** {#anexo2_tab85_lin16} Item/Subitem: 5.1.4.1.1 | Código: 135338-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 17** {#anexo2_tab85_lin17} Item/Subitem: 5.2.1.1, alínea "a" | Código: 135339-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 18** {#anexo2_tab85_lin18} Item/Subitem: 5.2.1.1, alínea "b" | Código: 135340-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 19** {#anexo2_tab85_lin19} Item/Subitem: 5.2.1.1, alínea "c" | Código: 135341-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 20** {#anexo2_tab85_lin20} Item/Subitem: 5.2.1.1, alínea "d" | Código: 135342-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 21** {#anexo2_tab85_lin21} Item/Subitem: 5.2.1.1, alínea "e" | Código: 135343-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 22** {#anexo2_tab85_lin22} Item/Subitem: 5.2.1.1, alínea "f" | Código: 135344-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 23** {#anexo2_tab85_lin23} Item/Subitem: 5.2.1.1, alínea "g" | Código: 135345-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 24** {#anexo2_tab85_lin24} Item/Subitem: 5.2.1.1.1 | Código: 135346-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 25** {#anexo2_tab85_lin25} Item/Subitem: 5.2.1.1.2 | Código: 135347-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 26** {#anexo2_tab85_lin26} Item/Subitem: 5.2.1.2 | Código: 135348-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 27** {#anexo2_tab85_lin27} Item/Subitem: 5.2.1.2.1 | Código: 135349-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 28** {#anexo2_tab85_lin28} Item/Subitem: 5.2.1.2.2 | Código: 135350-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 29** {#anexo2_tab85_lin29} Item/Subitem: 5.2.1.3 | Código: 135352-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 30** {#anexo2_tab85_lin30} Item/Subitem: 5.2.1.4 | Código: 135353-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 31** {#anexo2_tab85_lin31} Item/Subitem: 5.2.2.1 | Código: 135354-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 32** {#anexo2_tab85_lin32} Item/Subitem: 5.2.2.1.1 | Código: 135355-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 85, linha 33** {#anexo2_tab85_lin33} Item/Subitem: 5.2.2.1.2 | Código: 135356-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 34** {#anexo2_tab85_lin34} Item/Subitem: 5.2.2.1.3 | Código: 135357-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 35** {#anexo2_tab85_lin35} Item/Subitem: 5.2.2.2 | Código: 135358-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 36** {#anexo2_tab85_lin36} Item/Subitem: 5.2.2.2.1 | Código: 135359-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 85, linha 37** {#anexo2_tab85_lin37} Item/Subitem: 5.2.2.3, alínea "a" | Código: 135360-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 38** {#anexo2_tab85_lin38} Item/Subitem: 5.2.2.3, alínea "b" | Código: 135361-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 85, linha 39** {#anexo2_tab85_lin39} Item/Subitem: 5.2.2.3, alínea "c" | Código: 135362-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 85, linha 40** {#anexo2_tab85_lin40} Item/Subitem: 5.2.2.3, alínea "d" | Código: 135363-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 85, linha 41** {#anexo2_tab85_lin41} Item/Subitem: 5.2.2.4, alínea "a" | Código: 135364-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 85, linha 42** {#anexo2_tab85_lin42} Item/Subitem: 5.2.2.4, alínea "b" | Código: 135365-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 85, linha 43** {#anexo2_tab85_lin43} Item/Subitem: 5.2.2.4, alínea "c" | Código: 135366-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 85, linha 44** {#anexo2_tab85_lin44} Item/Subitem: 5.2.2.4, alínea "d" | Código: 135367-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 85, linha 45** {#anexo2_tab85_lin45} Item/Subitem: 5.2.2.4, alínea "e" | Código: 135368-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 85, linha 46** {#anexo2_tab85_lin46} Item/Subitem: 5.2.2.4, alínea "f" | Código: 135369-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 85, linha 47** {#anexo2_tab85_lin47} Item/Subitem: 5.2.2.5 | Código: 135370-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 85, linha 48** {#anexo2_tab85_lin48} Item/Subitem: 5.2.2.6 | Código: 135371-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 49** {#anexo2_tab85_lin49} Item/Subitem: 5.2.2.7.1, alínea "a" | Código: 135372-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 50** {#anexo2_tab85_lin50} Item/Subitem: 5.2.2.7.1, alínea "b" | Código: 135373-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 51** {#anexo2_tab85_lin51} Item/Subitem: 5.2.2.7.1, alínea "c" | Código: 135374-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 52** {#anexo2_tab85_lin52} Item/Subitem: 5.2.2.7.2, alínea "a" | Código: 135375-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 53** {#anexo2_tab85_lin53} Item/Subitem: 5.2.2.7.2, alínea "b" | Código: 135376-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 54** {#anexo2_tab85_lin54} Item/Subitem: 5.2.2.7.2, alínea "c" | Código: 135377-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 55** {#anexo2_tab85_lin55} Item/Subitem: 5.2.2.7.3 | Código: 135378-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 85, linha 56** {#anexo2_tab85_lin56} Item/Subitem: 5.2.2.7.4 | Código: 135379-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 57** {#anexo2_tab85_lin57} Item/Subitem: 5.2.2.7.5 | Código: 135380-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 58** {#anexo2_tab85_lin58} Item/Subitem: 5.2.2.8.1, alínea "a" | Código: 135381-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 59** {#anexo2_tab85_lin59} Item/Subitem: 5.2.2.8.1, alínea "b" | Código: 135382-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 60** {#anexo2_tab85_lin60} Item/Subitem: 5.2.2.8.1.2 | Código: 135383-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 85, linha 61** {#anexo2_tab85_lin61} Item/Subitem: 5.2.2.8.2 | Código: 135384-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 62** {#anexo2_tab85_lin62} Item/Subitem: 5.2.2.8.2.1 | Código: 135385-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 63** {#anexo2_tab85_lin63} Item/Subitem: 5.2.2.9.1 | Código: 135386-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 85, linha 64** {#anexo2_tab85_lin64} Item/Subitem: 5.2.2.9.2 | Código: 135387-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 85, linha 65** {#anexo2_tab85_lin65} Item/Subitem: 5.2.2.9.3 | Código: 135388-8 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 86** {#anexo2_tab86} [[norma-regulamentadora-federal-36-2013|NR-36]] *([[portaria-mte-1751-2026|Portaria MTE nº 1.751, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 86, linha 1** {#anexo2_tab86_lin1} Item/Subitem: 36.2.1 | Código: 136383-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 2** {#anexo2_tab86_lin2} Item/Subitem: 36.2.2 | Código: 136384-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 3** {#anexo2_tab86_lin3} Item/Subitem: 36.2.2 | Código: 136385-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 4** {#anexo2_tab86_lin4} Item/Subitem: 36.2.3 | Código: 136386-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 5** {#anexo2_tab86_lin5} Item/Subitem: 36.2.4 | Código: 136387-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 6** {#anexo2_tab86_lin6} Item/Subitem: 36.2.4, alínea "a" | Código: 136388-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 7** {#anexo2_tab86_lin7} Item/Subitem: 36.2.4, alínea "b" | Código: 136389-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 8** {#anexo2_tab86_lin8} Item/Subitem: 36.2.4, alínea "c" | Código: 136390-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 9** {#anexo2_tab86_lin9} Item/Subitem: 36.2.4, alínea "d" | Código: 136391-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 10** {#anexo2_tab86_lin10} Item/Subitem: 36.2.5 | Código: 136392-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 11** {#anexo2_tab86_lin11} Item/Subitem: 36.2.6.1 | Código: 136395-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 12** {#anexo2_tab86_lin12} Item/Subitem: 36.2.6.1, alínea "a" | Código: 136393-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 13** {#anexo2_tab86_lin13} Item/Subitem: 36.2.6.1, alínea "a" | Código: 136396-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 14** {#anexo2_tab86_lin14} Item/Subitem: 36.2.6.1, alínea "b" | Código: 136397-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 15** {#anexo2_tab86_lin15} Item/Subitem: 36.2.6.1, alínea "b" | Código: 136394-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 16** {#anexo2_tab86_lin16} Item/Subitem: 36.2.6.1, alínea "c" | Código: 136398-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 17** {#anexo2_tab86_lin17} Item/Subitem: 36.2.6.2, alínea "a" | Código: 136399-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 18** {#anexo2_tab86_lin18} Item/Subitem: 36.2.6.2, alínea "b" | Código: 136400-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 19** {#anexo2_tab86_lin19} Item/Subitem: 36.2.7, alínea "a" | Código: 136401-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 20** {#anexo2_tab86_lin20} Item/Subitem: 36.2.7, alínea "b" | Código: 136402-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 21** {#anexo2_tab86_lin21} Item/Subitem: 36.2.7, alínea "c" | Código: 136403-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 22** {#anexo2_tab86_lin22} Item/Subitem: 36.2.7, alínea "d" | Código: 136404-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 23** {#anexo2_tab86_lin23} Item/Subitem: 36.2.8 | Código: 136405-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 24** {#anexo2_tab86_lin24} Item/Subitem: 36.2.8.1 | Código: 136406-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 25** {#anexo2_tab86_lin25} Item/Subitem: 36.2.9, alínea "a" | Código: 136407-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 26** {#anexo2_tab86_lin26} Item/Subitem: 36.2.9, alínea "b" | Código: 136408-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 27** {#anexo2_tab86_lin27} Item/Subitem: 36.2.9, alínea "c" | Código: 136409-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 28** {#anexo2_tab86_lin28} Item/Subitem: 36.2.9, alínea "d" | Código: 136410-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 29** {#anexo2_tab86_lin29} Item/Subitem: 36.2.9, alínea "e" | Código: 136411-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 30** {#anexo2_tab86_lin30} Item/Subitem: 36.2.10.1 | Código: 136412-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 31** {#anexo2_tab86_lin31} Item/Subitem: 36.2.10.1.1 | Código: 136413-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 32** {#anexo2_tab86_lin32} Item/Subitem: 36.3.1 | Código: 136414-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 33** {#anexo2_tab86_lin33} Item/Subitem: 36.3.2 | Código: 136415-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 34** {#anexo2_tab86_lin34} Item/Subitem: 36.3.3 | Código: 136416-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 35** {#anexo2_tab86_lin35} Item/Subitem: 36.3.3.1 | Código: 136417-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 36** {#anexo2_tab86_lin36} Item/Subitem: 36.3.4 | Código: 136418-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 37** {#anexo2_tab86_lin37} Item/Subitem: 36.4.1 | Código: 136419-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 38** {#anexo2_tab86_lin38} Item/Subitem: 36.4.1.1 | Código: 136420-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 39** {#anexo2_tab86_lin39} Item/Subitem: 36.4.1.1, alínea "a" | Código: 136421-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 40** {#anexo2_tab86_lin40} Item/Subitem: 36.4.1.1, alínea "b" | Código: 136422-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 41** {#anexo2_tab86_lin41} Item/Subitem: 36.4.1.1, alínea "c" | Código: 136423-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 42** {#anexo2_tab86_lin42} Item/Subitem: 36.4.1.2, alínea "a" | Código: 136424-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 43** {#anexo2_tab86_lin43} Item/Subitem: 36.4.1.2, alínea "b" | Código: 136425-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 44** {#anexo2_tab86_lin44} Item/Subitem: 36.4.1.2, alínea "c" | Código: 136426-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 45** {#anexo2_tab86_lin45} Item/Subitem: 36.4.1.2, alínea "d" | Código: 136427-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 46** {#anexo2_tab86_lin46} Item/Subitem: 36.4.1.3 | Código: 136428-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 47** {#anexo2_tab86_lin47} Item/Subitem: 36.4.1.4 | Código: 136429-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 48** {#anexo2_tab86_lin48} Item/Subitem: 36.4.1.5 | Código: 136430-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 49** {#anexo2_tab86_lin49} Item/Subitem: 36.4.1.5.1 | Código: 136431-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 50** {#anexo2_tab86_lin50} Item/Subitem: 36.4.1.6, alínea "a" | Código: 136432-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 51** {#anexo2_tab86_lin51} Item/Subitem: 36.4.1.6, alínea "b" | Código: 136433-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 52** {#anexo2_tab86_lin52} Item/Subitem: 36.4.1.6, alínea "c" | Código: 136434-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 53** {#anexo2_tab86_lin53} Item/Subitem: 36.4.1.6, alínea "d" | Código: 136435-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 54** {#anexo2_tab86_lin54} Item/Subitem: 36.4.1.6, alínea "e" | Código: 136436-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 55** {#anexo2_tab86_lin55} Item/Subitem: 36.4.1.7, alínea "a" | Código: 136437-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 56** {#anexo2_tab86_lin56} Item/Subitem: 36.4.1.7, alínea "b" | Código: 136438-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 57** {#anexo2_tab86_lin57} Item/Subitem: 36.4.1.7, alínea "c" | Código: 136439-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 58** {#anexo2_tab86_lin58} Item/Subitem: 36.5.1 | Código: 136440-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 59** {#anexo2_tab86_lin59} Item/Subitem: 36.5.2 | Código: 136441-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 60** {#anexo2_tab86_lin60} Item/Subitem: 36.5.3 | Código: 136442-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 61** {#anexo2_tab86_lin61} Item/Subitem: 36.5.4 | Código: 136443-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 62** {#anexo2_tab86_lin62} Item/Subitem: 36.5.5 | Código: 136444-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 63** {#anexo2_tab86_lin63} Item/Subitem: 36.5.6 | Código: 136445-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 64** {#anexo2_tab86_lin64} Item/Subitem: 36.5.7, alínea "a" | Código: 136446-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 65** {#anexo2_tab86_lin65} Item/Subitem: 36.5.7, alínea "b" | Código: 136447-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 66** {#anexo2_tab86_lin66} Item/Subitem: 36.5.7.1 | Código: 136448-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 67** {#anexo2_tab86_lin67} Item/Subitem: 36.5.8 | Código: 136449-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 68** {#anexo2_tab86_lin68} Item/Subitem: 36.5.8.1 | Código: 136450-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 69** {#anexo2_tab86_lin69} Item/Subitem: 36.5.9 | Código: 136451-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 70** {#anexo2_tab86_lin70} Item/Subitem: 36.5.10 | Código: 136452-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 71** {#anexo2_tab86_lin71} Item/Subitem: 36.5.11 | Código: 136453-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 72** {#anexo2_tab86_lin72} Item/Subitem: 36.6.1 | Código: 136454-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 73** {#anexo2_tab86_lin73} Item/Subitem: 36.6.1, alínea "a" | Código: 136455-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 74** {#anexo2_tab86_lin74} Item/Subitem: 36.6.1, alínea "b" | Código: 136456-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 75** {#anexo2_tab86_lin75} Item/Subitem: 36.6.1, alínea "c" | Código: 136457-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 76** {#anexo2_tab86_lin76} Item/Subitem: 36.6.1, alínea "d" | Código: 136458-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 77** {#anexo2_tab86_lin77} Item/Subitem: 36.6.1, alínea "e" | Código: 136459-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 78** {#anexo2_tab86_lin78} Item/Subitem: 36.6.1, alínea "f" | Código: 136460-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 79** {#anexo2_tab86_lin79} Item/Subitem: 36.6.1, alínea "g" | Código: 136461-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 80** {#anexo2_tab86_lin80} Item/Subitem: 36.6.1, alínea "h" | Código: 136462-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 81** {#anexo2_tab86_lin81} Item/Subitem: 36.6.1.1 | Código: 136463-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 82** {#anexo2_tab86_lin82} Item/Subitem: 36.6.2 | Código: 136464-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 83** {#anexo2_tab86_lin83} Item/Subitem: 36.6.3 | Código: 136465-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 84** {#anexo2_tab86_lin84} Item/Subitem: 36.6.4 | Código: 136466-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 85** {#anexo2_tab86_lin85} Item/Subitem: 36.6.5 | Código: 136467-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 86** {#anexo2_tab86_lin86} Item/Subitem: 36.6.6 | Código: 136468-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 87** {#anexo2_tab86_lin87} Item/Subitem: 36.6.7 | Código: 136469-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 88** {#anexo2_tab86_lin88} Item/Subitem: 36.6.7.1 | Código: 136470-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 89** {#anexo2_tab86_lin89} Item/Subitem: 36.7.1 | Código: 136471-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 90** {#anexo2_tab86_lin90} Item/Subitem: 36.7.2 | Código: 136472-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 91** {#anexo2_tab86_lin91} Item/Subitem: 36.7.3 | Código: 136473-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 92** {#anexo2_tab86_lin92} Item/Subitem: 36.7.4 | Código: 136474-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 93** {#anexo2_tab86_lin93} Item/Subitem: 36.7.5 | Código: 136475-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 94** {#anexo2_tab86_lin94} Item/Subitem: 36.7.6 | Código: 136476-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 95** {#anexo2_tab86_lin95} Item/Subitem: 36.7.7, alínea "a" | Código: 136477-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 96** {#anexo2_tab86_lin96} Item/Subitem: 36.7.7, alínea "b" | Código: 136478-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 97** {#anexo2_tab86_lin97} Item/Subitem: 36.7.7, alínea "c" | Código: 136479-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 98** {#anexo2_tab86_lin98} Item/Subitem: 36.7.8 | Código: 136480-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 99** {#anexo2_tab86_lin99} Item/Subitem: 36.8.1 | Código: 136481-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 100** {#anexo2_tab86_lin100} Item/Subitem: 36.8.2 | Código: 136482-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 101** {#anexo2_tab86_lin101} Item/Subitem: 36.8.3 | Código: 136483-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 102** {#anexo2_tab86_lin102} Item/Subitem: 36.8.4 | Código: 136484-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 103** {#anexo2_tab86_lin103} Item/Subitem: 36.8.4.1, alínea "a" | Código: 136485-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 104** {#anexo2_tab86_lin104} Item/Subitem: 36.8.4.1, alínea "b" | Código: 136486-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 105** {#anexo2_tab86_lin105} Item/Subitem: 36.8.5 | Código: 136487-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 106** {#anexo2_tab86_lin106} Item/Subitem: 36.8.6 | Código: 136488-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 107** {#anexo2_tab86_lin107} Item/Subitem: 36.8.7 | Código: 136489-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 108** {#anexo2_tab86_lin108} Item/Subitem: 36.8.8 | Código: 136490-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 109** {#anexo2_tab86_lin109} Item/Subitem: 36.8.9 | Código: 136491-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 110** {#anexo2_tab86_lin110} Item/Subitem: 36.8.10, alínea "a" | Código: 136492-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 111** {#anexo2_tab86_lin111} Item/Subitem: 36.8.10, alínea "b" | Código: 136493-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 112** {#anexo2_tab86_lin112} Item/Subitem: 36.8.10, alínea "c" | Código: 136494-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 113** {#anexo2_tab86_lin113} Item/Subitem: 36.8.10, alínea "d" | Código: 136495-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 114** {#anexo2_tab86_lin114} Item/Subitem: 36.8.10, alínea "e" | Código: 136496-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 115** {#anexo2_tab86_lin115} Item/Subitem: 36.8.11 | Código: 136497-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 116** {#anexo2_tab86_lin116} Item/Subitem: 36.9.1.1 | Código: 136498-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 117** {#anexo2_tab86_lin117} Item/Subitem: 36.9.1.2 | Código: 136499-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 118** {#anexo2_tab86_lin118} Item/Subitem: 36.9.1.3 | Código: 136500-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 119** {#anexo2_tab86_lin119} Item/Subitem: 36.9.1.4 | Código: 136501-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 120** {#anexo2_tab86_lin120} Item/Subitem: 36.9.2.1 | Código: 136502-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 121** {#anexo2_tab86_lin121} Item/Subitem: 36.9.2.2, alínea "a" | Código: 136503-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 122** {#anexo2_tab86_lin122} Item/Subitem: 36.9.2.2, alínea "b" | Código: 136504-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 123** {#anexo2_tab86_lin123} Item/Subitem: 36.9.2.2, alínea "c" | Código: 136505-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 124** {#anexo2_tab86_lin124} Item/Subitem: 36.9.2.3 | Código: 136506-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 125** {#anexo2_tab86_lin125} Item/Subitem: 36.9.2.4 | Código: 136507-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 126** {#anexo2_tab86_lin126} Item/Subitem: 36.9.3.1 | Código: 136508-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 127** {#anexo2_tab86_lin127} Item/Subitem: 36.9.3.2, alínea "a" | Código: 136509-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 128** {#anexo2_tab86_lin128} Item/Subitem: 36.9.3.2, alínea "b" | Código: 136510-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 129** {#anexo2_tab86_lin129} Item/Subitem: 36.9.3.2, alínea "c" | Código: 136511-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 130** {#anexo2_tab86_lin130} Item/Subitem: 36.9.3.2, alínea "d" | Código: 136512-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 131** {#anexo2_tab86_lin131} Item/Subitem: 36.9.3.2, alínea "e" | Código: 136513-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 132** {#anexo2_tab86_lin132} Item/Subitem: 36.9.3.2, alínea "f" | Código: 136514-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 133** {#anexo2_tab86_lin133} Item/Subitem: 36.9.3.2, alínea "g" | Código: 136515-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 134** {#anexo2_tab86_lin134} Item/Subitem: 36.9.3.2, alínea "h" | Código: 136516-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 135** {#anexo2_tab86_lin135} Item/Subitem: 36.9.3.2, alínea "i" | Código: 136517-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 136** {#anexo2_tab86_lin136} Item/Subitem: 36.9.3.2, alínea "j" | Código: 136518-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 137** {#anexo2_tab86_lin137} Item/Subitem: 36.9.3.2.1, alínea "a" | Código: 136519-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 138** {#anexo2_tab86_lin138} Item/Subitem: 36.9.3.2.1, alínea "b" | Código: 136520-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 139** {#anexo2_tab86_lin139} Item/Subitem: 36.9.3.3 | Código: 136521-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 140** {#anexo2_tab86_lin140} Item/Subitem: 36.9.3.3.1, alínea "a" | Código: 136522-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 141** {#anexo2_tab86_lin141} Item/Subitem: 36.9.3.3.1, alínea "b" | Código: 136523-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 142** {#anexo2_tab86_lin142} Item/Subitem: 36.9.3.3.1, alínea "c" | Código: 136524-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 143** {#anexo2_tab86_lin143} Item/Subitem: 36.9.3.3.1, alínea "d" | Código: 136525-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 144** {#anexo2_tab86_lin144} Item/Subitem: 36.9.3.3.1, alínea "e" | Código: 136526-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 145** {#anexo2_tab86_lin145} Item/Subitem: 36.9.3.3.1, alínea "f" | Código: 136527-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 146** {#anexo2_tab86_lin146} Item/Subitem: 36.9.3.3.1, alínea "g" | Código: 136528-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 147** {#anexo2_tab86_lin147} Item/Subitem: 36.9.3.3.1, alínea "h" | Código: 136529-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 148** {#anexo2_tab86_lin148} Item/Subitem: 36.9.3.3.1, alínea "i" | Código: 136530-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 149** {#anexo2_tab86_lin149} Item/Subitem: 36.9.3.4 | Código: 136531-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 150** {#anexo2_tab86_lin150} Item/Subitem: 36.9.3.4.1 | Código: 136532-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 151** {#anexo2_tab86_lin151} Item/Subitem: 36.9.4.1 | Código: 136533-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 152** {#anexo2_tab86_lin152} Item/Subitem: 36.9.4.1, alínea "a" | Código: 136534-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 153** {#anexo2_tab86_lin153} Item/Subitem: 36.9.4.1, alínea "b" | Código: 136535-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 154** {#anexo2_tab86_lin154} Item/Subitem: 36.9.4.1, alínea "c" | Código: 136536-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 155** {#anexo2_tab86_lin155} Item/Subitem: 36.9.4.1, alínea "d" | Código: 136537-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 156** {#anexo2_tab86_lin156} Item/Subitem: 36.9.4.1, alínea "e" | Código: 136538-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 157** {#anexo2_tab86_lin157} Item/Subitem: 36.9.4.2, alínea "a" | Código: 136539-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 158** {#anexo2_tab86_lin158} Item/Subitem: 36.9.4.2, alínea "b" | Código: 136540-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 159** {#anexo2_tab86_lin159} Item/Subitem: 36.9.4.2, alínea "c" | Código: 136541-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 160** {#anexo2_tab86_lin160} Item/Subitem: 36.9.4.2, alínea "d" | Código: 136542-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 161** {#anexo2_tab86_lin161} Item/Subitem: 36.9.4.2, alínea "e" | Código: 136543-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 162** {#anexo2_tab86_lin162} Item/Subitem: 36.9.4.2.1, alínea "a" | Código: 136544-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 163** {#anexo2_tab86_lin163} Item/Subitem: 36.9.4.2.1, alínea "b" | Código: 136545-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 164** {#anexo2_tab86_lin164} Item/Subitem: 36.9.4.2.1, alínea "c" | Código: 136546-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 165** {#anexo2_tab86_lin165} Item/Subitem: 36.9.4.2.1, alínea "d" | Código: 136547-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 166** {#anexo2_tab86_lin166} Item/Subitem: 36.9.4.3 | Código: 136548-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 167** {#anexo2_tab86_lin167} Item/Subitem: 36.9.5.1 | Código: 136549-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 168** {#anexo2_tab86_lin168} Item/Subitem: 36.9.5.1.1, alínea "a" | Código: 136550-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 169** {#anexo2_tab86_lin169} Item/Subitem: 36.9.5.1.1, alínea "b" | Código: 136551-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 170** {#anexo2_tab86_lin170} Item/Subitem: 36.9.5.1.1, alínea "c" | Código: 136552-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 171** {#anexo2_tab86_lin171} Item/Subitem: 36.9.5.1.1, alínea "d" | Código: 136553-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 172** {#anexo2_tab86_lin172} Item/Subitem: 36.9.5.1.1, alínea "e" | Código: 136554-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 173** {#anexo2_tab86_lin173} Item/Subitem: 36.9.5.1.2, alínea "a" | Código: 136555-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 174** {#anexo2_tab86_lin174} Item/Subitem: 36.9.5.1.2, alínea "b" | Código: 136556-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 175** {#anexo2_tab86_lin175} Item/Subitem: 36.9.5.2 | Código: 136557-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 176** {#anexo2_tab86_lin176} Item/Subitem: 36.9.5.3 | Código: 136558-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 177** {#anexo2_tab86_lin177} Item/Subitem: 36.10.1 | Código: 136559-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 178** {#anexo2_tab86_lin178} Item/Subitem: 36.10.1.1 | Código: 136560-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 179** {#anexo2_tab86_lin179} Item/Subitem: 36.10.1.2 | Código: 136561-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 180** {#anexo2_tab86_lin180} Item/Subitem: 36.10.1.3, alínea "a" | Código: 136562-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 181** {#anexo2_tab86_lin181} Item/Subitem: 36.10.1.3, alínea "b" | Código: 136563-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 182** {#anexo2_tab86_lin182} Item/Subitem: 36.10.1.4 | Código: 136564-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 183** {#anexo2_tab86_lin183} Item/Subitem: 36.10.2 | Código: 136565-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 184** {#anexo2_tab86_lin184} Item/Subitem: 36.10.2, alínea "a" | Código: 136566-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 185** {#anexo2_tab86_lin185} Item/Subitem: 36.10.2, alínea "b" | Código: 136567-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 186** {#anexo2_tab86_lin186} Item/Subitem: 36.10.2, alínea "c" | Código: 136568-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 187** {#anexo2_tab86_lin187} Item/Subitem: 36.10.2.1 | Código: 136569-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 188** {#anexo2_tab86_lin188} Item/Subitem: 36.11.1 | Código: 136570-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 189** {#anexo2_tab86_lin189} Item/Subitem: 36.11.2, alínea "a" | Código: 136571-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 190** {#anexo2_tab86_lin190} Item/Subitem: 36.11.2, alínea "b" | Código: 136572-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 191** {#anexo2_tab86_lin191} Item/Subitem: 36.11.3 | Código: 136573-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 192** {#anexo2_tab86_lin192} Item/Subitem: 36.11.5, alínea "a" | Código: 136574-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 193** {#anexo2_tab86_lin193} Item/Subitem: 36.11.5, alínea "b" | Código: 136575-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 194** {#anexo2_tab86_lin194} Item/Subitem: 36.11.5, alínea "c" | Código: 136576-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 195** {#anexo2_tab86_lin195} Item/Subitem: 36.11.6, alínea "a" | Código: 136577-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 196** {#anexo2_tab86_lin196} Item/Subitem: 36.11.6, alínea "b" | Código: 136578-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 197** {#anexo2_tab86_lin197} Item/Subitem: 36.11.6, alínea "c" | Código: 136579-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 198** {#anexo2_tab86_lin198} Item/Subitem: 36.11.7 | Código: 136580-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 199** {#anexo2_tab86_lin199} Item/Subitem: 36.11.8 | Código: 136581-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 200** {#anexo2_tab86_lin200} Item/Subitem: 36.11.9 | Código: 136582-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 201** {#anexo2_tab86_lin201} Item/Subitem: 36.12.1 | Código: 136583-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 202** {#anexo2_tab86_lin202} Item/Subitem: 36.12.10 | Código: 136600-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 203** {#anexo2_tab86_lin203} Item/Subitem: 36.12.2, alíneas "a" | Código: 136584-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 204** {#anexo2_tab86_lin204} Item/Subitem: 36.12.2, alíneas "b" | Código: 136585-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 205** {#anexo2_tab86_lin205} Item/Subitem: 36.12.3 | Código: 136586-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 206** {#anexo2_tab86_lin206} Item/Subitem: 36.12.4 | Código: 136587-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 207** {#anexo2_tab86_lin207} Item/Subitem: 36.12.5 | Código: 136588-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 208** {#anexo2_tab86_lin208} Item/Subitem: 36.12.5, alínea "a" | Código: 136589-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 209** {#anexo2_tab86_lin209} Item/Subitem: 36.12.5, alínea "b" | Código: 136590-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 210** {#anexo2_tab86_lin210} Item/Subitem: 36.12.5, alínea "c" | Código: 136591-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 211** {#anexo2_tab86_lin211} Item/Subitem: 36.12.5, alínea "d" | Código: 136592-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 212** {#anexo2_tab86_lin212} Item/Subitem: 36.12.5, alínea "e" | Código: 136593-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 213** {#anexo2_tab86_lin213} Item/Subitem: 36.12.5, alínea "f" | Código: 136594-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 214** {#anexo2_tab86_lin214} Item/Subitem: 36.12.6 | Código: 136595-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 215** {#anexo2_tab86_lin215} Item/Subitem: 36.12.6.1 | Código: 136596-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 216** {#anexo2_tab86_lin216} Item/Subitem: 36.12.7 | Código: 136597-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 217** {#anexo2_tab86_lin217} Item/Subitem: 36.12.8 | Código: 136598-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 218** {#anexo2_tab86_lin218} Item/Subitem: 36.12.9 | Código: 136599-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 219** {#anexo2_tab86_lin219} Item/Subitem: 36.13.2 | Código: 136601-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 220** {#anexo2_tab86_lin220} Item/Subitem: 36.13.2.3 e 36.13.2.3.1 | Código: 136602-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 221** {#anexo2_tab86_lin221} Item/Subitem: 36.13.2.4 | Código: 136603-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 222** {#anexo2_tab86_lin222} Item/Subitem: 36.13.2.5 | Código: 136604-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 223** {#anexo2_tab86_lin223} Item/Subitem: 36.13.2.6 | Código: 136605-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 224** {#anexo2_tab86_lin224} Item/Subitem: 36.13.4 | Código: 136606-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 86, linha 225** {#anexo2_tab86_lin225} Item/Subitem: 36.13.5, alínea "a" | Código: 136607-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 226** {#anexo2_tab86_lin226} Item/Subitem: 36.13.5, alínea "b" | Código: 136608-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 227** {#anexo2_tab86_lin227} Item/Subitem: 36.13.5, alínea "c" | Código: 136609-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 228** {#anexo2_tab86_lin228} Item/Subitem: 36.13.6 | Código: 136610-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 229** {#anexo2_tab86_lin229} Item/Subitem: 36.13.7 | Código: 136611-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 230** {#anexo2_tab86_lin230} Item/Subitem: 36.13.9 | Código: 136612-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 231** {#anexo2_tab86_lin231} Item/Subitem: 36.14.1 | Código: 136613-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 232** {#anexo2_tab86_lin232} Item/Subitem: 36.14.1.1 | Código: 136614-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 233** {#anexo2_tab86_lin233} Item/Subitem: 36.14.2 | Código: 136615-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 234** {#anexo2_tab86_lin234} Item/Subitem: 36.14.2, alínea "a" | Código: 136616-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 235** {#anexo2_tab86_lin235} Item/Subitem: 36.14.2, alínea "b" | Código: 136617-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 236** {#anexo2_tab86_lin236} Item/Subitem: 36.14.2, alínea "c" | Código: 136618-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 237** {#anexo2_tab86_lin237} Item/Subitem: 36.14.2, alínea "d" | Código: 136619-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 238** {#anexo2_tab86_lin238} Item/Subitem: 36.14.3 | Código: 136620-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 239** {#anexo2_tab86_lin239} Item/Subitem: 36.14.4 | Código: 136621-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 240** {#anexo2_tab86_lin240} Item/Subitem: 36.14.5 e 36.14.6 | Código: 136622-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 241** {#anexo2_tab86_lin241} Item/Subitem: 36.14.7.1 | Código: 136623-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 242** {#anexo2_tab86_lin242} Item/Subitem: 36.14.7.1.1 | Código: 136624-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 243** {#anexo2_tab86_lin243} Item/Subitem: 36.14.7.1.2 | Código: 136625-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 244** {#anexo2_tab86_lin244} Item/Subitem: 36.14.7.2 | Código: 136626-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 245** {#anexo2_tab86_lin245} Item/Subitem: 36.14.7.3 | Código: 136627-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 246** {#anexo2_tab86_lin246} Item/Subitem: 36.14.7.4 | Código: 136628-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 247** {#anexo2_tab86_lin247} Item/Subitem: 36.14.8.1 | Código: 136629-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 248** {#anexo2_tab86_lin248} Item/Subitem: 36.15.1 | Código: 136630-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 249** {#anexo2_tab86_lin249} Item/Subitem: 36.15.2 | Código: 136631-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 250** {#anexo2_tab86_lin250} Item/Subitem: 36.15.2.1 | Código: 136632-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 251** {#anexo2_tab86_lin251} Item/Subitem: 36.16.1 | Código: 136633-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 252** {#anexo2_tab86_lin252} Item/Subitem: 36.16.1.1, alínea "a" | Código: 136634-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 253** {#anexo2_tab86_lin253} Item/Subitem: 36.16.1.1, alínea "a" | Código: 136638-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 254** {#anexo2_tab86_lin254} Item/Subitem: 36.16.1.1, alínea "b" | Código: 136635-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 255** {#anexo2_tab86_lin255} Item/Subitem: 36.16.1.1, alínea "b" | Código: 136639-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 256** {#anexo2_tab86_lin256} Item/Subitem: 36.16.1.1, alínea "c" | Código: 136636-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 257** {#anexo2_tab86_lin257} Item/Subitem: 36.16.1.1, alínea "c" | Código: 136640-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 258** {#anexo2_tab86_lin258} Item/Subitem: 36.16.1.1, alínea "d" | Código: 136637-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 259** {#anexo2_tab86_lin259} Item/Subitem: 36.16.1.1, alínea "d" | Código: 136641-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 260** {#anexo2_tab86_lin260} Item/Subitem: 36.16.1.1, alínea "e" | Código: 136642-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 261** {#anexo2_tab86_lin261} Item/Subitem: 36.16.1.1, alínea "f" | Código: 136643-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 262** {#anexo2_tab86_lin262} Item/Subitem: 36.16.1.2, alínea "a" | Código: 136645-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 263** {#anexo2_tab86_lin263} Item/Subitem: 36.16.1.2, alínea "b" | Código: 136646-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 264** {#anexo2_tab86_lin264} Item/Subitem: 36.16.1.2, alínea "c" | Código: 136647-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 265** {#anexo2_tab86_lin265} Item/Subitem: 36.16.1.2, alínea "d" | Código: 136648-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 266** {#anexo2_tab86_lin266} Item/Subitem: 36.16.1.2, alínea "e" | Código: 136649-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 267** {#anexo2_tab86_lin267} Item/Subitem: 36.16.1.2, alínea "f" | Código: 136650-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 86, linha 268** {#anexo2_tab86_lin268} Item/Subitem: 36.16.1.3 | Código: 136644-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 269** {#anexo2_tab86_lin269} Item/Subitem: 36.16.3, alínea "a" | Código: 136651-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 270** {#anexo2_tab86_lin270} Item/Subitem: 36.16.3, alínea "b" | Código: 136652-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 271** {#anexo2_tab86_lin271} Item/Subitem: 36.16.3, alínea "c" | Código: 136653-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 272** {#anexo2_tab86_lin272} Item/Subitem: 36.16.4 | Código: 136654-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 273** {#anexo2_tab86_lin273} Item/Subitem: 36.16.4.1 | Código: 136655-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 274** {#anexo2_tab86_lin274} Item/Subitem: 36.16.5 | Código: 136656-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 275** {#anexo2_tab86_lin275} Item/Subitem: 36.16.6 | Código: 136657-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 276** {#anexo2_tab86_lin276} Item/Subitem: 36.16.6.1 | Código: 136658-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 277** {#anexo2_tab86_lin277} Item/Subitem: 36.16.6.1.1 | Código: 136659-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 86, linha 278** {#anexo2_tab86_lin278} Item/Subitem: 36.16.7 | Código: 136660-2 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 87** {#anexo2_tab87} [[norma-regulamentadora-federal-36-2013|NR 36]] - ANEXO II *([[portaria-mte-1751-2026|Portaria MTE nº 1.751, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 87, linha 1** {#anexo2_tab87_lin1} Item/Subitem: 1.1.1 | Código: 136661-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 87, linha 2** {#anexo2_tab87_lin2} Item/Subitem: 1.1.2.1 | Código: 136662-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 3** {#anexo2_tab87_lin3} Item/Subitem: 1.1.3, 1.1.3.1 e 1.1.3.2 | Código: 136367-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 4** {#anexo2_tab87_lin4} Item/Subitem: 1.1.4 | Código: 136241-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 5** {#anexo2_tab87_lin5} Item/Subitem: 1.1.5 | Código: 136242-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 6** {#anexo2_tab87_lin6} Item/Subitem: 1.1.6 | Código: 136663-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 7** {#anexo2_tab87_lin7} Item/Subitem: 1.1.7 | Código: 136664-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 8** {#anexo2_tab87_lin8} Item/Subitem: 1.1.8 | Código: 136665-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 9** {#anexo2_tab87_lin9} Item/Subitem: 1.1.8.1 | Código: 136666-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 10** {#anexo2_tab87_lin10} Item/Subitem: 1.1.8.2 | Código: 136667-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 11** {#anexo2_tab87_lin11} Item/Subitem: 1.1.9 | Código: 136668-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 12** {#anexo2_tab87_lin12} Item/Subitem: 1.1.9.1 | Código: 136669-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 13** {#anexo2_tab87_lin13} Item/Subitem: 1.2.1 | Código: 136248-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 14** {#anexo2_tab87_lin14} Item/Subitem: 1.2.1.2 | Código: 136670-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 87, linha 15** {#anexo2_tab87_lin15} Item/Subitem: 1.2.2.1 | Código: 136671-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 16** {#anexo2_tab87_lin16} Item/Subitem: 1.2.3 | Código: 136672-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 17** {#anexo2_tab87_lin17} Item/Subitem: 1.2.3.1 | Código: 136673-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 18** {#anexo2_tab87_lin18} Item/Subitem: 1.2.3.2 | Código: 136674-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 19** {#anexo2_tab87_lin19} Item/Subitem: 1.2.3.2.1 | Código: 136675-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 20** {#anexo2_tab87_lin20} Item/Subitem: 1.2.3.3 | Código: 136676-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 21** {#anexo2_tab87_lin21} Item/Subitem: 1.2.3.3.1 | Código: 136677-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 22** {#anexo2_tab87_lin22} Item/Subitem: 1.2.3.4 | Código: 136678-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 23** {#anexo2_tab87_lin23} Item/Subitem: 1.2.3.5 | Código: 136679-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 24** {#anexo2_tab87_lin24} Item/Subitem: 1.2.3.5.1 | Código: 136680-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 25** {#anexo2_tab87_lin25} Item/Subitem: 1.2.3.5.2 | Código: 136681-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 26** {#anexo2_tab87_lin26} Item/Subitem: 1.2.3.6 | Código: 136682-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 27** {#anexo2_tab87_lin27} Item/Subitem: 1.2.3.6.1 | Código: 136683-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 28** {#anexo2_tab87_lin28} Item/Subitem: 1.2.3.6.2 | Código: 136684-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 29** {#anexo2_tab87_lin29} Item/Subitem: 1.2.4 | Código: 136263-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 30** {#anexo2_tab87_lin30} Item/Subitem: 1.2.5 | Código: 136685-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 31** {#anexo2_tab87_lin31} Item/Subitem: 1.2.6 | Código: 136686-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 32** {#anexo2_tab87_lin32} Item/Subitem: 1.2.6.1 | Código: 136687-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 33** {#anexo2_tab87_lin33} Item/Subitem: 1.2.6.2 | Código: 136688-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 34** {#anexo2_tab87_lin34} Item/Subitem: 1.2.7 | Código: 136689-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 35** {#anexo2_tab87_lin35} Item/Subitem: 1.2.8 | Código: 136690-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 36** {#anexo2_tab87_lin36} Item/Subitem: 1.2.8.1 | Código: 136691-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 37** {#anexo2_tab87_lin37} Item/Subitem: 1.2.9 | Código: 136692-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 38** {#anexo2_tab87_lin38} Item/Subitem: 1.2.9.1 | Código: 136693-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 39** {#anexo2_tab87_lin39} Item/Subitem: 1.3.2.1 | Código: 136694-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 40** {#anexo2_tab87_lin40} Item/Subitem: 1.3.2.2, 1.3.2.2.1 e 1.3.2.2.2 | Código: 136372-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 41** {#anexo2_tab87_lin41} Item/Subitem: 1.3.2.3, 1.3.2.3.1 e 1.3.2.3.2 | Código: 136373-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 42** {#anexo2_tab87_lin42} Item/Subitem: 1.3.2.4 | Código: 136278-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 43** {#anexo2_tab87_lin43} Item/Subitem: 1.3.3 | Código: 136695-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 44** {#anexo2_tab87_lin44} Item/Subitem: 1.3.4 | Código: 136696-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 45** {#anexo2_tab87_lin45} Item/Subitem: 1.3.4.1 | Código: 136697-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 46** {#anexo2_tab87_lin46} Item/Subitem: 1.3.4.2 | Código: 136698-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 47** {#anexo2_tab87_lin47} Item/Subitem: 1.3.5 | Código: 136699-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 48** {#anexo2_tab87_lin48} Item/Subitem: 1.3.6 | Código: 136700-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 49** {#anexo2_tab87_lin49} Item/Subitem: 1.3.6.1 | Código: 136701-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 50** {#anexo2_tab87_lin50} Item/Subitem: 1.3.7 | Código: 136702-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 51** {#anexo2_tab87_lin51} Item/Subitem: 1.3.7.1 | Código: 136703-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 52** {#anexo2_tab87_lin52} Item/Subitem: 1.3.8.1 | Código: 136704-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 87, linha 53** {#anexo2_tab87_lin53} Item/Subitem: 1.3.8.2 | Código: 136705-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 54** {#anexo2_tab87_lin54} Item/Subitem: 1.3.8.2.1 | Código: 136706-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 55** {#anexo2_tab87_lin55} Item/Subitem: 1.3.8.2.2 | Código: 136707-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 56** {#anexo2_tab87_lin56} Item/Subitem: 1.3.8.3 | Código: 136708-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 57** {#anexo2_tab87_lin57} Item/Subitem: 1.3.8.4 | Código: 136709-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 58** {#anexo2_tab87_lin58} Item/Subitem: 1.3.8.5 | Código: 136710-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 59** {#anexo2_tab87_lin59} Item/Subitem: 1.3.8.6 | Código: 136711-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 60** {#anexo2_tab87_lin60} Item/Subitem: 1.4.3 | Código: 136712-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 61** {#anexo2_tab87_lin61} Item/Subitem: 1.4.5 | Código: 136297-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 62** {#anexo2_tab87_lin62} Item/Subitem: 1.4.6, alínea "a" | Código: 136713-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 63** {#anexo2_tab87_lin63} Item/Subitem: 1.4.6, alínea "b" | Código: 136714-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 64** {#anexo2_tab87_lin64} Item/Subitem: 1.4.6, alínea "c" | Código: 136715-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 65** {#anexo2_tab87_lin65} Item/Subitem: 1.4.6, alínea "d" | Código: 136716-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 66** {#anexo2_tab87_lin66} Item/Subitem: 1.4.6.1, 1.4.6.1.1 e 1.4.6.1.2 | Código: 136717-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 67** {#anexo2_tab87_lin67} Item/Subitem: 1.4.6.2 | Código: 136718-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 68** {#anexo2_tab87_lin68} Item/Subitem: 1.4.7 | Código: 136304-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 69** {#anexo2_tab87_lin69} Item/Subitem: 1.4.8 | Código: 136305-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 70** {#anexo2_tab87_lin70} Item/Subitem: 1.4.9 | Código: 136306-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 71** {#anexo2_tab87_lin71} Item/Subitem: 1.4.10 | Código: 136307-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 72** {#anexo2_tab87_lin72} Item/Subitem: 1.4.11 | Código: 136308-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 73** {#anexo2_tab87_lin73} Item/Subitem: 1.4.12 | Código: 136719-6 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 87, linha 74** {#anexo2_tab87_lin74} Item/Subitem: 1.4.13 | Código: 136720-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 75** {#anexo2_tab87_lin75} Item/Subitem: 1.4.13.1 | Código: 136721-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 76** {#anexo2_tab87_lin76} Item/Subitem: 1.4.14 | Código: 136722-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 77** {#anexo2_tab87_lin77} Item/Subitem: 1.4.14.1 | Código: 136723-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 78** {#anexo2_tab87_lin78} Item/Subitem: 1.4.15 | Código: 136724-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 79** {#anexo2_tab87_lin79} Item/Subitem: 1.4.15.1 | Código: 136725-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 80** {#anexo2_tab87_lin80} Item/Subitem: 1.4.16 | Código: 136726-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 81** {#anexo2_tab87_lin81} Item/Subitem: 1.4.17 | Código: 136316-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 82** {#anexo2_tab87_lin82} Item/Subitem: 1.5.1 | Código: 136727-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 87, linha 83** {#anexo2_tab87_lin83} Item/Subitem: 1.5.3 | Código: 136728-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 84** {#anexo2_tab87_lin84} Item/Subitem: 1.5.4, 1.5.4.1, 1.5.4.1.1, 1.5.4.2 e 1.5.4.3 | Código: 136375-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 85** {#anexo2_tab87_lin85} Item/Subitem: 1.5.5 | Código: 136376-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 86** {#anexo2_tab87_lin86} Item/Subitem: 1.5.6 | Código: 136377-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 87, linha 87** {#anexo2_tab87_lin87} Item/Subitem: 1.5.7 | Código: 136378-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 87, linha 88** {#anexo2_tab87_lin88} Item/Subitem: 1.5.8 | Código: 136729-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 89** {#anexo2_tab87_lin89} Item/Subitem: 1.5.9 | Código: 136730-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 90** {#anexo2_tab87_lin90} Item/Subitem: 1.5.9.1 | Código: 136731-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 91** {#anexo2_tab87_lin91} Item/Subitem: 1.5.9.2 | Código: 136732-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 92** {#anexo2_tab87_lin92} Item/Subitem: 1.5.10 | Código: 136733-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 93** {#anexo2_tab87_lin93} Item/Subitem: 1.5.10.1 | Código: 136734-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 94** {#anexo2_tab87_lin94} Item/Subitem: 1.5.11 | Código: 136735-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 87, linha 95** {#anexo2_tab87_lin95} Item/Subitem: 1.5.11.1 | Código: 136736-6 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 88** {#anexo2_tab88} [[norma-regulamentadora-federal-37-2018|NR-37]]
+
+- **Anexo II, Tabela 88, linha 1** {#anexo2_tab88_lin1} Item/Subitem: 37.3.1, alínea "a" | Código: 137312-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 2** {#anexo2_tab88_lin2} Item/Subitem: 37.3.1, alínea "b" | Código: 137313-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 3** {#anexo2_tab88_lin3} Item/Subitem: 37.3.1, alíneas "c", "e" e "f" | Código: 137314-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 4** {#anexo2_tab88_lin4} Item/Subitem: 37.3.1, alínea "d" | Código: 137315-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 5** {#anexo2_tab88_lin5} Item/Subitem: 37.3.1, alínea "g" | Código: 137316-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 6** {#anexo2_tab88_lin6} Item/Subitem: 37.3.2 | Código: 137317-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 7** {#anexo2_tab88_lin7} Item/Subitem: 37.3.3 | Código: 137318-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 8** {#anexo2_tab88_lin8} Item/Subitem: 37.4.1, alínea "a" | Código: 137319-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 88, linha 9** {#anexo2_tab88_lin9} Item/Subitem: 37.4.1, alínea "b" | Código: 137320-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 10** {#anexo2_tab88_lin10} Item/Subitem: 37.5.1 | Código: 137321-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 11** {#anexo2_tab88_lin11} Item/Subitem: 37.5.2, alíneas "a", "b" e "c" | Código: 137322-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 12** {#anexo2_tab88_lin12} Item/Subitem: 37.5.3 | Código: 137323-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 13** {#anexo2_tab88_lin13} Item/Subitem: 37.5.4 | Código: 137324-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 14** {#anexo2_tab88_lin14} Item/Subitem: 37.5.5 | Código: 137325-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 15** {#anexo2_tab88_lin15} Item/Subitem: 37.5.6, alíneas "a", "b", "c" e "d" | Código: 137326-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 16** {#anexo2_tab88_lin16} Item/Subitem: 37.5.7 | Código: 137327-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 17** {#anexo2_tab88_lin17} Item/Subitem: 37.5.8 e 37.5.10 | Código: 137328-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 18** {#anexo2_tab88_lin18} Item/Subitem: 37.5.8.1 e 37.5.11 | Código: 137329-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 19** {#anexo2_tab88_lin19} Item/Subitem: 37.5.8.2 e 37.5.13, alíneas "a", "b", "c", "d", "e" e "f" | Código: 137330-7 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 88, linha 20** {#anexo2_tab88_lin20} Item/Subitem: 37.5.9, 37.5.10.1 e 37.5.10.1.2 | Código: 137331-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 21** {#anexo2_tab88_lin21} Item/Subitem: 37.5.12 e 37.5.12.1 | Código: 137332-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 22** {#anexo2_tab88_lin22} Item/Subitem: 37.6.1 e 37.6.1.2 | Código: 137333-1 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 23** {#anexo2_tab88_lin23} Item/Subitem: 37.6.2, alíneas "a", "b", "c", "d" e "e" | Código: 137334-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 24** {#anexo2_tab88_lin24} Item/Subitem: 37.6.3, alíneas "a", "b" e "c" | Código: 137335-8 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 25** {#anexo2_tab88_lin25} Item/Subitem: 37.6.4, 37.11.2 e 37.11.2.1 | Código: 137336-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 26** {#anexo2_tab88_lin26} Item/Subitem: 37.6.5, alíneas "a" e "b | Código: 137337-4 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 27** {#anexo2_tab88_lin27} Item/Subitem: 37.6.5, alínea "c" | Código: 137338-2 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 28** {#anexo2_tab88_lin28} Item/Subitem: 37.6.5.1 e 37.6.5.2 | Código: 137339-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 29** {#anexo2_tab88_lin29} Item/Subitem: 37.6.5.3 | Código: 137340-4 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 30** {#anexo2_tab88_lin30} Item/Subitem: 37.6.5.4 e 37.6.5.4.1 | Código: 137341-2 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 31** {#anexo2_tab88_lin31} Item/Subitem: 37.6.6 | Código: 137342-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 32** {#anexo2_tab88_lin32} Item/Subitem: 37.7.1 | Código: 137343-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 33** {#anexo2_tab88_lin33} Item/Subitem: 37.7.2.1, 37.7.2.1.1 e 37.7.2.1.2 | Código: 137344-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 34** {#anexo2_tab88_lin34} Item/Subitem: 37.7.2.1.3 | Código: 137345-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 35** {#anexo2_tab88_lin35} Item/Subitem: 37.7.3.1, 37.7.3.1.1, 37.7.4 e 37.7.4.2 | Código: 137346-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 36** {#anexo2_tab88_lin36} Item/Subitem: 37.7.3.2 e 37.7.3.2.1 | Código: 137347-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 37** {#anexo2_tab88_lin37} Item/Subitem: 37.7.3.2.2 | Código: 137348-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 38** {#anexo2_tab88_lin38} Item/Subitem: 37.7.3.3 | Código: 137349-8 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 88, linha 39** {#anexo2_tab88_lin39} Item/Subitem: 37.7.3.4 | Código: 137350-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 40** {#anexo2_tab88_lin40} Item/Subitem: 37.7.3.4.1 e 37.7.3.4.1.1 | Código: 137351-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 41** {#anexo2_tab88_lin41} Item/Subitem: 37.7.4.1 | Código: 137352-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 42** {#anexo2_tab88_lin42} Item/Subitem: 37.8.1 | Código: 137612-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 43** {#anexo2_tab88_lin43} Item/Subitem: 37.8.2, 37.8.2.1 e 37.8.2.2 | Código: 137354-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 44** {#anexo2_tab88_lin44} Item/Subitem: 37.8.2.3 | Código: 137355-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 45** {#anexo2_tab88_lin45} Item/Subitem: 37.8.3 | Código: 137613-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 46** {#anexo2_tab88_lin46} Item/Subitem: 37.8.4 | Código: 137357-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 47** {#anexo2_tab88_lin47} Item/Subitem: 37.8.5 e 37.8.6 | Código: 137358-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 48** {#anexo2_tab88_lin48} Item/Subitem: 37.8.8, 37.8.8.1, 37.8.8.2, 37.8.8.3, alíneas "a", "b" e "c", 37.8.8.4 e 37.8.10.1 | Código: 137359-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 49** {#anexo2_tab88_lin49} Item/Subitem: 37.8.9 e 37.8.9.1 | Código: 137360-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 50** {#anexo2_tab88_lin50} Item/Subitem: 37.8.10 e 37.8.11 | Código: 137361-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 51** {#anexo2_tab88_lin51} Item/Subitem: 37.8.12 | Código: 137362-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 52** {#anexo2_tab88_lin52} Item/Subitem: 37.8.13 | Código: 137363-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 53** {#anexo2_tab88_lin53} Item/Subitem: 37.8.14 | Código: 137364-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 54** {#anexo2_tab88_lin54} Item/Subitem: 37.9.1 e 37.9.1.1 | Código: 137365-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 55** {#anexo2_tab88_lin55} Item/Subitem: 37.9.1.2 e 37.9.1.3 | Código: 137366-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 56** {#anexo2_tab88_lin56} Item/Subitem: 37.9.2, alíneas "a", "b" e "c" | Código: 137367-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 57** {#anexo2_tab88_lin57} Item/Subitem: 37.9.3, 37.9.3.1, 37.9.3.1.1 e 37.9.4, alíneas "a", "b", "c" e "d" | Código: 137368-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 58** {#anexo2_tab88_lin58} Item/Subitem: 37.9.5 | Código: 137369-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 59** {#anexo2_tab88_lin59} Item/Subitem: 37.9.6, alíneas "a", "b", "c", "d" e "e", e 37.9.6.1 | Código: 137370-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 60** {#anexo2_tab88_lin60} Item/Subitem: 37.9.6.2.1, alíneas "a", "b", "c", "d", "e", "f", "g" e "h", e 37.9.6.2.2 | Código: 137371-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 61** {#anexo2_tab88_lin61} Item/Subitem: 37.9.6.3, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m" e "n", e 37.9.6.3.2 | Código: 137372-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 62** {#anexo2_tab88_lin62} Item/Subitem: 37.9.6.4, alíneas "a", "b", "c", "d" e "e", e 37.9.6.4.1 | Código: 137373-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 63** {#anexo2_tab88_lin63} Item/Subitem: 37.9.6.4.2 | Código: 137374-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 64** {#anexo2_tab88_lin64} Item/Subitem: 37.9.6.5, alíneas "a", "b", "c", "d", "e", "f", "g", "h" e "i" | Código: 137375-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 65** {#anexo2_tab88_lin65} Item/Subitem: 37.9.6.6, alíneas "a" e "b", e 37.9.6.6.1 | Código: 137376-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 66** {#anexo2_tab88_lin66} Item/Subitem: 37.9.6.7.1, alíneas "a", "b", "c" e "d" | Código: 137377-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 67** {#anexo2_tab88_lin67} Item/Subitem: 37.10.1.1, alíneas "a", "b", "c" e "d", e 37.10.1.1.1 | Código: 137378-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 68** {#anexo2_tab88_lin68} Item/Subitem: 37.10.2, alíneas "a", "b" e "c", 37.10.2.1, 37.10.2.2, alíneas "a", "b", "c", "d" e "e", e 37.10.2.2.1 | Código: 137379-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 69** {#anexo2_tab88_lin69} Item/Subitem: 37.10.2.3 | Código: 137380-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 70** {#anexo2_tab88_lin70} Item/Subitem: 37.10.3 | Código: 137381-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 71** {#anexo2_tab88_lin71} Item/Subitem: 37.10.4 e 37.10.4.1, alíneas "a", "b", "c" e "d" | Código: 137382-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 72** {#anexo2_tab88_lin72} Item/Subitem: 37.11.1 e 37.11.1.1 | Código: 137383-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 73** {#anexo2_tab88_lin73} Item/Subitem: 37.11.1.2, alíneas "a", "b", "c", "d", "e" e "f" | Código: 137384-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 74** {#anexo2_tab88_lin74} Item/Subitem: 37.11.3, alíneas "a", "b" e "c" | Código: 137385-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 75** {#anexo2_tab88_lin75} Item/Subitem: 37.11.4 e 37.11.4.3 | Código: 137386-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 76** {#anexo2_tab88_lin76} Item/Subitem: 37.11.4.1, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 137387-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 77** {#anexo2_tab88_lin77} Item/Subitem: 37.11.4.2 | Código: 137388-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 78** {#anexo2_tab88_lin78} Item/Subitem: 37.11.5, alíneas "a", "b" e "c", 37.11.5.1, alíneas "a" e "b", e 37.11.5.2, alíneas "a", "b" e "c" | Código: 137389-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 79** {#anexo2_tab88_lin79} Item/Subitem: 37.11.5.3 | Código: 137390-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 80** {#anexo2_tab88_lin80} Item/Subitem: 37.11.5.4, alíneas "a", "b", "c", "d" e "e", e 37.11.5.4.1 | Código: 137391-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 81** {#anexo2_tab88_lin81} Item/Subitem: 37.11.5.5, alíneas "a", "b", "c" e "d", e 37.11.5.7, alíneas "a", "b", "c" e "d" | Código: 137392-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 82** {#anexo2_tab88_lin82} Item/Subitem: 37.11.6 e 37.11.6.1, alíneas "a" e "b" | Código: 137393-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 83** {#anexo2_tab88_lin83} Item/Subitem: 37.11.7, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i" e "j", e 37.11.7.1 | Código: 137394-3 | Infração: 3 | Tipo: s
+- **Anexo II, Tabela 88, linha 84** {#anexo2_tab88_lin84} Item/Subitem: 37.11.8 | Código: 137395-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 85** {#anexo2_tab88_lin85} Item/Subitem: 37.12.1.1 | Código: 137396-0 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 88, linha 86** {#anexo2_tab88_lin86} Item/Subitem: 37.12.2, alíneas "a", "b", "c", "d", "e", "f", "g", "h" e "i", e 37.12.2.2 | Código: 137397-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 87** {#anexo2_tab88_lin87} Item/Subitem: 37.12.2.3 | Código: 137398-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 88** {#anexo2_tab88_lin88} Item/Subitem: 37.12.3.1, alíneas "a", "b", "c" e "d" | Código: 137399-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 89** {#anexo2_tab88_lin89} Item/Subitem: 37.12.3.2 | Código: 137400-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 90** {#anexo2_tab88_lin90} Item/Subitem: 37.12.3.3 | Código: 137401-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 91** {#anexo2_tab88_lin91} Item/Subitem: 37.12.4.1, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j" e "k" | Código: 137402-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 92** {#anexo2_tab88_lin92} Item/Subitem: 37.12.4.1, alínea "l" | Código: 137403-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 93** {#anexo2_tab88_lin93} Item/Subitem: 37.12.4.2, alíneas "a", "b", "c", "e", "f" e "g", 37.12.4.2.1 e 37.12.4.4 | Código: 137404-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 94** {#anexo2_tab88_lin94} Item/Subitem: 37.12.4.2, alínea "d" | Código: 137405-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 95** {#anexo2_tab88_lin95} Item/Subitem: 37.12.4.3 e 37.12.4.3.1 | Código: 137406-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 96** {#anexo2_tab88_lin96} Item/Subitem: 37.12.4.4 | Código: 137407-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 97** {#anexo2_tab88_lin97} Item/Subitem: 37.12.4.5, alíneas "a", "b", "c" e "d", 37.12.4.5.1, alíneas "a", "b" e "c", e 37.12.4.6, alíneas "a", "b" e "c" | Código: 137408-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 98** {#anexo2_tab88_lin98} Item/Subitem: 37.12.4.7, alíneas "a", "b", "c", "d", "e" e "f", e 37.12.4.7.1 | Código: 137409-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 99** {#anexo2_tab88_lin99} Item/Subitem: 37.12.4.7.2 | Código: 137410-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 100** {#anexo2_tab88_lin100} Item/Subitem: 37.12.4.8, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j" e "k", e 37.12.4.8.1 | Código: 137411-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 101** {#anexo2_tab88_lin101} Item/Subitem: 37.12.4.9 | Código: 137412-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 102** {#anexo2_tab88_lin102} Item/Subitem: 37.12.4.10 e 37.12.4.10.1, alíneas "a", "b", "c" e "d" | Código: 137413-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 103** {#anexo2_tab88_lin103} Item/Subitem: 37.12.4.11, 37.12.4.11.1, 37.12.4.12, 37.12.4.13 e 37.12.4.14 | Código: 137414-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 104** {#anexo2_tab88_lin104} Item/Subitem: 37.12.5.1, 37.12.5.2, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j" e "k", e 37.12.5.2.1 | Código: 137415-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 105** {#anexo2_tab88_lin105} Item/Subitem: 37.12.5.3 | Código: 137416-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 106** {#anexo2_tab88_lin106} Item/Subitem: 37.12.5.4 | Código: 137417-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 107** {#anexo2_tab88_lin107} Item/Subitem: 37.12.5.5, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j" e "k", e 37.12.5.5.1 | Código: 137418-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 108** {#anexo2_tab88_lin108} Item/Subitem: 37.12.5.6, 37.12.5.6.1 e 37.12.5.8 | Código: 137419-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 109** {#anexo2_tab88_lin109} Item/Subitem: 37.12.5.7 | Código: 137420-6 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 88, linha 110** {#anexo2_tab88_lin110} Item/Subitem: 37.12.6.1, 37.12.6.2, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k" e "l", 37.12.6.2.1 e 37.12.6.4 | Código: 137421-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 111** {#anexo2_tab88_lin111} Item/Subitem: 37.12.6.3 e 37.12.6.5 | Código: 137422-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 112** {#anexo2_tab88_lin112} Item/Subitem: 37.12.6.6 e 37.12.6.7 | Código: 137423-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 113** {#anexo2_tab88_lin113} Item/Subitem: 37.12.6.8 | Código: 137424-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 114** {#anexo2_tab88_lin114} Item/Subitem: 37.12.7.1, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o" e "p", 37.12.7.1.2 e 37.12.7.1.3 | Código: 137425-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 115** {#anexo2_tab88_lin115} Item/Subitem: 37.12.7.2, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i" e "j" | Código: 137426-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 116** {#anexo2_tab88_lin116} Item/Subitem: 37.12.7.3, alíneas "a", "b", "c", "d", "e" e "f", 37.12.7.3.1, alíneas "a", "b", "c", "d" e "e", e 37.12.7.3.1.1 | Código: 137427-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 117** {#anexo2_tab88_lin117} Item/Subitem: 37.12.7.4.1, 37.12.7.4.2, 37.12.7.4.2.1 e 37.12.7.4.3, alíneas "a", "b", "c", "d", "e", "f", "g", "h" e "i" | Código: 137428-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 118** {#anexo2_tab88_lin118} Item/Subitem: 37.12.7.5 e 37.12.7.6 | Código: 137429-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 119** {#anexo2_tab88_lin119} Item/Subitem: 37.12.7.7, alíneas "a", "b", "c", "d" e "e", e 37.12.7.8 | Código: 137430-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 120** {#anexo2_tab88_lin120} Item/Subitem: 37.12.7.9 e 37.12.7.10 | Código: 137431-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 121** {#anexo2_tab88_lin121} Item/Subitem: 37.12.8.1, 37.12.8.1.1, alíneas "a", "b", "c", "d", "e" e "f", e 37.12.8.2 | Código: 137432-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 122** {#anexo2_tab88_lin122} Item/Subitem: 37.12.9.1, alíneas "a", "b", "c", "d" e "e", 37.12.9.1.1 e 37.12.9.1.2 | Código: 137433-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 123** {#anexo2_tab88_lin123} Item/Subitem: 37.12.9.2, alíneas "a" e "b", e 37.12.9.2.1 | Código: 137434-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 124** {#anexo2_tab88_lin124} Item/Subitem: 37.12.9.3, alíneas "a", "b", "c", "d", "e" e "f", 37.12.9.3.1, alíneas "a", "b" e "c", e 37.12.9.3.2 | Código: 137435-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 125** {#anexo2_tab88_lin125} Item/Subitem: 37.12.10 e 37.12.11 | Código: 137436-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 126** {#anexo2_tab88_lin126} Item/Subitem: 37.13.1, 37.13.1.1, alíneas "a", "b", "c" e "d", 37.13.1.2 e 37.13.1.3 | Código: 137437-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 127** {#anexo2_tab88_lin127} Item/Subitem: 37.13.1.4, 37.13.2 e 37.13.2.1 | Código: 137438-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 128** {#anexo2_tab88_lin128} Item/Subitem: 37.13.3, 37.13.3.1, 37.13.3.2, 37.13.3.3, 37.13.3.4 e 37.13.5, alíneas "a", "b", "c", "d" e "e” | Código: 137439-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 129** {#anexo2_tab88_lin129} Item/Subitem: 37.13.4 e 37.13.4.1 | Código: 137440-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 130** {#anexo2_tab88_lin130} Item/Subitem: 37.13.6, 37.13.6.1, 37.13.6.1.1, 37.13.6.1.2 e 37.13.6.1.3 | Código: 137441-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 131** {#anexo2_tab88_lin131} Item/Subitem: 37.13.7, alíneas "a", "b", "c" e "d", e 37.13.7.1, alíneas "a" e "b" | Código: 137442-7 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 132** {#anexo2_tab88_lin132} Item/Subitem: 37.13.8 | Código: 137443-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 133** {#anexo2_tab88_lin133} Item/Subitem: 37.14.1, 37.14.1.1 e 37.14.1.1.1 | Código: 137444-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 134** {#anexo2_tab88_lin134} Item/Subitem: 37.14.1.1.2 e 37.14.1.1.2.1 | Código: 137445-1 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 88, linha 135** {#anexo2_tab88_lin135} Item/Subitem: 37.14.2, 37.14.2.1 e 37.14.2.2 | Código: 137446-0 | Infração: 3 | Tipo: s
+- **Anexo II, Tabela 88, linha 136** {#anexo2_tab88_lin136} Item/Subitem: 37.14.3, alínea "a" | Código: 137447-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 137** {#anexo2_tab88_lin137} Item/Subitem: 37.14.3, alíneas "b" e "c" | Código: 137448-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 138** {#anexo2_tab88_lin138} Item/Subitem: 37.14.4 | Código: 137449-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 139** {#anexo2_tab88_lin139} Item/Subitem: 37.15.1.1 e 37.15.1.2 | Código: 137450-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 140** {#anexo2_tab88_lin140} Item/Subitem: 37.15.2 e 37.15.3 | Código: 137451-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 141** {#anexo2_tab88_lin141} Item/Subitem: 37.15.4, 37.15.4.1 e 37.15.4.1.1, alíneas "a", "b", "c", "d" e "e" | Código: 137452-4 | Infração: 3 | Tipo: s
+- **Anexo II, Tabela 88, linha 142** {#anexo2_tab88_lin142} Item/Subitem: 37.15.4.2 e 37.15.4.2.1 | Código: 137453-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 143** {#anexo2_tab88_lin143} Item/Subitem: 37.15.4.3 | Código: 137454-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 144** {#anexo2_tab88_lin144} Item/Subitem: 37.15.4.4 | Código: 137455-9 | Infração: 2 | Tipo: s
+- **Anexo II, Tabela 88, linha 145** {#anexo2_tab88_lin145} Item/Subitem: 37.15.5 | Código: 137456-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 146** {#anexo2_tab88_lin146} Item/Subitem: 37.15.6 | Código: 137457-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 147** {#anexo2_tab88_lin147} Item/Subitem: 37.16.1 e 37.16.2 | Código: 137458-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 148** {#anexo2_tab88_lin148} Item/Subitem: 37.16.3, alíneas "a", "b", "c", "d", "e" e "f", 37.16.3.1 e 37.16.3.2 | Código: 137459-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 149** {#anexo2_tab88_lin149} Item/Subitem: 37.17.1 | Código: 137460-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 150** {#anexo2_tab88_lin150} Item/Subitem: 37.17.1.1 | Código: 137461-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 151** {#anexo2_tab88_lin151} Item/Subitem: 37.17.2 | Código: 137462-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 152** {#anexo2_tab88_lin152} Item/Subitem: 37.17.3, alíneas "a", "b", "c", "d", "e" e "f", e 37.17.3.1 | Código: 137463-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 153** {#anexo2_tab88_lin153} Item/Subitem: 37.17.4, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i" | Código: 137464-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 154** {#anexo2_tab88_lin154} Item/Subitem: 37.17.5 | Código: 137465-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 155** {#anexo2_tab88_lin155} Item/Subitem: 37.17.6 | Código: 137466-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 156** {#anexo2_tab88_lin156} Item/Subitem: 37.17.7 e 37.17.7.1, alíneas "a", "b", "c" e "d" | Código: 137467-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 157** {#anexo2_tab88_lin157} Item/Subitem: 37.17.8.1, 37.17.8.1.1, alíneas "a", "b", "c" e "d", e 37.17.8.1.1.1 | Código: 137468-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 158** {#anexo2_tab88_lin158} Item/Subitem: 37.17.8.2, alíneas "a", "b", "c", "d", "e", "f", "g" e "h" | Código: 137469-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 159** {#anexo2_tab88_lin159} Item/Subitem: 37.17.8.2.1, alíneas "a", "b" e "c" | Código: 137470-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 160** {#anexo2_tab88_lin160} Item/Subitem: 37.18.1 | Código: 137471-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 161** {#anexo2_tab88_lin161} Item/Subitem: 37.18.1.1, alíneas "a" e "b", e 37.18.2, alíneas "a", "b", "c", "d", "e" e "f | Código: 137472-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 162** {#anexo2_tab88_lin162} Item/Subitem: 37.18.3, alíneas "a", "b", "c" e "d" | Código: 137473-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 163** {#anexo2_tab88_lin163} Item/Subitem: 37.18.4 | Código: 137474-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 164** {#anexo2_tab88_lin164} Item/Subitem: 37.18.5, alíneas "a", "b", "c", "d", "e", "f" e "g", e 37.18.5.1 | Código: 137475-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 165** {#anexo2_tab88_lin165} Item/Subitem: 37.18.5.3 e 37.18.5.3.1 | Código: 137476-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 166** {#anexo2_tab88_lin166} Item/Subitem: 37.19.2 | Código: 137477-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 167** {#anexo2_tab88_lin167} Item/Subitem: 37.19.3 | Código: 137478-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 168** {#anexo2_tab88_lin168} Item/Subitem: 37.19.4 | Código: 137479-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 169** {#anexo2_tab88_lin169} Item/Subitem: 37.20.1 | Código: 137480-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 170** {#anexo2_tab88_lin170} Item/Subitem: 37.20.2.1 e 37.20.2.1.1 | Código: 137481-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 171** {#anexo2_tab88_lin171} Item/Subitem: 37.20.2.2 e 37.20.2.2.1 | Código: 137482-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 172** {#anexo2_tab88_lin172} Item/Subitem: 37.20.2.3, alíneas "a", "b", "c", "d", "e" e "f", e 37.20.2.3.1 | Código: 137483-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 173** {#anexo2_tab88_lin173} Item/Subitem: 37.20.2.4, alíneas "a", "b" e "c", e 37.20.2.5, alíneas "a", "b", "c", "d", "e", "f" e "g” | Código: 137484-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 174** {#anexo2_tab88_lin174} Item/Subitem: 37.20.2.6 | Código: 137485-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 175** {#anexo2_tab88_lin175} Item/Subitem: 37.20.2.7 e 37.20.2.8 | Código: 137486-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 176** {#anexo2_tab88_lin176} Item/Subitem: 37.20.3.1 e 37.20.3.1.1 | Código: 137487-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 177** {#anexo2_tab88_lin177} Item/Subitem: 37.20.3.2 | Código: 137488-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 178** {#anexo2_tab88_lin178} Item/Subitem: 37.20.3.3 | Código: 137489-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 179** {#anexo2_tab88_lin179} Item/Subitem: 37.20.3.4 | Código: 137490-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 180** {#anexo2_tab88_lin180} Item/Subitem: 37.20.3.5 | Código: 137491-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 181** {#anexo2_tab88_lin181} Item/Subitem: 37.20.3.6 | Código: 137492-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 182** {#anexo2_tab88_lin182} Item/Subitem: 37.20.3.7 e 37.20.3.7.1 | Código: 137493-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 183** {#anexo2_tab88_lin183} Item/Subitem: 37.20.4.1 | Código: 137494-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 184** {#anexo2_tab88_lin184} Item/Subitem: 37.20.4.2 | Código: 137495-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 185** {#anexo2_tab88_lin185} Item/Subitem: 37.20.4.2.1, 37.20.4.2.2, 37.20.4.2.3, alíneas "a", "b" e "c", e 37.20.4.6 | Código: 137496-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 186** {#anexo2_tab88_lin186} Item/Subitem: 37.20.4.3, 37.20.4.3.1, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l" e "m", e 37.20.4.3.2 | Código: 137497-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 187** {#anexo2_tab88_lin187} Item/Subitem: 37.20.4.4, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m" e "n" | Código: 137498-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 188** {#anexo2_tab88_lin188} Item/Subitem: 37.20.4.5, 37.20.4.5.1 e 37.20.4.5.1.1 | Código: 137499-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 189** {#anexo2_tab88_lin189} Item/Subitem: 37.20.4.8 | Código: 137500-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 190** {#anexo2_tab88_lin190} Item/Subitem: 37.20.4.9 | Código: 137501-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 191** {#anexo2_tab88_lin191} Item/Subitem: 37.20.4.10, alíneas "a", "b" e "c", e 37.20.4.10.1 | Código: 137502-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 192** {#anexo2_tab88_lin192} Item/Subitem: 37.20.4.11, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n" e "o" | Código: 137503-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 193** {#anexo2_tab88_lin193} Item/Subitem: 37.20.4.12, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 137504-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 194** {#anexo2_tab88_lin194} Item/Subitem: 37.21.1 e 37.21.1.1 | Código: 137505-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 195** {#anexo2_tab88_lin195} Item/Subitem: 37.21.2, alíneas "a", "b" e "c" | Código: 137506-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 196** {#anexo2_tab88_lin196} Item/Subitem: 37.21.3 | Código: 137507-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 197** {#anexo2_tab88_lin197} Item/Subitem: 37.21.4, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k" e "l" | Código: 137508-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 198** {#anexo2_tab88_lin198} Item/Subitem: 37.21.4.1 | Código: 137509-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 199** {#anexo2_tab88_lin199} Item/Subitem: 37.21.4.2 | Código: 137510-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 200** {#anexo2_tab88_lin200} Item/Subitem: 37.21.5, alíneas "a", "b", "c", "d" e "e" | Código: 137511-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 201** {#anexo2_tab88_lin201} Item/Subitem: 37.21.6, alíneas "a", "b", "c", "d" e "e", e 37.21.6.1 | Código: 137512-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 202** {#anexo2_tab88_lin202} Item/Subitem: 37.21.7 | Código: 137513-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 203** {#anexo2_tab88_lin203} Item/Subitem: 37.21.8 | Código: 137514-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 204** {#anexo2_tab88_lin204} Item/Subitem: 37.21.9 | Código: 137515-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 205** {#anexo2_tab88_lin205} Item/Subitem: 37.21.10 e 37.21.11 | Código: 137516-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 206** {#anexo2_tab88_lin206} Item/Subitem: 37.22.4.1 e 37.22.4.2 | Código: 137517-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 207** {#anexo2_tab88_lin207} Item/Subitem: 37.22.5 | Código: 137518-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 208** {#anexo2_tab88_lin208} Item/Subitem: 37.22.6, 37.22.6.1 e 37.22.6.2.3 | Código: 137519-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 209** {#anexo2_tab88_lin209} Item/Subitem: 37.22.6.2.4, 37.22.6.2.4.1 e 37.22.6.2.5 | Código: 137520-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 210** {#anexo2_tab88_lin210} Item/Subitem: 37.23.1 | Código: 137521-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 211** {#anexo2_tab88_lin211} Item/Subitem: 37.23.1.1, 37.23.1.2 e 37.23.1.3 | Código: 137522-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 212** {#anexo2_tab88_lin212} Item/Subitem: 37.23.2 e 37.23.5 | Código: 137523-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 213** {#anexo2_tab88_lin213} Item/Subitem: 37.23.3 e 37.23.3.1 | Código: 137524-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 214** {#anexo2_tab88_lin214} Item/Subitem: 37.23.4 e 37.23.4.1 | Código: 137525-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 215** {#anexo2_tab88_lin215} Item/Subitem: 37.23.6 e 37.23.6.1 | Código: 137526-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 216** {#anexo2_tab88_lin216} Item/Subitem: 37.23.7, alíneas "a", "b", "c", "d" e "e", 37.23.7.1 e 37.23.10, alíneas "a", "b" e "c" | Código: 137527-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 217** {#anexo2_tab88_lin217} Item/Subitem: 37.23.8 | Código: 137528-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 218** {#anexo2_tab88_lin218} Item/Subitem: 37.23.8.1 e 37.23.9 | Código: 137529-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 219** {#anexo2_tab88_lin219} Item/Subitem: 37.23.11 | Código: 137530-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 220** {#anexo2_tab88_lin220} Item/Subitem: 37.23.12 | Código: 137531-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 221** {#anexo2_tab88_lin221} Item/Subitem: 37.23.13, 37.23.13.1 e 37.23.13.2 | Código: 137532-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 222** {#anexo2_tab88_lin222} Item/Subitem: 37.23.14 | Código: 137533-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 223** {#anexo2_tab88_lin223} Item/Subitem: 37.23.15 e 37.23.15.1 | Código: 137534-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 224** {#anexo2_tab88_lin224} Item/Subitem: 37.24.1, 37.24.1.1 e 37.24.1.2 | Código: 137535-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 225** {#anexo2_tab88_lin225} Item/Subitem: 37.24.2 | Código: 137536-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 226** {#anexo2_tab88_lin226} Item/Subitem: 37.24.3, alíneas "a", "b", "c", "d", "e" e "f" | Código: 137537-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 227** {#anexo2_tab88_lin227} Item/Subitem: 37.24.4 e 37.24.4.1 | Código: 137538-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 228** {#anexo2_tab88_lin228} Item/Subitem: 37.24.5, alíneas "a", "b" e "c" | Código: 137539-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 229** {#anexo2_tab88_lin229} Item/Subitem: 37.24.6 | Código: 137540-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 230** {#anexo2_tab88_lin230} Item/Subitem: 37.24.7 e 37.24.8 | Código: 137541-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 231** {#anexo2_tab88_lin231} Item/Subitem: 37.24.9 e 37.24.9.1 | Código: 137542-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 232** {#anexo2_tab88_lin232} Item/Subitem: 37.24.11 e 37.24.12 | Código: 137543-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 233** {#anexo2_tab88_lin233} Item/Subitem: 37.25.1 | Código: 137544-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 234** {#anexo2_tab88_lin234} Item/Subitem: 37.25.2, alíneas "a", "b", "c", "d", "e" e "f" | Código: 137545-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 235** {#anexo2_tab88_lin235} Item/Subitem: 37.25.3, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 137546-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 236** {#anexo2_tab88_lin236} Item/Subitem: 37.25.4.1 e 37.25.4.3 | Código: 137547-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 237** {#anexo2_tab88_lin237} Item/Subitem: 37.25.4.2 | Código: 137548-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 238** {#anexo2_tab88_lin238} Item/Subitem: 37.25.4.4 e 37.25.4.4.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 137549-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 239** {#anexo2_tab88_lin239} Item/Subitem: 37.25.5 | Código: 137550-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 240** {#anexo2_tab88_lin240} Item/Subitem: 37.25.6.1 e 37.25.6.1.5.2 | Código: 137551-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 241** {#anexo2_tab88_lin241} Item/Subitem: 37.25.6.1.1, 37.25.6.1.2, 37.25.6.1.3 e 37.25.6.1.4 | Código: 137552-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 242** {#anexo2_tab88_lin242} Item/Subitem: 37.25.6.1.5, 37.25.6.1.5.1 e 37.25.6.1.5.3 | Código: 137553-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 243** {#anexo2_tab88_lin243} Item/Subitem: 37.25.6.1.6, 37.25.6.1.6.1 e 37.25.6.1.6.2 | Código: 137554-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 244** {#anexo2_tab88_lin244} Item/Subitem: 37.25.6.2 e 37.25.6.2.1 | Código: 137555-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 245** {#anexo2_tab88_lin245} Item/Subitem: 37.25.6.3 | Código: 137556-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 246** {#anexo2_tab88_lin246} Item/Subitem: 37.25.7.1, 37.25.7.2 e 37.25.7.3 | Código: 137557-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 247** {#anexo2_tab88_lin247} Item/Subitem: 37.25.7.4.1, 37.25.7.4.2, 37.25.7.4.3, 37.25.7.4.4, 37.25.7.4.5, 37.25.7.5.1 e 37.25.7.5.2 | Código: 137558-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 248** {#anexo2_tab88_lin248} Item/Subitem: 37.25.8.1 e 37.25.8.2, alíneas "a", "b", "c", "d" e "e" | Código: 137559-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 249** {#anexo2_tab88_lin249} Item/Subitem: 37.25.8.3 alíneas "a", "b", "c", "d", "e" e "f", e 37.25.8.3.1 | Código: 137560-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 250** {#anexo2_tab88_lin250} Item/Subitem: 37.25.8.4, alíneas "a", "b", "c" e "d", 37.25.8.4.1, 37.25.8.4.2, 37.25.8.4.3, 37.25.8.4.3.1, 37.25.8.4.4 e 37.25.8.4.5 | Código: 137561-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 251** {#anexo2_tab88_lin251} Item/Subitem: 37.25.9.1, alíneas "a", "b", "c", "d", "e" e "f", e 37.25.9.2 | Código: 137562-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 252** {#anexo2_tab88_lin252} Item/Subitem: 37.25.9.3 e 37.25.9.3.1 | Código: 137563-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 253** {#anexo2_tab88_lin253} Item/Subitem: 37.25.10.1 e 37.25.10.2 | Código: 137564-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 254** {#anexo2_tab88_lin254} Item/Subitem: 37.26.1, 37.26.1.1 e 37.26.1.1.1 | Código: 137565-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 255** {#anexo2_tab88_lin255} Item/Subitem: 37.26.2 e 37.26.3 | Código: 137566-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 256** {#anexo2_tab88_lin256} Item/Subitem: 37.26.4.1 e 37.26.4.1.1 | Código: 137567-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 257** {#anexo2_tab88_lin257} Item/Subitem: 37.26.4.1.2 e 37.26.4.1.3 | Código: 137568-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 258** {#anexo2_tab88_lin258} Item/Subitem: 37.26.4.2 | Código: 137569-5 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 259** {#anexo2_tab88_lin259} Item/Subitem: 37.26.4.3 e 37.26.4.3.1 | Código: 137570-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 260** {#anexo2_tab88_lin260} Item/Subitem: 37.26.4.4 | Código: 137571-7 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 261** {#anexo2_tab88_lin261} Item/Subitem: 37.26.4.5 | Código: 137572-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 262** {#anexo2_tab88_lin262} Item/Subitem: 37.26.4.6, 37.26.4.7 e 37.26.4.8 | Código: 137573-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 263** {#anexo2_tab88_lin263} Item/Subitem: 37.26.4.9 | Código: 137574-1 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 264** {#anexo2_tab88_lin264} Item/Subitem: 37.26.4.10, 37.26.4.10.1, alíneas "a", "b", "c", "d" e "f", e 37.26.4.10.3, alíneas "a", "b" e "c | Código: 137575-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 265** {#anexo2_tab88_lin265} Item/Subitem: 37.26.4.10.2 e 37.26.4.11 | Código: 137576-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 266** {#anexo2_tab88_lin266} Item/Subitem: 37.26.4.12 | Código: 137577-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 267** {#anexo2_tab88_lin267} Item/Subitem: 37.26.4.13 e 37.26.4.13.1 | Código: 137578-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 268** {#anexo2_tab88_lin268} Item/Subitem: 37.26.5.1, alíneas "a", "b", "c", "d" e "f", e 37.26.5.1.1 | Código: 137579-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 269** {#anexo2_tab88_lin269} Item/Subitem: 37.26.5.2, alíneas "a", "b", "c", "d", "f" e "g", 37.26.5.3, alíneas "a", "b", "c", "d" e "f", e 37.26.5.4, alíneas "a", "b" e "c | Código: 137580-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 270** {#anexo2_tab88_lin270} Item/Subitem: 37.26.6.1 | Código: 137581-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 271** {#anexo2_tab88_lin271} Item/Subitem: 37.26.6.1.1, 37.26.6.1.1.1, 37.26.6.1.2 e 37.26.6.1.2.1, alíneas "a", "b", "c", "d", "e" e "f" | Código: 137582-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 272** {#anexo2_tab88_lin272} Item/Subitem: 37.26.6.2 e 37.26.6.2.1 | Código: 137583-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 273** {#anexo2_tab88_lin273} Item/Subitem: 37.26.6.2.2, 37.26.6.2.3, 37.26.6.2.4 | Código: 137584-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 274** {#anexo2_tab88_lin274} Item/Subitem: 37.26.6.3 | Código: 137585-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 275** {#anexo2_tab88_lin275} Item/Subitem: 37.26.6.4, 37.26.6.4.1 e 37.26.6.5 | Código: 137586-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 276** {#anexo2_tab88_lin276} Item/Subitem: 37.26.6.6 | Código: 137587-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 277** {#anexo2_tab88_lin277} Item/Subitem: 37.26.6.7 | Código: 137588-1 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 88, linha 278** {#anexo2_tab88_lin278} Item/Subitem: 37.27.1 e 37.27.1.1, alíneas "a", "b", "c" e "d" | Código: 137589-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 279** {#anexo2_tab88_lin279} Item/Subitem: 37.27.2, 37.27.3 e 37.27.3.1 | Código: 137590-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 280** {#anexo2_tab88_lin280} Item/Subitem: 37.27.4 | Código: 137591-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 281** {#anexo2_tab88_lin281} Item/Subitem: 37.27.5, 37.27.5.1, 37.27.5.2, 37.27.5.2.1 e 37.27.5.2.1.1 | Código: 137592-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 282** {#anexo2_tab88_lin282} Item/Subitem: 37.27.5.2.2, 37.27.5.2.3, 37.27.5.2.4 e 37.27.5.2.4.1 | Código: 137593-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 283** {#anexo2_tab88_lin283} Item/Subitem: 37.27.5.2.5, alíneas, "a", "b", "c", "d", "e" e "f", 37.27.5.2.6, 37.27.5.2.7 e 37.27.5.2.8 | Código: 137594-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 284** {#anexo2_tab88_lin284} Item/Subitem: 37.27.6, 37.27.6.1, 37.27.6.2 e 37.27.6.3 | Código: 137595-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 285** {#anexo2_tab88_lin285} Item/Subitem: 37.27.7 e 37.27.8 | Código: 137596-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 286** {#anexo2_tab88_lin286} Item/Subitem: 37.27.9, 37.27.9.1 37.27.9.2 e 37.27.9.3, alíneas "a", "b", "c", "d", "e", "f", "g", "h" e "i" | Código: 137597-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 287** {#anexo2_tab88_lin287} Item/Subitem: 37.27.9.4 | Código: 137598-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 288** {#anexo2_tab88_lin288} Item/Subitem: 37.27.9.6, 37.27.9.6.1, 37.27.9.6.2 e 37.27.9.7 | Código: 137599-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 289** {#anexo2_tab88_lin289} Item/Subitem: 37.28.1 e 37.28.1.1 | Código: 137600-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 88, linha 290** {#anexo2_tab88_lin290} Item/Subitem: 37.28.2, alíneas "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o" e "p", e 37.28.2.1 | Código: 137601-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 291** {#anexo2_tab88_lin291} Item/Subitem: 37.28.3, 37.28.3.1, 37.28.3.1.1 e 37.28.4, alíneas, "a", "b", "c" e "d" | Código: 137602-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 292** {#anexo2_tab88_lin292} Item/Subitem: 37.29.1, 37.29.1.1, 37.29.2 e 37.29.2.1 | Código: 137603-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 293** {#anexo2_tab88_lin293} Item/Subitem: 37.29.3, 37.29.3.1, alíneas "a", "b", "c", "d", "e", "f" e "g" | Código: 137604-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 294** {#anexo2_tab88_lin294} Item/Subitem: 37.29.3.3 | Código: 137605-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 295** {#anexo2_tab88_lin295} Item/Subitem: 37.29.4, 37.29.4.1, 37.29.5 | Código: 137606-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 296** {#anexo2_tab88_lin296} Item/Subitem: 37.29.6, alíneas "a" e "b" | Código: 137607-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 297** {#anexo2_tab88_lin297} Item/Subitem: 37.30.1, 37.30.2, alíneas "a", "b", "c", "d", "e" e "f", 37.30.3, alíneas "a", "b" e "c", 37.30.3.1, 37.30.3.2 e 37.30.3.2.1 | Código: 137608-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 88, linha 298** {#anexo2_tab88_lin298} Item/Subitem: 37.31.1, alíneas "a", "b", "c", "d" e "e", e 37.31.1.2 | Código: 137609-8 | Infração: 3 | Tipo: s
+- **Anexo II, Tabela 88, linha 299** {#anexo2_tab88_lin299} Item/Subitem: 37.31.2 e 37.31.2.1 | Código: 137610-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 88, linha 300** {#anexo2_tab88_lin300} Item/Subitem: 37.31.3 | Código: 137611-0 | Infração: 3 | Tipo: S
+
+**Anexo II, Tabela 89** {#anexo2_tab89} [[norma-regulamentadora-federal-38-2022|NR-38]] *([[portaria-mte-1751-2026|Portaria MTE nº 1.751, de 29 de setembro de 2026]])*
+
+- **Anexo II, Tabela 89, linha 1** {#anexo2_tab89_lin1} Item/Subitem: 38.3.1 | Código: 138108-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 2** {#anexo2_tab89_lin2} Item/Subitem: 38.3.1.1, alínea "a" | Código: 138109-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 3** {#anexo2_tab89_lin3} Item/Subitem: 38.3.1.1, alínea "b" | Código: 138110-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 4** {#anexo2_tab89_lin4} Item/Subitem: 38.3.1.1, alínea "c" | Código: 138111-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 5** {#anexo2_tab89_lin5} Item/Subitem: 38.3.1.1, alínea "d" | Código: 138112-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 6** {#anexo2_tab89_lin6} Item/Subitem: 38.3.1.1, alínea "e" | Código: 138113-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 7** {#anexo2_tab89_lin7} Item/Subitem: 38.3.1.1, alínea "f" | Código: 138114-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 8** {#anexo2_tab89_lin8} Item/Subitem: 38.3.1.1.1 | Código: 138003-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 9** {#anexo2_tab89_lin9} Item/Subitem: 38.3.1.2 | Código: 138004-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 10** {#anexo2_tab89_lin10} Item/Subitem: 38.3.2 | Código: 138005-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 11** {#anexo2_tab89_lin11} Item/Subitem: 38.3.2.1 | Código: 138006-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 12** {#anexo2_tab89_lin12} Item/Subitem: 38.3.2.1.1 | Código: 138007-9 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 89, linha 13** {#anexo2_tab89_lin13} Item/Subitem: 38.3.3 | Código: 138186-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 14** {#anexo2_tab89_lin14} Item/Subitem: 38.3.4 | Código: 138187-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 15** {#anexo2_tab89_lin15} Item/Subitem: 38.3.4.1 | Código: 138188-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 16** {#anexo2_tab89_lin16} Item/Subitem: 38.3.4.2 | Código: 138115-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 17** {#anexo2_tab89_lin17} Item/Subitem: 38.3.5, alínea "a" | Código: 138116-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 18** {#anexo2_tab89_lin18} Item/Subitem: 38.3.5, alínea "b" | Código: 138117-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 19** {#anexo2_tab89_lin19} Item/Subitem: 38.3.6 | Código: 138013-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 20** {#anexo2_tab89_lin20} Item/Subitem: 38.3.7 | Código: 138189-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 21** {#anexo2_tab89_lin21} Item/Subitem: 38.4.1 | Código: 138118-0 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 89, linha 22** {#anexo2_tab89_lin22} Item/Subitem: 38.4.1.1 | Código: 138119-9 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 89, linha 23** {#anexo2_tab89_lin23} Item/Subitem: 38.4.1.2 | Código: 138016-8 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 89, linha 24** {#anexo2_tab89_lin24} Item/Subitem: 38.4.1.3 e 38.4.1.3.1 | Código: 138017-6 | Infração: 1 | Tipo: M
+- **Anexo II, Tabela 89, linha 25** {#anexo2_tab89_lin25} Item/Subitem: 38.4.1.4 | Código: 138018-4 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 89, linha 26** {#anexo2_tab89_lin26} Item/Subitem: 38.4.2 | Código: 138019-2 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 89, linha 27** {#anexo2_tab89_lin27} Item/Subitem: 38.4.3 | Código: 138020-6 | Infração: 3 | Tipo: M
+- **Anexo II, Tabela 89, linha 28** {#anexo2_tab89_lin28} Item/Subitem: 38.5.1 | Código: 138190-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 29** {#anexo2_tab89_lin29} Item/Subitem: 38.5.2, alínea "a" | Código: 138120-2 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 30** {#anexo2_tab89_lin30} Item/Subitem: 38.5.2, alínea "b" | Código: 138121-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 31** {#anexo2_tab89_lin31} Item/Subitem: 38.5.2, alínea "c" | Código: 138122-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 32** {#anexo2_tab89_lin32} Item/Subitem: 38.5.2, alínea "d" | Código: 138123-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 33** {#anexo2_tab89_lin33} Item/Subitem: 38.5.2, alínea "e" | Código: 138124-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 34** {#anexo2_tab89_lin34} Item/Subitem: 38.5.2, alínea "f" | Código: 138027-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 35** {#anexo2_tab89_lin35} Item/Subitem: 38.5.2, alínea "g" | Código: 138125-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 36** {#anexo2_tab89_lin36} Item/Subitem: 38.5.2, alínea "h" | Código: 138126-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 37** {#anexo2_tab89_lin37} Item/Subitem: 38.5.2, alínea "i" | Código: 138127-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 38** {#anexo2_tab89_lin38} Item/Subitem: 38.5.3, alínea "a" | Código: 138128-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 39** {#anexo2_tab89_lin39} Item/Subitem: 38.5.3, alínea "b" | Código: 138129-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 40** {#anexo2_tab89_lin40} Item/Subitem: 38.5.3, alínea "c" | Código: 138130-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 41** {#anexo2_tab89_lin41} Item/Subitem: 38.5.3, alínea "d" | Código: 138131-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 42** {#anexo2_tab89_lin42} Item/Subitem: 38.5.3, alínea "e" | Código: 138132-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 43** {#anexo2_tab89_lin43} Item/Subitem: 38.5.3, alínea "f" | Código: 138133-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 44** {#anexo2_tab89_lin44} Item/Subitem: 38.5.3, alínea "g" | Código: 138134-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 45** {#anexo2_tab89_lin45} Item/Subitem: 38.5.3, alínea "h" | Código: 138038-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 46** {#anexo2_tab89_lin46} Item/Subitem: 38.5.3.1 | Código: 138191-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 47** {#anexo2_tab89_lin47} Item/Subitem: 38.5.3.2 | Código: 138192-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 48** {#anexo2_tab89_lin48} Item/Subitem: 38.6.1 | Código: 138041-9 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 49** {#anexo2_tab89_lin49} Item/Subitem: 38.6.2.1 | Código: 138043-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 50** {#anexo2_tab89_lin50} Item/Subitem: 38.6.2.1.1 | Código: 138044-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 51** {#anexo2_tab89_lin51} Item/Subitem: 38.6.2.2, alínea "a" | Código: 138046-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 52** {#anexo2_tab89_lin52} Item/Subitem: 38.6.2.2, alínea "b" | Código: 138047-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 53** {#anexo2_tab89_lin53} Item/Subitem: 38.6.2.2, alínea "c" | Código: 138048-6 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 54** {#anexo2_tab89_lin54} Item/Subitem: 38.6.2.2, alínea "d" | Código: 138049-4 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 55** {#anexo2_tab89_lin55} Item/Subitem: 38.6.2.2.1 | Código: 138050-8 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 56** {#anexo2_tab89_lin56} Item/Subitem: 38.6.2.2.2 | Código: 138193-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 57** {#anexo2_tab89_lin57} Item/Subitem: 38.6.2.3 | Código: 138052-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 58** {#anexo2_tab89_lin58} Item/Subitem: 38.6.2.4 | Código: 138053-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 59** {#anexo2_tab89_lin59} Item/Subitem: 38.6.2.4.1 | Código: 138054-0 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 60** {#anexo2_tab89_lin60} Item/Subitem: 38.6.2.5 | Código: 138055-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 61** {#anexo2_tab89_lin61} Item/Subitem: 38.6.2.6 | Código: 138056-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 62** {#anexo2_tab89_lin62} Item/Subitem: 38.6.3 | Código: 138057-5 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 63** {#anexo2_tab89_lin63} Item/Subitem: 38.6.4 | Código: 138058-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 64** {#anexo2_tab89_lin64} Item/Subitem: 38.6.5 | Código: 138135-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 65** {#anexo2_tab89_lin65} Item/Subitem: 38.6.5, alínea "a" | Código: 138136-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 66** {#anexo2_tab89_lin66} Item/Subitem: 38.6.5, alínea "b" | Código: 138137-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 67** {#anexo2_tab89_lin67} Item/Subitem: 38.6.5, alínea "c" | Código: 138138-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 68** {#anexo2_tab89_lin68} Item/Subitem: 38.6.5.1 | Código: 138060-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 69** {#anexo2_tab89_lin69} Item/Subitem: 38.6.6 | Código: 138061-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 70** {#anexo2_tab89_lin70} Item/Subitem: 38.6.7 | Código: 138062-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 71** {#anexo2_tab89_lin71} Item/Subitem: 38.7.1 | Código: 138104-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 72** {#anexo2_tab89_lin72} Item/Subitem: 38.7.2 | Código: 138139-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 73** {#anexo2_tab89_lin73} Item/Subitem: 38.7.3, alínea "a" | Código: 138140-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 74** {#anexo2_tab89_lin74} Item/Subitem: 38.7.3, alínea "b" | Código: 138141-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 75** {#anexo2_tab89_lin75} Item/Subitem: 38.7.3, alínea "c" | Código: 138142-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 76** {#anexo2_tab89_lin76} Item/Subitem: 38.7.3, alínea "d" | Código: 138143-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 77** {#anexo2_tab89_lin77} Item/Subitem: 38.7.3, alínea "e" | Código: 138144-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 78** {#anexo2_tab89_lin78} Item/Subitem: 38.7.3.1 | Código: 138065-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 79** {#anexo2_tab89_lin79} Item/Subitem: 38.7.3.2 | Código: 138105-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 80** {#anexo2_tab89_lin80} Item/Subitem: 38.8.1 | Código: 138066-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 81** {#anexo2_tab89_lin81} Item/Subitem: 38.8.1.1 | Código: 138067-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 82** {#anexo2_tab89_lin82} Item/Subitem: 38.8.2, alínea "a" | Código: 138145-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 83** {#anexo2_tab89_lin83} Item/Subitem: 38.8.2, alínea "b" | Código: 138146-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 84** {#anexo2_tab89_lin84} Item/Subitem: 38.8.2, alínea "c" | Código: 138147-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 85** {#anexo2_tab89_lin85} Item/Subitem: 38.8.2, alínea "d" | Código: 138148-2 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 89, linha 86** {#anexo2_tab89_lin86} Item/Subitem: 38.8.2.1, alínea "a" | Código: 138149-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 87** {#anexo2_tab89_lin87} Item/Subitem: 38.8.2.1, alínea "b" | Código: 138150-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 88** {#anexo2_tab89_lin88} Item/Subitem: 38.8.2.1, alínea "c" | Código: 138151-2 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 89** {#anexo2_tab89_lin89} Item/Subitem: 38.8.2.1, alínea "d" | Código: 138152-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 90** {#anexo2_tab89_lin90} Item/Subitem: 38.8.2.1, alínea "e" | Código: 138153-9 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 91** {#anexo2_tab89_lin91} Item/Subitem: 38.8.2.1, alínea "f" | Código: 138154-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 92** {#anexo2_tab89_lin92} Item/Subitem: 38.8.3, alínea "a" | Código: 138155-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 93** {#anexo2_tab89_lin93} Item/Subitem: 38.8.3, alínea "b" | Código: 138156-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 94** {#anexo2_tab89_lin94} Item/Subitem: 38.8.3, alínea "c" | Código: 138157-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 95** {#anexo2_tab89_lin95} Item/Subitem: 38.8.3, alínea "d" | Código: 138158-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 96** {#anexo2_tab89_lin96} Item/Subitem: 38.8.3.1, alínea "a" | Código: 138159-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 97** {#anexo2_tab89_lin97} Item/Subitem: 38.8.3.1, alínea "b" | Código: 138160-1 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 98** {#anexo2_tab89_lin98} Item/Subitem: 38.8.3.1, alínea "c" | Código: 138161-0 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 99** {#anexo2_tab89_lin99} Item/Subitem: 38.8.3.2 | Código: 138162-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 100** {#anexo2_tab89_lin100} Item/Subitem: 38.8.3.2.1 | Código: 138163-6 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 101** {#anexo2_tab89_lin101} Item/Subitem: 38.8.4, alínea "a" | Código: 138073-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 102** {#anexo2_tab89_lin102} Item/Subitem: 38.8.4, alínea "b" | Código: 138164-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 103** {#anexo2_tab89_lin103} Item/Subitem: 38.8.4.1 | Código: 138075-3 | Infração: 4 | Tipo: S
+- **Anexo II, Tabela 89, linha 104** {#anexo2_tab89_lin104} Item/Subitem: 38.8.7 | Código: 138194-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 105** {#anexo2_tab89_lin105} Item/Subitem: 38.8.8 | Código: 138195-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 106** {#anexo2_tab89_lin106} Item/Subitem: 38.9.1 | Código: 138165-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 107** {#anexo2_tab89_lin107} Item/Subitem: 38.9.10 | Código: 138173-3 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 108** {#anexo2_tab89_lin108} Item/Subitem: 38.9.2 | Código: 138166-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 109** {#anexo2_tab89_lin109} Item/Subitem: 38.9.3 | Código: 138167-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 110** {#anexo2_tab89_lin110} Item/Subitem: 38.9.3.1, alíneas "a"," b", "c", "d", "e", "f" e "g" | Código: 138168-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 111** {#anexo2_tab89_lin111} Item/Subitem: 38.9.3.2, alíneas "a", "b", "c" e "d" | Código: 138169-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 112** {#anexo2_tab89_lin112} Item/Subitem: 38.9.4 | Código: 138170-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 113** {#anexo2_tab89_lin113} Item/Subitem: 38.9.5, alíneas "a" e "b" | Código: 138171-7 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 114** {#anexo2_tab89_lin114} Item/Subitem: 38.9.5.1 | Código: 138172-5 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 115** {#anexo2_tab89_lin115} Item/Subitem: 38.9.6 | Código: 138196-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 116** {#anexo2_tab89_lin116} Item/Subitem: 38.9.7 | Código: 138087-7 | Infração: 1 | Tipo: S
+- **Anexo II, Tabela 89, linha 117** {#anexo2_tab89_lin117} Item/Subitem: 38.9.8 | Código: 138088-5 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 118** {#anexo2_tab89_lin118} Item/Subitem: 38.9.9 | Código: 138089-3 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 119** {#anexo2_tab89_lin119} Item/Subitem: 38.10.1, alínea "a" | Código: 138174-1 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 120** {#anexo2_tab89_lin120} Item/Subitem: 38.10.1, alínea "c" | Código: 138175-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 121** {#anexo2_tab89_lin121} Item/Subitem: 38.10.2, alínea "a", parte 1 | Código: 138176-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 122** {#anexo2_tab89_lin122} Item/Subitem: 38.10.2, alínea "a", parte 2 | Código: 138177-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 123** {#anexo2_tab89_lin123} Item/Subitem: 38.10.2, alínea "b" | Código: 138178-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 124** {#anexo2_tab89_lin124} Item/Subitem: 38.10.3, alínea "a" | Código: 138179-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 125** {#anexo2_tab89_lin125} Item/Subitem: 38.10.3, alínea "b" | Código: 138180-6 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 126** {#anexo2_tab89_lin126} Item/Subitem: 38.10.4 | Código: 138095-8 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 127** {#anexo2_tab89_lin127} Item/Subitem: 38.10.4.1 | Código: 138181-4 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 128** {#anexo2_tab89_lin128} Item/Subitem: 38.10.5 | Código: 138097-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 129** {#anexo2_tab89_lin129} Item/Subitem: 38.10.5.1, alínea "b" | Código: 138182-2 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 130** {#anexo2_tab89_lin130} Item/Subitem: 38.10.5.1, alínea "c" | Código: 138100-8 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 131** {#anexo2_tab89_lin131} Item/Subitem: 38.10.5.1.1, alíneas "a" e "b" | Código: 138183-0 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 132** {#anexo2_tab89_lin132} Item/Subitem: 38.10.6 | Código: 138102-4 | Infração: 2 | Tipo: S
+- **Anexo II, Tabela 89, linha 133** {#anexo2_tab89_lin133} Item/Subitem: 38.10.7, alínea "a" | Código: 138184-9 | Infração: 3 | Tipo: S
+- **Anexo II, Tabela 89, linha 134** {#anexo2_tab89_lin134} Item/Subitem: 38.10.7, alínea "b" | Código: 138185-7 | Infração: 3 | Tipo: S
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | DOU | Alteração |
+|---|---|---|
+| [[portaria-mtb-3214-1978|Portaria MTb nº 3.214, de 08 de junho de 1978]] | 06/07/78 | Aprovação da NR |
+| [[portaria-ssmt-7-1983|Portaria SSMT nº 07, de 15 de março de 1983]] | 18/03/83 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssmt-12-1983|Portaria SSMT nº 12, de 12 de junho de 1983]] | 14/06/83 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssmt-18-1983|Portaria SSMT nº 18, de 26 de julho de 1983]] | 28/07/83 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssmt-19-1983|Portaria SSMT nº 19, de 26 de julho de 1983]] | 28/07/83 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssmt-8-1985|Portaria SSMT nº 08, de 07 de março de 1985]] | 12/03/85 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mtb-3032-1990|Portaria MTb nº 3.032, de 15 de fevereiro de 1990]] | 16/02/90 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-dnsst-3-1992|Portaria DNSST nº 03, de 01 de julho de 1992]] | 13/07/92 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-dnsst-7-1992|Portaria DNSST nº 07, de 05 de outubro de 1992]] | 07/10/92 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssst-13-1993|Portaria SSST nº 13, de 17 de setembro de 1993]] | 21/09/93 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssst-23-1994|Portaria SSST nº 23, de 27 de dezembro de 1994]] | Rep. 26/04/95 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssst-24-1994|Portaria SSST nº 24, de 29 de dezembro de 1994]] | 30/12/94 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssst-6-1995|Portaria SSST nº 06, de 14 de agosto de 1995]] | 18/08/95 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssst-8-1996|Portaria SSST nº 08, de 08 de maio de 1996]] | Rep. 13/05/96 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssst-17-1996|Portaria SSST nº 17, de 25 de junho de 1996]] | 28/06/96 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssst-8-1997|Portaria SSST nº 08, de 24 de março de 1997]] | Rep. 03/04/97 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssst-12-1997|Portaria SSST nº 12, de 06 de maio de 1997]] | 07/05/97 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssst-18-1998|Portaria SSST nº 18, de 30 de março de 1998]] | Rep. 03/09/98 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssst-20-1998|Portaria SSST nº 20, de 17 de abril de 1998]] | Retif. 20/04/98 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-ssst-26-1998|Portaria SSST nº 26, de 06 de maio de 1998]] | 08/05/98 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-4-1999|Portaria SIT nº 04, de 06 de outubro de 1999]] | 08/10/99 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-35-2000|Portaria SIT nº 35, de 26 de dezembro de 2000]] | 03/08/00 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-8-2001|Portaria SIT nº 08, de 21 de fevereiro de 2001]] | 22/02/01 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-31-2001|Portaria SIT nº 31, de 20 de dezembro de 2001]] | 27/12/01 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-1-2002|Portaria SIT nº 01, de 17 de janeiro de 2002]] | 25/01/02 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-18-2002|Portaria SIT nº 18, de 12 de julho de 2002]] | 12/07/02 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-70-2004|Portaria SIT nº 70, de 12 de março de 2004]] | 17/03/04 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-82-2004|Portaria SIT nº 82, de 01 de junho de 2004]] | 02/06/04 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-94-2004|Portaria SIT nº 94, de 17 de agosto de 2004]] | 18/08/04 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-114-2005|Portaria SIT nº 114, de 17 de janeiro de 2005]] | 27/01/05 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-126-2005|Portaria SIT nº 126, de 03 de junho de 2005]] | 06/06/05 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-127-2005|Portaria SIT nº 127, de 16 de junho de 2005]] | 20/06/05 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-160-2006|Portaria SIT nº 160, de 19 de abril de 2006]] | 20/04/06 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-166-2006|Portaria SIT nº 166, de 30 de maio de 2006]] | 31/05/06 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-178-2006|Portaria SIT nº 178, de 21 de setembro de 2006]] | 25/09/06 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-38-2008|Portaria SIT nº 38, de 21 de fevereiro de 2008]] | 25/02/08 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-44-2008|Portaria SIT nº 44, de 09 de abril de 2008]] | 11/04/08 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mte-191-2008|Portaria MTE nº 191, de 15 de abril de 2008]] | 16/04/08 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-277-2011|Portaria SIT nº 277, de 06 de outubro de 2011]] | 10/10/11 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-298-2012|Portaria SIT nº 298, de 11 de janeiro de 2012]] | 12/01/12 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-319-2012|Portaria SIT nº 319, de 15 de maio de 2012]] | 18/05/12 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-sit-2033-2012|Portaria SIT nº 2.033, de 07 de dezembro de 2012]] | 10/12/12 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mte-591-2014|Portaria MTE nº 591, de 28 de abril de 2014]] | 30/04/14 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mte-11-2015|Portaria MTE nº 11, de 09 de janeiro de 2015]] | 12/01/15 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mte-882-2015|Portaria MTE nº 882, de 1º de julho de 2015]] | 02/07/15 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mtps-507-2016|Portaria MTPS nº 507, de 29 de abril de 2016]] | 02/05/16 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mtb-167-2017|Portaria MTb nº 167, de 20 de fevereiro de 2017]] | 21/02/17 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-seprt-1067-2019|Portaria SEPRT nº 1.067, de 23 de setembro de 2019]] | 24/09/19 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-seprt-1358-2019|Portaria SEPRT nº 1.358, de 09 de dezembro de 2019]] | 10/12/19 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-seprt-1359-2019|Portaria SEPRT nº 1.359, de 09 de dezembro de 2019]] | 10/12/19 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-seprt-1360-2019|Portaria SEPRT nº 1.360, de 09 de dezembro de 2019]] | 10/12/19 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-seprt-9384-2020|Portaria SEPRT nº 9.384, de 06 de abril de 2020]] | Rep.   15/04/20 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mtp-698-2022|Portaria MTP nº 698, de 04 de abril de 2022]] | 14/04/22 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mtp-4406-2022|Portaria MTP nº 4.406, de 29 de dezembro de 2022]] | 30/12/22 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mtp-3563-2023|Portaria MTP nº 3.563, de 24 de outubro de 2023]] | 25/10/23 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mte-553-2024|Portaria MTE nº 553, de 16 de abril de 2024]] | 17/04/24 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mte-1794-2024|Portaria MTE nº 1.794, de 24 de outubro de 2024]] | 25/10/24 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mte-104-2026|Portaria MTE nº 104, de 29 de janeiro de 2026]] | 30/01/26 | Alteração (ver anotações nos dispositivos e nos quadros) |
+| [[portaria-mte-1758-2026|Portaria MTE nº 1.758, de 29 de setembro de 2026]] | 30/09/26 | Alteração (ver anotações nos dispositivos e nos quadros) |
+
+Convenção: só o texto em vigor é transcrito (decisão de Leo, 06/10/2026). As anotações em itálico, no fim de cada dispositivo, são as do texto oficial e apontam a portaria alteradora.
+
+## Notas de transcrição {#notas-transcricao}
+
+Fonte: PDF do Ministério do Trabalho e Emprego, texto atualizado até a Portaria MTE nº 1.758/2026 (30/09/26), 158 páginas, enviado por Leo. O texto foi mantido como publicado; os pontos abaixo são do original ou decisões de conversão.
+
+- **Redação do texto:** a capa traz "Redação dada pela Portaria DNSST nº 3, de 1º de julho de 1992" para o texto da NR; foi registrada logo abaixo do título. As anotações individuais dos itens ("Alterado pela...", "Inserido pela...") ficaram no fim de cada item, com `#redacao-alterada` ou `#incluido`.
+- **Títulos:** os itens 28.1, 28.2 e 28.3 só dão nome a grupos e viraram cabeçalhos.
+- **Item 28.3.1.1:** o quadro "VALOR DA MULTA (em UFIR)" foi transcrito como tabela do item (`ite28-3-1-1_tab1`).
+- **Anexos I e IA:** quadros transcritos das imagens das páginas, com cabeçalho em dois níveis (`Grupo — Sub`). O Anexo IA traz dois quadros (Segurança do Trabalho e Medicina do Trabalho); o título "GRADAÇÃO DAS MULTAS EM REAIS (R$)" aparece uma vez no original e foi repetido nos dois, com o grupo acrescentado após o travessão. O ID do Anexo IA é `anexo1-a`. Valores em BTN, UFIR e reais mantidos como impressos, sem conversão.
+- **Anexo II:** quadro de classificação das infrações, com 89 quadros (um por NR e por anexo de NR) e 5759 linhas. Os quadros foram numerados na ordem do PDF (`anexo2_tabN`), com o título impresso no original; o nome da NR no título é link para a norma. Das linhas, 5135 têm quatro colunas (Item/Subitem, Código, Infração, Tipo) e 624 são dos quadros da NR-31, que só trazem Item/Subitem e Código (sanções nos termos do item 28.3.2). A contagem de linhas confere com o número de códigos do PDF (5759).
+- **Tratamento do Anexo II:** cabeçalhos repetidos ("Item/Subitem, Código, Infração, Tipo") não foram transcritos; itens que ocupam várias linhas de texto na célula foram unidos numa só entrada; as linhas das páginas 149 e 152 do PDF, cuja célula continua na página seguinte, foram reunidas à linha anterior.
+- **Anotações das portarias nos quadros:** o original imprime, acima do título de vários quadros, uma anotação em azul com o nome da portaria ("Portaria MTE nº 1.758, de 29 de setembro de 2026", "Portaria MTE nº 104, de 29 de janeiro de 2026"), sem dizer se alterou ou incluiu. Elas foram transcritas ao fim do título do quadro, em itálico e com link para a portaria; no quadro da NR-1 a anotação vem entre o cabeçalho e as linhas e foi tratada do mesmo modo. Nenhuma tag de controle foi aplicada a esses quadros.
+- **Cor no original:** parte das linhas e anotações do Anexo II aparece em cor diferente (azul-escuro), sem legenda no documento; a cor não foi transcrita.
+- **Portarias da capa e dos quadros:** a anotação do quadro da NR-35 traz "Portaria MTE nº 1.758, de 20 de setembro de 2026", enquanto a capa e os demais quadros dizem "29 de setembro de 2026"; as anotações dos quadros da NR-36 e da NR-38 citam a Portaria MTE nº 1.751, de 29 de setembro de 2026, que não consta da lista de alterações da capa. Mantidas como impressas (o link da primeira aponta para a 1.758/2026; a segunda é link pendente `portaria-mte-1751-2026`); conferir no DOU.
+- **Capa:** a Portaria SIT nº 35, de 26 de dezembro de 2000, aparece com DOU "03/08/00", e as colunas de DOU trazem "Rep." e "Retif." em algumas portarias; mantidos como impressos no histórico. Os links das portarias usam o ano da data da portaria.
+- **Código impresso com espaço:** no quadro da NR-33 (Anexo III) a linha "33.6.1, 33.6.2, 33.6.3, 33.6.4 e 33.6.5 e Anexo III" traz o código "133140- 0", com espaço depois do hífen e quebrado em duas linhas; mantido como impresso.
+- **Tipo em minúscula:** cinco linhas da NR-37 trazem "s" em lugar de "S": `anexo2_tab88_lin83`, `anexo2_tab88_lin135`, `anexo2_tab88_lin141`, `anexo2_tab88_lin144`, `anexo2_tab88_lin298`.
+- **Aspas do original:** há erros de pontuação nas colunas de item, mantidos como impressos: aspas faltando ou trocadas por apóstrofo, aspas curvas misturadas com retas e aspas abertas sem fechar (por exemplo `alínea a"` em vez de `alínea "a"`). Linhas afetadas, por quadro: Tabela 14 (1 linha); Tabela 20 (1 linha); Tabela 31 (1 linha); Tabela 50 (1 linha); Tabela 51 (3 linhas); Tabela 60 (2 linhas); Tabela 61 (88 linhas); Tabela 67 (3 linhas); Tabela 73 (1 linha); Tabela 74 (1 linha); Tabela 76 (1 linha); Tabela 79 (1 linha); Tabela 81 (1 linha); Tabela 82 (1 linha); Tabela 88 (6 linhas).
+- **Itens repetidos:** o mesmo item aparece mais de uma vez no mesmo quadro, com códigos diferentes (por exemplo, NR-1, item 1.4.3.1, e os quadros da NR-20), e itens fora de ordem numérica; mantidos na ordem do PDF.
+- **Remissões do Anexo II:** os itens e subitens listados no quadro pertencem às NRs de cada título, e não a esta NR; por isso só o nome da NR recebeu link, não cada item. As NRs que ainda não estão na base ficam como links pendentes.
+- Cabeçalho institucional da capa (lista de portarias) foi transcrito apenas no histórico; o PDF não traz rodapé em cada página.

@@ -67,7 +67,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#atuacao-supletiva` | 2 |
 | `#audiencia-publica` | 8 |
 | `#auditoria` | 10 |
-| `#auto-infracao` | 11 |
+| `#auto-infracao` | 12 |
 | `#automonitoramento` | 30 |
 | `#autorizacao-ambiental` | 76 |
 | `#autorizacao-florestal` | 22 |
@@ -206,7 +206,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#eletroeletronico` | 3 |
 | `#eletromagnetico` | 3 |
 | `#embalagem` | 13 |
-| `#embargo` | 22 |
+| `#embargo` | 23 |
 | `#emissao-atmosferica` | 61 |
 | `#emissao-evaporativa` | 2 |
 | `#emissario-submarino` | 1 |
@@ -242,8 +242,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fca` | 1 |
 | `#fds` | 1 |
 | `#fertilizante` | 8 |
-| `#fiscalizacao` | 40 |
-| `#fispq` | 5 |
+| `#fiscalizacao` | 41 |
+| `#fispq` | 6 |
 | `#fitossociologia` | 1 |
 | `#flora` | 44 |
 | `#floresta-plantada` | 7 |
@@ -436,7 +436,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#movimentacao-solo` | 15 |
 | `#mtr` | 11 |
 | `#mudanca-uso` | 1 |
-| `#multa` | 15 |
+| `#multa` | 16 |
 | `#multa-ambiental` | 1 |
 | `#multa-diaria` | 1 |
 | `#municipio` | 21 |
@@ -612,7 +612,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#regiao-metropolitana` | 5 |
 | `#regularizacao` | 37 |
 | `#regularizacao-fundiaria` | 5 |
-| `#reincidencia` | 5 |
+| `#reincidencia` | 6 |
 | `#rejeito` | 14 |
 | `#rejeito-radioativo` | 12 |
 | `#relatorio` | 15 |
@@ -654,7 +654,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#risco-ambiental` | 11 |
 | `#rppn` | 1 |
 | `#ruido` | 6 |
-| `#sancao` | 89 |
+| `#sancao` | 90 |
 | `#saneamento` | 24 |
 | `#saneante-desinfestante` | 1 |
 | `#saude-ocupacional` | 11 |
@@ -663,7 +663,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#segrh` | 3 |
 | `#seguranca-hidrica` | 2 |
 | `#seguranca-instalacao` | 7 |
-| `#seguranca-trabalho` | 9 |
+| `#seguranca-trabalho` | 11 |
 | `#semente` | 1 |
 | `#serflor` | 10 |
 | `#serraria` | 1 |
@@ -675,6 +675,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sicar` | 3 |
 | `#siderurgia` | 1 |
 | `#sinaflor` | 16 |
+| `#sinalizacao-seguranca` | 1 |
 | `#singreh` | 2 |
 | `#sinima` | 2 |
 | `#sinir` | 12 |
@@ -694,7 +695,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sox` | 1 |
 | `#spie` | 1 |
 | `#substancia-inorganica` | 2 |
-| `#substancia-perigosa` | 7 |
+| `#substancia-perigosa` | 8 |
 | `#substituicao` | 1 |
 | `#substrato-plantas` | 2 |
 | `#sucroalcooleira` | 3 |
@@ -743,7 +744,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tratamento-residuo` | 13 |
 | `#tratamento-semente` | 2 |
 | `#tratamento-superficie` | 2 |
-| `#treinamento` | 4 |
+| `#treinamento` | 5 |
 | `#triagem` | 11 |
 | `#tubulacao` | 1 |
 | `#turbidez` | 2 |
