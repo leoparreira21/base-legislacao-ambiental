@@ -116,11 +116,13 @@ class BibliotecaUI(unittest.TestCase):
         if mobile:
             self.page.get_by_role('button', name='Consulta no texto dos dispositivos').click()
         self.painel = self.page.get_by_role('complementary', name='Consulta no texto')
+        # resultados: na área central (tela larga, sem norma aberta) ou abaixo da caixa
+        self.res = self.page.get_by_role('region', name='Resultados da consulta')
         self.painel.get_by_role('textbox').fill(q)
         self.painel.get_by_role('button', name='Buscar', exact=True).click()
 
     def abrir(self):
-        self.painel.locator('li > button').first.click()
+        self.res.locator('li > button').first.click()
         self.localizador = self.page.get_by_role('region', name='Localizar ocorrências')
         expect(self.localizador.get_by_role('status')).to_have_text('1 de 4')
         self.frame = self.page.frame_locator('iframe')
@@ -143,7 +145,7 @@ class BibliotecaUI(unittest.TestCase):
 
     def test_sumula_lista_e_rotulos(self):
         self.buscar()
-        cartao = self.painel.locator('li').first
+        cartao = self.res.locator('li').first
         sumula = self.page.evaluate('(slug) => window.CATALOGO_NORMAS.find(n => n.arquivo === slug).ementa', SLUG)
         expect(cartao).to_contain_text(sumula)
         expect(cartao).not_to_contain_text(TEXTO)
@@ -159,14 +161,14 @@ class BibliotecaUI(unittest.TestCase):
 
     def test_paragrafo_e_ocorrencia_unica(self):
         self.buscar('transporte')
-        self.painel.get_by_role('button', name='Ver o dispositivo', exact=True).click()
-        expect(self.painel.locator('ul ul button')).to_contain_text('Art. 156-A, § 6º, VI')
+        self.res.get_by_role('button', name='Ver o dispositivo', exact=True).click()
+        expect(self.res.locator('ul ul button')).to_contain_text('Art. 156-A, § 6º, VI')
 
     def test_exemplo_alinea_em_italico(self):
         self.itens = [{**ITENS[0], 'dispositivo_rotulo': 'Art. 8º, caput, inciso VII, alínea "h"'}]
         self.buscar()
-        self.painel.get_by_role('button', name='Ver o dispositivo', exact=True).click()
-        rotulo = self.painel.locator('ul ul button .text-primary')
+        self.res.get_by_role('button', name='Ver o dispositivo', exact=True).click()
+        rotulo = self.res.locator('ul ul button .text-primary')
         expect(rotulo).to_have_text('Art. 8º, VII, h')
         expect(rotulo.locator('i')).to_have_text('h')
 
@@ -197,7 +199,7 @@ class BibliotecaUI(unittest.TestCase):
     def test_mobile_e_falha_recuperavel(self):
         self.buscar(mobile=True)
         self.falhar_lista = True
-        self.painel.locator('li > button').first.click()
+        self.res.locator('li > button').first.click()
         localizador = self.page.get_by_role('region', name='Localizar ocorrências')
         expect(localizador.get_by_role('alert')).to_contain_text('temporariamente indisponível')
         self.falhar_lista = False
@@ -211,7 +213,7 @@ class BibliotecaUI(unittest.TestCase):
         self.buscar()
         self.abrir()
         self.painel.get_by_role('combobox', name='Tipo de dispositivo').select_option('caput')
-        expect(self.painel).to_contain_text('Nenhuma norma')
+        expect(self.res).to_contain_text('Nenhuma norma')
         expect(self.localizador).to_have_count(0)
         self.painel.get_by_role('button', name='Limpar consulta no texto').click()
         expect(self.painel.get_by_role('textbox')).to_have_value('')
@@ -227,14 +229,14 @@ class BibliotecaUI(unittest.TestCase):
         self.assertEqual(len(self.atrasadas), 1)
         self.painel.get_by_role('combobox', name='Tipo de dispositivo').select_option('caput')
         # Mesmo antes da primeira resposta, mudar o filtro cancela a busca pendente.
-        expect(self.painel).to_contain_text('Nenhuma norma')
+        expect(self.res).to_contain_text('Nenhuma norma')
         self.atrasadas[0].fulfill(json={'normas': [{**ITENS[0], 'ocorrencias': 4}]})
         self.page.wait_for_timeout(100)
-        expect(self.painel.locator('li')).to_have_count(0)
+        expect(self.res.locator('li')).to_have_count(0)
 
     def test_modo_avancado_e_filtros_de_norma(self):
         self.buscar()
-        expect(self.painel.locator('li').first).to_be_visible()
+        expect(self.res.locator('li').first).to_be_visible()
         self.assertEqual(self.pedidos[-1]['modo'], ['simples'])
         self.assertEqual(self.pedidos[-1]['ocultar_revogados'], ['true'])
         self.painel.get_by_role('button', name='Avançada', exact=True).click()
@@ -248,36 +250,47 @@ class BibliotecaUI(unittest.TestCase):
         self.assertEqual((ultimo['modo'], ultimo['tipo_norma'], ultimo['esfera'], ultimo['ano']),
                          (['avancado'], ['IN IAT'], ['estadual'], ['2026']))
         # a lista da norma e o localizador usam os mesmos filtros
-        self.painel.get_by_role('button', name='Ver os 4 dispositivos').click()
-        expect(self.painel).to_contain_text(TEXTO)
+        self.res.get_by_role('button', name='Ver os 4 dispositivos').click()
+        expect(self.res).to_contain_text(TEXTO)
         self.assertEqual(self.pedidos[-1]['tipo_norma'], ['IN IAT'])
         self.painel.get_by_role('button', name='Limpar filtros').click()
         expect(self.painel.get_by_role('combobox', name='Ano')).to_have_value('')
 
-    def test_consulta_no_centro_sem_norma_aberta(self):
+    def test_resultados_no_centro_e_caixa_fixa_na_direita(self):
+        centro = self.page.get_by_role('main')
         largura = lambda: self.painel.bounding_box()['width']
+        # antes da busca: o centro mostra o texto do leitor
+        self.page.goto(self.url, wait_until='networkidle')
+        expect(self.page.get_by_text('Escolha uma norma na lista para ler o texto aqui.')).to_be_visible()
         self.buscar()
-        expect(self.painel.get_by_role('button', name='Ver os 4 dispositivos')).to_be_visible()
-        # sem norma aberta: a consulta ocupa a área central, sem o texto de boas-vindas do leitor
-        self.assertGreater(largura(), 600)
-        expect(self.page.get_by_text('Escolha uma norma na lista para ler o texto aqui.')).to_be_hidden()
-        expect(self.page.get_by_role('button', name='Consulta no texto dos dispositivos')).to_be_hidden()
-        # norma aberta: os resultados vão para a coluna da direita
-        self.abrir()
+        # sem norma aberta: só os resultados vão para o centro; a caixa fica na coluna da direita
+        expect(centro.get_by_role('region', name='Resultados da consulta')).to_be_visible()
+        expect(centro.get_by_role('button', name='Ver os 4 dispositivos')).to_be_visible()
+        expect(self.painel.get_by_role('region', name='Resultados da consulta')).to_have_count(0)
+        expect(self.painel.get_by_role('textbox')).to_be_visible()
+        expect(self.painel).to_contain_text('Os resultados estão na área central')
         self.assertLessEqual(largura(), 400)
+        expect(self.page.get_by_text('Escolha uma norma na lista para ler o texto aqui.')).to_be_hidden()
+        # norma aberta (pela consulta): os resultados passam para a coluna, abaixo da caixa
+        self.abrir()
+        expect(self.painel.get_by_role('region', name='Resultados da consulta')).to_be_visible()
         expect(self.painel.get_by_role('button', name='Ver os 4 dispositivos')).to_be_visible()
-        # norma fechada: voltam ao centro, com a mesma consulta
+        self.assertLessEqual(largura(), 400)
+        # norma fechada: os resultados voltam ao centro, com a mesma consulta
         self.page.get_by_role('button', name='Fechar documento').click()
         expect(self.page.locator('iframe')).to_have_count(0)
-        self.assertGreater(largura(), 600)
+        expect(centro.get_by_role('button', name='Ver os 4 dispositivos')).to_be_visible()
         expect(self.painel.get_by_role('textbox')).to_have_value('efluentes')
+        # norma aberta pela lista da esquerda: o mesmo
+        self.page.get_by_role('navigation', name='Normas').get_by_role('link').first.click()
+        expect(self.page.locator('iframe')).to_have_count(1)
         expect(self.painel.get_by_role('button', name='Ver os 4 dispositivos')).to_be_visible()
 
     def test_modo_sentido_mostra_sugestoes_separadas(self):
         self.buscar()
-        expect(self.painel.locator('li').first).to_be_visible()
+        expect(self.res.locator('li').first).to_be_visible()
         self.painel.get_by_role('button', name='Por sentido', exact=True).click()
-        sugestoes = self.painel.get_by_role('region', name='Sugestões por sentido')
+        sugestoes = self.res.get_by_role('region', name='Sugestões por sentido')
         expect(sugestoes).to_contain_text('Sugestões por sentido · 2')
         expect(sugestoes).to_contain_text('nota 0.81')  # nota da norma (súmula)
         expect(sugestoes).to_contain_text('âmbito: posto de combustivel')
@@ -289,7 +302,7 @@ class BibliotecaUI(unittest.TestCase):
         self.assertEqual(self.pedidos[-1]['modo'], ['sentido'])
         self.assertNotIn('agrupar', self.pedidos[-1])
         # a lista por norma da consulta simples não aparece junto
-        expect(self.painel.get_by_role('button', name='Ver os 4 dispositivos')).to_have_count(0)
+        expect(self.res.get_by_role('button', name='Ver os 4 dispositivos')).to_have_count(0)
         sugestoes.locator('li > button').first.click()  # a norma
         expect(self.page.locator('iframe')).to_have_attribute('title', re.compile(r'28/2026'))
         dispositivo = sugestoes.locator('li li > button').first  # o dispositivo, abaixo dela

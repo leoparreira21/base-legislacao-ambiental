@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { Input } from '@/components/ui/input'
 import { Button } from '@/components/ui/button'
 import { Search, X } from 'lucide-react'
@@ -38,7 +39,9 @@ type Props = {
   abrir: (slug: string, ancora: string) => void
   aberto: { arquivo: string; ancora: string }
   fechar?: () => void
-  central?: boolean // na área central (sem norma aberta): coluna mais larga, centrada
+  // Área central (sem norma aberta, tela larga): os resultados vão para lá; a caixa de busca fica aqui
+  destino?: HTMLElement | null
+  aoMudarResultados?: (tem: boolean) => void
 }
 
 const TIPOS_DISP: [string, string][] = [
@@ -102,7 +105,7 @@ function destacar(texto: string, lista: string[]) {
   return partes
 }
 
-export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsulta, abrir, aberto, fechar, central = false }: Props) {
+export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsulta, abrir, aberto, fechar, destino = null, aoMudarResultados }: Props) {
   const [q, setQ] = useState('')
   const [modo, setModo] = useState<ModoFaixa>('simples')
   const [feita, setFeita] = useState<ParametrosConsulta | null>(null)
@@ -311,108 +314,12 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
     )
   }
 
-  const sel = 'h-8 rounded-md border bg-card px-2 text-xs text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring'
-
-  return (
-    <div className={`flex h-full min-h-0 flex-col ${central ? 'mx-auto w-full max-w-4xl' : ''}`}>
-      <header className="space-y-2.5 border-b px-4 pb-3 pt-4">
-        <div className="flex items-baseline justify-between gap-2">
-          <h2 className="serif text-lg font-bold leading-tight">Consulta no texto</h2>
-          {fechar && (
-            <button onClick={fechar} aria-label="Fechar consulta" className="rounded p-1 text-muted-foreground hover:text-foreground">
-              <X className="h-4 w-4" />
-            </button>
-          )}
-        </div>
-        <div role="group" aria-label="Tipo de consulta" className="inline-flex rounded-md border bg-card p-0.5 text-xs">
-          {(['simples', 'avancado', 'sentido'] as const).map((m) => (
-            <button
-              key={m}
-              type="button"
-              aria-pressed={modo === m}
-              onClick={() => setModo(m)}
-              className={`rounded px-2.5 py-1 font-medium transition-colors ${modo === m ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground'}`}
-            >
-              {m === 'simples' ? 'Simples' : m === 'avancado' ? 'Avançada' : 'Por sentido'}
-            </button>
-          ))}
-        </div>
-        <form noValidate onSubmit={buscar} className="flex gap-1.5" role="search">
-          <div className="relative flex-1">
-            <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-            <Input
-              id="consulta-sql"
-              ref={campo}
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              placeholder={modo === 'simples' ? 'Ex.: resíduos sólidos' : modo === 'avancado' ? 'Ex.: outorga AND NEAR(captação água, 5)' : 'Ex.: preciso de licença para tirar areia do rio?'}
-              aria-label="Texto a buscar nos dispositivos"
-              className="h-9 bg-card pl-8 pr-8 text-base md:text-sm"
-            />
-            {q && <button type="button" aria-label="Limpar consulta no texto" onClick={() => {
-              requisicao.current?.abort()
-              listas.current.forEach((c) => c.abort())
-              listas.current.clear()
-              termoConsultado.current = ''
-              setQ(''); setFeita(null); setTermos([]); setRes(null); setSugestoes(null); setAbertos({}); setErro(''); setCarregando(false)
-              publicarConsulta(null)
-              campo.current?.focus()
-            }} className="absolute right-2 top-1/2 -translate-y-1/2 rounded p-1 text-muted-foreground hover:text-foreground"><X className="h-4 w-4" /></button>}
-          </div>
-          <Button type="submit" size="sm" className="h-9" disabled={carregando}>
-            {carregando ? 'Buscando…' : 'Buscar'}
-          </Button>
-        </form>
-        {modo === 'avancado' && <div role="toolbar" aria-label="Operadores da consulta avançada" className="flex flex-wrap gap-1">
-          {OPERADORES.map(([op, rotulo, dica]) => (
-            <button
-              key={op}
-              type="button"
-              title={`${rotulo}: ${dica}`}
-              aria-label={`Inserir ${rotulo}: ${dica}`}
-              onMouseDown={(e) => e.preventDefault()}
-              onClick={() => inserirOperador(op)}
-              className="rounded border bg-card px-2 py-0.5 font-mono text-xs font-semibold text-foreground transition-colors hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring"
-            >
-              {rotulo}
-            </button>
-          ))}
-        </div>}
-        <div className="grid grid-cols-2 gap-1.5">
-          <select aria-label="Tipo de norma" value={tipoNorma} onChange={(e) => setTipoNorma(e.target.value)} className={`${sel} col-span-2`}>
-            <option value="">Todos os tipos de norma</option>
-            {(opcoes?.tipos ?? []).map((o) => <option key={o.valor} value={o.valor}>{o.valor} ({o.total})</option>)}
-          </select>
-          <select aria-label="Esfera" value={esfera} onChange={(e) => setEsfera(e.target.value)} className={sel}>
-            <option value="">Todas as esferas</option>
-            {(opcoes?.esferas.length ? opcoes.esferas : [{ valor: 'federal', total: 0 }, { valor: 'estadual', total: 0 }]).map((o) => (
-              <option key={o.valor} value={o.valor}>{nomeEsfera(String(o.valor))}{o.total ? ` (${o.total})` : ''}</option>
-            ))}
-          </select>
-          <select aria-label="Ano" value={ano} onChange={(e) => setAno(e.target.value)} className={sel}>
-            <option value="">Qualquer ano</option>
-            {(opcoes?.anos ?? []).map((o) => <option key={o.valor} value={o.valor}>{o.valor} ({o.total})</option>)}
-          </select>
-          <select aria-label="Tipo de dispositivo" value={tipo} onChange={(e) => setTipo(e.target.value)} className={`${sel} col-span-2`}>
-            {TIPOS_DISP.map(([v, r]) => <option key={v} value={v}>{r}</option>)}
-          </select>
-        </div>
-        <div className="flex items-center justify-between gap-2">
-          <label className="flex items-center gap-1.5 text-xs text-muted-foreground">
-            <input type="checkbox" checked={vigentes} onChange={(e) => setVigentes(e.target.checked)} className="accent-[hsl(var(--primary))]" />
-            Ocultar revogados
-          </label>
-          {filtrosAtivos && (
-            <button type="button" onClick={limparFiltros} className="text-xs font-medium text-primary underline-offset-2 hover:underline">
-              Limpar filtros
-            </button>
-          )}
-        </div>
-        <p className="text-[11px] leading-snug text-muted-foreground">{AJUDA[modo]}</p>
-      </header>
-
-      <div className="min-h-0 flex-1 overflow-y-auto" aria-live="polite">
-        {erro && <p className="p-4 text-sm text-destructive">{erro}</p>}
+  // Resultados (lista por norma ou sugestões por sentido): na coluna, abaixo da caixa, ou na
+  // área central quando a página passa `destino` (sem norma aberta, tela larga).
+  const temResultados = !!res || !!sugestoes
+  useEffect(() => { aoMudarResultados?.(temResultados) }, [temResultados])
+  const resultados = (
+      <section aria-label="Resultados da consulta" className="min-h-0 flex-1 overflow-y-auto" aria-live="polite">
         {res && (
           <p className="border-b px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
             {visiveis.length} norma{visiveis.length === 1 ? '' : 's'} · {totalDispositivos} dispositivo{totalDispositivos === 1 ? '' : 's'}
@@ -523,13 +430,6 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
           </section>
           )
         })()}
-        {!res && !sugestoes && !erro && (
-          <p className="p-4 text-sm leading-relaxed text-muted-foreground">
-            Procura a expressão dentro de artigos, parágrafos, incisos e alíneas de todas as normas. Cada norma aparece uma
-            vez, com o número de dispositivos em que a expressão aparece. Clique para abrir a norma no trecho mais relevante.
-            {central && <> Para ler uma norma inteira, escolha-a na lista à esquerda; ao abri-la, os resultados passam para a coluna da direita.</>}
-          </p>
-        )}
         <ul>
           {visiveis.map((r) => {
             const lista = abertos[r.legislacao_slug]
@@ -566,7 +466,123 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
             )
           })}
         </ul>
-      </div>
+      </section>
+  )
+
+  const sel = 'h-8 rounded-md border bg-card px-2 text-xs text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring'
+
+  return (
+    <div className="flex h-full min-h-0 flex-col">
+      <header className="space-y-2.5 border-b px-4 pb-3 pt-4">
+        <div className="flex items-baseline justify-between gap-2">
+          <h2 className="serif text-lg font-bold leading-tight">Consulta no texto</h2>
+          {fechar && (
+            <button onClick={fechar} aria-label="Fechar consulta" className="rounded p-1 text-muted-foreground hover:text-foreground">
+              <X className="h-4 w-4" />
+            </button>
+          )}
+        </div>
+        <div role="group" aria-label="Tipo de consulta" className="inline-flex rounded-md border bg-card p-0.5 text-xs">
+          {(['simples', 'avancado', 'sentido'] as const).map((m) => (
+            <button
+              key={m}
+              type="button"
+              aria-pressed={modo === m}
+              onClick={() => setModo(m)}
+              className={`rounded px-2.5 py-1 font-medium transition-colors ${modo === m ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground'}`}
+            >
+              {m === 'simples' ? 'Simples' : m === 'avancado' ? 'Avançada' : 'Por sentido'}
+            </button>
+          ))}
+        </div>
+        <form noValidate onSubmit={buscar} className="flex gap-1.5" role="search">
+          <div className="relative flex-1">
+            <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+            <Input
+              id="consulta-sql"
+              ref={campo}
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              placeholder={modo === 'simples' ? 'Ex.: resíduos sólidos' : modo === 'avancado' ? 'Ex.: outorga AND NEAR(captação água, 5)' : 'Ex.: preciso de licença para tirar areia do rio?'}
+              aria-label="Texto a buscar nos dispositivos"
+              className="h-9 bg-card pl-8 pr-8 text-base md:text-sm"
+            />
+            {q && <button type="button" aria-label="Limpar consulta no texto" onClick={() => {
+              requisicao.current?.abort()
+              listas.current.forEach((c) => c.abort())
+              listas.current.clear()
+              termoConsultado.current = ''
+              setQ(''); setFeita(null); setTermos([]); setRes(null); setSugestoes(null); setAbertos({}); setErro(''); setCarregando(false)
+              publicarConsulta(null)
+              campo.current?.focus()
+            }} className="absolute right-2 top-1/2 -translate-y-1/2 rounded p-1 text-muted-foreground hover:text-foreground"><X className="h-4 w-4" /></button>}
+          </div>
+          <Button type="submit" size="sm" className="h-9" disabled={carregando}>
+            {carregando ? 'Buscando…' : 'Buscar'}
+          </Button>
+        </form>
+        {modo === 'avancado' && <div role="toolbar" aria-label="Operadores da consulta avançada" className="flex flex-wrap gap-1">
+          {OPERADORES.map(([op, rotulo, dica]) => (
+            <button
+              key={op}
+              type="button"
+              title={`${rotulo}: ${dica}`}
+              aria-label={`Inserir ${rotulo}: ${dica}`}
+              onMouseDown={(e) => e.preventDefault()}
+              onClick={() => inserirOperador(op)}
+              className="rounded border bg-card px-2 py-0.5 font-mono text-xs font-semibold text-foreground transition-colors hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring"
+            >
+              {rotulo}
+            </button>
+          ))}
+        </div>}
+        <div className="grid grid-cols-2 gap-1.5">
+          <select aria-label="Tipo de norma" value={tipoNorma} onChange={(e) => setTipoNorma(e.target.value)} className={`${sel} col-span-2`}>
+            <option value="">Todos os tipos de norma</option>
+            {(opcoes?.tipos ?? []).map((o) => <option key={o.valor} value={o.valor}>{o.valor} ({o.total})</option>)}
+          </select>
+          <select aria-label="Esfera" value={esfera} onChange={(e) => setEsfera(e.target.value)} className={sel}>
+            <option value="">Todas as esferas</option>
+            {(opcoes?.esferas.length ? opcoes.esferas : [{ valor: 'federal', total: 0 }, { valor: 'estadual', total: 0 }]).map((o) => (
+              <option key={o.valor} value={o.valor}>{nomeEsfera(String(o.valor))}{o.total ? ` (${o.total})` : ''}</option>
+            ))}
+          </select>
+          <select aria-label="Ano" value={ano} onChange={(e) => setAno(e.target.value)} className={sel}>
+            <option value="">Qualquer ano</option>
+            {(opcoes?.anos ?? []).map((o) => <option key={o.valor} value={o.valor}>{o.valor} ({o.total})</option>)}
+          </select>
+          <select aria-label="Tipo de dispositivo" value={tipo} onChange={(e) => setTipo(e.target.value)} className={`${sel} col-span-2`}>
+            {TIPOS_DISP.map(([v, r]) => <option key={v} value={v}>{r}</option>)}
+          </select>
+        </div>
+        <div className="flex items-center justify-between gap-2">
+          <label className="flex items-center gap-1.5 text-xs text-muted-foreground">
+            <input type="checkbox" checked={vigentes} onChange={(e) => setVigentes(e.target.checked)} className="accent-[hsl(var(--primary))]" />
+            Ocultar revogados
+          </label>
+          {filtrosAtivos && (
+            <button type="button" onClick={limparFiltros} className="text-xs font-medium text-primary underline-offset-2 hover:underline">
+              Limpar filtros
+            </button>
+          )}
+        </div>
+        <p className="text-[11px] leading-snug text-muted-foreground">{AJUDA[modo]}</p>
+      </header>
+
+      {erro && <p className="p-4 text-sm text-destructive">{erro}</p>}
+      {!temResultados && !erro && (
+        <p className="p-4 text-sm leading-relaxed text-muted-foreground">
+          Procura a expressão dentro de artigos, parágrafos, incisos e alíneas de todas as normas. Cada norma aparece uma
+          vez, com o número de dispositivos em que a expressão aparece. Clique para abrir a norma no trecho mais relevante.
+        </p>
+      )}
+      {temResultados && destino && (
+        <p className="p-4 text-xs leading-relaxed text-muted-foreground">
+          Os resultados estão na área central. Ao abrir uma norma, eles passam para esta coluna.
+        </p>
+      )}
+      {destino ? temResultados && createPortal(resultados, destino) : resultados}
     </div>
   )
 }
+
