@@ -1,0 +1,54 @@
+{
+ "_leia": "Subclasses da CNAE 2.3 (CONCLA/IBGE) usadas nas consultas, para não depender da API do IBGE. Uma entrada por subclasse, com o texto oficial (inclui, inclui também, exclui, descritores e hierarquia) e, em termos_derivados, as expressões que a base passou a reconhecer por causa dela (sinonimos.json e ambitos.json). Escreva o texto oficial como publicado; termos_derivados sem acento.",
+ "subclasses": {
+  "8630-5/02": {
+   "denominacao": "Atividade médica ambulatorial com recursos para realização de exames complementares",
+   "hierarquia": {
+    "secao": "Q - Saúde humana e serviços sociais",
+    "divisao": "86 - Atividades de atenção à saúde humana",
+    "grupo": "86.3 - Atividades de atenção ambulatorial executadas por médicos e odontólogos",
+    "classe": "86.30-5 - Atividades de atenção ambulatorial executadas por médicos e odontólogos"
+   },
+   "inclui": [
+    "As consultas prestadas em consultórios, ambulatórios, postos de assistência médica, clínicas médicas e outros locais equipados para a realização de exames complementares"
+   ],
+   "inclui_tambem": [
+    "Os postos de saúde pública"
+   ],
+   "exclui": [
+    "atividade médica ambulatorial com recursos para realização de procedimentos cirúrgicos (8630-5/01)",
+    "atividade médica ambulatorial restrita a consultas (8630-5/03)"
+   ],
+   "descritores": [
+    "clinica médica de exame admissional",
+    "clínica de olhos com recursos para a realização de exames complementares",
+    "clínica dermatológica com recursos para a realização de exames complementares",
+    "clínica médica com recursos para a realização de exames complementares; atividades de",
+    "clínica médica de exame psicotécnico",
+    "clínica oftalmológica com recursos para a realização de exames complementares",
+    "posto de assistência médica sem internação",
+    "posto de saúde pública",
+    "pronto atendimento médico realizadas em clínica médica com recursos para a realização de exames complementares; atividades de"
+   ],
+   "termos_derivados": [
+    "exames complementares",
+    "exame admissional",
+    "exame psicotecnico",
+    "ambulatorio",
+    "ambulatorial",
+    "posto saude",
+    "posto assistencia medica",
+    "pronto atendimento",
+    "clinica oftalmologica",
+    "clinica dermatologica",
+    "clinica olhos"
+   ],
+   "normas": [
+    "rdc-anvisa-222-2018",
+    "portaria-iap-26-2006",
+    "norma-regulamentadora-federal-32-2005"
+   ],
+   "fonte": "CONCLA/IBGE, CNAE 2.3, subclasse 8630-5/02, transcrita por Leo em 01/12/2026"
+  }
+ }
+}

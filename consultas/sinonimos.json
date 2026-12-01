@@ -257,6 +257,54 @@
   ],
   "criacao de gado": [
    "bovinocultura"
+  ],
+  "loteamento": [
+   "desmembramento",
+   "parcelamento solo"
+  ],
+  "desmembramento": [
+   "loteamento",
+   "parcelamento solo"
+  ],
+  "parcelamento solo": [
+   "loteamento",
+   "desmembramento"
+  ],
+  "ambulatorio": [
+   "servico saude",
+   "estabelecimento saude"
+  ],
+  "ambulatorial": [
+   "servico saude",
+   "estabelecimento saude"
+  ],
+  "posto saude": [
+   "servico saude",
+   "estabelecimento saude"
+  ],
+  "posto assistencia medica": [
+   "servico saude",
+   "estabelecimento saude"
+  ],
+  "pronto atendimento": [
+   "servico saude",
+   "estabelecimento saude"
+  ],
+  "psicotecnico": [
+   "servico saude",
+   "estabelecimento saude"
+  ],
+  "exame admissional": [
+   "servico saude",
+   "estabelecimento saude"
+  ],
+  "oftalmologica": [
+   "servico saude",
+   "estabelecimento saude"
+  ],
+  "dermatologica": [
+   "servico saude",
+   "estabelecimento saude"
   ]
  }
 }

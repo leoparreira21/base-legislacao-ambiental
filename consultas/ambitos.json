@@ -329,7 +329,10 @@
    "farmacia",
    "drogaria",
    "radiologia",
-   "radiologica"
+   "radiologica",
+   "servico saude",
+   "estabelecimento saude",
+   "atencao saude"
   ],
   "rdc-anvisa-306-2004": [
    "residuo servico saude",
@@ -955,8 +958,8 @@
   "norma-regulamentadora-federal-11-1978": ["movimentacao de materiais", "transporte de sacas", "armazenamento de materiais", "movimentacao de chapas de rochas ornamentais"],
   "norma-regulamentadora-federal-12-1978": ["seguranca em maquinas e equipamentos", "protecao de maquinas", "seguranca de maquinas", "maquinas e implementos agricolas", "prensas e similares", "motosserras"],
   "norma-regulamentadora-federal-14-1978": ["forno industrial", "fornos industriais", "forno de processo", "operacao de fornos"],
-  "lei-estadual-15616-2007": ["loteamento", "parcelamento do solo", "empreendimento imobiliario"]
-  "instrucao-normativa-iat-7-2026": ["desmembramento", "parcelamento", "parcelamento de imovel rural", "imovel rural", "fracao minima de parcelamento", "chacara de lazer"],
+  "lei-estadual-15616-2007": ["loteamento", "parcelamento do solo", "empreendimento imobiliario"],
+  "instrucao-normativa-iat-7-2026": ["desmembramento", "loteamento", "parcelamento", "parcelamento de imovel rural", "imovel rural", "fracao minima de parcelamento", "chacara de lazer"],
   "norma-regulamentadora-federal-19-1978": [
    "fabricacao de explosivos",
    "armazenamento de explosivos",
@@ -981,6 +984,7 @@
    "beneficiamento mineral",
    "pesquisa mineral",
    "barragem de mineracao"
+  ],
   "norma-regulamentadora-federal-25-1978": [
    "gerenciamento de residuos industriais",
    "residuo industrial",

@@ -7808,21 +7808,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-estadual-15616-2007",
-"norma": "Lei Estadual nº 15.616/2007",
-"tipo": "lei",
-"esfera": "estadual",
-"orgao": "Assembleia Legislativa do Estado do Paraná",
-"ano": 2007,
-"ementa": "Dispõe que os loteamentos licenciados pelo Poder Público devem ser projetados conforme especifica e adota outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"app": "",
-"corpo-hidrico": "",
-"embargo": "",
-"loteamento": "",
-"nascente": ""
 "arquivo": "lei-estadual-13331-2001",
 "norma": "Lei Estadual nº 13.331/2001",
 "tipo": "lei",
@@ -7844,6 +7829,24 @@ window.CATALOGO_NORMAS = [
 "saude-ocupacional": "",
 "redacao-alterada": "art22_par2",
 "incluido": "art22_par3"
+}
+},
+{
+"arquivo": "lei-estadual-15616-2007",
+"norma": "Lei Estadual nº 15.616/2007",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2007,
+"ementa": "Dispõe que os loteamentos licenciados pelo Poder Público devem ser projetados conforme especifica e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"corpo-hidrico": "",
+"embargo": "",
+"loteamento": "",
+"nascente": ""
 }
 },
 {
@@ -14288,8 +14291,6 @@ window.CATALOGO_NORMAS = [
 {
 "arquivo": "norma-regulamentadora-federal-15-1978",
 "norma": "Norma Regulamentadora nº 15 (NR-15)",
-"arquivo": "norma-regulamentadora-federal-16-1978",
-"norma": "Norma Regulamentadora nº 16 (NR-16)",
 "tipo": "norma-regulamentadora",
 "esfera": "federal",
 "orgao": "Ministério do Trabalho e Emprego",
@@ -14301,6 +14302,15 @@ window.CATALOGO_NORMAS = [
 "revogado": "ite15-1-2",
 "incluido": "ite15-4-1-3",
 "redacao-alterada": "anexo3"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-16-1978",
+"norma": "Norma Regulamentadora nº 16 (NR-16)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
 "ementa": "Atividades e operações perigosas.",
 "situacao": "vigente",
 "apelidos": [],
@@ -14351,8 +14361,6 @@ window.CATALOGO_NORMAS = [
 {
 "arquivo": "norma-regulamentadora-federal-19-1978",
 "norma": "Norma Regulamentadora nº 19 (NR-19)",
-"arquivo": "norma-regulamentadora-federal-23-1978",
-"norma": "Norma Regulamentadora nº 23 (NR-23)",
 "tipo": "norma-regulamentadora",
 "esfera": "federal",
 "orgao": "Ministério do Trabalho e Emprego",
@@ -14367,18 +14375,6 @@ window.CATALOGO_NORMAS = [
 {
 "arquivo": "norma-regulamentadora-federal-20-1978",
 "norma": "Norma Regulamentadora nº 20 (NR-20)",
-"ementa": "Proteção contra incêndios.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"seguranca-trabalho": "",
-"prevencao-incendio": "",
-"situacao-emergencia": ""
-}
-},
-{
-"arquivo": "norma-regulamentadora-federal-24-1978",
-"norma": "Norma Regulamentadora nº 24 (NR-24)",
 "tipo": "norma-regulamentadora",
 "esfera": "federal",
 "orgao": "Ministério do Trabalho e Emprego",
@@ -14393,21 +14389,6 @@ window.CATALOGO_NORMAS = [
 {
 "arquivo": "norma-regulamentadora-federal-21-1978",
 "norma": "Norma Regulamentadora nº 21 (NR-21)",
-"ementa": "Condições sanitárias e de conforto nos locais de trabalho.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"seguranca-trabalho": "",
-"instalacao-sanitaria": "",
-"potabilidade": "",
-"conteiner": "",
-"incluido": "ite24-2-4",
-"redacao-alterada": "ite24-7-3-1"
-}
-},
-{
-"arquivo": "norma-regulamentadora-federal-25-1978",
-"norma": "Norma Regulamentadora nº 25 (NR-25)",
 "tipo": "norma-regulamentadora",
 "esfera": "federal",
 "orgao": "Ministério do Trabalho e Emprego",
@@ -14431,6 +14412,50 @@ window.CATALOGO_NORMAS = [
 "revogado": "ite22-7-15",
 "redacao-alterada": "ite22-7-20_alid",
 "incluido": "ite22-7-20-1_alig"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-23-1978",
+"norma": "Norma Regulamentadora nº 23 (NR-23)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Proteção contra incêndios.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"prevencao-incendio": "",
+"situacao-emergencia": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-24-1978",
+"norma": "Norma Regulamentadora nº 24 (NR-24)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Condições sanitárias e de conforto nos locais de trabalho.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"instalacao-sanitaria": "",
+"potabilidade": "",
+"conteiner": "",
+"incluido": "ite24-2-4",
+"redacao-alterada": "ite24-7-3-1"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-25-1978",
+"norma": "Norma Regulamentadora nº 25 (NR-25)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
 "ementa": "Resíduos industriais.",
 "situacao": "vigente",
 "apelidos": [],
