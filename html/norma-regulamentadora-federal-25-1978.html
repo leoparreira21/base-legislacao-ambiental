@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NR 25 - RESÍDUOS INDUSTRIAIS</title>
+<style>
+:root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#0D2238;--texto:#F6F7F5;--suave:#C6D5DE;--linha:#4B6A7C;--realce:#A6D36A;--realce-fundo:#1B4B3E;--revogado:#A7B9C4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
+header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
+.situacao{display:inline-block;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border-radius:4px;padding:2px 8px;margin-bottom:8px}
+.barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
+.barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
+.barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
+details{margin:2px 0}
+summary{cursor:pointer;list-style:none;padding:3px 6px;border-radius:4px;font-family:system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--suave);margin:0 .5em 1px .1em;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:var(--realce-fundo)}
+.corpo{margin-left:1.1em;padding-left:10px;border-left:1px solid var(--linha)}
+.sec>summary{font-weight:700;text-transform:none}
+.sec.n2>summary{font-size:1.05rem}
+.sec.extra>summary{font-weight:500;color:var(--suave)}
+.sec.anexo>summary{font-weight:700;color:var(--texto)}
+.art>summary{font-weight:600;color:var(--realce)}
+.disp>summary{display:inline-block;font-size:.92rem;color:var(--realce)}
+.disp[open]>summary{float:left;margin-right:6px;line-height:1.6;padding-top:0;padding-bottom:0}
+.disp[open]>.corpo{margin-left:0;padding-left:0;border-left:none;display:flow-root}
+.disp[open]>.corpo>.texto:first-child{margin-top:0}
+.disp[open]>.corpo>details{margin-left:1.6em}
+p{margin:4px 0}
+.texto{margin:2px 0 6px}
+.lin{margin:3px 0}
+.nota{font:.8rem/1.4 system-ui,sans-serif;color:var(--suave);margin:6px 0}
+.item{padding-left:1em}
+.item.r1{padding-left:2em}.item.r2{padding-left:3em}.item.r3{padding-left:4em}.item.r4{padding-left:5em}
+.revogado>summary,.revogado .texto{color:var(--revogado)}
+del{color:var(--revogado)}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--linha);color:var(--suave)}
+a{color:var(--realce)}
+.pendente{border-bottom:1px dotted var(--suave)}
+.extra{font-weight:400;font-size:.85rem}
+.tabela{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+th,td{border:1px solid var(--linha);padding:4px 8px;vertical-align:top;text-align:left}
+th{background:var(--realce-fundo);font-weight:600}
+tr.revogado td{color:var(--revogado);text-decoration:line-through}
+td.alvo,tr.alvo td{background:var(--marca)}
+img{max-width:100%;height:auto}
+code{font-size:.85em}
+.alvo{background:var(--marca);color:var(--marca-texto);border-radius:4px}
+.alvo summary,.alvo a,.alvo .texto,.alvo del{color:var(--marca-texto)}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-thumb{background:var(--scrollbar);border:2px solid var(--fundo);border-radius:6px}
+*::-webkit-scrollbar-thumb:hover{background:var(--suave)}
+:focus-visible{outline:2px solid var(--realce);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important}}
+@media(forced-colors:active){*{scrollbar-color:auto}.alvo{background:Highlight;color:HighlightText}.alvo summary,.alvo a,.alvo .texto,.alvo del{color:HighlightText}}
+.niveis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0 8px;font:.78rem system-ui,sans-serif;color:var(--suave)}
+.niveis span{margin-right:2px}
+.niveis button{font:inherit;padding:2px 8px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--suave);cursor:pointer}
+.niveis button:hover{border-color:var(--realce);color:var(--realce)}
+.niveis button.ativo{background:var(--realce-fundo);border-color:var(--realce);color:var(--realce);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="norma-regulamentadora-federal-25-1978">NR 25 - RESÍDUOS INDUSTRIAIS</h1><p class="ementa">Resíduos industriais. Aprovação pela Portaria MTb n.º 3.214, de 08 de junho de 1978; DOU de 06/07/78.</p><p class="ementa"><em>(Redação dada pela <span class="pendente" title="Norma ainda não incluída na base: portaria-mtp-3994-2022">Portaria MTP n.º 3.994, de 05 de dezembro de 2022</span>)</em></p></header>
+<div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
+<details class="sec estrutura n2" id="ite25-1"><summary>25.1 Objetivo</summary><div class="corpo"><details class="disp" id="ite25-1-1"><summary title="Item 25.1.1">item 25.1.1</summary><div class="corpo"><p class="texto">Esta Norma Regulamentadora - NR estabelece requisitos de segurança e saúde no trabalho para o gerenciamento de resíduos industriais.</p></div></details></div></details><details class="sec estrutura n2" id="ite25-2"><summary>25.2 Campo de aplicação</summary><div class="corpo"><details class="disp" id="ite25-2-1"><summary title="Item 25.2.1">item 25.2.1</summary><div class="corpo"><p class="texto">Esta Norma se aplica às atividades relacionadas ao gerenciamento de resíduos industriais provenientes dos processos industriais.</p></div></details><details class="disp" id="ite25-2-2"><summary title="Item 25.2.2">item 25.2.2</summary><div class="corpo"><p class="texto">Entendem-se como resíduos industriais aqueles provenientes dos processos industriais, na forma sólida, líquida ou gasosa ou combinação dessas, e que por suas características físicas, químicas ou microbiológicas não se assemelham aos resíduos domésticos, como cinzas, lodos, óleos, materiais alcalinos ou ácidos, escórias, poeiras, borras, substâncias lixiviadas e aqueles gerados em equipamentos e instalações de controle de poluição, bem como demais efluentes líquidos e emissões gasosas contaminantes atmosféricos.</p></div></details></div></details><details class="sec estrutura n2" id="ite25-3"><summary>25.3 Requisitos de segurança e saúde nas atividades para o gerenciamento de resíduos industriais</summary><div class="corpo"><details class="disp" id="ite25-3-1"><summary title="Item 25.3.1">item 25.3.1</summary><div class="corpo"><p class="texto">A organização deve buscar a redução da exposição ocupacional aos resíduos industriais por meio da adoção das melhores práticas tecnológicas e organizacionais disponíveis.</p></div></details><details class="disp" id="ite25-3-2"><summary title="Item 25.3.2">item 25.3.2</summary><div class="corpo"><p class="texto">Os resíduos industriais devem ter disposição de acordo com a lei ou regulamento específico, sendo vedado o lançamento ou a liberação no ambiente de trabalho de quaisquer contaminantes advindos desses materiais que possam comprometer a segurança e saúde dos trabalhadores.</p></div></details><details class="disp" id="ite25-3-3"><summary title="Item 25.3.3">item 25.3.3</summary><div class="corpo"><p class="texto">As medidas, métodos, equipamentos ou dispositivos de controle do lançamento ou liberação de contaminantes gasosos, líquidos ou sólidos devem ser submetidos ao exame e à aprovação dos órgãos competentes.</p></div></details><details class="disp" id="ite25-3-4"><summary title="Item 25.3.4">item 25.3.4</summary><div class="corpo"><p class="texto">Os resíduos sólidos e efluentes líquidos produzidos por processos e operações industriais devem ser coletados, acondicionados, armazenados, transportados, tratados e encaminhados à disposição final pela organização na forma estabelecida em lei ou regulamento específico.</p><details class="disp" id="ite25-3-4-1" data-p="1"><summary title="Item 25.3.4.1">item 25.3.4.1</summary><div class="corpo"><p class="texto">Em cada uma das etapas citadas no item <a href="#ite25-3-4">25.3.4</a>, a organização deve desenvolver medidas de prevenção, de forma a evitar ou controlar risco à segurança e saúde dos trabalhadores.</p></div></details></div></details><details class="disp" id="ite25-3-5"><summary title="Item 25.3.5">item 25.3.5</summary><div class="corpo"><p class="texto">Os resíduos sólidos e efluentes líquidos devem ser dispostos na forma estabelecida em lei ou regulamento específico.</p><details class="disp" id="ite25-3-5-1" data-p="1"><summary title="Item 25.3.5.1">item 25.3.5.1</summary><div class="corpo"><p class="texto">Os rejeitos radioativos devem ser dispostos conforme normatização da Autoridade Nacional de Segurança Nuclear - ANSN.</p></div></details></div></details><details class="disp" id="ite25-3-6"><summary title="Item 25.3.6">item 25.3.6</summary><div class="corpo"><p class="texto">Os resíduos industriais que configurem fonte de risco biológico devem ser dispostos conforme previsto nas legislações sanitária e ambiental.</p></div></details><details class="disp" id="ite25-3-7"><summary title="Item 25.3.7">item 25.3.7</summary><div class="corpo"><p class="texto">Os trabalhadores envolvidos em atividades de coleta, manipulação, acondicionamento, armazenamento, transporte, tratamento e disposição de resíduos industriais devem ser capacitados pela empresa, de forma continuada, sobre os riscos ocupacionais envolvidos e as medidas de prevenção adequadas.</p></div></details></div></details><details class="sec extra n2" id="historico-alteracoes"><summary>Histórico de alterações</summary><div class="corpo"><div class="tabela"><table><thead><tr><th>Norma</th><th>DOU</th><th>Alteração</th></tr></thead><tbody><tr><td><span class="pendente" title="Norma ainda não incluída na base: portaria-mtb-3214-1978">Portaria MTb n.º 3.214, de 08 de junho de 1978</span></td><td>06/07/78</td><td>Aprovação da NR</td></tr><tr><td><span class="pendente" title="Norma ainda não incluída na base: portaria-sit-227-2011">Portaria SIT n.º 227, de 24 de maio de 2011</span></td><td>26/05/11</td><td>Alteração</td></tr><tr><td><span class="pendente" title="Norma ainda não incluída na base: portaria-sit-253-2011">Portaria SIT n.º 253, de 04 de agosto de 2011</span></td><td>08/09/11</td><td>Alteração</td></tr><tr><td><span class="pendente" title="Norma ainda não incluída na base: portaria-mtp-3994-2022">Portaria SIT n.o 3.994, de 05 de dezembro de 2022</span></td><td>07/12/22</td><td>Alteração</td></tr></tbody></table></div></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p class="item r0">Fonte: PDF do Ministério do Trabalho e Emprego enviado por Leo. Os cabeçalhos, sumários de navegação e rodapés repetidos do PDF foram retirados do corpo.</p><p class="item r0">A capa identifica o ato de 05/12/2022 como “Portaria SIT n.o 3.994”. A anotação de redação no mesmo PDF identifica a Portaria MTP nº 3.994/2022; o link usa essa identificação. O PDF não tem anexos.</p></div></details>
+</main>
+<script>
+(function(){
+  // O estado fica no próprio botão (data-estado): a página salva pelo navegador
+  // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
+  // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var btn=document.getElementById('alternar');
+  var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
+  function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
+  btn.textContent=rotulos[estado()];
+  btn.addEventListener('click',function(){
+    var e=estado(), todos=document.querySelectorAll('main details');
+    if(e===0){todos.forEach(function(d){d.open=true;});}
+    else if(e===1){todos.forEach(function(d){d.open=d.classList.contains('estrutura');});}
+    else{todos.forEach(function(d){d.open=false;});}
+    e=(e+1)%3; btn.setAttribute('data-estado',e); btn.textContent=rotulos[e];
+  });
+  // abrir um artigo abre todos os dispositivos dele, com os textos
+  function nivel(art,n){
+    art.querySelectorAll('details.disp[data-p]').forEach(function(d){d.open=n<0||(+d.dataset.p)<=n;});
+    art.querySelectorAll('.niveis button').forEach(function(b){
+      var bn=+b.dataset.nivel, max=art.querySelectorAll('.niveis button').length-1;
+      b.classList.toggle('ativo', n<0 ? bn===max : bn===n);
+    });
+  }
+  // Refaz o layout de cada bloco recém-aberto no quadro seguinte. Alguns navegadores
+  // calculavam o espaço dos subitens antes de abri-los (sobravam vãos vazios até o
+  // usuário fechar e reabrir); display:none e de volta recria as caixas, como esse
+  // fechar/abrir, sem mudar o que está aberto.
+  var pendentes=[];
+  function reajustar(){
+    var lista=pendentes, x=window.scrollX, y=window.scrollY; pendentes=[];
+    lista.forEach(function(d){
+      for(var p=d.parentElement; p; p=p.parentElement){ if(lista.indexOf(p)>=0) return; }
+      d.style.display='none'; void d.offsetHeight; d.style.display=''; if(!d.getAttribute('style')) d.removeAttribute('style');
+    });
+    window.scrollTo(x,y);
+  }
+  document.addEventListener('toggle',function(e){
+    var d=e.target; if(!d.tagName||d.tagName!=='DETAILS'||!d.open) return;
+    if(d.classList.contains('art')&&!document.documentElement.dataset.localizarOcorrencias) nivel(d,-1);
+    if(!pendentes.length) requestAnimationFrame(reajustar);
+    pendentes.push(d);
+  },true);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.niveis button'); if(!b) return;
+    nivel(b.closest('details.art'),+b.dataset.nivel);
+  });
+  function irPara(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    for(var p=el; p; p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    document.querySelectorAll('.alvo').forEach(function(e){e.classList.remove('alvo');});
+    el.classList.add('alvo'); el.scrollIntoView({block:'center'});
+    // abrir o artigo também abre os incisos dele (evento toggle, depois desta função),
+    // o que empurra o alvo para baixo: rola de novo quando tudo já abriu
+    setTimeout(function(){ requestAnimationFrame(function(){ el.scrollIntoView({block:'center'}); }); },0);
+  }
+  window.addEventListener('hashchange',irPara); irPara();
+})();
+</script>
+</body>
+</html>
