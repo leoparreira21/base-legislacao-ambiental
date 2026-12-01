@@ -572,3 +572,17 @@ test('cron roda sempre na carga e só nos múltiplos de 10 min depois', async ()
   await disparar(env(100, 100), 20); // completa, múltiplo de 10: roda
   assert.equal(rodou, 2);
 });
+
+test('âmbito citado: a norma cuja expressão cobre mais palavras da pergunta vem primeiro', () => {
+  const cfg = prepararConfig({ normas: {
+    'in-manancial': { uso: 'norma', ambito: ['manancial', 'loteamento manancial'] },
+    'lei-loteamento': { uso: 'norma', ambito: ['loteamento', 'desmembramento'] },
+  }, sinonimos: {} });
+  const normas = [{ id: 1, legislacao_slug: 'in-manancial' }, { id: 2, legislacao_slug: 'lei-loteamento' }];
+  const notas = new Map([[1, 0.5], [2, 0.6]]);
+  const ordem = (q) => agruparPorNorma(normas, notas, [], cfg, ambitosCitados(q, cfg), q).normas.map((n) => n.legislacao_slug);
+  assert.deepEqual(ordem('loteamento em manancial'), ['in-manancial', 'lei-loteamento']); // cobre 2 palavras contra 1
+  assert.deepEqual(ordem('loteamento'), ['lei-loteamento']); // só a de loteamento é citada
+  assert.deepEqual(ordem('desmembramento ou loteamento'), ['lei-loteamento']);
+  assert.equal('_cobertura' in agruparPorNorma(normas, notas, [], cfg, ambitosCitados('loteamento', cfg)).normas[0], false);
+});

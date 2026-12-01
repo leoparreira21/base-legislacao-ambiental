@@ -374,7 +374,16 @@
    "manancial",
    "abastecimento publico",
    "karst",
-   "carste"
+   "carste",
+   "bacia manancial",
+   "loteamento manancial",
+   "desmembramento manancial",
+   "parcelamento solo manancial",
+   "ocupacao manancial",
+   "empreendimento manancial",
+   "atividade manancial",
+   "industria manancial",
+   "licenciamento manancial"
   ],
   "portaria-iap-159-2015": [
    "risco",
