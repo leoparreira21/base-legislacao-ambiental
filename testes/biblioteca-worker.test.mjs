@@ -474,6 +474,31 @@ test('/api/sentido-diagnostico exige o token', async () => {
   assert.equal(r.status, 404);
 });
 
+test('/api/sentido-diagnostico: n normas sem corte e nota exata das esperadas, mesmo fora do topK', async () => {
+  const chamadas = {};
+  const env = ambienteSentido({
+    chamadas,
+    config: { normas: { 'in-industria': { uso: 'norma', ambito: ['industrial'] }, 'in-mineracao': { uso: 'norma', ambito: [] } }, sinonimos: {} },
+    normasHits: [{ id: '2', score: 0.61 }],
+    normas: [{ id: 2, legislacao_slug: 'in-mineracao' }, { id: 1, legislacao_slug: 'in-industria' }],
+    guardados: [{ id: '1', values: [1, 1, 0] }],
+  });
+  const prepare = env.DB.prepare;
+  env.DB.prepare = (sql) => ({ ...prepare(sql), async first() { return { indexados: 1, dispositivos: 1, normas_indexadas: 2, normas: 2 }; } });
+  env.LACUNAS_TOKEN = 'segredo';
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/sentido-diagnostico?token=segredo&q=atividades%20industriais&n=50&esperadas=in-mineracao,in-industria,nao-existe'), env)).json();
+  assert.equal(chamadas.queryNormas[0].topK, 50);
+  assert.deepEqual(r.esperadas, [
+    { norma: 'in-mineracao', encontrada: true, nota: 0.61, posicao: 1, uso: 'norma', ambito_citado: false },
+    { norma: 'in-industria', encontrada: true, nota: Math.round(1000 / Math.sqrt(2)) / 1000, posicao: null, uso: 'norma', ambito_citado: true },
+    { norma: 'nao-existe', encontrada: false },
+  ]);
+  assert.deepEqual(chamadas.getByIds, [['1']]); // só a que ficou fora do topK
+  const r2 = await (await worker.fetch(new Request('https://biblioteca.test/api/sentido-diagnostico?token=segredo&q=x&n=999'), env)).json();
+  assert.equal(chamadas.queryNormas[1].topK, 50); // limitado ao topK do índice
+  assert.deepEqual(r2.esperadas, []);
+});
+
 test('lotes de vetores contam cada texto pelo maior do lote', () => {
   const custo = (l) => l.length * Math.max(...l.map((t) => t.length));
   // o caso que estourou: 1 texto longo e 49 curtos

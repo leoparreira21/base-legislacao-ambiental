@@ -911,22 +911,38 @@ async function api(request, env, url, ctx) {
     return Response.json({ slug, estrutura: results.map((r) => r.estrutura) });
   }
 
-  // GET /api/sentido-diagnostico?token=...&q=  (calibração da nota mínima)
-  // As 10 primeiras notas de normas e as 5 de dispositivos, SEM o corte, e quantos já têm vetor.
+  // GET /api/sentido-diagnostico?token=...&q=[&n=50][&esperadas=slug1,slug2]  (calibração da nota mínima)
+  // As n primeiras notas de normas (padrão 10, até TOPK_NORMAS) e as 5 de dispositivos, SEM o corte,
+  // e quantos já têm vetor. Com `esperadas`, a nota exata e a posição de cada norma pedida, mesmo
+  // fora das n primeiras (usado por scripts/avaliar_sentido.py --calibrar).
   if (url.pathname === '/api/sentido-diagnostico' && request.method === 'GET') {
     const token = url.searchParams.get('token');
     if (!tokenValido(token, env.LACUNAS_TOKEN)) return new Response('Não encontrado', { status: 404 });
     const q = String(url.searchParams.get('q') ?? '').trim();
     const filtros = lerFiltros(Object.fromEntries(url.searchParams));
-    let primeiras = [], normas = [], ambitos = {};
+    let primeiras = [], normas = [], ambitos = {}, esperadas = [];
     if (q) {
       const cfg = await lerConfigSentido(env);
       ambitos = Object.fromEntries(ambitosCitados(q, cfg));
       const vetor = await vetorDaPergunta(env, q);
-      const [hitsNormas, hitsDisp] = await Promise.all([notasDeNormas(env, vetor, 10), notasPorSentido(env, vetor, filtros, 5)]);
+      const n = Math.min(Math.max(parseInt(url.searchParams.get('n') ?? '10', 10) || 10, 1), TOPK_NORMAS);
+      const [hitsNormas, hitsDisp] = await Promise.all([notasDeNormas(env, vetor, n), notasPorSentido(env, vetor, filtros, 5)]);
       primeiras = await dispositivosPorId(env, hitsDisp, { ...filtros, ocultarRevogados: false });
-      const porId = new Map((await normasPorId(env, hitsNormas.map((h) => h.id), { ...filtros, ocultarRevogados: false })).map((n) => [n.id, n]));
+      const semFiltro = { ...filtros, ocultarRevogados: false };
+      const porId = new Map((await normasPorId(env, hitsNormas.map((h) => h.id), semFiltro)).map((x) => [x.id, x]));
       normas = hitsNormas.filter((h) => porId.has(h.id)).map((h) => ({ nota: arredondar(h.nota), passa: h.nota >= NOTA_MINIMA_NORMA, norma: porId.get(h.id).legislacao_slug, uso: cfg.usoDe(porId.get(h.id).legislacao_slug), ementa: porId.get(h.id).legislacao_ementa }));
+      const pedidas = String(url.searchParams.get('esperadas') ?? '').split(',').map((x) => x.trim()).filter(Boolean).slice(0, 20);
+      if (pedidas.length) {
+        const achadas = await normasPorId(env, [], semFiltro, pedidas);
+        const notas = await notasDasNormas(env, vetor, hitsNormas, achadas.map((x) => x.id));
+        const posicao = new Map(hitsNormas.map((h, i) => [h.id, i + 1]));
+        esperadas = pedidas.map((slug) => {
+          const x = achadas.find((a) => a.legislacao_slug === slug);
+          if (!x) return { norma: slug, encontrada: false };
+          const nota = notas.has(x.id) ? arredondar(notas.get(x.id)) : null;  // null: norma ainda sem vetor
+          return { norma: slug, encontrada: true, nota, posicao: posicao.get(x.id) ?? null, uso: cfg.usoDe(slug), ambito_citado: slug in ambitos };
+        });
+      }
     }
     await env.DB.prepare(SQL_TABELA_VETORES).run();
     await env.DB.prepare(SQL_TABELA_VETORES_NORMAS).run();
@@ -936,6 +952,7 @@ async function api(request, env, url, ctx) {
       query: q, nota_minima: NOTA_MINIMA, nota_minima_norma: NOTA_MINIMA_NORMA, cobertura,
       ambitos_citados: ambitos,
       normas,
+      esperadas,
       primeiras: primeiras.map((r) => ({ nota: r.nota, passa: r.nota >= NOTA_MINIMA, norma: r.legislacao_slug, dispositivo: r.dispositivo_rotulo, link: r.link, texto: String(r.dispositivo_texto ?? '').slice(0, 200) })),
     }, { headers: { 'Cache-Control': 'no-store' } });
   }

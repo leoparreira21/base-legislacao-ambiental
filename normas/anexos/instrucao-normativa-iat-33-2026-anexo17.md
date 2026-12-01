@@ -18,24 +18,30 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 189 a 192
 
 ## Texto do anexo {#texto-anexo}
 
-- **Anexo XVII, linha 1** {#anexo17_lin1} OBJETIVO O Estudo deve ter como objetivo descrever e analisar detalhadamente e sob os mesmos critérios as alternativas locacionais e tecnológicas estudadas, avaliando os aspectos técnicos, econômicos, sociais e ambientais envolvidos. Através de uma análise custo-benefício, confrontar com a hipótese de não execução do empreendimento de acordo com a Resolução CONAMA nº 01/86, com enfoque nas restrições de uso e ocupação do solo, quanto à existência de núcleos urbanos, cursos d'água, terras indígenas, quilombolas, sítios arqueológicos, patrimônio histórico, áreas de preservação permanente e de relevante interesse ambiental, entre outras.
-- **Anexo XVII, linha 2** {#anexo17_lin2} Deverão ser mencionados os possíveis conflitos com a implantação do empreendimento envolvendo a comunidade e outros empreendimentos de tipologias diversas.
-- **Anexo XVII, linha 3** {#anexo17_lin3} Recomenda-se que os resultados da avaliação de alternativas locacionais e tecnológicas sejam apresentados por meio de um quadro comparativo, sendo a alternativa selecionada devidamente justificada.
-- **Anexo XVII, linha 4** {#anexo17_lin4} TERMO DE REFERÊNCIA Para a confecção do Estudo deverão ser considerados minimamente os seguintes itens:
-- **Anexo XVII, linha 5** {#anexo17_lin5} 1. DADOS DO REQUERENTE OU EMPREENDEDOR
-- **Anexo XVII, linha 6** {#anexo17_lin6} 2. DADOS DO PROPRIETÁRIO DO IMÓVEL
-- **Anexo XVII, linha 7** {#anexo17_lin7} 3. DADOS DO IMÓVEL RURAL E EMPREENDIMENTO OBJETO DA INTERVENÇÃO
-- **Anexo XVII, linha 8** {#anexo17_lin8} AMBIENTAL
-- **Anexo XVII, linha 9** {#anexo17_lin9} 4. DADOS DO RESPONSÁVEL TÉCNICO Dados do responsável técnico pelo Estudo de Inexistência de Alternativa Técnica e Locacional com apresentação de ART e CTF.
-- **Anexo XVII, linha 10** {#anexo17_lin10} 5. METODOLOGIA DE AVALIAÇÃO Caracterização e apresentação da metodologia utilizada para se realizar a avaliação das alternativas técnicas e locacionais propostas, embasadas em critérios técnicos ambientais e sociais quando for o caso.
-- **Anexo XVII, linha 11** {#anexo17_lin11} 6. ALTERNATIVA LOCACIONAL Deverão ser apresentadas no mínimo 3 (três) alternativas locacionais. A alternativa locacional sugerida deve apresentar as condições técnicas e socioambientais mais favoráveis à implantação do empreendimento, devendo ser incluída a fundamentação técnica quanto a sua escolha.
-- **Anexo XVII, linha 12** {#anexo17_lin12} A alternativa proposta deve ainda ser fundamentada quanto sua viabilidade ambiental considerando os impactos cumulativos e sinérgicos com outros empreendimentos da região e outros modais, inclusive a interrelação com o ecoturismo e o turismo náutico (caso se aplique).
-- **Anexo XVII, linha 13** {#anexo17_lin13} Devem ser incluídas planta topográfica em formato .pdf e shapefile, em escala compatível, em projeção UTM, datum SIRGAS 2000 e outros produtos julgados necessários pela interessada.
-- **Anexo XVII, linha 14** {#anexo17_lin14} 7. ALTERNATIVA TÉCNICA/TECNOLÓGICA Apresentar uma análise comparativa quanto às alternativas tecnológicas viáveis das estruturas, modalidades e/ou principais equipamentos previstos no projeto, suas vantagens e desvantagens, considerando os aspectos técnicos, ambientais e econômicos, com justificativa do emprego da técnica de intervenção ambiental escolhida, provando se tratar da de menor impacto ambiental.
-- **Anexo XVII, linha 15** {#anexo17_lin15} 8. CONCLUSÃO Apresentar conclusão fundamentada nos resultados obtidos no estudo, demonstrando a viabilidade da alternativa técnica e locacional selecionada em relação às demais alternativas avaliadas.
-- **Anexo XVII, linha 16** {#anexo17_lin16} A conclusão deverá sintetizar os critérios técnicos, ambientais e sociais considerados, justificando a inexistência de alternativa técnica e locacional mais favorável e, quando aplicável, demonstrando que a alternativa selecionada corresponde àquela de menor impacto ambiental.
-- **Anexo XVII, linha 17** {#anexo17_lin17} 9. REFERÊNCIAS Apresentar as referências bibliográficas, cartográficas, documentais, bases de dados, legislações, normas técnicas e demais fontes de informação utilizadas na elaboração do estudo, devidamente identificadas e organizadas.
-- **Anexo XVII, linha 18** {#anexo17_lin18}
+- **Anexo XVII, linha 1** {#anexo17_lin1} OBJETIVO
+- **Anexo XVII, linha 2** {#anexo17_lin2} O Estudo deve ter como objetivo descrever e analisar detalhadamente e sob os mesmos critérios as alternativas locacionais e tecnológicas estudadas, avaliando os aspectos técnicos, econômicos, sociais e ambientais envolvidos. Através de uma análise custo-benefício, confrontar com a hipótese de não execução do empreendimento de acordo com a Resolução CONAMA nº 01/86, com enfoque nas restrições de uso e ocupação do solo, quanto à existência de núcleos urbanos, cursos d'água, terras indígenas, quilombolas, sítios arqueológicos, patrimônio histórico, áreas de preservação permanente e de relevante interesse ambiental, entre outras.
+- **Anexo XVII, linha 3** {#anexo17_lin3} Deverão ser mencionados os possíveis conflitos com a implantação do empreendimento envolvendo a comunidade e outros empreendimentos de tipologias diversas.
+- **Anexo XVII, linha 4** {#anexo17_lin4} Recomenda-se que os resultados da avaliação de alternativas locacionais e tecnológicas sejam apresentados por meio de um quadro comparativo, sendo a alternativa selecionada devidamente justificada.
+- **Anexo XVII, linha 5** {#anexo17_lin5} TERMO DE REFERÊNCIA
+- **Anexo XVII, linha 6** {#anexo17_lin6} Para a confecção do Estudo deverão ser considerados minimamente os seguintes itens:
+- **Anexo XVII, linha 7** {#anexo17_lin7} 1. DADOS DO REQUERENTE OU EMPREENDEDOR
+- **Anexo XVII, linha 8** {#anexo17_lin8} 2. DADOS DO PROPRIETÁRIO DO IMÓVEL
+- **Anexo XVII, linha 9** {#anexo17_lin9} 3. DADOS DO IMÓVEL RURAL E EMPREENDIMENTO OBJETO DA INTERVENÇÃO AMBIENTAL
+- **Anexo XVII, linha 10** {#anexo17_lin10} 4. DADOS DO RESPONSÁVEL TÉCNICO
+- **Anexo XVII, linha 11** {#anexo17_lin11} Dados do responsável técnico pelo Estudo de Inexistência de Alternativa Técnica e Locacional com apresentação de ART e CTF.
+- **Anexo XVII, linha 12** {#anexo17_lin12} 5. METODOLOGIA DE AVALIAÇÃO
+- **Anexo XVII, linha 13** {#anexo17_lin13} Caracterização e apresentação da metodologia utilizada para se realizar a avaliação das alternativas técnicas e locacionais propostas, embasadas em critérios técnicos ambientais e sociais quando for o caso.
+- **Anexo XVII, linha 14** {#anexo17_lin14} 6. ALTERNATIVA LOCACIONAL
+- **Anexo XVII, linha 15** {#anexo17_lin15} Deverão ser apresentadas no mínimo 3 (três) alternativas locacionais. A alternativa locacional sugerida deve apresentar as condições técnicas e socioambientais mais favoráveis à implantação do empreendimento, devendo ser incluída a fundamentação técnica quanto a sua escolha.
+- **Anexo XVII, linha 16** {#anexo17_lin16} A alternativa proposta deve ainda ser fundamentada quanto sua viabilidade ambiental considerando os impactos cumulativos e sinérgicos com outros empreendimentos da região e outros modais, inclusive a interrelação com o ecoturismo e o turismo náutico (caso se aplique).
+- **Anexo XVII, linha 17** {#anexo17_lin17} Devem ser incluídas planta topográfica em formato .pdf e shapefile, em escala compatível, em projeção UTM, datum SIRGAS 2000 e outros produtos julgados necessários pela interessada.
+- **Anexo XVII, linha 18** {#anexo17_lin18} 7. ALTERNATIVA TÉCNICA/TECNOLÓGICA
+- **Anexo XVII, linha 19** {#anexo17_lin19} Apresentar uma análise comparativa quanto às alternativas tecnológicas viáveis das estruturas, modalidades e/ou principais equipamentos previstos no projeto, suas vantagens e desvantagens, considerando os aspectos técnicos, ambientais e econômicos, com justificativa do emprego da técnica de intervenção ambiental escolhida, provando se tratar da de menor impacto ambiental.
+- **Anexo XVII, linha 20** {#anexo17_lin20} 8. CONCLUSÃO
+- **Anexo XVII, linha 21** {#anexo17_lin21} Apresentar conclusão fundamentada nos resultados obtidos no estudo, demonstrando a viabilidade da alternativa técnica e locacional selecionada em relação às demais alternativas avaliadas.
+- **Anexo XVII, linha 22** {#anexo17_lin22} A conclusão deverá sintetizar os critérios técnicos, ambientais e sociais considerados, justificando a inexistência de alternativa técnica e locacional mais favorável e, quando aplicável, demonstrando que a alternativa selecionada corresponde àquela de menor impacto ambiental.
+- **Anexo XVII, linha 23** {#anexo17_lin23} 9. REFERÊNCIAS
+- **Anexo XVII, linha 24** {#anexo17_lin24} Apresentar as referências bibliográficas, cartográficas, documentais, bases de dados, legislações, normas técnicas e demais fontes de informação utilizadas na elaboração do estudo, devidamente identificadas e organizadas.
 
 ## Síntese do conversor (não é texto normativo) {#sintese}
 
@@ -48,20 +54,21 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 189 a 192
 
 ### Checklist organizado
 
-- Conferir **1. DADOS DO REQUERENTE OU EMPREENDEDOR** ([[#anexo17_lin5|linha 5]]).
-- Conferir **2. DADOS DO PROPRIETÁRIO DO IMÓVEL** ([[#anexo17_lin6|linha 6]]).
-- Conferir **3. DADOS DO IMÓVEL RURAL E EMPREENDIMENTO OBJETO DA INTERVENÇÃO** ([[#anexo17_lin7|linha 7]]).
-- Conferir **AMBIENTAL** ([[#anexo17_lin8|linha 8]]).
-- Conferir **4. DADOS DO RESPONSÁVEL TÉCNICO Dados do responsável técnico pelo Estudo de Inexistência de Alternativa Técnica e Locacional com apresentação de ART e CTF.** ([[#anexo17_lin9|linha 9]]).
-- Conferir **5. METODOLOGIA DE AVALIAÇÃO Caracterização e apresentação da metodologia utilizada para se realizar a avaliação das alternativas técnicas e locacionais propostas, embasadas em critérios técnicos ambientais e sociais quando for o caso.** ([[#anexo17_lin10|linha 10]]).
-- Conferir **6. ALTERNATIVA LOCACIONAL Deverão ser apresentadas no mínimo 3 (três) alternativas locacionais. A alternativa locacional sugerida deve apresentar as condições técnicas e socioambientais mais favoráveis à implantação do empreendimento, devendo ser incluída a fundamentação técnica quanto a sua escolha.** ([[#anexo17_lin11|linha 11]]).
-- Conferir **7. ALTERNATIVA TÉCNICA/TECNOLÓGICA Apresentar uma análise comparativa quanto às alternativas tecnológicas viáveis das estruturas, modalidades e/ou principais equipamentos previstos no projeto, suas vantagens e desvantagens, considerando os aspectos técnicos, ambientais e econômicos, com justificativa do emprego da técnica de intervenção ambiental escolhida, provando se tratar da de menor impacto ambiental.** ([[#anexo17_lin14|linha 14]]).
-- Conferir **8. CONCLUSÃO Apresentar conclusão fundamentada nos resultados obtidos no estudo, demonstrando a viabilidade da alternativa técnica e locacional selecionada em relação às demais alternativas avaliadas.** ([[#anexo17_lin15|linha 15]]).
-- Conferir **9. REFERÊNCIAS Apresentar as referências bibliográficas, cartográficas, documentais, bases de dados, legislações, normas técnicas e demais fontes de informação utilizadas na elaboração do estudo, devidamente identificadas e organizadas.** ([[#anexo17_lin17|linha 17]]).
+- Conferir **OBJETIVO** ([[#anexo17_lin1|linha 1]]).
+- Conferir **TERMO DE REFERÊNCIA** ([[#anexo17_lin5|linha 5]]).
+- Conferir **1. DADOS DO REQUERENTE OU EMPREENDEDOR** ([[#anexo17_lin7|linha 7]]).
+- Conferir **2. DADOS DO PROPRIETÁRIO DO IMÓVEL** ([[#anexo17_lin8|linha 8]]).
+- Conferir **3. DADOS DO IMÓVEL RURAL E EMPREENDIMENTO OBJETO DA INTERVENÇÃO AMBIENTAL** ([[#anexo17_lin9|linha 9]]).
+- Conferir **4. DADOS DO RESPONSÁVEL TÉCNICO** ([[#anexo17_lin10|linha 10]]).
+- Conferir **5. METODOLOGIA DE AVALIAÇÃO** ([[#anexo17_lin12|linha 12]]).
+- Conferir **6. ALTERNATIVA LOCACIONAL** ([[#anexo17_lin14|linha 14]]).
+- Conferir **7. ALTERNATIVA TÉCNICA/TECNOLÓGICA** ([[#anexo17_lin18|linha 18]]).
+- Conferir **8. CONCLUSÃO** ([[#anexo17_lin20|linha 20]]).
+- Conferir **9. REFERÊNCIAS** ([[#anexo17_lin23|linha 23]]).
 
 ### Referências normativas e técnicas citadas
 
-- [[#anexo17_lin1|Linha 1]]: OBJETIVO O Estudo deve ter como objetivo descrever e analisar detalhadamente e sob os mesmos critérios as alternativas locacionais e tecnológicas estudadas, avaliando os aspectos técnicos, econômicos, sociais e ambientais envolvidos. Através de uma análise custo-benefício, confrontar com a hipótese de não execução do empreendimento de acordo com a Resolução CONAMA nº 01/86, com enfoque nas restrições de uso e ocupação do solo, quanto à existência de núcleos urbanos, cursos d'água, terras indígenas, quilombolas, sítios arqueológicos, patrimônio histórico, áreas de preservação permanente e de relevante interesse ambiental, entre outras.
+- [[#anexo17_lin1|linha 1]]|Linha 1]]: OBJETIVO O Estudo deve ter como objetivo descrever e analisar detalhadamente e sob os mesmos critérios as alternativas locacionais e tecnológicas estudadas, avaliando os aspectos técnicos, econômicos, sociais e ambientais envolvidos. Através de uma análise custo-benefício, confrontar com a hipótese de não execução do empreendimento de acordo com a Resolução CONAMA nº 01/86, com enfoque nas restrições de uso e ocupação do solo, quanto à existência de núcleos urbanos, cursos d'água, terras indígenas, quilombolas, sítios arqueológicos, patrimônio histórico, áreas de preservação permanente e de relevante interesse ambiental, entre outras.
 
 ### Termos técnicos e critérios de leitura
 
