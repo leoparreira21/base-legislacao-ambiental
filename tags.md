@@ -13,7 +13,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#agrotoxico` | 22 |
 | `#agua` | 1 |
 | `#agua-doce` | 3 |
-| `#agua-reuso` | 8 |
+| `#agua-reuso` | 9 |
 | `#agua-salina` | 2 |
 | `#agua-salobra` | 3 |
 | `#agua-subterranea` | 35 |
@@ -29,7 +29,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#anvisa` | 3 |
 | `#apa` | 2 |
 | `#apicultura` | 1 |
-| `#app` | 101 |
+| `#app` | 102 |
 | `#apreensao` | 3 |
 | `#aquicultura` | 12 |
 | `#arborizacao-urbana` | 3 |
@@ -95,7 +95,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#caldeira` | 5 |
 | `#canalizacao` | 3 |
 | `#cancelamento-licenca` | 6 |
-| `#captacao` | 21 |
+| `#captacao` | 22 |
 | `#car` | 67 |
 | `#caracterizacao-agronomica` | 3 |
 | `#caracterizacao-empreendimento` | 3 |
@@ -148,7 +148,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#cooperacao-institucional` | 13 |
 | `#coprocessamento` | 4 |
 | `#corpo-bombeiros` | 3 |
-| `#corpo-hidrico` | 38 |
+| `#corpo-hidrico` | 39 |
 | `#corredor-ecologico` | 1 |
 | `#cortina-vegetal` | 2 |
 | `#cov` | 1 |
@@ -203,12 +203,12 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#dragagem` | 2 |
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
-| `#educacao-ambiental` | 13 |
+| `#educacao-ambiental` | 14 |
 | `#efluente` | 107 |
 | `#eletroeletronico` | 3 |
 | `#eletromagnetico` | 3 |
 | `#embalagem` | 13 |
-| `#embargo` | 24 |
+| `#embargo` | 25 |
 | `#emissao-atmosferica` | 62 |
 | `#emissao-evaporativa` | 2 |
 | `#emissario-submarino` | 1 |
@@ -389,7 +389,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#logistica-reversa` | 18 |
 | `#londrina` | 1 |
 | `#lor` | 26 |
-| `#loteamento` | 5 |
+| `#loteamento` | 6 |
 | `#lqa` | 1 |
 | `#lqp` | 1 |
 | `#maltearia` | 1 |
@@ -445,7 +445,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#multa-diaria` | 1 |
 | `#municipio` | 21 |
 | `#municipio-capacitado` | 3 |
-| `#nascente` | 6 |
+| `#nascente` | 7 |
 | `#nitrogenio` | 2 |
 | `#nivel-dispensa` | 1 |
 | `#nox` | 1 |
@@ -608,7 +608,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#reciclagem` | 17 |
 | `#recomposicao-vegetacao` | 1 |
 | `#recuperacao-energetica` | 2 |
-| `#recurso-hidrico` | 58 |
+| `#recurso-hidrico` | 59 |
 | `#recursos-hidricos` | 3 |
 | `#redacao-alterada` | 35 |
 | `#rede-eletrica` | 2 |

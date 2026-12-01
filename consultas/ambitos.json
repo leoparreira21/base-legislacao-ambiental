@@ -932,6 +932,7 @@
   "norma-regulamentadora-federal-6-1978": ["epi", "equipamento de protecao individual", "certificado de aprovacao de epi"],
   "norma-regulamentadora-federal-11-1978": ["movimentacao de materiais", "transporte de sacas", "armazenamento de materiais", "movimentacao de chapas de rochas ornamentais"],
   "norma-regulamentadora-federal-12-1978": ["seguranca em maquinas e equipamentos", "protecao de maquinas", "seguranca de maquinas", "maquinas e implementos agricolas", "prensas e similares", "motosserras"],
-  "norma-regulamentadora-federal-14-1978": ["forno industrial", "fornos industriais", "forno de processo", "operacao de fornos"]
+  "norma-regulamentadora-federal-14-1978": ["forno industrial", "fornos industriais", "forno de processo", "operacao de fornos"],
+  "lei-estadual-15616-2007": ["loteamento", "parcelamento do solo", "empreendimento imobiliario"]
  }
 }

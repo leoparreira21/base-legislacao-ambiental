@@ -7787,6 +7787,24 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-estadual-15616-2007",
+"norma": "Lei Estadual nº 15.616/2007",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2007,
+"ementa": "Dispõe que os loteamentos licenciados pelo Poder Público devem ser projetados conforme especifica e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"corpo-hidrico": "",
+"embargo": "",
+"loteamento": "",
+"nascente": ""
+}
+},
+{
 "arquivo": "lei-estadual-16346-2009",
 "norma": "Lei Estadual nº 16.346/2009",
 "tipo": "lei",
@@ -7855,6 +7873,23 @@ window.CATALOGO_NORMAS = [
 "redacao-alterada": "art1_cpt",
 "revogado": "art9_cpt_inc9",
 "incluido": "art9_cpt_inc13-a"
+}
+},
+{
+"arquivo": "lei-estadual-20448-2020",
+"norma": "Lei Estadual nº 20.448/2020",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2020,
+"ementa": "Dispõe sobre o uso responsável de água no Estado do Paraná e dá outras providências",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agua-reuso": "",
+"captacao": "",
+"educacao-ambiental": "",
+"recurso-hidrico": ""
 }
 },
 {
