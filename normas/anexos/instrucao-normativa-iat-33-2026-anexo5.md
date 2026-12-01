@@ -18,7 +18,7 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 111 a 114
 
 ## Texto do anexo {#texto-anexo}
 
-- **Anexo V, linha 1** {#anexo5_lin1} RELATÓRIO AMBIENTAL PRÉVIO (RAP) O Relatório Ambiental Prévio (RAP) tem como objetivo subsidiar a análise de viabilidade locacional do empreendimento, através do diagnóstico ambiental da área pretendida para sua instalação. As informações apresentadas no Relatório Ambiental Prévio deverão obrigatoriamente estar em concordância com àquelas contidas no Cadastro de Empreendimentos Minerários (CEM) apresentado.
+- **Anexo V, linha 1** {#anexo5_lin1} O Relatório Ambiental Prévio (RAP) tem como objetivo subsidiar a análise de viabilidade locacional do empreendimento, através do diagnóstico ambiental da área pretendida para sua instalação. As informações apresentadas no Relatório Ambiental Prévio deverão obrigatoriamente estar em concordância com àquelas contidas no Cadastro de Empreendimentos Minerários (CEM) apresentado.
 - **Anexo V, linha 2** {#anexo5_lin2} As diretrizes técnicas constantes deste Termo de Referência dizem respeito ao conteúdo mínimo a ser abordado no RAP, o que não exclui a possibilidade de solicitação de novas informações que se julguem necessárias por ocasião da análise do processo.
 - **Anexo V, linha 3** {#anexo5_lin3} 1. IDENTIFICAÇÃO DO EMPREENDEDOR
 - **Anexo V, linha 4** {#anexo5_lin4} 1.1. Nome/Razão Social;

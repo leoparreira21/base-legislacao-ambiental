@@ -18,7 +18,7 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 131 a 133
 
 ## Texto do anexo {#texto-anexo}
 
-- **Anexo IX, linha 1** {#anexo9_lin1} AVALIAÇÃO DE IMPACTO DE VIZINHANÇA (AIV) A Avaliação de Impacto de Vizinhança (AIV) tem como objetivo identificar e caracterizar ocupações no entorno do empreendimento, determinar quais os possíveis impactos decorrentes das atividades de lavra e as medidas adotadas para sua mitigação, no intuito de se estabelecer um convívio pacífico entre o empreendimento e as atividades/ocupações consolidadas em suas proximidades.
+- **Anexo IX, linha 1** {#anexo9_lin1} A Avaliação de Impacto de Vizinhança (AIV) tem como objetivo identificar e caracterizar ocupações no entorno do empreendimento, determinar quais os possíveis impactos decorrentes das atividades de lavra e as medidas adotadas para sua mitigação, no intuito de se estabelecer um convívio pacífico entre o empreendimento e as atividades/ocupações consolidadas em suas proximidades.
 - **Anexo IX, linha 2** {#anexo9_lin2} As diretrizes técnicas constantes deste Termo de Referência dizem respeito ao conteúdo mínimo a ser abordado na Avaliação de Impacto de Vizinhança, o que não exclui a possibilidade de solicitação de novas informações que se julguem necessárias por ocasião da análise do processo.
 - **Anexo IX, linha 3** {#anexo9_lin3} 1. IDENTIFICAÇÃO DO EMPREENDEDOR
 - **Anexo IX, linha 4** {#anexo9_lin4} 1.1. Nome/Razão Social;
@@ -47,13 +47,12 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 131 a 133
 - **Anexo IX, linha 27** {#anexo9_lin27} 6.2. Detalhar os métodos utilizados para mitigação dos impactos inerentes à atividade, de forma aplicada à realidade da área, considerando para tal a ocupação da região.
 - **Anexo IX, linha 28** {#anexo9_lin28} 7. BIBLIOGRAFIA
 - **Anexo IX, linha 29** {#anexo9_lin29} 7.1. Indicar a bibliografia consultada para a realização dos estudos e projetos apresentados.
-- **Anexo IX, linha 30** {#anexo9_lin30} 8. ANEXOS Deverão ser apresentados mapas, cartas imagens, tabelas e documentação fotográfica que permitam uma visualização da área do empreendimento e de seu entorno.
-- **Anexo IX, linha 31** {#anexo9_lin31} Os mapas e cartas imagens deverão ser apresentados em escalas adequadas ao tamanho da área, com grade de coordenadas UTM, com todos os documentos devendo ser assinados pelos responsáveis técnicos, contemplando, minimamente:
-- **Anexo IX, linha 32** {#anexo9_lin32} 8.1. Elementos de superfície do terreno;
-- **Anexo IX, linha 33** {#anexo9_lin33} 8.2. Poligonal do(s) direito(s) minerário(s);
-- **Anexo IX, linha 34** {#anexo9_lin34} 8.3. Delimitação da área do empreendimento, com a indicação da área a ser minerada;
-- **Anexo IX, linha 35** {#anexo9_lin35} 8.4. Indicação das formas de ocupação do entorno, definido por um buffer de 500 (quinhentos) metros do pit final de lavra e da área de beneficiamento, devendo ser identificadas as edificações, seu uso e distâncias em relação à área do empreendimento;
-- **Anexo IX, linha 36** {#anexo9_lin36} 8.5. Identificação dos locais de fragilidade e/ou restrição, tais como: edificações, fontes de captação de água, estações de tratamento de água e de esgoto, aterros sanitários, linhas férreas, gasoduto/oleoduto, linhas de transmissão de energia, patrimônio espeleológico, dentre outros.
+- **Anexo IX, linha 30** {#anexo9_lin30} 8. ANEXOS Deverão ser apresentados mapas, cartas imagens, tabelas e documentação fotográfica que permitam uma visualização da área do empreendimento e de seu entorno. Os mapas e cartas imagens deverão ser apresentados em escalas adequadas ao tamanho da área, com grade de coordenadas UTM, com todos os documentos devendo ser assinados pelos responsáveis técnicos, contemplando, minimamente:
+- **Anexo IX, linha 31** {#anexo9_lin31} 8.1. Elementos de superfície do terreno;
+- **Anexo IX, linha 32** {#anexo9_lin32} 8.2. Poligonal do(s) direito(s) minerário(s);
+- **Anexo IX, linha 33** {#anexo9_lin33} 8.3. Delimitação da área do empreendimento, com a indicação da área a ser minerada;
+- **Anexo IX, linha 34** {#anexo9_lin34} 8.4. Indicação das formas de ocupação do entorno, definido por um buffer de 500 (quinhentos) metros do pit final de lavra e da área de beneficiamento, devendo ser identificadas as edificações, seu uso e distâncias em relação à área do empreendimento;
+- **Anexo IX, linha 35** {#anexo9_lin35} 8.5. Identificação dos locais de fragilidade e/ou restrição, tais como: edificações, fontes de captação de água, estações de tratamento de água e de esgoto, aterros sanitários, linhas férreas, gasoduto/oleoduto, linhas de transmissão de energia, patrimônio espeleológico, dentre outros.
 
 ## Síntese do conversor (não é texto normativo) {#sintese}
 
@@ -93,12 +92,12 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 131 a 133
 - Conferir **6.2. Detalhar os métodos utilizados para mitigação dos impactos inerentes à atividade, de forma aplicada à realidade da área, considerando para tal a ocupação da região.** ([[#anexo9_lin27|linha 27]]).
 - Conferir **7. BIBLIOGRAFIA** ([[#anexo9_lin28|linha 28]]).
 - Conferir **7.1. Indicar a bibliografia consultada para a realização dos estudos e projetos apresentados.** ([[#anexo9_lin29|linha 29]]).
-- Conferir **8. ANEXOS Deverão ser apresentados mapas, cartas imagens, tabelas e documentação fotográfica que permitam uma visualização da área do empreendimento e de seu entorno.** ([[#anexo9_lin30|linha 30]]).
-- Conferir **8.1. Elementos de superfície do terreno;** ([[#anexo9_lin32|linha 32]]).
-- Conferir **8.2. Poligonal do(s) direito(s) minerário(s);** ([[#anexo9_lin33|linha 33]]).
-- Conferir **8.3. Delimitação da área do empreendimento, com a indicação da área a ser minerada;** ([[#anexo9_lin34|linha 34]]).
-- Conferir **8.4. Indicação das formas de ocupação do entorno, definido por um buffer de 500 (quinhentos) metros do pit final de lavra e da área de beneficiamento, devendo ser identificadas as edificações, seu uso e distâncias em relação à área do empreendimento;** ([[#anexo9_lin35|linha 35]]).
-- Conferir **8.5. Identificação dos locais de fragilidade e/ou restrição, tais como: edificações, fontes de captação de água, estações de tratamento de água e de esgoto, aterros sanitários, linhas férreas, gasoduto/oleoduto, linhas de transmissão de energia, patrimônio espeleológico, dentre outros.** ([[#anexo9_lin36|linha 36]]).
+- Conferir **8. ANEXOS Deverão ser apresentados mapas, cartas imagens, tabelas e documentação fotográfica que permitam uma visualização da área do empreendimento e de seu entorno. Os mapas e cartas imagens deverão ser apresentados em escalas adequadas ao tamanho da área, com grade de coordenadas UTM, com todos os documentos devendo ser assinados pelos responsáveis técnicos, contemplando, minimamente:** ([[#anexo9_lin30|linha 30]]).
+- Conferir **8.1. Elementos de superfície do terreno;** ([[#anexo9_lin31|linha 31]]).
+- Conferir **8.2. Poligonal do(s) direito(s) minerário(s);** ([[#anexo9_lin32|linha 32]]).
+- Conferir **8.3. Delimitação da área do empreendimento, com a indicação da área a ser minerada;** ([[#anexo9_lin33|linha 33]]).
+- Conferir **8.4. Indicação das formas de ocupação do entorno, definido por um buffer de 500 (quinhentos) metros do pit final de lavra e da área de beneficiamento, devendo ser identificadas as edificações, seu uso e distâncias em relação à área do empreendimento;** ([[#anexo9_lin34|linha 34]]).
+- Conferir **8.5. Identificação dos locais de fragilidade e/ou restrição, tais como: edificações, fontes de captação de água, estações de tratamento de água e de esgoto, aterros sanitários, linhas férreas, gasoduto/oleoduto, linhas de transmissão de energia, patrimônio espeleológico, dentre outros.** ([[#anexo9_lin35|linha 35]]).
 
 ### Referências normativas e técnicas citadas
 

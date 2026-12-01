@@ -18,7 +18,7 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 128 a 130
 
 ## Texto do anexo {#texto-anexo}
 
-- **Anexo VIII, linha 1** {#anexo8_lin1} RELATÓRIO DE ATIVIDADES (RA) O Relatório de Atividades tem como objetivo apresentar as ações desenvolvidas no período de vigência do licenciamento ambiental do empreendimento e possibilitar a análise de seu processo de renovação. O documento deve contemplar informações quanto às atividades desenvolvidas no período de vigência da Licença Ambiental, as eventuais alterações do planejamento originalmente apresentado, devidamente justificadas, a atualização das condições do empreendimento e sua fase de desenvolvimento.
+- **Anexo VIII, linha 1** {#anexo8_lin1} O Relatório de Atividades tem como objetivo apresentar as ações desenvolvidas no período de vigência do licenciamento ambiental do empreendimento e possibilitar a análise de seu processo de renovação. O documento deve contemplar informações quanto às atividades desenvolvidas no período de vigência da Licença Ambiental, as eventuais alterações do planejamento originalmente apresentado, devidamente justificadas, a atualização das condições do empreendimento e sua fase de desenvolvimento.
 - **Anexo VIII, linha 2** {#anexo8_lin2} As diretrizes técnicas constantes deste Termo de Referência dizem respeito ao conteúdo mínimo a ser abordado no Relatório de Atividades, o que não exclui a possibilidade de solicitação de novas informações que se julguem necessárias por ocasião da análise do processo.
 - **Anexo VIII, linha 3** {#anexo8_lin3} 1. IDENTIFICAÇÃO DO EMPREENDEDOR
 - **Anexo VIII, linha 4** {#anexo8_lin4} 1.1. Nome/Razão Social;
@@ -55,9 +55,7 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 128 a 130
 - **Anexo VIII, linha 35** {#anexo8_lin35} 5.4. Informar outros aspectos ambientais relevantes relacionados ao empreendimento e importantes na avaliação de sua situação ambiental.
 - **Anexo VIII, linha 36** {#anexo8_lin36} 6. CRONOGRAMA DE EXECUÇÃO Indicar em cronograma todas as ações previstas de implementação no período subsequente.
 - **Anexo VIII, linha 37** {#anexo8_lin37} 7. RELATÓRIO FOTOGRÁFICO Apresentar relatório fotográfico contemplando a área do empreendimento e seu entorno, com foco nos aspectos abordados no planejamento originalmente apresentado.
-- **Anexo VIII, linha 38** {#anexo8_lin38} 8. MAPA DE DETALHE Deverá ser apresentado um Mapa de Detalhe, em escala compatível com as informações, georreferenciado, contemplando, no mínimo os seguintes itens:
-- **Anexo VIII, linha 39** {#anexo8_lin39} elementos de superfície do terreno; poligonal(is) do(s) direito(s) minerário(s);
-- **Anexo VIII, linha 40** {#anexo8_lin40} delimitação da área do empreendimento, da área minerada e daquela prevista de explotação no período subsequente, com a indicação, ainda, de qualquer modificação em relação ao planejamento original.
+- **Anexo VIII, linha 38** {#anexo8_lin38} 8. MAPA DE DETALHE Deverá ser apresentado um Mapa de Detalhe, em escala compatível com as informações, georreferenciado, contemplando, no mínimo os seguintes itens: elementos de superfície do terreno; poligonal(is) do(s) direito(s) minerário(s); delimitação da área do empreendimento, da área minerada e daquela prevista de explotação no período subsequente, com a indicação, ainda, de qualquer modificação em relação ao planejamento original.
 
 ## Síntese do conversor (não é texto normativo) {#sintese}
 
@@ -105,7 +103,7 @@ fonte: PDF da IN IAT 33/2026 (eProtocolo nº 23.585.771-5), páginas 128 a 130
 - Conferir **5.4. Informar outros aspectos ambientais relevantes relacionados ao empreendimento e importantes na avaliação de sua situação ambiental.** ([[#anexo8_lin35|linha 35]]).
 - Conferir **6. CRONOGRAMA DE EXECUÇÃO Indicar em cronograma todas as ações previstas de implementação no período subsequente.** ([[#anexo8_lin36|linha 36]]).
 - Conferir **7. RELATÓRIO FOTOGRÁFICO Apresentar relatório fotográfico contemplando a área do empreendimento e seu entorno, com foco nos aspectos abordados no planejamento originalmente apresentado.** ([[#anexo8_lin37|linha 37]]).
-- Conferir **8. MAPA DE DETALHE Deverá ser apresentado um Mapa de Detalhe, em escala compatível com as informações, georreferenciado, contemplando, no mínimo os seguintes itens:** ([[#anexo8_lin38|linha 38]]).
+- Conferir **8. MAPA DE DETALHE Deverá ser apresentado um Mapa de Detalhe, em escala compatível com as informações, georreferenciado, contemplando, no mínimo os seguintes itens: elementos de superfície do terreno; poligonal(is) do(s) direito(s) minerário(s); delimitação da área do empreendimento, da área minerada e daquela prevista de explotação no período subsequente, com a indicação, ainda, de qualquer modificação em relação ao planejamento original.** ([[#anexo8_lin38|linha 38]]).
 
 ### Referências normativas e técnicas citadas
 
