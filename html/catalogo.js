@@ -15721,7 +15721,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Estadual do Meio Ambiente – CEMA/PR",
 "ano": 2009,
 "ementa": "Re-ratificação da Resolução CEMA nº. 070/2009, que dispõe sobre o licenciamento ambiental para Empreendimentos Industriais, haja vista revisão do texto de alguns dos artigos da referida norma.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "carvao-vegetal": "",

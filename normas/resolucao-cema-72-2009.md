@@ -4,7 +4,6 @@ arquivo: resolucao-cema-72-2009
 tipo: resolucao
 esfera: estadual
 uf: PR
-uf: PR
 orgao: Conselho Estadual do Meio Ambiente – CEMA/PR
 numero: 72
 ano: 2009
@@ -13,13 +12,13 @@ data_publicacao: 2009-10-22
 publicacao: Diário Oficial nº 8082, de 22/10/2009
 vigencia: na data da publicação (art. 7º)
 ementa: "Re-ratificação da Resolução CEMA nº. 070/2009, que dispõe sobre o licenciamento ambiental para Empreendimentos Industriais, haja vista revisão do texto de alguns dos artigos da referida norma."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 regulamentado_por: []
 altera: ["[[resolucao-cema-70-2009]]"]
 alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[decreto-estadual-9541-2025]]"]
 cita: ["[[decreto-estadual-9541-2025]]", "[[lei-estadual-7978-1984]]", "[[resolucao-cema-105-2019]]", "[[resolucao-cema-65-2008]]"]
 tags: [carvao-vegetal, industria, industria-alimenticia, laticinio, licenca-instalacao, licenca-operacao, licenca-previa, licenciamento-monofasico, regularizacao, reserva-legal]
 fonte: "Impressão de página da internet em PDF (2 páginas, portal de legislação estadual), enviada por Leo; o rodapé traz \"Este texto não substitui o publicado no Diário Oficial do Estado\""
@@ -144,7 +143,7 @@ RESOLVE:
 
 Observação do conversor (não é texto normativo):
 
-- Altera os arts. 5º a 9º da Resolução CEMA nº 70/2009 (fora da base). A CEMA 70/2009 consta como revogada pelo [[decreto-estadual-9541-2025]]; este decreto não cita a Resolução CEMA 72/2009, que ficou sem objeto próprio (revogação tácita a conferir pelo usuário).
+- Altera os arts. 5º a 9º da [[resolucao-cema-70-2009|Resolução CEMA nº 70/2009]]. **Revogada junto com a CEMA 70/2009** (decisão de Leo, 01/12/2026): o [[decreto-estadual-9541-2025#art175_cpt_inc1_alia|art. 175, I, "a", do Decreto Estadual nº 9.541/2025]] revoga a CEMA 70/2009 e não cita esta resolução, mas ela só re-ratifica a CEMA 70 (confirma as novas redações e o restante inalterado); a norma alteradora fica vinculada à principal (Lei Complementar nº 95/1998), e a revogação da principal extingue também as vinculadas. O âmbito da CEMA 70 (licenciamento de empreendimentos industriais) passou à [[instrucao-normativa-iat-65-2025|Instrução Normativa IAT nº 65/2025]].
 - O art. 6º (“cláusulas constantes da Resolução Nº 070/2009”) e as alíneas “d” e “e” remetem à Seção VI, arts. 46 a 57, da [[resolucao-cema-65-2008]], revogada por inteiro pela [[resolucao-cema-105-2019]] (fora da base).
 
 ## Notas de transcrição {#notas-transcricao}
