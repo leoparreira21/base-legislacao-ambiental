@@ -133,6 +133,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#compostagem` | 19 |
 | `#comprovante-destinacao` | 1 |
 | `#comunidade-tradicional` | 16 |
+| `#condicao-hiperbarica` | 1 |
 | `#condicionante` | 68 |
 | `#condominio` | 3 |
 | `#conservacao-solo` | 14 |
@@ -206,7 +207,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#educacao-ambiental` | 13 |
 | `#efluente` | 107 |
 | `#eletroeletronico` | 3 |
-| `#eletromagnetico` | 3 |
+| `#eletromagnetico` | 4 |
 | `#embalagem` | 13 |
 | `#embargo` | 24 |
 | `#emissao-atmosferica` | 62 |
@@ -326,6 +327,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#infracao-ambiental` | 52 |
 | `#infracao-sanitaria` | 3 |
 | `#injecao` | 1 |
+| `#insalubridade` | 1 |
 | `#inspecao-seguranca` | 2 |
 | `#instalacao-eletrica` | 2 |
 | `#instalacao-nuclear` | 3 |
@@ -378,6 +380,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenciamento-previo` | 1 |
 | `#licenciamento-trifasico` | 17 |
 | `#licitacao` | 3 |
+| `#limite-tolerancia` | 1 |
 | `#linha-transmissao` | 1 |
 | `#lir` | 18 |
 | `#lixao` | 2 |
@@ -487,7 +490,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pastagem` | 3 |
 | `#patio-caminhao` | 9 |
 | `#patio-container` | 9 |
-| `#patogeno` | 7 |
+| `#patogeno` | 8 |
 | `#patrimonio-cultural` | 1 |
 | `#pavimentacao` | 1 |
 | `#pba` | 6 |
@@ -583,7 +586,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#prorrogacao` | 13 |
 | `#prorrogacao-automatica` | 4 |
 | `#prorrogacao-prazo` | 3 |
-| `#protecao-radiologica` | 2 |
+| `#protecao-radiologica` | 3 |
 | `#ptsi` | 2 |
 | `#publicacao` | 10 |
 | `#publicacao-anexos` | 1 |
@@ -658,18 +661,18 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#revogado` | 28 |
 | `#risco-ambiental` | 12 |
 | `#rppn` | 1 |
-| `#ruido` | 7 |
+| `#ruido` | 8 |
 | `#sancao` | 89 |
 | `#saneamento` | 25 |
 | `#saneante-desinfestante` | 1 |
-| `#saude-ocupacional` | 15 |
+| `#saude-ocupacional` | 16 |
 | `#segregacao` | 13 |
 | `#segregacao-residuo` | 2 |
 | `#segrh` | 3 |
 | `#seguranca-hidrica` | 2 |
 | `#seguranca-instalacao` | 7 |
 | `#seguranca-maquina` | 1 |
-| `#seguranca-trabalho` | 20 |
+| `#seguranca-trabalho` | 21 |
 | `#semente` | 1 |
 | `#serflor` | 10 |
 | `#serraria` | 1 |
@@ -702,7 +705,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sox` | 1 |
 | `#spie` | 1 |
 | `#substancia-inorganica` | 2 |
-| `#substancia-perigosa` | 9 |
+| `#substancia-perigosa` | 10 |
 | `#substituicao` | 1 |
 | `#substrato-plantas` | 2 |
 | `#sucroalcooleira` | 3 |

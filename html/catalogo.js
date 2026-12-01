@@ -14254,6 +14254,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "norma-regulamentadora-federal-15-1978",
+"norma": "Norma Regulamentadora nº 15 (NR-15)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Atividades e operações insalubres.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"revogado": "ite15-1-2",
+"incluido": "ite15-4-1-3",
+"redacao-alterada": "anexo3"
+}
+},
+{
 "arquivo": "norma-regulamentadora-federal-18-1978",
 "norma": "Norma Regulamentadora nº 18 (NR-18)",
 "tipo": "norma-regulamentadora",
