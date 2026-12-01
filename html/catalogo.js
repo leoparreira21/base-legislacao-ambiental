@@ -7036,6 +7036,27 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-iat-7-2026",
+"norma": "Instrução Normativa IAT nº 07/2026",
+"tipo": "instrucao-normativa",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra - IAT",
+"ano": 2026,
+"ementa": "Estabelece definições, critérios, restrições e procedimentos para Desmembramento e/ou Parcelamento de Imóvel Rural no território paranaense.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"desmembramento": "",
+"parcelamento-solo": "",
+"imovel-rural": "",
+"modulo-fiscal": "",
+"anuencia": "",
+"auto-infracao": "",
+"multa": "",
+"infracao-ambiental": ""
+}
+},
+{
 "arquivo": "instrucao-normativa-iat-8-2025",
 "norma": "Instrução Normativa IAT nº 8/2025",
 "tipo": "instrucao-normativa",
@@ -7784,6 +7805,30 @@ window.CATALOGO_NORMAS = [
 "sisnama": "",
 "sistema-informacao-recursos-hidricos": "",
 "vazao": ""
+}
+},
+{
+"arquivo": "lei-estadual-13331-2001",
+"norma": "Lei Estadual nº 13.331/2001",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2001,
+"ementa": "Dispõe sobre organização, regulamentação, fiscalização e controle das ações dos serviços de saúde no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"saneamento": "",
+"residuo-servico-saude": "",
+"licenca-sanitaria": "",
+"anvisa": "",
+"servico-saude": "",
+"infracao-sanitaria": "",
+"potabilidade": "",
+"vetor": "",
+"saude-ocupacional": "",
+"redacao-alterada": "art22_par2",
+"incluido": "art22_par3"
 }
 },
 {
@@ -15037,6 +15082,25 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-ibama-27-2026",
+"norma": "Portaria Ibama nº 27/2026",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2026,
+"ementa": "Altera a Portaria Ibama, nº 95, de 19 de abril de 2023.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"ctf": "",
+"tcfa": "",
+"taxa-ambiental": "",
+"cooperacao-institucional": "",
+"sisnama": "",
+"informacao-pessoal": ""
+}
 },
 {
 "arquivo": "portaria-ibama-73-2025",
