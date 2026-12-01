@@ -44,14 +44,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#area-prioritaria` | 2 |
 | `#area-protecao-aquifero` | 1 |
 | `#area-restricao-controle` | 1 |
-| `#area-risco` | 1 |
+| `#area-risco` | 2 |
 | `#area-rural-consolidada` | 4 |
 | `#area-umida` | 10 |
 | `#area-urbana` | 8 |
 | `#area-urbana-consolidada` | 6 |
 | `#area-verde` | 2 |
 | `#area-verde-urbana` | 8 |
-| `#armazenamento` | 2 |
+| `#armazenamento` | 3 |
 | `#armazenamento-agrotoxico` | 4 |
 | `#armazenamento-graos` | 4 |
 | `#armazenamento-residuo` | 45 |
@@ -71,7 +71,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#automonitoramento` | 30 |
 | `#autorizacao-ambiental` | 76 |
 | `#autorizacao-florestal` | 22 |
-| `#avaliacao-risco` | 6 |
+| `#avaliacao-risco` | 7 |
 | `#averbacao` | 6 |
 | `#avicultura` | 4 |
 | `#bacia-hidrografica` | 14 |
@@ -83,7 +83,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#balneabilidade` | 2 |
 | `#barracao` | 1 |
 | `#bem-cultural` | 12 |
-| `#beneficiamento` | 2 |
+| `#beneficiamento` | 3 |
 | `#biodigestor` | 7 |
 | `#biodiversidade` | 4 |
 | `#biogas` | 8 |
@@ -124,7 +124,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#cobranca-uso-agua` | 5 |
 | `#coleta-seletiva` | 11 |
 | `#coliforme` | 4 |
-| `#combustivel` | 5 |
+| `#combustivel` | 6 |
 | `#comercializacao-de-residuo` | 1 |
 | `#comercio` | 3 |
 | `#compactacao-solo` | 3 |
@@ -220,7 +220,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ensaio-percolacao` | 2 |
 | `#episodio-critico` | 3 |
 | `#eprotocolo` | 2 |
-| `#ergonomia` | 1 |
+| `#ergonomia` | 2 |
 | `#erosao` | 3 |
 | `#ert` | 1 |
 | `#escopo` | 1 |
@@ -329,7 +329,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#infracao-sanitaria` | 3 |
 | `#injecao` | 1 |
 | `#inspecao-seguranca` | 2 |
-| `#instalacao-eletrica` | 2 |
+| `#instalacao-eletrica` | 3 |
 | `#instalacao-nuclear` | 3 |
 | `#instalacao-radiativa` | 5 |
 | `#instalacao-sanitaria` | 1 |
@@ -423,7 +423,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#metodo-analise` | 2 |
 | `#microempresa` | 5 |
 | `#microrregiao` | 3 |
-| `#mineracao` | 30 |
+| `#mineracao` | 31 |
 | `#minerais-nao-metalicos` | 7 |
 | `#ministerio-publico` | 8 |
 | `#mobilidade-urbana` | 1 |
@@ -466,6 +466,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#oleos-graxas` | 6 |
 | `#olfatometria` | 1 |
 | `#operacao-urbana-consorciada` | 1 |
+| `#operador-checkout` | 1 |
 | `#orgao-ambiental-capacitado` | 1 |
 | `#orgao-gestor` | 1 |
 | `#orgao-interveniente` | 1 |
@@ -507,10 +508,11 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pequeno-gerador` | 1 |
 | `#perfurocortante` | 5 |
 | `#periculosidade-ambiental` | 1 |
+| `#periculosidade-ocupacional` | 1 |
 | `#perimetro-urbano` | 1 |
 | `#pesca` | 7 |
 | `#pesquisa` | 2 |
-| `#pesquisa-mineral` | 3 |
+| `#pesquisa-mineral` | 4 |
 | `#petroleo` | 7 |
 | `#pev` | 4 |
 | `#pfnm` | 1 |
@@ -519,8 +521,9 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pgrss` | 10 |
 | `#pilha-bateria` | 6 |
 | `#pintura` | 1 |
+| `#pirotecnia` | 1 |
 | `#plano-acao` | 2 |
-| `#plano-atendimento-emergencia` | 12 |
+| `#plano-atendimento-emergencia` | 14 |
 | `#plano-correcao` | 1 |
 | `#plano-corte` | 1 |
 | `#plano-de-acao` | 1 |
@@ -587,7 +590,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#prorrogacao` | 13 |
 | `#prorrogacao-automatica` | 4 |
 | `#prorrogacao-prazo` | 3 |
-| `#protecao-radiologica` | 2 |
+| `#protecao-radiologica` | 3 |
 | `#ptsi` | 2 |
 | `#publicacao` | 10 |
 | `#publicacao-anexos` | 1 |
@@ -664,14 +667,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#rppn` | 1 |
 | `#ruido` | 7 |
 | `#sancao` | 89 |
-| `#saneamento` | 25 |
+| `#saneamento` | 26 |
 | `#saneante-desinfestante` | 1 |
-| `#saude-ocupacional` | 15 |
+| `#saude-ocupacional` | 18 |
 | `#segregacao` | 13 |
 | `#segregacao-residuo` | 2 |
 | `#segrh` | 3 |
 | `#seguranca-hidrica` | 2 |
-| `#seguranca-instalacao` | 7 |
+| `#seguranca-instalacao` | 8 |
 | `#seguranca-maquina` | 1 |
 | `#seguranca-trabalho` | 28 |
 | `#semente` | 1 |
@@ -706,7 +709,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sox` | 1 |
 | `#spie` | 1 |
 | `#substancia-inorganica` | 2 |
-| `#substancia-perigosa` | 9 |
+| `#substancia-perigosa` | 12 |
 | `#substituicao` | 1 |
 | `#substrato-plantas` | 2 |
 | `#sucroalcooleira` | 3 |
@@ -728,6 +731,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tcfa` | 5 |
 | `#tecnologia-controle` | 1 |
 | `#tecnologia-inovacao` | 1 |
+| `#teleatendimento` | 1 |
 | `#termeletrica` | 1 |
 | `#terminal` | 1 |
 | `#termo-compromisso` | 13 |
@@ -750,7 +754,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#transicao` | 13 |
 | `#translocacao` | 2 |
 | `#transparencia` | 1 |
-| `#transporte` | 27 |
+| `#transporte` | 28 |
 | `#transporte-florestal` | 3 |
 | `#transporte-residuos` | 14 |
 | `#tratamento-efluente` | 39 |

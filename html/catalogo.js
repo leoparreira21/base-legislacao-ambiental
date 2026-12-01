@@ -14254,6 +14254,35 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "norma-regulamentadora-federal-16-1978",
+"norma": "Norma Regulamentadora nº 16 (NR-16)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Atividades e operações perigosas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incluido": "ite16-3-1",
+"redacao-alterada": "ite16-6-1-1"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-17-1978",
+"norma": "Norma Regulamentadora nº 17 (NR-17)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Ergonomia.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "anexo1_ite7-6_mrc1"
+}
+},
+{
 "arquivo": "norma-regulamentadora-federal-18-1978",
 "norma": "Norma Regulamentadora nº 18 (NR-18)",
 "tipo": "norma-regulamentadora",
@@ -14279,12 +14308,24 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "norma-regulamentadora-federal-19-1978",
+"norma": "Norma Regulamentadora nº 19 (NR-19)",
 "arquivo": "norma-regulamentadora-federal-23-1978",
 "norma": "Norma Regulamentadora nº 23 (NR-23)",
 "tipo": "norma-regulamentadora",
 "esfera": "federal",
 "orgao": "Ministério do Trabalho e Emprego",
 "ano": 1978,
+"ementa": "Explosivos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "anexo1_ite5-6-1-1"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-20-1978",
+"norma": "Norma Regulamentadora nº 20 (NR-20)",
 "ementa": "Proteção contra incêndios.",
 "situacao": "vigente",
 "apelidos": [],
@@ -14301,6 +14342,16 @@ window.CATALOGO_NORMAS = [
 "esfera": "federal",
 "orgao": "Ministério do Trabalho e Emprego",
 "ano": 1978,
+"ementa": "Segurança e saúde no trabalho com inflamáveis e combustíveis.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "anexo2_ite1"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-21-1978",
+"norma": "Norma Regulamentadora nº 21 (NR-21)",
 "ementa": "Condições sanitárias e de conforto nos locais de trabalho.",
 "situacao": "vigente",
 "apelidos": [],
@@ -14320,6 +14371,25 @@ window.CATALOGO_NORMAS = [
 "esfera": "federal",
 "orgao": "Ministério do Trabalho e Emprego",
 "ano": 1978,
+"ementa": "Trabalhos a céu aberto.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "norma-regulamentadora-federal-22-1978",
+"norma": "Norma Regulamentadora nº 22 (NR-22)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Segurança e saúde ocupacional na mineração.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"revogado": "ite22-7-15",
+"redacao-alterada": "ite22-7-20_alid",
+"incluido": "ite22-7-20-1_alig"
 "ementa": "Resíduos industriais.",
 "situacao": "vigente",
 "apelidos": [],
