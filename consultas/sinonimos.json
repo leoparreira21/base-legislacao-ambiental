@@ -257,6 +257,18 @@
   ],
   "criacao de gado": [
    "bovinocultura"
+  ],
+  "loteamento": [
+   "desmembramento",
+   "parcelamento solo"
+  ],
+  "desmembramento": [
+   "loteamento",
+   "parcelamento solo"
+  ],
+  "parcelamento solo": [
+   "loteamento",
+   "desmembramento"
   ]
  }
 }
