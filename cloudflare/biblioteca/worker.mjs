@@ -585,9 +585,10 @@ async function normasPorId(env, ids, filtros, slugs = []) {
 //   para `dispositivos_gerais`, em ordem de nota.
 // - As demais viram linha se o âmbito delas foi citado na pergunta, se a nota da norma
 //   passa de NOTA_MINIMA_NORMA ou se têm dispositivo acima de NOTA_MINIMA. Ordem: âmbito
-//   citado primeiro; depois a nota da norma (sem nota, ainda sem vetor, no fim); no
-//   empate, o melhor dispositivo.
-export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararConfig(), citados = new Map()) {
+//   citado primeiro (entre elas, a que cobre mais palavras da pergunta); depois a nota da
+//   norma (sem nota, ainda sem vetor, no fim); no empate, o melhor dispositivo.
+export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararConfig(), citados = new Map(), q = '') {
+  const daPergunta = new Set(radicais(q)); // a cobertura conta só palavras digitadas, não sinônimos
   const porNorma = new Map();
   for (const d of dispositivos) {
     if (!porNorma.has(d.legislacao_id)) porNorma.set(d.legislacao_id, []);
@@ -608,15 +609,20 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
       nota,
       uso,
       ambito_citado: ambito,
+      _cobertura: new Set(ambito.flatMap(radicais).filter((w) => !q || daPergunta.has(w))).size,
       link: `${n.legislacao_slug}.html`,
       total_dispositivos: disps.length,
       dispositivos: disps.slice(0, MAX_DISPOSITIVOS_POR_NORMA),
     });
   }
+  // Entre as de âmbito citado, vem antes a que cobre mais palavras da pergunta com as expressões
+  // citadas ("loteamento em manancial": a norma de manancial com "loteamento manancial" cobre 2
+  // palavras e passa à frente da de loteamento, que cobre 1); no empate, a nota.
   const chave = (x) => (x.nota ?? -1);
   lista.sort((a, b) => (b.ambito_citado.length > 0) - (a.ambito_citado.length > 0)
+    || b._cobertura - a._cobertura
     || chave(b) - chave(a) || (b.dispositivos[0]?.nota ?? 0) - (a.dispositivos[0]?.nota ?? 0));
-  return { normas: lista, dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
+  return { normas: lista.map(({ _cobertura, ...x }) => x), dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
 }
 
 // Notas das normas para a pergunta: as do índice e, para as que ficaram fora do topK
@@ -642,7 +648,7 @@ export async function buscarPorSentido(env, q, filtros) {
   ])];
   const normas = await normasPorId(env, ids, filtros, [...citados.keys()]);
   const notaNorma = await notasDasNormas(env, vetor, hitsNormas, normas.map((n) => n.id));
-  const r = agruparPorNorma(normas, notaNorma, dispositivos, cfg, citados);
+  const r = agruparPorNorma(normas, notaNorma, dispositivos, cfg, citados, q);
   const lista = r.normas.slice(0, MAX_NORMAS_SENTIDO);
   const gerais = r.dispositivos_gerais.slice(0, MAX_DISPOSITIVOS_GERAIS);
   return {
@@ -930,7 +936,7 @@ async function api(request, env, url, ctx) {
       primeiras = await dispositivosPorId(env, hitsDisp, { ...filtros, ocultarRevogados: false });
       const semFiltro = { ...filtros, ocultarRevogados: false };
       const porId = new Map((await normasPorId(env, hitsNormas.map((h) => h.id), semFiltro)).map((x) => [x.id, x]));
-      normas = hitsNormas.filter((h) => porId.has(h.id)).map((h) => ({ nota: arredondar(h.nota), passa: h.nota >= NOTA_MINIMA_NORMA, norma: porId.get(h.id).legislacao_slug, uso: cfg.usoDe(porId.get(h.id).legislacao_slug), ementa: porId.get(h.id).legislacao_ementa }));
+      normas = hitsNormas.filter((h) => porId.has(h.id)).map((h) => ({ nota: arredondar(h.nota), passa: h.nota >= NOTA_MINIMA_NORMA, norma: porId.get(h.id).legislacao_slug, uso: cfg.usoDe(porId.get(h.id).legislacao_slug), situacao: porId.get(h.id).legislacao_situacao ?? 'vigente', ementa: porId.get(h.id).legislacao_ementa }));
       const pedidas = String(url.searchParams.get('esperadas') ?? '').split(',').map((x) => x.trim()).filter(Boolean).slice(0, 20);
       if (pedidas.length) {
         const achadas = await normasPorId(env, [], semFiltro, pedidas);
@@ -940,7 +946,7 @@ async function api(request, env, url, ctx) {
           const x = achadas.find((a) => a.legislacao_slug === slug);
           if (!x) return { norma: slug, encontrada: false };
           const nota = notas.has(x.id) ? arredondar(notas.get(x.id)) : null;  // null: norma ainda sem vetor
-          return { norma: slug, encontrada: true, nota, posicao: posicao.get(x.id) ?? null, uso: cfg.usoDe(slug), ambito_citado: slug in ambitos };
+          return { norma: slug, encontrada: true, nota, posicao: posicao.get(x.id) ?? null, uso: cfg.usoDe(slug), situacao: x.legislacao_situacao ?? 'vigente', ambito_citado: slug in ambitos };
         });
       }
     }

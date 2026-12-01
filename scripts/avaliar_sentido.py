@@ -16,7 +16,7 @@ nota exata das normas esperadas, mesmo fora delas. Para cada pergunta, mostra a 
 norma esperada e a da norma errada mais bem colocada; depois simula notas mínimas de
 0,50 a 0,66 para as normas: quantas perguntas acertariam (esperada com nota >= corte ou
 com âmbito citado), quantas normas erradas entrariam em média e quantas perguntas
-ficariam vazias. A melhor nota mínima é a que separa as esperadas das erradas. A
+ficariam vazias. Normas revogadas não contam como erradas (a busca as esconde por padrão). A melhor nota mínima é a que separa as esperadas das erradas. A
 simulação não conta a entrada de norma por dispositivo (nota >= NOTA_MINIMA), que não
 muda com o corte das normas.
 Só lê a API; não muda nada na base.
@@ -63,9 +63,12 @@ def diagnostico(url, token, linha):
     r = obter(url, '/api/sentido-diagnostico', {'token': token, 'q': linha['pergunta'], 'n': 50, 'esperadas': ','.join(esperadas)})
     citadas = set(r.get('ambitos_citados') or {})
     validas = [e for e in r.get('esperadas', []) if e.get('encontrada') and e.get('uso') != 'dispositivo']
-    erradas = [n for n in r.get('normas', []) if n['norma'] not in esperadas and n.get('uso') != 'dispositivo']
+    # a busca esconde as revogadas por padrão: não contam como erradas
+    erradas = [n for n in r.get('normas', []) if n['norma'] not in esperadas and n.get('uso') != 'dispositivo'
+               and n.get('situacao') != 'revogada']
     # norma errada com âmbito citado entra com qualquer nota
-    erradas_citadas = {s for s in citadas if s not in esperadas}
+    revogadas = {n['norma'] for n in r.get('normas', []) if n.get('situacao') == 'revogada'}
+    erradas_citadas = {s for s in citadas if s not in esperadas and s not in revogadas}
     return {
         'pergunta': linha['pergunta'],
         'nota_esperada': max((e['nota'] for e in validas if e.get('nota') is not None), default=None),

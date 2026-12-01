@@ -7036,6 +7036,27 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-iat-7-2026",
+"norma": "Instrução Normativa IAT nº 07/2026",
+"tipo": "instrucao-normativa",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra - IAT",
+"ano": 2026,
+"ementa": "Estabelece definições, critérios, restrições e procedimentos para Desmembramento e/ou Parcelamento de Imóvel Rural no território paranaense.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"desmembramento": "",
+"parcelamento-solo": "",
+"imovel-rural": "",
+"modulo-fiscal": "",
+"anuencia": "",
+"auto-infracao": "",
+"multa": "",
+"infracao-ambiental": ""
+}
+},
+{
 "arquivo": "instrucao-normativa-iat-8-2025",
 "norma": "Instrução Normativa IAT nº 8/2025",
 "tipo": "instrucao-normativa",
@@ -7802,6 +7823,27 @@ window.CATALOGO_NORMAS = [
 "embargo": "",
 "loteamento": "",
 "nascente": ""
+"arquivo": "lei-estadual-13331-2001",
+"norma": "Lei Estadual nº 13.331/2001",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2001,
+"ementa": "Dispõe sobre organização, regulamentação, fiscalização e controle das ações dos serviços de saúde no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"saneamento": "",
+"residuo-servico-saude": "",
+"licenca-sanitaria": "",
+"anvisa": "",
+"servico-saude": "",
+"infracao-sanitaria": "",
+"potabilidade": "",
+"vetor": "",
+"saude-ocupacional": "",
+"redacao-alterada": "art22_par2",
+"incluido": "art22_par3"
 }
 },
 {
@@ -14244,6 +14286,35 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "norma-regulamentadora-federal-16-1978",
+"norma": "Norma Regulamentadora nº 16 (NR-16)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Atividades e operações perigosas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incluido": "ite16-3-1",
+"redacao-alterada": "ite16-6-1-1"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-17-1978",
+"norma": "Norma Regulamentadora nº 17 (NR-17)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Ergonomia.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "anexo1_ite7-6_mrc1"
+}
+},
+{
 "arquivo": "norma-regulamentadora-federal-18-1978",
 "norma": "Norma Regulamentadora nº 18 (NR-18)",
 "tipo": "norma-regulamentadora",
@@ -14266,6 +14337,98 @@ window.CATALOGO_NORMAS = [
 "incluido": "ite18-9-1-1",
 "redacao-alterada": "ite18-12-1_alid",
 "revogado": "ite18-17-2"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-19-1978",
+"norma": "Norma Regulamentadora nº 19 (NR-19)",
+"arquivo": "norma-regulamentadora-federal-23-1978",
+"norma": "Norma Regulamentadora nº 23 (NR-23)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Explosivos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "anexo1_ite5-6-1-1"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-20-1978",
+"norma": "Norma Regulamentadora nº 20 (NR-20)",
+"ementa": "Proteção contra incêndios.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"prevencao-incendio": "",
+"situacao-emergencia": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-24-1978",
+"norma": "Norma Regulamentadora nº 24 (NR-24)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Segurança e saúde no trabalho com inflamáveis e combustíveis.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "anexo2_ite1"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-21-1978",
+"norma": "Norma Regulamentadora nº 21 (NR-21)",
+"ementa": "Condições sanitárias e de conforto nos locais de trabalho.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"instalacao-sanitaria": "",
+"potabilidade": "",
+"conteiner": "",
+"incluido": "ite24-2-4",
+"redacao-alterada": "ite24-7-3-1"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-25-1978",
+"norma": "Norma Regulamentadora nº 25 (NR-25)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Trabalhos a céu aberto.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "norma-regulamentadora-federal-22-1978",
+"norma": "Norma Regulamentadora nº 22 (NR-22)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Segurança e saúde ocupacional na mineração.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"revogado": "ite22-7-15",
+"redacao-alterada": "ite22-7-20_alid",
+"incluido": "ite22-7-20-1_alig"
+"ementa": "Resíduos industriais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"residuo-industrial": "",
+"rejeito-radioativo": ""
 }
 },
 {
@@ -14309,6 +14472,24 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "norma-regulamentadora-federal-29-1997",
+"norma": "Norma Regulamentadora nº 29 (NR-29)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1997,
+"ementa": "Segurança e saúde no trabalho portuário.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"porto": "",
+"produto-perigoso": "",
+"pgr": "",
+"redacao-alterada": "ite29-7-11"
+}
+},
+{
 "arquivo": "norma-regulamentadora-federal-3-1978",
 "norma": "Norma Regulamentadora nº 3 (NR-03)",
 "tipo": "norma-regulamentadora",
@@ -14324,6 +14505,24 @@ window.CATALOGO_NORMAS = [
 "fiscalizacao": "",
 "interdicao": "",
 "seguranca-trabalho": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-30-2002",
+"norma": "Norma Regulamentadora nº 30 (NR-30)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 2002,
+"ementa": "Segurança e saúde no trabalho aquaviário.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"trabalho-aquaviario": "",
+"pesca": "",
+"pgr": "",
+"redacao-alterada": "ite30-6"
 }
 },
 {
@@ -14371,6 +14570,60 @@ window.CATALOGO_NORMAS = [
 "seguranca-trabalho": "",
 "servico-saude": "",
 "substancia-perigosa": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-33-2006",
+"norma": "Norma Regulamentadora nº 33 (NR-33)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 2006,
+"ementa": "Segurança e saúde nos trabalhos em espaços confinados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"espaco-confinado": "",
+"treinamento": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-34-2011",
+"norma": "Norma Regulamentadora nº 34 (NR-34)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 2011,
+"ementa": "Condições e meio ambiente de trabalho na indústria da construção, reparação e desmonte naval.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"industria-naval": "",
+"trabalho-altura": "",
+"treinamento": "",
+"redacao-alterada": "ite34-1-1",
+"revogado": "ite34-1-3",
+"incluido": "ite34-7-8-1"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-35-2012",
+"norma": "Norma Regulamentadora nº 35 (NR-35)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 2012,
+"ementa": "Trabalho em altura.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"trabalho-altura": "",
+"treinamento": "",
+"incluido": "ite35-4-5",
+"redacao-alterada": "ite35-6-9-1-1"
 }
 },
 {
@@ -15074,6 +15327,25 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-ibama-27-2026",
+"norma": "Portaria Ibama nº 27/2026",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2026,
+"ementa": "Altera a Portaria Ibama, nº 95, de 19 de abril de 2023.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"ctf": "",
+"tcfa": "",
+"taxa-ambiental": "",
+"cooperacao-institucional": "",
+"sisnama": "",
+"informacao-pessoal": ""
+}
+},
+{
 "arquivo": "portaria-ibama-73-2025",
 "norma": "Portaria Ibama nº 73/2025",
 "tipo": "portaria",
@@ -15756,7 +16028,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Estadual do Meio Ambiente – CEMA/PR",
 "ano": 2009,
 "ementa": "Re-ratificação da Resolução CEMA nº. 070/2009, que dispõe sobre o licenciamento ambiental para Empreendimentos Industriais, haja vista revisão do texto de alguns dos artigos da referida norma.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "carvao-vegetal": "",
