@@ -140,7 +140,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#consorcio-publico` | 6 |
 | `#construcao-civil` | 4 |
 | `#consulta-previa` | 2 |
-| `#conteiner` | 1 |
+| `#conteiner` | 2 |
 | `#contratacao-terceiro` | 6 |
 | `#contrato-administrativo` | 3 |
 | `#convenio` | 3 |
@@ -226,6 +226,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#escopo` | 1 |
 | `#esgotamento-sanitario` | 14 |
 | `#esgoto-sanitario` | 26 |
+| `#espaco-confinado` | 1 |
 | `#especie-ameacada` | 9 |
 | `#especie-exotica` | 20 |
 | `#estabilidade-solo` | 1 |
@@ -314,6 +315,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#industria-mecanica` | 5 |
 | `#industria-metalurgica` | 9 |
 | `#industria-moveleira` | 1 |
+| `#industria-naval` | 1 |
 | `#industria-plastico` | 3 |
 | `#industria-quimica` | 9 |
 | `#industria-textil` | 6 |
@@ -330,6 +332,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#instalacao-eletrica` | 2 |
 | `#instalacao-nuclear` | 3 |
 | `#instalacao-radiativa` | 5 |
+| `#instalacao-sanitaria` | 1 |
 | `#instrucao-processual` | 1 |
 | `#integridade` | 1 |
 | `#interdicao` | 1 |
@@ -505,13 +508,13 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#perfurocortante` | 5 |
 | `#periculosidade-ambiental` | 1 |
 | `#perimetro-urbano` | 1 |
-| `#pesca` | 6 |
+| `#pesca` | 7 |
 | `#pesquisa` | 2 |
 | `#pesquisa-mineral` | 3 |
 | `#petroleo` | 7 |
 | `#pev` | 4 |
 | `#pfnm` | 1 |
-| `#pgr` | 16 |
+| `#pgr` | 18 |
 | `#pgrcc` | 17 |
 | `#pgrss` | 10 |
 | `#pilha-bateria` | 6 |
@@ -552,15 +555,16 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pop` | 2 |
 | `#porte` | 47 |
 | `#porte-excepcional` | 10 |
-| `#porto` | 3 |
+| `#porto` | 4 |
 | `#posto-combustivel` | 7 |
-| `#potabilidade` | 6 |
+| `#potabilidade` | 7 |
 | `#potencial-poluidor` | 19 |
 | `#pousio` | 3 |
 | `#pra` | 4 |
 | `#prazo` | 99 |
 | `#prescricao` | 1 |
 | `#prevencao` | 1 |
+| `#prevencao-incendio` | 1 |
 | `#prioridade` | 7 |
 | `#prioridade-tramitacao` | 1 |
 | `#processo-administrativo` | 10 |
@@ -569,7 +573,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#processo-termico` | 1 |
 | `#procuracao` | 16 |
 | `#producao-florestal` | 3 |
-| `#produto-perigoso` | 13 |
+| `#produto-perigoso` | 14 |
 | `#programa-ambiental` | 5 |
 | `#programa-regularizacao-ambiental` | 1 |
 | `#projeto-agronomico` | 4 |
@@ -619,7 +623,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#regularizacao-fundiaria` | 5 |
 | `#reincidencia` | 6 |
 | `#rejeito` | 14 |
-| `#rejeito-radioativo` | 12 |
+| `#rejeito-radioativo` | 13 |
 | `#relatorio` | 15 |
 | `#relatorio-ambiental-preliminar` | 38 |
 | `#relatorio-atendimento-condicionante` | 6 |
@@ -637,7 +641,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-agrossilvopastoril` | 3 |
 | `#residuo-construcao-civil` | 20 |
 | `#residuo-domiciliar` | 4 |
-| `#residuo-industrial` | 11 |
+| `#residuo-industrial` | 12 |
 | `#residuo-liquido` | 9 |
 | `#residuo-mineracao` | 4 |
 | `#residuo-nao-perigoso` | 5 |
@@ -669,7 +673,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#seguranca-hidrica` | 2 |
 | `#seguranca-instalacao` | 7 |
 | `#seguranca-maquina` | 1 |
-| `#seguranca-trabalho` | 20 |
+| `#seguranca-trabalho` | 28 |
 | `#semente` | 1 |
 | `#serflor` | 10 |
 | `#serraria` | 1 |
@@ -693,7 +697,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sistema-informacao-ambiental` | 1 |
 | `#sistema-informacao-recursos-hidricos` | 2 |
 | `#sistema-isolamento` | 11 |
-| `#situacao-emergencia` | 10 |
+| `#situacao-emergencia` | 11 |
 | `#snvs` | 2 |
 | `#solo` | 2 |
 | `#solo-contaminado` | 1 |
@@ -738,7 +742,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tombamento` | 3 |
 | `#topo-morro` | 1 |
 | `#toxicidade` | 1 |
-| `#trabalho-altura` | 1 |
+| `#trabalho-altura` | 3 |
+| `#trabalho-aquaviario` | 1 |
 | `#transbordo-residuos` | 8 |
 | `#transferencia-direito-construir` | 1 |
 | `#transferencia-titularidade` | 4 |
@@ -752,7 +757,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tratamento-residuo` | 13 |
 | `#tratamento-semente` | 2 |
 | `#tratamento-superficie` | 2 |
-| `#treinamento` | 9 |
+| `#treinamento` | 12 |
 | `#triagem` | 11 |
 | `#tubulacao` | 1 |
 | `#turbidez` | 2 |
