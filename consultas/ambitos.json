@@ -955,6 +955,90 @@
   "norma-regulamentadora-federal-11-1978": ["movimentacao de materiais", "transporte de sacas", "armazenamento de materiais", "movimentacao de chapas de rochas ornamentais"],
   "norma-regulamentadora-federal-12-1978": ["seguranca em maquinas e equipamentos", "protecao de maquinas", "seguranca de maquinas", "maquinas e implementos agricolas", "prensas e similares", "motosserras"],
   "norma-regulamentadora-federal-14-1978": ["forno industrial", "fornos industriais", "forno de processo", "operacao de fornos"],
-  "instrucao-normativa-iat-7-2026": ["desmembramento", "parcelamento", "parcelamento de imovel rural", "imovel rural", "fracao minima de parcelamento", "chacara de lazer"]
+  "lei-estadual-15616-2007": ["loteamento", "parcelamento do solo", "empreendimento imobiliario"]
+  "instrucao-normativa-iat-7-2026": ["desmembramento", "parcelamento", "parcelamento de imovel rural", "imovel rural", "fracao minima de parcelamento", "chacara de lazer"],
+  "norma-regulamentadora-federal-19-1978": [
+   "fabricacao de explosivos",
+   "armazenamento de explosivos",
+   "transporte de explosivos",
+   "industria pirotecnica",
+   "comercio de fogos de artificio"
+  ],
+  "norma-regulamentadora-federal-20-1978": [
+   "inflamaveis e combustiveis",
+   "armazenamento de combustiveis",
+   "instalacao com inflamaveis",
+   "tanque de liquido inflamavel",
+   "posto de combustivel",
+   "exposicao ocupacional ao benzeno"
+  ],
+  "norma-regulamentadora-federal-22-1978": [
+   "mineracao",
+   "mina subterranea",
+   "mina a ceu aberto",
+   "garimpo",
+   "lavra mineral",
+   "beneficiamento mineral",
+   "pesquisa mineral",
+   "barragem de mineracao"
+  "norma-regulamentadora-federal-25-1978": [
+   "gerenciamento de residuos industriais",
+   "residuo industrial",
+   "tratamento de residuos industriais",
+   "disposicao de residuos industriais",
+   "exposicao ocupacional a residuos industriais"
+  ],
+  "norma-regulamentadora-federal-29-1997": [
+   "trabalho portuario",
+   "operacao portuaria",
+   "trabalhador portuario avulso",
+   "porto organizado",
+   "terminal portuario",
+   "instalacao portuaria",
+   "capatazia",
+   "ogmo",
+   "sesstp",
+   "cpatp"
+  ],
+  "norma-regulamentadora-federal-30-2002": [
+   "trabalho aquaviario",
+   "seguranca a bordo",
+   "embarcacao comercial",
+   "navegacao comercial",
+   "navegacao de apoio maritimo",
+   "navegacao de apoio portuario",
+   "pesca comercial",
+   "barco de pesca",
+   "pgrta"
+  ],
+  "norma-regulamentadora-federal-33-2006": [
+   "espaco confinado",
+   "trabalho em espaco confinado",
+   "permissao de entrada e trabalho",
+   "vigia de espaco confinado",
+   "supervisor de entrada",
+   "resgate em espaco confinado"
+  ],
+  "norma-regulamentadora-federal-34-2011": [
+   "industria naval",
+   "construcao naval",
+   "reparacao naval",
+   "desmonte naval",
+   "estaleiro",
+   "desmonte de embarcacao",
+   "reparo de embarcacao",
+   "construcao de embarcacao",
+   "reparo de plataforma fixa ou flutuante"
+  ],
+  "norma-regulamentadora-federal-35-2012": [
+   "trabalho em altura",
+   "acesso por cordas",
+   "protecao contra quedas",
+   "sistema de ancoragem",
+   "escada de uso individual",
+   "resgate em altura",
+   "spiq",
+   "spcq"
+  ]
  }
 }
