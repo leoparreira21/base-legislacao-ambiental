@@ -329,7 +329,10 @@
    "farmacia",
    "drogaria",
    "radiologia",
-   "radiologica"
+   "radiologica",
+   "servico saude",
+   "estabelecimento saude",
+   "atencao saude"
   ],
   "rdc-anvisa-306-2004": [
    "residuo servico saude",
