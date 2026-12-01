@@ -14151,6 +14151,31 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "norma-regulamentadora-federal-18-1978",
+"norma": "Norma Regulamentadora nº 18 (NR-18)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Segurança e Saúde no Trabalho na Indústria da Construção.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"construcao-civil": "",
+"demolicao": "",
+"instalacao-eletrica": "",
+"movimentacao-solo": "",
+"pgr": "",
+"seguranca-trabalho": "",
+"sinalizacao-seguranca": "",
+"trabalho-altura": "",
+"treinamento": "",
+"incluido": "ite18-9-1-1",
+"redacao-alterada": "ite18-12-1_alid",
+"revogado": "ite18-17-2"
+}
+},
+{
 "arquivo": "norma-regulamentadora-federal-26-1978",
 "norma": "Norma Regulamentadora nº 26 (NR-26)",
 "tipo": "norma-regulamentadora",
