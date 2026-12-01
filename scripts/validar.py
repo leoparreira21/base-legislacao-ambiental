@@ -11,6 +11,8 @@ Uso:
 Verificações (erro = código de saída 1):
   - nenhuma tag temática no corpo (só #revogado, #redacao-alterada, #incluido, #anexo-pendente)
   - frontmatter com os campos obrigatórios e 'situacao' válida (normas/, normas/anexos/ e normas/comentarios/)
+  - consultas/*.json em JSON válido e consultas/uso-normas.csv com uso válido e sem norma repetida
+    (aviso: norma sem linha na planilha)
   - frontmatter em YAML válido (só com PyYAML instalado: pip install pyyaml); o GitHub não exibe o arquivo se não for
   - comentários oficiais (normas/comentarios/): cada ID "X_coment" corresponde a um dispositivo X da norma_mae
   - nome do arquivo igual ao campo 'arquivo'
@@ -79,8 +81,36 @@ def ids_de(corpo):
     return re.findall(r"\{#([\w-]+)\}", corpo)
 
 
-def validar(normas):
+def validar_consultas(normas):
+    """Arquivos de consultas/ lidos pela publicação do site (montar_biblioteca.py) e pelo Worker.
+    JSON inválido derruba o deploy; normas sem linha em uso-normas.csv viram "ambos" na busca por sentido."""
+    import csv, json
     erros, avisos = [], []
+    pasta = os.path.join(RAIZ, "consultas")
+    for f in sorted(glob.glob(os.path.join(pasta, "*.json"))):
+        try:
+            with open(f, encoding="utf-8") as e:
+                json.load(e)
+        except ValueError as ex:
+            erros.append(f"consultas/{os.path.basename(f)}: JSON inválido ({ex}); a publicação do site falha")
+    caminho = os.path.join(pasta, "uso-normas.csv")
+    if os.path.exists(caminho):
+        with open(caminho, encoding="utf-8-sig", newline="") as e:
+            linhas = list(csv.DictReader(e, delimiter=";"))
+        vistos = collections.Counter(l.get("slug", "") for l in linhas)
+        for l in linhas:
+            if (l.get("uso") or "").strip().lower() not in ("norma", "dispositivo", "ambos"):
+                erros.append(f"consultas/uso-normas.csv: uso inválido {l.get('uso')!r} em {l.get('slug')} (norma, dispositivo ou ambos)")
+        erros += [f"consultas/uso-normas.csv: {s} repetida ({c} linhas)" for s, c in vistos.items() if c > 1]
+        principais = [n for n, d in normas.items() if "norma_mae" not in d["fm"] and not d["erro_fm"]]
+        faltam = [n for n in principais if n not in vistos]
+        if faltam:
+            avisos.append(f"consultas/uso-normas.csv: {len(faltam)} norma(s) sem linha (contam como 'ambos' na busca por sentido): {', '.join(faltam[:10])}")
+    return erros, avisos
+
+
+def validar(normas):
+    erros, avisos = validar_consultas(normas)
     ids = {n: ids_de(d["corpo"]) for n, d in normas.items()}
     for n, d in normas.items():
         fm, corpo = d["fm"], d["corpo"]
