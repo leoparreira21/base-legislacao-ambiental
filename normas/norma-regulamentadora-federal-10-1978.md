@@ -12,7 +12,7 @@ ementa: "Segurança em instalações e serviços em eletricidade."
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: ["[[portaria-ssmt-12-1983]]", "[[portaria-mte-598-2004]]", "[[portaria-mtps-508-2016]]", "[[portaria-seprt-915-2019]]"]
+alterado_por: ["[[portaria-ssmt-12-1983]]", "[[portaria-mte-598-2004]]", "[[portaria-mtps-508-2016]]", "[[portaria-seprt-915-2019]]", "[[portaria-mte-737-2026]]"]
 revoga: []
 revogado_por: []
 texto: "compilado (atualizado até a Portaria SEPRT nº 915/2019)"
@@ -521,6 +521,7 @@ fonte: "Ministério do Trabalho e Emprego, \"NR 10 - Segurança em instalações
 | [[portaria-mte-598-2004|Portaria MTE n.º 598, de 07 de dezembro de 2004]] | 08/09/04 (como impresso; ver Notas) | Alteração; texto dado à NR (ver Notas) |
 | [[portaria-mtps-508-2016|Portaria MTPS n.º 508, de 29 de abril de 2016]] | 02/05/16 | Alteração (ver anotações nos dispositivos) |
 | [[portaria-seprt-915-2019|Portaria SEPRT n.º 915, de 30 de julho de 2019]] | 31/07/19 | Alteração e revogação de itens (10.13.1, 10.14.1 e 10.14.5) |
+| [[portaria-mte-737-2026|Portaria MTE nº 737, de 29 de maio de 2026]] | 01/06/26 | Nova redação com vigência a partir de 01/06/2027. O art. 3º prevê prazo específico para a alínea “e” do subitem 10.6.4. |
 
 Convenção: só o texto em vigor é transcrito (decisão de Leo, 06/10/2026). As anotações entre parênteses e em itálico, no fim de cada dispositivo, são as do texto oficial e apontam a portaria alteradora; os dispositivos revogados mantêm rótulo, ID, `#revogado` e a anotação.
 
@@ -534,6 +535,7 @@ Observação do conversor (não é texto normativo):
 
 Fonte: PDF do Ministério do Trabalho e Emprego, texto atualizado em 2019, 18 páginas, enviado por Leo. O texto foi mantido como publicado; os pontos abaixo são do original ou decisões de conversão.
 
+- **Transição entre as redações de 2019 e 2026.** Em 30/11/2026, o texto aplicável é o do PDF atualizado em 2019, vigente até 31/05/2027. O PDF de 2026 encaminhado com o lote tem 33 páginas e contém a redação aprovada pela [[portaria-mte-737-2026|Portaria MTE nº 737/2026]]. Seu art. 5º estabelece vigência em 01/06/2027. Para as instalações elétricas existentes nessa data, o art. 3º estabelece 01/06/2028 para a alínea “e” do subitem 10.6.4 da nova redação. [Portaria publicada pelo MTE](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2026-1/portaria-mte-no-737-nova-nr-10.pdf).
 - **Redação do texto:** a capa traz "(Texto dado pela Portaria MTE n.º 598, de 07 de dezembro de 2004)" para o texto da NR; foi registrada logo abaixo do título e no histórico, sem repetição em cada item.
 - **Erro de data na capa:** a coluna D.O.U. da Portaria MTE n.º 598, de 07 de dezembro de 2004, traz "08/09/04", anterior à própria portaria. Mantida como impressa no histórico; conferir no DOU (provavelmente 08/12/04).
 - **Itens revogados:** os itens 10.13.1, 10.14.1 e 10.14.5 trazem no PDF o texto antigo seguido de "(Revogado pela Portaria SEPRT n.º 915, de 30 de julho de 2019)". Pela regra de 06/10/2026 (só o texto em vigor), ficaram rótulo, ID, `#revogado` e a anotação, sem o texto revogado.

@@ -926,6 +926,12 @@
   "resolucao-conama-517-2026": ["aquicultura", "piscicultura", "carcinicultura", "malacocultura", "algicultura", "ranicultura", "tanque rede", "viveiro escavado", "parque aquicola"],
   "lei-estadual-8935-1989": ["manancial", "bacia manancial", "abastecimento publico"],
   "portaria-ms-888-2021": ["agua para consumo humano", "potabilidade", "padrao de potabilidade", "solucao alternativa coletiva", "sistema de abastecimento de agua", "carro-pipa"],
-  "resolucao-conjunta-ibama-sema-iap-7-2008": ["corte de arvore nativa", "exploracao eventual", "arvore isolada", "ambiente agropastoril", "aproveitamento de material lenhoso", "corte de arvore em area urbana", "pequeno produtor rural", "mata atlantica"]
+  "resolucao-conjunta-ibama-sema-iap-7-2008": ["corte de arvore nativa", "exploracao eventual", "arvore isolada", "ambiente agropastoril", "aproveitamento de material lenhoso", "corte de arvore em area urbana", "pequeno produtor rural", "mata atlantica"],
+  "norma-regulamentadora-federal-4-1978": ["sesmt", "servicos especializados em seguranca e em medicina do trabalho", "dimensionamento do sesmt", "grau de risco da atividade economica"],
+  "norma-regulamentadora-federal-5-1978": ["cipa", "comissao interna de prevencao de acidentes e de assedio", "dimensionamento da cipa", "cipa da industria da construcao"],
+  "norma-regulamentadora-federal-6-1978": ["epi", "equipamento de protecao individual", "certificado de aprovacao de epi"],
+  "norma-regulamentadora-federal-11-1978": ["movimentacao de materiais", "transporte de sacas", "armazenamento de materiais", "movimentacao de chapas de rochas ornamentais"],
+  "norma-regulamentadora-federal-12-1978": ["seguranca em maquinas e equipamentos", "protecao de maquinas", "seguranca de maquinas", "maquinas e implementos agricolas", "prensas e similares", "motosserras"],
+  "norma-regulamentadora-federal-14-1978": ["forno industrial", "fornos industriais", "forno de processo", "operacao de fornos"]
  }
 }

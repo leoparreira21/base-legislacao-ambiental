@@ -144,7 +144,7 @@ class Conversor:
 RE_LINHA_TABELA = re.compile(r'_tab\d+(_lin\d+[a-z-]*)$')
 RE_CAB_TABELA = re.compile(r'(_tab\d+)_cab$')
 RE_OBS_TABELA = re.compile(r'(_tab\d+)_obs\d*$')
-RE_CHAVE = re.compile(r'^([^:\[\]]{1,140}?):\s+(.*)$', re.S)
+RE_CHAVE = re.compile(r'^([^:\[\]]{1,140}?):(?:\s+|(?=$))(.*)$', re.S)
 
 
 def dividir_celulas(texto, sep=r' \| '):
