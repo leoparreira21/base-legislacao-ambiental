@@ -980,6 +980,64 @@
    "beneficiamento mineral",
    "pesquisa mineral",
    "barragem de mineracao"
+  "norma-regulamentadora-federal-25-1978": [
+   "gerenciamento de residuos industriais",
+   "residuo industrial",
+   "tratamento de residuos industriais",
+   "disposicao de residuos industriais",
+   "exposicao ocupacional a residuos industriais"
+  ],
+  "norma-regulamentadora-federal-29-1997": [
+   "trabalho portuario",
+   "operacao portuaria",
+   "trabalhador portuario avulso",
+   "porto organizado",
+   "terminal portuario",
+   "instalacao portuaria",
+   "capatazia",
+   "ogmo",
+   "sesstp",
+   "cpatp"
+  ],
+  "norma-regulamentadora-federal-30-2002": [
+   "trabalho aquaviario",
+   "seguranca a bordo",
+   "embarcacao comercial",
+   "navegacao comercial",
+   "navegacao de apoio maritimo",
+   "navegacao de apoio portuario",
+   "pesca comercial",
+   "barco de pesca",
+   "pgrta"
+  ],
+  "norma-regulamentadora-federal-33-2006": [
+   "espaco confinado",
+   "trabalho em espaco confinado",
+   "permissao de entrada e trabalho",
+   "vigia de espaco confinado",
+   "supervisor de entrada",
+   "resgate em espaco confinado"
+  ],
+  "norma-regulamentadora-federal-34-2011": [
+   "industria naval",
+   "construcao naval",
+   "reparacao naval",
+   "desmonte naval",
+   "estaleiro",
+   "desmonte de embarcacao",
+   "reparo de embarcacao",
+   "construcao de embarcacao",
+   "reparo de plataforma fixa ou flutuante"
+  ],
+  "norma-regulamentadora-federal-35-2012": [
+   "trabalho em altura",
+   "acesso por cordas",
+   "protecao contra quedas",
+   "sistema de ancoragem",
+   "escada de uso individual",
+   "resgate em altura",
+   "spiq",
+   "spcq"
   ]
  }
 }

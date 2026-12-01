@@ -14310,6 +14310,8 @@ window.CATALOGO_NORMAS = [
 {
 "arquivo": "norma-regulamentadora-federal-19-1978",
 "norma": "Norma Regulamentadora nº 19 (NR-19)",
+"arquivo": "norma-regulamentadora-federal-23-1978",
+"norma": "Norma Regulamentadora nº 23 (NR-23)",
 "tipo": "norma-regulamentadora",
 "esfera": "federal",
 "orgao": "Ministério do Trabalho e Emprego",
@@ -14324,6 +14326,18 @@ window.CATALOGO_NORMAS = [
 {
 "arquivo": "norma-regulamentadora-federal-20-1978",
 "norma": "Norma Regulamentadora nº 20 (NR-20)",
+"ementa": "Proteção contra incêndios.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"prevencao-incendio": "",
+"situacao-emergencia": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-24-1978",
+"norma": "Norma Regulamentadora nº 24 (NR-24)",
 "tipo": "norma-regulamentadora",
 "esfera": "federal",
 "orgao": "Ministério do Trabalho e Emprego",
@@ -14338,6 +14352,21 @@ window.CATALOGO_NORMAS = [
 {
 "arquivo": "norma-regulamentadora-federal-21-1978",
 "norma": "Norma Regulamentadora nº 21 (NR-21)",
+"ementa": "Condições sanitárias e de conforto nos locais de trabalho.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"instalacao-sanitaria": "",
+"potabilidade": "",
+"conteiner": "",
+"incluido": "ite24-2-4",
+"redacao-alterada": "ite24-7-3-1"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-25-1978",
+"norma": "Norma Regulamentadora nº 25 (NR-25)",
 "tipo": "norma-regulamentadora",
 "esfera": "federal",
 "orgao": "Ministério do Trabalho e Emprego",
@@ -14361,6 +14390,13 @@ window.CATALOGO_NORMAS = [
 "revogado": "ite22-7-15",
 "redacao-alterada": "ite22-7-20_alid",
 "incluido": "ite22-7-20-1_alig"
+"ementa": "Resíduos industriais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"residuo-industrial": "",
+"rejeito-radioativo": ""
 }
 },
 {
@@ -14404,6 +14440,24 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "norma-regulamentadora-federal-29-1997",
+"norma": "Norma Regulamentadora nº 29 (NR-29)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1997,
+"ementa": "Segurança e saúde no trabalho portuário.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"porto": "",
+"produto-perigoso": "",
+"pgr": "",
+"redacao-alterada": "ite29-7-11"
+}
+},
+{
 "arquivo": "norma-regulamentadora-federal-3-1978",
 "norma": "Norma Regulamentadora nº 3 (NR-03)",
 "tipo": "norma-regulamentadora",
@@ -14419,6 +14473,24 @@ window.CATALOGO_NORMAS = [
 "fiscalizacao": "",
 "interdicao": "",
 "seguranca-trabalho": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-30-2002",
+"norma": "Norma Regulamentadora nº 30 (NR-30)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 2002,
+"ementa": "Segurança e saúde no trabalho aquaviário.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"trabalho-aquaviario": "",
+"pesca": "",
+"pgr": "",
+"redacao-alterada": "ite30-6"
 }
 },
 {
@@ -14466,6 +14538,60 @@ window.CATALOGO_NORMAS = [
 "seguranca-trabalho": "",
 "servico-saude": "",
 "substancia-perigosa": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-33-2006",
+"norma": "Norma Regulamentadora nº 33 (NR-33)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 2006,
+"ementa": "Segurança e saúde nos trabalhos em espaços confinados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"espaco-confinado": "",
+"treinamento": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-34-2011",
+"norma": "Norma Regulamentadora nº 34 (NR-34)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 2011,
+"ementa": "Condições e meio ambiente de trabalho na indústria da construção, reparação e desmonte naval.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"industria-naval": "",
+"trabalho-altura": "",
+"treinamento": "",
+"redacao-alterada": "ite34-1-1",
+"revogado": "ite34-1-3",
+"incluido": "ite34-7-8-1"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-35-2012",
+"norma": "Norma Regulamentadora nº 35 (NR-35)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 2012,
+"ementa": "Trabalho em altura.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"seguranca-trabalho": "",
+"trabalho-altura": "",
+"treinamento": "",
+"incluido": "ite35-4-5",
+"redacao-alterada": "ite35-6-9-1-1"
 }
 },
 {
