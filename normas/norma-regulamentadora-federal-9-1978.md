@@ -21,7 +21,7 @@ tags: [avaliacao-risco, incluido, patogeno, pgr, redacao-alterada, saude-ocupaci
 fonte: "Ministério do Trabalho e Emprego, \"NR-09 - Avaliação e controle das exposições ocupacionais a agentes físicos, químicos e biológicos\" (texto atualizado em 2026, 15 páginas; \"Este texto não substitui o publicado no DOU\"), enviado por Leo"
 ---
 
-# NR 09 - AVALIAÇÃO E CONTROLE DAS EXPOSIÇÕES OCUPACIONAIS A AGENTES FÍSICOS, QUÍMICOS E BIOLÓGICOS {#norma-regulamentadora-federal-9-1978}
+# NR-09 - AVALIAÇÃO E CONTROLE DAS EXPOSIÇÕES OCUPACIONAIS A AGENTES FÍSICOS, QUÍMICOS E BIOLÓGICOS {#norma-regulamentadora-federal-9-1978}
 
 > Avaliação e controle das exposições ocupacionais a agentes físicos, químicos e biológicos. Aprovada pela Portaria MTb nº 3.214, de 08 de junho de 1978, DOU de 06/07/78, e alterada pelas portarias listadas no histórico.
 

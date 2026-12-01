@@ -120,6 +120,12 @@ class TestTabelas(unittest.TestCase):
         self.assertIn('<a href="lei-x.html#art2">Lei X</a>', h)
         self.assertNotIn('Porte: Micro', h)
 
+    def test_celulas_vazias_com_chave(self):
+        self.assertEqual(
+            g.celulas_linha('Máquina: Pulverizador | EPC: X | Cinto: | Faróis:'),
+            [('Máquina', 'Pulverizador'), ('EPC', 'X'), ('Cinto', ''), ('Faróis', '')],
+        )
+
     def test_linha_de_anexo_comum_nao_vira_tabela(self):
         conv = g.Conversor(set(), 'x', Path('.'), Path('.'))
         _, _, raiz = g.montar('### ANEXO I {#anexo1}\n\n- **Anexo I, linha 1** {#anexo1_lin1} Nome: Fulano | Cargo: X\n', conv)

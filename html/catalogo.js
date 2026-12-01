@@ -14130,6 +14130,47 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "norma-regulamentadora-federal-11-1978",
+"norma": "Norma Regulamentadora nº 11 (NR-11)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Transporte, movimentação, armazenagem e manuseio de materiais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"armazenamento": "",
+"minerais-nao-metalicos": "",
+"seguranca-trabalho": "",
+"transporte": "",
+"redacao-alterada": "ite11-2-5",
+"revogado": "ite11-2-6",
+"incluido": "ite11-4"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-12-1978",
+"norma": "Norma Regulamentadora nº 12 (NR-12)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Segurança no Trabalho em Máquinas e Equipamentos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"inspecao-seguranca": "",
+"manutencao-reparacao": "",
+"seguranca-maquina": "",
+"seguranca-trabalho": "",
+"sinalizacao-seguranca": "",
+"treinamento": "",
+"redacao-alterada": "ite12-10-2",
+"incluido": "anexo3_ite1-6"
+}
+},
+{
 "arquivo": "norma-regulamentadora-federal-13-1978",
 "norma": "Norma Regulamentadora nº 13 (NR-13)",
 "tipo": "norma-regulamentadora",
@@ -14148,6 +14189,23 @@ window.CATALOGO_NORMAS = [
 "tanque-armazenamento": "",
 "tubulacao": "",
 "vaso-pressao": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-14-1978",
+"norma": "Norma Regulamentadora nº 14 (NR-14)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Fornos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"chamine": "",
+"combustivel": "",
+"forno": "",
+"seguranca-trabalho": ""
 }
 },
 {
@@ -14213,6 +14271,24 @@ window.CATALOGO_NORMAS = [
 "sancao": "",
 "redacao-alterada": "ite28-1-1",
 "incluido": "ite28-3-2"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-3-1978",
+"norma": "Norma Regulamentadora nº 3 (NR-03)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Embargo e interdição.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"avaliacao-risco": "",
+"embargo": "",
+"fiscalizacao": "",
+"interdicao": "",
+"seguranca-trabalho": ""
 }
 },
 {
@@ -14284,6 +14360,71 @@ window.CATALOGO_NORMAS = [
 "seguranca-trabalho": "",
 "substancia-perigosa": "",
 "treinamento": ""
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-4-1978",
+"norma": "Norma Regulamentadora nº 4 (NR-04)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Serviços Especializados em Segurança e em Medicina do Trabalho.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "ite4-3-1_alif"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-5-1978",
+"norma": "Norma Regulamentadora nº 5 (NR-05)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Comissão Interna de Prevenção de Acidentes e de Assédio - CIPA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cipa": "",
+"construcao-civil": "",
+"seguranca-trabalho": "",
+"treinamento": "",
+"redacao-alterada": "ite5-1-1",
+"incluido": "ite5-3-1_alij"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-6-1978",
+"norma": "Norma Regulamentadora nº 6 (NR-06)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Equipamentos de proteção individual - EPI.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"saude-ocupacional": "",
+"seguranca-trabalho": "",
+"treinamento": "",
+"redacao-alterada": "ite6-5-2-2"
+}
+},
+{
+"arquivo": "norma-regulamentadora-federal-7-1978",
+"norma": "Norma Regulamentadora nº 7 (NR-07)",
+"tipo": "norma-regulamentadora",
+"esfera": "federal",
+"orgao": "Ministério do Trabalho e Emprego",
+"ano": 1978,
+"ementa": "Programa de Controle Médico de Saúde Ocupacional - PCMSO.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "anexo1",
+"incluido": "anexo3_ite2-17"
 }
 },
 {
