@@ -303,6 +303,8 @@
   "instrucao-normativa-iat-65-2025": [
    "industria",
    "industrial"
+,
+   "fecularia"
   ],
   "instrucao-normativa-iat-26-2026": [
    "agricola",
@@ -316,7 +318,18 @@
   "rdc-anvisa-222-2018": [
    "residuo servico saude",
    "rss",
-   "pgrss"
+   "pgrss",
+   "tatuagem",
+   "piercing",
+   "acupuntura",
+   "salao de beleza",
+   "funeraria",
+   "necroterio",
+   "tanatopraxia",
+   "farmacia",
+   "drogaria",
+   "radiologia",
+   "radiologica"
   ],
   "rdc-anvisa-306-2004": [
    "residuo servico saude",

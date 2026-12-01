@@ -930,7 +930,7 @@ async function api(request, env, url, ctx) {
       primeiras = await dispositivosPorId(env, hitsDisp, { ...filtros, ocultarRevogados: false });
       const semFiltro = { ...filtros, ocultarRevogados: false };
       const porId = new Map((await normasPorId(env, hitsNormas.map((h) => h.id), semFiltro)).map((x) => [x.id, x]));
-      normas = hitsNormas.filter((h) => porId.has(h.id)).map((h) => ({ nota: arredondar(h.nota), passa: h.nota >= NOTA_MINIMA_NORMA, norma: porId.get(h.id).legislacao_slug, uso: cfg.usoDe(porId.get(h.id).legislacao_slug), ementa: porId.get(h.id).legislacao_ementa }));
+      normas = hitsNormas.filter((h) => porId.has(h.id)).map((h) => ({ nota: arredondar(h.nota), passa: h.nota >= NOTA_MINIMA_NORMA, norma: porId.get(h.id).legislacao_slug, uso: cfg.usoDe(porId.get(h.id).legislacao_slug), situacao: porId.get(h.id).legislacao_situacao ?? 'vigente', ementa: porId.get(h.id).legislacao_ementa }));
       const pedidas = String(url.searchParams.get('esperadas') ?? '').split(',').map((x) => x.trim()).filter(Boolean).slice(0, 20);
       if (pedidas.length) {
         const achadas = await normasPorId(env, [], semFiltro, pedidas);
@@ -940,7 +940,7 @@ async function api(request, env, url, ctx) {
           const x = achadas.find((a) => a.legislacao_slug === slug);
           if (!x) return { norma: slug, encontrada: false };
           const nota = notas.has(x.id) ? arredondar(notas.get(x.id)) : null;  // null: norma ainda sem vetor
-          return { norma: slug, encontrada: true, nota, posicao: posicao.get(x.id) ?? null, uso: cfg.usoDe(slug), ambito_citado: slug in ambitos };
+          return { norma: slug, encontrada: true, nota, posicao: posicao.get(x.id) ?? null, uso: cfg.usoDe(slug), situacao: x.legislacao_situacao ?? 'vigente', ambito_citado: slug in ambitos };
         });
       }
     }

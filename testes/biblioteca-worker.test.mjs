@@ -480,7 +480,7 @@ test('/api/sentido-diagnostico: n normas sem corte e nota exata das esperadas, m
     chamadas,
     config: { normas: { 'in-industria': { uso: 'norma', ambito: ['industrial'] }, 'in-mineracao': { uso: 'norma', ambito: [] } }, sinonimos: {} },
     normasHits: [{ id: '2', score: 0.61 }],
-    normas: [{ id: 2, legislacao_slug: 'in-mineracao' }, { id: 1, legislacao_slug: 'in-industria' }],
+    normas: [{ id: 2, legislacao_slug: 'in-mineracao' }, { id: 1, legislacao_slug: 'in-industria', legislacao_situacao: 'revogada' }],
     guardados: [{ id: '1', values: [1, 1, 0] }],
   });
   const prepare = env.DB.prepare;
@@ -489,11 +489,12 @@ test('/api/sentido-diagnostico: n normas sem corte e nota exata das esperadas, m
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/sentido-diagnostico?token=segredo&q=atividades%20industriais&n=50&esperadas=in-mineracao,in-industria,nao-existe'), env)).json();
   assert.equal(chamadas.queryNormas[0].topK, 50);
   assert.deepEqual(r.esperadas, [
-    { norma: 'in-mineracao', encontrada: true, nota: 0.61, posicao: 1, uso: 'norma', ambito_citado: false },
-    { norma: 'in-industria', encontrada: true, nota: Math.round(1000 / Math.sqrt(2)) / 1000, posicao: null, uso: 'norma', ambito_citado: true },
+    { norma: 'in-mineracao', encontrada: true, nota: 0.61, posicao: 1, uso: 'norma', situacao: 'vigente', ambito_citado: false },
+    { norma: 'in-industria', encontrada: true, nota: Math.round(1000 / Math.sqrt(2)) / 1000, posicao: null, uso: 'norma', situacao: 'revogada', ambito_citado: true },
     { norma: 'nao-existe', encontrada: false },
   ]);
   assert.deepEqual(chamadas.getByIds, [['1']]); // só a que ficou fora do topK
+  assert.deepEqual(r.normas.map((n) => [n.norma, n.situacao]), [['in-mineracao', 'vigente']]);
   const r2 = await (await worker.fetch(new Request('https://biblioteca.test/api/sentido-diagnostico?token=segredo&q=x&n=999'), env)).json();
   assert.equal(chamadas.queryNormas[1].topK, 50); // limitado ao topK do índice
   assert.deepEqual(r2.esperadas, []);
