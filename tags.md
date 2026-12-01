@@ -133,6 +133,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#compostagem` | 19 |
 | `#comprovante-destinacao` | 1 |
 | `#comunidade-tradicional` | 16 |
+| `#condicao-hiperbarica` | 1 |
 | `#condicionante` | 68 |
 | `#condominio` | 3 |
 | `#conservacao-solo` | 14 |
@@ -206,7 +207,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#educacao-ambiental` | 14 |
 | `#efluente` | 107 |
 | `#eletroeletronico` | 3 |
-| `#eletromagnetico` | 3 |
+| `#eletromagnetico` | 4 |
 | `#embalagem` | 13 |
 | `#embargo` | 25 |
 | `#emissao-atmosferica` | 62 |
@@ -328,6 +329,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#infracao-ambiental` | 52 |
 | `#infracao-sanitaria` | 3 |
 | `#injecao` | 1 |
+| `#insalubridade` | 1 |
 | `#inspecao-seguranca` | 2 |
 | `#instalacao-eletrica` | 3 |
 | `#instalacao-nuclear` | 3 |
@@ -381,6 +383,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenciamento-previo` | 1 |
 | `#licenciamento-trifasico` | 17 |
 | `#licitacao` | 3 |
+| `#limite-tolerancia` | 1 |
 | `#linha-transmissao` | 1 |
 | `#lir` | 18 |
 | `#lixao` | 2 |
@@ -491,7 +494,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pastagem` | 3 |
 | `#patio-caminhao` | 9 |
 | `#patio-container` | 9 |
-| `#patogeno` | 7 |
+| `#patogeno` | 8 |
 | `#patrimonio-cultural` | 1 |
 | `#pavimentacao` | 1 |
 | `#pba` | 6 |
@@ -665,7 +668,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#revogado` | 28 |
 | `#risco-ambiental` | 12 |
 | `#rppn` | 1 |
-| `#ruido` | 7 |
+| `#ruido` | 8 |
 | `#sancao` | 89 |
 | `#saneamento` | 26 |
 | `#saneante-desinfestante` | 1 |
