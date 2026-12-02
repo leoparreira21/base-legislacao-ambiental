@@ -120,7 +120,7 @@ fonte: "PDF do Diário Oficial da União, Seção 1, nº 38, de 26/02/2026 (21 p
 - **Anexo, linha 69** {#anexo1_lin69} 3.3.2. servidores da Sede, de EAA, de EQA e de Nufin que atuem perante órgãos seccionais do Sisnama, no apoio à análise de leis ou de projetos de leis estaduais referentes ao CTE e à TFA/[UF] a partir de modelos de dispositivos estabelecidos no procedimento (8. Anexos: [[#anexo1_lin172|8.2.1]].).
 - **Anexo, linha 70** {#anexo1_lin70} 4. Procedimento
 
-- **Anexo, Tabela 1, título** {#anexo1_tab1_cab} Quadro do passo a passo da emissão de ACT
+- **Anexo, Tabela 1, título** {#anexo1_tab1_cab} Quadro do passo a passo da emissão de ACT (sem título no original)
 - **Anexo, Tabela 1, linha 1** {#anexo1_tab1_lin1} Passo: 1 | Responsável: CCob/Cprofi/Cogiq | Descrição de atividades: Receber demanda de emissão de ACT. | Modelo de documento (8. Anexos): (em branco)
 - **Anexo, Tabela 1, linha 2** {#anexo1_tab1_lin2} Passo: 2 | Responsável: CCob/Cprofi/Cogiq | Descrição de atividades: Analisar lei estadual. | Modelo de documento (8. Anexos): 8.2.1.
 - **Anexo, Tabela 1, linha 3** {#anexo1_tab1_lin3} Passo: 3 | Responsável: CCob/Cprofi/Cogiq | Descrição de atividades: Elaborar parecer técnico (viabilidade). | Modelo de documento (8. Anexos): 8.2.2.
@@ -266,12 +266,13 @@ fonte: "PDF do Diário Oficial da União, Seção 1, nº 38, de 26/02/2026 (21 p
 Observação do conversor (não é texto normativo; nada foi marcado como revogado):
 
 - **Norma alterada fora da base:** o [[#art1_cpt|art. 1º]] determina que o Anexo da [[portaria-ibama-95-2023#anexo1|Portaria Ibama nº 95/2023]] "passa a vigorar na forma do Anexo desta Portaria", ou seja, o Anexo inteiro é substituído (nova redação integral, sem alteração dispositivo a dispositivo). A Portaria 95/2023 não está na base; a relação fica só no frontmatter (`altera`). Quando ela entrar, o Anexo dela deve virar texto compilado, com a versão 3 (esta Portaria) no lugar da versão 2, e as versões anteriores (Portaria 95/2023, versão 2; [[portaria-ibama-1155-2020|Portaria 1.155/2020]], versão 1, também fora da base) ficam registradas no histórico.
+- **Ementa:** a súmula só diz o vínculo ("Altera a Portaria Ibama, nº 95..."); o tema da norma (procedimento operacional padrão para emissão de ACT do CTF/APP e da TCFA) está no [[#art1_cpt|art. 1º]].
 - **Vigência:** "na data de sua publicação" ([[#art2_cpt|art. 2º]]); publicada no DOU de 26/02/2026. Sem vigência diferida.
 - **Remissões erradas do próprio Anexo** (mantidas como impressas; os links apontam para o item que o texto cita, não para o que seria o correto):
   - [[#anexo1_lin98|Item 6.8]]: manda ajustar o "modelo de parecer técnico de alteração de minuta" citando o [[#anexo1_lin176|item 8.2.5]], que é o modelo de extrato de ACT; o parecer de alteração de minuta é o [[#anexo1_lin178|item 8.2.7]].
   - [[#anexo1_lin117|Item 6.21]]: cita os "modelos de extratos de ACT" no [[#anexo1_lin177|item 8.2.6]] e o de TA no [[#anexo1_lin178|item 8.2.7]]; na lista da seção 8, o 8.2.6 é o extrato de TA e o 8.2.7 é o parecer técnico de alteração de minuta. Os extratos corretos seriam 8.2.5 (ACT) e 8.2.6 (TA).
   - [[#anexo1_lin76|Item 4.3]]: remete ao [[#anexo1_lin171|item 8.2]] ("Modelos de documentos") para o procedimento de alteração do modelo de ACT; o fluxograma e o formulário de proposta de alteração estão no [[#anexo1_lin179|item 8.3]].
-- **Modelos e guia não transcritos:** os modelos da seção 8 (8.2.2 a 8.2.7 e 8.3.2) são tipo 1 e ficam só nomeados. O [[#anexo1_lin172|item 8.2.1]] ("modelo de guia de análise de lei estadual que institui o CTE e a TFA/[UF]") também foi tratado como modelo, porque o PDF não traz o conteúdo; se Leo quiser tratá-lo como diretriz de estudo (tipo 2), precisa do documento. **Ponto para decisão.**
+- **Modelos e guia não transcritos:** os modelos da seção 8 (8.2.2 a 8.2.7 e 8.3.2) são tipo 1 e ficam só nomeados. O [[#anexo1_lin172|item 8.2.1]] (guia de análise de lei estadual que institui o CTE e a TFA/[UF], com o quadro de dispositivos-modelo citado no [[#anexo1_lin69|item 3.3.2]]) e o [[#anexo1_lin174|item 8.2.3]] (lista de verificação) têm conteúdo próprio e podem valer transcrição como diretriz (tipo 2); ficaram como modelo (tipo 1) porque as páginas 6 a 10 e 15 do DOU são imagem, sem camada de texto, e o fluxograma do item 8.1 também. **Ponto para decisão:** para transcrevê-los, é preciso ler essas páginas do PDF como imagem.
 - **Interface ambiental:** o procedimento é administrativo (cooperação entre o Ibama e os órgãos estaduais e distrital sobre o Cadastro Técnico Federal e as taxas de fiscalização). Ele se apoia na [[lei-federal-6938-1981|Lei 6.938/1981]] (a [[lei-federal-6938-1981#art17-p|TFA do art. 17-P]] aparece no [[#anexo1_lin102|item 6.10.2]]) e na [[lei-complementar-federal-140-2011|LC 140/2011]]. Não cria exigência para o licenciamento em si.
 - **Regimento interno:** o preâmbulo cita o [[portaria-ibama-73-2025#anexo1_art217_cpt_inc5|art. 217, caput, inciso V, do Regimento Interno]] (competência do Presidente do Ibama para editar atos normativos), que está na base.
 
@@ -285,9 +286,25 @@ O texto foi mantido como publicado. Pontos do original que não são erros de tr
 - Referência 7.13: o PDF imprime "Decreto nº 10.411, de 30 de junho de 2019"; o decreto citado é de 30/06/2020 (como o próprio PDF diz em outros pontos), e o link usa o ano 2020. O texto da referência ficou como impresso.
 - Referências de 7.1 a 7.38: em várias, o nome do autor vem como linha de sublinhados ("______. _____________."), como no original.
 - Remissões erradas dos itens 4.3, 6.8 e 6.21: ver "Relação com outras normas".
+- Ordem do título do Anexo: no DOU vêm "ANEXO", depois "(nova redação do Anexo da Portaria Ibama nº 95...)", depois "Emissão de Acordo de Cooperação Técnica...". Aqui o título foi reunido no cabeçalho do Anexo e "(nova redação...)" ficou na linha abaixo.
+- Lapsos de escrita, mantidos como publicados (conferidos na imagem da página 2, exceto o último, da página 4):
+  - itens [[#anexo1_lin101|6.10.1]] e [[#anexo1_lin102|6.10.2]]: "o ACT reproduzirá a denominações e siglas" (esperado: "as denominações e siglas"; 2 ocorrências);
+  - item [[#anexo1_lin103|6.11]]: "dever ser partícipe do acordo" (esperado: "deve ser");
+  - item [[#anexo1_lin111|6.17]]: "descaraterização do objeto" (esperado: "descaracterização"; o item [[#anexo1_lin129|6.31.2]] usa a grafia correta);
+  - item [[#anexo1_lin157|7.27]]: "o auto de auto de infração" (palavras repetidas).
+- Erros de data e de endereço nas referências normativas, mantidos como impressos:
+  - [[#anexo1_lin142|item 7.12]] (Decreto nº 9.094/2017): "DOU: 09/10/2015" e endereço do Decreto nº 8.539 (`d8539.htm`); há também um espaço antes da vírgula ("2017 , dispõe");
+  - [[#anexo1_lin143|item 7.13]] (Decreto nº 10.411): ver a nota acima, sobre a data de 2019;
+  - [[#anexo1_lin151|item 7.21]] (Lei nº 13.460/2017): o endereço aponta para `l14133.htm` (Lei nº 14.133);
+  - [[#anexo1_lin159|item 7.29]] (IN Ibama nº 22/2021): o endereço é o mesmo da IN nº 13 ([[#anexo1_lin158|item 7.28]]);
+  - [[#anexo1_lin160|item 7.30]] (Portaria Ibama nº 17/2012): "DOU: 11/03/2020", igual ao do [[#anexo1_lin161|item 7.31]];
+  - [[#anexo1_lin165|item 7.35]] (Portaria Conjunta Ibama/PFE nº 3): "de 3 de outubro de 2023" no texto e "6-de-outubro-de-2023" no endereço.
+- Concordância e pontuação, sem efeito no sentido, mantidas: item [[#anexo1_lin119|6.23]] ("A redação de todos os dispositivos do ACT devem ser..."); item [[#anexo1_lin121|6.25]] ("Não caracteriza... os ajustes"); glossário sem dois-pontos em "DOU Diário Oficial da União" e "Presi Presidência"; "Passo 25)." no passo 16 do quadro 4.1; "n°" com símbolo de grau no [[#anexo1_lin59|item 3.2]]; "Informações -SEI" e "Renováveis IBAMA" no [[#anexo1_lin162|item 7.32]].
+- Quadro 4.1: as células "Modelo de documento" dos passos 1 e 11 estão vazias no original (conferido na imagem) e aparecem como "(em branco)".
+- Revisão: o texto foi conferido de novo, a partir do Markdown da skill `norma-para-markdown` e do PDF (21 páginas), com a tabela de 27 linhas conferida célula a célula na imagem da página 2. Diferenças só no cabeçalho e rodapé do DOU, nos carimbos de autenticação, na assinatura, na ordem do título do Anexo e na ordem de leitura da tabela.
 
 Anexo (tipo 3, conteúdo normativo; 181 entradas numeradas `anexo1_linN` na ordem do PDF, mais o quadro 4.1):
-- Quadro 4.1 ("Quadro do passo a passo da emissão de ACT"): 27 passos, uma entrada por passo (`anexo1_tab1_linM`), com as colunas Passo, Responsável, Descrição de atividades e Modelo de documento (8. Anexos). Passo sem modelo fica com "(em branco)". Título em `anexo1_tab1_cab`.
+- Quadro 4.1 (sem título no original; título descritivo "Quadro do passo a passo da emissão de ACT (sem título no original)"): 27 passos, uma entrada por passo (`anexo1_tab1_linM`), com as colunas Passo, Responsável, Descrição de atividades e Modelo de documento (8. Anexos). Passo sem modelo fica com "(em branco)". Título em `anexo1_tab1_cab`.
 - Figuras (fluxogramas dos itens 8.1 e 8.3.1) são imagens: só o título foi registrado, marcado como "conteúdo não transcrito".
 - Modelos de documento (8.2.2 a 8.2.7 e 8.3.2): tipo 1, só o nome, com a indicação do passo ou do item que os exige. O item 8.2.1 foi tratado do mesmo modo (ver "Relação com outras normas").
 - Seção 7 (Referências normativas): cada referência é uma entrada; só a norma principal de cada uma recebeu link, sem alterar a ementa. As referências que não são normas da base (pareceres, despachos, ofícios, acórdãos, portarias de outros órgãos) ficam como texto. Os rótulos 7.25 a 7.38 aparecem fora de ordem na extração do PDF e foram devolvidos ao lugar.
