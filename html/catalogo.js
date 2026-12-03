@@ -7684,6 +7684,34 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-estadual-10233-1992",
+"norma": "Lei Estadual nº 10.233/1992",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1992,
+"ementa": "Institui a Taxa Ambiental e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"taxa-ambiental": "",
+"licenciamento-ambiental": "",
+"isencao": "",
+"autorizacao-ambiental": "",
+"licenca-previa": "",
+"licenca-instalacao": "",
+"licenca-operacao": "",
+"vistoria": "",
+"imovel-rural": "",
+"porte": "",
+"baixo-impacto-ambiental": "",
+"fiscalizacao": "",
+"certidao-negativa-debito": "",
+"redacao-alterada": "art4_cpt",
+"revogado": "art4_cpt_inc1"
+}
+},
+{
 "arquivo": "lei-estadual-11352-1996",
 "norma": "Lei Estadual nº 11.352/1996",
 "tipo": "lei",
