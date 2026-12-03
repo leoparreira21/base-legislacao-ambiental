@@ -15392,6 +15392,25 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-ibama-95-2023",
+"norma": "Portaria Ibama nº 95/2023",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2023,
+"ementa": "Estabelece a utilização de procedimento operacional padrão para emissão de Acordo de Cooperação Técnica (ACT) referente à gestão integrada do Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais (CTF/APP) e cadastros técnicos distrital e estaduais, incluindo os procedimentos para recolhimento da Taxa de Controle e Fiscalização Ambiental (TCFA) e das Taxas de Fiscalização Ambiental (TFA) do Distrito Federal e dos estados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"ctf": "",
+"tcfa": "",
+"taxa-ambiental": "",
+"cooperacao-institucional": "",
+"sisnama": "",
+"informacao-pessoal": ""
+}
+},
+{
 "arquivo": "portaria-mma-280-2020",
 "norma": "Portaria MMA nº 280/2020",
 "tipo": "portaria",
