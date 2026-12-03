@@ -146,7 +146,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#contrato-administrativo` | 3 |
 | `#convenio` | 3 |
 | `#conversao-multa` | 3 |
-| `#cooperacao-institucional` | 14 |
+| `#cooperacao-institucional` | 15 |
 | `#coprocessamento` | 4 |
 | `#corpo-bombeiros` | 3 |
 | `#corpo-hidrico` | 39 |
@@ -157,7 +157,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#cral` | 2 |
 | `#credito-rural` | 2 |
 | `#crime-ambiental` | 10 |
-| `#ctf` | 28 |
+| `#ctf` | 29 |
 | `#cubagem` | 5 |
 | `#curtume` | 2 |
 | `#dano-ambiental` | 8 |
@@ -324,7 +324,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#inexigibilidade` | 6 |
 | `#infiltracao` | 4 |
 | `#informacao-falsa` | 6 |
-| `#informacao-pessoal` | 2 |
+| `#informacao-pessoal` | 3 |
 | `#infracao` | 1 |
 | `#infracao-ambiental` | 52 |
 | `#infracao-sanitaria` | 3 |
@@ -562,7 +562,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#porte` | 47 |
 | `#porte-excepcional` | 10 |
 | `#porto` | 4 |
-| `#posto-combustivel` | 7 |
+| `#posto-combustivel` | 8 |
 | `#potabilidade` | 7 |
 | `#potencial-poluidor` | 19 |
 | `#pousio` | 3 |
@@ -593,7 +593,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#prorrogacao` | 13 |
 | `#prorrogacao-automatica` | 4 |
 | `#prorrogacao-prazo` | 3 |
-| `#protecao-radiologica` | 3 |
+| `#protecao-radiologica` | 4 |
 | `#ptsi` | 2 |
 | `#publicacao` | 10 |
 | `#publicacao-anexos` | 1 |
@@ -672,14 +672,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sancao` | 89 |
 | `#saneamento` | 26 |
 | `#saneante-desinfestante` | 1 |
-| `#saude-ocupacional` | 18 |
+| `#saude-ocupacional` | 19 |
 | `#segregacao` | 13 |
 | `#segregacao-residuo` | 2 |
 | `#segrh` | 3 |
 | `#seguranca-hidrica` | 2 |
 | `#seguranca-instalacao` | 8 |
 | `#seguranca-maquina` | 1 |
-| `#seguranca-trabalho` | 28 |
+| `#seguranca-trabalho` | 34 |
 | `#semente` | 1 |
 | `#serflor` | 10 |
 | `#serraria` | 1 |
@@ -697,7 +697,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sinima` | 2 |
 | `#sinir` | 12 |
 | `#sinisa` | 2 |
-| `#sisnama` | 14 |
+| `#sisnama` | 15 |
 | `#sistema-drenagem` | 72 |
 | `#sistema-gerenciamento-riscos` | 1 |
 | `#sistema-informacao-ambiental` | 1 |
@@ -712,7 +712,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sox` | 1 |
 | `#spie` | 1 |
 | `#substancia-inorganica` | 2 |
-| `#substancia-perigosa` | 12 |
+| `#substancia-perigosa` | 13 |
 | `#substituicao` | 1 |
 | `#substrato-plantas` | 2 |
 | `#sucroalcooleira` | 3 |
@@ -728,10 +728,10 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tanque-pulmao` | 1 |
 | `#tanque-rede` | 2 |
 | `#tanque-subterraneo` | 1 |
-| `#taxa-ambiental` | 58 |
+| `#taxa-ambiental` | 59 |
 | `#taxa-aplicacao` | 7 |
 | `#taxa-licenciamento` | 1 |
-| `#tcfa` | 5 |
+| `#tcfa` | 6 |
 | `#tecnologia-controle` | 1 |
 | `#tecnologia-inovacao` | 1 |
 | `#teleatendimento` | 1 |
@@ -751,6 +751,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#toxicidade` | 1 |
 | `#trabalho-altura` | 3 |
 | `#trabalho-aquaviario` | 1 |
+| `#trabalho-ceu-aberto` | 1 |
 | `#transbordo-residuos` | 8 |
 | `#transferencia-direito-construir` | 1 |
 | `#transferencia-titularidade` | 4 |
