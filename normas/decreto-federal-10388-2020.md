@@ -8,16 +8,16 @@ ano: 2020
 data_assinatura: 2020-06-05
 ementa: "Regulamenta o § 1º do caput do art. 33 da Lei nº 12.305, de 2 de agosto de 2010, e institui o sistema de logística reversa de medicamentos domiciliares vencidos ou em desuso, de uso humano, industrializados e manipulados, e de suas embalagens após o descarte pelos consumidores."
 situacao: vigente
-texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
-regulamenta: []
+texto: "original, conferido contra o PDF do Planalto impresso em 04/12/2026 (o texto do Planalto não traz alterações posteriores)"
+regulamenta: ["[[lei-federal-12305-2010]]"]
 regulamentado_por: ["[[portaria-mma-280-2020]]"]
 altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-6514-2008]]", "[[decreto-federal-7404-2010]]", "[[lei-federal-12305-2010]]", "[[lei-federal-9605-1998]]"]
-tags: []
-fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2020-06-05;10388"
+tags: [logistica-reversa, medicamento, residuo-solido, mtr, sinir, destinacao-final, incineracao, coprocessamento, transporte-residuos, armazenamento-residuo, residuo-nao-perigoso]
+fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2020-06-05;10388; conferido contra o PDF da página do Planalto (www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10388.htm, 11 páginas, impresso em 04/12/2026), enviado por Leo"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2020/dec-10388-2020-06-05.md"
 titulo: "Decreto nº 10.388 de 05/06/2020"
 tipo_fonte: "Decreto"
@@ -336,10 +336,16 @@ Ricardo de Aquino Salles
 
 ## Notas de transcrição {#notas-transcricao}
 
-Fonte: repositório [ctresb-leis](https://github.com/leoparreira21/ctresb-leis), commit `15eb09b618f`, arquivo `federal/decretos/2020/dec-10388-2020-06-05.md`. Texto convertido pelo ctresb a partir de https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2020-06-05;10388; versão do texto: original. Importado por `scripts/importar_ctresb.py`, sem revisão contra a publicação oficial.
+Fonte: repositório [ctresb-leis](https://github.com/leoparreira21/ctresb-leis), commit `15eb09b618f`, arquivo `federal/decretos/2020/dec-10388-2020-06-05.md`. Texto convertido pelo ctresb a partir de https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2020-06-05;10388; versão do texto: original. Importado por `scripts/importar_ctresb.py`; a conferência contra a publicação oficial foi feita em 04/12/2026 (ver abaixo).
 
 **Texto original.** Esta é a redação publicada, sem as alterações posteriores. Se a norma foi alterada, o texto não está atualizado.
 
 **IDs e rótulos** gerados pelo script a partir dos rótulos do texto. Os trechos de alteração de outras normas entre aspas e os rótulos repetidos ficaram sem ID. Tags temáticas não se aplicam a estas normas.
 
 Mudanças feitas na importação: 11 menções viraram wikilink (4 normas); IDs LexML: 26 artigos, 113 dispositivos; relações da base: regulamentado_por 1; frontmatter e título no padrão da base.
+
+**Conferência de 04/12/2026.** O texto foi conferido palavra por palavra contra o PDF da página do Planalto (Decreto nº 10.388, de 5 de junho de 2020, 11 páginas, impresso em 04/12/2026, com a nota "Este texto não substitui o publicado no DOU de 5.6.2020 - Edição extra"), enviado por Leo. Não houve diferença de texto: as únicas divergências da comparação são rótulos ("Art. 1º", incisos) e o carimbo de data e hora do rodapé do navegador. O PDF não traz anotações de alteração ("Redação dada pelo ..."), de modo que não há dispositivo alterado, incluído ou revogado a registrar. O cabeçalho do Planalto ("Presidência da República", "Secretaria-Geral", "Subchefia para Assuntos Jurídicos"), a marca "Vigência", a URL e o número de página do rodapé não foram transcritos.
+
+**Tags.** Em 04/12/2026 foram preenchidas as tags temáticas (o import trazia `tags: []`), reaproveitando só tags já existentes na base. Relação nova: `regulamenta` a [[lei-federal-12305-2010|Lei 12.305/2010]] (art. 33, § 1º), que já constava na ementa; o `regulamentado_por` da lei foi atualizado.
+
+**Pontos do original (mantidos):** no art. 3º, o inciso I usa dois-pontos entre o termo e a definição ("acondicionamento: ato de ..."), e os incisos II a XXI usam hífen; o art. 23 diz "distribuidoras" onde os demais artigos dizem "distribuidores"; o art. 16, caput, remete ao "item "a" do inciso I do caput do art. 7º", onde o art. 7º tem "alínea"; o art. 14, § 2º, fala em "ponto de recebimento secundário" para o que o art. 3º, XIX, define como "ponto de armazenamento secundário".
