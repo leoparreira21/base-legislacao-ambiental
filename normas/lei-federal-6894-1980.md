@@ -10,7 +10,7 @@ ementa: "Dispõe sobre a inspeção e fiscalização da produção e do comérci
 situacao: vigente
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
-regulamentado_por: []
+regulamentado_por: ["[[decreto-federal-4954-2004]]"]
 altera: []
 alterado_por: []
 revoga: []

@@ -312,6 +312,18 @@
    "rede agua",
    "rede eletrica",
    "distribuicao energia"
+  ],
+  "deposito rural": [
+   "armazenamento agrotoxico",
+   "armazenamento fertilizante",
+   "armazenamento graos",
+   "silo"
+  ],
+  "almoxarifado rural": [
+   "armazenamento agrotoxico",
+   "armazenamento fertilizante",
+   "armazenamento graos",
+   "silo"
   ]
  }
 }

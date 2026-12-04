@@ -9,7 +9,7 @@ data_assinatura: 2004-01-14
 ementa: "APROVA O REGULAMENTO DA LEI 6.894, DE 16 DE DEZEMBRO DE 1980, QUE DISPÕE SOBRE A INSPEÇÃO E FISCALIZAÇÃO DA PRODUÇÃO E DO COMERCIO DE FERTILIZANTES, CORRETIVOS, INOCULANTES OU BIOFERTILIZANTES DESTINADOS A AGRICULTURA, E DA OUTRAS PROVIDENCIAS."
 situacao: vigente
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
-regulamenta: []
+regulamenta: ["[[lei-federal-6894-1980]]"]
 regulamentado_por: []
 altera: []
 alterado_por: []
