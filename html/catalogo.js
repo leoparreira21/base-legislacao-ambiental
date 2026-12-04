@@ -99,6 +99,35 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-3641-1977",
+"norma": "Decreto Estadual nº 3.641/1977",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1977,
+"ementa": "Aprova o Regulamento da Lei Complementar nº 4, de 07 de janeiro de 1975, que dispõe sobre o Código Sanitário do Estado.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"saneamento": "",
+"abastecimento": "",
+"esgoto-sanitario": "",
+"potabilidade": "",
+"residuo-solido": "",
+"sistema-drenagem": "",
+"loteamento": "",
+"ruido": "",
+"substancia-perigosa": "",
+"agropecuaria": "",
+"industria-alimenticia": "",
+"licenca-sanitaria": "",
+"infracao-sanitaria": "",
+"cemiterio": "",
+"piscina": "",
+"redacao-alterada": "anexo1_art176_cpt_inc1_alie"
+}
+},
+{
 "arquivo": "decreto-estadual-6674-2002",
 "norma": "Decreto Estadual nº 6.674/2002",
 "tipo": "decreto",

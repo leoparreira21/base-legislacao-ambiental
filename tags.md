@@ -4,12 +4,12 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 
 | Tag | Normas que usam |
 |---|---|
-| `#abastecimento` | 20 |
+| `#abastecimento` | 21 |
 | `#advertencia` | 4 |
 | `#aecr` | 1 |
 | `#aeroporto` | 5 |
 | `#agricultura-familiar` | 10 |
-| `#agropecuaria` | 12 |
+| `#agropecuaria` | 13 |
 | `#agrotoxico` | 22 |
 | `#agua` | 1 |
 | `#agua-doce` | 3 |
@@ -105,6 +105,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#casos-omissos` | 20 |
 | `#catador` | 6 |
 | `#cavidade-natural` | 5 |
+| `#cemiterio` | 1 |
 | `#centro-distribuicao` | 1 |
 | `#cepct` | 1 |
 | `#certidao` | 7 |
@@ -228,7 +229,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ert` | 1 |
 | `#escopo` | 1 |
 | `#esgotamento-sanitario` | 14 |
-| `#esgoto-sanitario` | 26 |
+| `#esgoto-sanitario` | 27 |
 | `#espaco-confinado` | 1 |
 | `#especie-ameacada` | 10 |
 | `#especie-exotica` | 21 |
@@ -305,7 +306,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#indeferimento` | 4 |
 | `#indicador-desempenho` | 1 |
 | `#industria` | 15 |
-| `#industria-alimenticia` | 6 |
+| `#industria-alimenticia` | 7 |
 | `#industria-bebidas` | 2 |
 | `#industria-borracha` | 5 |
 | `#industria-couro` | 6 |
@@ -329,7 +330,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#informacao-pessoal` | 3 |
 | `#infracao` | 1 |
 | `#infracao-ambiental` | 52 |
-| `#infracao-sanitaria` | 3 |
+| `#infracao-sanitaria` | 4 |
 | `#injecao` | 1 |
 | `#insalubridade` | 1 |
 | `#inspecao-seguranca` | 2 |
@@ -375,7 +376,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-instalacao` | 54 |
 | `#licenca-operacao` | 57 |
 | `#licenca-previa` | 48 |
-| `#licenca-sanitaria` | 3 |
+| `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 5 |
 | `#licenciamento-ambiental` | 155 |
 | `#licenciamento-bifasico` | 9 |
@@ -397,7 +398,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#logistica-reversa` | 19 |
 | `#londrina` | 1 |
 | `#lor` | 26 |
-| `#loteamento` | 6 |
+| `#loteamento` | 7 |
 | `#lqa` | 1 |
 | `#lqp` | 1 |
 | `#maltearia` | 1 |
@@ -527,6 +528,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pilha-bateria` | 6 |
 | `#pintura` | 1 |
 | `#pirotecnia` | 1 |
+| `#piscina` | 1 |
 | `#plano-acao` | 2 |
 | `#plano-atendimento-emergencia` | 14 |
 | `#plano-correcao` | 1 |
@@ -565,7 +567,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#porte-excepcional` | 10 |
 | `#porto` | 4 |
 | `#posto-combustivel` | 8 |
-| `#potabilidade` | 7 |
+| `#potabilidade` | 8 |
 | `#potencial-poluidor` | 19 |
 | `#pousio` | 3 |
 | `#pra` | 4 |
@@ -670,9 +672,9 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#revogado` | 28 |
 | `#risco-ambiental` | 12 |
 | `#rppn` | 1 |
-| `#ruido` | 8 |
+| `#ruido` | 9 |
 | `#sancao` | 89 |
-| `#saneamento` | 26 |
+| `#saneamento` | 27 |
 | `#saneante-desinfestante` | 1 |
 | `#saude-ocupacional` | 19 |
 | `#segregacao` | 13 |
@@ -700,7 +702,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sinir` | 13 |
 | `#sinisa` | 2 |
 | `#sisnama` | 15 |
-| `#sistema-drenagem` | 72 |
+| `#sistema-drenagem` | 73 |
 | `#sistema-gerenciamento-riscos` | 1 |
 | `#sistema-informacao-ambiental` | 1 |
 | `#sistema-informacao-recursos-hidricos` | 2 |
@@ -714,7 +716,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sox` | 1 |
 | `#spie` | 1 |
 | `#substancia-inorganica` | 2 |
-| `#substancia-perigosa` | 13 |
+| `#substancia-perigosa` | 14 |
 | `#substituicao` | 1 |
 | `#substrato-plantas` | 2 |
 | `#sucroalcooleira` | 3 |
