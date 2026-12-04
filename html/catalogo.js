@@ -424,6 +424,17 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
+"logistica-reversa": "",
+"medicamento": "",
+"residuo-solido": "",
+"mtr": "",
+"sinir": "",
+"destinacao-final": "",
+"incineracao": "",
+"coprocessamento": "",
+"transporte-residuos": "",
+"armazenamento-residuo": "",
+"residuo-nao-perigoso": "",
 "acondicionamento": "art3_cpt_inc1"
 }
 },
@@ -7173,6 +7184,34 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-10-2026",
+"norma": "Instrução Normativa IBAMA nº 10/2026",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2026,
+"ementa": "Estabelece regras para o combate à bioinvasão, em todo o litoral brasileiro de peixes marinhos exóticos invasores nocivos, fomentando o seu controle e erradicação populacional.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica": "",
+"fauna": "",
+"pesca": "",
+"unidade-conservacao": "",
+"zona-amortecimento": "",
+"educacao-ambiental": "",
+"monitoramento-ambiental": "",
+"medida-mitigadora": "",
+"arpão, arbalete e espingada de mergulho e afins": "art2_cpt_inc1",
+"conabio": "art2_cpt_inc2",
+"controle populacional de peixes marinhos exóticos invasores": "art2_cpt_inc3",
+"destinação": "art2_cpt_inc4",
+"equipamento autônomo de mergulho": "art2_cpt_inc5",
+"puçá": "art2_cpt_inc6",
+"recipiente de contenção - rc": "art2_cpt_inc7"
+}
+},
+{
 "arquivo": "instrucao-normativa-ibama-13-2012",
 "norma": "Instrução Normativa IBAMA nº 13/2012",
 "tipo": "instrucao-normativa",
@@ -7345,6 +7384,25 @@ window.CATALOGO_NORMAS = [
 "redacao-alterada": "anexo1_lin15",
 "revogado": "anexo1_lin20",
 "tcfa": ""
+}
+},
+{
+"arquivo": "instrucao-normativa-ibama-5-2026",
+"norma": "Instrução Normativa IBAMA nº 5/2026",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2026,
+"ementa": "Altera a Instrução Normativa nº 28, de 11 de dezembro de 2024, que estabelece os procedimentos relativos às atividades de Manejo Florestal Sustentável das espécies listadas no Anexo II da Convenção sobre o Comércio Internacional das Espécies da Flora e Fauna Selvagens em Perigo de Extinção - CITES.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cites": "",
+"manejo-florestal": "",
+"flora": "",
+"especie-ameacada": "",
+"inventario-florestal": "",
+"alteracao": ""
 }
 },
 {
@@ -16518,6 +16576,25 @@ window.CATALOGO_NORMAS = [
 "suspensao-outorga": "",
 "valor-orientador": "",
 "vazao": ""
+}
+},
+{
+"arquivo": "resolucao-cnbio-8-2026",
+"norma": "Resolução CNBio nº 8/2026",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Comissão Nacional de Bioeconomia – CNBio (Secretaria Nacional de Bioeconomia, Ministério do Meio Ambiente e Mudança do Clima)",
+"ano": 2026,
+"ementa": "Propõe as Metas do Plano Nacional de Desenvolvimento da Bioeconomia, com a finalidade de nortear as ações do Estado Brasileiro em favor do desenvolvimento da Bioeconomia no País; e aprova os Capítulos referentes ao Sistema de Salvaguardas, ao Sistema Nacional de Informações e Conhecimento sobre a Bioeconomia, ao Financiamento, aos Impactos e à Ciência, Tecnologia e Inovação, do Plano Nacional de Desenvolvimento da Bioeconomia.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"bioeconomia": "",
+"biodiversidade": "",
+"restauracao-ecologica": "",
+"unidade-conservacao": "",
+"manejo-florestal": "",
+"alteracao": ""
 }
 },
 {

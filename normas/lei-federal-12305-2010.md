@@ -14,7 +14,7 @@ ementa: "Institui a Política Nacional de Resíduos Sólidos; altera a Lei nº 9
 situacao: vigente
 texto: compilado (atualizado até a Lei nº 15.088/2025)
 regulamenta: []
-regulamentado_por: ["[[decreto-federal-10936-2022]]", "[[decreto-federal-12688-2025]]"]
+regulamentado_por: ["[[decreto-federal-10388-2020]]", "[[decreto-federal-10936-2022]]", "[[decreto-federal-12688-2025]]"]
 altera: ["[[lei-federal-9605-1998]]"]
 alterado_por: ["[[lei-federal-14026-2020]]", "[[lei-federal-15088-2025]]"]
 revoga: []
