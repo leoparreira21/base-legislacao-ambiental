@@ -390,6 +390,7 @@ export function prepararConfig(bruta = {}) {
   return {
     usoDe: (slug) => normas[slug]?.uso ?? 'ambos',
     ambitoDe: (slug) => normas[slug]?.ambito ?? [],
+    grupoDe: (slug) => normas[slug]?.grupo ?? 'outra',
     setores, sinonimos,
   };
 }
@@ -580,6 +581,30 @@ async function normasPorId(env, ids, filtros, slugs = []) {
   return results;
 }
 
+// Primeiros lugares por tipo de norma (decisão de Leo, 04/12/2026). Vale no grupo de topo: as
+// normas de âmbito citado com a maior cobertura da pergunta (ou a lista inteira, se nenhuma
+// tem âmbito citado). Nesse grupo, cada tipo tem o seu ranking (a ordem que a lista já traz):
+// - decreto regulamentador, IN e lei: 1º decreto, 2º IN, 3º lei;
+// - sem decreto: 1º lei, 2º IN; sem lei: 1º decreto, 2º IN; sem IN: 1º decreto, 2º lei;
+//   um tipo só: o 1º dele;
+// - nenhum dos três: as resoluções CONAMA e CEMA vêm primeiro, na ordem que já tinham.
+// Depois dos primeiros lugares, o resto segue a ordem da lista (a pontuação).
+export function primeirosPorTipo(lista, cfg = prepararConfig()) {
+  if (!lista.length) return lista;
+  const topo = lista[0].ambito_citado.length
+    ? lista.filter((x) => x.ambito_citado.length && x._cobertura === lista[0]._cobertura)
+    : lista;
+  const resto = lista.slice(topo.length);
+  const grupo = (x) => cfg.grupoDe(x.legislacao_slug);
+  const primeiro = (g) => topo.find((x) => grupo(x) === g);
+  const [d, l, i] = [primeiro('decreto_reg'), primeiro('lei'), primeiro('in')];
+  let cabeca;
+  if (d || l || i) cabeca = (d && l ? [d, i, l] : d ? [d, i] : [l, i]).filter(Boolean);
+  else cabeca = topo.filter((x) => grupo(x) === 'conama_cema');
+  const usados = new Set(cabeca);
+  return [...cabeca, ...topo.filter((x) => !usados.has(x)), ...resto];
+}
+
 // Monta a resposta a partir das normas candidatas e dos dispositivos que passaram da nota.
 // - Norma de uso "dispositivo" (normas gerais): não vira linha; os dispositivos dela vão
 //   para `dispositivos_gerais`, em ordem de nota.
@@ -622,7 +647,8 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
   lista.sort((a, b) => (b.ambito_citado.length > 0) - (a.ambito_citado.length > 0)
     || b._cobertura - a._cobertura
     || chave(b) - chave(a) || (b.dispositivos[0]?.nota ?? 0) - (a.dispositivos[0]?.nota ?? 0));
-  return { normas: lista.map(({ _cobertura, ...x }) => x), dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
+  const ordenada = primeirosPorTipo(lista, cfg);
+  return { normas: ordenada.map(({ _cobertura, ...x }) => x), dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
 }
 
 // Notas das normas para a pergunta: as do índice e, para as que ficaram fora do topK

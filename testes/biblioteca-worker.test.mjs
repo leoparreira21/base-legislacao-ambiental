@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, prepararConfig, ambitosCitados, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -585,4 +585,30 @@ test('âmbito citado: a norma cuja expressão cobre mais palavras da pergunta ve
   assert.deepEqual(ordem('loteamento'), ['lei-loteamento']); // só a de loteamento é citada
   assert.deepEqual(ordem('desmembramento ou loteamento'), ['lei-loteamento']);
   assert.equal('_cobertura' in agruparPorNorma(normas, notas, [], cfg, ambitosCitados('loteamento', cfg)).normas[0], false);
+});
+
+test('primeiros lugares por tipo: decreto regulamentador, IN e lei; depois a pontuação', () => {
+  const cfg = prepararConfig({ normas: {
+    lei1: { grupo: 'lei' }, lei2: { grupo: 'lei' }, in1: { grupo: 'in' }, in2: { grupo: 'in' },
+    dec1: { grupo: 'decreto_reg' }, res: {}, conama: { grupo: 'conama_cema' }, cema: { grupo: 'conama_cema' },
+  }, sinonimos: {} });
+  const item = (slug) => ({ legislacao_slug: slug, ambito_citado: ['x'], _cobertura: 1 });
+  const ordem = (...slugs) => primeirosPorTipo(slugs.map(item), cfg).map((x) => x.legislacao_slug);
+  // só leis e INs: 1º lei, 2º IN, depois a ordem da pontuação
+  assert.deepEqual(ordem('res', 'lei2', 'in2', 'lei1', 'in1'), ['lei2', 'in2', 'res', 'lei1', 'in1']);
+  // decreto, IN e lei: 1º decreto, 2º IN, 3º lei
+  assert.deepEqual(ordem('lei1', 'in1', 'res', 'dec1', 'lei2'), ['dec1', 'in1', 'lei1', 'res', 'lei2']);
+  // decreto e lei, sem IN: 1º decreto, 2º lei
+  assert.deepEqual(ordem('lei1', 'res', 'dec1'), ['dec1', 'lei1', 'res']);
+  // nenhum dos três: CONAMA e CEMA primeiro, na ordem que tinham
+  assert.deepEqual(ordem('res', 'cema', 'conama'), ['cema', 'conama', 'res']);
+});
+
+test('primeiros lugares por tipo valem só no grupo de maior cobertura da pergunta', () => {
+  const cfg = prepararConfig({ normas: { lei: { grupo: 'lei' }, inManancial: { grupo: 'in' } }, sinonimos: {} });
+  const lista = [
+    { legislacao_slug: 'inManancial', ambito_citado: ['loteamento manancial'], _cobertura: 2 },
+    { legislacao_slug: 'lei', ambito_citado: ['loteamento'], _cobertura: 1 },
+  ];
+  assert.deepEqual(primeirosPorTipo(lista, cfg).map((x) => x.legislacao_slug), ['inManancial', 'lei']);
 });
