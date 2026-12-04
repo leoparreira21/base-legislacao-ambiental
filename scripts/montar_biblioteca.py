@@ -12,11 +12,33 @@ import csv
 import json
 import shutil
 import subprocess
+import re
 import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 USOS = {'norma', 'dispositivo', 'ambos'}
+LEIS = {'lei', 'lei-complementar', 'decreto-lei'}
+
+
+def grupo_da_norma(arquivo):
+    """Grupo da norma para a ordem dos primeiros lugares da busca por sentido (decisão de Leo,
+    04/12/2026): "decreto_reg" (decreto que regulamenta lei, pelo campo regulamenta), "lei"
+    (lei, lei complementar, decreto-lei), "in" (instrução normativa), "conama_cema" (resoluções
+    do CONAMA e do CEMA) ou "outra"."""
+    texto = arquivo.read_text(encoding='utf-8')
+    fm = texto[4:texto.find('\n---', 4)] if texto.startswith('---\n') else ''
+    campo = lambda nome: (re.search(rf'^{nome}:\s*(.*)$', fm, re.M) or [None, ''])[1]
+    tipo, slug = campo('tipo').strip().strip('"'), arquivo.stem
+    if tipo == 'decreto' and re.search(r'\[\[(lei|decreto-lei)-', campo('regulamenta')):
+        return 'decreto_reg'
+    if tipo in LEIS:
+        return 'lei'
+    if tipo == 'instrucao-normativa':
+        return 'in'
+    if slug.startswith(('resolucao-conama-', 'resolucao-cema-')):
+        return 'conama_cema'
+    return 'outra'
 
 
 def config_sentido(destino):
@@ -26,6 +48,7 @@ def config_sentido(destino):
     norma inteira), "dispositivo" (resultado é o dispositivo; normas gerais) ou "ambos".
     ambito: expressões do tema da norma, de consultas/ambitos.json mais as da planilha.
     sinonimos: consultas/sinonimos.json, os mesmos da busca do site.
+    grupo: tipo da norma para a ordem dos primeiros lugares (grupo_da_norma); ausente = "outra".
     """
     consultas = RAIZ / 'consultas'
     ambitos = json.loads((consultas / 'ambitos.json').read_text(encoding='utf-8'))['ambitos']
@@ -40,6 +63,10 @@ def config_sentido(destino):
             normas[linha['slug']] = {'uso': uso, 'ambito': list(dict.fromkeys(ambitos.get(linha['slug'], []) + extra))}
     for slug, expr in ambitos.items():  # setorial que ainda não está na planilha
         normas.setdefault(slug, {'uso': 'norma', 'ambito': expr})
+    for arquivo in sorted((RAIZ / 'normas').glob('*.md')):
+        grupo = grupo_da_norma(arquivo)
+        if grupo != 'outra':
+            normas.setdefault(arquivo.stem, {'uso': 'ambos', 'ambito': []})['grupo'] = grupo
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(json.dumps({'normas': normas, 'sinonimos': sinonimos}, ensure_ascii=False), encoding='utf-8')
 
