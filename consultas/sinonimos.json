@@ -305,6 +305,13 @@
   "dermatologica": [
    "servico saude",
    "estabelecimento saude"
+  ],
+  "rede publica": [
+   "rede esgoto",
+   "rede coletora esgoto",
+   "rede agua",
+   "rede eletrica",
+   "distribuicao energia"
   ]
  }
 }

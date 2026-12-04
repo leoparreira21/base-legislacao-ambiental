@@ -10,7 +10,8 @@ clinica veterinaria;"instrucao-normativa-iat-11-2026 ; portaria-iap-26-2006";;;"
 estudio de tatuagem;rdc-anvisa-222-2018;;;cenário: Estúdio de tatuagem com perfurocortantes.;casos-auditoria.json (tatuagem), revisar
 industria renovacao;instrucao-normativa-iat-65-2025;;;cenário: Indústria em RLO com resíduos, efluente e emissões.;casos-auditoria.json (industria-rlo), revisar
 fecularia;instrucao-normativa-iat-65-2025;;;cenário: Fecularia com lançamento de águas de lavagem segregadas e/ou sem segregação.;casos-auditoria.json (mandioca), revisar
-rede publica;instrucao-normativa-iat-65-2025;;;cenário: Indústria pretende lançar efluente tratado em galeria pluvial.;casos-auditoria.json (industria-galeria), revisar
+rede publica;"instrucao-normativa-iat-37-2025 ; instrucao-normativa-iat-34-2026";;;"Leo (04/12/2026): ""rede pública"" é rede de esgoto, de abastecimento de água ou elétrica; havendo instrução normativa, ela vem primeiro (IN IAT 37/2025: esgoto e água; IN IAT 34/2026: energia).";casos-auditoria.json (industria-galeria), revisar
+lancamento de efluente industrial tratado na rede publica;instrucao-normativa-iat-65-2025;;;cenário: Indústria pretende lançar efluente tratado em galeria pluvial. | Leo (04/12/2026): havendo instrução normativa, ela vem antes da norma geral (CONAMA 430/2011).;casos-auditoria.json (industria-galeria), revisar
 renovacao industria;instrucao-normativa-iat-65-2025;;;cenário: Indústria quer ampliar durante a renovação.;casos-auditoria.json (industria-ampliacao), revisar
 estacionamento caminhoes;instrucao-normativa-iat-25-2025;;;cenário: Pátio de caminhões com carga perigosa e lavagem, renovando LO.;casos-auditoria.json (patio-rlo), revisar
 defensivos agricolas;instrucao-normativa-iat-28-2025;;;cenário: Distribuidora de agrotóxicos em renovação com estoque e resíduos.;casos-auditoria.json (agrotoxicos-rlo), revisar
