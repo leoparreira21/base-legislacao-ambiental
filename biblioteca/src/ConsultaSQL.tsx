@@ -25,7 +25,7 @@ type NormaSentido = {
   nota: number | null
   ambito_citado?: string[] // expressões do âmbito da norma citadas na pergunta
   via_termo_geral?: boolean // citada por um termo específico do termo geral digitado (hierarquia.json)
-  por_palavra?: { posicao: number; ocorrencias: number } | null // também achada pela busca por palavra (híbrida)
+  por_palavra?: { posicao: number | null; ocorrencias: number; na_sumula?: boolean } | null // também achada pela busca por palavra (híbrida)
   total_dispositivos: number
   dispositivos: Sugestao[]
 }
@@ -405,7 +405,12 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
                           {n.via_termo_geral ? 'termo específico' : 'âmbito'}: {n.ambito_citado.join(', ')}
                         </span>
                       )}
-                      {n.por_palavra && (
+                      {n.por_palavra?.na_sumula && (
+                        <span className="ml-1 mt-0.5 inline-block rounded bg-primary/15 px-1.5 text-[10px] font-semibold text-primary" title="Todos os termos digitados estão na súmula: pesa muito mais na ordem">
+                          termos na súmula
+                        </span>
+                      )}
+                      {!!n.por_palavra?.ocorrencias && (
                         <span className="ml-1 mt-0.5 inline-block rounded border border-primary/30 px-1.5 text-[10px] text-primary" title="Também achada pela busca por palavra (todos os termos digitados); a ordem junta as duas buscas">
                           palavra: {n.por_palavra.ocorrencias} {n.por_palavra.ocorrencias === 1 ? 'dispositivo' : 'dispositivos'}
                         </span>

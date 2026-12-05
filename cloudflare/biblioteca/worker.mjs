@@ -299,6 +299,11 @@ const TOPK_NORMAS = 50;                // normas lidas do índice
 const RRF_K = 60;
 const TOPK_PALAVRA = 50;               // normas lidas da busca por palavra para o RRF
 const ENTRAM_POR_PALAVRA = 10;         // as primeiras normas da busca por palavra entram no resultado
+// Súmula (Leo, 05/12/2026): na parte da busca por palavra, a correspondência na súmula (ementa)
+// vale muito mais que nos dispositivos. Norma com todos os termos digitados na súmula forma uma
+// terceira lista no RRF, com peso PESO_SUMULA, e entra no resultado.
+const PESO_SUMULA = 3;
+const ENTRAM_POR_SUMULA = 10;
 const MAX_NORMAS_SENTIDO = 20;         // normas devolvidas
 const MAX_DISPOSITIVOS_POR_NORMA = 3;  // dispositivos mostrados abaixo de cada norma
 const MAX_DISPOSITIVOS_GERAIS = 10;    // dispositivos de normas gerais (uso "dispositivo")
@@ -770,11 +775,30 @@ async function notasDasNormas(env, vetor, hits, ids) {
 // Fusão das duas listas de normas: por sentido (ordem da nota da súmula) e por palavra (ordem do
 // BM25 do melhor dispositivo). A busca por palavra exige todos os termos (critério fixo); se falhar
 // ou não houver termo, a fusão fica só com o sentido.
+// Normas cuja súmula (ementa) tem todos os termos digitados (pelo radical, sem as palavras vazias),
+// da súmula mais curta (mais focada no assunto) para a mais longa.
+export async function normasPelaSumula(env, q, filtros) {
+  const termos = [...new Set(radicais(q))];
+  if (!termos.length) return [];
+  const f = whereFiltrosNorma(filtros);
+  const { results } = await env.DB.prepare(`SELECT l.id, l.ementa FROM legislacoes l WHERE l.ementa IS NOT NULL${f.sql}`).bind(...f.args).all();
+  return results
+    .filter((r) => { const w = new Set(radicais(r.ementa)); return termos.every((t) => w.has(t)); })
+    .sort((a, b) => String(a.ementa).length - String(b.ementa).length);
+}
+
 export async function fusaoHibrida(env, q, filtros, hitsNormas) {
   const rrf = new Map();
   const somar = (id, pos) => rrf.set(id, (rrf.get(id) ?? 0) + 1 / (RRF_K + pos));
   [...hitsNormas].sort((a, b) => b.nota - a.nota).forEach((h, i) => somar(h.id, i + 1));
   const palavra = new Map();
+  try {
+    const sumula = await normasPelaSumula(env, q, filtros);
+    sumula.forEach((n, i) => {
+      rrf.set(n.id, (rrf.get(n.id) ?? 0) + PESO_SUMULA / (RRF_K + i + 1));
+      if (i < ENTRAM_POR_SUMULA) palavra.set(n.id, { posicao: null, ocorrencias: 0, na_sumula: true });
+    });
+  } catch { /* sem a súmula, ficam as outras listas */ }
   const consulta = montarConsulta(q, 'simples');
   if (consulta) {
     try {
@@ -782,7 +806,8 @@ export async function fusaoHibrida(env, q, filtros, hitsNormas) {
       r.normas.forEach((n, i) => {
         if (n.legislacao_id == null) return;
         somar(n.legislacao_id, i + 1);
-        if (i < ENTRAM_POR_PALAVRA) palavra.set(n.legislacao_id, { posicao: i + 1, ocorrencias: n.ocorrencias });
+        const naSumula = palavra.get(n.legislacao_id)?.na_sumula ?? false;
+        if (i < ENTRAM_POR_PALAVRA || naSumula) palavra.set(n.legislacao_id, { posicao: i + 1, ocorrencias: n.ocorrencias, na_sumula: naSumula });
       });
     } catch { /* sem a busca por palavra, fica a por sentido */ }
   }
