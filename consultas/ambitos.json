@@ -1044,6 +1044,7 @@
    "spiq",
    "spcq"
   ],
-  "instrucao-normativa-ibama-10-2026": ["peixe leao", "pterois", "especie exotica invasora", "peixe marinho exotico", "bioinvasao", "controle de especie exotica", "pesca de controle", "erradicacao de especie invasora"]
+  "instrucao-normativa-ibama-10-2026": ["peixe leao", "pterois", "especie exotica invasora", "peixe marinho exotico", "bioinvasao", "controle de especie exotica", "pesca de controle", "erradicacao de especie invasora"],
+  "resolucao-conama-401-2008": ["pilhas e baterias", "pilha portatil", "pilha botao", "bateria chumbo acido", "bateria niquel cadmio", "acumulador portatil", "descarte de pilhas", "logistica reversa de pilhas e baterias", "fabricacao de pilhas e baterias", "importacao de pilhas e baterias", "reciclagem de baterias"]
  }
 }
