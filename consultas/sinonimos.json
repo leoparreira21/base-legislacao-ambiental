@@ -1,166 +1,51 @@
 {
- "_leia": "Sinônimos da busca do site. Quando a busca contém a chave, os termos da lista também contam, com peso menor. Escreva sem acento.",
+ "_leia": "Equivalências: termos de mesmo valor semântico (um vale pelo outro, com o mesmo peso, nos dois sentidos). Só entram aqui siglas, variantes de grafia e termos que Leo declarou equivalentes. Termo geral → específico, termos irmãos e termos relacionados ficam em hierarquia.json. Escreva sem acento.",
  "sinonimos": {
-  "clinica": [
-   "servico saude",
-   "estabelecimento saude"
+  "residuo perigoso": [
+   "residuo classe 1",
+   "residuo classe i"
   ],
-  "consultorio": [
-   "servico saude",
-   "estabelecimento saude"
-  ],
-  "odontologica": [
-   "servico saude",
-   "odontologico"
-  ],
-  "hospital": [
-   "servico saude",
-   "estabelecimento saude"
-  ],
-  "laboratorio": [
-   "servico saude",
-   "analise clinica"
-  ],
-  "veterinaria": [
-   "servico saude",
-   "animal"
-  ],
-  "farmacia": [
-   "servico saude",
-   "medicamento"
-  ],
-  "exame": [
-   "servico saude",
-   "diagnostico"
-  ],
-  "raio x": [
-   "radiologia",
-   "revelador",
-   "fixador",
-   "imagem"
-  ],
-  "perfurocortante": [
-   "grupo e",
-   "rss"
-  ],
-  "revelador": [
-   "fixador",
-   "grupo b",
-   "quimico"
-  ],
-  "residuo servico saude": [
-   "rss",
-   "pgrss",
-   "grupo a",
-   "grupo b",
-   "grupo e"
-  ],
-  "fecularia": [
-   "mandioca",
-   "fecula",
-   "amido"
-  ],
-  "mandioca": [
-   "fecularia",
-   "fecula",
-   "farinha"
-  ],
-  "defensivo": [
-   "agrotoxico"
+  "loteamento": [
+   "desmembramento",
+   "parcelamento solo"
   ],
   "agrotoxico": [
    "defensivo",
+   "defensivo agricola",
    "fitossanitario",
    "agroquimico"
   ],
-  "esgoto": [
-   "efluente sanitario",
-   "efluente",
-   "rede coletora"
+  "servico saude": [
+   "estabelecimento saude"
   ],
-  "efluente": [
-   "lancamento",
-   "esgoto",
-   "despejo"
+  "residuo servico saude": [
+   "rss"
   ],
-  "poco": [
-   "agua subterranea",
-   "outorga",
-   "captacao",
-   "poco tubular"
+  "perfurocortante": [
+   "grupo e"
   ],
-  "lixo": [
-   "residuo solido",
-   "rejeito"
+  "karst": [
+   "carste",
+   "carstico"
   ],
-  "entulho": [
-   "residuo construcao civil",
-   "pgrcc"
+  "app": [
+   "preservacao permanente"
   ],
-  "oficina": [
-   "manutencao",
-   "reparacao",
-   "mecanica"
+  "uc": [
+   "unidade conservacao"
   ],
-  "lava jato": [
-   "lavagem veiculo"
+  "chorume": [
+   "lixiviado",
+   "percolado"
   ],
-  "lavagem": [
-   "lavagem veiculo",
-   "agua residuaria"
+  "ete": [
+   "estacao tratamento esgoto"
   ],
-  "posto combustivel": [
-   "combustivel",
-   "tanque",
-   "armazenamento subterraneo"
+  "mtr": [
+   "manifesto transporte residuo"
   ],
-  "frigorifico": [
-   "abate",
-   "abatedouro",
-   "carne"
-  ],
-  "abatedouro": [
-   "abate",
-   "frigorifico"
-  ],
-  "laticinio": [
-   "leite",
-   "soro"
-  ],
-  "caldeira": [
-   "emissao atmosferica",
-   "combustao",
-   "fonte fixa"
-  ],
-  "chamine": [
-   "emissao atmosferica",
-   "fonte fixa"
-  ],
-  "fumaca": [
-   "emissao atmosferica",
-   "material particulado"
-  ],
-  "poeira": [
-   "material particulado",
-   "emissao fugitiva"
-  ],
-  "ruido": [
-   "som",
-   "acustico",
-   "sonoro"
-  ],
-  "renovacao": [
-   "rlo",
-   "prorrogacao"
-  ],
-  "licenca": [
-   "licenciamento"
-  ],
-  "licenciamento": [
-   "licenca"
-  ],
-  "rlo": [
-   "renovacao licenca operacao"
+  "container": [
+   "conteiner"
   ],
   "lo": [
    "licenca operacao"
@@ -174,80 +59,27 @@
   "las": [
    "licenca ambiental simplificada"
   ],
-  "manancial": [
-   "ada",
-   "aid",
-   "aii",
-   "abastecimento publico"
+  "rlo": [
+   "renovacao licenca operacao"
   ],
-  "karst": [
-   "carste",
-   "carstico"
+  "licenca": [
+   "licenciamento"
   ],
-  "carste": [
-   "karst",
-   "carstico"
+  "lava jato": [
+   "lavagem veiculo"
   ],
-  "app": [
-   "preservacao permanente"
+  "lixo": [
+   "residuo solido"
   ],
-  "uc": [
-   "unidade conservacao"
-  ],
-  "chorume": [
-   "lixiviado",
-   "percolado"
-  ],
-  "fossa": [
-   "sumidouro",
-   "tanque septico",
-   "infiltracao"
-  ],
-  "ete": [
-   "estacao tratamento esgoto",
-   "tratamento efluente"
-  ],
-  "mtr": [
-   "manifesto transporte residuo"
-  ],
-  "container": [
-   "conteiner",
-   "patio container"
-  ],
-  "caminhao": [
-   "patio caminhao",
-   "veiculo pesado"
+  "entulho": [
+   "residuo construcao civil"
   ],
   "oleo usado": [
-   "oleo lubrificante",
-   "olur",
-   "oleos graxas"
-  ],
-  "oleo": [
-   "oleos graxas",
-   "separador agua oleo"
-  ],
-  "gerenciamento residuo": [
-   "pgrs",
-   "pgrss",
-   "plano gerenciamento"
+   "oleo lubrificante usado",
+   "olur"
   ],
   "industria": [
-   "industrial",
-   "empreendimento industrial"
-  ],
-  "agua": [
-   "abastecimento",
-   "captacao",
-   "recurso hidrico"
-  ],
-  "poluicao": [
-   "impacto ambiental",
-   "degradacao"
-  ],
-  "aterro": [
-   "disposicao final",
-   "destinacao final"
+   "industrial"
   ],
   "gado leiteiro": [
    "bovinocultura leite"
@@ -258,53 +90,15 @@
   "criacao de gado": [
    "bovinocultura"
   ],
-  "loteamento": [
-   "desmembramento",
-   "parcelamento solo"
+  "esgoto": [
+   "esgoto sanitario",
+   "efluente sanitario"
   ],
-  "desmembramento": [
-   "loteamento",
-   "parcelamento solo"
+  "fossa septica": [
+   "tanque septico"
   ],
-  "parcelamento solo": [
-   "loteamento",
-   "desmembramento"
-  ],
-  "ambulatorio": [
-   "servico saude",
-   "estabelecimento saude"
-  ],
-  "ambulatorial": [
-   "servico saude",
-   "estabelecimento saude"
-  ],
-  "posto saude": [
-   "servico saude",
-   "estabelecimento saude"
-  ],
-  "posto assistencia medica": [
-   "servico saude",
-   "estabelecimento saude"
-  ],
-  "pronto atendimento": [
-   "servico saude",
-   "estabelecimento saude"
-  ],
-  "psicotecnico": [
-   "servico saude",
-   "estabelecimento saude"
-  ],
-  "exame admissional": [
-   "servico saude",
-   "estabelecimento saude"
-  ],
-  "oftalmologica": [
-   "servico saude",
-   "estabelecimento saude"
-  ],
-  "dermatologica": [
-   "servico saude",
-   "estabelecimento saude"
+  "poco": [
+   "poco tubular"
   ]
  }
 }

@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button'
 import { Search, X } from 'lucide-react'
 import type { ReactNode } from 'react'
 import RotuloDispositivo from './RotuloDispositivo'
+import CalibrarTermos from './CalibrarTermos'
 import { buscarDispositivos, carregarFiltros, parametrosBusca } from './consulta'
 import { acharMarcas, prepararTermos } from './marcas'
 import type { ConsultaPublicada, Filtros, ModoConsulta, ParametrosConsulta, Resultado } from './consulta'
@@ -23,11 +24,14 @@ type NormaSentido = {
   legislacao_ementa: string | null
   nota: number | null
   ambito_citado?: string[] // expressões do âmbito da norma citadas na pergunta
+  via_termo_geral?: boolean // citada por um termo específico do termo geral digitado (hierarquia.json)
+  por_palavra?: { posicao: number; ocorrencias: number } | null // também achada pela busca por palavra (híbrida)
   total_dispositivos: number
   dispositivos: Sugestao[]
 }
 // normas: de tema definido (uma linha por norma); gerais: dispositivos de normas gerais
-type RespostaSentido = { normas: NormaSentido[]; gerais: Sugestao[] }
+// termos: sugestões de pesquisa (termo geral, irmãos e relacionados), fora do resultado
+type RespostaSentido = { normas: NormaSentido[]; gerais: Sugestao[]; termos: string[] }
 // "sentido" é só da faixa: o leitor e o localizador continuam com simples/avançada
 type ModoFaixa = ModoConsulta | 'sentido'
 
@@ -120,6 +124,16 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
   const [sugestoes, setSugestoes] = useState<RespostaSentido | null>(null)
   const [erro, setErro] = useState('')
   const [carregando, setCarregando] = useState(false)
+  // Calibração de termos: só para Leo. Abrir a biblioteca com ?calibrar=<token das lacunas> guarda o
+  // token neste navegador; ?calibrar=sair o apaga.
+  const [tokenCalibrar] = useState(() => {
+    try {
+      const p = new URLSearchParams(window.location.search).get('calibrar')
+      if (p === 'sair') { localStorage.removeItem('biblioteca-calibrar'); return '' }
+      if (p) { localStorage.setItem('biblioteca-calibrar', p); return p }
+      return localStorage.getItem('biblioteca-calibrar') ?? ''
+    } catch { return '' }
+  })
   const [abertos, setAbertos] = useState<Record<string, Resultado[] | 'carregando'>>({})
   const campo = useRef<HTMLInputElement>(null)
   const requisicao = useRef<AbortController | null>(null)
@@ -204,7 +218,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
         const d = await r.json().catch(() => ({ erro: `Erro ${r.status} no servidor.` }))
         if (!r.ok || d.erro) throw new Error(d.erro || `Erro ${r.status} no servidor.`)
         if (controle.signal.aborted) return
-        setSugestoes({ normas: (d.normas ?? []) as NormaSentido[], gerais: (d.dispositivos_gerais ?? []) as Sugestao[] })
+        setSugestoes({ normas: (d.normas ?? []) as NormaSentido[], gerais: (d.dispositivos_gerais ?? []) as Sugestao[], termos: (d.sugestoes_pesquisa ?? []) as string[] })
         setFeita(parametros(termo))
         setTermos([])
         return
@@ -320,6 +334,9 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
   useEffect(() => { aoMudarResultados?.(temResultados) }, [temResultados])
   const resultados = (
       <section aria-label="Resultados da consulta" className="min-h-0 flex-1 overflow-y-auto" aria-live="polite">
+        {tokenCalibrar && feita && !carregando && !erro && (res || sugestoes) && (
+          <CalibrarTermos key={`${modo}|${feita.q}`} pergunta={feita.q} modo={modo} token={tokenCalibrar} />
+        )}
         {res && (
           <p className="border-b px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
             {visiveis.length} norma{visiveis.length === 1 ? '' : 's'} · {totalDispositivos} dispositivo{totalDispositivos === 1 ? '' : 's'}
@@ -342,6 +359,22 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
             <p className="px-3 pt-1.5 text-[11px] leading-snug text-muted-foreground">
               Sugestões por semelhança de sentido, não por palavra: confira o texto antes de usar.
             </p>
+            {sugestoes.termos.length > 0 && (
+              <div aria-label="Pesquisar também" className="flex flex-wrap items-center gap-1.5 px-3 pt-2">
+                <span className="text-[11px] text-muted-foreground">Pesquisar também:</span>
+                {sugestoes.termos.map((t) => (
+                  <button
+                    key={t}
+                    type="button"
+                    onClick={() => { setQ(t); buscar(undefined, t) }}
+                    className="rounded-full border border-primary/40 px-2 py-0.5 text-[11px] text-primary hover:bg-primary/10"
+                    title="Termo relacionado (termo geral, irmão ou associado): não entra no resultado desta busca"
+                  >
+                    {t}
+                  </button>
+                ))}
+              </div>
+            )}
             {!normasVis.length && !geraisVis.length && (
               <p className="px-3 py-3 text-sm text-muted-foreground">
                 Nenhuma sugestão passou da nota mínima{filtrosAtivos ? ' nesses filtros' : ''}. Pode ser uma lacuna da base; tente também a consulta simples.
@@ -368,8 +401,13 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
                         )}
                       </span>
                       {!!n.ambito_citado?.length && (
-                        <span className="mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title="A pergunta cita o âmbito desta norma (consultas/ambitos.json)">
-                          âmbito: {n.ambito_citado.join(', ')}
+                        <span className="mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title={n.via_termo_geral ? 'A pergunta cita um termo geral e esta norma trata de um termo específico dele (consultas/hierarquia.json)' : 'A pergunta cita o âmbito desta norma (consultas/ambitos.json)'}>
+                          {n.via_termo_geral ? 'termo específico' : 'âmbito'}: {n.ambito_citado.join(', ')}
+                        </span>
+                      )}
+                      {n.por_palavra && (
+                        <span className="ml-1 mt-0.5 inline-block rounded border border-primary/30 px-1.5 text-[10px] text-primary" title="Também achada pela busca por palavra (todos os termos digitados); a ordem junta as duas buscas">
+                          palavra: {n.por_palavra.ocorrencias} {n.por_palavra.ocorrencias === 1 ? 'dispositivo' : 'dispositivos'}
                         </span>
                       )}
                       {ementa && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-muted-foreground">{ementa}</span>}

@@ -1,0 +1,219 @@
+{
+ "_leia": "Relações entre termos que NÃO são equivalência (decisão de Leo, 05/12/2026). termos_gerais: termo geral → termos específicos. A busca desce (de cima para baixo): quem digita o termo geral recebe também as normas dos específicos, abaixo das normas do próprio termo geral; os específicos não se puxam entre si (são irmãos) e não trazem as normas do termo geral. relacionados: termos associados que só aparecem como sugestão de pesquisa. Quem digita um termo específico recebe como sugestão (sem entrar no resultado) o termo geral, os irmãos e os relacionados. excecoes_sobe: exceções decididas por Leo em que o termo específico traz para o resultado as normas do termo geral. Escreva sem acento.",
+ "termos_gerais": {
+  "insumo agricola": [
+   "agrotoxico",
+   "fertilizante",
+   "graos"
+  ],
+  "rede publica": [
+   "rede esgoto",
+   "rede coletora esgoto",
+   "rede agua",
+   "rede eletrica",
+   "distribuicao energia"
+  ],
+  "servico saude": [
+   "clinica",
+   "consultorio",
+   "hospital",
+   "laboratorio",
+   "farmacia",
+   "clinica veterinaria",
+   "clinica odontologica",
+   "ambulatorio",
+   "posto saude",
+   "pronto atendimento"
+  ],
+  "residuo servico saude": [
+   "grupo a",
+   "grupo b",
+   "grupo e"
+  ],
+  "radiologia": [
+   "raio x"
+  ],
+  "disposicao final efluente": [
+   "sumidouro",
+   "vala infiltracao"
+  ],
+  "disposicao final": [
+   "aterro"
+  ],
+  "efluente": [
+   "esgoto",
+   "efluente industrial"
+  ],
+  "renovacao": [
+   "rlo"
+  ],
+  "lavagem": [
+   "lavagem veiculo"
+  ],
+  "emissao atmosferica": [
+   "fonte fixa",
+   "material particulado"
+  ],
+  "fonte fixa": [
+   "caldeira",
+   "chamine"
+  ],
+  "material particulado": [
+   "poeira",
+   "fumaca"
+  ],
+  "plano gerenciamento residuo": [
+   "pgrs",
+   "pgrss"
+  ]
+ },
+ "relacionados": {
+  "manancial": [
+   "ada",
+   "aid",
+   "aii",
+   "abastecimento publico"
+  ],
+  "fecularia": [
+   "mandioca",
+   "fecula",
+   "amido"
+  ],
+  "mandioca": [
+   "fecularia",
+   "fecula",
+   "farinha"
+  ],
+  "poco": [
+   "agua subterranea",
+   "outorga",
+   "captacao"
+  ],
+  "esgoto": [
+   "rede coletora"
+  ],
+  "efluente": [
+   "lancamento",
+   "despejo"
+  ],
+  "oficina": [
+   "manutencao",
+   "reparacao",
+   "mecanica"
+  ],
+  "lavagem": [
+   "agua residuaria"
+  ],
+  "posto combustivel": [
+   "combustivel",
+   "tanque",
+   "armazenamento subterraneo"
+  ],
+  "frigorifico": [
+   "abate",
+   "abatedouro",
+   "carne"
+  ],
+  "abatedouro": [
+   "abate",
+   "frigorifico"
+  ],
+  "laticinio": [
+   "leite",
+   "soro"
+  ],
+  "caldeira": [
+   "emissao atmosferica",
+   "combustao"
+  ],
+  "ruido": [
+   "som",
+   "acustico",
+   "sonoro"
+  ],
+  "renovacao": [
+   "prorrogacao"
+  ],
+  "fossa septica": [
+   "sumidouro",
+   "infiltracao"
+  ],
+  "container": [
+   "patio container"
+  ],
+  "caminhao": [
+   "patio caminhao",
+   "veiculo pesado"
+  ],
+  "oleo": [
+   "oleos graxas",
+   "separador agua oleo"
+  ],
+  "agua": [
+   "abastecimento",
+   "captacao",
+   "recurso hidrico"
+  ],
+  "poluicao": [
+   "impacto ambiental",
+   "degradacao"
+  ],
+  "revelador": [
+   "fixador"
+  ],
+  "laboratorio": [
+   "analise clinica"
+  ],
+  "farmacia": [
+   "medicamento"
+  ],
+  "exame": [
+   "diagnostico"
+  ],
+  "entulho": [
+   "pgrcc"
+  ],
+  "deposito rural": [
+   "agrotoxico",
+   "fertilizante",
+   "graos",
+   "insumo agricola"
+  ]
+ },
+ "excecoes_sobe": {
+  "_motivo": "Leo (01/12/2026): exames complementares (CNAE 8630-5/02) trazem as normas de serviço de saúde, na ordem Portaria IAP 26/2006, RDC 222/2018, SEMA/SESA 2/2005, NR-32; vale para os descritores da subclasse (consultas/cnae.json).",
+  "exames complementares": [
+   "servico saude"
+  ],
+  "exame admissional": [
+   "servico saude"
+  ],
+  "psicotecnico": [
+   "servico saude"
+  ],
+  "posto assistencia medica": [
+   "servico saude"
+  ],
+  "posto saude": [
+   "servico saude"
+  ],
+  "pronto atendimento": [
+   "servico saude"
+  ],
+  "ambulatorio": [
+   "servico saude"
+  ],
+  "ambulatorial": [
+   "servico saude"
+  ],
+  "clinica oftalmologica": [
+   "servico saude"
+  ],
+  "clinica dermatologica": [
+   "servico saude"
+  ],
+  "clinica olhos": [
+   "servico saude"
+  ]
+ }
+}
