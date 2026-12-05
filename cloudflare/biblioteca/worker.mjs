@@ -386,25 +386,109 @@ export function prepararConfig(bruta = {}) {
   for (const [slug, n] of Object.entries(normas)) {
     if (n.uso !== 'dispositivo' && n.ambito?.length) setores[slug] = n.ambito.map((rot) => ({ rot, t: radicais(rot) })).filter((p) => p.t.length);
   }
-  const sinonimos = Object.entries(bruta.sinonimos ?? {}).map(([chave, alts]) => ({ chave: radicais(chave), alts: alts.flatMap(radicais) }));
+  const frase = (t) => ({ rot: t, t: radicais(t) });
+  // Equivalências (sinonimos.json): cada chave e as suas alternativas formam um grupo; vale nos dois sentidos.
+  const equivalencias = Object.entries(bruta.sinonimos ?? {}).filter(([k]) => !k.startsWith('_'))
+    .map(([chave, alts]) => [chave, ...alts].map(frase).filter((f) => f.t.length));
+  // Hierarquia, relacionados e exceções (hierarquia.json)
+  const h = bruta.hierarquia ?? {};
+  const gerais = Object.fromEntries(Object.entries(h.termos_gerais ?? {}).filter(([k]) => !k.startsWith('_')));
+  const relacionados = Object.fromEntries(Object.entries(h.relacionados ?? {}).filter(([k]) => !k.startsWith('_')));
+  const excecoes = Object.fromEntries(Object.entries(h.excecoes_sobe ?? {}).filter(([k]) => !k.startsWith('_')));
+  const descendentes = (g, vistos = new Set()) => (gerais[g] ?? []).flatMap((f) => (vistos.has(f) ? [] : (vistos.add(f), [f, ...descendentes(f, vistos)])));
+  const pais = {};
+  for (const [g, filhos] of Object.entries(gerais)) for (const f of filhos) (pais[f] ??= []).push(g);
+  // compatibilidade: a lista antiga de sinônimos (chave → alternativas)
+  const sinonimos = equivalencias.flatMap((grupo) => grupo.map((f) => ({ chave: f.t, alts: grupo.filter((o) => o !== f).flatMap((o) => o.t) })));
   return {
     usoDe: (slug) => normas[slug]?.uso ?? 'ambos',
     ambitoDe: (slug) => normas[slug]?.ambito ?? [],
     grupoDe: (slug) => normas[slug]?.grupo ?? 'outra',
-    setores, sinonimos,
+    setores, sinonimos, equivalencias,
+    gerais: Object.keys(gerais).map((g) => ({ termo: g, t: radicais(g), filhos: descendentes(g).map(frase) })),
+    pais, irmaos: (f) => (pais[f] ?? []).flatMap((g) => gerais[g]).filter((x) => x !== f),
+    relacionados, excecoes: Object.entries(excecoes).map(([k, v]) => ({ t: radicais(k), gerais: v.map(frase) })),
+    termosConhecidos: [...new Set([...Object.keys(gerais), ...Object.values(gerais).flat(), ...Object.keys(relacionados)])].map(frase),
   };
 }
 
-// slug → expressões do âmbito que a pergunta cita
-export function ambitosCitados(q, cfg) {
-  const ref = new Set(radicais(q));
-  for (const s of cfg.sinonimos) if (s.chave.length && s.chave.every((w) => ref.has(w))) s.alts.forEach((w) => ref.add(w));
-  const citados = new Map();
-  for (const [slug, frases] of Object.entries(cfg.setores)) {
-    const achadas = frases.filter((p) => p.t.every((w) => ref.has(w))).map((p) => p.rot);
-    if (achadas.length) citados.set(slug, achadas);
+// Lê a pergunta pelas relações entre termos (decisão de Leo, 05/12/2026). Equivalências e termos
+// específicos valem pela expressão inteira, nunca palavra por palavra ("defensivo agricola" não
+// solta "agricola"):
+// - digitadas: palavras da pergunta;
+// - frasesEq: expressões equivalentes às que a pergunta traz, mais as das exceções que sobem;
+// - frasesDesc: termos específicos (e equivalentes deles) dos termos gerais que a pergunta cita;
+// - sugestoes: termo geral, irmãos e relacionados dos termos citados, que não entram no resultado.
+// Cada frase guarda as palavras digitadas que a trouxeram (de), para a cobertura.
+const contido = (t, conj) => t.length > 0 && t.every((w) => conj.has(w));
+// A expressão casa se cada palavra dela for digitada ou fizer parte de uma frase inteira contida nela.
+function casa(exprT, digitadas, frases) {
+  const usadas = frases.filter((f) => contido(f.t, new Set(exprT)));
+  const cobertas = new Set([...digitadas, ...usadas.flatMap((f) => f.t)]);
+  return exprT.every((w) => cobertas.has(w)) ? usadas : null;
+}
+export function analisarPergunta(q, cfg) {
+  const lista = radicais(q);
+  const digitadas = new Set(lista);
+  const frasesEq = [];
+  for (const grupo of cfg.equivalencias ?? []) {
+    const achada = grupo.find((f) => contido(f.t, digitadas));
+    if (achada) grupo.filter((f) => f !== achada).forEach((f) => frasesEq.push({ t: f.t, de: achada.t }));
   }
-  return citados;
+  const citado = (t) => casa(t, digitadas, frasesEq) !== null;
+  for (const e of cfg.excecoes ?? []) if (citado(e.t)) e.gerais.forEach((g) => frasesEq.push({ t: g.t, de: e.t }));
+  const frasesDesc = [];
+  for (const g of cfg.gerais ?? []) {
+    if (!citado(g.t)) continue;
+    for (const f of g.filhos) {
+      frasesDesc.push({ t: f.t, de: g.t });
+      for (const grupo of cfg.equivalencias ?? []) if (grupo.some((x) => x.rot === f.rot)) grupo.forEach((x) => frasesDesc.push({ t: x.t, de: g.t }));
+    }
+  }
+  const sugestoes = new Set();
+  for (const f of cfg.termosConhecidos ?? []) {
+    if (!citado(f.t)) continue;
+    for (const g of cfg.pais?.[f.rot] ?? []) sugestoes.add(g);
+    for (const i of cfg.irmaos?.(f.rot) ?? []) sugestoes.add(i);
+    for (const r of cfg.relacionados?.[f.rot] ?? []) sugestoes.add(r);
+  }
+  return { digitadas: lista, frasesEq, frasesDesc, citado, sugestoes: [...sugestoes].filter((t) => !citado(radicais(t))) };
+}
+
+// Palavras digitadas que a expressão explica: as próprias e as que trouxeram as frases usadas.
+function explicadas(exprT, a, frases) {
+  const usadas = casa(exprT, new Set(a.digitadas), frases) ?? [];
+  return new Set([...exprT.filter((w) => a.digitadas.includes(w)), ...usadas.flatMap((f) => f.de)]);
+}
+
+// slug → expressões do âmbito que a pergunta cita (diretamente ou por equivalência)
+export function ambitosCitados(q, cfg) {
+  return citacoesDaPergunta(q, cfg).diretos;
+}
+
+// Âmbito citado em dois níveis: diretos (termo digitado ou equivalente) e por descida (termo
+// específico de um termo geral digitado), mais as sugestões de pesquisa.
+export function citacoesDaPergunta(q, cfg) {
+  const a = analisarPergunta(q, cfg);
+  const dig = new Set(a.digitadas);
+  const todas = [...a.frasesEq, ...a.frasesDesc];
+  const diretos = new Map();
+  const descida = new Map();
+  for (const [slug, frases] of Object.entries(cfg.setores)) {
+    const achadas = frases.filter((p) => casa(p.t, dig, a.frasesEq) !== null).map((p) => p.rot);
+    if (achadas.length) { diretos.set(slug, achadas); continue; }
+    const porDescida = frases.filter((p) => (casa(p.t, dig, todas) ?? []).some((f) => a.frasesDesc.includes(f))).map((p) => p.rot);
+    if (porDescida.length) descida.set(slug, porDescida);
+  }
+  return { diretos, descida, sugestoes: a.sugestoes, analise: a };
+}
+
+// Cobertura de um conjunto de expressões citadas: quantas palavras digitadas elas explicam
+export function coberturaDaPergunta(exprs, a) {
+  const todas = [...a.frasesEq, ...a.frasesDesc];
+  const s = new Set();
+  for (const e of exprs) explicadas(radicais(e), a, todas).forEach((w) => s.add(w));
+  return s.size;
 }
 
 // Lida uma vez por isolate (renovada a cada 10 min); sem o arquivo, todas as normas viram "ambos"
@@ -591,8 +675,9 @@ async function normasPorId(env, ids, filtros, slugs = []) {
 // Depois dos primeiros lugares, o resto segue a ordem da lista (a pontuação).
 export function primeirosPorTipo(lista, cfg = prepararConfig()) {
   if (!lista.length) return lista;
-  const topo = lista[0].ambito_citado.length
-    ? lista.filter((x) => x.ambito_citado.length && x._cobertura === lista[0]._cobertura)
+  const nivel = (x) => x._nivel ?? (x.ambito_citado.length ? 2 : 0);
+  const topo = nivel(lista[0])
+    ? lista.filter((x) => nivel(x) === nivel(lista[0]) && x._cobertura === lista[0]._cobertura)
     : lista;
   const resto = lista.slice(topo.length);
   const grupo = (x) => cfg.grupoDe(x.legislacao_slug);
@@ -612,8 +697,11 @@ export function primeirosPorTipo(lista, cfg = prepararConfig()) {
 //   passa de NOTA_MINIMA_NORMA ou se têm dispositivo acima de NOTA_MINIMA. Ordem: âmbito
 //   citado primeiro (entre elas, a que cobre mais palavras da pergunta); depois a nota da
 //   norma (sem nota, ainda sem vetor, no fim); no empate, o melhor dispositivo.
-export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararConfig(), citados = new Map(), q = '') {
-  const daPergunta = new Set(radicais(q)); // a cobertura conta só palavras digitadas, não sinônimos
+export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararConfig(), citados = new Map(), q = '', descida = new Map()) {
+  // Cobertura: quantas palavras digitadas as expressões citadas explicam. Uma palavra que veio de
+  // equivalência ou de termo geral conta pela palavra digitada que a trouxe (o conceito, não o sinônimo).
+  const analise = analisarPergunta(q, cfg);
+  const cobertura = (exprs) => (q ? coberturaDaPergunta(exprs, analise) : new Set(exprs.flatMap(radicais)).size);
   const porNorma = new Map();
   for (const d of dispositivos) {
     if (!porNorma.has(d.legislacao_id)) porNorma.set(d.legislacao_id, []);
@@ -626,7 +714,9 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
     const disps = (porNorma.get(n.id) ?? []).sort((a, b) => b.nota - a.nota);
     const uso = cfg.usoDe(n.legislacao_slug);
     if (uso === 'dispositivo') { gerais.push(...disps); continue; }
-    const ambito = citados.get(n.legislacao_slug) ?? [];
+    const direto = citados.get(n.legislacao_slug) ?? [];
+    const ambito = direto.length ? direto : (descida.get(n.legislacao_slug) ?? []);
+    const nivel = direto.length ? 2 : ambito.length ? 1 : 0; // 2: termo digitado ou equivalente; 1: termo específico de um termo geral digitado
     if (!ambito.length && !disps.length && !(nota !== null && nota >= NOTA_MINIMA_NORMA)) continue;
     const { id, ...campos } = n;
     lista.push({
@@ -634,7 +724,9 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
       nota,
       uso,
       ambito_citado: ambito,
-      _cobertura: new Set(ambito.flatMap(radicais).filter((w) => !q || daPergunta.has(w))).size,
+      via_termo_geral: nivel === 1,
+      _nivel: nivel,
+      _cobertura: cobertura(ambito),
       link: `${n.legislacao_slug}.html`,
       total_dispositivos: disps.length,
       dispositivos: disps.slice(0, MAX_DISPOSITIVOS_POR_NORMA),
@@ -644,11 +736,12 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
   // citadas ("loteamento em manancial": a norma de manancial com "loteamento manancial" cobre 2
   // palavras e passa à frente da de loteamento, que cobre 1); no empate, a nota.
   const chave = (x) => (x.nota ?? -1);
-  lista.sort((a, b) => (b.ambito_citado.length > 0) - (a.ambito_citado.length > 0)
+  // Ordem: âmbito pelo termo digitado (ou equivalente), depois pela descida do termo geral, depois o resto.
+  lista.sort((a, b) => b._nivel - a._nivel
     || b._cobertura - a._cobertura
     || chave(b) - chave(a) || (b.dispositivos[0]?.nota ?? 0) - (a.dispositivos[0]?.nota ?? 0));
   const ordenada = primeirosPorTipo(lista, cfg);
-  return { normas: ordenada.map(({ _cobertura, ...x }) => x), dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
+  return { normas: ordenada.map(({ _cobertura, _nivel, ...x }) => x), dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
 }
 
 // Notas das normas para a pergunta: as do índice e, para as que ficaram fora do topK
@@ -665,21 +758,22 @@ async function notasDasNormas(env, vetor, hits, ids) {
 
 export async function buscarPorSentido(env, q, filtros) {
   const [cfg, vetor] = await Promise.all([lerConfigSentido(env), vetorDaPergunta(env, q)]);
-  const citados = ambitosCitados(q, cfg);
+  const { diretos: citados, descida, sugestoes } = citacoesDaPergunta(q, cfg);
   const [hitsNormas, hitsDisp] = await Promise.all([notasDeNormas(env, vetor), notasPorSentido(env, vetor, filtros)]);
   const dispositivos = await dispositivosPorId(env, hitsDisp.filter((n) => n.nota >= NOTA_MINIMA), filtros);
   const ids = [...new Set([
     ...hitsNormas.filter((h) => h.nota >= NOTA_MINIMA_NORMA).map((h) => h.id),
     ...dispositivos.map((d) => d.legislacao_id),
   ])];
-  const normas = await normasPorId(env, ids, filtros, [...citados.keys()]);
+  const normas = await normasPorId(env, ids, filtros, [...citados.keys(), ...descida.keys()]);
   const notaNorma = await notasDasNormas(env, vetor, hitsNormas, normas.map((n) => n.id));
-  const r = agruparPorNorma(normas, notaNorma, dispositivos, cfg, citados, q);
+  const r = agruparPorNorma(normas, notaNorma, dispositivos, cfg, citados, q, descida);
   const lista = r.normas.slice(0, MAX_NORMAS_SENTIDO);
   const gerais = r.dispositivos_gerais.slice(0, MAX_DISPOSITIVOS_GERAIS);
   return {
     nota_minima: NOTA_MINIMA, nota_minima_norma: NOTA_MINIMA_NORMA,
     total: lista.length + gerais.length, normas: lista, dispositivos_gerais: gerais,
+    sugestoes_pesquisa: sugestoes, // termo geral, irmãos e relacionados: só sugestão, fora do resultado
   };
 }
 
@@ -952,10 +1046,13 @@ async function api(request, env, url, ctx) {
     if (!tokenValido(token, env.LACUNAS_TOKEN)) return new Response('Não encontrado', { status: 404 });
     const q = String(url.searchParams.get('q') ?? '').trim();
     const filtros = lerFiltros(Object.fromEntries(url.searchParams));
-    let primeiras = [], normas = [], ambitos = {}, esperadas = [];
+    let primeiras = [], normas = [], ambitos = {}, esperadas = [], ambitosDescida = {}, sugestoesPesquisa = [];
     if (q) {
       const cfg = await lerConfigSentido(env);
-      ambitos = Object.fromEntries(ambitosCitados(q, cfg));
+      const cit = citacoesDaPergunta(q, cfg);
+      ambitos = Object.fromEntries(cit.diretos);
+      ambitosDescida = Object.fromEntries(cit.descida);
+      sugestoesPesquisa = cit.sugestoes;
       const vetor = await vetorDaPergunta(env, q);
       const n = Math.min(Math.max(parseInt(url.searchParams.get('n') ?? '10', 10) || 10, 1), TOPK_NORMAS);
       const [hitsNormas, hitsDisp] = await Promise.all([notasDeNormas(env, vetor, n), notasPorSentido(env, vetor, filtros, 5)]);
@@ -983,6 +1080,8 @@ async function api(request, env, url, ctx) {
     return Response.json({
       query: q, nota_minima: NOTA_MINIMA, nota_minima_norma: NOTA_MINIMA_NORMA, cobertura,
       ambitos_citados: ambitos,
+      ambitos_por_termo_geral: ambitosDescida,
+      sugestoes_pesquisa: sugestoesPesquisa,
       normas,
       esperadas,
       primeiras: primeiras.map((r) => ({ nota: r.nota, passa: r.nota >= NOTA_MINIMA, norma: r.legislacao_slug, dispositivo: r.dispositivo_rotulo, link: r.link, texto: String(r.dispositivo_texto ?? '').slice(0, 200) })),

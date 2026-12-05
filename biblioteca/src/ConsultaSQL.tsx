@@ -23,11 +23,13 @@ type NormaSentido = {
   legislacao_ementa: string | null
   nota: number | null
   ambito_citado?: string[] // expressões do âmbito da norma citadas na pergunta
+  via_termo_geral?: boolean // citada por um termo específico do termo geral digitado (hierarquia.json)
   total_dispositivos: number
   dispositivos: Sugestao[]
 }
 // normas: de tema definido (uma linha por norma); gerais: dispositivos de normas gerais
-type RespostaSentido = { normas: NormaSentido[]; gerais: Sugestao[] }
+// termos: sugestões de pesquisa (termo geral, irmãos e relacionados), fora do resultado
+type RespostaSentido = { normas: NormaSentido[]; gerais: Sugestao[]; termos: string[] }
 // "sentido" é só da faixa: o leitor e o localizador continuam com simples/avançada
 type ModoFaixa = ModoConsulta | 'sentido'
 
@@ -204,7 +206,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
         const d = await r.json().catch(() => ({ erro: `Erro ${r.status} no servidor.` }))
         if (!r.ok || d.erro) throw new Error(d.erro || `Erro ${r.status} no servidor.`)
         if (controle.signal.aborted) return
-        setSugestoes({ normas: (d.normas ?? []) as NormaSentido[], gerais: (d.dispositivos_gerais ?? []) as Sugestao[] })
+        setSugestoes({ normas: (d.normas ?? []) as NormaSentido[], gerais: (d.dispositivos_gerais ?? []) as Sugestao[], termos: (d.sugestoes_pesquisa ?? []) as string[] })
         setFeita(parametros(termo))
         setTermos([])
         return
@@ -342,6 +344,22 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
             <p className="px-3 pt-1.5 text-[11px] leading-snug text-muted-foreground">
               Sugestões por semelhança de sentido, não por palavra: confira o texto antes de usar.
             </p>
+            {sugestoes.termos.length > 0 && (
+              <div aria-label="Pesquisar também" className="flex flex-wrap items-center gap-1.5 px-3 pt-2">
+                <span className="text-[11px] text-muted-foreground">Pesquisar também:</span>
+                {sugestoes.termos.map((t) => (
+                  <button
+                    key={t}
+                    type="button"
+                    onClick={() => { setQ(t); buscar(undefined, t) }}
+                    className="rounded-full border border-primary/40 px-2 py-0.5 text-[11px] text-primary hover:bg-primary/10"
+                    title="Termo relacionado (termo geral, irmão ou associado): não entra no resultado desta busca"
+                  >
+                    {t}
+                  </button>
+                ))}
+              </div>
+            )}
             {!normasVis.length && !geraisVis.length && (
               <p className="px-3 py-3 text-sm text-muted-foreground">
                 Nenhuma sugestão passou da nota mínima{filtrosAtivos ? ' nesses filtros' : ''}. Pode ser uma lacuna da base; tente também a consulta simples.
@@ -368,8 +386,8 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
                         )}
                       </span>
                       {!!n.ambito_citado?.length && (
-                        <span className="mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title="A pergunta cita o âmbito desta norma (consultas/ambitos.json)">
-                          âmbito: {n.ambito_citado.join(', ')}
+                        <span className="mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title={n.via_termo_geral ? 'A pergunta cita um termo geral e esta norma trata de um termo específico dele (consultas/hierarquia.json)' : 'A pergunta cita o âmbito desta norma (consultas/ambitos.json)'}>
+                          {n.via_termo_geral ? 'termo específico' : 'âmbito'}: {n.ambito_citado.join(', ')}
                         </span>
                       )}
                       {ementa && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-muted-foreground">{ementa}</span>}

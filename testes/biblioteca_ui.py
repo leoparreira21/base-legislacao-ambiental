@@ -94,7 +94,8 @@ class BibliotecaUI(unittest.TestCase):
                        'total_dispositivos': len(disps), 'dispositivos': disps[:3]}] if itens else []
             gerais = [{**CF, 'nota': 0.671, 'link': f"{CF['legislacao_slug']}.html#{CF['dispositivo_id_html']}"}] if itens else []
             route.fulfill(json={'modo': 'sentido', 'nota_minima': 0.65, 'nota_minima_norma': 0.65,
-                                'total': len(normas) + len(gerais), 'normas': normas, 'dispositivos_gerais': gerais})
+                                'total': len(normas) + len(gerais), 'normas': normas, 'dispositivos_gerais': gerais,
+                                'sugestoes_pesquisa': ['efluentes'] if itens else []})
             return
         if q == 'falha':
             route.fulfill(status=500, json={'erro': 'Falha de teste.'})
@@ -308,6 +309,12 @@ class BibliotecaUI(unittest.TestCase):
         dispositivo = sugestoes.locator('li li > button').first  # o dispositivo, abaixo dela
         dispositivo.click()
         expect(dispositivo).to_have_class(re.compile(r'\bbg-accent\b'))  # aberto nesse dispositivo
+        # sugestão de pesquisa (termo relacionado): fora do resultado; o clique faz a nova busca
+        termos = sugestoes.locator('[aria-label="Pesquisar também"]')
+        expect(termos).to_contain_text('Pesquisar também:')
+        termos.get_by_role('button', name='efluentes').click()
+        expect(self.painel.get_by_role('textbox')).to_have_value('efluentes')
+        self.assertEqual(self.pedidos[-1]['q'], ['efluentes'])
         self.painel.get_by_role('textbox').fill('assunto sem norma')
         self.painel.get_by_role('button', name='Buscar', exact=True).click()
         expect(sugestoes).to_contain_text('Nenhuma sugestão passou da nota mínima')

@@ -47,12 +47,14 @@ def config_sentido(destino):
     uso: como cada norma é consultada (consultas/uso-normas.csv): "norma" (resultado é a
     norma inteira), "dispositivo" (resultado é o dispositivo; normas gerais) ou "ambos".
     ambito: expressões do tema da norma, de consultas/ambitos.json mais as da planilha.
-    sinonimos: consultas/sinonimos.json, os mesmos da busca do site.
+    sinonimos: consultas/sinonimos.json (equivalências: mesmo valor semântico, nos dois sentidos).
+    hierarquia: consultas/hierarquia.json (termo geral → específicos, relacionados e exceções).
     grupo: tipo da norma para a ordem dos primeiros lugares (grupo_da_norma); ausente = "outra".
     """
     consultas = RAIZ / 'consultas'
     ambitos = json.loads((consultas / 'ambitos.json').read_text(encoding='utf-8'))['ambitos']
     sinonimos = json.loads((consultas / 'sinonimos.json').read_text(encoding='utf-8'))['sinonimos']
+    hierarquia = json.loads((consultas / 'hierarquia.json').read_text(encoding='utf-8'))
     normas = {}
     with open(consultas / 'uso-normas.csv', encoding='utf-8-sig', newline='') as f:
         for linha in csv.DictReader(f, delimiter=';'):
@@ -68,7 +70,7 @@ def config_sentido(destino):
         if grupo != 'outra':
             normas.setdefault(arquivo.stem, {'uso': 'ambos', 'ambito': []})['grupo'] = grupo
     destino.parent.mkdir(parents=True, exist_ok=True)
-    destino.write_text(json.dumps({'normas': normas, 'sinonimos': sinonimos}, ensure_ascii=False), encoding='utf-8')
+    destino.write_text(json.dumps({'normas': normas, 'sinonimos': sinonimos, 'hierarquia': hierarquia}, ensure_ascii=False), encoding='utf-8')
 
 
 def main():

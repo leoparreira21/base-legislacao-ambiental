@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, citacoesDaPergunta, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -611,4 +611,54 @@ test('primeiros lugares por tipo valem só no grupo de maior cobertura da pergun
     { legislacao_slug: 'lei', ambito_citado: ['loteamento'], _cobertura: 1 },
   ];
   assert.deepEqual(primeirosPorTipo(lista, cfg).map((x) => x.legislacao_slug), ['inManancial', 'lei']);
+});
+
+// ── Relações entre termos: equivalência, hierarquia (descida), relacionados e exceções ──
+const cfgTermos = () => prepararConfig({
+  normas: {
+    'in-agrotoxico': { uso: 'norma', ambito: ['agrotoxico'] },
+    'lei-fertilizante': { uso: 'norma', ambito: ['fertilizante'] },
+    'in-agricola': { uso: 'norma', ambito: ['insumo agricola', 'agricola'] },
+    'portaria-saude': { uso: 'norma', ambito: ['servico saude'] },
+    'nr-clinica': { uso: 'norma', ambito: ['clinica'] },
+  },
+  sinonimos: { agrotoxico: ['defensivo agricola', 'defensivo'] },
+  hierarquia: {
+    termos_gerais: { 'insumo agricola': ['agrotoxico', 'fertilizante', 'graos'], 'servico saude': ['clinica'] },
+    relacionados: { 'deposito rural': ['agrotoxico', 'graos'] },
+    excecoes_sobe: { 'exames complementares': ['servico saude'] },
+  },
+});
+
+test('equivalência vale pela expressão inteira e nos dois sentidos', () => {
+  const cfg = cfgTermos();
+  assert.deepEqual([...citacoesDaPergunta('defensivo agricola', cfg).diretos.keys()].sort(), ['in-agricola', 'in-agrotoxico']); // "agricola" foi digitada
+  assert.deepEqual([...citacoesDaPergunta('defensivo', cfg).diretos.keys()], ['in-agrotoxico']);
+  assert.deepEqual([...citacoesDaPergunta('agrotoxico', cfg).diretos.keys()], ['in-agrotoxico']); // não solta "agricola"
+});
+
+test('termo geral desce para os específicos, abaixo do próprio termo geral; irmãos não se puxam', () => {
+  const cfg = cfgTermos();
+  const c = citacoesDaPergunta('insumo agricola', cfg);
+  assert.deepEqual([...c.diretos.keys()], ['in-agricola']);
+  assert.deepEqual([...c.descida.keys()].sort(), ['in-agrotoxico', 'lei-fertilizante']);
+  const normas = [{ id: 1, legislacao_slug: 'in-agrotoxico' }, { id: 2, legislacao_slug: 'in-agricola' }, { id: 3, legislacao_slug: 'lei-fertilizante' }];
+  const r = agruparPorNorma(normas, new Map([[1, 0.9], [2, 0.5], [3, 0.8]]), [], cfg, c.diretos, 'insumo agricola', c.descida).normas;
+  assert.deepEqual(r.map((n) => [n.legislacao_slug, n.via_termo_geral]), [['in-agricola', false], ['in-agrotoxico', true], ['lei-fertilizante', true]]);
+  const especifico = citacoesDaPergunta('agrotoxico', cfg);
+  assert.deepEqual([...especifico.diretos.keys(), ...especifico.descida.keys()], ['in-agrotoxico']); // nem fertilizante, nem o termo geral
+});
+
+test('termo específico sugere o termo geral, os irmãos e os relacionados, sem pô-los no resultado', () => {
+  const cfg = cfgTermos();
+  assert.deepEqual(citacoesDaPergunta('agrotoxico', cfg).sugestoes.sort(), ['fertilizante', 'graos', 'insumo agricola']);
+  const c = citacoesDaPergunta('clinica veterinaria', cfg);
+  assert.deepEqual([...c.diretos.keys()], ['nr-clinica']); // a norma de serviço de saúde não sobe
+  assert.deepEqual(c.sugestoes, ['servico saude']);
+  assert.deepEqual(citacoesDaPergunta('deposito rural', cfg).sugestoes, ['agrotoxico', 'graos']);
+});
+
+test('exceção decidida por Leo: exames complementares trazem as normas de serviço de saúde', () => {
+  const cfg = cfgTermos();
+  assert.deepEqual([...citacoesDaPergunta('exames complementares', cfg).diretos.keys()], ['portaria-saude']);
 });
