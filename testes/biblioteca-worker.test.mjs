@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, citacoesDaPergunta, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, citacoesDaPergunta, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -679,4 +679,45 @@ test('busca híbrida: a busca por palavra traz normas que o sentido não achou e
   assert.equal(r.normas.find((n) => n.legislacao_slug === 'norma-a').por_palavra, null);
   const fts = chamadas.sql.find((c) => /dispositivos_fts MATCH/.test(c.sql));
   assert.equal(fts.args[0], 'sumidouro OR sumidouros'); // a mesma expressão da consulta simples
+});
+
+// ── Calibração de termos (levantamento de dados) ──
+test('sorteio de termos por faixa de semelhança: alta, média e baixa, sem os termos da pergunta', () => {
+  // como no vocabulário real: muitos termos distantes (0,30 a 0,44) e poucos próximos
+  const notas = [
+    ...Array.from({ length: 40 }, (_, i) => ({ termo: `distante ${i}`, nota: 0.3 + (i % 15) * 0.01 })),
+    ...[0.5, 0.52, 0.55, 0.6, 0.65, 0.75, 0.8, 0.85].map((nota, i) => ({ termo: `proximo ${i}`, nota })),
+  ];
+  notas.push({ termo: 'loteamento', nota: 0.99 }); // está na pergunta: fica de fora
+  const r = sortearTermos(notas, 'loteamento urbano', undefined, () => 0);
+  assert.equal(r.termos.length, 5);
+  assert.ok(!r.termos.some((t) => t.termo === 'loteamento'));
+  assert.ok(r.termos.some((t) => t.faixa === 'alta') && r.termos.some((t) => t.faixa === 'media') && r.termos.some((t) => t.faixa === 'baixa'));
+  for (const t of r.termos) {
+    if (t.faixa === 'alta') assert.ok(t.nota >= r.media + 2 * r.desvio - 1e-3);
+    if (t.faixa === 'baixa') assert.ok(t.nota >= r.media - 1e-3 && t.nota < r.media + r.desvio + 1e-3);
+  }
+  assert.ok(r.termos.every((t, i, a) => !i || a[i - 1].nota >= t.nota)); // da mais alta para a mais baixa
+});
+
+test('vetor do termo quantizado em 8 bits mantém o cosseno', () => {
+  const v = Array.from({ length: 1024 }, (_, i) => Math.sin(i));
+  const w = Array.from({ length: 1024 }, (_, i) => Math.sin(i) + 0.3 * Math.cos(i * 3));
+  assert.ok(Math.abs(cosseno(Array.from(desquantizar(quantizar(v))), w) - cosseno(v, w)) < 0.01);
+});
+
+test('/api/calibrar-termos exige o token e grava só respostas válidas', async () => {
+  const chamadas = [];
+  const db = { prepare(sql) { const o = { bind: (...args) => ({ ...o, args }), async run() { chamadas.push(sql); return {}; }, async all() { return { results: [] }; } }; return o; },
+    async batch(lista) { chamadas.push(...lista.map((x) => x.args)); return []; } };
+  const env = { DB: db, LACUNAS_TOKEN: 'segredo' };
+  const sem = await worker.fetch(new Request('https://biblioteca.test/api/calibrar-termos?q=x'), env);
+  assert.equal(sem.status, 404);
+  const corpo = { pergunta: 'deposito rural', modo: 'sentido', respostas: [
+    { termo: 'armazenamento de graos', nota: 0.71, faixa: 'alta', relacao: 'parecido' },
+    { termo: 'silo', nota: 0.6, faixa: 'media', relacao: 'inventada' }, // relação inválida: descartada
+  ] };
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/calibrar-termos?token=segredo', { method: 'POST', body: JSON.stringify(corpo) }), env)).json();
+  assert.equal(r.gravadas, 1);
+  assert.deepEqual(chamadas.at(-1), ['deposito rural', 'sentido', 'armazenamento de graos', 0.71, 'alta', 'parecido']);
 });

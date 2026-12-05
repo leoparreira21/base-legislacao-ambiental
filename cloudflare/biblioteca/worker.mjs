@@ -415,6 +415,7 @@ export function prepararConfig(bruta = {}) {
     pais, irmaos: (f) => (pais[f] ?? []).flatMap((g) => gerais[g]).filter((x) => x !== f),
     relacionados, excecoes: Object.entries(excecoes).map(([k, v]) => ({ t: radicais(k), gerais: v.map(frase) })),
     termosConhecidos: [...new Set([...Object.keys(gerais), ...Object.values(gerais).flat(), ...Object.keys(relacionados)])].map(frase),
+    vocabulario: (bruta.vocabulario ?? []).filter((t) => typeof t === 'string' && t.trim()),
   };
 }
 
@@ -814,6 +815,131 @@ export async function buscarPorSentido(env, q, filtros) {
 const ERRO_SIMPLES = 'Informe ao menos um termo com 2 caracteres ou mais.';const DICA_AVANCADA = 'Na consulta avançada use AND, OR, NOT, NEAR(termo1 termo2, 10), "frase exata", prefixo* e parênteses. '
   + 'Os operadores devem estar em MAIÚSCULAS e NOT não pode iniciar a expressão.';
 
+// ── Calibração de termos: levantamento de dados para os pesos (Leo, 05/12/2026) ─────────
+// A cada busca de Leo (com o token das lacunas), a biblioteca mostra uns 5 termos do vocabulário
+// (/sentido/config.json: âmbitos, sinônimos, hierarquia, CNAE) sorteados por faixa de semelhança
+// com a pergunta, e Leo marca a relação de cada um com a busca: equivalente, mais geral ou mais
+// específico, parecido (irmão ou relacionado) ou sem relação. As respostas ficam em
+// julgamentos_termos e viram, depois, dados de treino e propostas para sinonimos/hierarquia.
+// Os vetores dos termos ficam no D1 (vetores_termos), quantizados em 8 bits (cosseno basta para
+// sortear), e são mantidos pelo cron.
+export const RELACOES_TERMO = new Set(['equivalente', 'geral_especifico', 'parecido', 'sem_relacao']);
+const SQL_TABELA_VETORES_TERMOS = `CREATE TABLE IF NOT EXISTS vetores_termos (
+  termo          TEXT PRIMARY KEY,
+  vetor          TEXT NOT NULL,
+  atualizado_em  TEXT NOT NULL DEFAULT (datetime('now'))
+)`;
+const SQL_TABELA_JULGAMENTOS = `CREATE TABLE IF NOT EXISTS julgamentos_termos (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  criado_em  TEXT NOT NULL DEFAULT (datetime('now')),
+  pergunta   TEXT NOT NULL,
+  modo       TEXT NOT NULL,
+  termo      TEXT NOT NULL,
+  nota       REAL,
+  faixa      TEXT,
+  relacao    TEXT NOT NULL
+)`;
+const MAX_TERMOS_POR_RODADA = 500;
+
+// Vetor normalizado → 8 bits por dimensão, em base64 (1 KB por termo)
+export function quantizar(v) {
+  let n = 0;
+  for (const x of v) n += x * x;
+  n = Math.sqrt(n) || 1;
+  const b = new Int8Array(v.length);
+  for (let i = 0; i < v.length; i++) b[i] = Math.max(-127, Math.min(127, Math.round((v[i] / n) * 127)));
+  let bin = '';
+  for (const x of new Uint8Array(b.buffer)) bin += String.fromCharCode(x);
+  return btoa(bin);
+}
+export function desquantizar(texto) {
+  const bin = atob(texto);
+  const b = new Int8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) b[i] = (bin.charCodeAt(i) << 24) >> 24;
+  return b;
+}
+
+// Rodada do cron: vetores dos termos novos do vocabulário; apaga os que saíram.
+export async function sincronizarTermos(env, maximo = MAX_TERMOS_POR_RODADA) {
+  const cfg = await lerConfigSentido(env);
+  if (!cfg.vocabulario.length) return { termos_indexados: 0, termos_removidos: 0 };
+  await env.DB.prepare(SQL_TABELA_VETORES_TERMOS).run();
+  const { results } = await env.DB.prepare('SELECT termo FROM vetores_termos').all();
+  const existentes = new Set(results.map((r) => r.termo));
+  const vocab = new Set(cfg.vocabulario);
+  const sobrando = [...existentes].filter((t) => !vocab.has(t));
+  if (sobrando.length) await env.DB.prepare('DELETE FROM vetores_termos WHERE termo IN (SELECT value FROM json_each(?))').bind(JSON.stringify(sobrando)).run();
+  const faltam = cfg.vocabulario.filter((t) => !existentes.has(t)).slice(0, maximo);
+  for (const lote of montarLotes(faltam)) {
+    const vetores = await gerarVetores(env, lote);
+    await env.DB.batch(lote.map((t, i) => env.DB.prepare('INSERT OR REPLACE INTO vetores_termos (termo, vetor) VALUES (?, ?)').bind(t, quantizar(vetores[i]))));
+  }
+  return { termos_indexados: faltam.length, termos_removidos: sobrando.length };
+}
+
+const TERMOS_CACHE = new WeakMap();
+async function vetoresDosTermos(env) {
+  const chave = env.DB;
+  const c = TERMOS_CACHE.get(chave);
+  if (c && Date.now() - c.em < 600000) return c.termos;
+  await env.DB.prepare(SQL_TABELA_VETORES_TERMOS).run();
+  const { results } = await env.DB.prepare('SELECT termo, vetor FROM vetores_termos').all();
+  const termos = results.map((r) => ({ termo: r.termo, v: desquantizar(r.vetor) }));
+  TERMOS_CACHE.set(chave, { termos, em: Date.now() });
+  return termos;
+}
+
+// Sorteio por faixa, com média (m) e desvio padrão (dp) das notas de todo o vocabulário:
+// 2 termos de nota alta (>= m + 2dp), 2 de nota média (m + dp a m + 2dp) e 1 de nota baixa
+// (m a m + dp). Faixa sem termos bastantes é completada pela vizinha. Termos que já estão na
+// pergunta ficam de fora.
+export function sortearTermos(notas, q, quantos = { alta: 2, media: 2, baixa: 1 }, aleatorio = Math.random) {
+  const dig = new Set(radicais(q));
+  const candidatos = notas.filter((x) => !radicais(x.termo).every((w) => dig.has(w)));
+  if (!candidatos.length) return { termos: [], media: null, desvio: null };
+  const m = candidatos.reduce((s, x) => s + x.nota, 0) / candidatos.length;
+  const dp = Math.sqrt(candidatos.reduce((s, x) => s + (x.nota - m) ** 2, 0) / candidatos.length);
+  const faixas = {
+    alta: candidatos.filter((x) => x.nota >= m + 2 * dp),
+    media: candidatos.filter((x) => x.nota >= m + dp && x.nota < m + 2 * dp),
+    baixa: candidatos.filter((x) => x.nota >= m && x.nota < m + dp),
+  };
+  const escolhidos = [];
+  const usados = new Set();
+  const sortear = (lista, n, faixa) => {
+    const livres = lista.filter((x) => !usados.has(x.termo));
+    for (let i = 0; i < n && livres.length; i++) {
+      const [x] = livres.splice(Math.floor(aleatorio() * livres.length), 1);
+      usados.add(x.termo);
+      escolhidos.push({ termo: x.termo, nota: arredondar(x.nota), faixa });
+    }
+  };
+  for (const f of ['alta', 'media', 'baixa']) sortear(faixas[f], quantos[f], f);
+  const total = quantos.alta + quantos.media + quantos.baixa;
+  for (const f of ['media', 'alta', 'baixa']) if (escolhidos.length < total) sortear(faixas[f], total - escolhidos.length, f);
+  escolhidos.sort((a, b) => b.nota - a.nota);
+  return { termos: escolhidos, media: arredondar(m), desvio: arredondar(dp) };
+}
+
+export async function termosParaCalibrar(env, q) {
+  const [termos, vetor] = await Promise.all([vetoresDosTermos(env), vetorDaPergunta(env, q)]);
+  return sortearTermos(termos.map((t) => ({ termo: t.termo, nota: cosseno(vetor, t.v) })), q);
+}
+
+export async function gravarJulgamentos(env, corpo) {
+  const pergunta = String(corpo?.pergunta ?? '').trim().slice(0, 500);
+  const modo = ['simples', 'avancado', 'sentido'].includes(corpo?.modo) ? corpo.modo : 'simples';
+  const respostas = (Array.isArray(corpo?.respostas) ? corpo.respostas : []).slice(0, 20)
+    .filter((r) => r && typeof r.termo === 'string' && r.termo.trim() && RELACOES_TERMO.has(r.relacao));
+  if (!pergunta || !respostas.length) return 0;
+  await env.DB.prepare(SQL_TABELA_JULGAMENTOS).run();
+  await env.DB.batch(respostas.map((r) => env.DB.prepare('INSERT INTO julgamentos_termos (pergunta, modo, termo, nota, faixa, relacao) VALUES (?, ?, ?, ?, ?, ?)')
+    .bind(pergunta, modo, r.termo.trim().slice(0, 200), Number.isFinite(r.nota) ? r.nota : null, ['alta', 'media', 'baixa'].includes(r.faixa) ? r.faixa : null, r.relacao)));
+  return respostas.length;
+}
+
+const csvCampo = (v) => { const t = String(v ?? ''); return /[";\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; };
+
 // ── Lacunas: buscas da faixa principal que não retornaram nenhuma norma ────────────────
 // Só a busca agrupada sem slug grava (as chamadas com slug são a lista da norma e o
 // localizador). A gravação roda em ctx.waitUntil e nunca atrasa nem derruba a busca.
@@ -1132,6 +1258,32 @@ async function api(request, env, url, ctx) {
     });
   }
 
+  // GET /api/calibrar-termos?token=...&q=  → termos sorteados por faixa de semelhança
+  // POST /api/calibrar-termos?token=...    (JSON: pergunta, modo, respostas[{termo, nota, faixa, relacao}])
+  // GET /api/calibrar-termos.csv?token=... → todas as respostas
+  if (url.pathname === '/api/calibrar-termos' || url.pathname === '/api/calibrar-termos.csv') {
+    if (!tokenValido(url.searchParams.get('token'), env.LACUNAS_TOKEN)) return new Response('Não encontrado', { status: 404 });
+    const semCache = { 'Cache-Control': 'no-store' };
+    if (url.pathname.endsWith('.csv') && request.method === 'GET') {
+      await env.DB.prepare(SQL_TABELA_JULGAMENTOS).run();
+      const { results } = await env.DB.prepare('SELECT id, criado_em, pergunta, modo, termo, nota, faixa, relacao FROM julgamentos_termos ORDER BY id').all();
+      const campos = ['id', 'criado_em', 'pergunta', 'modo', 'termo', 'nota', 'faixa', 'relacao'];
+      const csv = '\uFEFF' + [campos.join(';'), ...results.map((r) => campos.map((c) => csvCampo(r[c])).join(';'))].join('\n') + '\n';
+      return new Response(csv, { headers: { ...semCache, 'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': 'attachment; filename="calibracao-termos.csv"' } });
+    }
+    if (request.method === 'GET') {
+      const q = String(url.searchParams.get('q') ?? '').trim();
+      if (!q) return Response.json({ erro: 'Informe q.' }, { status: 400, headers: semCache });
+      return Response.json({ pergunta: q, ...(await termosParaCalibrar(env, q)) }, { headers: semCache });
+    }
+    if (request.method === 'POST') {
+      let corpo;
+      try { corpo = await request.json(); } catch { return Response.json({ erro: 'Corpo inválido.' }, { status: 400, headers: semCache }); }
+      const gravadas = await gravarJulgamentos(env, corpo);
+      return Response.json({ gravadas }, { status: gravadas ? 200 : 400, headers: semCache });
+    }
+  }
+
   // GET /api/lacunas.csv?token=... (mesmos filtros da tela)
   if (url.pathname === '/api/lacunas.csv' && request.method === 'GET') {
     const token = url.searchParams.get('token');
@@ -1214,6 +1366,10 @@ export default {
           console.log(`vetores: ${r.indexados} indexados, ${r.removidos} removidos; normas: ${r.normas_indexadas} indexadas, ${r.normas_removidas} removidas`);
         }
       }
+      try {
+        const t = await sincronizarTermos(env);
+        if (t.termos_indexados || t.termos_removidos) console.log(`termos: ${t.termos_indexados} indexados, ${t.termos_removidos} removidos`);
+      } catch (e) { console.log(`termos: ${e.message}`); }
     })());
   },
 };

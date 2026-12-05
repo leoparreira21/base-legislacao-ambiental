@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button'
 import { Search, X } from 'lucide-react'
 import type { ReactNode } from 'react'
 import RotuloDispositivo from './RotuloDispositivo'
+import CalibrarTermos from './CalibrarTermos'
 import { buscarDispositivos, carregarFiltros, parametrosBusca } from './consulta'
 import { acharMarcas, prepararTermos } from './marcas'
 import type { ConsultaPublicada, Filtros, ModoConsulta, ParametrosConsulta, Resultado } from './consulta'
@@ -123,6 +124,16 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
   const [sugestoes, setSugestoes] = useState<RespostaSentido | null>(null)
   const [erro, setErro] = useState('')
   const [carregando, setCarregando] = useState(false)
+  // Calibração de termos: só para Leo. Abrir a biblioteca com ?calibrar=<token das lacunas> guarda o
+  // token neste navegador; ?calibrar=sair o apaga.
+  const [tokenCalibrar] = useState(() => {
+    try {
+      const p = new URLSearchParams(window.location.search).get('calibrar')
+      if (p === 'sair') { localStorage.removeItem('biblioteca-calibrar'); return '' }
+      if (p) { localStorage.setItem('biblioteca-calibrar', p); return p }
+      return localStorage.getItem('biblioteca-calibrar') ?? ''
+    } catch { return '' }
+  })
   const [abertos, setAbertos] = useState<Record<string, Resultado[] | 'carregando'>>({})
   const campo = useRef<HTMLInputElement>(null)
   const requisicao = useRef<AbortController | null>(null)
@@ -323,6 +334,9 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
   useEffect(() => { aoMudarResultados?.(temResultados) }, [temResultados])
   const resultados = (
       <section aria-label="Resultados da consulta" className="min-h-0 flex-1 overflow-y-auto" aria-live="polite">
+        {tokenCalibrar && feita && !carregando && !erro && (res || sugestoes) && (
+          <CalibrarTermos key={`${modo}|${feita.q}`} pergunta={feita.q} modo={modo} token={tokenCalibrar} />
+        )}
         {res && (
           <p className="border-b px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
             {visiveis.length} norma{visiveis.length === 1 ? '' : 's'} · {totalDispositivos} dispositivo{totalDispositivos === 1 ? '' : 's'}

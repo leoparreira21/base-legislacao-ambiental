@@ -4,6 +4,7 @@ python scripts/montar_biblioteca.py _biblioteca
 python testes/biblioteca_ui.py
 Requer o pacote Python playwright e Chromium (CHROMIUM_EXECUTABLE opcional).
 """
+import json
 import os
 import re
 import threading
@@ -64,6 +65,7 @@ class BibliotecaUI(unittest.TestCase):
         self.reter = False
         self.atrasadas = []
         self.pedidos = []
+        self.calibracoes = []
         self.page.route('**/api', lambda r: r.fulfill(json={'endpoints': {'buscar': 'Busca'}}))
         self.page.route('**/api/**', self.api)
 
@@ -72,6 +74,19 @@ class BibliotecaUI(unittest.TestCase):
         self.assertEqual(self.erros, [])
 
     def api(self, route):
+        if urlparse(route.request.url).path == '/api/calibrar-termos':
+            p = parse_qs(urlparse(route.request.url).query)
+            if p.get('token') != ['tok']:
+                route.fulfill(status=404, body='Não encontrado')
+            elif route.request.method == 'POST':
+                self.calibracoes.append(json.loads(route.request.post_data))
+                route.fulfill(json={'gravadas': 1})
+            else:
+                route.fulfill(json={'pergunta': p['q'][0], 'media': 0.35, 'desvio': 0.08, 'termos': [
+                    {'termo': 'efluente industrial', 'nota': 0.71, 'faixa': 'alta'},
+                    {'termo': 'esgoto sanitario', 'nota': 0.5, 'faixa': 'media'},
+                    {'termo': 'silo', 'nota': 0.38, 'faixa': 'baixa'}]})
+            return
         if urlparse(route.request.url).path == '/api/filtros':
             route.fulfill(json={'tipos': [{'valor': 'IN IAT', 'total': 66}, {'valor': 'Lei', 'total': 363}],
                                 'esferas': [{'valor': 'estadual', 'total': 160}, {'valor': 'federal', 'total': 692}],
@@ -111,10 +126,10 @@ class BibliotecaUI(unittest.TestCase):
         else:
             route.fulfill(json={'normas': [{**itens[0], 'ocorrencias': len(itens)}] if itens else []})
 
-    def buscar(self, q='efluentes', mobile=False):
+    def buscar(self, q='efluentes', mobile=False, url=None):
         if mobile:
             self.page.set_viewport_size({'width': 390, 'height': 844})
-        self.page.goto(self.url, wait_until='networkidle')
+        self.page.goto(url or self.url, wait_until='networkidle')
         if mobile:
             self.page.get_by_role('button', name='Consulta no texto dos dispositivos').click()
         self.painel = self.page.get_by_role('complementary', name='Consulta no texto')
@@ -320,6 +335,27 @@ class BibliotecaUI(unittest.TestCase):
         self.painel.get_by_role('textbox').fill('assunto sem norma')
         self.painel.get_by_role('button', name='Buscar', exact=True).click()
         expect(sugestoes).to_contain_text('Nenhuma sugestão passou da nota mínima')
+
+
+    def test_calibrar_termos_so_com_token(self):
+        self.buscar()
+        expect(self.res.locator('li').first).to_be_visible()
+        expect(self.res.get_by_role('region', name='Calibrar termos')).to_have_count(0)  # sem token, nada
+        self.buscar(url=self.url + '/?calibrar=tok')
+        painel = self.res.get_by_role('region', name='Calibrar termos')
+        expect(painel).to_contain_text('efluente industrial')
+        linha = painel.locator('li').filter(has_text='efluente industrial')
+        linha.get_by_role('button', name='Parecido').click()
+        painel.locator('li').filter(has_text='silo').get_by_role('button', name='Sem relação').click()
+        painel.get_by_role('button', name='Enviar (2)').click()
+        expect(self.res).to_contain_text('Calibração registrada')
+        self.assertEqual(self.calibracoes[-1]['pergunta'], 'efluentes')
+        self.assertEqual([(r['termo'], r['relacao']) for r in self.calibracoes[-1]['respostas']],
+                         [('efluente industrial', 'parecido'), ('silo', 'sem_relacao')])
+        # o token fica no navegador: a próxima busca já mostra o painel
+        self.painel.get_by_role('textbox').fill('transporte')
+        self.painel.get_by_role('button', name='Buscar', exact=True).click()
+        expect(self.res.get_by_role('region', name='Calibrar termos')).to_contain_text('Qual a relação de cada termo com “transporte”?')
 
 
 if __name__ == '__main__':
