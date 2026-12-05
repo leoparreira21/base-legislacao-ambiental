@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, citacoesDaPergunta, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -230,7 +230,7 @@ test('POST /api/lacunas grava status e observação', async () => {
 // matches: índice de dispositivos; normasHits: índice de normas; linhas: dispositivos do D1;
 // normas: legislacoes do D1; guardados: vetores do índice de normas (getByIds);
 // config: /sentido/config.json servido pelos ASSETS (sem ela, todas as normas são "ambos")
-function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = [], guardados = [], chamadas = {}, config = null } = {}) {
+function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = [], guardados = [], chamadas = {}, config = null, palavra = [] } = {}) {
   chamadas.sql = []; chamadas.query = []; chamadas.queryNormas = []; chamadas.ai = []; chamadas.getByIds = [];
   return {
     ASSETS: { async fetch(req) { return config && new URL(req.url).pathname === '/sentido/config.json' ? Response.json(config) : new Response('', { status: 404 }); } },
@@ -242,7 +242,7 @@ function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = 
     },
     DB: { prepare(sql) {
       const exec = (args) => ({
-        async all() { chamadas.sql.push({ sql, args }); return { results: SQL_NORMAS.test(sql) ? normas : linhas }; },
+        async all() { chamadas.sql.push({ sql, args }); return { results: SQL_NORMAS.test(sql) ? normas : /dispositivos_fts MATCH/.test(sql) ? palavra : linhas }; },
         async run() { chamadas.sql.push({ sql, args }); return {}; },
       });
       return { bind: (...args) => exec(args), all: () => exec([]).all(), run: () => exec([]).run() };
@@ -320,7 +320,8 @@ test('busca por sentido sem nota suficiente volta vazia e não consulta o D1', a
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=assunto%20sem%20norma&ocultar_revogados=false'), env)).json();
   assert.equal(r.total, 0);
   assert.deepEqual(r.normas, []);
-  assert.equal(chamadas.sql.length, 0);
+  assert.equal(chamadas.sql.length, 1); // só a busca por palavra (híbrida), que não achou nada
+  assert.match(chamadas.sql[0].sql, /dispositivos_fts MATCH/);
   assert.equal(chamadas.query[0].filter, undefined); // revogados à mostra: sem filtro no Vectorize
 });
 
@@ -611,4 +612,112 @@ test('primeiros lugares por tipo valem só no grupo de maior cobertura da pergun
     { legislacao_slug: 'lei', ambito_citado: ['loteamento'], _cobertura: 1 },
   ];
   assert.deepEqual(primeirosPorTipo(lista, cfg).map((x) => x.legislacao_slug), ['inManancial', 'lei']);
+});
+
+// ── Relações entre termos: equivalência, hierarquia (descida), relacionados e exceções ──
+const cfgTermos = () => prepararConfig({
+  normas: {
+    'in-agrotoxico': { uso: 'norma', ambito: ['agrotoxico'] },
+    'lei-fertilizante': { uso: 'norma', ambito: ['fertilizante'] },
+    'in-agricola': { uso: 'norma', ambito: ['insumo agricola', 'agricola'] },
+    'portaria-saude': { uso: 'norma', ambito: ['servico saude'] },
+    'nr-clinica': { uso: 'norma', ambito: ['clinica'] },
+  },
+  sinonimos: { agrotoxico: ['defensivo agricola', 'defensivo'] },
+  hierarquia: {
+    termos_gerais: { 'insumo agricola': ['agrotoxico', 'fertilizante', 'graos'], 'servico saude': ['clinica'] },
+    relacionados: { 'deposito rural': ['agrotoxico', 'graos'] },
+    excecoes_sobe: { 'exames complementares': ['servico saude'] },
+  },
+});
+
+test('equivalência vale pela expressão inteira e nos dois sentidos', () => {
+  const cfg = cfgTermos();
+  assert.deepEqual([...citacoesDaPergunta('defensivo agricola', cfg).diretos.keys()].sort(), ['in-agricola', 'in-agrotoxico']); // "agricola" foi digitada
+  assert.deepEqual([...citacoesDaPergunta('defensivo', cfg).diretos.keys()], ['in-agrotoxico']);
+  assert.deepEqual([...citacoesDaPergunta('agrotoxico', cfg).diretos.keys()], ['in-agrotoxico']); // não solta "agricola"
+});
+
+test('termo geral desce para os específicos, abaixo do próprio termo geral; irmãos não se puxam', () => {
+  const cfg = cfgTermos();
+  const c = citacoesDaPergunta('insumo agricola', cfg);
+  assert.deepEqual([...c.diretos.keys()], ['in-agricola']);
+  assert.deepEqual([...c.descida.keys()].sort(), ['in-agrotoxico', 'lei-fertilizante']);
+  const normas = [{ id: 1, legislacao_slug: 'in-agrotoxico' }, { id: 2, legislacao_slug: 'in-agricola' }, { id: 3, legislacao_slug: 'lei-fertilizante' }];
+  const r = agruparPorNorma(normas, new Map([[1, 0.9], [2, 0.5], [3, 0.8]]), [], cfg, c.diretos, 'insumo agricola', c.descida).normas;
+  assert.deepEqual(r.map((n) => [n.legislacao_slug, n.via_termo_geral]), [['in-agricola', false], ['in-agrotoxico', true], ['lei-fertilizante', true]]);
+  const especifico = citacoesDaPergunta('agrotoxico', cfg);
+  assert.deepEqual([...especifico.diretos.keys(), ...especifico.descida.keys()], ['in-agrotoxico']); // nem fertilizante, nem o termo geral
+});
+
+test('termo específico sugere o termo geral, os irmãos e os relacionados, sem pô-los no resultado', () => {
+  const cfg = cfgTermos();
+  assert.deepEqual(citacoesDaPergunta('agrotoxico', cfg).sugestoes.sort(), ['fertilizante', 'graos', 'insumo agricola']);
+  const c = citacoesDaPergunta('clinica veterinaria', cfg);
+  assert.deepEqual([...c.diretos.keys()], ['nr-clinica']); // a norma de serviço de saúde não sobe
+  assert.deepEqual(c.sugestoes, ['servico saude']);
+  assert.deepEqual(citacoesDaPergunta('deposito rural', cfg).sugestoes, ['agrotoxico', 'graos']);
+});
+
+test('exceção decidida por Leo: exames complementares trazem as normas de serviço de saúde', () => {
+  const cfg = cfgTermos();
+  assert.deepEqual([...citacoesDaPergunta('exames complementares', cfg).diretos.keys()], ['portaria-saude']);
+});
+
+test('busca híbrida: a busca por palavra traz normas que o sentido não achou e entra na ordem pelo RRF', async () => {
+  const chamadas = {};
+  const env = ambienteSentido({
+    chamadas,
+    normasHits: [{ id: '1', score: 0.7 }, { id: '2', score: 0.66 }],
+    palavra: [{ legislacao_id: 3, legislacao_slug: 'norma-sumidouro', ocorrencias: 4 }, { legislacao_id: 2, legislacao_slug: 'norma-b', ocorrencias: 1 }],
+    normas: [{ id: 1, legislacao_slug: 'norma-a' }, { id: 2, legislacao_slug: 'norma-b' }, { id: 3, legislacao_slug: 'norma-sumidouro' }],
+  });
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=sumidouro'), env)).json();
+  // norma-b está nas duas listas (2º no sentido, 2º na palavra) e passa à frente da norma-a (1º só no sentido)
+  assert.deepEqual(r.normas.map((n) => n.legislacao_slug), ['norma-b', 'norma-a', 'norma-sumidouro']);
+  assert.deepEqual(r.normas.find((n) => n.legislacao_slug === 'norma-sumidouro').por_palavra, { posicao: 1, ocorrencias: 4 });
+  assert.equal(r.normas.find((n) => n.legislacao_slug === 'norma-a').por_palavra, null);
+  const fts = chamadas.sql.find((c) => /dispositivos_fts MATCH/.test(c.sql));
+  assert.equal(fts.args[0], 'sumidouro OR sumidouros'); // a mesma expressão da consulta simples
+});
+
+// ── Calibração de termos (levantamento de dados) ──
+test('sorteio de termos por faixa de semelhança: alta, média e baixa, sem os termos da pergunta', () => {
+  // como no vocabulário real: muitos termos distantes (0,30 a 0,44) e poucos próximos
+  const notas = [
+    ...Array.from({ length: 40 }, (_, i) => ({ termo: `distante ${i}`, nota: 0.3 + (i % 15) * 0.01 })),
+    ...[0.5, 0.52, 0.55, 0.6, 0.65, 0.75, 0.8, 0.85].map((nota, i) => ({ termo: `proximo ${i}`, nota })),
+  ];
+  notas.push({ termo: 'loteamento', nota: 0.99 }); // está na pergunta: fica de fora
+  const r = sortearTermos(notas, 'loteamento urbano', undefined, () => 0);
+  assert.equal(r.termos.length, 5);
+  assert.ok(!r.termos.some((t) => t.termo === 'loteamento'));
+  assert.ok(r.termos.some((t) => t.faixa === 'alta') && r.termos.some((t) => t.faixa === 'media') && r.termos.some((t) => t.faixa === 'baixa'));
+  for (const t of r.termos) {
+    if (t.faixa === 'alta') assert.ok(t.nota >= r.media + 2 * r.desvio - 1e-3);
+    if (t.faixa === 'baixa') assert.ok(t.nota >= r.media - 1e-3 && t.nota < r.media + r.desvio + 1e-3);
+  }
+  assert.ok(r.termos.every((t, i, a) => !i || a[i - 1].nota >= t.nota)); // da mais alta para a mais baixa
+});
+
+test('vetor do termo quantizado em 8 bits mantém o cosseno', () => {
+  const v = Array.from({ length: 1024 }, (_, i) => Math.sin(i));
+  const w = Array.from({ length: 1024 }, (_, i) => Math.sin(i) + 0.3 * Math.cos(i * 3));
+  assert.ok(Math.abs(cosseno(Array.from(desquantizar(quantizar(v))), w) - cosseno(v, w)) < 0.01);
+});
+
+test('/api/calibrar-termos exige o token e grava só respostas válidas', async () => {
+  const chamadas = [];
+  const db = { prepare(sql) { const o = { bind: (...args) => ({ ...o, args }), async run() { chamadas.push(sql); return {}; }, async all() { return { results: [] }; } }; return o; },
+    async batch(lista) { chamadas.push(...lista.map((x) => x.args)); return []; } };
+  const env = { DB: db, LACUNAS_TOKEN: 'segredo' };
+  const sem = await worker.fetch(new Request('https://biblioteca.test/api/calibrar-termos?q=x'), env);
+  assert.equal(sem.status, 404);
+  const corpo = { pergunta: 'deposito rural', modo: 'sentido', respostas: [
+    { termo: 'armazenamento de graos', nota: 0.71, faixa: 'alta', relacao: 'parecido' },
+    { termo: 'silo', nota: 0.6, faixa: 'media', relacao: 'inventada' }, // relação inválida: descartada
+  ] };
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/calibrar-termos?token=segredo', { method: 'POST', body: JSON.stringify(corpo) }), env)).json();
+  assert.equal(r.gravadas, 1);
+  assert.deepEqual(chamadas.at(-1), ['deposito rural', 'sentido', 'armazenamento de graos', 0.71, 'alta', 'parecido']);
 });
