@@ -236,7 +236,7 @@ async function buscarPorNorma(env, expressao, filtros, limit = 100) {
              COUNT(*) OVER (PARTITION BY legislacao_id) AS ocorrencias
       FROM hits
     )
-    SELECT l.nome AS legislacao_nome, l.slug AS legislacao_slug, l.ementa AS legislacao_ementa,
+    SELECT o.legislacao_id, l.nome AS legislacao_nome, l.slug AS legislacao_slug, l.ementa AS legislacao_ementa,
            l.categoria AS legislacao_categoria, l.tipo_norma AS legislacao_tipo_norma,
            l.esfera AS legislacao_esfera, l.ano AS legislacao_ano, l.revogado AS legislacao_revogado,
            o.rotulo AS dispositivo_rotulo, o.tipo AS dispositivo_tipo,
@@ -293,6 +293,12 @@ export const NOTA_MINIMA = 0.65;
 export const NOTA_MINIMA_NORMA = 0.65;
 const TOPK_SENTIDO = 50;               // dispositivos lidos do índice (máximo do Vectorize com returnValues)
 const TOPK_NORMAS = 50;                // normas lidas do índice
+// Busca híbrida (Leo, 05/12/2026): a busca por palavra (FTS5, todos os termos, como a consulta
+// simples) entra junto com a por sentido. As duas listas se juntam pela fusão de rankings
+// recíprocos (RRF): cada norma soma 1/(RRF_K + posição) em cada lista em que aparece.
+const RRF_K = 60;
+const TOPK_PALAVRA = 50;               // normas lidas da busca por palavra para o RRF
+const ENTRAM_POR_PALAVRA = 10;         // as primeiras normas da busca por palavra entram no resultado
 const MAX_NORMAS_SENTIDO = 20;         // normas devolvidas
 const MAX_DISPOSITIVOS_POR_NORMA = 3;  // dispositivos mostrados abaixo de cada norma
 const MAX_DISPOSITIVOS_GERAIS = 10;    // dispositivos de normas gerais (uso "dispositivo")
@@ -697,7 +703,8 @@ export function primeirosPorTipo(lista, cfg = prepararConfig()) {
 //   passa de NOTA_MINIMA_NORMA ou se têm dispositivo acima de NOTA_MINIMA. Ordem: âmbito
 //   citado primeiro (entre elas, a que cobre mais palavras da pergunta); depois a nota da
 //   norma (sem nota, ainda sem vetor, no fim); no empate, o melhor dispositivo.
-export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararConfig(), citados = new Map(), q = '', descida = new Map()) {
+// hibrida: { rrf: Map id → pontos da fusão, palavra: Map id → { posicao, ocorrencias } (só as que entram) }
+export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararConfig(), citados = new Map(), q = '', descida = new Map(), hibrida = null) {
   // Cobertura: quantas palavras digitadas as expressões citadas explicam. Uma palavra que veio de
   // equivalência ou de termo geral conta pela palavra digitada que a trouxe (o conceito, não o sinônimo).
   const analise = analisarPergunta(q, cfg);
@@ -717,7 +724,8 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
     const direto = citados.get(n.legislacao_slug) ?? [];
     const ambito = direto.length ? direto : (descida.get(n.legislacao_slug) ?? []);
     const nivel = direto.length ? 2 : ambito.length ? 1 : 0; // 2: termo digitado ou equivalente; 1: termo específico de um termo geral digitado
-    if (!ambito.length && !disps.length && !(nota !== null && nota >= NOTA_MINIMA_NORMA)) continue;
+    const palavra = hibrida?.palavra?.get(n.id) ?? null;
+    if (!ambito.length && !disps.length && !palavra && !(nota !== null && nota >= NOTA_MINIMA_NORMA)) continue;
     const { id, ...campos } = n;
     lista.push({
       ...campos,
@@ -725,6 +733,8 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
       uso,
       ambito_citado: ambito,
       via_termo_geral: nivel === 1,
+      por_palavra: palavra, // posição e ocorrências na busca por palavra (null: não está entre as primeiras)
+      _rrf: hibrida?.rrf?.get(n.id) ?? null,
       _nivel: nivel,
       _cobertura: cobertura(ambito),
       link: `${n.legislacao_slug}.html`,
@@ -735,13 +745,13 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
   // Entre as de âmbito citado, vem antes a que cobre mais palavras da pergunta com as expressões
   // citadas ("loteamento em manancial": a norma de manancial com "loteamento manancial" cobre 2
   // palavras e passa à frente da de loteamento, que cobre 1); no empate, a nota.
-  const chave = (x) => (x.nota ?? -1);
+  const chave = (x) => (hibrida ? (x._rrf ?? 0) : (x.nota ?? -1));
   // Ordem: âmbito pelo termo digitado (ou equivalente), depois pela descida do termo geral, depois o resto.
   lista.sort((a, b) => b._nivel - a._nivel
     || b._cobertura - a._cobertura
     || chave(b) - chave(a) || (b.dispositivos[0]?.nota ?? 0) - (a.dispositivos[0]?.nota ?? 0));
   const ordenada = primeirosPorTipo(lista, cfg);
-  return { normas: ordenada.map(({ _cobertura, _nivel, ...x }) => x), dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
+  return { normas: ordenada.map(({ _cobertura, _nivel, _rrf, ...x }) => x), dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
 }
 
 // Notas das normas para a pergunta: as do índice e, para as que ficaram fora do topK
@@ -756,18 +766,42 @@ async function notasDasNormas(env, vetor, hits, ids) {
   return notaNorma;
 }
 
+// Fusão das duas listas de normas: por sentido (ordem da nota da súmula) e por palavra (ordem do
+// BM25 do melhor dispositivo). A busca por palavra exige todos os termos (critério fixo); se falhar
+// ou não houver termo, a fusão fica só com o sentido.
+export async function fusaoHibrida(env, q, filtros, hitsNormas) {
+  const rrf = new Map();
+  const somar = (id, pos) => rrf.set(id, (rrf.get(id) ?? 0) + 1 / (RRF_K + pos));
+  [...hitsNormas].sort((a, b) => b.nota - a.nota).forEach((h, i) => somar(h.id, i + 1));
+  const palavra = new Map();
+  const consulta = montarConsulta(q, 'simples');
+  if (consulta) {
+    try {
+      const r = await buscarPorNorma(env, consulta.expressao, filtros, TOPK_PALAVRA);
+      r.normas.forEach((n, i) => {
+        if (n.legislacao_id == null) return;
+        somar(n.legislacao_id, i + 1);
+        if (i < ENTRAM_POR_PALAVRA) palavra.set(n.legislacao_id, { posicao: i + 1, ocorrencias: n.ocorrencias });
+      });
+    } catch { /* sem a busca por palavra, fica a por sentido */ }
+  }
+  return { rrf, palavra };
+}
+
 export async function buscarPorSentido(env, q, filtros) {
   const [cfg, vetor] = await Promise.all([lerConfigSentido(env), vetorDaPergunta(env, q)]);
   const { diretos: citados, descida, sugestoes } = citacoesDaPergunta(q, cfg);
   const [hitsNormas, hitsDisp] = await Promise.all([notasDeNormas(env, vetor), notasPorSentido(env, vetor, filtros)]);
   const dispositivos = await dispositivosPorId(env, hitsDisp.filter((n) => n.nota >= NOTA_MINIMA), filtros);
+  const hibrida = await fusaoHibrida(env, q, filtros, hitsNormas);
   const ids = [...new Set([
     ...hitsNormas.filter((h) => h.nota >= NOTA_MINIMA_NORMA).map((h) => h.id),
     ...dispositivos.map((d) => d.legislacao_id),
+    ...hibrida.palavra.keys(),
   ])];
   const normas = await normasPorId(env, ids, filtros, [...citados.keys(), ...descida.keys()]);
   const notaNorma = await notasDasNormas(env, vetor, hitsNormas, normas.map((n) => n.id));
-  const r = agruparPorNorma(normas, notaNorma, dispositivos, cfg, citados, q, descida);
+  const r = agruparPorNorma(normas, notaNorma, dispositivos, cfg, citados, q, descida, hibrida);
   const lista = r.normas.slice(0, MAX_NORMAS_SENTIDO);
   const gerais = r.dispositivos_gerais.slice(0, MAX_DISPOSITIVOS_GERAIS);
   return {

@@ -230,7 +230,7 @@ test('POST /api/lacunas grava status e observação', async () => {
 // matches: índice de dispositivos; normasHits: índice de normas; linhas: dispositivos do D1;
 // normas: legislacoes do D1; guardados: vetores do índice de normas (getByIds);
 // config: /sentido/config.json servido pelos ASSETS (sem ela, todas as normas são "ambos")
-function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = [], guardados = [], chamadas = {}, config = null } = {}) {
+function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = [], guardados = [], chamadas = {}, config = null, palavra = [] } = {}) {
   chamadas.sql = []; chamadas.query = []; chamadas.queryNormas = []; chamadas.ai = []; chamadas.getByIds = [];
   return {
     ASSETS: { async fetch(req) { return config && new URL(req.url).pathname === '/sentido/config.json' ? Response.json(config) : new Response('', { status: 404 }); } },
@@ -242,7 +242,7 @@ function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = 
     },
     DB: { prepare(sql) {
       const exec = (args) => ({
-        async all() { chamadas.sql.push({ sql, args }); return { results: SQL_NORMAS.test(sql) ? normas : linhas }; },
+        async all() { chamadas.sql.push({ sql, args }); return { results: SQL_NORMAS.test(sql) ? normas : /dispositivos_fts MATCH/.test(sql) ? palavra : linhas }; },
         async run() { chamadas.sql.push({ sql, args }); return {}; },
       });
       return { bind: (...args) => exec(args), all: () => exec([]).all(), run: () => exec([]).run() };
@@ -320,7 +320,8 @@ test('busca por sentido sem nota suficiente volta vazia e não consulta o D1', a
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=assunto%20sem%20norma&ocultar_revogados=false'), env)).json();
   assert.equal(r.total, 0);
   assert.deepEqual(r.normas, []);
-  assert.equal(chamadas.sql.length, 0);
+  assert.equal(chamadas.sql.length, 1); // só a busca por palavra (híbrida), que não achou nada
+  assert.match(chamadas.sql[0].sql, /dispositivos_fts MATCH/);
   assert.equal(chamadas.query[0].filter, undefined); // revogados à mostra: sem filtro no Vectorize
 });
 
@@ -661,4 +662,21 @@ test('termo específico sugere o termo geral, os irmãos e os relacionados, sem 
 test('exceção decidida por Leo: exames complementares trazem as normas de serviço de saúde', () => {
   const cfg = cfgTermos();
   assert.deepEqual([...citacoesDaPergunta('exames complementares', cfg).diretos.keys()], ['portaria-saude']);
+});
+
+test('busca híbrida: a busca por palavra traz normas que o sentido não achou e entra na ordem pelo RRF', async () => {
+  const chamadas = {};
+  const env = ambienteSentido({
+    chamadas,
+    normasHits: [{ id: '1', score: 0.7 }, { id: '2', score: 0.66 }],
+    palavra: [{ legislacao_id: 3, legislacao_slug: 'norma-sumidouro', ocorrencias: 4 }, { legislacao_id: 2, legislacao_slug: 'norma-b', ocorrencias: 1 }],
+    normas: [{ id: 1, legislacao_slug: 'norma-a' }, { id: 2, legislacao_slug: 'norma-b' }, { id: 3, legislacao_slug: 'norma-sumidouro' }],
+  });
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=sumidouro'), env)).json();
+  // norma-b está nas duas listas (2º no sentido, 2º na palavra) e passa à frente da norma-a (1º só no sentido)
+  assert.deepEqual(r.normas.map((n) => n.legislacao_slug), ['norma-b', 'norma-a', 'norma-sumidouro']);
+  assert.deepEqual(r.normas.find((n) => n.legislacao_slug === 'norma-sumidouro').por_palavra, { posicao: 1, ocorrencias: 4 });
+  assert.equal(r.normas.find((n) => n.legislacao_slug === 'norma-a').por_palavra, null);
+  const fts = chamadas.sql.find((c) => /dispositivos_fts MATCH/.test(c.sql));
+  assert.equal(fts.args[0], 'sumidouro OR sumidouros'); // a mesma expressão da consulta simples
 });

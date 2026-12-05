@@ -91,6 +91,7 @@ class BibliotecaUI(unittest.TestCase):
             normas = [{'legislacao_slug': itens[0]['legislacao_slug'], 'legislacao_nome': itens[0]['legislacao_nome'],
                        'legislacao_ementa': 'Súmula da API.', 'nota': 0.812, 'link': f"{itens[0]['legislacao_slug']}.html",
                        'ambito_citado': ['posto de combustivel'],
+                       'por_palavra': {'posicao': 1, 'ocorrencias': 4},
                        'total_dispositivos': len(disps), 'dispositivos': disps[:3]}] if itens else []
             gerais = [{**CF, 'nota': 0.671, 'link': f"{CF['legislacao_slug']}.html#{CF['dispositivo_id_html']}"}] if itens else []
             route.fulfill(json={'modo': 'sentido', 'nota_minima': 0.65, 'nota_minima_norma': 0.65,
@@ -295,6 +296,7 @@ class BibliotecaUI(unittest.TestCase):
         expect(sugestoes).to_contain_text('Sugestões por sentido · 2')
         expect(sugestoes).to_contain_text('nota 0.81')  # nota da norma (súmula)
         expect(sugestoes).to_contain_text('âmbito: posto de combustivel')
+        expect(sugestoes).to_contain_text('palavra: 4 dispositivos')  # também achada pela busca por palavra
         # dispositivo de norma geral, em bloco próprio
         gerais = sugestoes.get_by_role('region', name='Dispositivos em normas gerais')
         expect(gerais).to_contain_text('Dispositivos em normas gerais · 1')

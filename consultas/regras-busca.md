@@ -15,6 +15,7 @@ Decisões de Leo sobre como a busca por sentido deve responder. Cada decisão é
 6. **Revogação da norma principal extingue as que só a alteram ou re-ratificam** (01/12/2026), caso a caso, com decisão de Leo (CEMA 72/2009 com a CEMA 70/2009).
 7. **Termos de atividades raras: CNAE** (01/12/2026). Para atividade que o IAT raramente analisa, os termos vêm da subclasse da CNAE (CONCLA/IBGE), guardada em `cnae.json`.
 8. **"Rede pública"** (04/12/2026) é termo geral de rede de esgoto, rede de abastecimento de água e rede elétrica.
+9. **Busca híbrida** (05/12/2026). A busca por sentido soma a busca por palavra (todos os termos digitados, como a consulta simples). As duas listas de normas se juntam pela fusão de rankings recíprocos (RRF, k = 60): a norma que está bem colocada nas duas sobe; as 10 primeiras da busca por palavra entram no resultado mesmo com nota de sentido baixa (resolve termos técnicos de uma palavra, como "sumidouro"). As regras 1, 3 e 4 continuam valendo por cima: o RRF só substitui a nota como critério de desempate. Sem aprendizado de máquina por enquanto. Arquivo: `worker.mjs` (`fusaoHibrida`).
 
 ## Exceções
 
