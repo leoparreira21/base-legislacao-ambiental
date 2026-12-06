@@ -219,10 +219,46 @@ async function buscar(env, expressao, filtros, limit = 20) {
   return { total: resultados.length, resultados };
 }
 
+// ── Faixas da consulta simples (Leo, 06/12/2026) ───────────────────────────────────────
+// Na lista por norma da consulta simples, a norma sobe conforme o lugar onde estão os termos:
+//   faixa 1: todos os termos no título (nome ou apelido da norma), ex.: "conama", "conama 237";
+//   faixa 2: todos os termos na súmula (ementa), ou parte no título e o resto na súmula,
+//            ex.: "conama efluentes" acha a Resolução CONAMA 430 (título + súmula);
+//   faixa 3: os termos só aparecem no texto dos dispositivos.
+// O termo casa pela palavra inteira, com as mesmas variações de plural da busca no texto.
+// Dentro de cada faixa a ordem continua a do BM25 (melhor dispositivo). Norma da faixa 1 ou 2
+// sem nenhum dispositivo com todos os termos também entra (com 0 ocorrências), no fim da faixa.
+export function faixaDaNorma(grupos, nome, ementa) {
+  if (!grupos.length) return 3;
+  const tituloP = new Set(normalizar(nome ?? '').split(' '));
+  const ementaP = new Set(normalizar(ementa ?? '').split(' '));
+  const casa = (palavras) => (g) => g.some((t) => palavras.has(t));
+  if (grupos.every(casa(tituloP))) return 1;
+  if (grupos.every((g) => casa(tituloP)(g) || casa(ementaP)(g))) return 2;
+  return 3;
+}
+
+async function faixasDaConsulta(env, texto, filtros) {
+  const grupos = extrairTermos(texto).map((t) => [t, ...variantesPlural(t)]);
+  if (!grupos.length) return new Map();
+  const f = whereFiltrosNorma(filtros);
+  const { results } = await env.DB.prepare(`SELECT l.id, l.nome, l.apelido, l.ementa FROM legislacoes l WHERE 1 = 1${f.sql}`)
+    .bind(...f.args).all();
+  const faixas = new Map();
+  for (const r of results ?? []) {
+    if (r.id == null) continue;
+    const faixa = faixaDaNorma(grupos, [r.nome, r.apelido].filter(Boolean).join(' '), r.ementa);
+    if (faixa < 3) faixas.set(r.id, faixa);
+  }
+  return faixas;
+}
+
 // Busca agrupada por norma: cada norma aparece uma vez, com o número de dispositivos em
 // que a busca aparece e o dispositivo mais relevante (menor rank do FTS5) para abrir.
-async function buscarPorNorma(env, expressao, filtros, limit = 100) {
+// Com faixas (Map id → 1 | 2, consulta simples), a ordem é faixa e depois BM25.
+async function buscarPorNorma(env, expressao, filtros, limit = 100, faixas = null) {
   const f = whereFiltros(filtros);
+  const ids = (n) => JSON.stringify(faixas ? [...faixas].filter(([, v]) => v === n).map(([id]) => id) : []);
   const { results } = await env.DB.prepare(`
     WITH hits AS (
       SELECT d.legislacao_id, d.rotulo, d.tipo, d.texto, d.estrutura, d.id_html, d.revogado,
@@ -245,14 +281,39 @@ async function buscarPorNorma(env, expressao, filtros, limit = 100) {
     FROM ord o
     JOIN legislacoes l ON l.id = o.legislacao_id
     WHERE o.pos = 1
-    ORDER BY o.r
-    LIMIT ?`).bind(expressao, ...f.args, limit).all();
-  const normas = results.map(comLink);
+    ORDER BY CASE WHEN o.legislacao_id IN (SELECT value FROM json_each(?)) THEN 1
+                  WHEN o.legislacao_id IN (SELECT value FROM json_each(?)) THEN 2 ELSE 3 END, o.r
+    LIMIT ?`).bind(expressao, ...f.args, ids(1), ids(2), limit).all();
+  let normas = results.map(comLink);
+  if (faixas?.size) normas = await completarFaixas(env, normas, faixas, filtros, limit);
   return {
     total_normas: normas.length,
     total_dispositivos: normas.reduce((s, n) => s + n.ocorrencias, 0),
     normas,
   };
+}
+
+// Marca a faixa de cada norma e acrescenta, no fim da faixa dela, a norma da faixa 1 ou 2 que
+// não tem dispositivo com todos os termos. Com filtro de tipo de dispositivo, não acrescenta:
+// quem filtra pelo tipo procura dispositivos.
+async function completarFaixas(env, normas, faixas, filtros, limit) {
+  const marcadas = normas.map((n) => ({ ...n, faixa: faixas.get(n.legislacao_id) ?? 3 }));
+  if (filtros.tipoDispositivo) return marcadas;
+  const presentes = new Set(marcadas.map((n) => n.legislacao_id));
+  const faltam = [...faixas.keys()].filter((id) => !presentes.has(id));
+  if (!faltam.length) return marcadas;
+  const extras = (await normasPorId(env, faltam, filtros))
+    .map((l) => comLink({
+      legislacao_id: l.id, legislacao_nome: l.legislacao_nome, legislacao_slug: l.legislacao_slug,
+      legislacao_ementa: l.legislacao_ementa, legislacao_tipo_norma: l.legislacao_tipo_norma,
+      legislacao_esfera: l.legislacao_esfera, legislacao_ano: l.legislacao_ano,
+      legislacao_revogado: l.legislacao_situacao === 'revogada' ? 1 : 0,
+      dispositivo_rotulo: null, dispositivo_tipo: null, dispositivo_texto: null, dispositivo_estrutura: null,
+      dispositivo_id_html: null, dispositivo_revogado: 0, ocorrencias: 0, faixa: faixas.get(l.id),
+    }))
+    .sort((a, b) => String(a.legislacao_nome).localeCompare(String(b.legislacao_nome), 'pt-BR', { numeric: true }));
+  // ordenação estável: dentro da faixa, as com dispositivo (já em ordem de BM25) vêm antes
+  return [...marcadas, ...extras].sort((a, b) => a.faixa - b.faixa).slice(0, limit);
 }
 
 // Todos os dispositivos de uma norma que casam com a busca (lista do cartão da norma).
@@ -1151,7 +1212,8 @@ async function api(request, env, url, ctx) {
       if (!Number.isSafeInteger(offset) || offset < 0) return Response.json({ erro: 'Deslocamento inválido.' }, { status: 400 });
       corpo = await buscarNaNorma(env, consulta.expressao, filtros, slug, offset);
     } else if (sp.get('agrupar') === 'norma') {
-      corpo = await buscarPorNorma(env, consulta.expressao, filtros, inteiro('limit', 100, 300));
+      const faixas = consulta.modo === 'simples' ? await faixasDaConsulta(env, sp.get('q'), filtros) : null;
+      corpo = await buscarPorNorma(env, consulta.expressao, filtros, inteiro('limit', 100, 300), faixas);
       // faixa principal da biblioteca: só aqui a busca sem resultado vira lacuna
       if (corpo.total_normas === 0) registrarLacuna(env, ctx, sp.get('q'), consulta.modo, filtros);
     } else {

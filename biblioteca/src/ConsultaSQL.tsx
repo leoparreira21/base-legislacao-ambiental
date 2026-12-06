@@ -14,7 +14,12 @@ import type { ConsultaPublicada, Filtros, ModoConsulta, ParametrosConsulta, Resu
 // Só aparece quando a página é servida pelo Worker (há /api); no artefato ou aberta do
 // disco ela some sozinha.
 
-type PorNorma = Resultado & { ocorrencias: number }
+// faixa (consulta simples): 1 = termos no título, 2 = na súmula (ou título + súmula), 3 = só no texto
+type PorNorma = Resultado & { ocorrencias: number; faixa?: 1 | 2 | 3 }
+const ROTULO_FAIXA: Record<number, [string, string]> = {
+  1: ['no título', 'Todos os termos estão no título da norma'],
+  2: ['na súmula', 'Todos os termos estão na súmula (ou parte no título e o resto na súmula)'],
+}
 type Sugestao = Resultado & { nota: number; link: string }
 // Busca por sentido: uma linha por norma. nota = semelhança com nome + súmula (null: norma
 // ainda sem vetor); dispositivos = os dela que passaram da nota mínima (até 3).
@@ -484,11 +489,20 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
                 >
                   <div className="flex items-start justify-between gap-2">
                     <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(r.legislacao_slug) ?? r.legislacao_nome}</span>
-                    <span
-                      className="shrink-0 rounded-full bg-secondary px-2 py-0.5 text-[11px] font-semibold tabular-nums text-secondary-foreground"
-                      title="Dispositivos desta norma em que a busca aparece"
-                    >
-                      {r.ocorrencias} {r.ocorrencias === 1 ? 'ocorrência' : 'ocorrências'}
+                    <span className="flex shrink-0 flex-col items-end gap-1">
+                      {r.faixa && ROTULO_FAIXA[r.faixa] && (
+                        <span className="rounded-full border px-2 py-0.5 text-[11px] font-semibold text-primary" title={ROTULO_FAIXA[r.faixa][1]}>
+                          {ROTULO_FAIXA[r.faixa][0]}
+                        </span>
+                      )}
+                      {r.ocorrencias > 0 && (
+                        <span
+                          className="rounded-full bg-secondary px-2 py-0.5 text-[11px] font-semibold tabular-nums text-secondary-foreground"
+                          title="Dispositivos desta norma em que a busca aparece"
+                        >
+                          {r.ocorrencias} {r.ocorrencias === 1 ? 'ocorrência' : 'ocorrências'}
+                        </span>
+                      )}
                     </span>
                   </div>
                   <p className="mt-1 text-[13px] leading-snug text-muted-foreground">{ementaDe(r.legislacao_slug) || r.legislacao_ementa || 'Súmula não informada.'}</p>
