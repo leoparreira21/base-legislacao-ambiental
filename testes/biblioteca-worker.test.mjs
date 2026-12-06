@@ -230,7 +230,7 @@ test('POST /api/lacunas grava status e observação', async () => {
 // matches: índice de dispositivos; normasHits: índice de normas; linhas: dispositivos do D1;
 // normas: legislacoes do D1; guardados: vetores do índice de normas (getByIds);
 // config: /sentido/config.json servido pelos ASSETS (sem ela, todas as normas são "ambos")
-function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = [], guardados = [], chamadas = {}, config = null, palavra = [] } = {}) {
+function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = [], guardados = [], chamadas = {}, config = null, palavra = [], sumulas = [] } = {}) {
   chamadas.sql = []; chamadas.query = []; chamadas.queryNormas = []; chamadas.ai = []; chamadas.getByIds = [];
   return {
     ASSETS: { async fetch(req) { return config && new URL(req.url).pathname === '/sentido/config.json' ? Response.json(config) : new Response('', { status: 404 }); } },
@@ -242,7 +242,7 @@ function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = 
     },
     DB: { prepare(sql) {
       const exec = (args) => ({
-        async all() { chamadas.sql.push({ sql, args }); return { results: SQL_NORMAS.test(sql) ? normas : /dispositivos_fts MATCH/.test(sql) ? palavra : linhas }; },
+        async all() { chamadas.sql.push({ sql, args }); return { results: SQL_NORMAS.test(sql) ? normas : /dispositivos_fts MATCH/.test(sql) ? palavra : /SELECT l\.id, l\.ementa FROM legislacoes/.test(sql) ? sumulas : linhas }; },
         async run() { chamadas.sql.push({ sql, args }); return {}; },
       });
       return { bind: (...args) => exec(args), all: () => exec([]).all(), run: () => exec([]).run() };
@@ -320,8 +320,8 @@ test('busca por sentido sem nota suficiente volta vazia e não consulta o D1', a
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=assunto%20sem%20norma&ocultar_revogados=false'), env)).json();
   assert.equal(r.total, 0);
   assert.deepEqual(r.normas, []);
-  assert.equal(chamadas.sql.length, 1); // só a busca por palavra (híbrida), que não achou nada
-  assert.match(chamadas.sql[0].sql, /dispositivos_fts MATCH/);
+  assert.equal(chamadas.sql.length, 2); // só a busca por palavra (súmula e dispositivos), que não achou nada
+  assert.ok(chamadas.sql.some((c) => /dispositivos_fts MATCH/.test(c.sql)));
   assert.equal(chamadas.query[0].filter, undefined); // revogados à mostra: sem filtro no Vectorize
 });
 
@@ -675,7 +675,7 @@ test('busca híbrida: a busca por palavra traz normas que o sentido não achou e
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=sumidouro'), env)).json();
   // norma-b está nas duas listas (2º no sentido, 2º na palavra) e passa à frente da norma-a (1º só no sentido)
   assert.deepEqual(r.normas.map((n) => n.legislacao_slug), ['norma-b', 'norma-a', 'norma-sumidouro']);
-  assert.deepEqual(r.normas.find((n) => n.legislacao_slug === 'norma-sumidouro').por_palavra, { posicao: 1, ocorrencias: 4 });
+  assert.deepEqual(r.normas.find((n) => n.legislacao_slug === 'norma-sumidouro').por_palavra, { posicao: 1, ocorrencias: 4, na_sumula: false });
   assert.equal(r.normas.find((n) => n.legislacao_slug === 'norma-a').por_palavra, null);
   const fts = chamadas.sql.find((c) => /dispositivos_fts MATCH/.test(c.sql));
   assert.equal(fts.args[0], 'sumidouro OR sumidouros'); // a mesma expressão da consulta simples
@@ -720,4 +720,20 @@ test('/api/calibrar-termos exige o token e grava só respostas válidas', async 
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/calibrar-termos?token=segredo', { method: 'POST', body: JSON.stringify(corpo) }), env)).json();
   assert.equal(r.gravadas, 1);
   assert.deepEqual(chamadas.at(-1), ['deposito rural', 'sentido', 'armazenamento de graos', 0.71, 'alta', 'parecido']);
+});
+
+test('busca híbrida: termos na súmula pesam muito mais que nos dispositivos', async () => {
+  const env = ambienteSentido({
+    normasHits: [{ id: '1', score: 0.7 }, { id: '2', score: 0.66 }],
+    // a norma 1 é a 1ª no sentido e a 1ª por palavra nos dispositivos; a 3 só tem os termos na súmula
+    palavra: [{ legislacao_id: 1, legislacao_slug: 'norma-a', ocorrencias: 9 }],
+    sumulas: [{ id: 3, ementa: 'Dispõe sobre o sumidouro.' }, { id: 2, ementa: 'Trata de fossa e de sumidouro em geral.' }, { id: 4, ementa: 'Outro assunto.' }],
+    normas: [{ id: 1, legislacao_slug: 'norma-a' }, { id: 2, legislacao_slug: 'norma-b' }, { id: 3, legislacao_slug: 'norma-sumula' }],
+  });
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=sumidouros'), env)).json();
+  // súmula com peso 3: norma-b (2ª na súmula + 2ª no sentido) e norma-sumula (1ª na súmula) passam à
+  // frente da norma-a, que é a 1ª no sentido e nos dispositivos, mas não tem o termo na súmula
+  assert.deepEqual(r.normas.map((n) => n.legislacao_slug), ['norma-b', 'norma-sumula', 'norma-a']);
+  assert.equal(r.normas[1].por_palavra.na_sumula, true);
+  assert.equal(r.normas[2].por_palavra.na_sumula, false);
 });
