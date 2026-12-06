@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, citacoesDaPergunta, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, faixaDaNorma, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, citacoesDaPergunta, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -49,8 +49,54 @@ test('consulta simples exige todos os termos (com plural) e dá bônus à frase 
   assert.equal(r.consulta_executada,
     '((residuos OR residuo) AND (solidos OR solido)) OR "residuos solidos" OR NEAR(residuos solidos, 5)');
   assert.deepEqual(r.termos, ['residuos', 'residuo', 'solidos', 'solido']);
-  assert.equal(chamadas[0].args[0], r.consulta_executada);
-  assert.match(chamadas[0].sql, /PARTITION BY legislacao_id/);
+  const fts = chamadas.find((c) => /PARTITION BY legislacao_id/.test(c.sql));
+  assert.equal(fts.args[0], r.consulta_executada);
+});
+
+test('faixas da consulta simples: título, depois súmula (ou título + súmula), depois texto', () => {
+  const g = (...ts) => ts.map((t) => [t]);
+  const nome = 'Resolução CONAMA nº 430/2011';
+  const ementa = 'Dispõe sobre as condições e padrões de lançamento de efluentes';
+  assert.equal(faixaDaNorma(g('conama'), nome, ementa), 1);
+  assert.equal(faixaDaNorma(g('conama', '430'), nome, ementa), 1);
+  assert.equal(faixaDaNorma(g('efluentes'), nome, ementa), 2);
+  assert.equal(faixaDaNorma(g('conama', 'efluentes'), nome, ementa), 2);
+  assert.equal(faixaDaNorma(g('dragagem'), nome, ementa), 3);
+  assert.equal(faixaDaNorma(g('conama', 'dragagem'), nome, ementa), 3);
+  // palavra inteira: "con" não casa com "conama"; plural pelas variantes do grupo
+  assert.equal(faixaDaNorma(g('con'), nome, ementa), 3);
+  assert.equal(faixaDaNorma([['efluente', 'efluentes']], nome, ementa), 2);
+});
+
+test('consulta simples agrupada ordena por faixa e acrescenta norma do título sem dispositivo', async () => {
+  const chamadas = [];
+  const env = { DB: { prepare(sql) {
+    return { bind(...args) { return { async all() {
+      chamadas.push({ sql, args });
+      if (/SELECT l\.id, l\.nome, l\.apelido/.test(sql)) return { results: [
+        { id: 1, nome: 'Resolução CONAMA nº 430/2011', ementa: 'Padrões de lançamento de efluentes' },
+        { id: 2, nome: 'Lei Federal nº 9.433/1997', ementa: 'Política Nacional de Recursos Hídricos' },
+        { id: 3, nome: 'Resolução CONAMA nº 1/1986', ementa: 'Avaliação de impacto ambiental' },
+      ] };
+      if (/PARTITION BY legislacao_id/.test(sql)) return { results: [
+        { legislacao_id: 1, legislacao_slug: 'conama-430', ocorrencias: 2 },
+        { legislacao_id: 2, legislacao_slug: 'lei-9433', ocorrencias: 1 },
+      ] };
+      return { results: [{ id: 3, legislacao_nome: 'Resolução CONAMA nº 1/1986', legislacao_slug: 'conama-1-1986' }] };
+    } }; } };
+  } } };
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?q=conama&agrupar=norma'), env, { waitUntil() {} })).json();
+  const fts = chamadas.find((c) => /PARTITION BY legislacao_id/.test(c.sql));
+  assert.match(fts.sql, /ORDER BY CASE WHEN o\.legislacao_id IN/);
+  assert.deepEqual(fts.args.slice(-3), ['[1,3]', '[]', 100]);
+  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.faixa, n.ocorrencias]),
+    [['conama-430', 1, 2], ['conama-1-1986', 1, 0], ['lei-9433', 3, 1]]);
+});
+
+test('consulta avançada agrupada não usa faixas', async () => {
+  const chamadas = [];
+  await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=avancado&q=conama&agrupar=norma'), bancoFalso(chamadas), { waitUntil() {} });
+  assert.ok(!chamadas.some((c) => /l\.apelido/.test(c.sql)));
 });
 
 test('consulta simples ignora palavras vazias, mas mantém a frase como foi digitada', () => {
@@ -83,7 +129,7 @@ test('consulta avançada vai ao FTS5 como foi escrita, com os filtros de norma',
   const r = await (await worker.fetch(new Request(url), bancoFalso(chamadas))).json();
   assert.equal(r.modo, 'avancado');
   assert.deepEqual(r.termos, ['corpo receptor', 'lançamento', 'efluente']);
-  assert.deepEqual(chamadas[0].args, [q, 'resolucao', 'portaria', 'estadual', 2020, 100]);
+  assert.deepEqual(chamadas[0].args, [q, 'resolucao', 'portaria', 'estadual', 2020, '[]', '[]', 100]); // sem faixas na avançada
   assert.match(chamadas[0].sql, /l\.tipo_norma IN \(\?,\?\)/);
   assert.doesNotMatch(chamadas[0].sql, /revogado = 0/);
 });
