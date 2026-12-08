@@ -7,6 +7,10 @@
 // por tipo de norma, esfera, ano e revogados, /api/filtros e os termos para o destaque.
 // Em 28/11/2026: registro das buscas sem resultado (tabela buscas_sem_resultado) e a
 // página /api/lacunas, protegida pelo secret LACUNAS_TOKEN.
+// Em 08/12/2026: /api/v1/sentido, contrato versionado da busca por sentido para aplicativos
+// externos (IAT Report), descrito em openapi.json e em docs/api-sentido.md.
+
+import ESPECIFICACAO_V1 from './openapi.json' with { type: 'json' };
 
 
 // ── Consulta simples: o Worker remove acentos e palavras vazias e exige todos os termos ──
@@ -1183,7 +1187,129 @@ ${linhas || '<tr><td colspan="7" class="vazio">Nenhuma busca sem resultado neste
 </html>`;
 }
 
+// ── API v1 da busca por sentido (/api/v1/sentido) ─────────────────────────────────────────
+// Mesmo motor de buscarPorSentido; muda só a forma: nomes de campo fixos, URL absoluta, erro
+// com código e o critério de corte em cada resposta. Contrato em openapi.json; mudança
+// incompatível vira /api/v2 (campos novos podem entrar na v1).
+export const MAX_CARACTERES_PERGUNTA = 4000;
+const AVISO_SENTIDO = 'Sugestões por semelhança de sentido. Não substituem a leitura da norma nem confirmam vigência.';
+const CABECALHOS_V1 = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type',
+  'Access-Control-Max-Age': '86400',
+  'Cache-Control': 'no-store',
+};
+const respostaV1 = (corpo, status = 200) => Response.json(corpo, { status, headers: CABECALHOS_V1 });
+const erroV1 = (status, codigo, mensagem) => respostaV1({ erro: { codigo, mensagem } }, status);
+
+const listaV1 = (v) => (Array.isArray(v) ? v : String(v ?? '').split(',')).map((x) => String(x).trim()).filter(Boolean);
+const booleanoV1 = (v, padrao) => (v === undefined || v === null || v === '' ? padrao : !(v === false || v === 'false' || v === '0'));
+
+// Pedido do GET (query string) ou do POST (JSON) → { q, filtros (formato de lerFiltros), lacuna }
+function pedidoV1(fonte, filtros = fonte) {
+  return {
+    q: String(fonte.q ?? '').trim(),
+    filtros: lerFiltros({
+      tipo_norma: listaV1(filtros.tipo_norma).join(','),
+      esfera: listaV1(filtros.esfera).join(','),
+      ano: listaV1(filtros.ano).join(','),
+      tipo: filtros.tipo_dispositivo ?? '',
+      ocultar_revogados: filtros.ocultar_revogados,
+    }),
+    lacuna: booleanoV1(fonte.registrar_lacuna, true),
+  };
+}
+
+function dispositivoV1(d, origem) {
+  return {
+    id: d.dispositivo_id_html ?? null,
+    rotulo: d.dispositivo_rotulo ?? null,
+    tipo: d.dispositivo_tipo ?? null,
+    texto: d.dispositivo_texto ?? null,
+    estrutura: d.dispositivo_estrutura ?? null,
+    revogado: Boolean(d.dispositivo_revogado),
+    nota: d.nota,
+    url: `${origem}/${d.link}`,
+    norma: { slug: d.legislacao_slug, nome: d.legislacao_nome ?? d.legislacao_slug },
+  };
+}
+
+function normaV1(n, origem) {
+  return {
+    slug: n.legislacao_slug,
+    nome: n.legislacao_nome ?? n.legislacao_slug,
+    ementa: n.legislacao_ementa ?? null,
+    tipo_norma: n.legislacao_tipo_norma ?? null,
+    esfera: n.legislacao_esfera ?? null,
+    ano: n.legislacao_ano ?? null,
+    situacao: n.legislacao_situacao ?? null,
+    nota: n.nota,
+    uso: n.uso,
+    ambito_citado: n.ambito_citado ?? [],
+    via_termo_geral: Boolean(n.via_termo_geral),
+    por_palavra: n.por_palavra ?? null,
+    url: `${origem}/${n.link}`,
+    total_dispositivos: n.total_dispositivos,
+    dispositivos: n.dispositivos.map((d) => dispositivoV1(d, origem)),
+  };
+}
+
+export function resultadoV1(q, filtros, corpo, origem) {
+  return {
+    versao: '1',
+    consulta: {
+      q,
+      filtros: {
+        tipo_norma: filtros.tipos, esfera: filtros.esferas, ano: filtros.anos,
+        tipo_dispositivo: filtros.tipoDispositivo || null, ocultar_revogados: filtros.ocultarRevogados,
+      },
+    },
+    criterios: { modelo: MODELO_EMBEDDING, nota_minima_dispositivo: corpo.nota_minima, nota_minima_norma: corpo.nota_minima_norma },
+    total: corpo.total,
+    normas: corpo.normas.map((n) => normaV1(n, origem)),
+    dispositivos_gerais: corpo.dispositivos_gerais.map((d) => dispositivoV1(d, origem)),
+    sugestoes_pesquisa: corpo.sugestoes_pesquisa ?? [],
+    aviso: AVISO_SENTIDO,
+  };
+}
+
+async function apiV1Sentido(request, env, url, ctx) {
+  if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CABECALHOS_V1 });
+  let pedido;
+  if (request.method === 'GET') {
+    pedido = pedidoV1(Object.fromEntries(url.searchParams));
+  } else if (request.method === 'POST') {
+    let corpo;
+    try { corpo = await request.json(); } catch { corpo = null; }
+    if (!corpo || typeof corpo !== 'object' || Array.isArray(corpo)) return erroV1(400, 'corpo_invalido', 'O corpo deve ser um objeto JSON com o campo "q".');
+    if (corpo.filtros !== undefined && (typeof corpo.filtros !== 'object' || corpo.filtros === null || Array.isArray(corpo.filtros))) {
+      return erroV1(400, 'corpo_invalido', 'O campo "filtros" deve ser um objeto.');
+    }
+    pedido = pedidoV1(corpo, corpo.filtros ?? {});
+  } else {
+    return new Response(JSON.stringify({ erro: { codigo: 'metodo_nao_permitido', mensagem: 'Use GET ou POST.' } }), {
+      status: 405, headers: { ...CABECALHOS_V1, 'Content-Type': 'application/json', Allow: 'GET, POST, OPTIONS' },
+    });
+  }
+  const { q, filtros, lacuna } = pedido;
+  if (!/[\p{L}\p{N}]{2}/u.test(q)) return erroV1(400, 'consulta_vazia', 'Escreva a pergunta ou o assunto que procura.');
+  if (q.length > MAX_CARACTERES_PERGUNTA) return erroV1(400, 'consulta_longa', `A pergunta passa de ${MAX_CARACTERES_PERGUNTA} caracteres.`);
+  try {
+    const corpo = await buscarPorSentido(env, q, filtros);
+    if (corpo.total === 0 && lacuna) registrarLacuna(env, ctx, q, 'sentido', filtros, () => cargaCompleta(env));
+    return respostaV1(resultadoV1(q, filtros, corpo, url.origin));
+  } catch (e) {
+    console.log(`/api/v1/sentido: ${e?.message}`);
+    return erroV1(500, 'erro_interno', 'Erro ao consultar a base.');
+  }
+}
+
 async function api(request, env, url, ctx) {
+  if (url.pathname === '/api/v1/sentido') return apiV1Sentido(request, env, url, ctx);
+  if (url.pathname === '/api/v1/openapi.json' && request.method === 'GET') {
+    return Response.json(ESPECIFICACAO_V1, { headers: { 'Access-Control-Allow-Origin': '*' } });
+  }
   // GET /api/buscar?q=&modo=simples|avancado + filtros
   //   &agrupar=norma → uma linha por norma; &slug= → dispositivos de uma norma (com &offset=)
   if (url.pathname === '/api/buscar' && request.method === 'GET') {
@@ -1418,6 +1544,8 @@ async function api(request, env, url, ctx) {
         'GET /api/legislacao/:slug': 'Dispositivos de uma legislação',
         'GET /api/listar': 'Lista todas as legislações',
         'GET /api/estrutura/:slug': 'Estrutura hierárquica',
+        'GET|POST /api/v1/sentido': 'Busca por sentido, contrato versionado para aplicativos (q + filtros; especificação em /api/v1/openapi.json)',
+        'GET /api/v1/openapi.json': 'Especificação OpenAPI 3.1 da API v1',
       },
     });
   }

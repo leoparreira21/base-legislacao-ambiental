@@ -783,3 +783,124 @@ test('busca híbrida: termos na súmula pesam muito mais que nos dispositivos', 
   assert.equal(r.normas[1].por_palavra.na_sumula, true);
   assert.equal(r.normas[2].por_palavra.na_sumula, false);
 });
+
+// ── API v1 da busca por sentido (/api/v1/sentido, contrato em cloudflare/biblioteca/openapi.json) ──
+// Conferência mínima do esquema (tipos, required, enum, const, additionalProperties) contra a
+// especificação, para que o código e o openapi.json não se separem.
+import ESPEC from '../cloudflare/biblioteca/openapi.json' with { type: 'json' };
+function conferirEsquema(valor, esquema, caminho = '$') {
+  if (esquema.$ref) return conferirEsquema(valor, esquema.$ref.split('/').slice(1).reduce((o, k) => o[k], ESPEC), caminho);
+  const tipos = [].concat(esquema.type ?? []);
+  const tipoDe = (v) => (v === null ? 'null' : Array.isArray(v) ? 'array' : Number.isInteger(v) ? 'integer' : typeof v);
+  if (tipos.length) assert.ok(tipos.includes(tipoDe(valor)) || (tipos.includes('number') && tipoDe(valor) === 'integer'), `${caminho}: tipo ${tipoDe(valor)} fora de ${tipos}`);
+  if (esquema.const !== undefined) assert.equal(valor, esquema.const, caminho);
+  if (esquema.enum) assert.ok(esquema.enum.includes(valor), `${caminho}: ${valor} fora do enum`);
+  if (valor && tipoDe(valor) === 'object') {
+    for (const k of esquema.required ?? []) assert.ok(k in valor, `${caminho}.${k} obrigatório`);
+    for (const [k, v] of Object.entries(valor)) {
+      if (esquema.properties?.[k]) conferirEsquema(v, esquema.properties[k], `${caminho}.${k}`);
+      else assert.notEqual(esquema.additionalProperties, false, `${caminho}.${k} não está no esquema`);
+    }
+  }
+  if (Array.isArray(valor) && esquema.items) valor.forEach((v, i) => conferirEsquema(v, esquema.items, `${caminho}[${i}]`));
+}
+const RESULTADO_V1 = { $ref: '#/components/schemas/Resultado' };
+const ERRO_V1 = { $ref: '#/components/schemas/Erro' };
+
+function ambienteV1(chamadas = {}) {
+  return ambienteSentido({
+    chamadas,
+    matches: [{ id: '10', score: NOTA_MINIMA + 0.03 }],
+    normasHits: [{ id: '1', score: 0.84 }],
+    linhas: [{ dispositivo_id: 10, legislacao_id: 1, legislacao_slug: 'in-industria', legislacao_nome: 'IN Indústria', dispositivo_id_html: 'art4_cpt_inc8', dispositivo_rotulo: 'VIII', dispositivo_tipo: 'inciso', dispositivo_texto: 'texto', dispositivo_revogado: 0 }],
+    normas: [{ id: 1, legislacao_slug: 'in-industria', legislacao_nome: 'IN Indústria', legislacao_ementa: 'licenciamento industrial', legislacao_ano: 2025, legislacao_situacao: 'vigente' }],
+  });
+}
+
+test('/api/v1/sentido (GET): contrato da especificação, URL absoluta e CORS', async () => {
+  const chamadas = {};
+  const r = await worker.fetch(new Request('https://biblioteca.test/api/v1/sentido?q=licenciamento%20industrial&esfera=estadual,federal&ano=2025&tipo_dispositivo=inciso&registrar_lacuna=false'), ambienteV1(chamadas));
+  assert.equal(r.status, 200);
+  assert.equal(r.headers.get('access-control-allow-origin'), '*');
+  assert.equal(r.headers.get('cache-control'), 'no-store');
+  const corpo = await r.json();
+  conferirEsquema(corpo, RESULTADO_V1);
+  assert.equal(corpo.versao, '1');
+  assert.deepEqual(corpo.consulta.filtros, { tipo_norma: [], esfera: ['estadual', 'federal'], ano: [2025], tipo_dispositivo: 'inciso', ocultar_revogados: true });
+  assert.equal(corpo.criterios.nota_minima_norma, NOTA_MINIMA_NORMA);
+  const [norma] = corpo.normas;
+  assert.equal(norma.slug, 'in-industria');
+  assert.equal(norma.url, 'https://biblioteca.test/in-industria.html');
+  assert.equal(norma.dispositivos[0].url, 'https://biblioteca.test/in-industria.html#art4_cpt_inc8');
+  assert.equal(norma.dispositivos[0].rotulo, 'VIII'); // rótulo do D1 (o caminho só é refeito para alínea e item)
+  assert.equal(norma.dispositivos[0].revogado, false);
+  assert.deepEqual(norma.dispositivos[0].norma, { slug: 'in-industria', nome: 'IN Indústria' });
+  const sqlDisp = chamadas.sql[0];
+  assert.ok(sqlDisp.args.includes('estadual') && sqlDisp.args.includes('inciso') && sqlDisp.args.includes(2025));
+});
+
+test('/api/v1/sentido (POST): mesma resposta do GET, com filtros no corpo', async () => {
+  const get = await (await worker.fetch(new Request('https://biblioteca.test/api/v1/sentido?q=licenciamento%20industrial&esfera=estadual&registrar_lacuna=false'), ambienteV1())).json();
+  const post = await worker.fetch(new Request('https://biblioteca.test/api/v1/sentido', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ q: 'licenciamento industrial', filtros: { esfera: ['estadual'] }, registrar_lacuna: false }),
+  }), ambienteV1());
+  assert.equal(post.status, 200);
+  assert.deepEqual(await post.json(), get);
+});
+
+test('/api/v1/sentido: erros com código, sem chamar o modelo', async () => {
+  const chamadas = {};
+  const env = ambienteV1(chamadas);
+  const casos = [
+    [new Request('https://biblioteca.test/api/v1/sentido?q=%20'), 400, 'consulta_vazia'],
+    [new Request(`https://biblioteca.test/api/v1/sentido?q=${'a'.repeat(4001)}`), 400, 'consulta_longa'],
+    [new Request('https://biblioteca.test/api/v1/sentido', { method: 'POST', body: 'não é json' }), 400, 'corpo_invalido'],
+    [new Request('https://biblioteca.test/api/v1/sentido', { method: 'POST', body: '[]' }), 400, 'corpo_invalido'],
+    [new Request('https://biblioteca.test/api/v1/sentido', { method: 'POST', body: '{"q":"areia","filtros":"x"}' }), 400, 'corpo_invalido'],
+    [new Request('https://biblioteca.test/api/v1/sentido', { method: 'DELETE' }), 405, 'metodo_nao_permitido'],
+  ];
+  for (const [req, status, codigo] of casos) {
+    const r = await worker.fetch(req, env);
+    assert.equal(r.status, status, codigo);
+    assert.equal(r.headers.get('access-control-allow-origin'), '*');
+    const corpo = await r.json();
+    conferirEsquema(corpo, ERRO_V1);
+    assert.equal(corpo.erro.codigo, codigo);
+  }
+  assert.equal(chamadas.ai.length, 0);
+});
+
+test('/api/v1/sentido: falha do modelo vira erro_interno no formato da v1', async () => {
+  const env = { ...ambienteV1(), AI: { async run() { throw new Error('modelo fora'); } } };
+  const r = await worker.fetch(new Request('https://biblioteca.test/api/v1/sentido?q=areia'), env);
+  assert.equal(r.status, 500);
+  assert.deepEqual(await r.json(), { erro: { codigo: 'erro_interno', mensagem: 'Erro ao consultar a base.' } });
+});
+
+test('/api/v1/sentido: preflight CORS', async () => {
+  const r = await worker.fetch(new Request('https://biblioteca.test/api/v1/sentido', { method: 'OPTIONS' }), {});
+  assert.equal(r.status, 204);
+  assert.match(r.headers.get('access-control-allow-methods'), /POST/);
+  assert.equal(r.headers.get('access-control-allow-headers'), 'Content-Type');
+});
+
+test('/api/v1/sentido: busca vazia vira lacuna; registrar_lacuna=false não grava', async () => {
+  const a = ambienteLacunaSentido(119916, 119916);
+  const r = await worker.fetch(new Request('https://biblioteca.test/api/v1/sentido?q=licen%C3%A7a%20para%20areia'), a.env, a.ctx);
+  conferirEsquema(await r.json(), RESULTADO_V1);
+  await a.esperar();
+  assert.equal(a.gravadas.length, 1);
+  const b = ambienteLacunaSentido(119916, 119916);
+  await worker.fetch(new Request('https://biblioteca.test/api/v1/sentido', { method: 'POST', body: JSON.stringify({ q: 'licença para areia', registrar_lacuna: false }) }), b.env, b.ctx);
+  await b.esperar();
+  assert.equal(b.gravadas.length, 0);
+});
+
+test('/api/v1/openapi.json serve a especificação', async () => {
+  const r = await worker.fetch(new Request('https://biblioteca.test/api/v1/openapi.json'), {});
+  assert.equal(r.status, 200);
+  const e = await r.json();
+  assert.equal(e.openapi, '3.1.0');
+  assert.ok(e.paths['/api/v1/sentido'].get && e.paths['/api/v1/sentido'].post);
+});

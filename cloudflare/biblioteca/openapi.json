@@ -1,0 +1,210 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Busca por sentido — Biblioteca de Legislação Ambiental",
+    "version": "1.0.0",
+    "summary": "Normas e dispositivos ambientais por semelhança de sentido.",
+    "description": "Recebe uma pergunta ou a descrição de uma atividade em linguagem natural e devolve as normas e os dispositivos de sentido mais próximo, com nota de semelhança e link para o dispositivo na biblioteca. Os resultados são sugestões: não substituem a leitura da norma nem confirmam vigência. Lista vazia é resposta válida (nada passou da nota mínima). Campos novos podem ser acrescentados na v1; o cliente deve ignorar os que não conhece. Detalhes em docs/api-sentido.md.",
+    "contact": { "name": "Base de Legislação Ambiental" },
+    "license": { "name": "Uso público", "identifier": "CC0-1.0" }
+  },
+  "servers": [
+    { "url": "https://biblioteca-legislacao-ambiental.leoparreira1007.workers.dev", "description": "Produção (Cloudflare Workers)" }
+  ],
+  "tags": [
+    { "name": "sentido", "description": "Busca por semelhança de sentido" },
+    { "name": "documentação", "description": "Especificação da API" }
+  ],
+  "security": [],
+  "paths": {
+    "/api/v1/sentido": {
+      "get": {
+        "tags": ["sentido"],
+        "operationId": "buscarPorSentido",
+        "summary": "Buscar normas por sentido (pergunta curta)",
+        "description": "Para perguntas curtas. Listas de filtros vão separadas por vírgula.",
+        "parameters": [
+          { "name": "q", "in": "query", "required": true, "description": "Pergunta ou descrição da atividade, de 2 a 4.000 caracteres.", "schema": { "type": "string", "minLength": 2, "maxLength": 4000 }, "example": "licenciamento de extração de areia em leito de rio" },
+          { "name": "tipo_norma", "in": "query", "required": false, "description": "Tipos de norma, separados por vírgula (valores em GET /api/filtros).", "schema": { "type": "string" }, "example": "Instrução Normativa,Resolução" },
+          { "name": "esfera", "in": "query", "required": false, "description": "Esferas, separadas por vírgula.", "schema": { "type": "string" }, "example": "estadual" },
+          { "name": "ano", "in": "query", "required": false, "description": "Anos de publicação, separados por vírgula.", "schema": { "type": "string", "pattern": "^\\d{4}(,\\d{4})*$" }, "example": "2024,2025" },
+          { "name": "tipo_dispositivo", "in": "query", "required": false, "description": "Só dispositivos deste tipo (artigo, inciso, alínea...). Vale só para os dispositivos.", "schema": { "type": "string" }, "example": "artigo" },
+          { "name": "ocultar_revogados", "in": "query", "required": false, "description": "Exclui normas e dispositivos revogados.", "schema": { "type": "boolean", "default": true } },
+          { "name": "registrar_lacuna", "in": "query", "required": false, "description": "Grava a busca sem resultado na lista de lacunas da base. Use false em testes.", "schema": { "type": "boolean", "default": true } }
+        ],
+        "responses": {
+          "200": { "$ref": "#/components/responses/Resultado" },
+          "400": { "$ref": "#/components/responses/ErroDeEntrada" },
+          "500": { "$ref": "#/components/responses/ErroInterno" }
+        }
+      },
+      "post": {
+        "tags": ["sentido"],
+        "operationId": "buscarPorSentidoPost",
+        "summary": "Buscar normas por sentido (descrição longa)",
+        "description": "Mesmo contrato do GET, com a pergunta e os filtros no corpo JSON. Use para descrições longas de empreendimento.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/Pedido" },
+              "example": { "q": "Empreendimento de extração de areia em leito de rio, com dragagem e beneficiamento no local.", "filtros": { "esfera": ["estadual"] }, "registrar_lacuna": true }
+            }
+          }
+        },
+        "responses": {
+          "200": { "$ref": "#/components/responses/Resultado" },
+          "400": { "$ref": "#/components/responses/ErroDeEntrada" },
+          "500": { "$ref": "#/components/responses/ErroInterno" }
+        }
+      }
+    },
+    "/api/v1/openapi.json": {
+      "get": {
+        "tags": ["documentação"],
+        "operationId": "obterEspecificacao",
+        "summary": "Especificação OpenAPI desta API",
+        "responses": {
+          "200": {
+            "description": "Este documento.",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "responses": {
+      "Resultado": {
+        "description": "Sugestões por sentido. A lista pode vir vazia.",
+        "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Resultado" } } }
+      },
+      "ErroDeEntrada": {
+        "description": "Pedido inválido.",
+        "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Erro" }, "example": { "erro": { "codigo": "consulta_vazia", "mensagem": "Escreva a pergunta ou o assunto que procura." } } } }
+      },
+      "ErroInterno": {
+        "description": "Falha ao consultar a base ou o modelo.",
+        "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Erro" }, "example": { "erro": { "codigo": "erro_interno", "mensagem": "Erro ao consultar a base." } } } }
+      }
+    },
+    "schemas": {
+      "Pedido": {
+        "type": "object",
+        "required": ["q"],
+        "additionalProperties": false,
+        "properties": {
+          "q": { "type": "string", "minLength": 2, "maxLength": 4000, "description": "Pergunta ou descrição da atividade." },
+          "filtros": { "$ref": "#/components/schemas/Filtros" },
+          "registrar_lacuna": { "type": "boolean", "default": true, "description": "Grava a busca sem resultado nas lacunas." }
+        }
+      },
+      "Filtros": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "tipo_norma": { "type": "array", "items": { "type": "string" } },
+          "esfera": { "type": "array", "items": { "type": "string" } },
+          "ano": { "type": "array", "items": { "type": "integer" } },
+          "tipo_dispositivo": { "type": ["string", "null"] },
+          "ocultar_revogados": { "type": "boolean", "default": true }
+        }
+      },
+      "Resultado": {
+        "type": "object",
+        "required": ["versao", "consulta", "criterios", "total", "normas", "dispositivos_gerais", "sugestoes_pesquisa", "aviso"],
+        "properties": {
+          "versao": { "type": "string", "const": "1" },
+          "consulta": {
+            "type": "object",
+            "required": ["q", "filtros"],
+            "properties": {
+              "q": { "type": "string" },
+              "filtros": { "$ref": "#/components/schemas/Filtros" }
+            }
+          },
+          "criterios": {
+            "type": "object",
+            "description": "Critério de corte aplicado nesta resposta.",
+            "required": ["modelo", "nota_minima_dispositivo", "nota_minima_norma"],
+            "properties": {
+              "modelo": { "type": "string", "description": "Modelo de vetores.", "example": "@cf/baai/bge-m3" },
+              "nota_minima_dispositivo": { "type": "number" },
+              "nota_minima_norma": { "type": "number" }
+            }
+          },
+          "total": { "type": "integer", "minimum": 0, "description": "Normas mais dispositivos gerais devolvidos." },
+          "normas": { "type": "array", "maxItems": 20, "description": "Normas em ordem de relevância.", "items": { "$ref": "#/components/schemas/Norma" } },
+          "dispositivos_gerais": { "type": "array", "maxItems": 10, "description": "Dispositivos de normas gerais (políticas, leis-quadro), em ordem de nota.", "items": { "$ref": "#/components/schemas/Dispositivo" } },
+          "sugestoes_pesquisa": { "type": "array", "items": { "type": "string" }, "description": "Termos relacionados para nova pesquisa. Não entram no resultado." },
+          "aviso": { "type": "string" }
+        }
+      },
+      "Norma": {
+        "type": "object",
+        "required": ["slug", "nome", "nota", "url", "total_dispositivos", "dispositivos"],
+        "properties": {
+          "slug": { "type": "string", "description": "Identificador da norma na base.", "example": "resolucao-conama-430-2011" },
+          "nome": { "type": "string" },
+          "ementa": { "type": ["string", "null"] },
+          "tipo_norma": { "type": ["string", "null"] },
+          "esfera": { "type": ["string", "null"] },
+          "ano": { "type": ["integer", "null"] },
+          "situacao": { "type": ["string", "null"], "description": "Situação cadastrada (vigente, revogada...). Não certifica vigência." },
+          "nota": { "type": ["number", "null"], "description": "Semelhança de cosseno entre a pergunta e nome + súmula + âmbito. null: norma ainda sem vetor." },
+          "uso": { "type": "string", "enum": ["norma", "dispositivo", "ambos"] },
+          "ambito_citado": { "type": "array", "items": { "type": "string" }, "description": "Expressões do âmbito da norma encontradas na pergunta." },
+          "via_termo_geral": { "type": "boolean", "description": "Entrou pelo termo específico de um termo geral digitado." },
+          "por_palavra": {
+            "type": ["object", "null"],
+            "description": "Posição na busca por palavra, quando a norma também aparece nela.",
+            "properties": {
+              "posicao": { "type": ["integer", "null"] },
+              "ocorrencias": { "type": "integer" },
+              "na_sumula": { "type": "boolean" }
+            }
+          },
+          "url": { "type": "string", "format": "uri" },
+          "total_dispositivos": { "type": "integer", "minimum": 0, "description": "Dispositivos da norma acima da nota mínima (até 3 vêm em dispositivos)." },
+          "dispositivos": { "type": "array", "maxItems": 3, "items": { "$ref": "#/components/schemas/Dispositivo" } }
+        }
+      },
+      "Dispositivo": {
+        "type": "object",
+        "required": ["id", "nota", "url", "norma"],
+        "properties": {
+          "id": { "type": "string", "description": "ID LexML do dispositivo na norma.", "example": "art4_cpt_inc7" },
+          "rotulo": { "type": ["string", "null"], "example": "Art. 4º, caput, inciso VII" },
+          "tipo": { "type": ["string", "null"] },
+          "texto": { "type": ["string", "null"] },
+          "estrutura": { "type": ["string", "null"], "description": "Capítulo, seção etc. onde o dispositivo está." },
+          "revogado": { "type": "boolean" },
+          "nota": { "type": "number", "description": "Semelhança de cosseno entre a pergunta e o dispositivo." },
+          "url": { "type": "string", "format": "uri" },
+          "norma": {
+            "type": "object",
+            "required": ["slug", "nome"],
+            "properties": {
+              "slug": { "type": "string" },
+              "nome": { "type": "string" }
+            }
+          }
+        }
+      },
+      "Erro": {
+        "type": "object",
+        "required": ["erro"],
+        "properties": {
+          "erro": {
+            "type": "object",
+            "required": ["codigo", "mensagem"],
+            "properties": {
+              "codigo": { "type": "string", "enum": ["consulta_vazia", "consulta_longa", "corpo_invalido", "metodo_nao_permitido", "erro_interno"] },
+              "mensagem": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
