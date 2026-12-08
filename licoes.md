@@ -538,3 +538,7 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 
 ## 08/12/2026 (3): CONAMA 412/2009
 - 2026-12-08, conferência de norma transcrita pela imagem (compilação "Resoluções do CONAMA", fonte trocada): dá para conferir as palavras contra a camada de texto decodificando por palavra (letra maiúscula, `!`–`]` → +29; `p`=é, `i`=á, `m`=ã, `o`=ç, `¿`=fi, `~`=ú, `t`=í, `y`=ó, `r`=ê, `}`=õ, `j`=à; dígito `2` = "O") e comparando a contagem (`collections.Counter`). Sobram só cabeçalhos, rótulos, ordinais e os algarismos ausentes, que se conferem na imagem.
+
+## 08/12/2026 (4): CONAMA 362/2005
+- 2026-12-08, `consultas/ambitos.json` mistura listas em várias linhas e em linha única: regravar com `json.dumps(indent=…)` muda centenas de linhas. Fazer: inserir a entrada nova por texto (logo após `"ambitos": {`) e conferir com `json.loads`.
+- 2026-12-08, norma alterada por outra que não está na base (CONAMA 362/2005, alterada pela 450/2012, que também revoga os Anexos I e II): ficou o texto original do PDF, `alterado_por` com a alteradora, `texto: "original ...; alterações ... não aplicadas"` e uma linha `Alterações:` (sem tag de controle) nos artigos afetados, apontando para a "Relação com outras normas". Ao converter a alteradora, aplicar como texto compilado e tirar o "não aplicada".
