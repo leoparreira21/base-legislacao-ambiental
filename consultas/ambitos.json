@@ -1,6 +1,15 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "resolucao-conama-362-2005": [
+   "oleo lubrificante",
+   "oleo lubrificante usado",
+   "oleo usado",
+   "oleo contaminado",
+   "rerrefino",
+   "rerrefinador",
+   "coleta de oleo usado"
+  ],
   "portaria-ms-2914-2011": [
    "agua para consumo humano",
    "potabilidade",

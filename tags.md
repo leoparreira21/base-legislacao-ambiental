@@ -55,7 +55,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#armazenamento` | 3 |
 | `#armazenamento-agrotoxico` | 4 |
 | `#armazenamento-graos` | 4 |
-| `#armazenamento-residuo` | 46 |
+| `#armazenamento-residuo` | 47 |
 | `#armazenamento-temporario` | 2 |
 | `#arquivamento-processo` | 3 |
 | `#arvore-isolada` | 4 |
@@ -186,7 +186,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#desmembramento` | 4 |
 | `#despesca` | 2 |
 | `#dessedentacao-animal` | 4 |
-| `#destinacao-final` | 39 |
+| `#destinacao-final` | 40 |
 | `#diagnostico-ambiental` | 31 |
 | `#diagnostico-hidrologico` | 1 |
 | `#diagnostico-socioambiental` | 1 |
@@ -213,7 +213,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#efluente` | 108 |
 | `#eletroeletronico` | 3 |
 | `#eletromagnetico` | 4 |
-| `#embalagem` | 14 |
+| `#embalagem` | 15 |
 | `#embargo` | 25 |
 | `#emissao-atmosferica` | 62 |
 | `#emissao-evaporativa` | 2 |
@@ -251,7 +251,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fca` | 1 |
 | `#fds` | 1 |
 | `#fertilizante` | 8 |
-| `#fiscalizacao` | 44 |
+| `#fiscalizacao` | 45 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 1 |
 | `#flora` | 45 |
@@ -278,7 +278,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#geotecnia` | 7 |
 | `#geracao-calor` | 2 |
 | `#geracao-energia` | 7 |
-| `#gerador` | 9 |
+| `#gerador` | 10 |
 | `#gerenciamento` | 1 |
 | `#germoplasma` | 2 |
 | `#glossario-produto-madeira` | 1 |
@@ -301,7 +301,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#improbidade-administrativa` | 1 |
 | `#incendio-florestal` | 2 |
 | `#incentivo` | 6 |
-| `#incineracao` | 8 |
+| `#incineracao` | 9 |
 | `#incluido` | 32 |
 | `#inconstitucional` | 1 |
 | `#incra` | 1 |
@@ -380,7 +380,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 48 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 5 |
-| `#licenciamento-ambiental` | 156 |
+| `#licenciamento-ambiental` | 157 |
 | `#licenciamento-bifasico` | 10 |
 | `#licenciamento-federal` | 1 |
 | `#licenciamento-monofasico` | 48 |
@@ -397,7 +397,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#localizacao` | 1 |
 | `#lodo` | 9 |
 | `#lodo-esgoto` | 15 |
-| `#logistica-reversa` | 20 |
+| `#logistica-reversa` | 21 |
 | `#londrina` | 1 |
 | `#lor` | 26 |
 | `#loteamento` | 7 |
@@ -469,7 +469,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#oleo` | 1 |
 | `#oleo-combustivel` | 1 |
 | `#oleo-comestivel` | 1 |
-| `#oleo-lubrificante` | 5 |
+| `#oleo-lubrificante` | 6 |
 | `#oleo-soja` | 1 |
 | `#oleos-graxas` | 6 |
 | `#olfatometria` | 1 |
@@ -621,7 +621,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#rdpa` | 5 |
 | `#reassentamento` | 1 |
 | `#recarga-artificial` | 1 |
-| `#reciclagem` | 18 |
+| `#reciclagem` | 19 |
 | `#recomposicao-vegetacao` | 1 |
 | `#recuperacao-energetica` | 2 |
 | `#recurso-hidrico` | 59 |
@@ -636,7 +636,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#reincidencia` | 6 |
 | `#rejeito` | 14 |
 | `#rejeito-radioativo` | 13 |
-| `#relatorio` | 15 |
+| `#relatorio` | 16 |
 | `#relatorio-ambiental-preliminar` | 38 |
 | `#relatorio-atendimento-condicionante` | 6 |
 | `#relatorio-atividade` | 1 |
@@ -658,7 +658,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-mineracao` | 4 |
 | `#residuo-nao-perigoso` | 6 |
 | `#residuo-outro-estado` | 2 |
-| `#residuo-perigoso` | 25 |
+| `#residuo-perigoso` | 26 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 23 |
 | `#residuo-solido` | 117 |
@@ -675,11 +675,11 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#risco-ambiental` | 12 |
 | `#rppn` | 1 |
 | `#ruido` | 9 |
-| `#sancao` | 90 |
+| `#sancao` | 91 |
 | `#saneamento` | 28 |
 | `#saneante-desinfestante` | 1 |
 | `#saude-ocupacional` | 19 |
-| `#segregacao` | 13 |
+| `#segregacao` | 14 |
 | `#segregacao-residuo` | 2 |
 | `#segrh` | 3 |
 | `#seguranca-hidrica` | 2 |
@@ -766,7 +766,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#transparencia` | 1 |
 | `#transporte` | 29 |
 | `#transporte-florestal` | 3 |
-| `#transporte-residuos` | 15 |
+| `#transporte-residuos` | 16 |
 | `#tratamento-efluente` | 39 |
 | `#tratamento-residuo` | 13 |
 | `#tratamento-semente` | 2 |
