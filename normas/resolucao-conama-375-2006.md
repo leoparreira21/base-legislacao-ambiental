@@ -722,7 +722,7 @@ ROTEIRO PARA ELABORAÇÃO DO PROJETO AGRONÔMICO. *(Tipo 2: diretriz de estudo, 
 
 *Observações do conversor (não são texto normativo).*
 
-- **Revogação total.** Esta Resolução foi revogada pela Resolução CONAMA nº 498/2020 (art. 36), que passou a reger a produção e a aplicação de biossólido em solos. A 498/2020 revogou também a Resolução CONAMA nº 380/2006, que havia retificado esta. Nenhuma das duas está na base. O texto fica na base por reger fatos e processos da época em que vigorou (2006 a 2020) e porque normas estaduais, como a [[instrucao-normativa-iat-65-2025|IN IAT 65/2025]], ainda remetem a ela.
+- **Revogação total.** Esta Resolução foi revogada pela [[resolucao-conama-498-2020#art36|Resolução CONAMA nº 498/2020 (art. 36)]], que passou a reger a produção e a aplicação de biossólido em solos. A 498/2020 revogou também a Resolução CONAMA nº 380/2006, que havia retificado esta e não está na base. O texto fica na base por reger fatos e processos da época em que vigorou (2006 a 2020) e porque normas estaduais, como a [[instrucao-normativa-iat-65-2025|IN IAT 65/2025]], ainda remetem a ela.
 - **Retificação não aplicada.** A Resolução CONAMA nº 380/2006 retificou esta Resolução. O PDF recebido traz o texto original de 2006, sem a retificação, e assim ele foi transcrito.
 - **Prazos diferidos.** Art. 11, § 1º: depois de 5 anos da publicação, só lodo classe A, salvo novos critérios; § 2º: 18 meses para as UGLs se adequarem. Art. 27, § 3º: 90 dias para os órgãos do SISNAMA editarem instrução normativa.
 

@@ -106,7 +106,7 @@ Considerando o disposto no [[resolucao-conama-237-1997#art12|artigo 12 da Resolu
 
 - **Remissão possivelmente errada.** O art. 3º, § 3º, cita a "Resolução CONAMA nº 385/05" entre as normas de resíduos de serviço de saúde. A Resolução CONAMA nº 385 é de 2006 e trata do licenciamento de agroindústrias de pequeno porte; a norma de resíduos de serviços de saúde é a [[resolucao-conama-358-2005|Resolução CONAMA nº 358/2005]], já citada no § 1º. O link aponta para a 385/2006, como está escrito.
 - **Norma sanitária citada.** A [[rdc-anvisa-306-2004|RDC Anvisa nº 306/2004]] foi revogada e substituída pela [[rdc-anvisa-222-2018|RDC Anvisa nº 222/2018]] (resíduos de serviços de saúde), que está na base.
-- **Normas fora da base.** A Resolução CONAMA nº 308/2002 (revogada por esta, art. 7º), a RDC Anvisa nº 306/2004 e a Resolução CONAMA nº 385/2006 não estão na base.
+- **Normas fora da base.** A Resolução CONAMA nº 308/2002 (revogada por esta, art. 7º) e a RDC Anvisa nº 306/2004 não estão na base. A [[resolucao-conama-385-2006|Resolução CONAMA nº 385/2006]] entrou na base em 08/12/2026 e confirma a leitura acima: não tem regra sobre resíduos de serviços de saúde.
 
 ## Notas de transcrição {#notas-transcricao}
 
