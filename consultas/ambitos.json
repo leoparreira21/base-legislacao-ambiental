@@ -32,6 +32,23 @@
    "limpeza urbana",
    "obra de saneamento"
   ],
+  "resolucao-conama-498-2020": [
+   "lodo",
+   "lodo de esgoto",
+   "biossolido",
+   "ugl",
+   "unidade de gerenciamento de lodo",
+   "uso agricola de lodo",
+   "aplicacao de biossolido em solo"
+  ],
+  "resolucao-conama-385-2006": [
+   "agroindustria",
+   "agroindustria de pequeno porte",
+   "abatedouro de pequeno porte",
+   "processamento de pescado",
+   "beneficiamento de produto agricola",
+   "licenca unica de instalacao e operacao"
+  ],
   "resolucao-conama-375-2006": [
    "lodo",
    "lodo de esgoto",
