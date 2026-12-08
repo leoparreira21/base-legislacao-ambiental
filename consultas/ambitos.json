@@ -1,6 +1,62 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "portaria-ms-2914-2011": [
+   "agua para consumo humano",
+   "potabilidade",
+   "padrao de potabilidade",
+   "solucao alternativa coletiva",
+   "sistema de abastecimento de agua",
+   "carro-pipa"
+  ],
+  "resolucao-conama-481-2017": [
+   "compostagem",
+   "composto organico",
+   "residuo organico",
+   "usina de compostagem",
+   "higienizacao de residuo organico"
+  ],
+  "resolucao-conama-404-2008": [
+   "aterro sanitario",
+   "aterro de pequeno porte",
+   "residuo solido urbano",
+   "disposicao final de residuo",
+   "licenciamento simplificado de aterro"
+  ],
+  "resolucao-conama-5-1988": [
+   "saneamento",
+   "abastecimento de agua",
+   "esgotamento sanitario",
+   "tratamento de esgoto",
+   "drenagem urbana",
+   "limpeza urbana",
+   "obra de saneamento"
+  ],
+  "resolucao-conama-498-2020": [
+   "lodo",
+   "lodo de esgoto",
+   "biossolido",
+   "ugl",
+   "unidade de gerenciamento de lodo",
+   "uso agricola de lodo",
+   "aplicacao de biossolido em solo"
+  ],
+  "resolucao-conama-385-2006": [
+   "agroindustria",
+   "agroindustria de pequeno porte",
+   "abatedouro de pequeno porte",
+   "processamento de pescado",
+   "beneficiamento de produto agricola",
+   "licenca unica de instalacao e operacao"
+  ],
+  "resolucao-conama-375-2006": [
+   "lodo",
+   "lodo de esgoto",
+   "biossolido",
+   "ugl",
+   "unidade de gerenciamento de lodo",
+   "uso agricola de lodo"
+  ],
   "instrucao-normativa-iat-1-2020": [
    "reserva legal",
    "compensacao de reserva legal",

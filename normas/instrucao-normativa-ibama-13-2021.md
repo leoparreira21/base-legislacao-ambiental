@@ -12,22 +12,22 @@ publicacao: Diário Oficial da União nº 160, de 24/08/2021, Seção 1, pág. 7
 vigencia: 2021-09-01 (art. 61)
 ementa: "Regulamenta a obrigação de inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais e revoga os atos normativos consolidados, em atendimento ao Decreto nº 10.139, de 28 de novembro de 2019."
 situacao: vigente
-texto: "compilado (atualizado até a Instrução Normativa Ibama nº 23/2025, em vigor desde 24/02/2026); sem as redações anteriores"
+texto: "compilado (atualizado até a Instrução Normativa Ibama nº 23/2025, em vigor desde 24/02/2026; inclui as alterações das INs Ibama nº 6/2022 e o Anexo III); sem as redações anteriores"
 regulamenta: ["[[lei-federal-6938-1981]]"]
 altera: []
-alterado_por: ["[[instrucao-normativa-ibama-23-2025]]"]
+alterado_por: ["[[instrucao-normativa-ibama-6-2022]]", "[[instrucao-normativa-ibama-8-2023]]", "[[instrucao-normativa-ibama-23-2024]]", "[[instrucao-normativa-ibama-23-2025]]"]
 revoga: ["[[instrucao-normativa-ibama-6-2013]]", "[[instrucao-normativa-ibama-11-2018]]", "[[instrucao-normativa-ibama-17-2018]]", "[[instrucao-normativa-ibama-9-2020]]"]
 revogado_por: []
 cita: ["[[decreto-federal-10139-2019]]", "[[decreto-federal-6514-2008]]", "[[decreto-federal-7746-2012]]", "[[decreto-federal-8973-2017]]", "[[instrucao-normativa-ibama-11-2018]]", "[[instrucao-normativa-ibama-17-2018]]", "[[instrucao-normativa-ibama-23-2025]]", "[[instrucao-normativa-ibama-6-2013]]", "[[instrucao-normativa-ibama-9-2020]]", "[[lei-federal-10406-2002]]", "[[lei-federal-6404-1976]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7735-1989]]", "[[lei-federal-8112-1990]]", "[[lei-federal-9605-1998]]", "[[portaria-ibama-2542-2020]]", "[[resolucao-concla-1-2008]]"]
 tags: [area-contaminada, area-degradada, certidao, cnpj, cooperacao-institucional, ctf, dispensa, dof, encerramento, fauna, flora, georreferenciamento, incluido, industria-alimenticia, industria-borracha, industria-couro, industria-eletrica, industria-fumo, industria-madeira, industria-material-transporte, industria-mecanica, industria-metalurgica, industria-plastico, industria-quimica, industria-textil, industrias-diversas, infracao-ambiental, isencao, licenciamento-ambiental, mineracao, minerais-nao-metalicos, obra-civil, papel-celulose, plano-recuperacao-area-degradada, porte, potencial-poluidor, prazo, processo-administrativo, produto-perigoso, redacao-alterada, revogado, sancao, saneamento, servico-utilidade, suspensao-atividade, tcfa, transporte, turismo, uso-recurso-natural, validade]
-fonte: "PDF da página do DOU (in.gov.br) impressa do navegador (Skia/PDF, 22 páginas), enviado por Leo; alterações aplicadas a partir do PDF da IN Ibama 23/2025 (DOU de 26/12/2025), também enviado por Leo"
+fonte: "PDF da página do DOU (in.gov.br) impressa do navegador (Skia/PDF, 22 páginas), enviado por Leo; alterações aplicadas a partir do PDF da IN Ibama 23/2025 (DOU de 26/12/2025), também enviado por Leo; alterações da IN Ibama nº 6/2022 e Anexo III conferidos com o texto compilado do Ibama em PDF (36 páginas, \"Esse texto não substitui a respectiva publicação no DOU em 24/08/2021 (retificada no DOU de 13/09/2021)...\"), enviado por Leo em 08/12/2026"
 ---
 
 # Instrução Normativa IBAMA nº 13, de 23 de agosto de 2021 {#instrucao-normativa-ibama-13-2021}
 
 > **Ementa:** Regulamenta a obrigação de inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais e revoga os atos normativos consolidados, em atendimento ao [[decreto-federal-10139-2019|Decreto nº 10.139, de 28 de novembro de 2019]].
 
-> **Atenção – texto compilado (observação do conversor):** as alterações da [[instrucao-normativa-ibama-23-2025|Instrução Normativa Ibama nº 23/2025]] (em vigor 60 dias após a publicação de 26/12/2025, isto é, desde 24/02/2026) foram aplicadas: dispositivos com nova redação marcados `#redacao-alterada`, incluídos `#incluido` e suprimidos `#revogado`, sem as redações anteriores (decisão de 06/10/2026). Os Anexos I e II estão na redação dada pela IN 23/2025. As alterações da IN 23/2025 no "Anexo III" (Regulamento de Enquadramento) **não foram aplicadas**: o PDF da IN 13/2021 não traz Anexo III. Ver [[#notas-transcricao|Notas de transcrição]].
+> **Atenção – texto compilado (observação do conversor):** as alterações da [[instrucao-normativa-ibama-23-2025|Instrução Normativa Ibama nº 23/2025]] (em vigor 60 dias após a publicação de 26/12/2025, isto é, desde 24/02/2026) foram aplicadas: dispositivos com nova redação marcados `#redacao-alterada`, incluídos `#incluido` e suprimidos `#revogado`, sem as redações anteriores (decisão de 06/10/2026). Os Anexos I e II estão na redação dada pela IN 23/2025. As alterações da [[instrucao-normativa-ibama-6-2022|Instrução Normativa Ibama nº 6/2022]] (nova redação dos arts. 2º, V e XVIII, 23, IV, e 41, parágrafo único; revogação do art. 1º, parágrafo único; inclusão do [[#anexo3|Anexo III]], Regulamento de Enquadramento) foram aplicadas a partir do texto compilado do Ibama, que também traz o Anexo III com as alterações da IN 23/2025. Ver [[#notas-transcricao|Notas de transcrição]].
 
 **Preâmbulo** {#preambulo} O PRESIDENTE DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - Ibama, nomeado por Decreto da Presidência da República de 9 de janeiro de 2019, este publicado no Diário Oficial da União (DOU) - Edição Extra de 9 de janeiro de 2019; no uso das atribuições que lhe conferem o art. 23, incisos V e VIII, do Anexo I do [[decreto-federal-8973-2017|Decreto nº 8.973, de 24 de janeiro de 2017]] (Estrutura Regimental do Ibama), publicado no DOU de 25 de janeiro de 2017, e o art. 134, inciso VI, do Anexo I da [[portaria-ibama-2542-2020|Portaria Ibama nº 2.542, de 23 de outubro de 2020]], publicada no DOU do dia subsequente; nos termos do caput e do [[lei-federal-6938-1981#art17_cpt_inc2|inciso II do art. 17 da Lei nº 6.938, de 31 de agosto de 1981]], e do inciso II do art. 2º da [[lei-federal-7735-1989|Lei nº 7.735, de 22 de fevereiro de 1989]]; e considerando o contido no processo nº 02001.007590/2012-69. resolve:
 
@@ -40,7 +40,7 @@ fonte: "PDF da página do DOU (in.gov.br) impressa do navegador (Skia/PDF, 22 p�
 
 **Art. 1º, caput** {#art1_cpt} Esta Instrução Normativa regulamenta a obrigação de inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais a que se refere o inciso II do art. 17 da Lei nº 6.938, de 31 de agosto de 1981.
 
-**Art. 1º, parágrafo único** {#art1_par1u} A aplicação desta Instrução Normativa é complementada pelo Regulamento de Enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais.
+**Art. 1º, parágrafo único** {#art1_par1u} #revogado *(Revogado pela [[instrucao-normativa-ibama-6-2022|Instrução Normativa Ibama nº 6/2022]])*
 
 ## CAPÍTULO II – DISPOSIÇÕES GERAIS {#cap2}
 
@@ -56,7 +56,7 @@ Alterações: inciso II: [[instrucao-normativa-ibama-23-2025|IN Ibama 23/2025]]
 - **Art. 2º, caput, inciso II** {#art2_cpt_inc2} #redacao-alterada Comprovante de Inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais: certidão emitida pelo sistema que comprova a inscrição cadastral; *(Redação dada pela [[instrucao-normativa-ibama-23-2025#art1|Instrução Normativa Ibama nº 23/2025]])*
 - **Art. 2º, caput, inciso III** {#art2_cpt_inc3} Certificado de Regularidade: certidão que atesta a conformidade dos dados da pessoa inscrita para com as obrigações cadastrais e de prestação de informações ambientais sobre as atividades desenvolvidas sob controle e fiscalização do Ibama, por meio dos sistemas vinculados ao Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, salvo impeditivo nos termos do [[#anexo2|Anexo II]];
 - **Art. 2º, caput, inciso IV** {#art2_cpt_inc4} Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais: o cadastro que identifica as pessoas físicas e jurídicas e sua localização, em razão das atividades potencialmente poluidoras e utilizadoras de recursos ambientais por elas exercidas, nos termos do [[#art2_cpt_inc1|inciso I do art. 2º]] e relacionadas no [[#anexo1|Anexo I]];
-- **Art. 2º, caput, inciso V** {#art2_cpt_inc5} enquadramento de atividade: identificação de correspondência entre a atividade exercida pela pessoa física ou jurídica e as respectivas categorias e descrições de atividades sujeitas à inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, nos termos do [[#anexo1|Anexo I]] e do Regulamento de Enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais;
+- **Art. 2º, caput, inciso V** {#art2_cpt_inc5} #redacao-alterada enquadramento de atividade: identificação de correspondência entre a atividade exercida pela pessoa física ou jurídica e as respectivas categorias e descrições de atividades sujeitas à inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, nos termos dos [[#anexo1|Anexos I]] e [[#anexo3|III]]; *(Redação dada pela [[instrucao-normativa-ibama-6-2022|Instrução Normativa Ibama nº 6/2022]])*
 - **Art. 2º, caput, inciso VI** {#art2_cpt_inc6} categoria: grupamento que reúne uma série de descrições de atividades congêneres;
 - **Art. 2º, caput, inciso VII** {#art2_cpt_inc7} descrição: especificação de cada atividade potencialmente poluidora e utilizadora de recursos ambientais, agrupada por categoria, nos termos do [[lei-federal-6938-1981#anexo8|Anexo VIII da Lei nº 6.938, de 1981]], e do [[#anexo1|Anexo I]];
 - **Art. 2º, caput, inciso VIII** {#art2_cpt_inc8} estabelecimento: o local, privado ou público, edificado ou não, móvel ou imóvel, próprio ou de terceiro, onde a pessoa exerce, em caráter temporário ou permanente, atividade potencialmente poluidora e utilizadora de recursos ambientais;
@@ -69,7 +69,7 @@ Alterações: inciso II: [[instrucao-normativa-ibama-23-2025|IN Ibama 23/2025]]
 - **Art. 2º, caput, inciso XV** {#art2_cpt_inc15} usuário externo: administrado inscrito no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais;
 - **Art. 2º, caput, inciso XVI** {#art2_cpt_inc16} auditagem: procedimento que pode resultar na alteração de ofício de dados declarados, consistente na verificação de eventuais não-conformidades de registros existentes no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, a partir da comparação com bases de dados dos demais sistemas do Ibama e de outras instituições públicas, ou mediante documentação e vistorias in loco;
 - **Art. 2º, caput, inciso XVII** {#art2_cpt_inc17} tipo de porte: qualificação da pessoa jurídica, quanto à finalidade econômica da organização;
-- **Art. 2º, caput, inciso XVIII** {#art2_cpt_inc18} Regulamento de Enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais: o conjunto de regras para enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, estabelecido em norma específica;
+- **Art. 2º, caput, inciso XVIII** {#art2_cpt_inc18} #redacao-alterada Regulamento de Enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais: o conjunto de regras para enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais; *(Redação dada pela [[instrucao-normativa-ibama-6-2022|Instrução Normativa Ibama nº 6/2022]])*
 - **Art. 2º, caput, inciso XIX** {#art2_cpt_inc19} Ficha Técnica de Enquadramento: o formulário eletrônico que contém as descrições para enquadramento de atividades potencialmente poluidoras e utilizadoras de recursos ambientais;
 - **Art. 2º, caput, inciso XX** {#art2_cpt_inc20} ações de controle e fiscalização ambiental aprovativas: o licenciamento, a autorização, a concessão, a permissão ou qualquer procedimento administrativo de órgão ambiental competente que resulte na emissão de ato aprovativo para exercício de atividades potencialmente poluidoras e de atividades utilizadoras de recursos ambientais; e
 - **Art. 2º, caput, inciso XXI** {#art2_cpt_inc21} alteração de dados cadastrais pela Administração: alteração motivada por auditagem ou em decorrência de requerimento da parte.
@@ -282,7 +282,7 @@ Alterações: caput, inciso V e § 1º: [[instrucao-normativa-ibama-23-2025|IN I
 - **Art. 23, caput, inciso I** {#art23_cpt_inc1} uma inscrição por CNPJ;
 - **Art. 23, caput, inciso II** {#art23_cpt_inc2} a inscrição prévia e regular do responsável legal e do declarante como pessoa física;
 - **Art. 23, caput, inciso III** {#art23_cpt_inc3} a inscrição individualizada do estabelecimento matriz e de cada estabelecimento filial, se houver, quando exercida atividade constante do Anexo I por ambos; e
-- **Art. 23, caput, inciso IV** {#art23_cpt_inc4} a declaração de todas as atividades potencialmente poluidoras e utilizadoras de recursos ambientais exercidas, por inscrição, nos termos do [[#anexo1|Anexo I]] e do Regulamento de Enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais.
+- **Art. 23, caput, inciso IV** {#art23_cpt_inc4} #redacao-alterada a declaração de todas as atividades potencialmente poluidoras e utilizadoras de recursos ambientais exercidas, por inscrição, nos termos nos termos dos [[#anexo1|Anexos I]] e [[#anexo3|III]]. *(Redação dada pela [[instrucao-normativa-ibama-6-2022|Instrução Normativa Ibama nº 6/2022]])*
 
 ###### Art. 24 {#art24}
 Alterações: incisos II e III e §§ 1º e 2º (nova redação); inciso VI e alíneas (incluídos): [[instrucao-normativa-ibama-23-2025|IN Ibama 23/2025]]
@@ -458,7 +458,7 @@ Alterações: incisos I, II e IV (nova redação); alíneas "a" a "e" do inciso 
 
 **Art. 41, caput** {#art41_cpt} O enquadramento é declarado pela pessoa inscrita no momento do seu cadastramento no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, sujeito à auditagem do Ibama.
 
-**Art. 41, parágrafo único** {#art41_par1u} Para enquadramento de atividades exercidas, as pessoas físicas e jurídicas utilizarão as categorias e descrições do [[#anexo1|Anexo I]], observando-se o Regulamento de Enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais.
+**Art. 41, parágrafo único** {#art41_par1u} #redacao-alterada Para enquadramento de atividades exercidas, as pessoas físicas e jurídicas utilizarão as categorias e descrições do [[#anexo1|Anexo I]], observando-se o Regulamento de Enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais do [[#anexo3|Anexo III]]. *(Redação dada pela [[instrucao-normativa-ibama-6-2022|Instrução Normativa Ibama nº 6/2022]])*
 
 ###### Art. 42 {#art42}
 
@@ -848,18 +848,179 @@ Alterações: nova redação de todo o anexo dada pela [[instrucao-normativa-iba
 
 ---
 
+### ANEXO III – REGULAMENTO DE ENQUADRAMENTO DE PESSOAS FÍSICAS E JURÍDICAS NO CADASTRO TÉCNICO FEDERAL DE ATIVIDADES POTENCIALMENTE POLUIDORAS E UTILIZADORAS DE RECURSOS AMBIENTAIS {#anexo3}
+
+#incluido *(Incluído pela [[instrucao-normativa-ibama-6-2022|Instrução Normativa Ibama nº 6/2022]])*
+
+#### CAPÍTULO I – DO REGULAMENTO
+
+- **Anexo III, linha 1** {#anexo3_lin1} 1.1. Introdução
+- **Anexo III, linha 2** {#anexo3_lin2} 1.1.1. Este Regulamento de Enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais (Regulamento) constitui-se em instrumento normativo de identificação de correspondência entre atividades e respectivas descrições sob a ótica da legislação ambiental, especialmente da Política Nacional do Meio Ambiente.
+- **Anexo III, linha 3** {#anexo3_lin3} 1.1.2. Conforme Instrução Normativa Ibama nº 13, de 23 de agosto de 2021, enquadramento de atividade é a identificação de correspondência entre a atividade exercida pela pessoa física ou jurídica e as respectivas categorias e descrições de atividades sujeitas a registro no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, nos termos do seu Anexo I e deste Regulamento.
+- **Anexo III, linha 4** {#anexo3_lin4} 1.1.3. Este Regulamento visa otimizar os recursos disponíveis para o controle e fiscalização ambiental que se utilizem do Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, um dos instrumentos da Política Nacional do Meio Ambiente, na identificação de pessoas físicas e jurídicas que exerçam atividades potencialmente poluidoras e utilizadoras de recursos ambientais.
+- **Anexo III, linha 5** {#anexo3_lin5} 1.1.4. Adota-se, como guia essencial, uma Ficha Técnica de Enquadramento para cada descrição de atividade do Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, tanto para aquelas previstas no Anexo VIII da Lei nº 6.938, de 31 de agosto de 1981, como para outras estabelecidas por outros normativos ambientais.
+- **Anexo III, linha 6** {#anexo3_lin6} 1.2. Aplicação
+- **Anexo III, linha 7** {#anexo3_lin7} 1.2.1. Usuários externos
+- **Anexo III, linha 8** {#anexo3_lin8} 1.2.1.1. Para usuários externos, aplica-se este Regulamento:
+- **Anexo III, linha 9** {#anexo3_lin9} 1.2.1.1.1. na identificação, por pessoas físicas e jurídicas, de atividades por eles exercidas e das quais decorra obrigação de inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais para declaração dessas atividades;
+- **Anexo III, linha 10** {#anexo3_lin10} 1.2.1.1.2. no cumprimento, por pessoas físicas e jurídicas, de notificações administrativas referentes à obrigação de inscrição, de declaração de atividades, ou de entrega de relatórios ambientais;
+- **Anexo III, linha 11** {#anexo3_lin11} 1.2.1.1.3. em subsídio à elaboração de editais de licitações públicas e privadas;
+- **Anexo III, linha 12** {#anexo3_lin12} 1.2.1.1.4. na verificação, por terceiros interessados, de atividades declaradas por pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, quando obrigadas à inscrição nesse cadastro, especialmente:
+- **Anexo III, linha 13** {#anexo3_lin13} 1.2.1.1.4.1. em processos de licitações públicas e privadas; ou
+- **Anexo III, linha 14** {#anexo3_lin14} 1.2.1.1.4.2. em procedimentos de certificação ambiental de segunda e de terceira parte.
+- **Anexo III, linha 15** {#anexo3_lin15} 1.2.2. Usuários internos
+- **Anexo III, linha 16** {#anexo3_lin16} 1.2.2.1. Para usuários internos, aplica-se este Regulamento:
+- **Anexo III, linha 17** {#anexo3_lin17} 1.2.2.1.1. na elaboração e revisão de normativos ambientais que regulamentem o exercício de atividades potencialmente poluidoras e utilizadoras de recursos ambientais, no âmbito federal de competências das respectivas áreas gestoras no Ibama;
+- **Anexo III, linha 18** {#anexo3_lin18} 1.2.2.1.2. na verificação de atividades declaradas por usuários externos, no curso de procedimentos autorizativos e de licenciamento ambiental realizados pelo Ibama;
+- **Anexo III, linha 19** {#anexo3_lin19} 1.2.2.1.3. na caracterização de eventual infração administrativa ambiental:
+- **Anexo III, linha 20** {#anexo3_lin20} 1.2.2.1.3.1. por inexistência de inscrição;
+- **Anexo III, linha 21** {#anexo3_lin21} 1.2.2.1.3.2. por omissão de declaração de atividade;
+- **Anexo III, linha 22** {#anexo3_lin22} 1.2.2.1.3.3. por omissão de entrega de relatórios ambientais; ou
+- **Anexo III, linha 23** {#anexo3_lin23} 1.2.2.1.4. na especificação e registro de atividades do Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, em procedimento de cadastramento de ofício.
+- **Anexo III, linha 24** {#anexo3_lin24} 1.3. Ficha Técnica de Enquadramento
+- **Anexo III, linha 25** {#anexo3_lin25} 1.3.1. A Ficha Técnica de Enquadramento é o formulário eletrônico que contém as descrições para enquadramento de atividades potencialmente poluidoras e utilizadoras de recursos ambientais, sendo o guia elementar do Regulamento.
+- **Anexo III, linha 26** {#anexo3_lin26} 1.3.2. Para cada atividade constante do Anexo I da Instrução Normativa Ibama nº 13, de 2021, corresponde uma Ficha Técnica de Enquadramento.
+- **Anexo III, linha 27** {#anexo3_lin27} #redacao-alterada 1.3.3. Cada Ficha Técnica de Enquadramento é instruída em processo eletrônico específico, com as aprovações: *(Redação dada pela [[instrucao-normativa-ibama-23-2025|Instrução Normativa Ibama nº 23/2025]])*
+- **Anexo III, linha 28** {#anexo3_lin28} #redacao-alterada 1.3.3.1. da Coordenação de Gestão e Integração de Instrumentos de Qualidade Ambiental; *(Redação dada pela [[instrucao-normativa-ibama-23-2025|Instrução Normativa Ibama nº 23/2025]])*
+- **Anexo III, linha 29** {#anexo3_lin29} 1.3.3.2. da Coordenação-Geral de Gestão da Qualidade Ambiental;
+- **Anexo III, linha 30** {#anexo3_lin30} 1.3.3.3. da Diretoria de Qualidade Ambiental; e
+- **Anexo III, linha 31** {#anexo3_lin31} 1.3.3.4. da Presidência do Ibama.
+- **Anexo III, linha 32** {#anexo3_lin32} #redacao-alterada 1.3.4. A hipótese de novo versionamento de Ficha Técnica de Enquadramento, o respectivo processo eletrônico deve ser instruído com nota técnica da Coordenação de Gestão e Integração de Instrumentos de Qualidade Ambiental, para registro das alterações de nova versão. *(Redação dada pela [[instrucao-normativa-ibama-23-2025|Instrução Normativa Ibama nº 23/2025]])*
+- **Anexo III, linha 33** {#anexo3_lin33} 1.3.5. São disponibilizados no sítio eletrônico do Ibama na internet:
+- **Anexo III, linha 34** {#anexo3_lin34} 1.3.5.1. o formulário eletrônico de cada Ficha Técnica de Enquadramento, conforme modelo deste Regulamento;
+- **Anexo III, linha 35** {#anexo3_lin35} 1.3.5.2. a data de disponibilização de cada versão; e
+- **Anexo III, linha 36** {#anexo3_lin36} 1.3.5.3. a nota técnica com registro das alterações, na hipótese de novo versionamento de Ficha Técnica de Enquadramento.
+- **Anexo III, linha 37** {#anexo3_lin37} 1.3.6. Numeração de versão
+- **Anexo III, linha 38** {#anexo3_lin38} 1.3.6.1. O número de versão da Ficha Técnica de Enquadramento é formado por dois algarismos sequenciais, separados por ponto e com início em "1.0".
+- **Anexo III, linha 39** {#anexo3_lin39} 1.3.6.2. Altera-se o primeiro número sequencial para o algarismo seguinte e o segundo número sequencial para zero quando um novo versionamento implicar em modificação de obrigatoriedade de inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais.
+- **Anexo III, linha 40** {#anexo3_lin40} 1.3.6.3. Altera-se apenas o segundo número sequencial para o algarismo seguinte quando um novo versionamento se referir:
+- **Anexo III, linha 41** {#anexo3_lin41} 1.3.6.3.1. a correções da Ficha Técnica de Enquadramento;
+- **Anexo III, linha 42** {#anexo3_lin42} 1.3.6.3.2. a atualizações:
+- **Anexo III, linha 43** {#anexo3_lin43} 1.3.6.3.3. de termos e definições; ou
+- **Anexo III, linha 44** {#anexo3_lin44} 1.3.6.3.4. de referências normativas.
+- **Anexo III, linha 45** {#anexo3_lin45} 1.3.7. Campos de informações
+- **Anexo III, linha 46** {#anexo3_lin46} 1.3.7.1. A Ficha Técnica de Enquadramento apresenta os seguintes campos de informações:
+- **Anexo III, linha 47** {#anexo3_lin47} 1.3.7.1.1. Código: informa o código de sistematização da atividade no sistema Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais;
+- **Anexo III, linha 48** {#anexo3_lin48} 1.3.7.1.2. Descrição: informa a descrição da atividade;
+- **Anexo III, linha 49** {#anexo3_lin49} 1.3.7.1.3. Versão FTE: informa a versão da Ficha Técnica de Enquadramento;
+- **Anexo III, linha 50** {#anexo3_lin50} 1.3.7.1.4. Data: informa a data da versão da Ficha Técnica de Enquadramento;
+- **Anexo III, linha 51** {#anexo3_lin51} 1.3.7.1.5. Potencial Poluidor/Grau de Utilização (PP/GU): informa potencial poluidor e grau de utilização de recursos ambientais, conforme Lei nº 6.938, de 1981;
+- **Anexo III, linha 52** {#anexo3_lin52} 1.3.7.1.6. Tipo de pessoa:
+- **Anexo III, linha 53** {#anexo3_lin53} 1.3.7.1.6.1. Pessoa jurídica: informa se a atividade se refere à inscrição de pessoa jurídica no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais;
+- **Anexo III, linha 54** {#anexo3_lin54} 1.3.7.1.6.2. Pessoa física: informa se a atividade se refere à inscrição de pessoa física no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais;
+- **Anexo III, linha 55** {#anexo3_lin55} 1.3.7.1.7. A descrição compreende: relaciona atividades (ou grupos de atividades) e tipos de estabelecimentos (ou grupos de estabelecimentos) que se inserem na descrição de atividade;
+- **Anexo III, linha 56** {#anexo3_lin56} 1.3.7.1.8. Termo de obrigação de inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais: "É obrigada à inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, declarando a atividade cód. nn -nn, a pessoa [física ou jurídica] que exerça atividade, em caráter permanente ou eventual, ou constitua empreendimento, conforme descrições no campo acima.";
+- **Anexo III, linha 57** {#anexo3_lin57} 1.3.7.1.9. A descrição não compreende: relaciona atividades (ou grupos de atividades) e tipos de estabelecimentos (ou grupos de estabelecimentos) que não se inserem na descrição de atividade;
+- **Anexo III, linha 58** {#anexo3_lin58} 1.3.7.1.9.1. No caso de remissão de consulta a outra Ficha Técnica de Enquadramento, o código de remessa é apresentado entre parênteses após a respectiva descrição.
+- **Anexo III, linha 59** {#anexo3_lin59} 1.3.7.1.10. Termo de desobrigação de inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais: "Não é obrigada à inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, em razão da atividade cód. nn -nn, a pessoa [física ou jurídica] que exerça atividade ou constitua empreendimento, conforme descrições no campo acima.";
+- **Anexo III, linha 60** {#anexo3_lin60} 1.3.7.1.11. Definições e linha de corte: informa conceitos e linhas de corte referentes à descrição da Ficha Técnica de Enquadramento;
+- **Anexo III, linha 61** {#anexo3_lin61} 1.3.7.1.12. Classificação Nacional de Atividades Econômicas: informa atividades econômicas ou grupos de atividades econômicas classificadas pela Classificação Nacional de Atividades Econômicas, quando aplicáveis à descrição da Ficha Técnica de Enquadramento:
+- **Anexo III, linha 62** {#anexo3_lin62} 1.3.7.1.13. Agrupamento: informa o nível de agrupamento da descrição de atividade econômica, conforme estrutura da Classificação Nacional de Atividades Econômicas;
+- **Anexo III, linha 63** {#anexo3_lin63} 1.3.7.1.14. Código: informa o código Classificação Nacional de Atividades Econômicas correspondente ao nível de agrupamento da atividade econômica descrita;
+- **Anexo III, linha 64** {#anexo3_lin64} 1.3.7.1.15. Descrição: informa a descrição da atividade econômica, conforme nível de agrupamento e respectivo código;
+- **Anexo III, linha 65** {#anexo3_lin65} 1.3.7.1.16. Termo de aplicabilidade da Classificação Nacional de Atividades Econômicas: "A obrigação de inscrição, no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, não se vincula à Classificação Nacional de Atividades Econômicas, que pode ser utilizada como referência de enquadramento.";
+- **Anexo III, linha 66** {#anexo3_lin66} 1.3.7.1.17. Outras atividades do Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, Cadastros do Ibama e Relatório Anual de Atividades:
+- **Anexo III, linha 67** {#anexo3_lin67} 1.3.7.1.17.1. Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais: informa outra atividade desse cadastro que deve ser declarada conjuntamente ou indica consulta à relação de Ficha Técnica de Enquadramento;
+- **Anexo III, linha 68** {#anexo3_lin68} 1.3.7.1.17.2. Cadastro Nacional de Operadores de Resíduos Perigosos: informa obrigação de inscrição nesse cadastro, se houver;
+- **Anexo III, linha 69** {#anexo3_lin69} 1.3.7.1.17.3. Cadastro Técnico Federal de Atividades Instrumentos de Defesa Ambiental: informa obrigação nesse cadastro, se houver;
+- **Anexo III, linha 70** {#anexo3_lin70} 1.3.7.1.17.4. Relatório Anual de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais: informa obrigação de entrega desse relatório, se houver;
+- **Anexo III, linha 71** {#anexo3_lin71} 1.3.7.1.18. Termo de obrigação de declaração de atividades: "A declaração de atividades, no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, que sejam constantes do objeto social da empresa ou da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) não desobriga a pessoa jurídica de declarar outras atividades potencialmente poluidoras e utilizadoras de recursos ambientais que sejam exercidas pela empresa.";
+- **Anexo III, linha 72** {#anexo3_lin72} 1.3.7.1.19. Observações: registra informações complementares que sejam relevantes ao enquadramento de atividade; e
+- **Anexo III, linha 73** {#anexo3_lin73} 1.3.7.1.20. Referências normativas: relaciona os atos normativos, especificações técnicas e outras fontes de referência que sejam relevantes ao enquadramento de atividade.
+- **Anexo III, linha 74** {#anexo3_lin74} 1.3.7.1.21. Sem prejuízo do que dispõem os itens 1.3.5. e 1.3.7.1., podem ser utilizados recursos visuais de formatação e de auxílio ao enquadramento, na disponibilização do formulário eletrônico das Fichas Técnicas de Enquadramento no sítio eletrônico do Ibama na internet.
+- **Anexo III, linha 75** {#anexo3_lin75} 1.4. Atualizações normativas
+- **Anexo III, linha 76** {#anexo3_lin76} #redacao-alterada 1.4.1. Quando alteração de norma ou de glossário técnico que referencie o enquadramento de atividades do Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais não implique em alteração de enquadramento, considera-se incorporada a atualização do normativo ao presente Regulamento, em especial no caso: *(Redação dada pela [[instrucao-normativa-ibama-23-2025|Instrução Normativa Ibama nº 23/2025]]; o texto compilado do Ibama não marca este item)*
+- **Anexo III, linha 77** {#anexo3_lin77} 1.4.1.1. de Resolução do Conselho Nacional do Meio Ambiente (CONAMA);
+- **Anexo III, linha 78** {#anexo3_lin78} #redacao-alterada 1.4.1.2. de Instrução Normativa do Ministério do Meio Ambiente e Mudança do Clima; *(Redação dada pela [[instrucao-normativa-ibama-23-2025|Instrução Normativa Ibama nº 23/2025]])*
+- **Anexo III, linha 79** {#anexo3_lin79} 1.4.1.3. da Lista Nacional Oficial de Espécies da Flora Ameaçadas de Extinção;
+- **Anexo III, linha 80** {#anexo3_lin80} 1.4.1.4. da Lista Nacional Oficial de Espécies da Fauna Ameaçadas de Extinção;
+- **Anexo III, linha 81** {#anexo3_lin81} 1.4.1.5. da Lista Nacional Oficial de Espécies da Fauna Ameaçadas de Extinção -Peixes e Invertebrados Aquáticos;
+- **Anexo III, linha 82** {#anexo3_lin82} 1.4.1.6. de Instrução Normativa do Ibama;
+- **Anexo III, linha 83** {#anexo3_lin83} 1.4.1.7. de Instrução Normativa do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio);
+- **Anexo III, linha 84** {#anexo3_lin84} 1.4.1.8. do Serviço Florestal Brasileiro (SFB);
+- **Anexo III, linha 85** {#anexo3_lin85} 1.4.1.9. de Norma Brasileira da Associação Brasileira de Normas Técnicas;
+- **Anexo III, linha 86** {#anexo3_lin86} 1.4.1.10. de Normas da Autoridade Nacional de Segurança Nuclear;
+- **Anexo III, linha 87** {#anexo3_lin87} 1.4.1.11. de regulamentações:
+- **Anexo III, linha 88** {#anexo3_lin88} 1.4.1.11.1. da Agência Nacional de Águas e Saneamento Básico (ANA);
+- **Anexo III, linha 89** {#anexo3_lin89} 1.4.1.11.2. da Agência Nacional de Energia Elétrica (ANEEL);
+- **Anexo III, linha 90** {#anexo3_lin90} 1.4.1.11.3. da Agência Nacional de Mineração (ANM);
+- **Anexo III, linha 91** {#anexo3_lin91} 1.4.1.11.4. da Agência Nacional de Petróleo, Gás Natural e Biocombustíveis (ANP);
+- **Anexo III, linha 92** {#anexo3_lin92} 1.4.1.11.5. da Agência Nacional de Transportes Aquaviários (ANTAQ);
+- **Anexo III, linha 93** {#anexo3_lin93} 1.4.1.11.6. da Agência Nacional de Transportes Terrestres (ANTT);
+- **Anexo III, linha 94** {#anexo3_lin94} 1.4.1.11.7. do Departamento Nacional de Infraestrutura e Transportes (DNIT); e
+- **Anexo III, linha 95** {#anexo3_lin95} 1.4.1.11.8. da Marinha do Brasil.
+
+#### CAPÍTULO II – DO GLOSSÁRIO
+
+- **Anexo III, linha 96** {#anexo3_lin96} 2.1. Na regulamentação de enquadramento e havendo multiplicidade de órgãos regulatórios do Sistema Nacional do Meio Ambiente (Sisnama) ou da Administração Pública Federal referentes a uma atividade, o Ibama integra - quando possível técnica e ambientalmente - termos e definições de normas e padrões já existentes, conforme Glossário do enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais (Glossário).
+- **Anexo III, linha 97** {#anexo3_lin97} 2.2. O Glossário é publicado no sítio eletrônico do Ibama na internet e acessível por meio da página do Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais.
+- **Anexo III, linha 98** {#anexo3_lin98} 2.3. O Glossário é composto de verbetes dispostos em ordem alfabética, subdividido em seções de letras do alfabeto.
+- **Anexo III, linha 99** {#anexo3_lin99} 2.4. Também compõe o Glossário, em separado dos verbetes, a relação das fontes de referência.
+- **Anexo III, linha 100** {#anexo3_lin100} 2.5. Quando o conceito é reproduzido, a fonte é discriminada entre parênteses.
+- **Anexo III, linha 101** {#anexo3_lin101} 2.5.1. Quando o conceito tiver adequação redacional para fins do Glossário, a fonte é discriminada entre parênteses com registro de que há adaptação redacional.
+- **Anexo III, linha 102** {#anexo3_lin102} 2.5.2. Os termos e definições do Glossário têm aplicação no âmbito deste Regulamento.
+- **Anexo III, linha 103** {#anexo3_lin103} Quando verbetes apresentam termos iguais para definições diferentes, serão diferenciados por especificação do respectivo tema normativo antes da definição; por exemplo: para o termo normativo "Importador", utiliza-se "Importador de pilhas e baterias:", "Importador de remediador:", Importador por conta e ordem de terceiro:", etc.; para o termo "Bota-fora", "Bota-fora de material dragado:" e "Bota-fora de obra rodoviária:".
+- **Anexo III, linha 104** {#anexo3_lin104} 2.6. Quando tecnicamente um termo polissêmico não comportar especificação redacional, o tema normativo será registrado entre parênteses e antes da definição; por exemplo: "Ingrediente ativo (agrotóxico):" e "Ingrediente ativo (remediador):".
+- **Anexo III, linha 105** {#anexo3_lin105} 2.7. Há remessa entre verbetes com a expressão "consultar":
+- **Anexo III, linha 106** {#anexo3_lin106} 2.7.1. para solução de sinonímias normativas;
+- **Anexo III, linha 107** {#anexo3_lin107} 2.7.2. para delimitação conceitual de termos polissêmicos; ou
+- **Anexo III, linha 108** {#anexo3_lin108} 2.7.3. no caso de termos normativos em língua estrangeira, para indicar a respectiva tradução normativa quando houver.
+- **Anexo III, linha 109** {#anexo3_lin109} 2.8. Há remessa entre verbetes com a expressão "consultar também", quando for indicada a consulta simultânea a mais de um verbete.
+- **Anexo III, linha 110** {#anexo3_lin110} 2.9. A inclusão, alteração ou supressão de verbetes do Glossário ocorrerá mediante as aprovações:
+- **Anexo III, linha 111** {#anexo3_lin111} #redacao-alterada 2.9.1. da Coordenação de Gestão e Integração de Instrumentos de Qualidade Ambiental; *(Redação dada pela [[instrucao-normativa-ibama-23-2025|Instrução Normativa Ibama nº 23/2025]])*
+- **Anexo III, linha 112** {#anexo3_lin112} 2.9.2. da Coordenação-Geral de Gestão da Qualidade Ambiental; e
+- **Anexo III, linha 113** {#anexo3_lin113} 2.9.3. da Diretoria de Qualidade Ambiental.
+
+#### CAPÍTULO III – DO ENQUADRAMENTO
+
+- **Anexo III, linha 114** {#anexo3_lin114} 3.1. Tipo de pessoa
+- **Anexo III, linha 115** {#anexo3_lin115} 3.1.1. Para fins de enquadramento no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, as pessoas físicas e jurídicas devem observar o tipo de pessoa, conforme especificação nas Fichas Técnicas de Enquadramento.
+- **Anexo III, linha 116** {#anexo3_lin116} 3.1.2. Para enquadramento em atividade cujo exercício é restrito a pessoas jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, deve-se observar o disposto no art. 967 da Lei nº 10.406, de 10 de janeiro de 2002, referente à obrigatoriedade de Registro Público de Empresas Mercantis.
+- **Anexo III, linha 117** {#anexo3_lin117} 3.1.3. Não é passível de enquadramento:
+- **Anexo III, linha 118** {#anexo3_lin118} 3.1.3.1. a pessoa física em atividade restrita à pessoa jurídica; ou
+- **Anexo III, linha 119** {#anexo3_lin119} 3.1.3.2. a pessoa jurídica em atividade restrita à pessoa física.
+- **Anexo III, linha 120** {#anexo3_lin120} 3.2. Licenciamento ambiental
+- **Anexo III, linha 121** {#anexo3_lin121} 3.2.1. Para fins de enquadramento no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, devem ser consideradas quaisquer atividades relacionadas no Anexo I da Instrução Normativa Ibama nº 13, de 2021, independentemente de fase de licenciamento de empreendimento, incluindo as condicionantes que se refiram a de exploração e manejo de fauna e flora.
+- **Anexo III, linha 122** {#anexo3_lin122} 3.3. Enquadramento em mais de uma atividade
+- **Anexo III, linha 123** {#anexo3_lin123} 3.3.1. A pessoa física ou jurídica deve declarar, no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, tantas atividades quantos forem os resultados positivos de enquadramento.
+- **Anexo III, linha 124** {#anexo3_lin124} 3.3.2. Na relação de atividades do Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, existem atividades com detalhe especificativo de descrição.
+- **Anexo III, linha 125** {#anexo3_lin125} 3.3.3. A pessoa física ou jurídica que exerça:
+- **Anexo III, linha 126** {#anexo3_lin126} 3.3.3.1. tanto a atividade da descrição, como a atividade com detalhe especificativo, enquadra-se em ambas as atividades; ou
+- **Anexo III, linha 127** {#anexo3_lin127} 3.3.3.2. exclusivamente atividade com detalhe especificativo, enquadra-se somente nessa atividade.
+- **Anexo III, linha 128** {#anexo3_lin128} 3.4. Classificação econômica de atividades
+- **Anexo III, linha 129** {#anexo3_lin129} 3.4.1. A Classificação Nacional de Atividades Econômicas relaciona atividades pelas quais as empresas são diferenciadas pela Administração Pública e para diversos fins, inclusive de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da Secretaria Especial da Receita Federal do Brasil.
+- **Anexo III, linha 130** {#anexo3_lin130} 3.4.2. A Classificação Nacional de Atividades Econômicas é referência de enquadramento de pessoas jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais.
+- **Anexo III, linha 131** {#anexo3_lin131} 3.4.3. Contudo, a estrutura de classificação de atividades potencialmente poluidoras e utilizadoras de recursos ambientais, nos termos da Política Nacional do Meio Ambiente e de outras normativas ambientais, nem sempre encontra correspondência, direta ou indireta, com a Classificação Nacional de Atividades Econômicas.
+- **Anexo III, linha 132** {#anexo3_lin132} 3.4.4. Somente nas atividades em que a Classificação Nacional de Atividades Econômicas pode auxiliar no enquadramento, as respectivas Fichas Técnicas de Enquadramento apresentam relação de atividades econômicas dessa classificação como parâmetro de enquadramento.
+- **Anexo III, linha 133** {#anexo3_lin133} 3.4.5. A correspondência com as atividades econômicas pode ocorrer no nível de agregação de Subclasse ou de Descritor de subclasse da Classificação Nacional de Atividades Econômicas, conforme especificação em cada Ficha Técnica de Enquadramento.
+- **Anexo III, linha 134** {#anexo3_lin134} 3.4.6. No enquadramento, a pessoa jurídica deve considerar todas as atividades exercidas, independentemente das atividades relacionadas em ato constitutivo da empresa ou de atividades da Classificação Nacional de Atividades Econômicas relacionadas na inscrição no CNPJ.
+- **Anexo III, linha 135** {#anexo3_lin135} 3.5. Produtos
+- **Anexo III, linha 136** {#anexo3_lin136} 3.5.1. As Fichas Técnicas de Enquadramento são vinculadas a descrições do Anexo I da Instrução Normativa Ibama nº 13, de 2013, cujos descritivos referem-se a atividades potencialmente poluidores e utilizadores de recursos ambientais.
+- **Anexo III, linha 137** {#anexo3_lin137} 3.5.2. Diversamente, processos licitatórios de aquisição de bens são orientados a produtos e respectivas especificações.
+- **Anexo III, linha 138** {#anexo3_lin138} 3.5.3. Para determinação de enquadramento por produto que não esteja compreendido nas Fichas Técnicas de Enquadramento, deve-se considerar a classificação de mercadoria da Nomenclatura Comum do Mercosul (NCM) e sua correspondência na Classificação Nacional de Atividades Econômicas, conforme classificações de produtos do Instituto Brasileiro de Geografia e Estatística (IBGE).
+- **Anexo III, linha 139** {#anexo3_lin139} 4. Modelo do formulário eletrônico de Ficha Técnica de Enquadramento:
+
+Modelo do formulário eletrônico de Ficha Técnica de Enquadramento
+
+
+
 ## Histórico de alterações {#historico-alteracoes}
 
 A base guarda só o texto em vigor; as redações anteriores não são transcritas.
 
 | Norma | Dispositivos | Tipo |
 |---|---|---|
+| [[instrucao-normativa-ibama-6-2022|IN Ibama 6/2022]] | [[#art2_cpt_inc5|Art. 2º, V]]; [[#art2_cpt_inc18|Art. 2º, XVIII]]; [[#art23_cpt_inc4|Art. 23, IV]]; [[#art41_par1u|Art. 41, parágrafo único]] | nova redação |
+| [[instrucao-normativa-ibama-6-2022|IN Ibama 6/2022]] | [[#art1_par1u|Art. 1º, parágrafo único]] | revogação |
+| [[instrucao-normativa-ibama-6-2022|IN Ibama 6/2022]] | [[#anexo3|Anexo III]] (Regulamento de Enquadramento) | inclusão |
+| [[instrucao-normativa-ibama-8-2023|IN Ibama 8/2023]] | Citada no rodapé do texto compilado do Ibama, que não atribui a ela nenhum dispositivo; o conteúdo não foi identificado | — |
+| [[instrucao-normativa-ibama-23-2024|IN Ibama 23/2024]] | [[#anexo1|Anexo I]]: nova redação de todo o anexo, depois substituída pela da IN 23/2025 (ver Notas) | nova redação (superada) |
 | [[instrucao-normativa-ibama-23-2025#art1|IN Ibama 23/2025, art. 1º]] | [[#art2_cpt_inc2|Art. 2º, II]]; [[#art4_cpt_inc2|Art. 4º, II]]; [[#art6_cpt|Art. 6º]]; [[#art7_cpt|Art. 7º, caput e § 2º]]; [[#art8_cpt_inc4|Art. 8º, IV]]; [[#art9_cpt|Art. 9º, caput, V e § 1º]]; [[#art24_cpt_inc2|Art. 24, II, III, §§ 1º e 2º]]; [[#art26_cpt_inc1|Art. 26, I, II e IV]]; [[#art46_par1|Art. 46, §§ 1º e 3º]]; [[#art47_cpt|Art. 47, caput]]; [[#art53_cpt|Art. 53, caput e parágrafo único]]; [[#art54_cpt|Art. 54]]; [[#art55_cpt|Art. 55]]; [[#art56_par1u|Art. 56, parágrafo único]] | nova redação |
 | [[instrucao-normativa-ibama-23-2025#art1|IN Ibama 23/2025, art. 1º]] | [[#art24_cpt_inc6|Art. 24, VI, alíneas "a" a "c"]]; [[#art26_cpt_inc5|Art. 26, V, alíneas "a" a "d"]] | inclusão |
 | [[instrucao-normativa-ibama-23-2025#art1|IN Ibama 23/2025, art. 1º]] | [[#art26_cpt_inc4_alia|Art. 26, IV, alíneas "a" a "e"]] (suprimidas pela nova redação do inciso IV) | revogação |
 | [[instrucao-normativa-ibama-23-2025#art2|IN Ibama 23/2025, art. 2º e Anexo I]] | [[#anexo1|Anexo I]]: nova redação de todo o anexo — 34 descrições excluídas (1-7, 3-12, 5-4, 15-17, 15-20, 15-21, 15-23, 16-15, 17-58 a 17-60, 17-62 a 17-66, 18-8, 18-10, 18-13, 18-14, 18-17, 18-64, 18-66, 18-74, 18-79 a 18-81, 20-60, 20-61, 21-27, 21-51, 21-64, 21-66 e 21-73), 14 incluídas (21-80 a 21-93) e 5 com redação alterada (16-13, 17-57, 17-61, 21-5 e 21-47) | nova redação |
 | [[instrucao-normativa-ibama-23-2025#art3|IN Ibama 23/2025, art. 3º e Anexo II]] | [[#anexo2|Anexo II]]: nova redação de todo o anexo — 1 impeditivo excluído (declaração inconsistente de dados), 3 incluídos (situação cadastral não ativa; DOF⁺, dois) e 3 com redação alterada (só maiúsculas/minúsculas) | nova redação |
-| [[instrucao-normativa-ibama-23-2025#art1|IN Ibama 23/2025, art. 1º]] | Anexo III (Regulamento de Enquadramento), itens 1.3.3, 1.3.3.1, 1.3.4, 1.4.1, 1.4.1.2, 2.10 e 2.10.1 | nova redação — **não aplicada** (anexo ausente do PDF) |
+| [[instrucao-normativa-ibama-23-2025#art1|IN Ibama 23/2025, art. 1º]] | [[#anexo3|Anexo III]] (Regulamento de Enquadramento), itens 1.3.3, 1.3.3.1, 1.3.4, 1.4.1, 1.4.1.2, 2.10 e 2.10.1 | nova redação — aplicada pelo texto compilado do Ibama (ver Notas: no compilado, os itens 2.10 e 2.10.1 aparecem como 2.9 e 2.9.1) |
 
 ## Relação com outras normas {#relacao-outras-normas}
 
@@ -869,7 +1030,7 @@ Observações do conversor, sem efeito sobre o texto:
 - **Uso nas normas do Paraná.** As INs IAT [[instrucao-normativa-iat-25-2025|25/2025]], [[instrucao-normativa-iat-28-2025|28/2025]] e [[instrucao-normativa-iat-65-2025|65/2025]] (na base) pedem o "Cadastro Técnico Federal (CTF) de acordo com o estabelecido" nesta IN entre os documentos do requerimento de licença.
 - **Dispensa de licenciamento (art. 13, I).** Afasta a obrigação do art. 12 quando há dispensa fundada em norma do CONAMA ou do Conselho Estadual de Meio Ambiente; a obrigação do art. 10 (exercício de atividade do Anexo I) continua.
 - **Anexo I, descrições "exclusivas para licenciamento federal" (21-81 a 21-91).** Incluídas pela IN 23/2025; pelo próprio nome, não se aplicam a empreendimentos licenciados pelo órgão estadual.
-- **IN Ibama 12/2021** (CTF/AIDA, fora da base): citada no [[#art19_cpt_inc1|art. 19, I]] como cadastro distinto (Cadastro Técnico Federal de Instrumentos de Defesa Ambiental).
+- **[[instrucao-normativa-ibama-12-2021|IN Ibama 12/2021]]** (CTF/AIDA, na base): citada no [[#art19_cpt_inc1|art. 19, I]] como cadastro distinto (Cadastro Técnico Federal de Instrumentos de Defesa Ambiental).
 
 ---
 
@@ -879,7 +1040,13 @@ Fonte: PDF da página do DOU (www.in.gov.br) impresso do navegador (Skia/PDF, 22
 
 **Alterações da IN Ibama 23/2025.** Aplicadas a partir do PDF da IN 23/2025 (DOU de 26/12/2025). A IN 23/2025 repete, sem mudança, o caput dos arts. 24, 26, 46 e 56 (para situar os incisos e parágrafos alterados); esses caputs não foram marcados como alterados. As linhas pontilhadas ("......") da IN 23/2025 mantêm os dispositivos não citados. No art. 24, a IN troca a ordem dos incisos II e III (contrato social passa a II; inscrição estadual, a III) e acrescenta o VI; os IDs seguem a posição (`art24_cpt_inc2` é sempre o inciso II). No art. 26, o inciso IV passou a ser a data de validade de licença (antes alínea "a") e as cinco alíneas do antigo inciso IV ("outras datas") foram suprimidas; as "outras datas" passaram ao novo inciso V, com quatro alíneas.
 
-**Anexo III.** A IN 23/2025 altera itens do "ANEXO III" da IN 13/2021 (Regulamento de Enquadramento: Fichas Técnicas de Enquadramento e Glossário). O PDF da IN 13/2021 enviado não tem Anexo III (só Anexos I e II), e o art. 2º, XVIII, diz que o Regulamento é "estabelecido em norma específica". **Ponto para decisão:** obter o texto do Anexo III (ou da norma que o incluiu) para aplicar as alterações.
+**Texto compilado do Ibama (08/12/2026).** Leo enviou o texto compilado do Ibama em PDF (36 páginas), com a nota de rodapé "Esse texto não substitui a respectiva publicação no DOU em 24/08/2021 (retificada no DOU de 13/09/2021), com alterações da Instrução Normativa Ibama nº 6, de 27 de janeiro de 2022, da Intrução Normativa Ibama nº 8, de 14 de março de 2023, da Instrução Normativa Ibama nº 23, de 14 de novembro de 2014, e da Instrução Normativa Ibama nº 23, de 23 dezembro de 2025 (retificada no DOU de 27/01/2026)" ("Intrução" e "2014", por 2024, estão assim no original). Foi usado para aplicar a IN 6/2022 e incluir o Anexo III; o restante do corpo foi comparado dispositivo a dispositivo com este arquivo. Diferenças do compilado que **não** foram levadas para a base, por serem erros ou artefatos do compilado: art. 2º, I, "b", termina com ponto (no DOU, ponto e vírgula); art. 24 numera "VII" o inciso incluído pela IN 23/2025 (na IN 23/2025 e aqui, VI); art. 60, II, sem o artigo "a"; o compilado corrige "Ambientaise" (art. 21, parágrafo único), mantido aqui como no DOU.
+
+**IN 6/2022.** O art. 1º, parágrafo único, revogado pela IN 6/2022 (em vigor em 03/03/2022), dizia: "A aplicação desta Instrução Normativa é complementada pelo Regulamento de Enquadramento de pessoas físicas e jurídicas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais." O compilado do Ibama simplesmente omite o parágrafo; a revogação foi confirmada em resumo da IN 6/2022 publicado pelo Sinpacel (https://www.sinpacel.org.br/ibama-aprova-a-instrucao-normativa-06-2022/). "nos termos nos termos" (art. 23, IV) está assim no compilado.
+
+**Anexo I no compilado.** O compilado traz o Anexo I com a nota "Redação dada pela Instrução Normativa nº 23, de 14 de novembro de 2024" e o rodapé "VIGÊNCIA: vide Instrução Normativa Ibama nº 23, de 23 de dezembro de 2025". É a versão anterior à IN 23/2025 (194 descrições: ainda tem 31 das 34 excluídas pela IN 23/2025 e não tem 21-80 a 21-91). A base mantém o Anexo I na redação da IN 23/2025, em vigor desde 24/02/2026. Parte das mudanças atribuídas acima à IN 23/2025 (exclusão de 20-60, 20-61 e 21-64; inclusão de 21-92 e 21-93) já aparece na versão de 2024.
+
+**Anexo III (tipo 3).** Incluído pela IN 6/2022 e transcrito do compilado do Ibama, já com as alterações da IN 23/2025 (marcadas `#redacao-alterada`). Cada item numerado virou uma linha `anexo3_linM`; os capítulos (I – Do Regulamento, II – Do Glossário, III – Do Enquadramento) viraram subtítulos. O item 4 ("Modelo do formulário eletrônico de Ficha Técnica de Enquadramento") é modelo (tipo 1) e ficou só com o nome. O item 1.4.1 foi alterado pela IN 23/2025 segundo o PDF da IN 23/2025 lido antes, mas o compilado não o marca. No Capítulo II, depois do 2.5.2 há um parágrafo sem número ("Quando verbetes apresentam termos iguais...") e a numeração segue 2.6 a 2.9; a IN 23/2025 altera os itens "2.10 e 2.10.1", que no compilado correspondem a 2.9 e 2.9.1 (o parágrafo sem número deve ser o 2.6 original). Mantidos como no original: "1.3.4. A hipótese de novo versionamento" (por "Na hipótese"); 1.3.6.3.2 "a atualizações:" seguido de 1.3.6.3.3 e 1.3.6.3.4 como itens irmãos; "Agência Nacional de Petróleo" (1.4.1.11.4); "Fauna Ameaçadas de Extinção -Peixes"; 2.5.2 seguido de parágrafo sem número; 3.5.1 "Instrução Normativa Ibama nº 13, de 2013" (por 2021) e "potencialmente poluidores e utilizadores"; aspas sem abertura em "Importador por conta e ordem de terceiro:"; "Cadastro Técnico Federal de Atividades Instrumentos de Defesa Ambiental" (1.3.7.1.17.3). Correções de extração: hífens de fim de linha perdidos e o item 1.4.1.11.8, colado ao 1.4.1.11.7 na mesma linha, foi separado.
 
 **Anexos I e II (tipo 3).** Lidos com PyMuPDF (`find_tables()`), que respeitou a grade da tabela, e conferidos com as imagens das páginas e o `pdftotext`. Cada linha leva a categoria repetida (células mescladas desfeitas), o código, a descrição e as colunas "Pessoa jurídica" e "Pessoa física"; os cabeçalhos repetidos por página foram removidos. As linhas usam a numeração da tabela de 2021 (195 linhas); as descrições excluídas pela IN 23/2025 mantêm rótulo, ID, código e `#revogado`; as 14 incluídas (21-80 a 21-93) ficaram depois da linha de 21-79, com IDs `anexo1_tab1_lin187-a` a `-n`; o texto das linhas mantidas é o da tabela de 2025 (175 linhas, conferidas). A categoria das linhas é a da tabela de 2025: na tabela de 2021 a categoria 21 não tem nome (as células ficam em branco) e a 22 se chama "Atividades sujeitas a controle e fiscalização ambiental não relacionadas no Anexo VIII da Lei nº 6.938/1981 - Obras civis"; no PDF, os nomes das categorias aparecem na linha do meio de cada bloco (célula mesclada), às vezes ao lado de outro código (ex.: "Indústria Metalúrgica" ao lado de 3-5 na tabela de 2025). No Anexo II, "DOF⁺" é "DOF" com o sinal "+" sobrescrito (DOF+, versão nova do Documento de Origem Florestal), lido nas imagens.
 
