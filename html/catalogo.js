@@ -17521,6 +17521,29 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-412-2009",
+"norma": "Resolução CONAMA nº 412/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2009,
+"ementa": "Estabelece critérios e diretrizes para o licenciamento ambiental de novos empreendimentos destinados à construção de habitações de Interesse Social.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-monofasico": "",
+"uso-habitacional": "",
+"parcelamento-solo": "",
+"area-urbana": "",
+"ras": "",
+"certidao-municipal": "",
+"app": "",
+"supressao-vegetacao": "",
+"area-risco": "",
+"declividade": ""
+}
+},
+{
 "arquivo": "resolucao-conama-416-2009",
 "norma": "Resolução CONAMA nº 416/2009",
 "tipo": "resolucao",
