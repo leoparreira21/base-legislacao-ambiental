@@ -30,7 +30,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#anvisa` | 4 |
 | `#apa` | 2 |
 | `#apicultura` | 1 |
-| `#app` | 102 |
+| `#app` | 103 |
 | `#apreensao` | 3 |
 | `#aquicultura` | 12 |
 | `#arborizacao-urbana` | 3 |
@@ -45,10 +45,10 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#area-prioritaria` | 2 |
 | `#area-protecao-aquifero` | 1 |
 | `#area-restricao-controle` | 1 |
-| `#area-risco` | 2 |
+| `#area-risco` | 3 |
 | `#area-rural-consolidada` | 4 |
 | `#area-umida` | 10 |
-| `#area-urbana` | 8 |
+| `#area-urbana` | 9 |
 | `#area-urbana-consolidada` | 6 |
 | `#area-verde` | 2 |
 | `#area-verde-urbana` | 8 |
@@ -111,7 +111,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#centro-distribuicao` | 1 |
 | `#cepct` | 1 |
 | `#certidao` | 7 |
-| `#certidao-municipal` | 30 |
+| `#certidao-municipal` | 31 |
 | `#certidao-negativa-debito` | 2 |
 | `#chamine` | 5 |
 | `#chumbo` | 6 |
@@ -173,7 +173,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#declaracao-anuencia` | 4 |
 | `#declaracao-ciencia` | 4 |
 | `#declaracao-veracidade` | 12 |
-| `#declividade` | 6 |
+| `#declividade` | 7 |
 | `#defesa-administrativa` | 3 |
 | `#defesa-civil` | 2 |
 | `#degradacao-ambiental` | 3 |
@@ -383,7 +383,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenciamento-ambiental` | 156 |
 | `#licenciamento-bifasico` | 10 |
 | `#licenciamento-federal` | 1 |
-| `#licenciamento-monofasico` | 47 |
+| `#licenciamento-monofasico` | 48 |
 | `#licenciamento-municipal` | 10 |
 | `#licenciamento-previo` | 1 |
 | `#licenciamento-trifasico` | 17 |
@@ -490,7 +490,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#padrao-lancamento` | 11 |
 | `#padrao-qualidade` | 13 |
 | `#papel-celulose` | 8 |
-| `#parcelamento-solo` | 10 |
+| `#parcelamento-solo` | 11 |
 | `#parecer-tecnico` | 9 |
 | `#parque-urbano` | 1 |
 | `#participacao-publica` | 3 |
@@ -615,7 +615,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#radiologia` | 6 |
 | `#radioterapia` | 1 |
 | `#ranicultura` | 2 |
-| `#ras` | 4 |
+| `#ras` | 5 |
 | `#rca` | 2 |
 | `#rce` | 1 |
 | `#rdpa` | 5 |
@@ -724,7 +724,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sucroalcooleira` | 3 |
 | `#suderhsa` | 2 |
 | `#suinocultura` | 7 |
-| `#supressao-vegetacao` | 96 |
+| `#supressao-vegetacao` | 97 |
 | `#suspensao-atividade` | 3 |
 | `#suspensao-licenca` | 4 |
 | `#suspensao-outorga` | 3 |
@@ -784,7 +784,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#uso-agricola` | 6 |
 | `#uso-agricola-efluente` | 9 |
 | `#uso-alternativo-solo` | 3 |
-| `#uso-habitacional` | 1 |
+| `#uso-habitacional` | 2 |
 | `#uso-insignificante` | 10 |
 | `#uso-proprio` | 1 |
 | `#uso-recurso-natural` | 2 |
