@@ -26,9 +26,11 @@
    "pronto atendimento"
   ],
   "residuo servico saude": [
-   "grupo a",
-   "grupo b",
-   "grupo e"
+   "residuo grupo a",
+   "residuo grupo b",
+   "residuo grupo c",
+   "residuo grupo d",
+   "residuo grupo e"
   ],
   "radiologia": [
    "raio x"
@@ -65,6 +67,10 @@
   "plano gerenciamento residuo": [
    "pgrs",
    "pgrss"
+  ],
+  "parcelamento solo": [
+   "loteamento",
+   "desmembramento"
   ]
  },
  "relacionados": {
