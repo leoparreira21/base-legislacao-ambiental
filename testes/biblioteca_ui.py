@@ -74,6 +74,12 @@ class BibliotecaUI(unittest.TestCase):
         self.assertEqual(self.erros, [])
 
     def api(self, route):
+        if urlparse(route.request.url).path == '/api/especificar':
+            q = parse_qs(urlparse(route.request.url).query)['q'][0]
+            self.pedidos.append({'especificar': [q]})
+            opcoes = ['parcelamento do solo', 'parcelamento de imovel rural', 'loteamento'] if q == 'parcelamento' else []
+            route.fulfill(json={'pergunta': q, 'opcoes': opcoes})
+            return
         if urlparse(route.request.url).path == '/api/calibrar-termos':
             p = parse_qs(urlparse(route.request.url).query)
             if p.get('token') != ['tok']:
@@ -337,6 +343,29 @@ class BibliotecaUI(unittest.TestCase):
         self.painel.get_by_role('button', name='Buscar', exact=True).click()
         expect(sugestoes).to_contain_text('Nenhuma sugestão passou da nota mínima')
 
+
+    def test_sentido_pede_especificacao_antes_de_buscar(self):
+        self.buscar()
+        expect(self.res.locator('li').first).to_be_visible()
+        self.painel.get_by_role('button', name='Por sentido', exact=True).click()
+        expect(self.res.get_by_role('region', name='Sugestões por sentido')).to_be_visible()  # "efluentes": nada a especificar
+        self.painel.get_by_role('textbox').fill('parcelamento')
+        self.painel.get_by_role('button', name='Buscar', exact=True).click()
+        esp = self.res.get_by_role('region', name='Especifique')
+        expect(esp).to_contain_text('Especifique:')
+        expect(esp.get_by_role('button', name='parcelamento de imovel rural')).to_be_visible()
+        self.assertFalse(any(p.get('modo') == ['sentido'] and p.get('q') == ['parcelamento'] for p in self.pedidos))  # ainda não buscou
+        esp.get_by_role('button', name='parcelamento do solo').click()
+        expect(self.res.get_by_role('region', name='Sugestões por sentido')).to_be_visible()
+        self.assertEqual((self.pedidos[-1]['q'], self.pedidos[-1]['modo']), (['parcelamento do solo'], ['sentido']))
+        self.assertNotIn({'especificar': ['parcelamento do solo']}, self.pedidos)  # termo escolhido: busca direto
+        expect(self.painel.get_by_role('textbox')).to_have_value('parcelamento do solo')
+        # "como digitado" também busca direto
+        self.painel.get_by_role('textbox').fill('parcelamento')
+        self.painel.get_by_role('button', name='Buscar', exact=True).click()
+        self.res.get_by_role('region', name='Especifique').get_by_role('button', name='Buscar “parcelamento” como digitado').click()
+        expect(self.res.get_by_role('region', name='Sugestões por sentido')).to_be_visible()
+        self.assertEqual(self.pedidos[-1]['q'], ['parcelamento'])
 
     def test_calibrar_termos_so_com_token(self):
         self.buscar()

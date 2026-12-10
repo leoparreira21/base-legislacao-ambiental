@@ -450,7 +450,21 @@ export function radical(w) {
   if (w.length > 4 && /[aoe]$/.test(w)) w = w.slice(0, -1);
   return w;
 }
-const radicais = (t) => palavrasNormalizadas(t).filter((w) => !VAZIAS_AMBITO.has(w)).map(radical);
+// Letra isolada depois de "grupo", "classe" etc. faz parte do rótulo ("grupo a", "grupo e"): não é
+// palavra vazia. Sem isso, "grupo e" virava só "grupo" e "grupo de trabalho" casava com ele.
+const QUALIFICAM_LETRA = new Set(['grupo', 'grupos', 'subgrupo', 'classe', 'classes', 'categoria', 'anexo']);
+// Siglas que o radical reduziria a outra sigla ("pgrs" → "pgr", "cras" → "cra"): ficam como estão.
+const SIGLAS = new Set(['pgrs', 'pgrss', 'cras']);
+const radicais = (t) => {
+  const ws = palavrasNormalizadas(t);
+  const out = [];
+  ws.forEach((w, i) => {
+    if (/^[a-e]$/.test(w) && QUALIFICAM_LETRA.has(ws[i - 1])) { out.push(w); return; }
+    if (VAZIAS_AMBITO.has(w)) return;
+    out.push(SIGLAS.has(w) ? w : radical(w));
+  });
+  return out;
+};
 
 export function prepararConfig(bruta = {}) {
   const normas = bruta.normas ?? {};
@@ -482,40 +496,76 @@ export function prepararConfig(bruta = {}) {
     relacionados, excecoes: Object.entries(excecoes).map(([k, v]) => ({ t: radicais(k), gerais: v.map(frase) })),
     termosConhecidos: [...new Set([...Object.keys(gerais), ...Object.values(gerais).flat(), ...Object.keys(relacionados)])].map(frase),
     vocabulario: (bruta.vocabulario ?? []).filter((t) => typeof t === 'string' && t.trim()),
+    vocabT: (bruta.vocabulario ?? []).filter((t) => typeof t === 'string' && t.trim()).map(frase).filter((f) => f.t.length),
+    filhos: (g) => gerais[g] ?? [],
   };
 }
 
-// Lê a pergunta pelas relações entre termos (decisão de Leo, 05/12/2026). Equivalências e termos
-// específicos valem pela expressão inteira, nunca palavra por palavra ("defensivo agricola" não
-// solta "agricola"):
-// - digitadas: palavras da pergunta;
-// - frasesEq: expressões equivalentes às que a pergunta traz, mais as das exceções que sobem;
-// - frasesDesc: termos específicos (e equivalentes deles) dos termos gerais que a pergunta cita;
-// - sugestoes: termo geral, irmãos e relacionados dos termos citados, que não entram no resultado.
-// Cada frase guarda as palavras digitadas que a trouxeram (de), para a cobertura.
+// Lê a pergunta pelas relações entre termos (decisões de Leo, 05/12 e 10/12/2026). Equivalências e
+// termos do vocabulário valem pela expressão inteira e contígua na pergunta ("defensivo agricola"
+// não solta "agricola"; "parcelamento ... solo" espalhados não formam "parcelamento do solo"):
+// - digitadas: palavras da pergunta, na ordem (as posições contam);
+// - frasesEq: expressões equivalentes às que a pergunta traz;
+// - frasesSobe: termos gerais alcançados por exceção (excecoes_sobe): entram no âmbito, mas NÃO
+//   descem para os específicos do termo geral (só desce o termo geral digitado ou equivalente);
+// - frasesDesc: termos específicos (e equivalentes deles) dos termos gerais digitados;
+// - sugestoes: termo geral, irmãos e relacionados dos termos citados, fora do resultado.
+// Cada frase guarda as palavras digitadas que a trouxeram (de) e a posição delas na pergunta (pos).
 const contido = (t, conj) => t.length > 0 && t.every((w) => conj.has(w));
-// A expressão casa se cada palavra dela for digitada ou fizer parte de uma frase inteira contida nela.
-function casa(exprT, digitadas, frases) {
-  const usadas = frases.filter((f) => contido(f.t, new Set(exprT)));
-  const cobertas = new Set([...digitadas, ...usadas.flatMap((f) => f.t)]);
-  return exprT.every((w) => cobertas.has(w)) ? usadas : null;
+// Menor trecho da pergunta que contém todas as palavras de t: { ini, fim } ou null
+function janela(t, lista) {
+  const alvo = [...new Set(t)];
+  if (!alvo.length) return null;
+  let melhor = null;
+  for (let i = 0; i < lista.length; i++) {
+    if (!alvo.includes(lista[i])) continue;
+    const faltam = new Set(alvo);
+    for (let j = i; j < lista.length; j++) {
+      faltam.delete(lista[j]);
+      if (!faltam.size) { if (!melhor || j - i < melhor.fim - melhor.ini) melhor = { ini: i, fim: j }; break; }
+    }
+  }
+  return melhor;
+}
+const MAX_LACUNAS_AMBITO = 2; // palavras de outro assunto entre as da expressão de âmbito ("loteamento em área de manancial")
+// A expressão casa se cada palavra dela for digitada ou fizer parte de uma frase inteira contida nela,
+// com no máximo `maxLacunas` palavras alheias entre elas. Devolve { usadas, lacunas, posicoes } ou null.
+function casa(exprT, lista, frases, maxLacunas = 0) {
+  const conj = new Set(exprT);
+  const usadas = frases.filter((f) => contido(f.t, conj));
+  const daFrase = new Set(usadas.flatMap((f) => f.t));
+  const resto = [...new Set(exprT.filter((w) => !daFrase.has(w)))];
+  const jr = resto.length ? janela(resto, lista) : null;
+  if (resto.length && !jr) return null;
+  const blocos = [...(jr ? [jr] : []), ...usadas.map((f) => f.pos).filter(Boolean)];
+  if (!blocos.length) return { usadas, lacunas: 0, posicoes: [] };
+  const posicoes = new Set();
+  if (jr) for (let k = jr.ini; k <= jr.fim; k++) if (resto.includes(lista[k])) posicoes.add(k);
+  for (const f of usadas) if (f.pos) for (let k = f.pos.ini; k <= f.pos.fim; k++) posicoes.add(k);
+  const ini = Math.min(...blocos.map((b) => b.ini));
+  const fim = Math.max(...blocos.map((b) => b.fim));
+  const lacunas = Math.max(0, fim - ini + 1 - posicoes.size);
+  return lacunas <= maxLacunas ? { usadas, lacunas, posicoes: [...posicoes] } : null;
 }
 export function analisarPergunta(q, cfg) {
   const lista = radicais(q);
-  const digitadas = new Set(lista);
   const frasesEq = [];
   for (const grupo of cfg.equivalencias ?? []) {
-    const achada = grupo.find((f) => contido(f.t, digitadas));
-    if (achada) grupo.filter((f) => f !== achada).forEach((f) => frasesEq.push({ t: f.t, de: achada.t }));
+    let achada = null, pos = null;
+    for (const f of grupo) { const r = casa(f.t, lista, []); if (r) { achada = f; pos = { ini: Math.min(...r.posicoes), fim: Math.max(...r.posicoes) }; break; } }
+    if (achada) grupo.filter((f) => f !== achada).forEach((f) => frasesEq.push({ t: f.t, de: achada.t, pos }));
   }
-  const citado = (t) => casa(t, digitadas, frasesEq) !== null;
-  for (const e of cfg.excecoes ?? []) if (citado(e.t)) e.gerais.forEach((g) => frasesEq.push({ t: g.t, de: e.t }));
+  const onde = (t) => { const r = casa(t, lista, frasesEq); return r ? { r, pos: r.posicoes.length ? { ini: Math.min(...r.posicoes), fim: Math.max(...r.posicoes) } : null } : null; };
+  const citado = (t) => onde(t) !== null;
+  const frasesSobe = [];
+  for (const e of cfg.excecoes ?? []) { const o = onde(e.t); if (o) e.gerais.forEach((g) => frasesSobe.push({ t: g.t, de: e.t, pos: o.pos, sobe: true })); }
   const frasesDesc = [];
   for (const g of cfg.gerais ?? []) {
-    if (!citado(g.t)) continue;
+    const o = onde(g.t);
+    if (!o) continue;
     for (const f of g.filhos) {
-      frasesDesc.push({ t: f.t, de: g.t });
-      for (const grupo of cfg.equivalencias ?? []) if (grupo.some((x) => x.rot === f.rot)) grupo.forEach((x) => frasesDesc.push({ t: x.t, de: g.t }));
+      frasesDesc.push({ t: f.t, de: g.t, pos: o.pos });
+      for (const grupo of cfg.equivalencias ?? []) if (grupo.some((x) => x.rot === f.rot)) grupo.forEach((x) => frasesDesc.push({ t: x.t, de: g.t, pos: o.pos }));
     }
   }
   const sugestoes = new Set();
@@ -525,13 +575,59 @@ export function analisarPergunta(q, cfg) {
     for (const i of cfg.irmaos?.(f.rot) ?? []) sugestoes.add(i);
     for (const r of cfg.relacionados?.[f.rot] ?? []) sugestoes.add(r);
   }
-  return { digitadas: lista, frasesEq, frasesDesc, citado, sugestoes: [...sugestoes].filter((t) => !citado(radicais(t))) };
+  return { digitadas: lista, frasesEq, frasesSobe, frasesDesc, citado, sugestoes: [...sugestoes].filter((t) => !citado(radicais(t))) };
 }
 
 // Palavras digitadas que a expressão explica: as próprias e as que trouxeram as frases usadas.
 function explicadas(exprT, a, frases) {
-  const usadas = casa(exprT, new Set(a.digitadas), frases) ?? [];
+  const r = casa(exprT, a.digitadas, frases, MAX_LACUNAS_AMBITO);
+  const usadas = r?.usadas ?? [];
   return new Set([...exprT.filter((w) => a.digitadas.includes(w)), ...usadas.flatMap((f) => f.de)]);
+}
+
+// Especificação antes da busca por sentido (Leo, 10/12/2026): se o que foi digitado casa com termos
+// do vocabulário, a biblioteca mostra "Especifique:" com esses termos antes de buscar.
+// - relação direta: termos que contêm todas as palavras digitadas (o termo igual ao digitado vem
+//   primeiro; depois os mais curtos);
+// - relação semântica: equivalentes, termos específicos, termo geral, irmãos e relacionados do termo
+//   igual ao digitado.
+// Lista vazia quando nada casa ou quando o único termo é o próprio digitado.
+const MAX_ESPECIFICAR = 15;
+export function termosParaEspecificar(q, cfg, maximo = MAX_ESPECIFICAR) {
+  const lista = radicais(q);
+  if (!lista.length) return [];
+  const pedidas = new Set(lista);
+  const chave = (t) => radicais(t).join(' ');
+  const igual = (t) => t.length === pedidas.size && t.every((w) => pedidas.has(w));
+  const exatos = [], diretos = [];
+  for (const v of cfg.vocabT ?? []) {
+    if (!lista.every((w) => v.t.includes(w))) continue;
+    (igual(v.t) ? exatos : diretos).push(v.rot);
+  }
+  diretos.sort((a, b) => a.length - b.length || a.localeCompare(b));
+  const base = new Set(exatos.map(chave));
+  for (const grupo of cfg.equivalencias ?? []) if (grupo.some((f) => igual(f.t))) grupo.forEach((f) => base.add(f.t.join(' ')));
+  const semanticos = [];
+  const nomes = new Set([...Object.keys(cfg.pais ?? {}), ...(cfg.gerais ?? []).map((g) => g.termo), ...Object.keys(cfg.relacionados ?? {})]);
+  for (const nome of nomes) {
+    if (!base.has(chave(nome))) continue;
+    for (const grupo of cfg.equivalencias ?? []) if (grupo.some((f) => f.rot === nome)) grupo.forEach((f) => semanticos.push(f.rot));
+    semanticos.push(...(cfg.filhos?.(nome) ?? []), ...(cfg.pais?.[nome] ?? []), ...(cfg.irmaos?.(nome) ?? []), ...(cfg.relacionados?.[nome] ?? []));
+  }
+  for (const grupo of cfg.equivalencias ?? []) if (grupo.some((f) => igual(f.t))) grupo.forEach((f) => semanticos.push(f.rot));
+  // mesma expressão em grafias diferentes ("parcelamento solo", "parcelamento do solo"): fica a mais longa
+  const porChave = new Map();
+  for (const t of [...exatos, ...diretos, ...semanticos]) {
+    const k = chave(t);
+    if (!k) continue;
+    const atual = porChave.get(k);
+    if (!atual || t.length > atual.length) porChave.set(k, t);
+  }
+  const grafia = new Map(); // a forma mais longa de cada termo no vocabulário
+  for (const v of cfg.vocabT ?? []) { const k = v.t.join(' '); if (!grafia.has(k) || v.rot.length > grafia.get(k).length) grafia.set(k, v.rot); }
+  const opcoes = [...porChave.entries()].map(([k, t]) => ((grafia.get(k)?.length ?? 0) > t.length ? grafia.get(k) : t));
+  if (opcoes.length <= 1 && (!opcoes.length || igual(radicais(opcoes[0])))) return [];
+  return opcoes.slice(0, maximo);
 }
 
 // slug → expressões do âmbito que a pergunta cita (diretamente ou por equivalência)
@@ -539,18 +635,36 @@ export function ambitosCitados(q, cfg) {
   return citacoesDaPergunta(q, cfg).diretos;
 }
 
-// Âmbito citado em dois níveis: diretos (termo digitado ou equivalente) e por descida (termo
-// específico de um termo geral digitado), mais as sugestões de pesquisa.
+// Âmbito citado em dois níveis: diretos (termo digitado, equivalente ou exceção que sobe) e por
+// descida (termo específico de um termo geral digitado), mais as sugestões de pesquisa.
+// Expressão de âmbito com palavras espalhadas (lacunas) só vale se as palavras dela não estiverem
+// presas a outra expressão de âmbito contígua: em "parcelamento de multa por contaminação do solo",
+// "solo" pertence a "contaminação do solo" e não forma "parcelamento do solo".
 export function citacoesDaPergunta(q, cfg) {
   const a = analisarPergunta(q, cfg);
-  const dig = new Set(a.digitadas);
-  const todas = [...a.frasesEq, ...a.frasesDesc];
+  const lista = a.digitadas;
+  const diretasFrases = [...a.frasesEq, ...a.frasesSobe];
+  const todas = [...diretasFrases, ...a.frasesDesc];
+  const presas = new Map(); // posição → expressões contíguas de duas ou mais palavras que a ocupam
+  for (const frases of Object.values(cfg.setores)) {
+    for (const p of frases) {
+      if (p.t.length < 2) continue;
+      const r = casa(p.t, lista, todas, 0);
+      if (r) r.posicoes.forEach((k) => (presas.get(k) ?? presas.set(k, new Set()).get(k)).add(p.rot));
+    }
+  }
+  const vale = (p, frases) => {
+    const r = casa(p.t, lista, frases, MAX_LACUNAS_AMBITO);
+    if (!r) return null;
+    if (r.lacunas && r.posicoes.some((k) => [...(presas.get(k) ?? [])].some((rot) => rot !== p.rot))) return null;
+    return r;
+  };
   const diretos = new Map();
   const descida = new Map();
   for (const [slug, frases] of Object.entries(cfg.setores)) {
-    const achadas = frases.filter((p) => casa(p.t, dig, a.frasesEq) !== null).map((p) => p.rot);
+    const achadas = frases.filter((p) => vale(p, diretasFrases)).map((p) => p.rot);
     if (achadas.length) { diretos.set(slug, achadas); continue; }
-    const porDescida = frases.filter((p) => (casa(p.t, dig, todas) ?? []).some((f) => a.frasesDesc.includes(f))).map((p) => p.rot);
+    const porDescida = frases.filter((p) => (vale(p, todas)?.usadas ?? []).some((f) => a.frasesDesc.includes(f))).map((p) => p.rot);
     if (porDescida.length) descida.set(slug, porDescida);
   }
   return { diretos, descida, sugestoes: a.sugestoes, analise: a };
@@ -558,7 +672,7 @@ export function citacoesDaPergunta(q, cfg) {
 
 // Cobertura de um conjunto de expressões citadas: quantas palavras digitadas elas explicam
 export function coberturaDaPergunta(exprs, a) {
-  const todas = [...a.frasesEq, ...a.frasesDesc];
+  const todas = [...a.frasesEq, ...(a.frasesSobe ?? []), ...a.frasesDesc];
   const s = new Set();
   for (const e of exprs) explicadas(radicais(e), a, todas).forEach((w) => s.add(w));
   return s.size;
@@ -1345,6 +1459,14 @@ async function api(request, env, url, ctx) {
     });
   }
 
+  // GET /api/especificar?q= → termos do vocabulário que casam com o digitado (passo "Especifique:")
+  if (url.pathname === '/api/especificar' && request.method === 'GET') {
+    const q = String(url.searchParams.get('q') ?? '').trim();
+    if (!q) return Response.json({ erro: 'Informe q.' }, { status: 400 });
+    const cfg = await lerConfigSentido(env);
+    return Response.json({ pergunta: q, opcoes: termosParaEspecificar(q, cfg) }, { headers: { 'Cache-Control': 'no-store' } });
+  }
+
   // GET /api/calibrar-termos?token=...&q=  → termos sorteados por faixa de semelhança
   // POST /api/calibrar-termos?token=...    (JSON: pergunta, modo, respostas[{termo, nota, faixa, relacao}])
   // GET /api/calibrar-termos.csv?token=... → todas as respostas
@@ -1415,6 +1537,7 @@ async function api(request, env, url, ctx) {
         'GET /api/buscar?q=termos': 'Consulta (params: modo=simples|avancado|sentido, tipo_norma, esfera, ano, tipo, ocultar_revogados, limit, agrupar=norma, slug, offset)',
         'POST /api/buscar-avancado': 'Consulta avançada (body: q, tipo_norma, esfera, ano, tipo, ocultar_revogados, limit)',
         'GET /api/filtros': 'Valores disponíveis para os filtros (tipo de norma, esfera, ano)',
+        'GET /api/especificar?q=termos': 'Termos do vocabulário que casam com o digitado (passo "Especifique:" da busca por sentido)',
         'GET /api/legislacao/:slug': 'Dispositivos de uma legislação',
         'GET /api/listar': 'Lista todas as legislações',
         'GET /api/estrutura/:slug': 'Estrutura hierárquica',

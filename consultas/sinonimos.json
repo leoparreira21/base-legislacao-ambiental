@@ -5,10 +5,6 @@
    "residuo classe 1",
    "residuo classe i"
   ],
-  "loteamento": [
-   "desmembramento",
-   "parcelamento solo"
-  ],
   "agrotoxico": [
    "defensivo",
    "defensivo agricola",
@@ -22,7 +18,7 @@
    "rss"
   ],
   "perfurocortante": [
-   "grupo e"
+   "residuo grupo e"
   ],
   "karst": [
    "carste",
