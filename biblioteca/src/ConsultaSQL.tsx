@@ -127,6 +127,8 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
   const [opcoes, setOpcoes] = useState<Filtros | null>(null)
   const [res, setRes] = useState<PorNorma[] | null>(null)
   const [sugestoes, setSugestoes] = useState<RespostaSentido | null>(null)
+  // Busca por sentido: antes de buscar, os termos do vocabulário que casam com o digitado ("Especifique:")
+  const [especificar, setEspecificar] = useState<{ q: string; opcoes: string[] } | null>(null)
   const [erro, setErro] = useState('')
   const [carregando, setCarregando] = useState(false)
   // Calibração de termos: só para Leo. Abrir a biblioteca com ?calibrar=<token das lacunas> guarda o
@@ -193,7 +195,8 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
 
   // Uma linha por norma (agrupada no D1): o número de dispositivos em que a busca aparece
   // e o dispositivo mais relevante. Os demais só são buscados ao abrir a lista da norma.
-  const buscar = async (e?: React.FormEvent, termo = q.trim()) => {
+  // direto: busca sem o passo "Especifique:" (termo escolhido nele, sugestão de pesquisa ou "como digitado")
+  const buscar = async (e?: React.FormEvent, termo = q.trim(), direto = false) => {
     e?.preventDefault()
     requisicao.current?.abort()
     listas.current.forEach((c) => c.abort())
@@ -204,6 +207,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
       setErro('Digite ao menos uma palavra com 2 letras ou mais.')
       setRes(null)
       setSugestoes(null)
+      setEspecificar(null)
       setCarregando(false)
       return
     }
@@ -211,11 +215,21 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
     termoConsultado.current = termo
     setRes(null)
     setSugestoes(null)
+    setEspecificar(null)
     setErro('')
     setAbertos({})
     const controle = new AbortController()
     requisicao.current = controle
     try {
+      if (modo === 'sentido' && !direto) {
+        const r = await fetch('/api/especificar?' + new URLSearchParams({ q: termo }), { signal: controle.signal }).catch(() => null)
+        const d = r?.ok ? await r.json().catch(() => null) : null
+        if (controle.signal.aborted) return
+        if (Array.isArray(d?.opcoes) && d.opcoes.length) {
+          setEspecificar({ q: termo, opcoes: d.opcoes as string[] })
+          return
+        }
+      }
       if (modo === 'sentido') {
         // sugestões por sentido: uma linha por norma, com os dispositivos dela; sem destaque de termos nem localizador
         const { modo: _, ...filtros } = parametrosBusca(parametros(termo))
@@ -335,7 +349,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
 
   // Resultados (lista por norma ou sugestões por sentido): na coluna, abaixo da caixa, ou na
   // área central quando a página passa `destino` (sem norma aberta, tela larga).
-  const temResultados = !!res || !!sugestoes
+  const temResultados = !!res || !!sugestoes || !!especificar
   useEffect(() => { aoMudarResultados?.(temResultados) }, [temResultados])
   const resultados = (
       <section aria-label="Resultados da consulta" className="min-h-0 flex-1 overflow-y-auto" aria-live="polite">
@@ -352,6 +366,25 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
             Nenhuma norma com “{feita?.q}”{filtrosAtivos ? ' nesses filtros' : ''}.
             {modo === 'avancado' && ' Confira os operadores ou tente a consulta simples.'}
           </p>
+        )}
+        {especificar && (
+          <section aria-label="Especifique" className="m-3 rounded-md border border-primary/50 bg-secondary/40 px-3 py-2">
+            <p className="text-sm font-semibold text-primary">Especifique:</p>
+            <p className="text-[11px] text-muted-foreground">Termos com relação direta ou de sentido com “{especificar.q}”. Escolha um para buscar.</p>
+            <ul className="mt-1.5 flex flex-wrap gap-1.5">
+              {especificar.opcoes.map((t) => (
+                <li key={t}>
+                  <button type="button" onClick={() => { setQ(t); buscar(undefined, t, true) }}
+                    className="rounded-full border border-primary/50 px-2.5 py-0.5 text-[12px] text-primary hover:bg-primary/10">
+                    {t}
+                  </button>
+                </li>
+              ))}
+            </ul>
+            <button type="button" onClick={() => buscar(undefined, especificar.q, true)} className="mt-2 text-[11px] text-muted-foreground hover:underline">
+              Buscar “{especificar.q}” como digitado
+            </button>
+          </section>
         )}
         {sugestoes && (() => {
           const normasVis = sugestoes.normas.filter((n) => esferaDe(n.legislacao_slug) !== undefined)
@@ -371,7 +404,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
                   <button
                     key={t}
                     type="button"
-                    onClick={() => { setQ(t); buscar(undefined, t) }}
+                    onClick={() => { setQ(t); buscar(undefined, t, true) }}
                     className="rounded-full border border-primary/40 px-2 py-0.5 text-[11px] text-primary hover:bg-primary/10"
                     title="Termo relacionado (termo geral, irmão ou associado): não entra no resultado desta busca"
                   >
@@ -569,7 +602,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
               listas.current.forEach((c) => c.abort())
               listas.current.clear()
               termoConsultado.current = ''
-              setQ(''); setFeita(null); setTermos([]); setRes(null); setSugestoes(null); setAbertos({}); setErro(''); setCarregando(false)
+              setQ(''); setFeita(null); setTermos([]); setRes(null); setSugestoes(null); setEspecificar(null); setAbertos({}); setErro(''); setCarregando(false)
               publicarConsulta(null)
               campo.current?.focus()
             }} className="absolute right-2 top-1/2 -translate-y-1/2 rounded p-1 text-muted-foreground hover:text-foreground"><X className="h-4 w-4" /></button>}

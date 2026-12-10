@@ -496,6 +496,8 @@ export function prepararConfig(bruta = {}) {
     relacionados, excecoes: Object.entries(excecoes).map(([k, v]) => ({ t: radicais(k), gerais: v.map(frase) })),
     termosConhecidos: [...new Set([...Object.keys(gerais), ...Object.values(gerais).flat(), ...Object.keys(relacionados)])].map(frase),
     vocabulario: (bruta.vocabulario ?? []).filter((t) => typeof t === 'string' && t.trim()),
+    vocabT: (bruta.vocabulario ?? []).filter((t) => typeof t === 'string' && t.trim()).map(frase).filter((f) => f.t.length),
+    filhos: (g) => gerais[g] ?? [],
   };
 }
 
@@ -581,6 +583,51 @@ function explicadas(exprT, a, frases) {
   const r = casa(exprT, a.digitadas, frases, MAX_LACUNAS_AMBITO);
   const usadas = r?.usadas ?? [];
   return new Set([...exprT.filter((w) => a.digitadas.includes(w)), ...usadas.flatMap((f) => f.de)]);
+}
+
+// Especificação antes da busca por sentido (Leo, 10/12/2026): se o que foi digitado casa com termos
+// do vocabulário, a biblioteca mostra "Especifique:" com esses termos antes de buscar.
+// - relação direta: termos que contêm todas as palavras digitadas (o termo igual ao digitado vem
+//   primeiro; depois os mais curtos);
+// - relação semântica: equivalentes, termos específicos, termo geral, irmãos e relacionados do termo
+//   igual ao digitado.
+// Lista vazia quando nada casa ou quando o único termo é o próprio digitado.
+const MAX_ESPECIFICAR = 15;
+export function termosParaEspecificar(q, cfg, maximo = MAX_ESPECIFICAR) {
+  const lista = radicais(q);
+  if (!lista.length) return [];
+  const pedidas = new Set(lista);
+  const chave = (t) => radicais(t).join(' ');
+  const igual = (t) => t.length === pedidas.size && t.every((w) => pedidas.has(w));
+  const exatos = [], diretos = [];
+  for (const v of cfg.vocabT ?? []) {
+    if (!lista.every((w) => v.t.includes(w))) continue;
+    (igual(v.t) ? exatos : diretos).push(v.rot);
+  }
+  diretos.sort((a, b) => a.length - b.length || a.localeCompare(b));
+  const base = new Set(exatos.map(chave));
+  for (const grupo of cfg.equivalencias ?? []) if (grupo.some((f) => igual(f.t))) grupo.forEach((f) => base.add(f.t.join(' ')));
+  const semanticos = [];
+  const nomes = new Set([...Object.keys(cfg.pais ?? {}), ...(cfg.gerais ?? []).map((g) => g.termo), ...Object.keys(cfg.relacionados ?? {})]);
+  for (const nome of nomes) {
+    if (!base.has(chave(nome))) continue;
+    for (const grupo of cfg.equivalencias ?? []) if (grupo.some((f) => f.rot === nome)) grupo.forEach((f) => semanticos.push(f.rot));
+    semanticos.push(...(cfg.filhos?.(nome) ?? []), ...(cfg.pais?.[nome] ?? []), ...(cfg.irmaos?.(nome) ?? []), ...(cfg.relacionados?.[nome] ?? []));
+  }
+  for (const grupo of cfg.equivalencias ?? []) if (grupo.some((f) => igual(f.t))) grupo.forEach((f) => semanticos.push(f.rot));
+  // mesma expressão em grafias diferentes ("parcelamento solo", "parcelamento do solo"): fica a mais longa
+  const porChave = new Map();
+  for (const t of [...exatos, ...diretos, ...semanticos]) {
+    const k = chave(t);
+    if (!k) continue;
+    const atual = porChave.get(k);
+    if (!atual || t.length > atual.length) porChave.set(k, t);
+  }
+  const grafia = new Map(); // a forma mais longa de cada termo no vocabulário
+  for (const v of cfg.vocabT ?? []) { const k = v.t.join(' '); if (!grafia.has(k) || v.rot.length > grafia.get(k).length) grafia.set(k, v.rot); }
+  const opcoes = [...porChave.entries()].map(([k, t]) => ((grafia.get(k)?.length ?? 0) > t.length ? grafia.get(k) : t));
+  if (opcoes.length <= 1 && (!opcoes.length || igual(radicais(opcoes[0])))) return [];
+  return opcoes.slice(0, maximo);
 }
 
 // slug → expressões do âmbito que a pergunta cita (diretamente ou por equivalência)
@@ -1412,6 +1459,14 @@ async function api(request, env, url, ctx) {
     });
   }
 
+  // GET /api/especificar?q= → termos do vocabulário que casam com o digitado (passo "Especifique:")
+  if (url.pathname === '/api/especificar' && request.method === 'GET') {
+    const q = String(url.searchParams.get('q') ?? '').trim();
+    if (!q) return Response.json({ erro: 'Informe q.' }, { status: 400 });
+    const cfg = await lerConfigSentido(env);
+    return Response.json({ pergunta: q, opcoes: termosParaEspecificar(q, cfg) }, { headers: { 'Cache-Control': 'no-store' } });
+  }
+
   // GET /api/calibrar-termos?token=...&q=  → termos sorteados por faixa de semelhança
   // POST /api/calibrar-termos?token=...    (JSON: pergunta, modo, respostas[{termo, nota, faixa, relacao}])
   // GET /api/calibrar-termos.csv?token=... → todas as respostas
@@ -1482,6 +1537,7 @@ async function api(request, env, url, ctx) {
         'GET /api/buscar?q=termos': 'Consulta (params: modo=simples|avancado|sentido, tipo_norma, esfera, ano, tipo, ocultar_revogados, limit, agrupar=norma, slug, offset)',
         'POST /api/buscar-avancado': 'Consulta avançada (body: q, tipo_norma, esfera, ano, tipo, ocultar_revogados, limit)',
         'GET /api/filtros': 'Valores disponíveis para os filtros (tipo de norma, esfera, ano)',
+        'GET /api/especificar?q=termos': 'Termos do vocabulário que casam com o digitado (passo "Especifique:" da busca por sentido)',
         'GET /api/legislacao/:slug': 'Dispositivos de uma legislação',
         'GET /api/listar': 'Lista todas as legislações',
         'GET /api/estrutura/:slug': 'Estrutura hierárquica',

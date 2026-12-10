@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples, faixaDaNorma, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, citacoesDaPergunta, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, faixaDaNorma, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, citacoesDaPergunta, termosParaEspecificar, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -848,4 +848,26 @@ test('parcelamento do solo é termo geral; loteamento e desmembramento são irm�
   const geral = citacoesDaPergunta('parcelamento do solo', cfg);
   assert.deepEqual(chaves(geral.diretos), ['lei-parcelamento']);
   assert.deepEqual(chaves(geral.descida), ['in-loteamento']); // desce para o específico, abaixo do geral
+});
+
+// ── "Especifique:" antes da busca por sentido ──
+test('especificar: termos que contêm o digitado e termos com relação de sentido; nada se o termo é único', () => {
+  const cfg = prepararConfig({
+    vocabulario: ['loteamento', 'loteamento manancial', 'parcelamento solo', 'parcelamento do solo', 'desmembramento', 'zoologico', 'exames complementares'],
+    hierarquia: { termos_gerais: { 'parcelamento solo': ['loteamento', 'desmembramento'] }, excecoes_sobe: { 'exames complementares': ['servico saude'] } },
+  });
+  // o próprio termo primeiro, depois os que o contêm, depois termo geral e irmão
+  assert.deepEqual(termosParaEspecificar('loteamento', cfg), ['loteamento', 'loteamento manancial', 'parcelamento do solo', 'desmembramento']);
+  assert.deepEqual(termosParaEspecificar('parcelamento', cfg), ['parcelamento do solo']); // grafia mais longa
+  assert.deepEqual(termosParaEspecificar('zoologico', cfg), []); // só o próprio termo: busca direto
+  assert.deepEqual(termosParaEspecificar('exames complementares', cfg), []);
+  assert.deepEqual(termosParaEspecificar('assunto sem relacao', cfg), []);
+});
+
+test('/api/especificar devolve as opções sem gerar vetor', async () => {
+  const chamadas = {};
+  const env = ambienteSentido({ chamadas, config: { normas: {}, sinonimos: {}, vocabulario: ['loteamento', 'loteamento manancial'] } });
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/especificar?q=loteamento'), env)).json();
+  assert.deepEqual(r.opcoes, ['loteamento', 'loteamento manancial']);
+  assert.equal(chamadas.ai.length, 0);
 });
