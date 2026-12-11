@@ -15,7 +15,7 @@ ementa: "Estabelece diretrizes e critérios orientadores para o licenciamento e 
 situacao: revogada
 regulamenta: []
 regulamentado_por: []
-altera: []
+altera: ["[[resolucao-sema-31-1998]]"]
 alterado_por: []
 revoga: []
 revogado_por: ["[[decreto-estadual-9541-2025]]"]
@@ -201,7 +201,7 @@ RESOLVE:
 Observação do conversor (não é texto normativo):
 
 - Norma revogada integralmente pelo [[decreto-estadual-9541-2025#art175_cpt_inc1_alid|Decreto Estadual nº 9.541/2025, art. 175, I, alínea "d"]] (em vigor na data da publicação, 10/04/2025); mantida como texto compilado porque pode reger situações anteriores.
-- O [[#art21|art. 21]] revoga "as disposições em contrário, em especial" a Resolução Conjunta SEMA/IAP/SUDERHSA nº 01/2006, a Resolução CEMA nº 86/2013, a alínea "a" do art. 127 da Resolução SEMA nº 31/1998 e o disposto sobre aterros sanitários na Portaria IAP nº 019/2006; nenhuma dessas normas está na base. A cláusula geral "disposições em contrário" é revogação tácita indeterminada (a conferir pelo usuário).
+- O [[#art21|art. 21]] revoga "as disposições em contrário, em especial" a Resolução Conjunta SEMA/IAP/SUDERHSA nº 01/2006, a Resolução CEMA nº 86/2013, a alínea "a" do art. 127 da Resolução SEMA nº 31/1998 (registrada em `altera`) e o disposto sobre aterros sanitários na Portaria IAP nº 019/2006; as demais não estão na base. A cláusula geral "disposições em contrário" é revogação tácita indeterminada (a conferir pelo usuário).
 
 ## Notas de transcrição {#notas-transcricao}
 

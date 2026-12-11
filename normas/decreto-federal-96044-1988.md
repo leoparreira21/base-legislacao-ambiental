@@ -8,16 +8,16 @@ ano: 1988
 data_assinatura: 1988-05-18
 ementa: "APROVA O REGULAMENTO PARA O TRANSPORTE RODOVIARIO DE PRODUTOS PERIGOSOS E DA OUTRAS PROVIDENCIAS."
 situacao: vigente
-texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
+texto: "compilado (atualizado até o Decreto nº 4.097/2002)"
 regulamenta: []
 regulamentado_por: []
 altera: []
-alterado_por: []
+alterado_por: ["[[decreto-federal-4097-2002]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-federal-62127-1968]]", "[[decreto-federal-88821-1983]]", "[[lei-federal-7092-1983]]"]
-tags: []
-fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1988-05-18;96044"
+cita: ["[[abnt-nbr-7500]]", "[[abnt-nbr-7503]]", "[[abnt-nbr-7504]]", "[[abnt-nbr-8285]]", "[[abnt-nbr-8286]]", "[[decreto-federal-4097-2002]]", "[[decreto-federal-62127-1968]]", "[[decreto-federal-88821-1983]]", "[[lei-federal-7092-1983]]"]
+tags: [produto-perigoso, transporte, situacao-emergencia, fiscalizacao, infracao-ambiental, multa]
+fonte: "Impressão em PDF do texto compilado do Planalto (10 páginas), enviada por Leo em 11/12/2026; texto anterior importado do ctresb-leis (normas.leg.br, versão original)"
 origem: "ctresb-leis 15eb09b618f federal/decretos/1988/dec-96044-1988-05-18.md"
 titulo: "Decreto nº 96.044 de 18/05/1988"
 tipo_fonte: "Decreto"
@@ -73,9 +73,7 @@ baixado_em: 2026-10-16
 
 José Reinaldo Carneiro Tavares
 
-### REGULAMENTO PARA OS TRANSPORTE RODOVIÁRIO {#anexo1}
-
-**DE PRODUTOS PERIGOSOS**
+### REGULAMENTO PARA O TRANSPORTE RODOVIÁRIO DE PRODUTOS PERIGOSOS {#anexo1}
 
 #### CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES
 
@@ -87,15 +85,15 @@ José Reinaldo Carneiro Tavares
 
 **Anexo, Art. 1º, § 2º** {#anexo1_art1_par2} No transporte de produto explosivo e de substância radioativa serão observadas, também, as normas específicas do Ministério do Exército e da Comissão Nacional de Energia Nuclear, respectivamente.
 
-#### capítulo ii — DAS CONDIÇÕES DO TRANPORTE
+#### CAPÍTULO II — DAS CONDIÇÕES DO TRANSPORTE
 
 ##### Seção I — Dos Veículos e dos Equipamentos
 
 ###### Anexo, Art. 2º {#anexo1_art2}
 
-**Anexo, Art. 2º, caput** {#anexo1_art2_cpt} Durante as operações de carga, transporte, descarga, transbordo, limpeza e descontaminação os veículos e equipamentos utilizados no transporte de produto perigoso deverão portar rótulos de risco e painéis de segurança específicos, de acordo com as NBR-7500 e BBR- 8286.
+**Anexo, Art. 2º, caput** {#anexo1_art2_cpt} Durante as operações de carga, transporte, descarga, transbordo, limpeza e descontaminação os veículos e equipamentos utilizados no transporte de produto perigoso deverão portar rótulos de risco e painéis de segurança específicos, de acordo com as NBR-7500 e NBR- 8286.
 
-Parágrafo-único. Após as operações de limpeza e completa descontaminação dos veículos e equipamentos, os rótulos de risco e painéis de segurança serão retirados.
+**Anexo, Art. 2º, parágrafo único** {#anexo1_art2_par1u} Parágrafo-único. Após as operações de limpeza e completa descontaminação dos veículos e equipamentos, os rótulos de risco e painéis de segurança serão retirados.
 
 ###### Anexo, Art. 3º {#anexo1_art3}
 
@@ -103,9 +101,9 @@ Parágrafo-único. Após as operações de limpeza e completa descontaminação 
 
 ###### Anexo, Art. 4º {#anexo1_art4}
 
-**Anexo, Art. 4º, caput** {#anexo1_art4_cpt} Os veículos e equipamentos (como tanques e conteineres) destinados ao tranporte de produto perigoso a granel deverão ser fabricados de acordo com as Normas Brasileiras ou, na inexistência destas, com norma internacional aceita.
+**Anexo, Art. 4º, caput** {#anexo1_art4_cpt} Os veículos e equipamentos (como tanques e contêineres) destinados ao transporte de produto perigoso a granel deverão ser fabricados de acordo com as Normas Brasileiras ou, na inexistência destas, com norma internacional aceita.
 
-**Anexo, Art. 4º, § 1º** {#anexo1_art4_par1} O Instituto Nacional de Metrologia, Normalização e Qualidade Industrial - INMETRO, ou entidade, por ele credenciada, atestará a adequação dos veículos e equipamentos ao tranporte de produto perigoso, nos termos dos seus regulamentos técnicos.
+**Anexo, Art. 4º, § 1º** {#anexo1_art4_par1} O Instituto Nacional de Metrologia, Normalização e Qualidade Industrial - INMETRO, ou entidade, por ele credenciada, atestará a adequação dos veículos e equipamentos ao transporte de produto perigoso, nos termos dos seus regulamentos técnicos.
 
 **Anexo, Art. 4º, § 2º** {#anexo1_art4_par2} Sem prejuízo das vistorias periódicas previstas na legislação de trânsito, os veículos e equipamentos de que trata este artigo serão vistoriados, em periodicidade não superior a três anos, pelo INMETRO ou entidade por ele credenciada, de acordo com instruções e cronologia estabelecidos pelo próprio INMETRO, observados os prazos e rotinas recomendadas pelas normas de fabricação ou inspeção, fazendo-se as devidas anotações no “Certificado de Capacitação para o Transporte de Produtos Perigosos a Granel” de que trata o item I do art. 22.
 
@@ -113,7 +111,7 @@ Parágrafo-único. Após as operações de limpeza e completa descontaminação 
 
 ###### Anexo, Art. 5º {#anexo1_art5}
 
-**Anexo, Art. 5º, caput** {#anexo1_art5_cpt} Para o transporte de produto perigoso a granel ou veículos deverão estar equipados com tacógrafo, ficando os discos utilizados à disposição do expedidor, do contratante, do destinatário e das autoridades com jurisdição sobre as vias, durante três meses, salvo no caso de acidente, hipótese em que serão conservador por um ano.
+**Anexo, Art. 5º, caput** {#anexo1_art5_cpt} Para o transporte de produto perigoso a granel os veículos deverão estar equipados com tacógrafo, ficando os discos utilizados à disposição do expedidor, do contratante, do destinatário e das autoridades com jurisdição sobre as vias, durante três meses, salvo no caso de acidente, hipótese em que serão conservados por um ano.
 
 ##### Seção II — Da Carga e Seu Acondicionamento
 
@@ -127,15 +125,25 @@ Parágrafo-único. Após as operações de limpeza e completa descontaminação 
 
 ###### Anexo, Art. 7º {#anexo1_art7}
 
-**Anexo, Art. 7º, caput** {#anexo1_art7_cpt} É proibido o transporte de produto perigoso juntamente com:
+Alterações: [[decreto-federal-4097-2002|Decreto nº 4.097/2002]] (nova redação do caput; incisos I a III e parágrafo único suprimidos; §§ 1º a 4º incluídos)
 
-- **Anexo, Art. 7º, caput, inciso I** {#anexo1_art7_cpt_inc1} animais;
+**Anexo, Art. 7º, caput** {#anexo1_art7_cpt} É proibido o transporte, no mesmo veículo ou contêiner, de produto perigoso com outro tipo de mercadoria, ou com outro produto perigoso, salvo se houver compatibilidade entre os diferentes produtos transportados. *(Redação dada pelo [[decreto-federal-4097-2002|Decreto nº 4.097, de 2002]])* #redacao-alterada
 
-- **Anexo, Art. 7º, caput, inciso II** {#anexo1_art7_cpt_inc2} alimentos ou medicamentos destinados ao consumo humano ou animal, ou com embalagens de produtos destinados à estes fins;
+- **Anexo, Art. 7º, caput, inciso I** {#anexo1_art7_cpt_inc1} #revogado *(Suprimido pela nova redação do art. 7º dada pelo [[decreto-federal-4097-2002|Decreto nº 4.097, de 2002]])*
 
-- **Anexo, Art. 7º, caput, inciso III** {#anexo1_art7_cpt_inc3} outro tipo de carga, salvo se houver compatibilidade entre os diferentes produtos transportados.
+- **Anexo, Art. 7º, caput, inciso II** {#anexo1_art7_cpt_inc2} #revogado *(Suprimido pela nova redação do art. 7º dada pelo [[decreto-federal-4097-2002|Decreto nº 4.097, de 2002]])*
 
-**Anexo, Art. 7º, parágrafo único** {#anexo1_art7_par1u} Entende-se como compatibilidade entre dois ou mais produtos a ausência de risco potencial de ocorrer explosão, desprendimento de chamas ou calor, formação de gases, vapores, compostos ou misturas perigosas, bem assim alteração das características físicas ou químicas originais de qualquer um dos produtos transportados, se postos em contado entre si (por vazamento, ruptura de embalagem, ou outra causa qualquer).
+- **Anexo, Art. 7º, caput, inciso III** {#anexo1_art7_cpt_inc3} #revogado *(Suprimido pela nova redação do art. 7º dada pelo [[decreto-federal-4097-2002|Decreto nº 4.097, de 2002]])*
+
+**Anexo, Art. 7º, parágrafo único** {#anexo1_art7_par1u} #revogado *(Suprimido pela nova redação do art. 7º dada pelo [[decreto-federal-4097-2002|Decreto nº 4.097, de 2002]])*
+
+**Anexo, Art. 7º, § 1º** {#anexo1_art7_par1} Consideram-se incompatíveis, para fins de transporte conjunto, produtos que, postos em contato entre si, apresentem alterações das características físicas ou químicas originais de qualquer deles, gerando risco de provocar explosão, desprendimento de chama ou calor, formação de compostos, misturas, vapores ou gases perigosos. *(Incluído pelo [[decreto-federal-4097-2002|Decreto nº 4.097, de 2002]])* #incluido
+
+**Anexo, Art. 7º, § 2º** {#anexo1_art7_par2} É proibido o transporte de produtos perigosos, com risco de contaminação, juntamente com alimentos, medicamentos ou objetos destinados a uso humano ou animal ou, ainda, com embalagens de mercadorias destinadas ao mesmo fim. *(Incluído pelo [[decreto-federal-4097-2002|Decreto nº 4.097, de 2002]])* #incluido
+
+**Anexo, Art. 7º, § 3º** {#anexo1_art7_par3} É proibido o transporte de animais juntamente com qualquer produto perigoso. *(Incluído pelo [[decreto-federal-4097-2002|Decreto nº 4.097, de 2002]])* #incluido
+
+**Anexo, Art. 7º, § 4º** {#anexo1_art7_par4} Para aplicação das proibições de carregamento comum, previstas neste artigo, não serão considerados os produtos colocados em pequenos cofres de carga distintos, desde que estes assegurem a impossibilidade de danos a pessoas, mercadorias ou ao meio ambiente. *(Incluído pelo [[decreto-federal-4097-2002|Decreto nº 4.097, de 2002]])* #incluido
 
 ###### Anexo, Art. 8º {#anexo1_art8}
 
@@ -263,9 +271,7 @@ Parágrafo-único. Após as operações de limpeza e completa descontaminação 
 
 **Anexo, Art. 23, § 2º** {#anexo1_art23_par2} As viaturas de que trata o parágrafo precedente deverão portar, durante o acompanhamento, os documentos mencionados no item III do art. 22 e os equipamentos para situações de emergência a que se refere o art. 3º.
 
-**CAPITULO III**
-
-*DOS PROCEDIMENTOS EM CASO DE EMERGÊNCIA, ACIDENTE OU AVARIA*
+#### CAPÍTULO III — DOS PROCEDIMENTOS EM CASO DE EMERGÊNCIA, ACIDENTE OU AVARIA
 
 ###### Anexo, Art. 24 {#anexo1_art24}
 
@@ -333,7 +339,7 @@ Parágrafo-único. Após as operações de limpeza e completa descontaminação 
 
 ###### Anexo, Art. 35 {#anexo1_art35}
 
-**Anexo, Art. 35, caput** {#anexo1_art35_cpt} No carregamento de produtos perigosos o expedidor adotará todas as precauções relativas á preservação dos mesmos, especialmente quanto à compatibilidade entre si (art. 7º).
+**Anexo, Art. 35, caput** {#anexo1_art35_cpt} No carregamento de produtos perigosos o expedidor adotará todas as precauções relativas à preservação dos mesmos, especialmente quanto à compatibilidade entre si (art. 7º).
 
 ###### Anexo, Art. 36 {#anexo1_art36}
 
@@ -395,7 +401,7 @@ Parágrafo-único. Após as operações de limpeza e completa descontaminação 
 
 **Anexo, Art. 40, caput** {#anexo1_art40_cpt} O transportador é solidariamente responsável com o expedidor na hipótese de receber, para transporte, produtos cuja embalagem apresente sinais de violação, deterioração, mau estado de conservação ou de qualquer forma infrinja o preceituado neste Regulamento e demais normas ou instruções aplicáveis.
 
-#### Capítulo V — DA FISCALIZAÇÃO
+#### CAPÍTULO V — DA FISCALIZAÇÃO
 
 ###### Anexo, Art. 41 {#anexo1_art41}
 
@@ -423,7 +429,7 @@ Parágrafo-único. Após as operações de limpeza e completa descontaminação 
 
 **Anexo, Art. 42, § 2º** {#anexo1_art42_par2} Enquanto retido, o veículo permanecerá sob a guarda da autoridade, sem prejuízo da responsabilidade do transportador pelos fatos que deram origem à retenção.
 
-#### Capítulo VI — DAS INFRAÇÕES E PENALIDADES
+#### CAPÍTULO VI — DAS INFRAÇÕES E PENALIDADES
 
 ###### Anexo, Art. 43 {#anexo1_art43}
 
@@ -543,7 +549,7 @@ Parágrafo-único. Após as operações de limpeza e completa descontaminação 
 
 **Anexo, Art. 47, caput** {#anexo1_art47_cpt} A aplicação das penalidades estabelecidas neste Regulamento não exclui outras previstas em legislação específica, nem exonera o infrator das cominações civis e penais cabíveis.
 
-#### Capítulo VII — DAS DISPOSIÇÕES GERAIS
+#### CAPÍTULO VII — DAS DISPOSIÇÕES GERAIS
 
 ###### Anexo, Art. 48 {#anexo1_art48}
 
@@ -551,7 +557,7 @@ Parágrafo-único. Após as operações de limpeza e completa descontaminação 
 
 ###### Anexo, Art. 49 {#anexo1_art49}
 
-**Anexo, Art. 49, caput** {#anexo1_art49_cpt} Integram o presente Regulamento, como Anexos, as NBR-7500, NBR-7503, NBR-7504, NBR-8285 e NBR-8286.
+**Anexo, Art. 49, caput** {#anexo1_art49_cpt} Integram o presente Regulamento, como Anexos, as [[abnt-nbr-7500|NBR-7500]], [[abnt-nbr-7503|NBR-7503]], [[abnt-nbr-7504|NBR-7504]], [[abnt-nbr-8285|NBR-8285]] e [[abnt-nbr-8286|NBR-8286]].
 
 ###### Anexo, Art. 50 {#anexo1_art50}
 
@@ -573,12 +579,19 @@ Parágrafo-único. Após as operações de limpeza e completa descontaminação 
 
 Brasília, 18 de maio de 1988.
 
+## Histórico de alterações {#historico}
+
+| Norma | Dispositivos | Mudança |
+|---|---|---|
+| [[decreto-federal-4097-2002\|Decreto nº 4.097/2002]] | Regulamento, art. 7º | Nova redação do caput; incisos I a III e parágrafo único suprimidos; §§ 1º a 4º incluídos |
+
 ## Notas de transcrição {#notas-transcricao}
 
-Fonte: repositório [ctresb-leis](https://github.com/leoparreira21/ctresb-leis), commit `15eb09b618f`, arquivo `federal/decretos/1988/dec-96044-1988-05-18.md`. Texto convertido pelo ctresb a partir de https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1988-05-18;96044; versão do texto: original. Importado por `scripts/importar_ctresb.py`, sem revisão contra a publicação oficial.
+Fonte (11/12/2026): impressão em PDF do texto compilado do Planalto (10 páginas, Skia/PDF), enviada por Leo; rodapé "Este texto não substitui o publicado no D.O.U. 19.5.1988" e cabeçalho do portal não transcritos. O arquivo foi importado antes do [ctresb-leis](https://github.com/leoparreira21/ctresb-leis) (commit `15eb09b618f`, `federal/decretos/1988/dec-96044-1988-05-18.md`, texto original do normas.leg.br, sem revisão); nesta atualização ele foi conferido palavra por palavra contra o PDF do Planalto, mantendo os IDs.
 
-**Texto original.** Esta é a redação publicada, sem as alterações posteriores. Se a norma foi alterada, o texto não está atualizado.
-
-**IDs e rótulos** gerados pelo script a partir dos rótulos do texto. Os trechos de alteração de outras normas entre aspas e os rótulos repetidos ficaram sem ID. Tags temáticas não se aplicam a estas normas.
-
-Mudanças feitas na importação: 4 menções viraram wikilink (3 normas); IDs LexML: 58 artigos, 182 dispositivos, 1 anexos; frontmatter e título no padrão da base.
+- **Texto compilado:** aplicada a única alteração anotada no Planalto, a do [[decreto-federal-4097-2002|Decreto nº 4.097/2002]] ao art. 7º do Regulamento. O PDF traz a redação original do art. 7º (caput com incisos I a III e parágrafo único) seguida da nova; pela regra de 06/10/2026 (só o texto em vigor), a redação original não foi transcrita: os incisos I a III e o parágrafo único ficaram só com rótulo, ID e `#revogado` (a nova redação do artigo não os repete). Os IDs `anexo1_art7_par1` a `par4` são os §§ incluídos.
+- **Divergências do texto importado (normas.leg.br) corrigidas pelo Planalto:** título do Regulamento ("PARA OS TRANSPORTE" → "PARA O TRANSPORTE RODOVIÁRIO DE PRODUTOS PERIGOSOS"), "CAPÍTULO II — DAS CONDIÇÕES DO TRANSPORTE" ("TRANPORTE"), art. 2º "NBR- 8286" ("BBR- 8286"), art. 4º "contêineres" e "transporte" (duas vezes "tranporte"), art. 5º "a granel os veículos" ("ou veículos") e "conservados" ("conservador"), art. 35 "à preservação" ("á"). O título do Capítulo III, que estava fora do padrão de cabeçalho, virou `####`.
+- **Art. 2º do Regulamento:** o parágrafo único, que estava sem rótulo nem ID, recebeu `anexo1_art2_par1u`. O original grafa "Parágrafo-único." com hífen; mantido no texto.
+- **Ordinais:** o Planalto grafa "Art. 7o" e "§ 1o" na redação de 2002; os rótulos seguem o padrão da base.
+- O Regulamento, aprovado pelo art. 1º e sem título "ANEXO" no original, fica como `anexo1`, com IDs `anexo1_artN` (lição de 26/11/2026).
+- As NBR do art. 49 do Regulamento viraram links pendentes (`abnt-nbr-7500` etc.); as demais remissões a "Normas Brasileiras" não citam número.

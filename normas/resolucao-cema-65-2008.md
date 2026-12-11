@@ -16,7 +16,7 @@ situacao: revogada
 texto: original, revogada por inteiro
 regulamenta: []
 regulamentado_por: []
-altera: []
+altera: ["[[resolucao-sema-31-1998]]"]
 alterado_por: []
 revoga: []
 revogado_por: ["[[resolucao-cema-105-2019]]"]
@@ -761,7 +761,7 @@ Modelo de requerimento de licenciamento ambiental – RLA
 Observação do conversor (não é texto normativo):
 
 - Revogada por inteiro pela [[resolucao-cema-105-2019]] (não consta da base); por isso a norma é mantida como texto original, com `situacao: revogada`.
-- O art. 82 revoga, ainda, os arts. 1º a 56 e 76 a 87 da [[resolucao-sema-31-1998|Resolução SEMA nº 31/1998]] e a [[resolucao-sema-18-2004|Resolução SEMA nº 18/2004]], que não constam da base; nenhuma relação `revoga` foi registrada no frontmatter por falta do arquivo dessas normas.
+- O art. 82 revoga, ainda, os arts. 1º a 56 e 76 a 87 da [[resolucao-sema-31-1998|Resolução SEMA nº 31/1998]] e a [[resolucao-sema-18-2004|Resolução SEMA nº 18/2004]]; a revogação parcial da SEMA 31/1998 está registrada em `altera` (a Resolução SEMA nº 18/2004 não está na base). A SEMA 31/1998 foi depois revogada por inteiro pelo Decreto Estadual nº 9.541/2025.
 - Cita normas fora da base (por exemplo, a [[resolucao-conama-237-1997|Resolução CONAMA nº 237/1997]]); os links ficam pendentes até a inclusão delas.
 
 ## Notas de transcrição {#notas-transcricao}

@@ -12,13 +12,13 @@ publicacao: Diário Oficial da União nº 121, de 27/06/2005, Seção 1, págs. 
 vigencia: 2005-06-27 (art. 25)
 ementa: "Dispõe sobre o recolhimento, coleta e destinação final de óleo lubrificante usado ou contaminado."
 situacao: vigente
-texto: "original (compilação 'Resoluções do CONAMA'); alterações da Resolução CONAMA nº 450/2012 não aplicadas"
+texto: "compilado (atualizado até a Resolução CONAMA nº 450/2012)"
 regulamenta: []
 altera: []
 alterado_por: ["[[resolucao-conama-450-2012]]"]
 revoga: ["[[resolucao-conama-9-1993]]"]
 revogado_por: []
-cita: ["[[lei-federal-6938-1981]]", "[[decreto-federal-99274-1990]]", "[[portaria-mma-499-2002]]", "[[portaria-mma-168-2005]]", "[[abnt-nbr-10004]]", "[[lei-federal-9605-1998]]", "[[decreto-federal-3179-1999]]", "[[resolucao-conama-9-1993]]"]
+cita: ["[[lei-federal-6938-1981]]", "[[decreto-federal-99274-1990]]", "[[portaria-mma-499-2002]]", "[[portaria-mma-168-2005]]", "[[abnt-nbr-10004]]", "[[lei-federal-9605-1998]]", "[[decreto-federal-3179-1999]]", "[[decreto-federal-6514-2008]]", "[[resolucao-conama-450-2012]]", "[[resolucao-conama-9-1993]]"]
 tags: [oleo-lubrificante, residuo-perigoso, logistica-reversa, reciclagem, destinacao-final, gerador, transporte-residuos, armazenamento-residuo, incineracao, embalagem, relatorio, licenciamento-ambiental, fiscalizacao, sancao, segregacao]
 fonte: "PDF do portal do CONAMA (publicação 'Resoluções do CONAMA', págs. 858-868, PDFium; texto com o quadro 'Correlações'; \"Este texto não substitui o publicado no DOU\"), enviado por Leo"
 ---
@@ -123,9 +123,9 @@ Considerando a necessidade de estabelecer novas diretrizes para o recolhimento e
 
 ###### Art. 9º {#art9}
 
-Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 9º, segunda reunião ordinária; alteração não aplicada nesta transcrição, ver [[#relacao-outras-normas|Relação com outras normas]])
+Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 9º, segunda reunião ordinária)
 
-**Art. 9º, caput** {#art9_cpt} O Ministério do Meio Ambiente, na primeira reunião ordinária do Conselho Nacional do Meio Ambiente-CONAMA de cada ano, apresentará o percentual mínimo de coleta de óleo lubrificante usado ou contaminado, acompanhado de relatório justificativo detalhado, e o IBAMA apresentará relatório sobre os resultados da implementação desta Resolução.
+**Art. 9º, caput** {#art9_cpt} O Ministério do Meio Ambiente, na segunda reunião ordinária do Conselho Nacional do Meio Ambiente-CONAMA, de cada ano, apresentará o percentual mínimo de coleta de óleo lubrificante usado ou contaminado, acompanhado de relatório justificativo detalhado, e o IBAMA apresentará relatório sobre os resultados da implementação desta Resolução #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
 
 ###### Art. 10 {#art10}
 
@@ -165,18 +165,19 @@ Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nov
 
 ###### Art. 16 {#art16}
 
-Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 16 e inciso VII acrescentado; alteração não aplicada nesta transcrição, ver [[#relacao-outras-normas|Relação com outras normas]])
+Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 16 e inciso VII acrescentado)
 
 **Art. 16, caput** {#art16_cpt} São, ainda, obrigações do produtor e do importador:
 - **Art. 16, caput, inciso I** {#art16_cpt_inc1} garantir, mensalmente, a coleta do óleo lubrificante usado ou contaminado, no volume mínimo fixado pelos Ministérios do Meio Ambiente e de Minas e Energia, que será calculado com base no volume médio de venda dos óleos lubrificantes acabados, verificado no trimestre civil anterior;
-- **Art. 16, caput, inciso II** {#art16_cpt_inc2} prestar ao IBAMA e, quando solicitado, ao órgão estadual de meio ambiente, até o décimo quinto dia do mês subseqüente a cada trimestre civil, conforme previsto no [[#anexo1|anexo I]] desta Resolução, informações mensais relativas aos volumes de:
-  - **Art. 16, caput, inciso II, alínea "a"** {#art16_cpt_inc2_alia} óleos lubrificantes comercializados por tipo, incluindo os dispensados de coleta;
-  - **Art. 16, caput, inciso II, alínea "b"** {#art16_cpt_inc2_alib} coleta contratada, por coletor; e
-  - **Art. 16, caput, inciso II, alínea "c"** {#art16_cpt_inc2_alic} óleo básico rerrefinado adquirido, por rerrefinador.
+- **Art. 16, caput, inciso II** {#art16_cpt_inc2} prestar, no âmbito do Cadastro Técnico Federal, informações relativas à produção de óleo lubrificante e geração, coleta e destinação dos óleos lubrificantes usados ou contaminados, na forma e nos prazos definidos em instrução normativa do IBAMA, concernentes, dentre outras,a: #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
+  - **Art. 16, caput, inciso II, alínea "a"** {#art16_cpt_inc2_alia} óleos lubrificantes, comercializados por tipos, incluindo os dispensados decoleta; #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
+  - **Art. 16, caput, inciso II, alínea "b"** {#art16_cpt_inc2_alib} coletacontratada, porcoletor; #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
+  - **Art. 16, caput, inciso II, alínea "c"** {#art16_cpt_inc2_alic} óleorerrefinado adquirido, porrerrefinador. #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
 - **Art. 16, caput, inciso III** {#art16_cpt_inc3} receber os óleos lubrificantes usados ou contaminados não recicláveis decorrentes da utilização por pessoas físicas, e destiná-los a processo de tratamento aprovado pelo órgão ambiental competente;
 - **Art. 16, caput, inciso IV** {#art16_cpt_inc4} manter sob sua guarda, para fins fiscalizatórios, os Certificados de Recebimento emitidos pelo rerrefinador e demais documentos legais exigíveis, pelo prazo de cinco anos;
 - **Art. 16, caput, inciso V** {#art16_cpt_inc5} divulgar, em todas as embalagens de óleos lubrificantes acabados, bem como em informes técnicos, a destinação e a forma de retorno dos óleos lubrificantes usados ou contaminados recicláveis ou não, de acordo com o disposto nesta Resolução; e
 - **Art. 16, caput, inciso VI** {#art16_cpt_inc6} a partir de um ano da publicação desta resolução, divulgar em todas as embalagens de óleos lubrificantes acabados, bem como na propaganda, publicidade e em informes técnicos, os danos que podem ser causados à população e ao ambiente pela disposição inadequada do óleo usado ou contaminado.
+- **Art. 16, caput, inciso VII** {#art16_cpt_inc7} prestar ao órgão ambiental estadual ou municipal, quando solicitado, informações relativas à produção de óleo lubrificante e geração, coleta e destinação dos óleos lubrificantes usados ou contaminados, na forma e nos prazos definidos pelo órgão solicitante. #incluido *(Incluído pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
 
 **Art. 16, § 1º** {#art16_par1} O produtor ou o importador que contratar coletor terceirizado deverá celebrar com este contrato de coleta, com a interveniência do responsável pela destinação adequada.
 
@@ -214,31 +215,33 @@ Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nov
 
 ###### Art. 19 {#art19}
 
-Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 19 e inciso X acrescentado; alteração não aplicada nesta transcrição, ver [[#relacao-outras-normas|Relação com outras normas]])
+Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 19 e inciso X acrescentado)
 
 **Art. 19, caput** {#art19_cpt} São obrigações do coletor:
 - **Art. 19, caput, inciso I** {#art19_cpt_inc1} firmar contrato de coleta com um ou mais produtores ou importadores com a interveniência de um ou mais rerrefinadores, ou responsável por destinação ambientalmente adequada, para os quais necessariamente deverá entregar todo o óleo usado ou contaminado que coletar;
 - **Art. 19, caput, inciso II** {#art19_cpt_inc2} disponibilizar, quando solicitado pelo órgão ambiental competente, pelo prazo de cinco anos, os contratos de coleta firmados;
-- **Art. 19, caput, inciso III** {#art19_cpt_inc3} prestar ao IBAMA e, quando solicitado, ao órgão estadual de meio ambiente, até o décimo quinto dia do mês subseqüente, a cada trimestre civil, na forma do [[#anexo2|anexo II]], informações mensais relativas ao volume de:
-  - **Art. 19, caput, inciso III, alínea "a"** {#art19_cpt_inc3_alia} óleo lubrificante usado ou contaminado coletado, por produtor/importador; e
-  - **Art. 19, caput, inciso III, alínea "b"** {#art19_cpt_inc3_alib} óleo lubrificante usado ou contaminado entregue por rerrefinador ou responsável por destinação ambientalPmente adequada.
+- **Art. 19, caput, inciso III** {#art19_cpt_inc3} prestar, no âmbito do Cadastro Técnico Federal, informações relativas à coleta e destinação dos óleos lubrificantes usados ou contaminados, na forma e nos prazos definidos em instrução normativa do IBAMA, concernentes, dentre outras, a: #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
+  - **Art. 19, caput, inciso III, alínea "a"** {#art19_cpt_inc3_alia} óleo lubrificante usado ou contaminado coletado, por produtor ouimportador; #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
+  - **Art. 19, caput, inciso III, alínea "b"** {#art19_cpt_inc3_alib} óleo lubrificante usado ou contaminado entregue, por rerrefinador ou responsável por destinação ambientalmenteadequada. #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
 - **Art. 19, caput, inciso IV** {#art19_cpt_inc4} emitir a cada aquisição de óleo lubrificante usado ou contaminado, para o gerador ou revendedor, o respectivo Certificado de Coleta;
 - **Art. 19, caput, inciso V** {#art19_cpt_inc5} garantir que as atividades de armazenamento, manuseio, transporte e transbordo do óleo lubrificante usado ou contaminado coletado, sejam efetuadas em condições adequadas de segurança e por pessoal devidamente treinado, atendendo à legislação pertinente e aos requisitos do licenciamento ambiental;
 - **Art. 19, caput, inciso VI** {#art19_cpt_inc6} adotar as medidas necessárias para evitar que o óleo lubrificante usado ou contaminado venha a ser misturado com produtos químicos, combustíveis, solventes, água e outras substâncias, evitando a inviabilização da reciclagem;
 - **Art. 19, caput, inciso VII** {#art19_cpt_inc7} destinar todo o óleo lubrificante usado ou contaminado coletado, mesmo que excedente de cotas pré-fixadas, a rerrefinador ou responsável por destinação ambientalmente adequada interveniente em contrato de coleta que tiver firmado, exigindo os correspondentes Certificados de Recebimento, quando aplicável;
 - **Art. 19, caput, inciso VIII** {#art19_cpt_inc8} manter atualizados os registros de aquisições, alienações e os documentos legais, para fins fiscalizatórios, pelo prazo de cinco anos; e
 - **Art. 19, caput, inciso IX** {#art19_cpt_inc9} respeitar a legislação relativa ao transporte de produtos perigosos.
+- **Art. 19, caput, inciso X** {#art19_cpt_inc10} prestar ao órgão ambiental estadual ou municipal, quando solicitado, informações relativas à coleta e destinação dos óleos lubrificantes usados ou contaminados, na forma e nos prazos definidos pelo órgão solicitante. #incluido *(Incluído pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
 
 ###### Art. 20 {#art20}
 
-Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 20 e inciso IV acrescentado; alteração não aplicada nesta transcrição, ver [[#relacao-outras-normas|Relação com outras normas]])
+Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 20 e inciso IV acrescentado)
 
 **Art. 20, caput** {#art20_cpt} São obrigações dos rerrefinadores:
 - **Art. 20, caput, inciso I** {#art20_cpt_inc1} receber todo o óleo lubrificante usado ou contaminado exclusivamente do coletor, emitindo o respectivo Certificado de Recebimento;
 - **Art. 20, caput, inciso II** {#art20_cpt_inc2} manter atualizados e disponíveis para fins de fiscalização os registros de emissão de Certificados de Recebimento, bem como outros documentos legais exigíveis, pelo prazo de cinco anos;
-- **Art. 20, caput, inciso III** {#art20_cpt_inc3} prestar ao IBAMA e, quando solicitado, ao órgão estadual de meio ambiente, até o décimo quinto dia do mês subseqüente a cada trimestre civil, informações mensais relativas:
-  - **Art. 20, caput, inciso III, alínea "a"** {#art20_cpt_inc3_alia} ao volume de óleos lubrificantes usados ou contaminados recebidos por coletor;
-  - **Art. 20, caput, inciso III, alínea "b"** {#art20_cpt_inc3_alib} ao volume de óleo lubrificante básico rerrefinado produzido e comercializado, por produtor/ importador.
+- **Art. 20, caput, inciso III** {#art20_cpt_inc3} prestar, no âmbito do Cadastro Técnico Federal, informações relativas à produção de óleo básico rerrefinado e coleta e destinação dos óleos lubrificantes usados ou contaminados, na forma e nos prazos definidos em instrução normativa do IBAMA, concernentes, dentre outras, ao: #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
+  - **Art. 20, caput, inciso III, alínea "a"** {#art20_cpt_inc3_alia} volume de óleos lubrificantes usados ou contaminados recebidos, porcoletor; #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
+  - **Art. 20, caput, inciso III, alínea "b"** {#art20_cpt_inc3_alib} volume de óleo lubrificante básico rerrefinado produzido e comercializado, porprodutor ouimportador. #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
+- **Art. 20, caput, inciso IV** {#art20_cpt_inc4} prestar ao órgão ambiental estadual ou municipal, quando solicitado,informações relativas à produção de óleo básico rerrefinado e coleta e destinação dos óleos lubrificantes usados ou contaminados, na forma e nos prazos definidos pelo órgão solicitante. #incluido *(Incluído pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
 
 **Art. 20, § 1º** {#art20_par1} Os óleos básicos procedentes do rerrefino deverão se enquadrar nas normas estabelecidas pelo órgão regulador da indústria do petróleo e não conter substâncias proibidas pela legislação ambiental.
 
@@ -255,12 +258,13 @@ Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nov
 
 ###### Art. 21 {#art21}
 
-Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 21 e inciso II acrescentado; alteração não aplicada nesta transcrição, ver [[#relacao-outras-normas|Relação com outras normas]])
+Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 21 e inciso II acrescentado)
 
 **Art. 21, caput** {#art21_cpt} São obrigações dos demais recicladores, nos processos de reciclagem previstos no [[#art3|art. 3º]], desta Resolução:
-- **Art. 21, caput, inciso I** {#art21_cpt_inc1} prestar ao IBAMA e, quando solicitado, ao órgão estadual de meio ambiente, até o décimo quinto dia do mês subseqüente a cada trimestre civil, informações mensais relativas:
-  - **Art. 21, caput, inciso I, alínea "a"** {#art21_cpt_inc1_alia} ao volume de óleos lubrificantes usados ou contaminados recebidos; e
-  - **Art. 21, caput, inciso I, alínea "b"** {#art21_cpt_inc1_alib} ao volume de produtos resultantes do processo de reciclagem.
+- **Art. 21, caput, inciso I** {#art21_cpt_inc1} prestar, no âmbito do Cadastro Técnico Federal, informações relativas à geração de produtos e coleta e destinação dos óleos lubrificantes usados ou contaminados, na forma e nos prazos definidos em instrução normativa do IBAMA, concernentes, dentre outras,ao: #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
+  - **Art. 21, caput, inciso I, alínea "a"** {#art21_cpt_inc1_alia} volume de óleos lubrificantes usados ou contaminados recebidos;e #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
+  - **Art. 21, caput, inciso I, alínea "b"** {#art21_cpt_inc1_alib} volume de produtos resultantes do processo dereciclagem. #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
+- **Art. 21, caput, inciso II** {#art21_cpt_inc2} prestar ao órgão ambiental estadual ou municipal, quando solicitado, informações relativas à geração de produtos e coleta e destinação dos óleos lubrificantes usados ou contaminados, na forma e nos prazos definidos pelo órgãosolicitante. #incluido *(Incluído pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
 
 **Art. 21, § 1º** {#art21_par1} O reciclador deverá adotar a política de geração mínima de resíduos inservíveis no processo de reciclagem.
 
@@ -275,9 +279,9 @@ Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nov
 
 ###### Art. 22 {#art22}
 
-Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 22, com o Decreto nº 6.514/2008 no lugar do Decreto nº 3.179/1999; alteração não aplicada nesta transcrição, ver [[#relacao-outras-normas|Relação com outras normas]])
+Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nova redação do art. 22, com o Decreto nº 6.514/2008 no lugar do Decreto nº 3.179/1999)
 
-**Art. 22, caput** {#art22_cpt} O não cumprimento ao disposto nesta Resolução acarretará aos infratores, entre outras, as sanções previstas na [[lei-federal-9605-1998|Lei nº 9.605, 12 de fevereiro de 1998]], e no [[decreto-federal-3179-1999|Decreto nº 3.179, de 21 de setembro de 1999]].
+**Art. 22, caput** {#art22_cpt} O não cumprimento ao disposto nesta Resolução acarretará aos infratores, entre outras, as sanções previstas na [[lei-federal-9605-1998|Lei nº 9.605, 12 de fevereiro de 1998]], e no [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]]. #redacao-alterada *(Redação dada pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
 
 ###### Art. 23 {#art23}
 
@@ -286,6 +290,12 @@ Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nov
 ###### Art. 24 {#art24}
 
 **Art. 24, caput** {#art24_cpt} A fiscalização do cumprimento das obrigações previstas nesta Resolução e aplicação das sanções cabíveis é de responsabilidade do IBAMA e do órgão estadual e municipal de meio ambiente, sem prejuízo da competência própria do órgão regulador da indústria do petróleo.
+
+###### Art. 24-A {#art24-a}
+
+Tags: #incluido
+
+**Art. 24-A, caput** {#art24-a_cpt} O IBAMA deverá atualizar, ouvido o Grupo de Monitoramento Permanente da Resolução CONAMA nº 362, de 2005, por meio de Instrução Normativa, os procedimentos para inclusão das informações a serem solicitadas aos produtores, importadores, coletores e rerrefinadores de óleos lubrificantes usados ou contaminados. #incluido *(Incluído pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]])*
 
 ###### Art. 25 {#art25}
 
@@ -302,44 +312,30 @@ Alterações: [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (nov
 
 ### ANEXO I – INFORMAÇÕES DOS PRODUTORES E IMPORTADORES {#anexo1}
 
-> Misto: as disposições são tipo 3 (conteúdo normativo, `anexo1_linN`); as Tabelas I a V são formulários em branco (tipo 1, só o nome e os campos). Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (art. 3º), revogação não aplicada nesta transcrição: ver [[#relacao-outras-normas|Relação com outras normas]].
+Tags: #revogado
 
-- **Anexo I, linha 1** {#anexo1_lin1} Os produtores e/ou importadores deverão prestar trimestralmente ao IBAMA as informações constantes nas tabelas I, II e III deste anexo, até o 15º dia útil do mês imediatamente subseqüente ao período de tempo considerado.
+*(Anexo revogado pela [[resolucao-conama-450-2012#art3|Resolução CONAMA nº 450/2012, art. 3º]]. O texto não é transcrito; as Tabelas I a V eram formulários em branco.)*
 
-Modelo de Tabela I (campos: Produtor e/ou importador; CNPJ; Ano; Discriminação de cada produto fabricado ou importado pelo nº registro na ANP; Volume comercializado (m³) – Mês, Mês, Mês; Total trimestre (m³); Total; Total Volume dispensado de coleta (m³) – Nº Registro ANP, Uso preponderante; Total)
-
-Modelo de Tabela II (campos: Mês/ano; Coleta contratada (m³); Coletor; CNPJ; Total)
-
-Modelo de Tabela III (campos: Mês/ano; Volume Adquirido (m³); Rerrefinador (CNPJ); Total)
-
-- **Anexo I, linha 2** {#anexo1_lin2} Sendo:
-- **Anexo I, linha 3** {#anexo1_lin3} Volume comercializado = o volume (em m³) comercializado de óleo lubrificante acabado em cada mês do trimestre relativo para todos os óleos que compõem a sua linha de produção e/ou importação, devidamente discriminados pelo número de registro na Agência Nacional do Petróleo-ANP.
-- **Anexo I, linha 4** {#anexo1_lin4} Volume dispensado de coleta = o volume (em m³) comercializado de todos os óleos dispensáveis de coleta que compõem sua linha de produção e/ou importação, devidamente discriminados pelo número de registro na Agência Nacional do Petróleo-ANP, classificados pelo seu uso/destinação principal de acordo com a informação contida no artigo.
-- **Anexo I, linha 5** {#anexo1_lin5} Volume coletado = volume (em m³) de óleo lubrificante usado ou contaminado coletado em cada mês do trimestre considerado.
-- **Anexo I, linha 6** {#anexo1_lin6} Volume enviado ao rerrefino = o volume (em m³) de óleo lubrificante usado ou contaminado, em cada mês do trimestre considerado, enviado a cada rerrefinador, identificado pelo seu respectivo Cadastro Nacional de Pessoa Jurídica-CNPJ.
-- **Anexo I, linha 7** {#anexo1_lin7} Volume adquirido = o volume (em m³) de óleo lubrificante básico adquirido, em cada mês do trimestre considerado, oriundo da operação de rerrefino, devidamente identificado em cada rerrefinador, por meio de seu CNPJ.
-- **Anexo I, linha 8** {#anexo1_lin8} As empresas rerrefinadoras deverão prestar trimestralmente ao IBAMA as informações constantes nas tabelas IV e V, deste anexo, até o décimo quinto dia útil do mês imediatamente subseqüente ao período de tempo coUnsiderado.
-
-Modelo de Tabela IV (campos: Rerrefinador; CNPJ; Mês/ano; Volume Recebido (m³); Coletor (CNPJ); Total)
-
-Modelo de Tabela V (campos: Mês/ano; Volume Rerrefinado Acabado (m³) – Produzido, Comercializado; Produtor e/ou Importador (CNPJ); Total)
-
-- **Anexo I, linha 9** {#anexo1_lin9} Sendo:
-- **Anexo I, linha 10** {#anexo1_lin10} Volume Recebido = o volume (em m³) de óleo lubrificante usado ou contaminado recebido da operação de coleta, em cada mês do trimestre considerado, e enviado a cada produtor e/ou importador, identificado pelo respectivo CNPJ.
-- **Anexo I, linha 11** {#anexo1_lin11} Volume Rerrefinado Acabado = o volume (em m³) de óleo lubrificante rerrefinado acabado, em cada mês do trimestre considerado, enviado a cada produtor e/ou importador, identificado pelo respectivo CNPJ.
-- **Anexo I, linha 12** {#anexo1_lin12} O IBAMA disponibilizará anualmente relatórios específicos onde constarão os percentuais atingidos por produtor e/ou importador, relativos a coleta de óleo lubrificante usado ou contaminado e ao óleo lubrificante acabado comercializado pelo site www.ibama.gov.br/CTF, menu relatórios.
+- **Anexo I, linha 1** {#anexo1_lin1} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
+- **Anexo I, linha 2** {#anexo1_lin2} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
+- **Anexo I, linha 3** {#anexo1_lin3} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
+- **Anexo I, linha 4** {#anexo1_lin4} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
+- **Anexo I, linha 5** {#anexo1_lin5} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
+- **Anexo I, linha 6** {#anexo1_lin6} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
+- **Anexo I, linha 7** {#anexo1_lin7} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
+- **Anexo I, linha 8** {#anexo1_lin8} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
+- **Anexo I, linha 9** {#anexo1_lin9} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
+- **Anexo I, linha 10** {#anexo1_lin10} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
+- **Anexo I, linha 11** {#anexo1_lin11} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
+- **Anexo I, linha 12** {#anexo1_lin12} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
 
 ### ANEXO II – INFORMAÇÕES DOS COLETORES {#anexo2}
 
-> Misto: a disposição é tipo 3 (`anexo2_lin1`); o cabeçalho e as Tabelas I e II são formulário em branco (tipo 1). Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (art. 3º), revogação não aplicada nesta transcrição: ver [[#relacao-outras-normas|Relação com outras normas]].
+Tags: #revogado
 
-- **Anexo II, linha 1** {#anexo2_lin1} Os Coletores deverão prestar trimestralmente ao IBAMA as informações constantes deste anexo, Tabelas I e II até o décimo quinto dia útil do mês imediatamente subseqüente ao período de tempo considerado.
+*(Anexo revogado pela [[resolucao-conama-450-2012#art3|Resolução CONAMA nº 450/2012, art. 3º]]. O texto não é transcrito; o cabeçalho e as Tabelas I e II eram formulários em branco.)*
 
-Modelo de cabeçalho do formulário dos coletores (campos: Coletor; CNPJ nº; Registro nº ANP nº; Ano)
-
-Modelo de Tabela I (campos: Mês/ano; Volume coletado (m³); Produtor/Importador (CNPJ); Total)
-
-Modelo de Tabela II (campos: Mês/ano; Volume entregue (m³); Rerrefinador (CNPJ); Total)
+- **Anexo II, linha 1** {#anexo2_lin1} #revogado *(Revogado pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]], art. 3º)*
 
 ### ANEXO III – MODELO DE ALERTA PARA AS EMBALAGENS DE ÓLEO E PONTOS DE REVENDA {#anexo3}
 
@@ -355,11 +351,18 @@ O número da nota fica no texto em algarismos sobrescritos (¹²³), porque o ge
 
 Observações do conversor, sem efeito sobre o texto:
 
-- **Alterações da Resolução CONAMA nº 450/2012 (não aplicadas).** O PDF recebido traz o texto original. Segundo o texto da [[resolucao-conama-450-2012|Resolução CONAMA nº 450, de 6 de março de 2012]] (DOU de 07/03/2012, consultado no LegisWeb, sem conferência com o DOU), ela dá nova redação aos [[#art9|arts. 9º]], [[#art16|16]], [[#art19|19]], [[#art20|20]], [[#art21|21]] e [[#art22|22]] (com incisos acrescentados aos arts. 16, 19, 20 e 21, sobre informar ao Cadastro Técnico Federal do IBAMA e aos órgãos estaduais e municipais quando solicitado, e o [[decreto-federal-6514-2008|Decreto nº 6.514/2008]] no lugar do Decreto nº 3.179/1999), acrescenta o art. 24-A (atualização, por instrução normativa do IBAMA, dos procedimentos de envio de informações) e revoga os [[#anexo1|Anexos I]] e [[#anexo2|II]] (art. 3º). A 450/2012 não está na base: ficou só a relação (`alterado_por`) e a linha `Alterações:` nos artigos afetados. Para aplicar as alterações como texto compilado, é preciso converter a 450/2012.
+- **Alterações da Resolução CONAMA nº 450/2012 (aplicadas em 11/12/2026).** A [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] deu nova redação ao art. 9º (segunda reunião ordinária do CONAMA), aos incisos de prestação de informações dos arts. 16, 19, 20 e 21 (agora no Cadastro Técnico Federal, na forma de instrução normativa do IBAMA) e ao art. 22 ([[decreto-federal-6514-2008|Decreto nº 6.514/2008]] no lugar do Decreto nº 3.179/1999); acrescentou os incisos 16, VII, 19, X, 20, IV e 21, II (informações aos órgãos estaduais e municipais quando solicitado) e o art. 24-A; e revogou os Anexos I e II. A redação anterior não é transcrita (regra de 06/10/2026). As remissões dos incisos alterados aos anexos I e II deixaram de existir com a nova redação.
 - **Revogação (art. 26 e quadro "Correlações").** Revoga a [[resolucao-conama-9-1993|Resolução CONAMA nº 9/1993]], que não está na base. A [[resolucao-conama-273-2000]] (art. 5º, I, "i") e o [[decreto-estadual-6674-2002]] (Regulamento, art. 6º, item 5) ainda citam a 9/1993.
-- **Sanções (art. 22).** O [[decreto-federal-3179-1999|Decreto nº 3.179/1999]] foi revogado pelo [[decreto-federal-6514-2008|Decreto nº 6.514/2008]], que a 450/2012 passou a citar.
 - **PNRS.** O óleo lubrificante, seus resíduos e embalagens estão no sistema de logística reversa do [[lei-federal-12305-2010#art33|art. 33 da Lei 12.305/2010]]; a relação entre os dois regimes não é tratada no texto desta resolução.
 - **Quem cita esta resolução na base.** [[instrucao-normativa-iat-28-2026]], [[resolucao-sedest-3-2020]], [[instrucao-normativa-iat-25-2025-anexo3]] e [[resolucao-sedest-39-2024-anexo5]]. Os links desses arquivos para `resolucao-conama-362-2005` estavam pendentes e passam a funcionar.
+
+## Histórico de alterações {#historico}
+
+| Norma | Dispositivos | Mudança |
+|---|---|---|
+| [[resolucao-conama-450-2012\|Resolução CONAMA nº 450/2012]] | arts. 9º, 16, II, 19, III, 20, III, 21, I e 22 | Nova redação |
+| [[resolucao-conama-450-2012\|Resolução CONAMA nº 450/2012]] | arts. 16, VII, 19, X, 20, IV, 21, II e 24-A | Incluídos |
+| [[resolucao-conama-450-2012\|Resolução CONAMA nº 450/2012]] | Anexos I e II | Revogados |
 
 ---
 
@@ -382,8 +385,9 @@ Estrutura:
 
 Pontos do original (mantidos):
 
-- Art. 19, III, "b": "ambientalPmente" (letra sobrando, conferido na imagem).
-- Anexo I, linha 8: "coUnsiderado" (letra sobrando, conferido na imagem).
+- Na redação original, o art. 19, III, "b" trazia "ambientalPmente" e o Anexo I, linha 8, "coUnsiderado" (letras sobrando); os dois trechos saíram com a compilação da 450/2012.
+- Redações dadas pela [[resolucao-conama-450-2012|Resolução CONAMA nº 450/2012]] (arts. 16, II, 19, III, 20, III e IV, 21, I e II): as palavras coladas do PDF da 450/2012 ("decoleta", "porcoletor", "ouimportador", "ambientalmenteadequada", "dereciclagem", "órgãosolicitante" etc.) foram mantidas como lá publicadas; ver as Notas de transcrição da [[resolucao-conama-450-2012]]. A nova redação do art. 9º não tem ponto final.
+- Anexos I e II: revogados pela 450/2012; ficaram só os rótulos e IDs das linhas, com `#revogado` (regra de 06/10/2026). A descrição dos formulários em branco está no histórico do git.
 - Art. 22: "Lei nº 9.605, 12 de fevereiro de 1998" (falta "de" antes da data).
 - Art. 18, III, "b": termina em ponto, embora o inciso IV venha a seguir.
 - Art. 10, VII: travessão ("VII – solúveis") em vez do hífen dos demais incisos.
