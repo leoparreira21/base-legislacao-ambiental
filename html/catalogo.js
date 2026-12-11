@@ -15120,7 +15120,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2007,
 "ementa": "Estabelece os critérios para exigência e emissão de Autorizações Ambientais para as Atividades de Gerenciamento de Resíduos Sólidos.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "armazenamento-residuo": "",
