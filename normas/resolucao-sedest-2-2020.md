@@ -16,7 +16,7 @@ aplicacao: "Licenciamento ambiental de empreendimentos minerários no Paraná: d
 atividades: [mineracao]
 anexos: "tipo 1 (modelos): III, XII; tipo 2 (pendente): V, VI, VII, VIII, IX, X, XI; tipo 3 (pendente): I, II, IV; informativo (pendente): XIII"
 regulamenta: []
-altera: []
+altera: ["[[resolucao-sema-31-1998]]"]
 alterado_por: []
 revoga: ["[[portaria-iap-290-2013]]"]
 revogado_por: ["[[decreto-estadual-9541-2025]]"]
@@ -608,7 +608,7 @@ Relação de links da legislação referente à Resolução (lista informativa, 
 *Observações do conversor, não fazem parte do texto da norma.*
 
 - **Revogação pelo Decreto Estadual nº 9.541/2025.** O [[decreto-estadual-9541-2025#art175_cpt_inc4_alic|art. 175, IV, "c"]] revoga esta Resolução. Por isso o arquivo está com `situacao: revogada` e só entra no modo histórico. Os licenciamentos protocolados antes da vigência do decreto "permanecerão sujeitos às normas vigentes à época do protocolo" ([[decreto-estadual-9541-2025#art173_cpt|art. 173]]), inclusive quanto aos estudos e documentos exigidos ([[decreto-estadual-9541-2025#art173_par1|art. 173, § 1º]]); para esses processos, esta Resolução ainda pode ser a norma aplicável.
-- **Revogação feita por esta Resolução.** O art. 49 revoga os arts. 115 a 121 da Resolução SEMA nº 31/1998 e a Portaria IAP nº 290/2013 (nenhuma está na base). A Resolução SEMA 31/1998 foi revogada por inteiro pelo Decreto 9.541/2025 (art. 175, II, "a"). Os links ficam pendentes.
+- **Revogação feita por esta Resolução.** O art. 49 revoga os arts. 115 a 121 da Resolução SEMA nº 31/1998 (registrado em `altera`, como nas revogações parciais) e a Portaria IAP nº 290/2013 (fora da base). A Resolução SEMA 31/1998 foi revogada por inteiro pelo Decreto 9.541/2025 (art. 175, II, "a"). O link da Portaria IAP 290/2013 fica pendente.
 - **Normas citadas já revogadas.** As Resoluções CEMA nº 065/2008 e 107/2020 (se citadas) foram revogadas e não estão na base.
 
 ## Notas de transcrição {#notas-transcricao}

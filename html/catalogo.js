@@ -1669,7 +1669,17 @@ window.CATALOGO_NORMAS = [
 "ementa": "APROVA O REGULAMENTO PARA O TRANSPORTE RODOVIARIO DE PRODUTOS PERIGOSOS E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {
+"produto-perigoso": "",
+"transporte": "",
+"situacao-emergencia": "",
+"fiscalizacao": "",
+"infracao-ambiental": "",
+"multa": "",
+"redacao-alterada": "anexo1_art7_cpt",
+"revogado": "anexo1_art7_cpt_inc1",
+"incluido": "anexo1_art7_par1"
+}
 },
 {
 "arquivo": "decreto-federal-9672-2019",
@@ -17453,7 +17463,10 @@ window.CATALOGO_NORMAS = [
 "rerrefinador": "art2_cpt_inc13",
 "rerrefino": "art2_cpt_inc14",
 "revendedor": "art2_cpt_inc15",
-"águas interiores": "art2_cpt_inc16"
+"águas interiores": "art2_cpt_inc16",
+"redacao-alterada": "art9_cpt",
+"incluido": "art16_cpt_inc7",
+"revogado": "anexo1"
 }
 },
 {
@@ -17942,6 +17955,25 @@ window.CATALOGO_NORMAS = [
 "parâmetro de qualidade do efluente": "art4_cpt_inc12",
 "testes de ecotoxicidade": "art4_cpt_inc13",
 "zona de mistura": "art4_cpt_inc14"
+}
+},
+{
+"arquivo": "resolucao-conama-450-2012",
+"norma": "Resolução CONAMA nº 450/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2012,
+"ementa": "Altera os arts. 9º, 16, 19, 20, 21 e 22, e acrescenta o art. 24-A à Resolução nº 362, de 23 de junho de 2005, do Conselho Nacional do Meio Ambiente-CONAMA, que dispõe sobre recolhimento, coleta e destinação final de óleo lubrificante usado ou contaminado.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"oleo-lubrificante": "",
+"residuo-perigoso": "",
+"logistica-reversa": "",
+"cadastro-tecnico-federal": "",
+"relatorio": "",
+"sancao": ""
 }
 },
 {
@@ -19409,6 +19441,45 @@ window.CATALOGO_NORMAS = [
 "supressao-vegetacao": "",
 "taxa-ambiental": "",
 "validade": ""
+}
+},
+{
+"arquivo": "resolucao-sema-31-1998",
+"norma": "Resolução SEMA nº 31/1998",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA",
+"ano": 1998,
+"ementa": "Dispõe sobre o licenciamento ambiental, autorização ambiental, autorização florestal e anuência prévia para desmembramento e parcelamento de gleba rural.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"autorizacao-ambiental": "",
+"autorizacao-florestal": "",
+"parcelamento-solo": "",
+"desmembramento": "",
+"estudo-impacto-ambiental": "",
+"audiencia-publica": "",
+"aquicultura": "",
+"suinocultura": "",
+"mineracao": "",
+"residuo-solido": "",
+"incineracao": "",
+"coprocessamento": "",
+"loteamento": "",
+"saneamento": "",
+"empreendimento-rodoviario": "",
+"agrotoxico": "",
+"supressao-vegetacao": "",
+"reserva-legal": "",
+"manejo-florestal": "",
+"especie-ameacada": "",
+"lodo-esgoto": "",
+"estagio-sucessional": "",
+"transporte-residuos": "",
+"taxa-ambiental": "",
+"revogado": "art1"
 }
 }
 ];
