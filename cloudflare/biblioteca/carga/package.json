@@ -1,0 +1,14 @@
+{
+  "name": "carga-d1-legislacao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Carrega no D1 as normas novas, alteradas e removidas da base (rodado pelo implantar-biblioteca.yml).",
+  "type": "module",
+  "scripts": {
+    "carregar": "node carregar-d1.mjs",
+    "simular": "node carregar-d1.mjs --dry-run"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

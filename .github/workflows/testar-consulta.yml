@@ -25,3 +25,12 @@ jobs:
           python scripts/validar.py
       - name: Testar scripts e consultas
         run: python -m unittest discover -s testes -v
+      - name: Testar a carga do D1
+        run: |
+          npm ci --prefix cloudflare/biblioteca/carga
+          node --test testes/carga-d1.test.mjs
+      - name: Simular a carga do D1 deste PR (dry-run, sem ler o D1)
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: node cloudflare/biblioteca/carga/carregar-d1.mjs --dry-run --base "$BASE"
