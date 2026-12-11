@@ -58,7 +58,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#armazenamento-residuo` | 48 |
 | `#armazenamento-temporario` | 2 |
 | `#arquivamento-processo` | 3 |
-| `#arvore-isolada` | 4 |
+| `#arvore-isolada` | 5 |
 | `#asfalto` | 2 |
 | `#assentamento` | 5 |
 | `#aterro-residuos-perigosos` | 5 |
@@ -70,8 +70,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#auditoria` | 10 |
 | `#auto-infracao` | 13 |
 | `#automonitoramento` | 30 |
-| `#autorizacao-ambiental` | 78 |
-| `#autorizacao-florestal` | 22 |
+| `#autorizacao-ambiental` | 79 |
+| `#autorizacao-florestal` | 24 |
 | `#avaliacao-risco` | 7 |
 | `#averbacao` | 6 |
 | `#avicultura` | 4 |
@@ -133,7 +133,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#comercializacao-de-residuo` | 1 |
 | `#comercio` | 3 |
 | `#compactacao-solo` | 3 |
-| `#compensacao` | 23 |
+| `#compensacao` | 25 |
 | `#compensacao-reserva-legal` | 3 |
 | `#compostagem` | 20 |
 | `#comprovante-destinacao` | 1 |
@@ -209,7 +209,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#dragagem` | 2 |
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
-| `#educacao-ambiental` | 16 |
+| `#educacao-ambiental` | 18 |
 | `#efluente` | 108 |
 | `#eletroeletronico` | 3 |
 | `#eletromagnetico` | 4 |
@@ -233,11 +233,11 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#esgotamento-sanitario` | 15 |
 | `#esgoto-sanitario` | 27 |
 | `#espaco-confinado` | 1 |
-| `#especie-ameacada` | 10 |
+| `#especie-ameacada` | 12 |
 | `#especie-exotica` | 21 |
 | `#estabilidade-solo` | 1 |
 | `#estacao-de-tratamento` | 1 |
-| `#estagio-sucessional` | 2 |
+| `#estagio-sucessional` | 4 |
 | `#estrutura-nautica` | 6 |
 | `#estudo-ambiental` | 29 |
 | `#estudo-impacto-ambiental` | 44 |
@@ -253,7 +253,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fertilizante` | 8 |
 | `#fiscalizacao` | 45 |
 | `#fispq` | 6 |
-| `#fitossociologia` | 1 |
+| `#fitossociologia` | 2 |
 | `#flora` | 45 |
 | `#floresta-plantada` | 7 |
 | `#fonte-existente` | 1 |
@@ -347,8 +347,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#intimacao` | 1 |
 | `#invalidacao-ato` | 1 |
 | `#inventario-emissoes` | 2 |
-| `#inventario-florestal` | 5 |
-| `#inventario-residuos` | 13 |
+| `#inventario-florestal` | 7 |
+| `#inventario-residuos` | 14 |
 | `#iphan` | 11 |
 | `#iqar` | 1 |
 | `#irregularidade` | 1 |
@@ -360,7 +360,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#karst` | 4 |
 | `#laboratorio` | 19 |
 | `#laboratorio-acreditado` | 5 |
-| `#lac` | 15 |
+| `#lac` | 16 |
 | `#lagoa-tratamento` | 3 |
 | `#laminacao` | 3 |
 | `#lampada` | 1 |
@@ -413,7 +413,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#manutencao-reparacao` | 6 |
 | `#maricultura` | 5 |
 | `#massa-referencia` | 1 |
-| `#mata-atlantica` | 5 |
+| `#mata-atlantica` | 6 |
 | `#materia-prima-florestal` | 1 |
 | `#materiais-sedimentaveis` | 5 |
 | `#material-particulado` | 6 |
@@ -450,7 +450,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#motor-estacionario` | 1 |
 | `#motosserra` | 1 |
 | `#movimentacao-solo` | 16 |
-| `#mtr` | 13 |
+| `#mtr` | 14 |
 | `#mudanca-uso` | 1 |
 | `#multa` | 17 |
 | `#multa-ambiental` | 1 |
@@ -486,7 +486,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#oxigenio-referencia` | 4 |
 | `#padrao-condicionamento` | 1 |
 | `#padrao-de-emissao` | 1 |
-| `#padrao-emissao` | 10 |
+| `#padrao-emissao` | 11 |
 | `#padrao-intermediario` | 1 |
 | `#padrao-lancamento` | 11 |
 | `#padrao-qualidade` | 13 |
@@ -564,7 +564,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#poder-calorifico` | 1 |
 | `#poder-publico` | 5 |
 | `#poluente-organico-persistente` | 1 |
-| `#poluicao-sonora` | 15 |
+| `#poluicao-sonora` | 18 |
 | `#ponto-abastecimento` | 1 |
 | `#pop` | 2 |
 | `#porte` | 49 |
@@ -647,11 +647,11 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#relatorio-semestral` | 1 |
 | `#renovacao` | 86 |
 | `#renovacao-extemporanea` | 2 |
-| `#renovacao-licenca-ambiental` | 12 |
+| `#renovacao-licenca-ambiental` | 13 |
 | `#reposicao-florestal` | 6 |
 | `#reserva-legal` | 81 |
 | `#reservatorio` | 4 |
-| `#resgate-flora` | 2 |
+| `#resgate-flora` | 3 |
 | `#residuo-agrossilvopastoril` | 3 |
 | `#residuo-construcao-civil` | 21 |
 | `#residuo-domiciliar` | 4 |
@@ -663,7 +663,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-perigoso` | 26 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 24 |
-| `#residuo-solido` | 118 |
+| `#residuo-solido` | 119 |
 | `#residuo-solido-urbano` | 22 |
 | `#residuo-terceiro` | 1 |
 | `#responsavel-legal` | 10 |
@@ -676,7 +676,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#revogado` | 28 |
 | `#risco-ambiental` | 12 |
 | `#rppn` | 1 |
-| `#ruido` | 9 |
+| `#ruido` | 10 |
 | `#sancao` | 91 |
 | `#saneamento` | 28 |
 | `#saneante-desinfestante` | 1 |
@@ -699,7 +699,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#siacr` | 1 |
 | `#sicar` | 3 |
 | `#siderurgia` | 1 |
-| `#sinaflor` | 16 |
+| `#sinaflor` | 18 |
 | `#sinalizacao-seguranca` | 3 |
 | `#singreh` | 2 |
 | `#sinima` | 2 |
@@ -726,7 +726,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sucroalcooleira` | 3 |
 | `#suderhsa` | 2 |
 | `#suinocultura` | 7 |
-| `#supressao-vegetacao` | 97 |
+| `#supressao-vegetacao` | 99 |
 | `#suspensao-atividade` | 3 |
 | `#suspensao-licenca` | 4 |
 | `#suspensao-outorga` | 3 |
@@ -785,7 +785,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 7 |
 | `#uso-agricola-efluente` | 9 |
-| `#uso-alternativo-solo` | 3 |
+| `#uso-alternativo-solo` | 5 |
 | `#uso-habitacional` | 2 |
 | `#uso-insignificante` | 10 |
 | `#uso-proprio` | 1 |
