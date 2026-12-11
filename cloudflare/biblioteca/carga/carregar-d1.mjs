@@ -2,7 +2,7 @@
 // ============================================================
 // Carga do D1 (banco `legislacao-ambiental` da consulta no texto).
 //
-// Rodado pelo workflow implantar-biblioteca.yml a cada push no main.
+// Rodado pelo workflow implantar-biblioteca.yml a cada push no main (carregar.sh).
 // Carrega só o que mudou desde a última carga:
 //   1. lê no D1 (tabela carga_d1) o commit da última carga completa;
 //   2. compara esse commit com o atual (git diff em html/ e normas/);
@@ -21,11 +21,12 @@
 //     --conferir      compara cada norma com o D1 (dispositivos e metadados) e recarrega
 //                     as diferentes; automático quando o D1 não tem a última carga
 //     --repo <pasta>  raiz do repositório (padrão: pasta atual)
-// Variáveis: CF_API_TOKEN (D1 edição), CF_ACCOUNT_ID, CF_D1_DATABASE_ID.
+// Variáveis: CF_API_TOKEN (D1 edição), CF_ACCOUNT_ID e, opcional, CF_D1_DATABASE_ID
+// (padrão: o database_id do cloudflare/biblioteca/wrangler.jsonc).
 // ============================================================
 
 import { readFile, readdir, appendFile } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { parseNorma, metadadosDoMarkdown } from './lib/parser.mjs';
@@ -288,10 +289,35 @@ export async function executar(args, { cliente = null, log = console.log } = {})
   return { plano, falhas, head };
 }
 
+/** id do D1 no wrangler.jsonc da biblioteca (o mesmo banco que o Worker usa). */
+export function idDoBanco(repo) {
+  try {
+    const texto = readFileSync(join(repo, 'cloudflare', 'biblioteca', 'wrangler.jsonc'), 'utf8');
+    return texto.match(/"database_id"\s*:\s*"([^"]+)"/)?.[1] || null;
+  } catch {
+    return null;
+  }
+}
+
+/** No GitHub Actions, o commit anterior ao push (github.event.before). */
+function commitAntesDoPush() {
+  try {
+    const evento = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'));
+    return evento.before || null;
+  } catch {
+    return null;
+  }
+}
+
 // Execução direta
 if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith('carregar-d1.mjs')) {
   const args = lerArgs(process.argv.slice(2));
-  const { CF_API_TOKEN, CF_ACCOUNT_ID, CF_D1_DATABASE_ID } = process.env;
+  if (!args.base && process.env.GITHUB_EVENT_PATH) {
+    const antes = commitAntesDoPush();
+    if (antes && !/^0+$/.test(antes)) args.base = antes;
+  }
+  const { CF_API_TOKEN, CF_ACCOUNT_ID } = process.env;
+  const CF_D1_DATABASE_ID = process.env.CF_D1_DATABASE_ID || idDoBanco(resolve(args.repo));
   let cliente = null;
   if (CF_API_TOKEN && CF_ACCOUNT_ID && CF_D1_DATABASE_ID) {
     cliente = clienteRest({ accountId: CF_ACCOUNT_ID, databaseId: CF_D1_DATABASE_ID, token: CF_API_TOKEN });
