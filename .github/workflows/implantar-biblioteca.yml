@@ -30,3 +30,8 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: "4"
           command: deploy --config cloudflare/biblioteca/wrangler.jsonc
+      - name: Carregar no D1
+        run: bash cloudflare/biblioteca/carga/carregar.sh
+        env:
+          CF_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
