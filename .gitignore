@@ -5,3 +5,4 @@ _site/
 graphify-out/
 _biblioteca/
 .wrangler/
+node_modules/
