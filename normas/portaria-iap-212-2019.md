@@ -325,7 +325,7 @@ Diretrizes específicas do IAP para o projeto de utilização agrícola de resí
 *Observações do conversor (não são texto normativo).*
 
 - **Revogação expressa (art. 23).** Revoga a Portaria IAP nº 202/2016 (fora da base) e "as disposições em contrário".
-- **Portaria IAP nº 224/2007 (na base).** Tem o mesmo objeto ("critérios para exigência e emissão de Autorizações Ambientais para as Atividades de Gerenciamento de Resíduos Sólidos") e continua marcada como vigente. É provável que já tenha sido substituída pela Portaria IAP nº 202/2016 e, depois, por esta; nada foi alterado no arquivo dela, porque a revogação não consta de texto na base. Ponto para conferência.
+- **Portaria IAP nº 224/2007 (na base).** Tinha o mesmo objeto e foi revogada pela Portaria IAP nº 202/2016 (art. 17), que esta Portaria revogou.
 - **Art. 9º revogado.** A [[portaria-iat-33-2022|Portaria IAT nº 33/2022]] revogou o art. 9º (proibição de dispor em aterros industriais borras oleosas, solventes, solo contaminado com combustíveis e outros resíduos inflamáveis) e passou a tratar do tema. A [[resolucao-cema-109-2021|Resolução CEMA nº 109/2021]], posterior a esta Portaria, também estabelece critérios para o gerenciamento de resíduos sólidos no Paraná; verifique a compatibilidade caso a caso.
 - **Órgão.** O IAP foi sucedido pelo Instituto Água e Terra – IAT ([[lei-estadual-20070-2019|Lei Estadual nº 20.070/2019]]); as INs do IAT continuam remetendo a esta Portaria "ou outra que venha a substituí-la".
 
