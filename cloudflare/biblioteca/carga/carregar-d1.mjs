@@ -18,6 +18,8 @@
 //     --base <sha>    commit de comparação quando o D1 ainda não tem o da última carga
 //     --slugs a,b     carrega só essas normas
 //     --todas         recarrega todas as normas da base
+//     --conferir      compara cada norma com o D1 (dispositivos e metadados) e recarrega
+//                     as diferentes; automático quando o D1 não tem a última carga
 //     --repo <pasta>  raiz do repositório (padrão: pasta atual)
 // Variáveis: CF_API_TOKEN (D1 edição), CF_ACCOUNT_ID, CF_D1_DATABASE_ID.
 // ============================================================
@@ -32,11 +34,12 @@ import { SQL_ESTADO, apagarNorma, gravarNorma, clienteRest } from './lib/sql.mjs
 const CHAVE_COMMIT = 'commit';
 
 export function lerArgs(argv) {
-  const args = { dryRun: false, base: null, slugs: null, todas: false, repo: '.' };
+  const args = { dryRun: false, base: null, slugs: null, todas: false, conferir: false, repo: '.' };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--dry-run') args.dryRun = true;
     else if (a === '--todas') args.todas = true;
+    else if (a === '--conferir') args.conferir = true;
     else if (a === '--base') args.base = argv[++i] || null;
     else if (a === '--slugs') args.slugs = (argv[++i] || '').split(',').map((s) => s.trim()).filter(Boolean);
     else if (a === '--repo') args.repo = argv[++i] || '.';
@@ -96,11 +99,42 @@ export async function lerNorma(repo, slug) {
   return parseNorma(html, slug, metadadosDoMarkdown(md, slug));
 }
 
+const SQL_CONFERIR = `SELECT l.slug, l.nome, l.ementa, l.situacao, l.revogado, l.tags, l.apelido,
+       l.atividades, l.orgao, count(d.id) AS n, coalesce(sum(length(d.texto)), 0) AS c
+  FROM legislacoes l LEFT JOIN dispositivos d ON d.legislacao_id = l.id
+ GROUP BY l.id`;
+
+/** Impressão digital da norma para comparar a base com o D1. */
+export function impressao(x) {
+  const v = (a) => (a === null || a === undefined ? '' : String(a));
+  return [x.nome, x.ementa, x.situacao, x.revogado, x.tags, x.apelido, x.atividades, x.orgao, x.n, x.c]
+    .map(v).join('\u0001');
+}
+
+/** Normas da base cujo conteúdo no D1 é diferente (ou que estão duplicadas lá). */
+async function conferir(repo, base, cliente) {
+  const noD1 = new Map();
+  const duplicadas = new Set();
+  for (const l of await cliente.consultar(SQL_CONFERIR)) {
+    if (noD1.has(l.slug)) duplicadas.add(l.slug);
+    noD1.set(l.slug, impressao(l));
+  }
+  const diferentes = new Set();
+  for (const slug of base) {
+    if (!noD1.has(slug)) continue; // a que falta entra de qualquer jeito
+    const leg = await lerNorma(repo, slug);
+    const local = impressao({ ...leg, n: leg.dispositivos.length,
+      c: leg.dispositivos.reduce((s, d) => s + d.texto.length, 0) });
+    if (duplicadas.has(slug) || local !== noD1.get(slug)) diferentes.add(slug);
+  }
+  return diferentes;
+}
+
 /**
  * Decide o que carregar e o que apagar.
  * @returns {{carregar: string[], apagar: string[], sobrando: string[], origem: string}}
  */
-export function planejar({ base, tocadas, slugsD1, todas, slugs }) {
+export function planejar({ base, tocadas, slugsD1, todas, slugs, diferentes = null }) {
   const carregar = new Set();
   const apagar = new Set();
   let origem;
@@ -118,6 +152,12 @@ export function planejar({ base, tocadas, slugsD1, todas, slugs }) {
       // .md removido ou renomeado: a norma sai do D1
       for (const s of tocadas.md) if (!base.has(s) && (!slugsD1 || slugsD1.has(s))) apagar.add(s);
     }
+  }
+
+  // Conferência: norma cujo conteúdo no D1 difere do da base.
+  if (diferentes) {
+    for (const s of diferentes) carregar.add(s);
+    origem += ` + conferência com o D1 (${diferentes.size} diferentes)`;
   }
 
   // Norma da base que falta no D1 entra sempre (rodada perdida, carga inicial).
@@ -169,7 +209,13 @@ export async function executar(args, { cliente = null, log = console.log } = {})
     }
   }
 
-  const plano = planejar({ base, tocadas, slugsD1, todas: args.todas, slugs: args.slugs });
+  let diferentes = null;
+  if (cliente && !args.todas && !args.slugs && (args.conferir || !commitAnterior)) {
+    log('Conferindo cada norma da base com o D1...');
+    diferentes = await conferir(repo, base, cliente);
+  }
+
+  const plano = planejar({ base, tocadas, slugsD1, todas: args.todas, slugs: args.slugs, diferentes });
 
   log(`Commit atual: ${head}`);
   log(`Última carga no D1: ${commitAnterior || '(nenhuma registrada)'}`);

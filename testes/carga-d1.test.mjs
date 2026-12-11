@@ -208,3 +208,17 @@ test('norma grande vai em fatias que cabem nos limites do D1', () => {
   assert.equal(total, 3000);
   assert.ok(reqs[0][0].sql.startsWith('DELETE'));
 });
+
+test('sem carga registrada, confere com o D1 e recarrega só as diferentes', async () => {
+  const repo = repoDeTeste();
+  const db = novoBanco();
+  await executar({ repo }, { cliente: clienteSqlite(db), log: silencio });
+  db.exec('DELETE FROM carga_d1');
+  db.exec("UPDATE legislacoes SET tags = 'mexida' WHERE slug = 'resolucao-conama-385-2006'");
+  const r = await executar({ repo }, { cliente: clienteSqlite(db), log: silencio });
+  assert.deepEqual(r.plano.carregar, ['resolucao-conama-385-2006']);
+  // com a carga registrada, não confere de novo
+  const r2 = await executar({ repo }, { cliente: clienteSqlite(db), log: silencio });
+  assert.deepEqual(r2.plano.carregar, []);
+  rmSync(repo, { recursive: true, force: true });
+});
