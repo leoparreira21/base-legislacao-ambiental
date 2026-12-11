@@ -6236,6 +6236,38 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-iat-4-2026",
+"norma": "Instrução Normativa IAT nº 4/2026",
+"tipo": "instrucao-normativa",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra - IAT",
+"ano": 2026,
+"ementa": "Estabelece os procedimentos para Autorização de Exploração na modalidade Corte de Árvore Isolada no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"arvore-isolada": "",
+"autorizacao-florestal": "",
+"sinaflor": "",
+"compensacao": "",
+"lac": "",
+"especie-ameacada": "",
+"área de preservação permanente (app)": "art2_cpt_inc1",
+"área rural": "art2_cpt_inc2",
+"área urbana": "art2_cpt_inc3",
+"árvores isoladas": "art2_cpt_inc4",
+"autorização florestal": "art2_cpt_inc5",
+"autorização de exploração": "art2_cpt_inc6",
+"documento de origem florestal (dof)": "art2_cpt_inc7",
+"floresta natural": "art2_cpt_inc8",
+"interesse social": "art2_cpt_inc9",
+"reserva legal": "art2_cpt_inc10",
+"sistema nacional de controle da origem dos produtos florestais (sinaflor)": "art2_cpt_inc11",
+"sinaflor+": "art2_cpt_inc12",
+"utilidade pública": "art2_cpt_inc13"
+}
+},
+{
 "arquivo": "instrucao-normativa-iat-41-2025",
 "norma": "Instrução Normativa IAT nº 41/2025",
 "tipo": "instrucao-normativa",
@@ -6519,6 +6551,28 @@ window.CATALOGO_NORMAS = [
 "residuo-solido": "",
 "responsavel-tecnico": "",
 "sancao": ""
+}
+},
+{
+"arquivo": "instrucao-normativa-iat-5-2026",
+"norma": "Instrução Normativa IAT nº 5/2026",
+"tipo": "instrucao-normativa",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra - IAT",
+"ano": 2026,
+"ementa": "Estabelece critérios e procedimentos para autorização de supressão de vegetação nativa no Estado do Paraná, nos termos que especifica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"supressao-vegetacao": "",
+"uso-alternativo-solo": "",
+"autorizacao-florestal": "",
+"mata-atlantica": "",
+"inventario-florestal": "",
+"estagio-sucessional": "",
+"compensacao": "",
+"resgate-flora": "",
+"sinaflor": ""
 }
 },
 {
@@ -8234,6 +8288,21 @@ window.CATALOGO_NORMAS = [
 "declaração de adesão e compromisso": "art3_cpt_inc11",
 "áreas contíguas": "art3_cpt_inc12",
 "áreas interdependentes": "art3_cpt_inc13"
+}
+},
+{
+"arquivo": "lei-estadual-22830-2025",
+"norma": "Lei Estadual nº 22.830/2025",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "",
+"ano": 2025,
+"ementa": "Dispõe sobre a promoção do direito a cidades limpas, saudáveis e sustentáveis, livres de poluição sonora, e institui o Dia Estadual do Silêncio a ser comemorado anualmente em 7 de maio.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"poluicao-sonora": "",
+"educacao-ambiental": ""
 }
 },
 {
@@ -15524,6 +15593,24 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-37-2023",
+"norma": "Portaria IAT nº 37/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra - IAT",
+"ano": 2023,
+"ementa": "Suspende os efeitos do art. 16 da Portaria IAP nº 212/2019 e a obrigatoriedade do uso da plataforma SGA-MR, e exige Relatório de Recebimento de Resíduos e MTRs do SINIR (ementa descritiva do conversor).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"residuo-solido": "",
+"mtr": "",
+"autorizacao-ambiental": "",
+"renovacao-licenca-ambiental": "",
+"inventario-residuos": ""
+}
+},
+{
 "arquivo": "portaria-iat-38-2022",
 "norma": "Portaria IAT nº 38/2022",
 "tipo": "portaria",
@@ -16814,6 +16901,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-1-1990",
+"norma": "Resolução CONAMA nº 1/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente - CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre critérios de padrões de emissão de ruídos decorrentes de quaisquer atividades industriais, comerciais, sociais ou recreativas, inclusive as de propaganda política.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"poluicao-sonora": "",
+"ruido": "",
+"padrao-emissao": ""
+}
+},
+{
 "arquivo": "resolucao-conama-1a-1986",
 "norma": "Resolução CONAMA nº 1A/1986",
 "tipo": "resolucao",
@@ -16824,6 +16927,21 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "resolucao-conama-2-1990",
+"norma": "Resolução CONAMA nº 2/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente - CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre o Programa Nacional de Educação e Controle da Poluição Sonora – <<SILÊNCIO>>.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"poluicao-sonora": "",
+"educacao-ambiental": ""
+}
 },
 {
 "arquivo": "resolucao-conama-237-1997",

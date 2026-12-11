@@ -11,10 +11,10 @@ data_assinatura: 2019-09-12
 vigencia: na data da publicação (art. 23); a data de publicação não consta do SIA
 ementa: "Estabelece os critérios para emissão de Autorizações Ambientais para o Gerenciamento de Resíduos Sólidos."
 situacao: vigente
-texto: "compilado (atualizado até a Portaria IAT nº 33/2022, que revogou o art. 9º); sem o texto revogado"
+texto: "compilado (atualizado até a Portaria IAT nº 37/2023, que suspendeu os efeitos dos arts. 16 e 17; a Portaria IAT nº 33/2022 revogou o art. 9º); sem o texto revogado"
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[portaria-iat-37-2023]]"]
 revoga: ["[[portaria-iap-202-2016]]"]
 revogado_por: ["[[portaria-iat-33-2022]]"]
 cita: ["[[abnt-nbr-10004]]", "[[abnt-nbr-10007]]", "[[decreto-estadual-472-2019]]", "[[decreto-lei-federal-2848-1940]]", "[[instrucao-normativa-ibama-1-2013]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-202-2016]]", "[[resolucao-cema-100-2017]]", "[[resolucao-cema-50-2005]]", "[[resolucao-cema-76-2009]]", "[[resolucao-conama-307-2002]]", "[[resolucao-sema-42-2008]]"]
@@ -266,14 +266,16 @@ Alterações: [[portaria-iat-33-2022#art2_cpt|Portaria IAT nº 33/2022]] (artigo
 **Art. 15, § 3º** {#art15_par3} A validade dos relatórios de ensaios deve ser inferior a 12 meses da data do protocolo de solicitação de requerimento de Autorização Ambiental.
 
 ###### Art. 16 {#art16}
+Alterações: [[portaria-iat-37-2023#art1_cpt|Portaria IAT nº 37/2023]] (efeitos suspensos por tempo indeterminado; texto mantido)
 
-**Art. 16, caput** {#art16_cpt} A movimentação, expedição e recebimento, dos resíduos autorizados deverá obrigatoriamente ser registrada através do sistema de movimentação (sga-mr.pr.gov.br) até a emissão do Certificado de Aprovação de Destinação Final-CADEF e não havendo a manifestação dos mesmos, comprometerá a Renovação da Licença de Operação do Gerador e do Receptor do resíduo, a emissão de nova Autorização Ambiental, bem como sujeitará os responsáveis a aplicação das sanções legais.
+**Art. 16, caput** {#art16_cpt} A movimentação, expedição e recebimento, dos resíduos autorizados deverá obrigatoriamente ser registrada através do sistema de movimentação (sga-mr.pr.gov.br) até a emissão do Certificado de Aprovação de Destinação Final-CADEF e não havendo a manifestação dos mesmos, comprometerá a Renovação da Licença de Operação do Gerador e do Receptor do resíduo, a emissão de nova Autorização Ambiental, bem como sujeitará os responsáveis a aplicação das sanções legais. *(Efeitos suspensos por tempo indeterminado pelo [[portaria-iat-37-2023#art1_cpt|art. 1º da Portaria IAT nº 37/2023]])*
 
-**Art. 16, parágrafo único** {#art16_par1u} O Certificado de Aprovação de Destinação Final-CADEF, quando da sua emissão, deverá ser assinado pelo responsável pela destinação final do resíduo e entregue ao Gerador.
+**Art. 16, parágrafo único** {#art16_par1u} O Certificado de Aprovação de Destinação Final-CADEF, quando da sua emissão, deverá ser assinado pelo responsável pela destinação final do resíduo e entregue ao Gerador. *(Efeitos suspensos por tempo indeterminado pelo [[portaria-iat-37-2023#art1_cpt|art. 1º da Portaria IAT nº 37/2023]])*
 
 ###### Art. 17 {#art17}
+Alterações: [[portaria-iat-37-2023#art2_cpt|Portaria IAT nº 37/2023]] (suspensa por tempo indeterminado a movimentação pelo SGA-MR para coprocessamento; texto mantido)
 
-**Art. 17, caput** {#art17_cpt} O lote de resíduos, gerados em UPR´s, só poderá ser destinado para coprocessamento quando da formulação do lote através do sistema de movimentação (sga-mr.pr.gov.br) do IAP, devendo ser informado o número da Nota Fiscal-NF, o número do Manifesto de Transporte de Resíduos-MTR, anexar o Laudo Analítico do lote de resíduos e o documento original de anuência da cimenteira com aceitação de coprocessamento do resíduo e justificativa técnica de sua utilização, elaborada por técnico habilitado.
+**Art. 17, caput** {#art17_cpt} O lote de resíduos, gerados em UPR´s, só poderá ser destinado para coprocessamento quando da formulação do lote através do sistema de movimentação (sga-mr.pr.gov.br) do IAP, devendo ser informado o número da Nota Fiscal-NF, o número do Manifesto de Transporte de Resíduos-MTR, anexar o Laudo Analítico do lote de resíduos e o documento original de anuência da cimenteira com aceitação de coprocessamento do resíduo e justificativa técnica de sua utilização, elaborada por técnico habilitado. *(Obrigatoriedade da movimentação pelo SGA-MR para coprocessamento suspensa por tempo indeterminado pelo [[portaria-iat-37-2023#art2_cpt|art. 2º da Portaria IAT nº 37/2023]])*
 
 ###### Art. 18 {#art18}
 
@@ -317,6 +319,8 @@ Diretrizes específicas do IAP para o projeto de utilização agrícola de resí
 | Norma | Dispositivos | Tipo |
 |---|---|---|
 | [[portaria-iat-33-2022#art2_cpt\|Portaria IAT nº 33/2022]] | [[#art9\|Art. 9º]] (caput, incisos I a X e §§ 1º e 2º) | revogação |
+| [[portaria-iat-37-2023#art1_cpt\|Portaria IAT nº 37/2023]] | [[#art16\|Art. 16]] (caput e parágrafo único) | suspensão de efeitos (art. 1º da Portaria 37) |
+| [[portaria-iat-37-2023#art2_cpt\|Portaria IAT nº 37/2023]] | [[#art17\|Art. 17]] | suspensão da movimentação pelo SGA-MR para coprocessamento (art. 2º da Portaria 37; leitura do conversor) |
 
 ---
 
@@ -327,6 +331,7 @@ Diretrizes específicas do IAP para o projeto de utilização agrícola de resí
 - **Revogação expressa (art. 23).** Revoga a Portaria IAP nº 202/2016 (fora da base) e "as disposições em contrário".
 - **Portaria IAP nº 224/2007 (na base).** Tinha o mesmo objeto e foi revogada pela Portaria IAP nº 202/2016 (art. 17), que esta Portaria revogou.
 - **Art. 9º revogado.** A [[portaria-iat-33-2022|Portaria IAT nº 33/2022]] revogou o art. 9º (proibição de dispor em aterros industriais borras oleosas, solventes, solo contaminado com combustíveis e outros resíduos inflamáveis) e passou a tratar do tema. A [[resolucao-cema-109-2021|Resolução CEMA nº 109/2021]], posterior a esta Portaria, também estabelece critérios para o gerenciamento de resíduos sólidos no Paraná; verifique a compatibilidade caso a caso.
+- **Suspensões ([[portaria-iat-37-2023|Portaria IAT nº 37/2023]]).** Os efeitos do art. 16 (registro no SGA-MR e CADEF) e a movimentação pelo SGA-MR para coprocessamento (art. 17) estão suspensos por tempo indeterminado; o texto foi mantido, só anotado, porque suspensão não é revogação. A base não tem tag de controle para suspensão. A Portaria 37 passou a exigir os MTRs do SINIR na renovação e em nova autorização. O [[#art21_par1u|art. 21, parágrafo único]] (número do CADEF no inventário) não foi tocado, embora o CADEF deixe de ser emitido.
 - **Órgão.** O IAP foi sucedido pelo Instituto Água e Terra – IAT ([[lei-estadual-20070-2019|Lei Estadual nº 20.070/2019]]); as INs do IAT continuam remetendo a esta Portaria "ou outra que venha a substituí-la".
 
 ---

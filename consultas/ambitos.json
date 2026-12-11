@@ -1120,6 +1120,9 @@
   "resolucao-conama-401-2008": ["pilhas e baterias", "pilha portatil", "pilha botao", "bateria chumbo acido", "bateria niquel cadmio", "acumulador portatil", "descarte de pilhas", "logistica reversa de pilhas e baterias", "fabricacao de pilhas e baterias", "importacao de pilhas e baterias", "reciclagem de baterias"],
   "portaria-iap-212-2019": ["autorizacao ambiental de residuos", "gerenciamento de residuos", "transporte de residuos", "destinacao de residuos", "coprocessamento", "uso agricola de residuos", "inventario de residuos", "cadef"],
   "resolucao-anp-939-2023": ["ponto de abastecimento", "posto de abastecimento", "armazenamento de combustivel para consumo proprio", "abastecimento de frota", "tanque de combustivel"],
-  "resolucao-conama-24-1994": ["rejeito radioativo", "importacao de rejeito radioativo", "exportacao de rejeito radioativo", "transporte de rejeito radioativo"]
+  "resolucao-conama-24-1994": ["rejeito radioativo", "importacao de rejeito radioativo", "exportacao de rejeito radioativo", "transporte de rejeito radioativo"],
+  "instrucao-normativa-iat-4-2026": ["corte de arvore isolada", "arvore isolada nativa", "autorizacao para corte de arvore isolada"],
+  "instrucao-normativa-iat-5-2026": ["supressao de vegetacao nativa", "uso alternativo do solo", "inventario de vegetacao nativa", "autorizacao de supressao de vegetacao"],
+  "portaria-iat-37-2023": ["movimentacao de residuos", "mtr", "relatorio de recebimento de residuos", "autorizacao ambiental de residuos", "sga-mr"]
  }
 }
