@@ -9,12 +9,12 @@ numero: 224
 ano: 2007
 data_assinatura: 2007-12-05
 ementa: "Estabelece os critérios para exigência e emissão de Autorizações Ambientais para as Atividades de Gerenciamento de Resíduos Sólidos."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: ["[[portaria-iap-7-1998]]"]
-revogado_por: []
+revogado_por: ["[[portaria-iap-202-2016]]"]
 cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-6674-2002]]", "[[decreto-estadual-77-2007]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10233-1992]]", "[[lei-estadual-12493-1999]]", "[[resolucao-cema-50-2005]]"]
 tags: [armazenamento-residuo, autorizacao-ambiental, coprocessamento, dispensa, gerador, transporte-residuos, incineracao, laudo-tecnico, parecer-tecnico, prazo, publicacao, relatorio, renovacao, residuo-perigoso, residuo-solido, taxa-ambiental, uso-agricola-efluente]
 fonte: "SIA – Sistema de Informações Ambientais do Estado do Paraná (impressão em 4 páginas, com o aviso \"O texto abaixo não substitui o publicado no Diário Oficial\"), PDF enviado por Leo. Sem data e número do DIOE."
@@ -103,6 +103,12 @@ fonte: "SIA – Sistema de Informações Ambientais do Estado do Paraná (impres
 **Fecho** {#fecho} Curitiba, 05 de dezembro de 2007.
 
 **Assinatura** {#assinatura} Vitor Hugo Ribeiro Burko – Diretor Presidente do Instituto Ambiental do Paraná
+
+## Relação com outras normas {#relacao-outras-normas}
+
+*Observações do conversor (não são texto normativo).*
+
+- **Revogação total.** Revogada pela Portaria IAP nº 202/2016 (art. 17: "ficando revogadas as disposições em contrário e a Portaria nº 224/2007/IAP/GP"; DOE-PR de 28/10/2016), conferida no texto da 202/2016 publicado pelo LegisWeb em 11/12/2026. A 202/2016 (fora da base) foi revogada pela [[portaria-iap-212-2019|Portaria IAP nº 212/2019]], que hoje rege o tema.
 
 ## Notas de transcrição {#notas-transcricao}
 
