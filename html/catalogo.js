@@ -6098,7 +6098,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra - IAT",
 "ano": 2025,
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Unidade de Gerenciamento de Lodo (UGL) e para o uso agrícola de lodo de esgoto higienizado e produtos derivados processados no estado do Paraná.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "licenca-ampliacao": "",
@@ -16997,6 +16997,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-12-1989",
+"norma": "Resolução CONAMA nº 12/1989",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1989,
+"ementa": "Dispõe sobre a proibição de atividades em Área de Relevante Interesse Ecológico que afetem o ecossistema.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-14-1984",
 "norma": "Resolução CONAMA nº 14/1984",
 "tipo": "resolucao",
@@ -17016,6 +17028,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1986,
 "ementa": "Dispõe sobre o referendo à Resolução no 5/85.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-16-1993",
+"norma": "Resolução CONAMA nº 16/1993",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1993,
+"ementa": "Dispõe sobre a obrigatoriedade de licenciamento ambiental para as especificações, fabricação, comercialização, e distribuição de novos combustíveis, e da outras providências.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -17185,6 +17209,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-242-1998",
+"norma": "Resolução CONAMA nº 242/1998",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1998,
+"ementa": "Dispõe sobre limites de emissão de material particulado para veículo leve comercial e limite máximo de ruído emitido por veículos com características especiais para uso fora de estradas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-244-1998",
 "norma": "Resolução CONAMA nº 244/1998",
 "tipo": "resolucao",
@@ -17192,6 +17228,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1998,
 "ementa": "Exclui item do anexo 10 da Resolução CONAMA nº 23, de 12 de dezembro de 1996",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-27-1986",
+"norma": "Resolução CONAMA nº 27/1986",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1986,
+"ementa": "Dispõe sobre a execução de procedimentos administrativos visando a inclusão de Reserva Ecológica do IBGE na ARIE Capetinga – Taquara no Distrito Federal.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -17256,6 +17304,18 @@ window.CATALOGO_NORMAS = [
 "reunião técnica informativa": "art2_cpt_inc3",
 "sistemas associados aos empreendimentos elétricos": "art2_cpt_inc4"
 }
+},
+{
+"arquivo": "resolucao-conama-281-2001",
+"norma": "Resolução CONAMA nº 281/2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2001,
+"ementa": "Dispõe sobre modelos de publicação de pedidos de licenciamento",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-3-1996",
@@ -17403,6 +17463,18 @@ window.CATALOGO_NORMAS = [
 "residuo-industrial": "",
 "sancao": ""
 }
+},
+{
+"arquivo": "resolucao-conama-348-2004",
+"norma": "Resolução CONAMA nº 348/2004",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2004,
+"ementa": "Altera a Resolução CONAMA nº 307, de 5 de julho de 2002, incluindo o amianto na classe de resíduos perigosos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-357-2005",
@@ -18136,6 +18208,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-426-2010",
+"norma": "Resolução CONAMA nº 426/2010",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2010,
+"ementa": "Altera o art. 5º e o art. 12 da Resolução CONAMA nº 418, de 2009, estabelecendo novos prazos para o Plano de Controle da Poluição Veicular e o Programa de Inspeção e Manutenção de Veículos em Uso.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-430-2011",
 "norma": "Resolução CONAMA nº 430/2011",
 "tipo": "resolucao",
@@ -18334,6 +18418,18 @@ window.CATALOGO_NORMAS = [
 "uso em solos": "art2_cpt_inc26",
 "unidade de gerenciamento de lodo (ugl)": "art2_cpt_inc27"
 }
+},
+{
+"arquivo": "resolucao-conama-5-1985",
+"norma": "Resolução CONAMA nº 5/1985",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1985,
+"ementa": "Dispõe sobre o licenciamento das atividades de transporte, estocagem e uso de pentaclorofenol e pentaclorofenato de sódio",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-5-1988",
@@ -18550,6 +18646,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-6-1991",
+"norma": "Resolução CONAMA nº 6/1991",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1991,
+"ementa": "Dispõe sobre o tratamento de resíduos sólidos provenientes de estabelecimentos de saúde, portos e aeroportos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-8-1991",
 "norma": "Resolução CONAMA nº 8/1991",
 "tipo": "resolucao",
@@ -18569,6 +18677,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1988,
 "ementa": "Dispõe sobre a alteração da Resolução nº 7/87.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-9-1996",
+"norma": "Resolução CONAMA nº 9/1996",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1996,
+"ementa": "Define “corredor de vegetação entre remanescentes” como área de trânsito para a fauna.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}

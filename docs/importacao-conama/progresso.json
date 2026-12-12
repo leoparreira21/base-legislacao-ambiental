@@ -2,7 +2,7 @@
   "fonte_pdf_sha256": "16f7d9311b4e96cdf849a0709b198ff43fd2d1f3afebd93026aa4499a2956cdf",
   "tabela_sha256": "8848971888bdf3d24ca1f7f5eca4918a5da8d4c3c9675545039ab94b97b58cc3",
   "base_commit": "f1f67a93c3a550cc72a35cfc2187fba7c032abb5",
-  "lote": 2,
+  "lote": 3,
   "ordens_incluidas": [
     1,
     2,
@@ -23,9 +23,19 @@
     17,
     18,
     19,
-    20
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
   ],
-  "proxima_ordem": 21,
+  "proxima_ordem": 31,
   "total_tabela": 170,
   "fluxo": [
     "norma-para-markdown",
@@ -527,10 +537,342 @@
         "monitoramento-continuo"
       ],
       "situacao": "vigente"
+    },
+    {
+      "order": 21,
+      "num": 6,
+      "year": 1991,
+      "start": 753,
+      "end": 753,
+      "slug": "resolucao-conama-6-1991",
+      "title": "Resolução CONAMA nº 6, de 19 de setembro de 1991",
+      "ementa": "Dispõe sobre o tratamento de resíduos sólidos provenientes de estabelecimentos de saúde, portos e aeroportos.",
+      "publicacao": "Publicada no DOU, de 30 de outubro de 1991, Seção 1, página 24063",
+      "notas_editoriais": [
+        "106  A Secretaria do Meio Ambiente da Presidência da república foi transformada no Ministério do Meio Ambiente",
+        "pela MP nº 309, de 16 de outubro de 1992, transformada na Lei nº 8.490, de 19 de novembro de 1992."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: al- / terada",
+        "Divisão de linha reunida: resí- / duos",
+        "Divisão de linha reunida: mencio- / nados",
+        "Divisão de linha reunida: disposi- / ções",
+        "Assinatura removida: EDUARDO DE SOUZA MARTINS - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 30 de outubro de 1991.",
+        "Divisão de linha reunida: provenien- / tes",
+        "Notas editoriais de rodapé separadas: 106  A Secretaria do Meio Ambiente da Presidência da república foi transformada no Ministério do Meio Ambiente pela MP nº 309, de 16 de outubro de 1992, transformada na Lei nº 8.490, de 19 de novembro de 1992."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "residuo de servico de saude",
+        "residuo de porto",
+        "residuo de aeroporto"
+      ],
+      "tags": [
+        "residuo-servico-saude",
+        "porto",
+        "aeroporto",
+        "tratamento-residuo",
+        "incineracao"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 22,
+      "num": 16,
+      "year": 1993,
+      "start": 969,
+      "end": 969,
+      "slug": "resolucao-conama-16-1993",
+      "title": "Resolução CONAMA nº 16, de 17 de dezembro de 1993",
+      "ementa": "Dispõe sobre a obrigatoriedade de licenciamento ambiental para as especificações, fabricação, comercialização, e distribuição de novos combustíveis, e da outras providências.",
+      "publicacao": "Publicada no DOU nº 250, de 31 de dezembro de 1993, Seção 1, página 21541",
+      "notas_editoriais": [
+        "150  Lei revogada pela Lei nº 9.649, de 27 de maio de 1998"
+      ],
+      "avisos": [
+        "Divisão de linha reunida: Con- / selho",
+        "Divisão de linha reunida: Re- / solução",
+        "Divisão de linha reunida: especi- / ficações",
+        "Assinatura removida: RUBENS RICUPERO - Presidente do Conselho",
+        "Assinatura removida: SIMÃO MARRUL FILHO - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 31 de dezembro de 1993.",
+        "Divisão de linha reunida: ambien- / tal",
+        "Divisão de linha reunida: provi- / dências",
+        "Notas editoriais de rodapé separadas: 150  Lei revogada pela Lei nº 9.649, de 27 de maio de 1998"
+      ],
+      "uso": "norma",
+      "ambito": [
+        "novo combustivel",
+        "licenciamento de combustivel",
+        "proconve"
+      ],
+      "tags": [
+        "combustivel",
+        "fabricante",
+        "licenciamento-ambiental"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 23,
+      "num": 5,
+      "year": 1985,
+      "start": 957,
+      "end": 957,
+      "slug": "resolucao-conama-5-1985",
+      "title": "Resolução CONAMA nº 5, de 20 de novembro de 1985",
+      "ementa": "Dispõe sobre o licenciamento das atividades de transporte, estocagem e uso de pentaclorofenol e pentaclorofenato de sódio",
+      "publicacao": "Publicada no DOU, de 22 de novembro de 1985, Seção 1, páginas 17071-17072",
+      "notas_editoriais": [
+        "142  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990.",
+        "143 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei",
+        "nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recursos",
+        "Naturais Renováveis – IBAMA.  As atribuições em matéria ambiental são atualmente do Ministério do",
+        "Meio Ambiente."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: co- / nhecidos",
+        "Divisão de linha reunida: dis- / tribuição",
+        "Divisão de linha reunida: pena- / lidades",
+        "Assinatura removida: FLÁVIO PEIXOTO DA SILVEIRA - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 22 de novembro de 1985.",
+        "Notas editoriais de rodapé separadas: 142  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990. 143 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA.  As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "pentaclorofenol",
+        "pentaclorofenato de sodio",
+        "transporte de pentaclorofenol",
+        "estocagem de pentaclorofenol"
+      ],
+      "tags": [
+        "produto-perigoso",
+        "transporte",
+        "armazenamento"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 24,
+      "num": 242,
+      "year": 1998,
+      "start": 696,
+      "end": 696,
+      "slug": "resolucao-conama-242-1998",
+      "title": "Resolução CONAMA nº 242, de 30 de junho de 1998",
+      "ementa": "Dispõe sobre limites de emissão de material particulado para veículo leve comercial e limite máximo de ruído emitido por veículos com características especiais para uso fora de estradas.",
+      "publicacao": "Publicada no DOU nº 148, de 5 de agosto de 1998, Seção 1, página 43",
+      "notas_editoriais": [],
+      "avisos": [
+        "Divisão de linha reunida: au- / tomotores",
+        "Assinatura removida: GUSTAVO KRAUSE GONÇALVES SOBRINHO – Presidente do Conselho",
+        "Assinatura removida: RAIMUNDO DEUSDARÁ FILHO - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 5 de agosto de 1988."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "veiculo leve comercial",
+        "veiculo fora de estrada",
+        "emissao de ruido de veiculo"
+      ],
+      "tags": [
+        "fonte-movel",
+        "material-particulado",
+        "ruido",
+        "padrao-emissao"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 25,
+      "num": 426,
+      "year": 2010,
+      "start": 690,
+      "end": 690,
+      "slug": "resolucao-conama-426-2010",
+      "title": "Resolução CONAMA nº 426, de 14 de dezembro de 2010",
+      "ementa": "Altera o art. 5º e o art. 12 da Resolução CONAMA nº 418, de 2009, estabelecendo novos prazos para o Plano de Controle da Poluição Veicular e o Programa de Inspeção e Manutenção de Veículos em Uso.",
+      "publicacao": "Publicada no DOU nº 164, em 15/12/2010, pág. 164.",
+      "notas_editoriais": [],
+      "avisos": [
+        "Assinatura removida: IZABELLA TEIXEIRA  - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU em 15/12/2010"
+      ],
+      "uso": "norma",
+      "ambito": [
+        "pcpv",
+        "inspecao e manutencao de veiculo",
+        "plano de controle de poluicao veicular"
+      ],
+      "tags": [
+        "fonte-movel",
+        "emissao-atmosferica",
+        "prorrogacao-prazo"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 26,
+      "num": 12,
+      "year": 1989,
+      "start": 66,
+      "end": 66,
+      "slug": "resolucao-conama-12-1989",
+      "title": "Resolução CONAMA nº 12, de 14 de setembro de 1989",
+      "ementa": "Dispõe sobre a proibição de atividades em Área de Relevante Interesse Ecológico que afetem o ecossistema.",
+      "publicacao": "Publicada no DOU, de 18 de dezembro de 1989, Seção 1, página 23405",
+      "notas_editoriais": [
+        "10  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990.",
+        "11  Resolução revogada pela Resolução nº 12/89",
+        "12 Correção da data da Resolução nº 2/88, por trazer erro no texto original, de 18 de dezembro de 1989"
+      ],
+      "avisos": [
+        "Hífen de linha mantido para conferir: aper- / feiçoada",
+        "Divisão de linha reunida: equi- / librado",
+        "Divisão de linha reunida: median- / te",
+        "Assinatura removida: JOÃO ALVES FILHO - Presidente do Conselho",
+        "Assinatura removida: FERNANDO CÉSAR DE MORAES MESQUITA - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 18 de dezembro de 1989.",
+        "Notas editoriais de rodapé separadas: 10  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990. 11  Resolução revogada pela Resolução nº 12/89 12 Correção da data da Resolução nº 2/88, por trazer erro no texto original, de 18 de dezembro de 1989"
+      ],
+      "uso": "norma",
+      "ambito": [
+        "area de relevante interesse ecologico",
+        "arie"
+      ],
+      "tags": [
+        "unidade-conservacao",
+        "uso-restrito"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 27,
+      "num": 348,
+      "year": 2004,
+      "start": 851,
+      "end": 851,
+      "slug": "resolucao-conama-348-2004",
+      "title": "Resolução CONAMA nº 348, de 16 de agosto de 2004",
+      "ementa": "Altera a Resolução CONAMA nº 307, de 5 de julho de 2002, incluindo o amianto na classe de resíduos perigosos.",
+      "publicacao": "Publicada no DOU nº 158, de 17 de agosto de 2004, Seção 1, página 70",
+      "notas_editoriais": [],
+      "avisos": [
+        "Divisão de linha reunida: clas- / sificação",
+        "Divisão de linha reunida: amian- / to",
+        "Assinatura removida: MARINA SILVA - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 17 de agosto de 2004."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "residuo de construcao civil",
+        "amianto",
+        "residuo perigoso na construcao civil"
+      ],
+      "tags": [
+        "residuo-construcao-civil",
+        "residuo-perigoso",
+        "classificacao-residuo"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 28,
+      "num": 9,
+      "year": 1996,
+      "start": 110,
+      "end": 110,
+      "slug": "resolucao-conama-9-1996",
+      "title": "Resolução CONAMA nº 9, de 24 de outubro de 1996",
+      "ementa": "Define “corredor de vegetação entre remanescentes” como área de trânsito para a fauna.",
+      "publicacao": "Publicada no DOU nº 217, de 7 de novembro de 1996, Seção 1, páginas 23069-23070",
+      "notas_editoriais": [],
+      "avisos": [
+        "Divisão de linha reunida: arti- / go",
+        "Divisão de linha reunida: rege- / neração",
+        "Assinatura removida: GUSTAVO KRAUSE GONÇALVES SOBRINHO – Presidente do Conselho",
+        "Assinatura removida: EDUARDO DE SOUZA MARTINS - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 7 de novembro de 1996."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "corredor de vegetacao",
+        "corredor entre remanescente",
+        "mata atlantica"
+      ],
+      "tags": [
+        "corredor-ecologico",
+        "fauna",
+        "vegetacao-nativa"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 29,
+      "num": 281,
+      "year": 2001,
+      "start": 941,
+      "end": 941,
+      "slug": "resolucao-conama-281-2001",
+      "title": "Resolução CONAMA nº 281, de 12 de julho de 2001",
+      "ementa": "Dispõe sobre modelos de publicação de pedidos de licenciamento",
+      "publicacao": "Publicada no DOU nº 156-E, de 15 de agosto de 2001, Seção 1, página 86",
+      "notas_editoriais": [
+        "139  Portaria revogada pela Portaria MMA nº 499, de 18 de dezembro de 2002."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: com- / petentes",
+        "Divisão de linha reunida: com- / petentes",
+        "Divisão de linha reunida: licencia- / mento",
+        "Divisão de linha reunida: des- / crita",
+        "Assinatura removida: JOSÉ SARNEY FILHO - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 15 de agosto de 2001.",
+        "Notas editoriais de rodapé separadas: 139  Portaria revogada pela Portaria MMA nº 499, de 18 de dezembro de 2002."
+      ],
+      "uso": "dispositivo",
+      "ambito": [],
+      "tags": [
+        "publicacao-licenca",
+        "licenciamento-ambiental"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 30,
+      "num": 27,
+      "year": 1986,
+      "start": 63,
+      "end": 63,
+      "slug": "resolucao-conama-27-1986",
+      "title": "Resolução CONAMA nº 27, de 3 de dezembro de 1986",
+      "ementa": "Dispõe sobre a execução de procedimentos administrativos visando a inclusão de Reserva Ecológica do IBGE na ARIE Capetinga – Taquara no Distrito Federal.",
+      "publicacao": "Publicada no DOU, de 22 de janeiro de 1987, Seção 1, página 1122",
+      "notas_editoriais": [
+        "7 O Ministério de Desenvolvimento Urbano e Meio Ambiente foi extinto pela Lei nº 7.739, de 13 de março de",
+        "1989. As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: representa- / tivas",
+        "Assinatura removida: DENI LINEU SCHWARTZ - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 22 de janeiro de 1987.",
+        "Notas editoriais de rodapé separadas: 7 O Ministério de Desenvolvimento Urbano e Meio Ambiente foi extinto pela Lei nº 7.739, de 13 de março de 1989. As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "arie capetinga taquara",
+        "reserva ecologica do ibge",
+        "capetinga taquara"
+      ],
+      "tags": [
+        "unidade-conservacao"
+      ],
+      "situacao": "vigente"
     }
   ],
   "lotes_concluidos": [
     1,
-    2
+    2,
+    3
   ]
 }
