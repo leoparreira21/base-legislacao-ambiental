@@ -38,7 +38,7 @@ fonte: "PDF da publicação Resoluções do CONAMA (Licenciamento Ambiental – 
 - **Art. 1º, caput, inciso V** {#art1_cpt_inc5} a qualidade dos recursos ambientais.
 
 ###### Art. 2º {#art2}
-Alterações: [[resolucao-conama-11-1986|Resolução CONAMA nº 11/1986]] (nova redação do inciso XVI; inciso XVII incluído); [[resolucao-conama-5-1987|Resolução CONAMA nº 5/1987]] (inciso XVIII incluído)
+Alterações: [[resolucao-conama-11-1986#inc1|Resolução CONAMA nº 11/1986]] (nova redação do inciso XVI; inciso XVII incluído); [[resolucao-conama-5-1987|Resolução CONAMA nº 5/1987]] (inciso XVIII incluído)
 
 **Art. 2º, caput** {#art2_cpt} Dependerá de elaboração de estudo de impacto ambiental e respectivo relatório de impacto ambiental - RIMA, a serem submetidos à aprovação do órgão estadual competente, e da Secretaria Especial do Meio Ambiente - SEMA<sup>157</sup> em caráter supletivo, o licenciamento de atividades modificadoras do meio ambiente, tais como:
 - **Art. 2º, caput, inciso I** {#art2_cpt_inc1} Estradas de rodagem com duas ou mais faixas de rolamento;
@@ -56,8 +56,8 @@ Alterações: [[resolucao-conama-11-1986|Resolução CONAMA nº 11/1986]] (nova 
 - **Art. 2º, caput, inciso XIII** {#art2_cpt_inc13} Distritos industriais e zonas estritamente industriais - ZEI;
 - **Art. 2º, caput, inciso XIV** {#art2_cpt_inc14} Exploração econômica de madeira ou de lenha, em áreas acima de 100 hectares ou menores, quando atingir áreas significativas em termos percentuais ou de importância do ponto de vista ambiental;
 - **Art. 2º, caput, inciso XV** {#art2_cpt_inc15} Projetos urbanísticos, acima de 100 ha ou em áreas consideradas de relevante interesse ambiental a critério da SEMA e dos órgãos estaduais ou municipais<sup>1</sup>;
-- **Art. 2º, caput, inciso XVI** {#art2_cpt_inc16} Qualquer atividade que utilizar carvão vegetal, derivados ou produtos similares, em quantidade superior a dez toneladas por dia. #redacao-alterada *(Redação dada pela [[resolucao-conama-11-1986|Resolução CONAMA nº 11/1986]])*
-- **Art. 2º, caput, inciso XVII** {#art2_cpt_inc17} Projetos Agropecuários que contemplem áreas acima de 1.000 ha. ou menores, neste caso, quando se tratar de áreas significativas em termos percentuais ou de importância do ponto de vista ambiental, inclusive nas áreas de proteção ambiental. #incluido *(Incluído pela [[resolucao-conama-11-1986|Resolução CONAMA nº 11/1986]])*
+- **Art. 2º, caput, inciso XVI** {#art2_cpt_inc16} Qualquer atividade que utilizar carvão vegetal, derivados ou produtos similares, em quantidade superior a dez toneladas por dia. #redacao-alterada *(Redação dada pela [[resolucao-conama-11-1986#inc1|Resolução CONAMA nº 11/1986]])*
+- **Art. 2º, caput, inciso XVII** {#art2_cpt_inc17} Projetos Agropecuários que contemplem áreas acima de 1.000 ha ou menores, neste caso, quando se tratar de áreas significativas em termos percentuais ou de importância do ponto de vista ambiental, inclusive nas áreas de proteção ambiental. #incluido *(Incluído pela [[resolucao-conama-11-1986#inc1|Resolução CONAMA nº 11/1986]])*
 - **Art. 2º, caput, inciso XVIII** {#art2_cpt_inc18} Empreendimentso potencialmente lesivos ao patrimônio espeleológico nacional. #incluido *(Incluído pela [[resolucao-conama-5-1987|Resolução CONAMA nº 5/1987]])*
 
 ###### Art. 3º {#art3}
@@ -136,8 +136,8 @@ Alterações: [[resolucao-conama-237-1997|Resolução CONAMA nº 237/1997]] (rev
 
 | Norma | Dispositivo | Alteração |
 |---|---|---|
-| [[resolucao-conama-11-1986|Resolução CONAMA nº 11/1986]] | [[#art2_cpt_inc16|Art. 2º, XVI]] | Nova redação (carvão vegetal, derivados ou produtos similares) |
-| [[resolucao-conama-11-1986|Resolução CONAMA nº 11/1986]] | [[#art2_cpt_inc17|Art. 2º, XVII]] | Incluído (projetos agropecuários acima de 1.000 ha) |
+| [[resolucao-conama-11-1986#inc1|Resolução CONAMA nº 11/1986]] | [[#art2_cpt_inc16|Art. 2º, XVI]] | Nova redação (carvão vegetal, derivados ou produtos similares) |
+| [[resolucao-conama-11-1986#inc1|Resolução CONAMA nº 11/1986]] | [[#art2_cpt_inc17|Art. 2º, XVII]] | Incluído (projetos agropecuários acima de 1.000 ha) |
 | [[resolucao-conama-5-1987|Resolução CONAMA nº 5/1987]] | [[#art2_cpt_inc18|Art. 2º, XVIII]] | Incluído (patrimônio espeleológico nacional) |
 | [[resolucao-conama-237-1997|Resolução CONAMA nº 237/1997]] | [[#art3_cpt|Art. 3º]] | Revogado |
 | [[resolucao-conama-237-1997|Resolução CONAMA nº 237/1997]] | [[#art7_cpt|Art. 7º]] | Revogado |
@@ -162,3 +162,5 @@ O texto foi mantido exatamente como publicado. Os pontos abaixo são do original
 - 160: Retificado no Boletim de Serviço do MIN, de 7 de março de 1986.
 - 161: Retificado no Boletim de Serviço do MIN, de 7 de março de 1986.
 
+
+- Conferência de 12/12/2026 contra a Resolução CONAMA nº 11/1986, página 930 do LivroConama.pdf: os incisos XVI e XVII do art. 2º já estavam compilados. Foram vinculados ao comando I da alteradora; o ponto depois de “ha” foi retirado para coincidir com a nova redação impressa nessa página (“1.000 ha ou menores”).

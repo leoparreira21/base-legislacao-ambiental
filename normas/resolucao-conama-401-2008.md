@@ -147,14 +147,14 @@ Considerando a necessidade de atualizar, em razão da maior conscientização p�
 
 ###### Art. 16 {#art16}
 
-Alterações: [[resolucao-conama-424-2010|Resolução 424/2010]] (revogado: parágrafo único)
+Alterações: [[resolucao-conama-424-2010#art1|Resolução 424/2010]] (revogado: parágrafo único)
 
 **Art. 16, caput** {#art16_cpt} No corpo do produto das baterias chumbo-ácido, níquel-cádmio e óxido de mercúrio deverá constar:
 - **Art. 16, caput, inciso I** {#art16_cpt_inc1} nos produtos nacionais, a identificação do fabricante e, nos produtos importados, a identificação do importador e do fabricante, de forma clara e objetiva, em língua portuguesa, mediante a utilização de etiquetas indeléveis, legíveis e com resistência mecânica suficiente para suportar o manuseio e intempéries, visando assim preservar as informações nelas contidas durante toda a vida útil da bateria;
 - **Art. 16, caput, inciso II** {#art16_cpt_inc2} a advertência sobre os riscos à saúde humana e ao meio ambiente; e
 - **Art. 16, caput, inciso III** {#art16_cpt_inc3} a necessidade de, após seu uso, serem devolvidos aos revendedores ou à rede de assistência técnica autorizada para repasse aos fabricantes ou importadores.
 
-**Art. 16, parágrafo único** {#art16_par1u} #revogado *(Revogado pela [[resolucao-conama-424-2010|Resolução nº 424/2010]])*
+**Art. 16, parágrafo único** {#art16_par1u} #revogado *(Revogado pela [[resolucao-conama-424-2010#art1|Resolução nº 424/2010]])*
 
 ###### Art. 17 {#art17}
 
@@ -243,7 +243,7 @@ Alterações: [[resolucao-conama-424-2010|Resolução 424/2010]] (revogado: par�
 
 | Norma | Dispositivo | Alteração |
 |---|---|---|
-| [[resolucao-conama-424-2010|Resolução 424/2010]] | [[#art16_par1u|Art. 16, parágrafo único]] | Revogado |
+| [[resolucao-conama-424-2010#art1|Resolução 424/2010]] | [[#art16_par1u|Art. 16, parágrafo único]] | Revogado |
 
 ## Relação com outras normas {#relacao-outras-normas}
 
@@ -280,3 +280,5 @@ Pontos do original (mantidos):
 - Art. 24: vírgula entre o sujeito e o verbo ("O órgão ambiental competente, poderá").
 - Art. 28: "Resolução nº 257, de 30 de junho 1999" (sem "de" antes do ano).
 - Preâmbulo: "conseqüente" (grafia anterior ao Acordo Ortográfico).
+
+- Conferência de 12/12/2026: o art. 1º da Resolução CONAMA nº 424/2010 (LivroConama.pdf, p. 919) confirma a revogação do parágrafo único do art. 16, já registrada neste arquivo. O ID art16_par1u e a revogação foram preservados, com link para o dispositivo revogador.
