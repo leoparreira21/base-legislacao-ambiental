@@ -16961,6 +16961,54 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-11-1986",
+"norma": "Resolução CONAMA nº 11/1986",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1986,
+"ementa": "Dispõe sobre alterações na Resolução no 1/86",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-14-1984",
+"norma": "Resolução CONAMA nº 14/1984",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1984,
+"ementa": "Dispõe sobre a execução de procedimentos administrativos visando a implementação da Áreas de Relevante Interesse Ecológico – Capetinga-Taquara/DF",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-14-1986",
+"norma": "Resolução CONAMA nº 14/1986",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1986,
+"ementa": "Dispõe sobre o referendo à Resolução no 5/85.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-19-1996",
+"norma": "Resolução CONAMA nº 19/1996",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1996,
+"ementa": "Dispõe sobre advertência nas peças que contêm amianto.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-1a-1986",
 "norma": "Resolução CONAMA nº 1A/1986",
 "tipo": "resolucao",
@@ -17077,6 +17125,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-244-1998",
+"norma": "Resolução CONAMA nº 244/1998",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1998,
+"ementa": "Exclui item do anexo 10 da Resolução CONAMA nº 23, de 12 de dezembro de 1996",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-273-2000",
 "norma": "Resolução CONAMA nº 273/2000",
 "tipo": "resolucao",
@@ -17136,6 +17196,18 @@ window.CATALOGO_NORMAS = [
 "reunião técnica informativa": "art2_cpt_inc3",
 "sistemas associados aos empreendimentos elétricos": "art2_cpt_inc4"
 }
+},
+{
+"arquivo": "resolucao-conama-3-1996",
+"norma": "Resolução CONAMA nº 3/1996",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1996,
+"ementa": "Define vegetação remanescente de Mata Atlântica, com vistas à aplicação de Decreto nº 750, de 10 de fevereiro de 1993.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-302-2002",
@@ -17504,6 +17576,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-370-2006",
+"norma": "Resolução CONAMA nº 370/2006",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2006,
+"ementa": "Prorroga o prazo para complementação das condições e padrões de lançamento de efluentes, previsto no art. 44 da Resolução nº 357, de 17 de março de 2005.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-375-2006",
 "norma": "Resolução CONAMA nº 375/2006",
 "tipo": "resolucao",
@@ -17803,6 +17887,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-410-2009",
+"norma": "Resolução CONAMA nº 410/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Prorroga o prazo para complementação das condições e padrões de lançamento de efluentes, previsto no art. 44 da Resolução nº 357, de 17 de março de 2005, e no art. 3º da Resolução nº 397, de 3 de abril de 2008.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-411-2009",
 "norma": "Resolução CONAMA nº 411/2009",
 "tipo": "resolucao",
@@ -17930,6 +18026,18 @@ window.CATALOGO_NORMAS = [
 "valor de prevenção-vp": "art6_cpt_inc23",
 "valor de investigação-vi": "art6_cpt_inc24"
 }
+},
+{
+"arquivo": "resolucao-conama-424-2010",
+"norma": "Resolução CONAMA nº 424/2010",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2010,
+"ementa": "Revoga o parágrafo único do art. 16 da Resolução CONAMA nº 401/2008.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-430-2011",
@@ -18329,6 +18437,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 1986,
 "ementa": "Dispõe sobre a aprovação de modelos para publicação de pedidos de licenciamento",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-8-1991",
+"norma": "Resolução CONAMA nº 8/1991",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1991,
+"ementa": "Dispõe sobre a vedação da entrada no país de materiais residuais destinados à disposição final e incineração no Brasil.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}

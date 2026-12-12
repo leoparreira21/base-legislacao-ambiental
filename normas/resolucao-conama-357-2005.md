@@ -15,7 +15,7 @@ situacao: vigente
 texto: compilado (atualizado até a Resolução CONAMA 430/2011)
 regulamenta: []
 altera: []
-alterado_por: ["[[resolucao-conama-430-2011]]", "[[resolucao-conama-410-2009]]"]
+alterado_por: ["[[resolucao-conama-370-2006]]", "[[resolucao-conama-410-2009]]", "[[resolucao-conama-430-2011]]"]
 revoga: ["[[resolucao-conama-20-1986]]"]
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]", "[[decreto-federal-99274-1990]]", "[[resolucao-conama-274-2000]]", "[[lei-federal-9433-1997]]", "[[decreto-legislativo-204-2004]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-20-1986]]"]
@@ -988,7 +988,7 @@ Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo r
 **Art. 43, § 4º** {#art43_par4} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
 
 ###### Art. 44 {#art44}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-370-2006#art1|Resolução CONAMA nº 370/2006]] (prazo prorrogado até 18/03/2007); [[resolucao-conama-410-2009#art1|Resolução CONAMA nº 410/2009]] (prorrogação por seis meses da publicação); [[resolucao-conama-430-2011#art32|Resolução CONAMA nº 430/2011]] (revogação posterior, mantida).
 
 **Art. 44, caput** {#art44_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
 
@@ -1058,6 +1058,8 @@ Este texto não substitui o publicado no DOU de 18/03/2005
 | [[resolucao-conama-430-2011#art32|Resolução 430/2011]] | [[#art37|Art. 37]] | Revogado |
 | [[resolucao-conama-430-2011#art32|Resolução 430/2011]] | [[#art39|Art. 39]] | Revogado |
 | [[resolucao-conama-430-2011#art32|Resolução 430/2011]] | [[#art43|Art. 43]] | Revogado |
+| [[resolucao-conama-370-2006#art1|Resolução 370/2006]] | [[#art44|Art. 44]] | Prorrogação histórica do prazo até 18/03/2007; dispositivo atualmente revogado |
+| [[resolucao-conama-410-2009#art1|Resolução 410/2009]] | [[#art44|Art. 44]] | Prorrogação histórica por seis meses a partir da publicação em 05/05/2009; dispositivo atualmente revogado |
 | [[resolucao-conama-430-2011#art32|Resolução 430/2011]] | [[#art44|Art. 44]] | Revogado |
 | [[resolucao-conama-430-2011#art32|Resolução 430/2011]] | [[#art46|Art. 46]] | Revogado |
 
@@ -1105,3 +1107,5 @@ Observação do conversor (não é texto normativo):
 - A [[resolucao-conama-430-2011|Resolução CONAMA 430/2011]] revogou o inciso XXXVIII do art. 2º, os arts. 24 a 37 e os arts. 39, 43, 44 e 46 ([[resolucao-conama-430-2011#art32|art. 32]]) e passou a tratar das condições e padrões de lançamento de efluentes. Para lançamento de efluentes, consulte a 430/2011; esta resolução segue valendo para a classificação dos corpos de água, o enquadramento e os padrões de qualidade (Tabelas I a IX).
 - O PDF cita apenas as Resoluções 410/2009 e 430/2011 como alteradoras. As Resoluções CONAMA 370/2006 (prorrogação do prazo do art. 44) e 397/2008 (alterações no art. 34) também mexeram nesses dispositivos, hoje revogados; o texto compilado do PDF não mostra essas redações intermediárias. Conferir se for preciso aplicar a redação vigente em data anterior a 2011.
 - O [[#art42|art. 42]] (águas doces sem enquadramento aprovado são consideradas classe 2) segue em vigor e é o ponto de partida para a análise de outorga e de lançamento quando o corpo receptor não tem enquadramento.
+
+- Conferência de 12/12/2026: as Resoluções CONAMA 370/2006 e 410/2009 foram incluídas a partir das páginas 403 e 421 do LivroConama.pdf. O histórico de prorrogações foi completado; o art. 44 permanece sem conteúdo normativo, com a revogação pela 430/2011.

@@ -579,3 +579,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Leitores da base ainda extraem frontmatter por linha, mesmo com PyYAML instalado. Usar listas em linha única e manter `arquivo`, `situacao`, `tipo`, `esfera` sem aspas; validar o YAML e o leitor do acervo.
 - O gerador HTML atualiza um template de situação/revogação em centenas de páginas antigas. Para manter o PR documental revisável, restaurar os HTML de normas sem mudança de texto/metadados ou links resolvidos; manter os HTML das normas incluídas/alteradas, das que citam normas novas e os catálogos. Não editar o conteúdo dos HTML à mão.
 - Relatórios de revisão e rascunhos ficam fora do repositório quando o usuário solicita somente as normas; as limitações que afetam a leitura da norma continuam em suas Notas de transcrição.
+
+## 12/12/2026: lote CONAMA 01 (ordens 1–10)
+
+- LivroConama.pdf: a fonte Georgia Identity-H vem sem mapa Unicode; a extração bruta mistura glifos deslocados e texto correto. Para normas curtas, conferir integralmente a imagem; o decodificador por glifos serve para cotejo, nunca como única prova. Não usar a semelhança baixa do checar.py contra o texto bruto como prova de perda normativa.
+- Resoluções antigas sem artigos (11/1986, 14/1986 e 14/1984): o md_para_base.py não trata incisos I/II fora de artigo e pode omitir a nova redação citada. Restaurar o bloco contra a imagem; usar IDs próprios inc1/inc2 ou disposicao1, sem inventar artigos, registrar nas Notas e conferir os IDs no HTML.
+- O checar.py da skill revisar-norma-markdown importa localizar.py mesmo sem chamar a localização: ao recuperar os scripts da skill, obter os dois. Relatórios .revisao.md não são normas; neste lote foram excluídos da entrada da base e descartados após transferência das decisões relevantes às Notas.

@@ -1,6 +1,13 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "resolucao-conama-3-1996": ["mata atlantica", "vegetacao remanescente de mata atlantica"],
+  "resolucao-conama-8-1991": ["importacao de residuo", "transporte de residuo", "disposicao final de residuo", "incineracao"],
+  "resolucao-conama-14-1986": ["pentaclorofenol", "pentaclorofenato de sodio", "transporte de pentaclorofenol", "estocagem de pentaclorofenol"],
+  "resolucao-conama-244-1998": ["lignossulfonato", "importacao de lignossulfonato"],
+  "resolucao-conama-424-2010": ["pilha", "bateria", "importacao de pilha", "importacao de bateria"],
+  "resolucao-conama-19-1996": ["amianto", "asbesto", "advertencia em peca de amianto"],
+  "resolucao-conama-14-1984": ["capetinga taquara", "arie capetinga taquara", "area de relevante interesse ecologico capetinga taquara"],
   "resolucao-conama-508-2025": ["unidade de conservacao", "zona de amortecimento", "licenciamento no entorno de unidade de conservacao", "ciencia ao orgao gestor de unidade de conservacao"],
   "resolucao-conama-473-2015": ["unidade de conservacao", "zona de amortecimento", "licenciamento no entorno de unidade de conservacao"],
   "lei-estadual-18730-2016": ["lavagem de veiculo", "cisterna", "captacao de agua da chuva"],
