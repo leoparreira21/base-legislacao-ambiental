@@ -8,7 +8,7 @@ uf: PR
 numero: 2
 ano: 2025
 data_assinatura: 2025-01-16
-ementa: "Define critérios para o Controle da Qualidade do Ar como um dos instrumentos básicos da gestão ambiental para proteção da saúde e bem estar da população e melhoria da qualidade de vida, com o objetivo de permitir o desenvolvimento econômico e social do Estado do Paraná de forma ambientalmente segura."
+ementa: "Definir critérios para o Controle da Qualidade do Ar como um dos instrumentos básicos da gestão ambiental para proteção da saúde e bem estar da população e melhoria da qualidade de vida, com o objetivo de permitir o desenvolvimento econômico e social do Estado do Paraná de forma ambientalmente segura."
 situacao: vigente
 aplicacao: "Controle da poluição do ar no Paraná: padrões de emissão para fontes fixas (por combustível na geração de calor e energia, por atividade e por poluente), padrões de condicionamento (altura de chaminés, odores, emissões fugitivas, queima a céu aberto, tanques), automonitoramento (PEAT/REAT no sistema DEA), padrões de qualidade do ar, episódios críticos e inventário de GEE. Substitui a Res. SEMA 016/2014."
 atividades: [industria, geracao-energia, caldeira, pintura, galvanoplastia, fundicao, incineracao, coprocessamento, forno-crematorio, aciaria, asfalto, cimento, vidro, cal-calcario, refinaria, armazenamento-graos, industria-madeira, papel-celulose, fertilizante, oleo-comestivel, cafe, saneamento, xisto]
@@ -21,11 +21,13 @@ revogado_por: []
 cita: ["[[decreto-estadual-5709-2024]]", "[[lei-estadual-21352-2023]]", "[[lei-estadual-7109-1979]]", "[[decreto-estadual-857-1979]]", "[[lei-estadual-13806-2002]]", "[[lei-estadual-17133-2012]]", "[[lei-federal-6938-1981]]", "[[decreto-federal-99274-1990]]", "[[lei-federal-14850-2024]]", "[[resolucao-conama-5-1989]]", "[[resolucao-conama-506-2024]]", "[[resolucao-conama-491-2018]]", "[[resolucao-conama-499-2020]]", "[[portaria-interministerial-274-2019]]", "[[lei-federal-12305-2010]]", "[[decreto-federal-7404-2010]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[resolucao-sema-16-2014]]", "[[portaria-iat-43-2022]]", "[[portaria-iat-217-2022]]", "[[resolucao-conama-436-2011]]", "[[decreto-estadual-10068-2014]]", "[[resolucao-conama-382-2006]]", "[[resolucao-conama-316-2002]]", "[[resolucao-cema-100-2017]]", "[[resolucao-sema-24-2019]]", "[[resolucao-sedest-12-2020]]", "[[resolucao-sedest-71-2019]]", "[[portaria-iap-1-2008]]"]
 tags: [armazenamento-graos, asfalto, automonitoramento, autorizacao-ambiental, balanco-massa, biogas, biomassa, cafe, cal-calcario, caldeira, chamine, chumbo, cimento, combustivel, condicionante, coprocessamento, cortina-vegetal, dea, dispensa, distancia-minima, emissao-atmosferica, emissao-evaporativa, episodio-critico, esgoto-sanitario, fertilizante, fonte-fixa, fonte-movel, forno-crematorio, fundicao, galvanoplastia, gee, incineracao, industria-madeira, inventario-emissoes, laboratorio, laboratorio-acreditado, licenciamento-ambiental, material-particulado, monitoramento, monitoramento-continuo, motor-estacionario, odor, oleo-comestivel, padrao-condicionamento, padrao-emissao, padrao-qualidade, papel-celulose, pintura, plano-atendimento-emergencia, prazo, qualidade-ar, queima-ceu-aberto, refinaria, renovacao, residuo-industrial, residuo-solido, saneamento, substancia-perigosa, substancia-inorganica, tanque-armazenamento, teste-queima, tratamento-residuo, turbina, vidro, voc, xisto]
 fonte: "PDF da SEDEST assinado digitalmente em 16/01/2025 (Word 2016, 135 páginas: corpo nas págs. 1–75 e anexos nas págs. 76–135), enviado por Leo com um segundo PDF só dos anexos (60 páginas, idêntico às págs. 76–135); data e número do DIOE não constam"
+
+publicacao: "DIOE nº 11825, de 17/01/2025, pp. 24–48, matéria 4094/2025."
 ---
 
 # Resolução SEDEST nº 02, de 16 de janeiro de 2025 {#resolucao-sedest-2-2025}
 
-> **Súmula:** Define critérios para o Controle da Qualidade do Ar como um dos instrumentos básicos da gestão ambiental para proteção da saúde e bem estar da população e melhoria da qualidade de vida, com o objetivo de permitir o desenvolvimento econômico e social do Estado do Paraná de forma ambientalmente segura.
+> **Súmula:** Definir critérios para o Controle da Qualidade do Ar como um dos instrumentos básicos da gestão ambiental para proteção da saúde e bem estar da população e melhoria da qualidade de vida, com o objetivo de permitir o desenvolvimento econômico e social do Estado do Paraná de forma ambientalmente segura.
 
 **Preâmbulo** {#preambulo} O SECRETÁRIO DE ESTADO DO DESENVOLVIMENTO SUSTENTÁVEL, designado pelo [[decreto-estadual-5709-2024|Decreto Estadual nº 5709, de 06 de maio de 2024]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-21352-2023|Lei Estadual nº Lei nº 21.352, de 01 de janeiro de 2023]], e
 
@@ -1742,10 +1744,7 @@ RESOLVE:
 
 **Art. 102, caput** {#art102_cpt} Esta Resolução entra em vigor na data de sua publicação.
 
-**Fecho** {#fecho} Curitiba, 16 de janeiro de 2025.
 
-**Assinatura**
-- EVERTON LUIZ DA COSTA SOUZA – Secretário de Estado do Desenvolvimento Sustentável (assinado digitalmente em 16/01/2025)
 
 ---
 
@@ -2414,3 +2413,7 @@ Diretriz de estudo (tipo 2), em arquivo próprio: [[resolucao-sedest-2-2025-anex
 **Anexos tipo 2** (II, VI, X e XI): transcrição, síntese e notas próprias em `normas/anexos/resolucao-sedest-2-2025-anexoN.md`.
 
 **Conferência.** Corpo conferido por contagem de palavras (`collections.Counter`) contra o texto extraído pelo PyMuPDF: as únicas diferenças são os rótulos dos dispositivos e o carimbo da assinatura. Todas as palavras das células das tabelas do corpo constam do arquivo. Tabelas conferidas nas imagens das páginas.
+
+Conferência em 12/12/2026 contra Resolucao SEDEST 02 2025.pdf (25 páginas do DIOE, pp. 24–48). A súmula publicada no DIOE usa “Definir critérios”, em lugar de “Define critérios” da fonte anterior; adotada a forma do DIOE. Separados corpo da resolução (até art. 102), índice editorial de anexos e início da Portaria IAT 17/2025 na última página. O PDF novo não contém os textos dos anexos: foram preservados os anexos I–XIV já conferidos anteriormente contra a publicação integral, inclusive arquivos próprios de termos de referência.
+
+Na revisão de 12/12/2026, fecho e assinatura foram retirados do corpo para cumprir o contrato de transcrição limpa; datas e dados de publicação permanecem nos metadados.

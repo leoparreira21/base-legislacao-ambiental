@@ -485,3 +485,8 @@ Montado a partir das anotações do portal ("Redação dada pela Lei ...", "Incl
 
 - **Quem a cita na base.** Citada por mais de 70 normas (quase todas as INs e portarias do IAT, as resoluções SEDEST e a Resolução CEMA 129/2023), em geral por "Instituto Água e Terra" e pelas finalidades do [[#art3|art. 3º]] (competência para licenciar, autorizar e outorgar).
 - **Norma relacionada.** A [[lei-estadual-11352-1996]] (objetivos do IAP, que esta Lei sucede) é convertida em conjunto com esta.
+
+Conferência em 12/12/2026 contra anexo230319_53102070 -1.pdf (3 páginas) fornecido por Leo. O arquivo é o conjunto dos Anexos I e II desta Lei, não uma norma autônoma. Mantidos os IDs e a transcrição já existentes: quadro de cargos (18 linhas e total) e 18 descrições de atribuições. A entrada da Lei 16.242/2009 no acervo resolve esse link anteriormente pendente; a revogação é parcial, mantida em altera.
+
+
+Nota de atualização de 12/12/2026: a [[lei-estadual-16242-2009]] passou a integrar o acervo; menções anteriores a ela como fora da base ficam superadas. Preservadas as redações posteriores já compiladas.

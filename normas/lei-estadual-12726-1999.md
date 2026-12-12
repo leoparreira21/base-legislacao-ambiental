@@ -844,3 +844,6 @@ Montado a partir das anotações do portal ("Redação dada pela Lei ...", "Incl
 - **Quem a cita na base.** [[resolucao-sedest-48-2024]], [[resolucao-cerh-122-2023]], [[instrucao-normativa-iat-9-2026]], [[instrucao-normativa-iat-27-2026]], [[instrucao-normativa-iat-29-2026]] e [[instrucao-normativa-iat-33-2025]] citam esta Lei (outorga, cobrança, enquadramento e usos insignificantes, em geral).
 - **Estrutura de gestão.** O CERH/PR, os comitês de bacia e o órgão executivo gestor (hoje o Instituto Água e Terra, pelo [[#art33_cpt_inc3|art. 33, III]]) são definidos nos arts. [[#art33|33]] a [[#art41|41]].
 
+
+
+Nota de atualização de 12/12/2026: a [[lei-estadual-16242-2009]] passou a integrar o acervo; menções anteriores a ela como fora da base ficam superadas. Preservadas as redações posteriores já compiladas.
