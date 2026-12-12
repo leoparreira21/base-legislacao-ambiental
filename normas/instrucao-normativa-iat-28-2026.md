@@ -1737,7 +1737,37 @@ Modelo de declaração de uso/finalidade do combustível armazenado para DLAM.
 Modelo de declaração de ocorrência de fase livre.
 
 ### ANEXO VIII – Ficha de vistoria de infraestrutura {#anexo8}
-Modelo de ficha de vistoria de infraestrutura.
+
+- **Anexo VIII, linha 1** {#anexo8_lin1} Campos de identificação da ficha, em branco no original: Data da vistoria | Razão Social | CNPJ | E-mail do Responsável | Telefone | Data de Instalação | Data última reforma | N° Tanques | Volume m³ | Ano de instalação | Observações | N° Bombas | N° Bicos | Capacidade total
+
+**Anexo VIII, Tabela 1** {#anexo8_tab1} itens de infraestrutura com resposta "S" ou "N", sem título no original
+
+- **Anexo VIII, Tabela 1, linha 1** {#anexo8_tab1_lin1} Item: Piso da Pista de Abastecimento em concreto armado e superfície alisada dotado de Sistema de Drenagem Oleosa (canaletas) | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 2** {#anexo8_tab1_lin2} Item: Piso da área de descarga em concreto armado e superfície alisada dotado de Sistema de Drenagem Oleosa (canaletas) | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 3** {#anexo8_tab1_lin3} Item: Descarga selada - NBR15.138 – Restritor de mangueira | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 4** {#anexo8_tab1_lin4} Item: Possui sistema de respiro de tanques (Válvula de Vácuo) | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 5** {#anexo8_tab1_lin5} Item: Spill de tanques, Câmara de contenção da descarga de combustível -NBR 15.118. | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 6** {#anexo8_tab1_lin6} Item: Monitoramento intersticial; Aparelho/ano de instalação: | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 7** {#anexo8_tab1_lin7} Item: Sensor Monitoramento - Bombas( ) Filtros( ); Aparelho/anodeinstalação: | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 8** {#anexo8_tab1_lin8} Item: Último Teste de Estanqueidade do SASC e/ou SAAC datado de: _/_____/_____ | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 9** {#anexo8_tab1_lin9} Item: Possui área de armazenamento de resíduos (Classe I) | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 10** {#anexo8_tab1_lin10} Item: Tipo de CSAO para área da(s) pista(s):___Qtde:_ | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 11** {#anexo8_tab1_lin11} Item: Tipo de CSAO independente para área de lavagem: ____ Quantidade:________Volume:__________Data da última manutenção: _______/____/____ | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 12** {#anexo8_tab1_lin12} Item: Câmara de Contenção sob a unidade abastecedora-Sump de Bomba- NBR 15.138. | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 13** {#anexo8_tab1_lin13} Item: Canaleta interna à projeção da cobertura das bombas e áreas de descarga-NBR 14605. | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 14** {#anexo8_tab1_lin14} Item: Câmara de Contenção (Sump) do filtro de diesel | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 15** {#anexo8_tab1_lin15} Item: Tanques c/ Parede: Simples () Dupla NBR 13.212 () Jaquetado NBR 13.785 () | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 16** {#anexo8_tab1_lin16} Item: Filtro de Diesel: Área descoberta ( ) Área coberta ( ) Piso concretado ( ) Drenagem Oleosa ( ) | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 17** {#anexo8_tab1_lin17} Item: Sistema de Drenagem Pluvial independente do Sistema de Drenagem Oleosa | Resposta: S / N
+- **Anexo VIII, Tabela 1, linha 18** {#anexo8_tab1_lin18} Item: Esgoto Sanitário: ( ) Rede pública fossa séptica ( ) Filtro biológico ( ) Sumidouro ( ) | Resposta: S / N
+
+- **Anexo VIII, linha 2** {#anexo8_lin2} Área de troca de óleo: Área descoberta ( ) Área coberta ( ) Piso concretado ( ) Drenagem Oleosa ( )
+- **Anexo VIII, linha 3** {#anexo8_lin3} Óleo Usado: Tambor ( ) TQ AÉREO ( ) Bacia de Contenção ( ) Área coberta ( ) TQ SUBT ( ) P SIMPLES ( ) P DUPLA ( ) Monitoramento Intersticial ( )
+- **Anexo VIII, linha 4** {#anexo8_lin4} Lavagem de veículos: Área coberta: Integral ( ) Parcial ( ) A céu aberto ( ) Caixa de areia ( ) CSAO própria ( ) Filtro ( ) Outros:__________
+- **Anexo VIII, linha 5** {#anexo8_lin5} Lançamento Efluente Final da Lavagem de Veículos: Rede de Esgotos ( ) Solo ( ) Galeria ( ) Corpo Hídrico ( ) Reuso ( )
+- **Anexo VIII, linha 6** {#anexo8_lin6} Efluente Final Drenagem Oleosa Pista/Tanques: Rede de Esgotos ( ) Solo ( ) Corpo Hídrico ( ) Galeria ( )
+- **Anexo VIII, linha 7** {#anexo8_lin7} Abastecimento de água: Rede pública ( ) Poço tubular profundo ( ) Poço Cacimba ( ) Corpo Hídrico ( ) Mina ( ) Outorga ( )
+- **Anexo VIII, linha 8** {#anexo8_lin8} Número de Poços de Monitoramento:
 
 ### ANEXO IX – Roteiro para inspeção de tanques aéreos de armazenamento de combustíveis e suas tubulações {#anexo9}
 [[instrucao-normativa-iat-28-2026-anexo9|Texto do Anexo IX]]
@@ -1751,6 +1781,6 @@ Modelo de ficha de vistoria de infraestrutura.
 - Rodapés com endereço institucional, paginação e assinaturas eletrônicas foram removidos. O PDF contém 118 páginas; o texto normativo termina no art. 106 e é seguido pelos nove anexos.
 - O art. 6º contém tabela de enquadramento; as duas linhas foram conferidas visualmente na página 9, repetindo células mescladas para tornar cada linha autossuficiente. A grafia “Licenciamento Trifásico–LP,LI e LO” foi preservada.
 - As formas “Parágrafo único”, a grafia “dada Lei Federal” no art. 104 e demais erros de redação foram mantidos.
-- O Anexo VIII é modelo de ficha de vistoria; o Anexo I é modelo de declaração; o Anexo VII é formulário de comunicação. Seus campos em branco não foram transcritos.
+- O Anexo VIII (ficha de vistoria de infraestrutura, p. 109-110 do PDF) foi transcrito a pedido de Leo (12/12/2026): os itens da ficha, com os campos em branco, e os quadros marcáveis "( )" reproduzidos como no original. A tabela de itens com resposta "S"/"N" não tem título no original; foi numerada pelo conversor como Tabela 1 e o título é descrição do conversor. Os campos de identificação (cabeçalho da ficha) ficam numa só linha, separados por " | ". A quebra da linha 11 entre as páginas 109 e 110 foi reunida. Subscritos de "TQ AÉREO", "TQ SUBT", "P SIMPLES" e "P DUPLA" lidos na imagem. Grafia do original mantida ("Aparelho/anodeinstalação"). O Anexo I é modelo de declaração e o Anexo VII é formulário de comunicação: seus campos em branco não foram transcritos.
 - Os Anexos II, III, IV, V, VI e IX são termos de referência/diretrizes e foram separados em arquivos próprios.
 - A data de publicação da edição em análise não consta do PDF. Os metadados do arquivo indicam criação em 10/09/2026, mas não comprovam assinatura qualificada; a vigência reproduz o art. 106 sem presumir a data de publicação.
