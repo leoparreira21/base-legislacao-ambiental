@@ -48,6 +48,22 @@ def arvore():
 
 
 class TestGerarHtml(unittest.TestCase):
+    def test_revogacao_links_e_ausencias(self):
+        fm = {'situacao': 'revogada', 'revogado_por': '["[[lei-1]]", "[[lei-2]]"]'}
+        pagina = g.pagina('Teste', [], '', fm, nomes={'lei-1': 'Lei nº 1/2020'},
+                          existentes={'lei-1'}, texto_fonte='[[lei-2|Lei nº 2/2021]]')
+        self.assertIn('aria-expanded="false"', pagina)
+        self.assertIn('id="detalhes-revogacao" inert', pagina)
+        self.assertIn('<a href="lei-1.html">Lei nº 1/2020</a>', pagina)
+        self.assertIn('Lei nº 2/2021 (norma não disponível na base)', pagina)
+        self.assertNotIn('href="lei-2.html"', pagina)
+
+    def test_revogacao_sem_referencia_e_norma_vigente(self):
+        pagina = g.pagina('Teste', [], '', {'situacao': 'revogada'})
+        self.assertIn('Norma revogadora não informada na base.', pagina)
+        vigente = g.pagina('Teste', [], '', {'situacao': 'vigente'})
+        self.assertNotIn('id="situacao"', vigente)
+
     def test_hierarquia(self):
         _, titulo, cab, raiz = arvore()
         self.assertEqual(titulo, 'Lei Teste nº 1/2026 {#lei-teste-1-2026}'.split(' {')[0])
