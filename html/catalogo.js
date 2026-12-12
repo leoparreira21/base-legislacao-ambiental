@@ -16900,6 +16900,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-1-1985",
+"norma": "Resolução CONAMA nº 1/1985",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1985,
+"ementa": "Dispõe sobre a suspensão da concessão de licença para a implantação de novas destilarias de álcool nas bacias hidrográficas localizadas no Pantanal Matogrossense.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-1-1986",
 "norma": "Resolução CONAMA nº 1/1986",
 "tipo": "resolucao",
@@ -16961,6 +16973,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-11-1984",
+"norma": "Resolução CONAMA nº 11/1984",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1984,
+"ementa": "Dispõe sobre a execução de procedimentos administrativos visando a implantação das Áreas de Relevante Interesse Ecológico - Mata de Santa Genebra/SP, Ilha do Pinheirinho/ PR, llhas Queimada Pequena e Queimada Grande/SP e Ilha do Ameixal/SP",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-11-1986",
 "norma": "Resolução CONAMA nº 11/1986",
 "tipo": "resolucao",
@@ -16992,6 +17016,30 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1986,
 "ementa": "Dispõe sobre o referendo à Resolução no 5/85.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-17-1984",
+"norma": "Resolução CONAMA nº 17/1984",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1984,
+"ementa": "Dispõe sobre a execução de procedimentos administrativos visando a implantação da Áreas de Relevante Interesse Ecológico – Vale dos Dinossauros e Manguezais da Foz de Rio Mamanguape/PB",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-17-1989",
+"norma": "Resolução CONAMA nº 17/1989",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1989,
+"ementa": "Dispõe sobre a destinação de produtos e subprodutos não comestíveis de animais silvestres apreendidos pelo IBAMA.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -17123,6 +17171,18 @@ window.CATALOGO_NORMAS = [
 "anuencia": "",
 "transporte-residuos": ""
 }
+},
+{
+"arquivo": "resolucao-conama-241-1998",
+"norma": "Resolução CONAMA nº 241/1998",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1998,
+"ementa": "Dispõe sobre os prazos para o cumprimento das exigências relativas ao PROCONVE para os veículos importados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-244-1998",
@@ -17753,6 +17813,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-386-2006",
+"norma": "Resolução CONAMA nº 386/2006",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2006,
+"ementa": "Altera o art. 18 da Resolução CONAMA nº 316, de 29 de outubro de 2002.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-388-2007",
 "norma": "Resolução CONAMA nº 388/2007",
 "tipo": "resolucao",
@@ -17823,6 +17895,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-4-1993",
+"norma": "Resolução CONAMA nº 4/1993",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1993,
+"ementa": "Dispõe sobre a obrigatoriedade do licenciamento ambiental para as atividades, obras, planos e projetos a serem instalados nas áreas de restinga.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-401-2008",
 "norma": "Resolução CONAMA nº 401/2008",
 "tipo": "resolucao",
@@ -17869,6 +17953,18 @@ window.CATALOGO_NORMAS = [
 "importador": "art2_cpt_inc11",
 "revogado": "art16_par1u"
 }
+},
+{
+"arquivo": "resolucao-conama-402-2008",
+"norma": "Resolução CONAMA nº 402/2008",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2008,
+"ementa": "Altera os artigos 11 e 12 da Resolução nº 335, de 3 de abril de 2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-404-2008",
@@ -18098,6 +18194,18 @@ window.CATALOGO_NORMAS = [
 "testes de ecotoxicidade": "art4_cpt_inc13",
 "zona de mistura": "art4_cpt_inc14"
 }
+},
+{
+"arquivo": "resolucao-conama-431-2011",
+"norma": "Resolução CONAMA nº 431/2011",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2011,
+"ementa": "Altera o art. 3º da Resolução nº 307, de 5 de julho de 2002, do Conselho Nacional do Meio Ambiente-CONAMA, estabelecendo nova classificação para o gesso.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-450-2012",
@@ -18449,6 +18557,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1991,
 "ementa": "Dispõe sobre a vedação da entrada no país de materiais residuais destinados à disposição final e incineração no Brasil.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-9-1988",
+"norma": "Resolução CONAMA nº 9/1988",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1988,
+"ementa": "Dispõe sobre a alteração da Resolução nº 7/87.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}

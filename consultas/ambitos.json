@@ -1,6 +1,16 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "resolucao-conama-1-1985": ["destilaria de alcool", "destilaria no pantanal", "pantanal matogrossense"],
+  "resolucao-conama-17-1984": ["vale dos dinossauros", "foz do rio mamanguape", "arie vale dos dinossauros"],
+  "resolucao-conama-17-1989": ["produto de fauna apreendido", "subproduto de fauna apreendido", "incineracao de produto de fauna"],
+  "resolucao-conama-241-1998": ["veiculo importado", "proconve", "importacao de veiculo"],
+  "resolucao-conama-9-1988": ["amianto", "asbesto"],
+  "resolucao-conama-11-1984": ["mata de santa genebra", "ilha do pinheirinho", "ilhas queimada pequena e queimada grande", "ilha do ameixal"],
+  "resolucao-conama-431-2011": ["residuo de construcao civil", "gesso", "classificacao de residuo de construcao"],
+  "resolucao-conama-402-2008": ["cemiterio", "licenciamento de cemiterio", "plano de encerramento de cemiterio"],
+  "resolucao-conama-4-1993": ["restinga", "licenciamento em restinga", "formacao nativa de restinga"],
+  "resolucao-conama-386-2006": ["crematorio", "sistema crematorio", "emissao de crematorio"],
   "resolucao-conama-3-1996": ["mata atlantica", "vegetacao remanescente de mata atlantica"],
   "resolucao-conama-8-1991": ["importacao de residuo", "transporte de residuo", "disposicao final de residuo", "incineracao"],
   "resolucao-conama-14-1986": ["pentaclorofenol", "pentaclorofenato de sodio", "transporte de pentaclorofenol", "estocagem de pentaclorofenol"],

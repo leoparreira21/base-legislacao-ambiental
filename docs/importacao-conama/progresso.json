@@ -2,7 +2,7 @@
   "fonte_pdf_sha256": "16f7d9311b4e96cdf849a0709b198ff43fd2d1f3afebd93026aa4499a2956cdf",
   "tabela_sha256": "8848971888bdf3d24ca1f7f5eca4918a5da8d4c3c9675545039ab94b97b58cc3",
   "base_commit": "f1f67a93c3a550cc72a35cfc2187fba7c032abb5",
-  "lote": 1,
+  "lote": 2,
   "ordens_incluidas": [
     1,
     2,
@@ -13,9 +13,19 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
   ],
-  "proxima_ordem": 11,
+  "proxima_ordem": 21,
   "total_tabela": 170,
   "fluxo": [
     "norma-para-markdown",
@@ -202,6 +212,325 @@
       ],
       "situacao": "vigente",
       "publicacao": "Boletim/MI de 25 de janeiro de 1985"
+    },
+    {
+      "order": 11,
+      "num": 1,
+      "year": 1985,
+      "start": 956,
+      "end": 956,
+      "slug": "resolucao-conama-1-1985",
+      "title": "Resolução CONAMA nº 1, de 5 de março de 1985",
+      "ementa": "Dispõe sobre a suspensão da concessão de licença para a implantação de novas destilarias de álcool nas bacias hidrográficas localizadas no Pantanal Matogrossense.",
+      "publicacao": "Publicada no Boletim de Serviço MDU, de 3 de maio de 1985",
+      "notas_editoriais": [
+        "141 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei",
+        "nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recursos",
+        "Naturais Renováveis – IBAMA.  As atribuições em matéria ambiental são atualmente do Ministério do",
+        "Meio Ambiente."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: conces- / são",
+        "Assinatura removida: PAULO NOGUEIRA NETO – Presidente do Conselho",
+        "Fecho/editorial removido: NOTA: Publicado no Boletim de Serviço nº 956, de 22/03/85, do Ministério do Interior.",
+        "Fecho/editorial removido: Republicado no Boletim de Serviço, de 03/05/85, do MDU.",
+        "Fecho/editorial removido: Este texto não substitui o publicado no Boletim de Serviço nº 2",
+        "Fecho/editorial removido: do MDU, de 3 de maio de 1985.",
+        "Notas editoriais de rodapé separadas: 141 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA.  As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "destilaria de alcool",
+        "destilaria no pantanal",
+        "pantanal matogrossense"
+      ],
+      "tags": [
+        "sucroalcooleira",
+        "combustivel",
+        "suspensao-licenca",
+        "bacia-hidrografica"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 12,
+      "num": 17,
+      "year": 1984,
+      "start": 62,
+      "end": 62,
+      "slug": "resolucao-conama-17-1984",
+      "title": "Resolução CONAMA nº 17, de 18 de dezembro de 1984",
+      "ementa": "Dispõe sobre a execução de procedimentos administrativos visando a implantação da Áreas de Relevante Interesse Ecológico – Vale dos Dinossauros e Manguezais da Foz de Rio Mamanguape/PB",
+      "publicacao": "Publicada no Boletim de Serviço/MI, de 25 de janeiro de 1985",
+      "notas_editoriais": [
+        "5  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990.",
+        "6  O Ministério do Interior foi extinto pela Lei nº 8.028, de 12 de abril de 1990."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: Es- / tado",
+        "Assinatura removida: PAULO NOGUEIRA NETO - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no Boletim de Serviço/MI, de 25 de janeiro de 1985.",
+        "Notas editoriais de rodapé separadas: 5  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990. 6  O Ministério do Interior foi extinto pela Lei nº 8.028, de 12 de abril de 1990."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "vale dos dinossauros",
+        "foz do rio mamanguape",
+        "arie vale dos dinossauros"
+      ],
+      "tags": [
+        "unidade-conservacao"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 13,
+      "num": 17,
+      "year": 1989,
+      "start": 334,
+      "end": 334,
+      "slug": "resolucao-conama-17-1989",
+      "title": "Resolução CONAMA nº 17, de 7 de dezembro de 1989",
+      "ementa": "Dispõe sobre a destinação de produtos e subprodutos não comestíveis de animais silvestres apreendidos pelo IBAMA.",
+      "publicacao": "Publicada no DOU, de 24 de janeiro de 1990, Seção 1, página 1742",
+      "notas_editoriais": [],
+      "avisos": [
+        "Assinatura removida: JOÃO ALVES FILHO - Presidente do Conselho",
+        "Assinatura removida: FERNANDO CÉSAR DE MOREIRA MESQUITA - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 24 de janeiro de 1990."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "produto de fauna apreendido",
+        "subproduto de fauna apreendido",
+        "incineracao de produto de fauna"
+      ],
+      "tags": [
+        "fauna",
+        "apreensao",
+        "destinacao-final"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 14,
+      "num": 241,
+      "year": 1998,
+      "start": 604,
+      "end": 604,
+      "slug": "resolucao-conama-241-1998",
+      "title": "Resolução CONAMA nº 241, de 30 de junho de 1998",
+      "ementa": "Dispõe sobre os prazos para o cumprimento das exigências relativas ao PROCONVE para os veículos importados.",
+      "publicacao": "Publicada no DOU nº 148, de 5 de agosto de 1998, Seção 1, página 43",
+      "notas_editoriais": [],
+      "avisos": [
+        "Assinatura removida: GUSTAVO KRAUSE GONÇALVES SOBRINHO - Presidente do Conselho",
+        "Assinatura removida: RAIMUNDO DEUSDARÁ FILHO - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 5 de agosto de 1998."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "veiculo importado",
+        "proconve",
+        "importacao de veiculo"
+      ],
+      "tags": [
+        "emissao-atmosferica",
+        "fonte-movel",
+        "prazo"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 15,
+      "num": 9,
+      "year": 1988,
+      "start": 702,
+      "end": 702,
+      "slug": "resolucao-conama-9-1988",
+      "title": "Resolução CONAMA nº 9, de 14 de dezembro de 1988",
+      "ementa": "Dispõe sobre a alteração da Resolução nº 7/87.",
+      "publicacao": "Publicada no DOU, de 11 de agosto de 1989, Seção 1, página 13660",
+      "notas_editoriais": [
+        "91  Decreto revogado pelo Decreto no 99.274, de 6 de junho de 1990.",
+        "92  A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela",
+        "Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recur-",
+        "sos Naturais Renováveis – IBAMA.  As atribuições em matéria ambiental são atualmente do Ministério",
+        "do Meio Ambiente."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: no- / venta",
+        "Assinatura removida: JOÃO ALVES FILHO - Presidente do Conselho",
+        "Assinatura removida: FERNANDO CÉSAR DE MOREIRA MESQUITA - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 11 de agosto de 1989.",
+        "Notas editoriais de rodapé separadas: 91  Decreto revogado pelo Decreto no 99.274, de 6 de junho de 1990. 92  A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recur- sos Naturais Renováveis – IBAMA.  As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "amianto",
+        "asbesto"
+      ],
+      "tags": [
+        "substancia-perigosa",
+        "prazo"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 16,
+      "num": 11,
+      "year": 1984,
+      "start": 60,
+      "end": 60,
+      "slug": "resolucao-conama-11-1984",
+      "title": "Resolução CONAMA nº 11, de 26 de setembro de 1984",
+      "ementa": "Dispõe sobre a execução de procedimentos administrativos visando a implantação das Áreas de Relevante Interesse Ecológico - Mata de Santa Genebra/SP, Ilha do Pinheirinho/ PR, llhas Queimada Pequena e Queimada Grande/SP e Ilha do Ameixal/SP",
+      "publicacao": "Publicada no Boletim de Serviço/MI, de 1º de novembro de 1984",
+      "notas_editoriais": [
+        "1  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990.",
+        "2  O Ministério do Interior foi extinto pela Lei nº 8.028, de 12 de abril de 1990."
+      ],
+      "avisos": [
+        "Assinatura removida: PAULO NOGUEIRA NETO - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no Boletim de Serviço/MI, de 1 de novembro",
+        "Fecho/editorial removido: de 1984.",
+        "Notas editoriais de rodapé separadas: 1  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990. 2  O Ministério do Interior foi extinto pela Lei nº 8.028, de 12 de abril de 1990."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "mata de santa genebra",
+        "ilha do pinheirinho",
+        "ilhas queimada pequena e queimada grande",
+        "ilha do ameixal"
+      ],
+      "tags": [
+        "unidade-conservacao"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 17,
+      "num": 431,
+      "year": 2011,
+      "start": 920,
+      "end": 920,
+      "slug": "resolucao-conama-431-2011",
+      "title": "Resolução CONAMA nº 431, de 24 de maio de 2011",
+      "ementa": "Altera o art. 3º da Resolução nº 307, de 5 de julho de 2002, do Conselho Nacional do Meio Ambiente-CONAMA, estabelecendo nova classificação para o gesso.",
+      "publicacao": "Publicada no DOU nº 99, de 25/05/2011, pág. 123",
+      "notas_editoriais": [],
+      "avisos": [
+        "Assinatura removida: IZABELLA TEIXEIRA - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU de 25/05/2011",
+        "Divisão de linha reunida: es- / tabelecendo"
+      ],
+      "uso": "norma",
+      "ambito": [
+        "residuo de construcao civil",
+        "gesso",
+        "classificacao de residuo de construcao"
+      ],
+      "tags": [
+        "residuo-construcao-civil",
+        "classificacao-residuo"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 18,
+      "num": 402,
+      "year": 2008,
+      "start": 1056,
+      "end": 1056,
+      "slug": "resolucao-conama-402-2008",
+      "title": "Resolução CONAMA nº 402, de  17 de novembro de 2008",
+      "ementa": "Altera os artigos 11 e 12 da Resolução nº 335, de 3 de abril de 2003.",
+      "publicacao": "Publicada no DOU nº 224, de  18 de novembro de 2008, Seção 1, página 66",
+      "notas_editoriais": [],
+      "avisos": [
+        "Assinatura removida: CARLOS MINC – Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de  18 de  novembro de 2008"
+      ],
+      "uso": "norma",
+      "ambito": [
+        "cemiterio",
+        "licenciamento de cemiterio",
+        "plano de encerramento de cemiterio"
+      ],
+      "tags": [
+        "cemiterio",
+        "plano-encerramento",
+        "licenciamento-ambiental"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 19,
+      "num": 4,
+      "year": 1993,
+      "start": 1084,
+      "end": 1084,
+      "slug": "resolucao-conama-4-1993",
+      "title": "Resolução CONAMA nº 4, de 31 de março de 1993",
+      "ementa": "Dispõe sobre a obrigatoriedade do licenciamento ambiental para as atividades, obras, planos e projetos a serem instalados nas áreas de restinga.",
+      "publicacao": "Publicada no DOU nº 195, de 13 de outubro de 1993, Seção 1, página 15264",
+      "notas_editoriais": [
+        "176  Lei revogada pela Lei nº 9.649, de 27 de maio de 1998",
+        "177  Resolução revogada pela Resolução CONAMA nº 303/02"
+      ],
+      "avisos": [
+        "Divisão de linha reunida: Reso- / lução",
+        "Divisão de linha reunida: disposi- / ções",
+        "Assinatura removida: FERNANDO COUTINHO JORGE - Presidente do Conselho",
+        "Assinatura removida: HUMBERTO CAVALCANTE LACERDA - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 13 de outubro de 1993",
+        "Divisão de linha reunida: am- / biental",
+        "Notas editoriais de rodapé separadas: 176  Lei revogada pela Lei nº 9.649, de 27 de maio de 1998 177  Resolução revogada pela Resolução CONAMA nº 303/02"
+      ],
+      "uso": "norma",
+      "ambito": [
+        "restinga",
+        "licenciamento em restinga",
+        "formacao nativa de restinga"
+      ],
+      "tags": [
+        "vegetacao-nativa",
+        "zona-costeira",
+        "licenciamento-ambiental"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 20,
+      "num": 386,
+      "year": 2006,
+      "start": 871,
+      "end": 871,
+      "slug": "resolucao-conama-386-2006",
+      "title": "Resolução CONAMA nº 386, de 27 de dezembro de 2006",
+      "ementa": "Altera o art. 18 da Resolução CONAMA nº 316, de 29 de outubro de 2002.",
+      "publicacao": "Publicada no DOU nº 249, de 29 de dezembro de 2006, Seção 1, página 665",
+      "notas_editoriais": [],
+      "avisos": [
+        "Assinatura removida: MARINA SILVA – Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 29 de dezembro de 2006"
+      ],
+      "uso": "norma",
+      "ambito": [
+        "crematorio",
+        "sistema crematorio",
+        "emissao de crematorio"
+      ],
+      "tags": [
+        "forno-crematorio",
+        "padrao-emissao",
+        "monitoramento-continuo"
+      ],
+      "situacao": "vigente"
     }
+  ],
+  "lotes_concluidos": [
+    1,
+    2
   ]
 }

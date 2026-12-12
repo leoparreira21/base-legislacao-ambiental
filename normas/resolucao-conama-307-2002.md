@@ -27,7 +27,7 @@ fonte: "PDF do texto compilado do portal do CONAMA (Word 2013, 7 páginas), com 
 
 > **Ementa:** Estabelece diretrizes, critérios e procedimentos para a gestão dos resíduos da construção civil.
 
-> **Atenção – texto compilado sem redações anteriores (observação do conversor):** o PDF do portal do CONAMA traz as redações anteriores tachadas, que não foram transcritas (decisão de 06/10/2026: a base guarda, por enquanto, só o texto em vigor). As normas alteradoras ([[resolucao-conama-348-2004|348/2004]], [[resolucao-conama-431-2011|431/2011]], [[resolucao-conama-448-2012|448/2012]] e [[resolucao-conama-469-2015|469/2015]]) ainda não estão na base; as marcas `#redacao-alterada`, `#incluido` e `#revogado` seguem as anotações do portal. Ver [[#notas-transcricao|Notas de transcrição]].
+> **Atenção – texto compilado sem redações anteriores (observação do conversor):** o PDF do portal do CONAMA traz as redações anteriores tachadas, que não foram transcritas (decisão de 06/10/2026: a base guarda, por enquanto, só o texto em vigor). As normas alteradoras ([[resolucao-conama-348-2004|348/2004]], [[resolucao-conama-431-2011#art1|431/2011]], [[resolucao-conama-448-2012|448/2012]] e [[resolucao-conama-469-2015|469/2015]]) ainda não estão na base; as marcas `#redacao-alterada`, `#incluido` e `#revogado` seguem as anotações do portal. Ver [[#notas-transcricao|Notas de transcrição]].
 
 **Correlações (quadro do portal do CONAMA)** {#correlacoes} Alterada pela Resolução nº 469/2015 (altera o inciso II do art. 3º e inclui os § 1º e 2º do art. 3º). Alterada pela Resolução nº 448/12 (altera os artigos 2º, 4º, 5º, 6º, 8º, 9º, 10 e 11 e revoga os artigos 7º, 12 e 13); Alterada pela Resolução nº 431/11 (alterados os incisos II e III do art. 3º); Alterada pela Resolução nº 348/04 (alterado o inciso IV do art. 3º);
 
@@ -69,7 +69,7 @@ Alterações: incisos IX a XII: nova redação dada pela [[resolucao-conama-448-
 - **Art. 2º, caput, inciso XII** {#art2_cpt_inc12} #incluido Gestão integrada de resíduos sólidos: conjunto de ações voltadas para a busca de soluções para os resíduos sólidos, de forma a considerar as dimensões política, econômica, ambiental, cultural e social, com controle social e sob a premissa do desenvolvimento sustentável. *(nova redação dada pela [[resolucao-conama-448-2012|Resolução 448/12]])*
 
 ###### Art. 3º {#art3}
-Alterações: inciso II: redação dada pela [[resolucao-conama-469-2015|Resolução 469/2015]] (antes, pela 431/2011); inciso III: redação dada pela [[resolucao-conama-431-2011|Resolução 431/2011]]; inciso IV: redação dada pela [[resolucao-conama-348-2004|Resolução 348/2004]]; §§ 1º e 2º: incluídos pela [[resolucao-conama-469-2015|Resolução 469/2015]]
+Alterações: inciso II: redação dada pela [[resolucao-conama-469-2015|Resolução 469/2015]] (antes, pela 431/2011); inciso III: redação dada pela [[resolucao-conama-431-2011#art1|Resolução 431/2011]]; inciso IV: redação dada pela [[resolucao-conama-348-2004|Resolução 348/2004]]; §§ 1º e 2º: incluídos pela [[resolucao-conama-469-2015|Resolução 469/2015]]
 
 **Art. 3º, caput** {#art3_cpt} Os resíduos da construção civil deverão ser classificados, para efeito desta Resolução, da seguinte forma:
 - **Art. 3º, caput, inciso I** {#art3_cpt_inc1} Classe A - são os resíduos reutilizáveis ou recicláveis como agregados, tais como:
@@ -77,7 +77,7 @@ Alterações: inciso II: redação dada pela [[resolucao-conama-469-2015|Resolu�
   - **Art. 3º, caput, inciso I, alínea "b"** {#art3_cpt_inc1_alib} de construção, demolição, reformas e reparos de edificações: componentes cerâmicos (tijolos, blocos, telhas, placas de revestimento etc.), argamassa e concreto;
   - **Art. 3º, caput, inciso I, alínea "c"** {#art3_cpt_inc1_alic} de processo de fabricação e/ou demolição de peças pré-moldadas em concreto (blocos, tubos, meio-fios etc.) produzidas nos canteiros de obras;
 - **Art. 3º, caput, inciso II** {#art3_cpt_inc2} #redacao-alterada Classe B - são os resíduos recicláveis para outras destinações, tais como plásticos, papel, papelão, metais, vidros, madeiras, embalagens vazias de tintas imobiliárias e gesso; *(Redação dada pela [[resolucao-conama-469-2015|Resolução nº 469/2015]]).*
-- **Art. 3º, caput, inciso III** {#art3_cpt_inc3} #redacao-alterada Classe C - são os resíduos para os quais não foram desenvolvidas tecnologias ou aplicações economicamente viáveis que permitam a sua reciclagem ou recuperação; *(Redação dada pela [[resolucao-conama-431-2011|Resolução n° 431/11]]).*
+- **Art. 3º, caput, inciso III** {#art3_cpt_inc3} #redacao-alterada Classe C - são os resíduos para os quais não foram desenvolvidas tecnologias ou aplicações economicamente viáveis que permitam a sua reciclagem ou recuperação; *(Redação dada pela [[resolucao-conama-431-2011#art1|Resolução n° 431/11]]).*
 - **Art. 3º, caput, inciso IV** {#art3_cpt_inc4} #redacao-alterada Classe D - são resíduos perigosos oriundos do processo de construção, tais como tintas, solventes, óleos e outros ou aqueles contaminados ou prejudiciais à saúde oriundos de demolições, reformas e reparos de clínicas radiológicas, instalações industriais e outros, bem como telhas e demais objetos e materiais que contenham amianto ou outros produtos nocivos à saúde. *(Redação dada pela [[resolucao-conama-348-2004|Resolução n° 348/04]]).*
 
 **Art. 3º, § 1º** {#art3_par1} #incluido No âmbito dessa resolução consideram-se embalagens vazias de tintas imobiliárias, aquelas cujo recipiente apresenta apenas filme seco de tinta em seu revestimento interno, sem acúmulo de resíduo de tinta líquida. *(Redação dada pela [[resolucao-conama-469-2015|Resolução nº 469/2015]])*
@@ -179,7 +179,7 @@ Montado a partir das anotações e do quadro "Correlações" do portal do CONAMA
 | Norma | Dispositivos | Tipo |
 |---|---|---|
 | [[resolucao-conama-348-2004|Resolução 348/2004]] | [[#art3_cpt_inc4|Art. 3º, inciso IV]] | nova redação |
-| [[resolucao-conama-431-2011|Resolução 431/2011]] | [[#art3_cpt_inc2|Art. 3º, inciso II]] (redação intermediária, substituída pela 469/2015); [[#art3_cpt_inc3|Art. 3º, inciso III]] | nova redação |
+| [[resolucao-conama-431-2011#art1|Resolução 431/2011]] | [[#art3_cpt_inc2|Art. 3º, inciso II]] (redação intermediária, substituída pela 469/2015); [[#art3_cpt_inc3|Art. 3º, inciso III]] | nova redação |
 | [[resolucao-conama-448-2012|Resolução 448/2012]] | [[#art2_cpt_inc9|Art. 2º, incisos IX e X]]; [[#art4_cpt|Art. 4º, caput e § 1º]]; [[#art5_cpt|Art. 5º, caput]] (suprime os incisos I e II da redação original); [[#art6_cpt|Art. 6º, caput e incisos I e III]]; [[#art8|Art. 8º, caput e §§ 1º e 2º]]; [[#art9_cpt|Art. 9º, caput]]; [[#art10|Art. 10, caput e incisos I e IV]]; [[#art11_cpt|Art. 11, caput]] | nova redação |
 | [[resolucao-conama-448-2012|Resolução 448/2012]] | [[#art2_cpt_inc11|Art. 2º, incisos XI e XII]]; [[#art11_par1u|Art. 11, parágrafo único]] | inclusão |
 | [[resolucao-conama-448-2012|Resolução 448/2012]] | [[#art7|Art. 7º]]; [[#art12|Art. 12]]; [[#art13|Art. 13]] | revogação |
@@ -212,3 +212,5 @@ Fonte: PDF do texto compilado do portal do CONAMA (Word 2013, 7 páginas), envia
 - Anotações em grafias diferentes: "(nova redação dada pela Resolução 448/12)", "(Redação dada pela Resolução nº 469/2015)", "(Redação dada pela Resolução n° 431/11)" (com "°" em vez de "º"); mantidas.
 
 Pontos do original (mantidos): preâmbulo, "Decreto nº 99.274, de 6 de julho de 1990" (o decreto é de 6 de junho de 1990 — provável erro do texto); art. 2º, VIII, "submeter um resíduo à operações"; art. 2º, X, "riscos a saúde pública"; art. 3º, § 1º, "dessa resolução"; art. 3º, § 2º, "destinação ambientalmente adequados". "infra-estrutura" (arts. 2º, IV, e 3º, I, "a") está partido em fim de linha no PDF e foi transcrito com hífen, na grafia anterior ao Acordo Ortográfico. Os números dos incisos saem numa linha separada na extração ("I" / "- Resíduos ..."); foram reunidos ao texto.
+
+- Conferência de 12/12/2026: a Resolução CONAMA nº 431/2011 foi transcrita a partir da página 920 do LivroConama.pdf. O inciso III do art. 3º foi conferido; no inciso II, mantém-se a redação posterior da 469/2015. A indicação anterior de que todas as alteradoras estavam ausentes deve ser lida com essa atualização.
