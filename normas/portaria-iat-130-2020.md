@@ -9,6 +9,8 @@ ano: 2020
 data_assinatura: 2020-05-05
 ementa: "Define usos de recursos hídricos considerados insignificantes e dispensados de outorga (ementa descritiva do conversor)."
 situacao: vigente
+orgao: Instituto Água e Terra - IAT
+publicacao: "Diário Oficial do Estado do Paraná nº 10.681, de 7 de maio de 2020, p. 92"
 texto: "transcrição do PDF fornecido; relações conferidas no acervo em 2026-11-10"
 regulamenta: []
 regulamentado_por: []
@@ -18,7 +20,7 @@ revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-estadual-9957-2014]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-9433-1997]]", "[[portaria-aguasparana-6-2014]]", "[[resolucao-ana-1940-2017]]", "[[resolucao-cnrh-16-2001]]", "[[resolucao-sema-39-2004]]", "[[resolucao-sema-52-2009]]"]
 tags: ["dispensa", "efluente", "licenciamento-ambiental", "outorga", "recurso-hidrico", "uso-insignificante"]
-fonte: "PDF fornecido: portaria IAT 130 2020.pdf; Sistema de Informações Ambientais / portal de legislação do Paraná (não substitui o Diário Oficial)."
+fonte: "PDF fornecido: portaria IAT 130 2020.pdf; Sistema de Informações Ambientais / portal de legislação do Paraná (não substitui o Diário Oficial). Conferida em 12/12/2026 contra o PDF do Diário Oficial nº 10.681, de 07/05/2020, p. 92, enviado por Leo."
 ---
 
 # Portaria IAT nº 130/2020
@@ -88,3 +90,5 @@ Everton Luiz da Costa Souza Diretor Presidente do Instituto Água e Terra
 - Art. 4º: preservado ‘entre em vigor’; cláusula genérica de revogação não aplicada automaticamente.
 
 - Relação com a [[instrucao-normativa-iat-6-2023]]: a IN trata do mesmo tema e tem cláusula genérica de revogação, com vigência diferida em 180 dias. Nenhuma revogação tácita foi aplicada automaticamente; confrontar os critérios e a data do processo antes de usar esta Portaria.
+
+- Conferência com o Diário Oficial (12/12/2026): o texto bate palavra por palavra com a publicação no DIOE nº 10.681, de 7 de maio de 2020, p. 92 (matéria nº 37752/2020), enviada por Leo junto com a [[portaria-iat-131-2020|Portaria IAT nº 131/2020]]. A publicação não traz súmula; a ementa continua descritiva.
