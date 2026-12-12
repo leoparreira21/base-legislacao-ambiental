@@ -1,6 +1,8 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "resolucao-sedest-32-2022": ["outorga", "integracao outorga licenciamento", "outorga previa", "declaracao de uso independente de outorga", "anuencia previa de poco"],
+  "portaria-iat-131-2020": ["uso insignificante", "declaracao de uso insignificante", "anuencia previa de poco", "perfuracao de poco", "processamento eletronico"],
   "resolucao-conama-362-2005": [
    "oleo lubrificante",
    "oleo lubrificante usado",

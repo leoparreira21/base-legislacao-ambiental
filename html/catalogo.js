@@ -15459,12 +15459,32 @@ window.CATALOGO_NORMAS = [
 "norma": "Portaria IAT nº 130/2020",
 "tipo": "portaria",
 "esfera": "estadual",
-"orgao": "",
+"orgao": "Instituto Água e Terra - IAT",
 "ano": 2020,
 "ementa": "Define usos de recursos hídricos considerados insignificantes e dispensados de outorga (ementa descritiva do conversor).",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iat-131-2020",
+"norma": "Portaria IAT nº 131/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra - IAT",
+"ano": 2020,
+"ementa": "Estabelece critérios para o processamento eletrônico dos requerimentos de declarações de usos insignificantes de recursos hídricos e de anuência prévia para perfuração de poços (ementa descritiva do conversor).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agua-subterranea": "",
+"anuencia": "",
+"captacao": "",
+"fiscalizacao": "",
+"poco": "",
+"recurso-hidrico": "",
+"uso-insignificante": ""
+}
 },
 {
 "arquivo": "portaria-iat-143-2021",
@@ -18968,6 +18988,37 @@ window.CATALOGO_NORMAS = [
 "parcelamento": "art3_cpt_inc9",
 "relatório ambiental preliminar (rap)": "art3_cpt_inc10",
 "relatório de detalhamento dos programas ambientais (rdpa)": "art3_cpt_inc11"
+}
+},
+{
+"arquivo": "resolucao-sedest-32-2022",
+"norma": "Resolução SEDEST nº 32/2022",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Desenvolvimento Sustentável e do Turismo - SEDEST",
+"ano": 2022,
+"ementa": "Estabelece procedimentos para a integração entre procedimentos de licenciamento ambiental e de Outorga para uso de recursos hídricos no território paranaense.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"agua-subterranea": "",
+"anuencia": "",
+"captacao": "",
+"dispensa": "",
+"efluente": "",
+"lac": "",
+"licenca-vencida": "",
+"licenciamento-ambiental": "",
+"licenciamento-bifasico": "",
+"licenciamento-monofasico": "",
+"licenciamento-trifasico": "",
+"outorga": "",
+"outorga-previa": "",
+"poco": "",
+"recurso-hidrico": "",
+"regularizacao": "",
+"renovacao": "",
+"uso-insignificante": ""
 }
 },
 {
