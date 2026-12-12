@@ -2,7 +2,7 @@
   "fonte_pdf_sha256": "16f7d9311b4e96cdf849a0709b198ff43fd2d1f3afebd93026aa4499a2956cdf",
   "tabela_sha256": "8848971888bdf3d24ca1f7f5eca4918a5da8d4c3c9675545039ab94b97b58cc3",
   "base_commit": "f1f67a93c3a550cc72a35cfc2187fba7c032abb5",
-  "lote": 3,
+  "lote": 4,
   "ordens_incluidas": [
     1,
     2,
@@ -33,9 +33,19 @@
     27,
     28,
     29,
-    30
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
   ],
-  "proxima_ordem": 31,
+  "proxima_ordem": 41,
   "total_tabela": 170,
   "fluxo": [
     "norma-para-markdown",
@@ -868,11 +878,358 @@
         "unidade-conservacao"
       ],
       "situacao": "vigente"
+    },
+    {
+      "order": 31,
+      "num": 268,
+      "year": 2000,
+      "start": 469,
+      "end": 469,
+      "slug": "resolucao-conama-268-2000",
+      "title": "Resolução CONAMA nº 268, de 14 de setembro de 2000",
+      "ementa": "Estabelece método alternativo para monitoramento de ruído de motociclo.",
+      "publicacao": "Publicada no DOU nº 237, de 11 de dezembro de 2000, Seção 1, página 29",
+      "notas_editoriais": [],
+      "avisos": [
+        "Divisão de linha reunida: per- / mite",
+        "Divisão de linha reunida: po- / dem",
+        "Assinatura removida: JOSÉ SARNEY FILHO - Presidente do Conselho",
+        "Assinatura removida: JOSÉ CARLOS CARVALHO - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 11 de dezembro de 2000."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "ruido de motocicleta",
+        "motociclo",
+        "metodo alternativo de ruido"
+      ],
+      "tags": [
+        "ruido",
+        "fonte-movel",
+        "metodo-analise"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 32,
+      "num": 3,
+      "year": 1988,
+      "start": 94,
+      "end": 94,
+      "slug": "resolucao-conama-3-1988",
+      "title": "Resolução CONAMA nº 3, de 16 de março de 1988",
+      "ementa": "Dispõe sobre a constituição de mutirões ambientais.",
+      "publicacao": "Publicada no DOU, de 16 de novembro de 1988, Seção 1, página 22123",
+      "notas_editoriais": [
+        "17  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: Ecológi- / cas",
+        "Divisão de linha reunida: cons- / tituição",
+        "Divisão de linha reunida: Ambien- / tal",
+        "Divisão de linha reunida: partici- / pantes",
+        "Assinatura removida: JOÃO ALVES FILHO - Presidente do Conselho",
+        "Assinatura removida: BEN HUR LUTTEMBARK BATALHA - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 16 de novembro de 1988.",
+        "Notas editoriais de rodapé separadas: 17  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "mutirao ambiental",
+        "fiscalizacao por entidade civil",
+        "entidade ambientalista"
+      ],
+      "tags": [
+        "fiscalizacao",
+        "participacao-publica",
+        "unidade-conservacao"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 33,
+      "num": 11,
+      "year": 1989,
+      "start": 65,
+      "end": 65,
+      "slug": "resolucao-conama-11-1989",
+      "title": "Resolução CONAMA nº 11, de 14 de setembro de 1989",
+      "ementa": "Dispõe sobre a criação da Área de Relevante Interesse Ecológico dos Arquipélagos das Cagarras/RJ",
+      "publicacao": "Publicada no DOU, de 18 de dezembro de 1989, Seção 1, página 23405",
+      "notas_editoriais": [
+        "9  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: ex- / tensão",
+        "Divisão de linha reunida: equipamen- / tos",
+        "Divisão de linha reunida: con- / siderar",
+        "Assinatura removida: JOÃO ALVES FILHO - Presidente do Conselho",
+        "Assinatura removida: FERNANDO CÉSAR DE MORAES MESQUITA - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 18 de dezembro de 1989.",
+        "Divisão de linha reunida: Eco- / lógico",
+        "Notas editoriais de rodapé separadas: 9  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "arquipelago das cagarras",
+        "ilhas cagarras",
+        "arie cagarras"
+      ],
+      "tags": [
+        "unidade-conservacao"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 34,
+      "num": 300,
+      "year": 2002,
+      "start": 147,
+      "end": 147,
+      "slug": "resolucao-conama-300-2002",
+      "title": "Resolução CONAMA nº 300, de 20 de março de 2002",
+      "ementa": "Complementa os casos passíveis de autorização de corte previstos no art. 2º da Resolução nº 278, de 24 de maio de 2001.",
+      "publicacao": "Publicada no DOU nº 81, de 29 de abril de 2002, Seção 1, página 174",
+      "notas_editoriais": [],
+      "avisos": [
+        "Divisão de linha reunida: ambien- / tal",
+        "Assinatura removida: JOSÉ CARLOS CARVALHO - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 29 de abril de 2002",
+        "Divisão de linha reunida: pre- / vistos"
+      ],
+      "uso": "norma",
+      "ambito": [
+        "especie da flora ameacada",
+        "corte de especie ameacada",
+        "exploracao eventual de flora"
+      ],
+      "tags": [
+        "mata-atlantica",
+        "especie-ameacada",
+        "autorizacao-florestal"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 35,
+      "num": 421,
+      "year": 2010,
+      "start": 918,
+      "end": 918,
+      "slug": "resolucao-conama-421-2010",
+      "title": "Resolução CONAMA nº 421, de 03 de fevereiro de 2010",
+      "ementa": "Dispõe sobre revisão e atualização da Resolução CONA- MA nº 344, de 25 de março de 2004.",
+      "publicacao": "Publicada no DOU nº 24, de 04/02/2010, pág. 74",
+      "notas_editoriais": [],
+      "avisos": [
+        "Assinatura removida: CARLOS MINC  - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no 04/02/2010"
+      ],
+      "uso": "norma",
+      "ambito": [
+        "dragagem",
+        "material a ser dragado",
+        "sedimento dragado"
+      ],
+      "tags": [
+        "dragagem",
+        "valor-orientador",
+        "prazo"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 36,
+      "num": 286,
+      "year": 2001,
+      "start": 1088,
+      "end": 1088,
+      "slug": "resolucao-conama-286-2001",
+      "title": "Resolução CONAMA nº 286, de 30 de agosto de 2001",
+      "ementa": "Dispõe sobre o licenciamento ambiental de empreendimentos nas regiões endêmicas de malária.",
+      "publicacao": "Publicada no DOU nº 239, de 17 de dezembro de 2001, Seção 1, página 223",
+      "notas_editoriais": [
+        "180  Corrigida a data da Resolução nº 1/86, por trazer erro no original."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: Reso- / luções",
+        "Divisão de linha reunida: re- / giões",
+        "Divisão de linha reunida: en- / caminhada",
+        "Assinatura removida: JOSÉ SARNEY FILHO - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 17 de dezembro de 2001.",
+        "Divisão de linha reunida: empreendi- / mentos",
+        "Notas editoriais de rodapé separadas: 180  Corrigida a data da Resolução nº 1/86, por trazer erro no original."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "regiao endemica de malaria",
+        "malaria",
+        "licenciamento em area endemica"
+      ],
+      "tags": [
+        "licenciamento-ambiental",
+        "vetor"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 37,
+      "num": 319,
+      "year": 2002,
+      "start": 1017,
+      "end": 1017,
+      "slug": "resolucao-conama-319-2002",
+      "title": "Resolução CONAMA nº 319, de 4 de dezembro de 2002",
+      "ementa": "Dá nova redação a dispositivos da Resolução CONAMA nº 273/00, de 29 de novembro de 2000, que dispõe sobre a prevenção e controle da poluição em postos de combustíveis e serviços.",
+      "publicacao": "Publicada no DOU nº 245, de 19 de dezembro de 2002, Seção 1, páginas 224-225",
+      "notas_editoriais": [
+        "166  Portaria revogada pela Portaria MMA nº 499, de 18 de dezembro de 2002."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: ju- / nho",
+        "Assinatura removida: JOSÉ CARLOS CARVALHO - Presidente do Conselho",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 19 de dezembro de 2002.",
+        "Notas editoriais de rodapé separadas: 166  Portaria revogada pela Portaria MMA nº 499, de 18 de dezembro de 2002."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "posto de combustivel",
+        "sasc",
+        "certificado de conformidade de tanque"
+      ],
+      "tags": [
+        "posto-combustivel",
+        "tanque-armazenamento",
+        "laudo-tecnico"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 38,
+      "num": 240,
+      "year": 1998,
+      "start": 122,
+      "end": 122,
+      "slug": "resolucao-conama-240-1998",
+      "title": "Resolução CONAMA nº 240, de 16 de abril de 1998",
+      "ementa": "Determina a suspensão das atividades madeireiras na Mata Atlântica do Estado da Bahia.",
+      "publicacao": "Publicada no DOU nº 73, de 17 de abril de 1998, Seção 1, página 94",
+      "notas_editoriais": [],
+      "avisos": [
+        "Divisão de linha reunida: pre- / vistas",
+        "Divisão de linha reunida: Ambien- / tais",
+        "Divisão de linha reunida: ex- / ploração",
+        "Assinatura removida: GUSTAVO KRAUSE GONÇALVES SOBRINHO - Presidente do Conselho",
+        "Assinatura removida: RAIMUNDO DEUSDARÁ FILHO - Secretário-Executivo",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 17 de abril de 1998."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "atividade madeireira na bahia",
+        "mata atlantica da bahia",
+        "extracao madeireira na bahia"
+      ],
+      "tags": [
+        "mata-atlantica",
+        "industria-madeira",
+        "suspensao-atividade"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 39,
+      "num": 9,
+      "year": 1987,
+      "start": 931,
+      "end": 931,
+      "slug": "resolucao-conama-9-1987",
+      "title": "Resolução CONAMA nº 9, de 3 de dezembro de 1987",
+      "ementa": "Dispõe sobre a realização de Audiências Públicas no processo de licenciamento ambiental.",
+      "publicacao": "Publicada no DOU, de 5 de julho de 1990, Seção 1, página 12945",
+      "notas_editoriais": [
+        "137  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990."
+      ],
+      "avisos": [
+        "Divisão de linha reunida: corres- / pondência",
+        "Assinatura removida: JOSÉ A. LUTZENBERGER - Presidente do Conselho",
+        "Fecho/editorial removido: TÂNIA MARIA TONEL MUNHOZ - Secretária Executiva",
+        "Fecho/editorial removido: NOTA: Resolução aprovada na 15ª Reunião Ordinária do CONAMA, porém só foi re-",
+        "Fecho/editorial removido: ferendada pelo Presidente do Conselho por ocasião da 24ª Reunião realizada em 28 de",
+        "Fecho/editorial removido: junho de 1990.",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 5 de julho de 1990.",
+        "Notas editoriais de rodapé separadas: 137  Decreto revogado pelo Decreto nº 99.274, de 6 de junho de 1990."
+      ],
+      "uso": "dispositivo",
+      "ambito": [],
+      "tags": [
+        "audiencia-publica",
+        "participacao-publica",
+        "licenciamento-ambiental"
+      ],
+      "situacao": "vigente"
+    },
+    {
+      "order": 40,
+      "num": 11,
+      "year": 1990,
+      "start": 150,
+      "end": 150,
+      "slug": "resolucao-conama-11-1990",
+      "title": "Resolução CONAMA nº 11, de 6 de dezembro de 1990",
+      "ementa": "Dispõe sobre a revisão e elaboração de planos de manejo e licenciamento ambiental da Mata Atlântica",
+      "publicacao": "Publicada no DOU, de 28 de dezembro de 1990, Seção 1, página 25541",
+      "notas_editoriais": [
+        "31  Decreto revogado pelo Decreto nº 750, de 10 de fevereiro de 1993."
+      ],
+      "avisos": [
+        "Assinatura removida: Considerando que o objetivo maior dos Decretos do Excelentíssimo Senhor Presidente da",
+        "Fecho/editorial removido: República e conseqüentes Portarias do IBAMA sobre as medidas para evitar a degradação",
+        "Fecho/editorial removido: florestal do Brasil, incluindo-se os remanescentes finais da Mata Atlântica;",
+        "Fecho/editorial removido: Considerando que os órgãos ambientais estaduais têm encontrado dificuldades de interpretar",
+        "Fecho/editorial removido: o alcance das restrições de exploração, notadamente no tocante a fiscalização de exploração",
+        "Fecho/editorial removido: das florestas Atlânticas e sistemas secundários cujos termos estão pouco claros.",
+        "Fecho/editorial removido: Considerando que os critérios ora em uso para elaboração de Planos de Manejo e Licen-",
+        "Fecho/editorial removido: ciamento de Operação Florestal são pouco objetivos e inadequados ao processo de desenvol-",
+        "Fecho/editorial removido: vimento sustentado, resolve:",
+        "Fecho/editorial removido: Art. 1º Determinar ao IBAMA que para os efeitos da legislação conceitue e defina áreas de",
+        "Fecho/editorial removido: ocorrência de “florestas nativas”, “formações florestais sucessoras nativas de Mata Atlântica”,",
+        "Fecho/editorial removido: “vegetação nativa de Mata Atlântica” e “formações florestais”.",
+        "Fecho/editorial removido: Art. 2º Determinar ao IBAMA que institua um Grupo de Trabalho com o objetivo de ela-",
+        "Fecho/editorial removido: borar uma proposta de Anteprojeto de Lei regulamentando o § 4º do art. 225 da Constituição",
+        "Fecho/editorial removido: Federal, no que se refere a Mata Atlântica.",
+        "Fecho/editorial removido: Parágrafo único. Na composição do Grupo de Trabalho a que se refere o caput deste artigo",
+        "Fecho/editorial removido: deve se garantir a participação efetiva das Unidades Federadas, interessadas especialmente",
+        "Fecho/editorial removido: dos Estados da Zona Costeira, e da Sociedade Civil.",
+        "Fecho/editorial removido: Art. 3º Recomendar ao IBAMA que reveja os critérios para elaboração de Planos de Manejo",
+        "Fecho/editorial removido: e demais Autorizações de Exploração Florestal.",
+        "Fecho/editorial removido: Art. 4º Estabelecer o prazo máximo de 180 (cento e oitenta) dias para apresentação dos",
+        "Fecho/editorial removido: resultados dos trabalhos ao CONAMA, assim como, o Plano de Ação Fiscalizadora que o IBA-",
+        "Fecho/editorial removido: MA vem empreendendo para assegurar o cumprimento dos dispositivos legais de proteção da",
+        "Fecho/editorial removido: Mata Atlântica.",
+        "Fecho/editorial removido: Art. 5º Esta Resolução entra em vigor na data de sua publicação.",
+        "Assinatura removida: JOSÉ A. LUTZENBERGER - Presidente do Conselho",
+        "Fecho/editorial removido: TÂNIA MARIA TONELLI MUNHOZ - Secretária Executiva",
+        "Fecho/editorial removido: Este texto não substitui o publicado no DOU, de 28 de dezembro de 1990.",
+        "Notas editoriais de rodapé separadas: 31  Decreto revogado pelo Decreto nº 750, de 10 de fevereiro de 1993."
+      ],
+      "uso": "norma",
+      "ambito": [
+        "mata atlantica",
+        "plano de manejo de mata atlantica",
+        "exploracao de floresta nativa"
+      ],
+      "tags": [
+        "mata-atlantica",
+        "plano-manejo",
+        "manejo-florestal"
+      ],
+      "situacao": "vigente"
     }
   ],
   "lotes_concluidos": [
     1,
     2,
-    3
+    3,
+    4
   ]
 }

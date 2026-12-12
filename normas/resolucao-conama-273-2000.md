@@ -65,11 +65,11 @@ Considerando a insuficiência e ineficácia de capacidade de resposta frente a e
 
 ###### Art. 3º {#art3}
 Tags: #redacao-alterada
-Alterações: [[resolucao-conama-319-2002|Resolução CONAMA nº 319/2002]] (nova redação do caput e do parágrafo único)
+Alterações: [[resolucao-conama-319-2002#art1|Resolução CONAMA nº 319/2002]] (nova redação do caput e do parágrafo único)
 
-**Art. 3º, caput** {#art3_cpt} Os equipamentos e sistemas destinados ao armazenamento e a distribuição de combustíveis automotivos, assim como sua montagem e instalação, deverão ser avaliados quanto à sua conformidade, no âmbito do Sistema Brasileiro de Avaliação da Conformidade. (nova redação dada pela Resolução nº 319/02)
+**Art. 3º, caput** {#art3_cpt} Os equipamentos e sistemas destinados ao armazenamento e a distribuição de combustíveis automotivos, assim como sua montagem e instalação, deverão ser avaliados quanto à sua conformidade, no âmbito do Sistema Brasileiro de Avaliação da Conformidade. #redacao-alterada *(Redação dada pela [[resolucao-conama-319-2002#art1|Resolução CONAMA nº 319/2002]])*
 
-**Art. 3º, parágrafo único** {#art3_par1u} Previamente à entrada em operação e com periodicidade não superior a cinco anos, os equipamentos e sistemas, a que se refere o caput deste artigo deverão ser testados e ensaiados para a comprovação da inexistência de falhas ou vazamentos, segundo procedimentos padronizados, de forma a possibilitar a avaliação de sua conformidade, no âmbito do Sistema Brasileiro de Avaliação da Conformidade. (nova redação dada pela Resolução nº 319/02)
+**Art. 3º, parágrafo único** {#art3_par1u} Previamente à entrada em operação e com periodicidade não superior a cinco anos, os equipamentos e sistemas, a que se refere o caput deste artigo deverão ser testados e ensaiados para a comprovação da inexistência de falhas ou vazamentos, segundo procedimentos padronizados, de forma a possibilitar a avaliação de sua conformidade, no âmbito do Sistema Brasileiro de Avaliação da Conformidade. #redacao-alterada *(Redação dada pela [[resolucao-conama-319-2002#art1|Resolução CONAMA nº 319/2002]])*
 
 ###### Art. 4º {#art4}
 
@@ -146,11 +146,11 @@ Alterações: [[resolucao-conama-276-2001|Resolução CONAMA nº 276/2001]] (pra
 
 ###### Art. 9º {#art9}
 Tags: #redacao-alterada
-Alterações: [[resolucao-conama-319-2002|Resolução CONAMA nº 319/2002]] (nova redação do caput e do parágrafo único)
+Alterações: [[resolucao-conama-319-2002#art1|Resolução CONAMA nº 319/2002]] (nova redação do caput e do parágrafo único)
 
-**Art. 9º, caput** {#art9_cpt} Os Certificados de conformidade, no âmbito do Sistema Brasileiro de Avaliação da Conformidade, referidos no [[#art3|art. 3º]], terão sua exigibilidade em vigor a partir de 1° de janeiro de 2004 para postos revendedores e 1° de julho de 2004 para os demais estabelecimentos. (nova redação dada pela Resolução nº 319/02)
+**Art. 9º, caput** {#art9_cpt} Os Certificados de conformidade, no âmbito do Sistema Brasileiro de Avaliação da Conformidade, referidos no [[#art3|art. 3º]], terão sua exigibilidade em vigor a partir de 1° de janeiro de 2004 para postos revendedores e 1° de julho de 2004 para os demais estabelecimentos. #redacao-alterada *(Redação dada pela [[resolucao-conama-319-2002#art1|Resolução CONAMA nº 319/2002]])*
 
-**Art. 9º, parágrafo único** {#art9_par1u} Até 31 de dezembro de 2003 para postos revendedores e até 30 de junho de 2004 para os demais estabelecimentos, o órgão ambiental competente, responsável pela emissão das licenças, poderá exigir, em substituição aos certificados mencionados no caput deste artigo, laudos técnicos, atestando que a fabricação, montagem e instalação dos equipamentos e sistemas e testes aludidos nesta Resolução, estão em conformidade com as normas técnicas exigidas pela ABNT e, na ausência destas, por regulamentos técnicos do Sistema Brasileiro de Avaliação da Conformidade, ou por diretrizes definidas pelo órgão ambiental competente. (nova redação dada pela Resolução nº 319/02)
+**Art. 9º, parágrafo único** {#art9_par1u} Até 31 de dezembro de 2003 para postos revendedores e até 30 de junho de 2004 para os demais estabelecimentos, o órgão ambiental competente, responsável pela emissão das licenças, poderá exigir, em substituição aos certificados mencionados no caput deste artigo, laudos técnicos, atestando que a fabricação, montagem e instalação dos equipamentos e sistemas e testes aludidos nesta Resolução, estão em conformidade com as normas técnicas exigidas pela ABNT e, na ausência destas, por regulamentos técnicos do Sistema Brasileiro de Avaliação da Conformidade, ou por diretrizes definidas pelo órgão ambiental competente. #redacao-alterada *(Redação dada pela [[resolucao-conama-319-2002#art1|Resolução CONAMA nº 319/2002]])*
 
 ###### Art. 10 {#art10}
 
@@ -204,3 +204,13 @@ Modelo de formulário de cadastro de postos revendedores, postos de abasteciment
 - Remissão: o art. 12 cita o Decreto nº 3.179/1999, revogado pelo Decreto nº 6.514/2008 (na base).
 - Remissão provavelmente errada do original: o art. 5º, II, "f", cita os equipamentos e sistemas "previstos no art. 4º desta Resolução", mas quem trata de equipamentos e sistemas (certificação) é o art. 3º; o art. 4º trata das licenças. Mantido como no original e ligado ao art. 4º.
 - Anexo I (formulário de cadastro): tipo 1, não transcrito.
+
+## Conferência da alteradora de 2002
+
+Observação do conversor: o art. 1º da [[resolucao-conama-319-2002#art1|Resolução CONAMA nº 319/2002]], incluído no lote CONAMA 04, foi cotejado com os arts. 3º e 9º e respectivos parágrafos únicos já compilados. As datas de 2003 e 2004 são históricas; os IDs e a redação atual foram preservados.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivos | Efeito conferido |
+|---|---|---|
+| [[resolucao-conama-319-2002#art1|Resolução CONAMA nº 319/2002]] | [[#art3|Art. 3º]] e [[#art9|art. 9º]], caputs e parágrafos únicos | Nova redação já incorporada, agora vinculada ao art. 1º da alteradora. |

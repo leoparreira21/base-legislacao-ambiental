@@ -16997,6 +16997,30 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-11-1989",
+"norma": "Resolução CONAMA nº 11/1989",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1989,
+"ementa": "Dispõe sobre a criação da Área de Relevante Interesse Ecológico dos Arquipélagos das Cagarras/RJ",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-11-1990",
+"norma": "Resolução CONAMA nº 11/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre a revisão e elaboração de planos de manejo e licenciamento ambiental da Mata Atlântica",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-12-1989",
 "norma": "Resolução CONAMA nº 12/1989",
 "tipo": "resolucao",
@@ -17197,6 +17221,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-240-1998",
+"norma": "Resolução CONAMA nº 240/1998",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1998,
+"ementa": "Determina a suspensão das atividades madeireiras na Mata Atlântica do Estado da Bahia.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-241-1998",
 "norma": "Resolução CONAMA nº 241/1998",
 "tipo": "resolucao",
@@ -17228,6 +17264,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1998,
 "ementa": "Exclui item do anexo 10 da Resolução CONAMA nº 23, de 12 de dezembro de 1996",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-268-2000",
+"norma": "Resolução CONAMA nº 268/2000",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2000,
+"ementa": "Estabelece método alternativo para monitoramento de ruído de motociclo.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -17318,6 +17366,30 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-286-2001",
+"norma": "Resolução CONAMA nº 286/2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2001,
+"ementa": "Dispõe sobre o licenciamento ambiental de empreendimentos nas regiões endêmicas de malária.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-3-1988",
+"norma": "Resolução CONAMA nº 3/1988",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1988,
+"ementa": "Dispõe sobre a constituição de mutirões ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-3-1996",
 "norma": "Resolução CONAMA nº 3/1996",
 "tipo": "resolucao",
@@ -17325,6 +17397,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1996,
 "ementa": "Define vegetação remanescente de Mata Atlântica, com vistas à aplicação de Decreto nº 750, de 10 de fevereiro de 1993.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-300-2002",
+"norma": "Resolução CONAMA nº 300/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Complementa os casos passíveis de autorização de corte previstos no art. 2º da Resolução nº 278, de 24 de maio de 2001.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -17463,6 +17547,18 @@ window.CATALOGO_NORMAS = [
 "residuo-industrial": "",
 "sancao": ""
 }
+},
+{
+"arquivo": "resolucao-conama-319-2002",
+"norma": "Resolução CONAMA nº 319/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Dá nova redação a dispositivos da Resolução CONAMA nº 273/00, de 29 de novembro de 2000, que dispõe sobre a prevenção e controle da poluição em postos de combustíveis e serviços.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-348-2004",
@@ -18196,6 +18292,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-421-2010",
+"norma": "Resolução CONAMA nº 421/2010",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2010,
+"ementa": "Dispõe sobre revisão e atualização da Resolução CONA- MA nº 344, de 25 de março de 2004.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-424-2010",
 "norma": "Resolução CONAMA nº 424/2010",
 "tipo": "resolucao",
@@ -18665,6 +18773,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1991,
 "ementa": "Dispõe sobre a vedação da entrada no país de materiais residuais destinados à disposição final e incineração no Brasil.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-9-1987",
+"norma": "Resolução CONAMA nº 9/1987",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1987,
+"ementa": "Dispõe sobre a realização de Audiências Públicas no processo de licenciamento ambiental.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
