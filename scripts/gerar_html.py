@@ -696,7 +696,13 @@ body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"
 main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
 header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
 header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
-.situacao{display:inline-block;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border-radius:4px;padding:2px 8px;margin-bottom:8px}
+.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
+.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
+.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
+.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
+.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
 .barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
 .barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
 .barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
@@ -758,6 +764,15 @@ JS = """
   // O estado fica no próprio botão (data-estado): a página salva pelo navegador
   // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
   // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var situacao=document.getElementById('situacao');
+  if(situacao){
+    var painel=document.getElementById('detalhes-revogacao');
+    situacao.addEventListener('click',function(){
+      var aberto=situacao.getAttribute('aria-expanded')!=='true';
+      situacao.setAttribute('aria-expanded',String(aberto));
+      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
+    });
+  }
   var btn=document.getElementById('alternar');
   var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
   function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
@@ -815,8 +830,27 @@ JS = """
 """
 
 
-def pagina(titulo, cabecalho, corpo, fm, titulo_id=None):
-    situacao = '<div class="situacao">Revogada</div>' if fm.get('situacao') == 'revogada' else ''
+def pagina(titulo, cabecalho, corpo, fm, titulo_id=None, nomes=None, existentes=None, texto_fonte=''):
+    situacao = ''
+    if fm.get('situacao') == 'revogada':
+        nomes, existentes = nomes or {}, existentes or set()
+        referencias = re.findall(r'\[\[([^\]|]+)(?:\|([^\]]+))?\]\]', fm.get('revogado_por', ''))
+        itens = []
+        for alvo, rotulo in referencias:
+            slug, _, fragmento = alvo.partition('#')
+            alias = re.search(r'\[\[' + re.escape(alvo) + r'\|([^\]]+)\]\]', texto_fonte)
+            nome = rotulo or nomes.get(slug) or (alias.group(1) if alias else slug.replace('-', ' '))
+            nome = html.escape(nome)
+            if slug in existentes:
+                href = html.escape(slug + '.html' + ('#' + fragmento if fragmento else ''), quote=True)
+                itens.append(f'<a href="{href}">{nome}</a>')
+            else:
+                itens.append(f'{nome} (norma não disponível na base)')
+        detalhe = 'Revogada por: ' + '; '.join(itens) + '.' if itens else 'Norma revogadora não informada na base.'
+        situacao = ('<button class="situacao" id="situacao" type="button" aria-expanded="false" '
+                    'aria-controls="detalhes-revogacao">Revogada</button>'
+                    '<div class="revogacao-painel" id="detalhes-revogacao" inert>'
+                    f'<div class="revogacao-conteudo"><p>{detalhe}</p></div></div>')
     cab = ''.join(f'<p class="ementa">{c}</p>' for c in cabecalho)
     if not cab and fm.get('ementa'):
         cab = f'<p class="ementa">{html.escape(fm["ementa"])}</p>'
@@ -965,6 +999,7 @@ def main():
         anexos[f.stem] = (mae, f'anexo{numero_anexo(f.stem)}')
         por_mae.setdefault(mae, []).append((f, corpo))
 
+    nomes = {f.stem: ler_frontmatter(f.read_text(encoding='utf-8'))[0].get('norma', f.stem) for f in paginas}
     itens, catalogo = [], []
     for f in paginas:
         fm, corpo = ler_frontmatter(f.read_text(encoding='utf-8'))
@@ -977,7 +1012,7 @@ def main():
             marcar_pais(raiz_a)
             encaixar_anexo(raiz, f.stem, anexos[fa.stem][1], raiz_a)
         titulo_html = conv.inline(titulo) if titulo else html.escape(fm.get('norma') or f.stem)
-        (saida / f'{f.stem}.html').write_text(pagina(titulo_html, cabecalho, render(raiz), fm, getattr(raiz, 'id_titulo', None)), encoding='utf-8')
+        (saida / f'{f.stem}.html').write_text(pagina(titulo_html, cabecalho, render(raiz), fm, getattr(raiz, 'id_titulo', None), nomes, existentes, corpo), encoding='utf-8')
         if f.parent.name == 'normas':
             itens.append((f.stem, fm.get('norma') or f.stem, fm.get('ementa', '')))
         if f.parent.name != 'comentarios':
