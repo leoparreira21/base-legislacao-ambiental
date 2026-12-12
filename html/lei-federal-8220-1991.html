@@ -12,7 +12,13 @@ body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"
 main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
 header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
 header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
-.situacao{display:inline-block;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border-radius:4px;padding:2px 8px;margin-bottom:8px}
+.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
+.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
+.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
+.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
+.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
 .barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
 .barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
 .barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
@@ -71,7 +77,7 @@ code{font-size:.85em}
 </head>
 <body>
 <main>
-<header><div class="situacao">Revogada</div><h1 id="lei-federal-8220-1991">Lei Federal nº 8.220, de 4 de setembro de 1991</h1><p class="ementa"><strong>Ementa:</strong> Dispõe sobre a obrigatoriedade de abertura de concurso   de projetos arquitetônicos para edifícios públicos do governo federal e dá   outras providências.</p><p class="ementa">1</p><p class="ementa">LEI Nº. 8.220, DE 4 DE SETEMBRO DE 1991</p><p class="ementa">Dispõe sobre a obrigatoriedade de abertura de concurso de projetos arquitetônicos para edifícios públicos do governo federal e dá outras providências.</p><p class="ementa"><strong>O PRESIDENTE DA REPÚBLICA</strong></p><p class="ementa">Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:</p></header>
+<header><button class="situacao" id="situacao" type="button" aria-expanded="false" aria-controls="detalhes-revogacao">Revogada</button><div class="revogacao-painel" id="detalhes-revogacao" inert><div class="revogacao-conteudo"><p>Norma revogadora não informada na base.</p></div></div><h1 id="lei-federal-8220-1991">Lei Federal nº 8.220, de 4 de setembro de 1991</h1><p class="ementa"><strong>Ementa:</strong> Dispõe sobre a obrigatoriedade de abertura de concurso   de projetos arquitetônicos para edifícios públicos do governo federal e dá   outras providências.</p><p class="ementa">1</p><p class="ementa">LEI Nº. 8.220, DE 4 DE SETEMBRO DE 1991</p><p class="ementa">Dispõe sobre a obrigatoriedade de abertura de concurso de projetos arquitetônicos para edifícios públicos do governo federal e dá outras providências.</p><p class="ementa"><strong>O PRESIDENTE DA REPÚBLICA</strong></p><p class="ementa">Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:</p></header>
 <div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
 <details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="cpt" id="art1_cpt"><p class="texto">Nenhum projeto arquitetônico, para edificação de edifícios públicos da Administração Federal direta, indireta e fundações mantidas pela União, será levada a efeito sem abertura de concurso a profissionais registrados nos conselhos regionais específicos.</p></div></div></details><details class="art" id="art2"><summary>Art. 2º</summary><div class="corpo"><div class="cpt" id="art2_cpt"><p class="texto">Excetuam-se os projetos arquitetônicos, feitos por profissionais dos quadros oficiais das repartições do Governo Federal, arquitetos ou engenheiros, registrados nos conselhos regionais da categoria.</p></div></div></details><details class="art" id="art3"><summary>Art. 3º</summary><div class="corpo"><div class="cpt" id="art3_cpt"><p class="texto">As comissões julgadoras serão integradas, obrigatoriamente, por um representante do Conselho Federal de Engenharia e Arquitetura e Agronomia.</p></div></div></details><details class="art" id="art4"><summary>Art. 4º</summary><div class="corpo"><div class="cpt" id="art4_cpt"><p class="texto">Haverá ampla divulgação do concurso de projetos pelos órgãos de comunicação social da Administração Federal.</p></div></div></details><details class="art" id="art5"><summary>Art. 5º</summary><div class="corpo"><div class="cpt" id="art5_cpt"><p class="texto">Esta lei entra em vigor na data de sua publicação.</p></div></div></details><details class="art" id="art6"><summary>Art. 6º</summary><div class="corpo"><div class="cpt" id="art6_cpt"><p class="texto">Revogam-se as disposições em contrário.</p></div></div></details><details class="disp" id="fecho"><summary title="Fecho">Fecho</summary><div class="corpo"><p class="texto">Brasília, 4 de setembro de 1991; 170º. da Independência e 103º. da República.</p><p>FERNANDO COLLOR</p><p>Jarbas Passarinho</p></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p>Fonte: repositório <a href="https://github.com/leoparreira21/ctresb-leis">ctresb-leis</a>, commit <code>15eb09b618f</code>, arquivo <code>federal/leis-ordinarias/1991/lei-8220-1991-09-04.md</code>. Texto convertido pelo ctresb a partir de https://normas.leg.br/?urn=urn:lex:br:federal:lei:1991-09-04;8220; versão do texto: original. Importado por <code>scripts/importar_ctresb.py</code>, sem revisão contra a publicação oficial.</p><p><strong>Texto original.</strong> Esta é a redação publicada, sem as alterações posteriores. Se a norma foi alterada, o texto não está atualizado.</p><p><strong>IDs e rótulos</strong> gerados pelo script a partir dos rótulos do texto. Os trechos de alteração de outras normas entre aspas e os rótulos repetidos ficaram sem ID. Tags temáticas não se aplicam a estas normas.</p><p>Mudanças feitas na importação: IDs LexML: 6 artigos, 6 dispositivos; situacao: revogada (ctresb); frontmatter e título no padrão da base.</p></div></details>
 </main>
@@ -80,6 +86,15 @@ code{font-size:.85em}
   // O estado fica no próprio botão (data-estado): a página salva pelo navegador
   // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
   // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var situacao=document.getElementById('situacao');
+  if(situacao){
+    var painel=document.getElementById('detalhes-revogacao');
+    situacao.addEventListener('click',function(){
+      var aberto=situacao.getAttribute('aria-expanded')!=='true';
+      situacao.setAttribute('aria-expanded',String(aberto));
+      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
+    });
+  }
   var btn=document.getElementById('alternar');
   var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
   function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
