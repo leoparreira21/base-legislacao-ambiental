@@ -19,7 +19,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]", "[[decreto-federal-99274-1990]]", "[[portaria-mma-452-2011]]", "[[resolucao-conama-362-2005]]", "[[lei-federal-9605-1998]]", "[[decreto-federal-6514-2008]]"]
-tags: [oleo-lubrificante, residuo-perigoso, logistica-reversa, cadastro-tecnico-federal, relatorio, sancao]
+tags: ["oleo-lubrificante", "residuo-perigoso", "logistica-reversa", "cadastro-tecnico-federal", "relatorio", "sancao"]
 fonte: "PDF do portal do CONAMA (2 páginas, GPL Ghostscript 9.05; \"Esse texto não substitui o publicado no DOU nº 46, de 07 de março de 2012\"), enviado por Leo em 11/12/2026"
 texto: original
 ---
@@ -98,7 +98,6 @@ texto: original
 
 **Art. 3º, caput** {#art3_cpt} Ficam revogados os [[resolucao-conama-362-2005#anexo1|Anexos I]] e [[resolucao-conama-362-2005#anexo2|II]] da [[resolucao-conama-362-2005|Resolução nº 362, de 2005, do CONAMA]].
 
-**Assinatura** {#assinatura} IZABELLA TEIXEIRA - Presidente do Conselho
 
 ---
 
@@ -121,3 +120,7 @@ Erros e grafias do original, mantidos:
 - Art. 22 (nova redação): "Lei nº 9.605, 12 de fevereiro de 1998", sem "de" antes da data, como na redação original da 362/2005.
 - A redação nova do art. 9º não tem ponto final antes de "” (NR)".
 - Os pontilhados foram reduzidos a uma linha de pontos por trecho omitido.
+
+Conferência em 12/12/2026 contra resCONAMA 450 2012.pdf (2 páginas), convertido e revisado novamente. Os arts. 1º a 3º e os blocos de nova redação correspondem ao PDF; mantidos os IDs e a compilação já aplicada à Resolução CONAMA 362/2005. Palavras coladas e a expressão “de 1993” no quadro editorial foram mantidas por constarem na própria imagem, conforme o README.
+
+Na revisão de 12/12/2026, fecho e assinatura foram retirados do corpo para cumprir o contrato de transcrição limpa; datas e dados de publicação permanecem nos metadados.

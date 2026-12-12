@@ -1,6 +1,10 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "resolucao-conama-508-2025": ["unidade de conservacao", "zona de amortecimento", "licenciamento no entorno de unidade de conservacao", "ciencia ao orgao gestor de unidade de conservacao"],
+  "resolucao-conama-473-2015": ["unidade de conservacao", "zona de amortecimento", "licenciamento no entorno de unidade de conservacao"],
+  "lei-estadual-18730-2016": ["lavagem de veiculo", "cisterna", "captacao de agua da chuva"],
+  "portaria-iat-17-2025": ["recuperacao de area degradada", "restauracao ecologica", "prad", "projeto de recuperacao de area degradada"],
   "resolucao-sedest-32-2022": ["outorga", "integracao outorga licenciamento", "outorga previa", "declaracao de uso independente de outorga", "anuencia previa de poco"],
   "portaria-iat-131-2020": ["uso insignificante", "declaracao de uso insignificante", "anuencia previa de poco", "perfuracao de poco", "processamento eletronico"],
   "resolucao-conama-362-2005": [
@@ -789,12 +793,7 @@
    "transporte de produtos perigosos",
    "carga perigosa"
   ],
-  "portaria-iat-224-2020": [
-   "gerenciamento de risco",
-   "pgr",
-   "substancia perigosa",
-   "risco de acidente"
-  ],
+  "portaria-iat-224-2020": ["gerenciamento de risco", "pgr", "substancia perigosa", "risco de acidente"],
   "portaria-iat-86-2023": [
    "drone",
    "aeromodelismo",

@@ -16,8 +16,8 @@ alterado_por: []
 revoga: ["[[portaria-iap-7-1998]]"]
 revogado_por: ["[[portaria-iap-202-2016]]"]
 cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-6674-2002]]", "[[decreto-estadual-77-2007]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10233-1992]]", "[[lei-estadual-12493-1999]]", "[[resolucao-cema-50-2005]]"]
-tags: [armazenamento-residuo, autorizacao-ambiental, coprocessamento, dispensa, gerador, transporte-residuos, incineracao, laudo-tecnico, parecer-tecnico, prazo, publicacao, relatorio, renovacao, residuo-perigoso, residuo-solido, taxa-ambiental, uso-agricola-efluente]
-fonte: "SIA – Sistema de Informações Ambientais do Estado do Paraná (impressão em 4 páginas, com o aviso \"O texto abaixo não substitui o publicado no Diário Oficial\"), PDF enviado por Leo. Sem data e número do DIOE."
+tags: ["armazenamento-residuo", "autorizacao-ambiental", "coprocessamento", "dispensa", "transporte-residuos", "incineracao", "laudo-tecnico", "parecer-tecnico", "prazo", "relatorio", "residuo-perigoso", "residuo-solido", "taxa-ambiental", "uso-agricola", "tratamento-residuo", "disposicao-final", "residuo-outro-estado"]
+fonte: "Portaria_IAP_224_2007.md fornecido por Leo; revisão de formato e comparação integral com o texto já existente na base em 12/12/2026. Publicação indicada no MD: 14/12/2007, cadastro SIA código 2025. PDF desta norma não foi fornecido."
 ---
 
 # Portaria IAP nº 224, de 05 de dezembro de 2007 {#portaria-iap-224-2007}
@@ -100,9 +100,7 @@ fonte: "SIA – Sistema de Informações Ambientais do Estado do Paraná (impres
 
 **Art. 14, caput** {#art14_cpt} Esta Portaria entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário e a Portaria nº 007/98/IAP/GP.
 
-**Fecho** {#fecho} Curitiba, 05 de dezembro de 2007.
 
-**Assinatura** {#assinatura} Vitor Hugo Ribeiro Burko – Diretor Presidente do Instituto Ambiental do Paraná
 
 ## Relação com outras normas {#relacao-outras-normas}
 
@@ -122,3 +120,6 @@ O texto foi mantido exatamente como publicado. Os pontos abaixo são do original
 - Art. 11: a composição nominal da Câmara Técnica (coordenação, substituta e técnicos) é do original e foi mantida no mesmo dispositivo.
 - A Portaria IAP 007/98 (revogada pelo art. 14) não está na base: o link fica pendente.
 
+Revisão em 12/12/2026: conferência do Markdown fornecido contra os dispositivos da base, mantendo IDs e a situação revogada pela Portaria IAP 202/2016. Sem novo PDF para esta portaria: as decisões de fidelidade permanecem limitadas ao MD recebido; fecho, assinatura e metadados editoriais não integram o texto normativo.
+
+Na revisão de 12/12/2026, fecho e assinatura foram retirados do corpo para cumprir o contrato de transcrição limpa; datas e dados de publicação permanecem nos metadados.

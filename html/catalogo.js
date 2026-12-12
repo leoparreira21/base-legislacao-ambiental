@@ -8045,6 +8045,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-estadual-16242-2009",
+"norma": "Lei Estadual nº 16.242/2009",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2009,
+"ementa": "Cria o Instituto das Águas do Paraná, conforme especifica e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art1_cpt",
+"revogado": "art1_cpt",
+"incluido": "art4_cpt_inc14"
+}
+},
+{
 "arquivo": "lei-estadual-16346-2009",
 "norma": "Lei Estadual nº 16.346/2009",
 "tipo": "lei",
@@ -8071,6 +8087,18 @@ window.CATALOGO_NORMAS = [
 "sistema-gerenciamento-riscos": "",
 "tac": ""
 }
+},
+{
+"arquivo": "lei-estadual-18730-2016",
+"norma": "Lei Estadual nº 18.730/2016",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2016,
+"ementa": "Dispõe sobre a obrigatoriedade de instalação de cisternas em todos os estabelecimentos que especifica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "lei-estadual-20070-2019",
@@ -15132,25 +15160,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios para exigência e emissão de Autorizações Ambientais para as Atividades de Gerenciamento de Resíduos Sólidos.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {
-"armazenamento-residuo": "",
-"autorizacao-ambiental": "",
-"coprocessamento": "",
-"dispensa": "",
-"gerador": "",
-"transporte-residuos": "",
-"incineracao": "",
-"laudo-tecnico": "",
-"parecer-tecnico": "",
-"prazo": "",
-"publicacao": "",
-"relatorio": "",
-"renovacao": "",
-"residuo-perigoso": "",
-"residuo-solido": "",
-"taxa-ambiental": "",
-"uso-agricola-efluente": ""
-}
+"temas": {}
 },
 {
 "arquivo": "portaria-iap-232-1998",
@@ -15508,6 +15518,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-17-2025",
+"norma": "Portaria IAT nº 17/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Estabelecer procedimentos para elaboração, análise, aprovação, execução e monitoramento de Projetos de Recuperação de Áreas Degradadas ou Alteradas - PRADs em ecossistemas terrestres.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-iat-204-2020",
 "norma": "Portaria IAT nº 204/2020",
 "tipo": "portaria",
@@ -15557,15 +15579,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Exige relatório de auditoria específica do Programa de Gerenciamento de Riscos – PGR (ementa descritiva do conversor).",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {
-"armazenamento-residuo": "",
-"auditoria": "",
-"infracao-ambiental": "",
-"pgr": "",
-"prazo": "",
-"recurso-hidrico": "",
-"risco-ambiental": ""
-}
+"temas": {}
 },
 {
 "arquivo": "portaria-iat-33-2022",
@@ -17987,14 +18001,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 9º, 16, 19, 20, 21 e 22, e acrescenta o art. 24-A à Resolução nº 362, de 23 de junho de 2005, do Conselho Nacional do Meio Ambiente-CONAMA, que dispõe sobre recolhimento, coleta e destinação final de óleo lubrificante usado ou contaminado.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {
-"oleo-lubrificante": "",
-"residuo-perigoso": "",
-"logistica-reversa": "",
-"cadastro-tecnico-federal": "",
-"relatorio": "",
-"sancao": ""
-}
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-458-2013",
@@ -18021,6 +18028,18 @@ window.CATALOGO_NORMAS = [
 "uso alternativo do solo": "art2_cpt_inc6",
 "empreendimentos de infraestrutura": "art2_cpt_inc7"
 }
+},
+{
+"arquivo": "resolucao-conama-473-2015",
+"norma": "Resolução CONAMA nº 473/2015",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2015,
+"ementa": "Prorroga os prazos previstos no §2º do art. 1º e inciso III do art. 5º da Resolução nº 428, de 17 de dezembro de 2010, que dispõe no âmbito do licenciamento ambiental sobre a autorização do órgão responsável pela administração da Unidade de Conservação (UC), de que trata o § 3º do artigo 36 da Lei nº 9.985 de 18 de julho de 2000, bem como sobre a ciência do órgão responsável pela administração da UC no caso de licenciamento ambiental de empreendimentos não sujeitos a EIA-RIMA e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-481-2017",
@@ -18164,6 +18183,18 @@ window.CATALOGO_NORMAS = [
 "partículas totais em suspensão - pts": "art2_cpt_inc8",
 "índice de qualidade do ar - iqar": "art2_cpt_inc9"
 }
+},
+{
+"arquivo": "resolucao-conama-508-2025",
+"norma": "Resolução CONAMA nº 508/2025",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2025,
+"ementa": "Dispõe sobre a alteração do art. 5º da Resolução Conama nº 428, de 17 de dezembro de 2010, que trata de ciência do órgão responsável pela administração da unidade de conservação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-513-2026",
@@ -18750,7 +18781,7 @@ window.CATALOGO_NORMAS = [
 "esfera": "estadual",
 "orgao": "Secretaria de Estado do Desenvolvimento Sustentável - SEDEST",
 "ano": 2025,
-"ementa": "Define critérios para o Controle da Qualidade do Ar como um dos instrumentos básicos da gestão ambiental para proteção da saúde e bem estar da população e melhoria da qualidade de vida, com o objetivo de permitir o desenvolvimento econômico e social do Estado do Paraná de forma ambientalmente segura.",
+"ementa": "Definir critérios para o Controle da Qualidade do Ar como um dos instrumentos básicos da gestão ambiental para proteção da saúde e bem estar da população e melhoria da qualidade de vida, com o objetivo de permitir o desenvolvimento econômico e social do Estado do Paraná de forma ambientalmente segura.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
