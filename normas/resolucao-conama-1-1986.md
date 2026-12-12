@@ -20,6 +20,7 @@ revogado_por: []
 cita: ["[[decreto-federal-88351-1983]]"]
 tags: [aeroporto, app, audiencia-publica, carvao-vegetal, efluente, estudo-impacto-ambiental, impacto-ambiental, incluido, licenciamento-ambiental, medida-mitigadora, mineracao, monitoramento, porto, prazo, redacao-alterada, revogado]
 fonte: "PDF da publicação Resoluções do CONAMA (Licenciamento Ambiental – Normas e procedimentos, 4 páginas, com o tachado das redações anteriores), enviado por Leo. O PDF diz: \"Este texto não substitui o publicado no DOU, de 17 de fevereiro de 1986\"."
+regulamentado_por: ["[[resolucao-conama-9-1987]]"]
 ---
 
 # Resolução CONAMA nº 1, de 23 de janeiro de 1986 {#resolucao-conama-1-1986}

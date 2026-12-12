@@ -6098,7 +6098,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra - IAT",
 "ano": 2025,
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Unidade de Gerenciamento de Lodo (UGL) e para o uso agrícola de lodo de esgoto higienizado e produtos derivados processados no estado do Paraná.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "licenca-ampliacao": "",
@@ -16900,6 +16900,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-1-1985",
+"norma": "Resolução CONAMA nº 1/1985",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1985,
+"ementa": "Dispõe sobre a suspensão da concessão de licença para a implantação de novas destilarias de álcool nas bacias hidrográficas localizadas no Pantanal Matogrossense.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-1-1986",
 "norma": "Resolução CONAMA nº 1/1986",
 "tipo": "resolucao",
@@ -16961,6 +16973,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-11-1984",
+"norma": "Resolução CONAMA nº 11/1984",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1984,
+"ementa": "Dispõe sobre a execução de procedimentos administrativos visando a implantação das Áreas de Relevante Interesse Ecológico - Mata de Santa Genebra/SP, Ilha do Pinheirinho/ PR, llhas Queimada Pequena e Queimada Grande/SP e Ilha do Ameixal/SP",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-11-1986",
 "norma": "Resolução CONAMA nº 11/1986",
 "tipo": "resolucao",
@@ -16968,6 +16992,42 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1986,
 "ementa": "Dispõe sobre alterações na Resolução no 1/86",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-11-1989",
+"norma": "Resolução CONAMA nº 11/1989",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1989,
+"ementa": "Dispõe sobre a criação da Área de Relevante Interesse Ecológico dos Arquipélagos das Cagarras/RJ",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-11-1990",
+"norma": "Resolução CONAMA nº 11/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre a revisão e elaboração de planos de manejo e licenciamento ambiental da Mata Atlântica",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-12-1989",
+"norma": "Resolução CONAMA nº 12/1989",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1989,
+"ementa": "Dispõe sobre a proibição de atividades em Área de Relevante Interesse Ecológico que afetem o ecossistema.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -16992,6 +17052,42 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1986,
 "ementa": "Dispõe sobre o referendo à Resolução no 5/85.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-16-1993",
+"norma": "Resolução CONAMA nº 16/1993",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1993,
+"ementa": "Dispõe sobre a obrigatoriedade de licenciamento ambiental para as especificações, fabricação, comercialização, e distribuição de novos combustíveis, e da outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-17-1984",
+"norma": "Resolução CONAMA nº 17/1984",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1984,
+"ementa": "Dispõe sobre a execução de procedimentos administrativos visando a implantação da Áreas de Relevante Interesse Ecológico – Vale dos Dinossauros e Manguezais da Foz de Rio Mamanguape/PB",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-17-1989",
+"norma": "Resolução CONAMA nº 17/1989",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1989,
+"ementa": "Dispõe sobre a destinação de produtos e subprodutos não comestíveis de animais silvestres apreendidos pelo IBAMA.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -17125,6 +17221,42 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-240-1998",
+"norma": "Resolução CONAMA nº 240/1998",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1998,
+"ementa": "Determina a suspensão das atividades madeireiras na Mata Atlântica do Estado da Bahia.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-241-1998",
+"norma": "Resolução CONAMA nº 241/1998",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1998,
+"ementa": "Dispõe sobre os prazos para o cumprimento das exigências relativas ao PROCONVE para os veículos importados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-242-1998",
+"norma": "Resolução CONAMA nº 242/1998",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1998,
+"ementa": "Dispõe sobre limites de emissão de material particulado para veículo leve comercial e limite máximo de ruído emitido por veículos com características especiais para uso fora de estradas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-244-1998",
 "norma": "Resolução CONAMA nº 244/1998",
 "tipo": "resolucao",
@@ -17132,6 +17264,30 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1998,
 "ementa": "Exclui item do anexo 10 da Resolução CONAMA nº 23, de 12 de dezembro de 1996",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-268-2000",
+"norma": "Resolução CONAMA nº 268/2000",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2000,
+"ementa": "Estabelece método alternativo para monitoramento de ruído de motociclo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-27-1986",
+"norma": "Resolução CONAMA nº 27/1986",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1986,
+"ementa": "Dispõe sobre a execução de procedimentos administrativos visando a inclusão de Reserva Ecológica do IBGE na ARIE Capetinga – Taquara no Distrito Federal.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -17198,6 +17354,42 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-281-2001",
+"norma": "Resolução CONAMA nº 281/2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2001,
+"ementa": "Dispõe sobre modelos de publicação de pedidos de licenciamento",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-286-2001",
+"norma": "Resolução CONAMA nº 286/2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2001,
+"ementa": "Dispõe sobre o licenciamento ambiental de empreendimentos nas regiões endêmicas de malária.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-3-1988",
+"norma": "Resolução CONAMA nº 3/1988",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1988,
+"ementa": "Dispõe sobre a constituição de mutirões ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-3-1996",
 "norma": "Resolução CONAMA nº 3/1996",
 "tipo": "resolucao",
@@ -17205,6 +17397,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1996,
 "ementa": "Define vegetação remanescente de Mata Atlântica, com vistas à aplicação de Decreto nº 750, de 10 de fevereiro de 1993.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-300-2002",
+"norma": "Resolução CONAMA nº 300/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Complementa os casos passíveis de autorização de corte previstos no art. 2º da Resolução nº 278, de 24 de maio de 2001.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -17343,6 +17547,30 @@ window.CATALOGO_NORMAS = [
 "residuo-industrial": "",
 "sancao": ""
 }
+},
+{
+"arquivo": "resolucao-conama-319-2002",
+"norma": "Resolução CONAMA nº 319/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Dá nova redação a dispositivos da Resolução CONAMA nº 273/00, de 29 de novembro de 2000, que dispõe sobre a prevenção e controle da poluição em postos de combustíveis e serviços.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-348-2004",
+"norma": "Resolução CONAMA nº 348/2004",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2004,
+"ementa": "Altera a Resolução CONAMA nº 307, de 5 de julho de 2002, incluindo o amianto na classe de resíduos perigosos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-357-2005",
@@ -17753,6 +17981,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-386-2006",
+"norma": "Resolução CONAMA nº 386/2006",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2006,
+"ementa": "Altera o art. 18 da Resolução CONAMA nº 316, de 29 de outubro de 2002.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-388-2007",
 "norma": "Resolução CONAMA nº 388/2007",
 "tipo": "resolucao",
@@ -17823,6 +18063,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-4-1993",
+"norma": "Resolução CONAMA nº 4/1993",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1993,
+"ementa": "Dispõe sobre a obrigatoriedade do licenciamento ambiental para as atividades, obras, planos e projetos a serem instalados nas áreas de restinga.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-401-2008",
 "norma": "Resolução CONAMA nº 401/2008",
 "tipo": "resolucao",
@@ -17869,6 +18121,18 @@ window.CATALOGO_NORMAS = [
 "importador": "art2_cpt_inc11",
 "revogado": "art16_par1u"
 }
+},
+{
+"arquivo": "resolucao-conama-402-2008",
+"norma": "Resolução CONAMA nº 402/2008",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2008,
+"ementa": "Altera os artigos 11 e 12 da Resolução nº 335, de 3 de abril de 2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-404-2008",
@@ -18028,6 +18292,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-421-2010",
+"norma": "Resolução CONAMA nº 421/2010",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2010,
+"ementa": "Dispõe sobre revisão e atualização da Resolução CONA- MA nº 344, de 25 de março de 2004.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-424-2010",
 "norma": "Resolução CONAMA nº 424/2010",
 "tipo": "resolucao",
@@ -18035,6 +18311,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 2010,
 "ementa": "Revoga o parágrafo único do art. 16 da Resolução CONAMA nº 401/2008.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-426-2010",
+"norma": "Resolução CONAMA nº 426/2010",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2010,
+"ementa": "Altera o art. 5º e o art. 12 da Resolução CONAMA nº 418, de 2009, estabelecendo novos prazos para o Plano de Controle da Poluição Veicular e o Programa de Inspeção e Manutenção de Veículos em Uso.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -18098,6 +18386,18 @@ window.CATALOGO_NORMAS = [
 "testes de ecotoxicidade": "art4_cpt_inc13",
 "zona de mistura": "art4_cpt_inc14"
 }
+},
+{
+"arquivo": "resolucao-conama-431-2011",
+"norma": "Resolução CONAMA nº 431/2011",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2011,
+"ementa": "Altera o art. 3º da Resolução nº 307, de 5 de julho de 2002, do Conselho Nacional do Meio Ambiente-CONAMA, estabelecendo nova classificação para o gesso.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-450-2012",
@@ -18226,6 +18526,18 @@ window.CATALOGO_NORMAS = [
 "uso em solos": "art2_cpt_inc26",
 "unidade de gerenciamento de lodo (ugl)": "art2_cpt_inc27"
 }
+},
+{
+"arquivo": "resolucao-conama-5-1985",
+"norma": "Resolução CONAMA nº 5/1985",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1985,
+"ementa": "Dispõe sobre o licenciamento das atividades de transporte, estocagem e uso de pentaclorofenol e pentaclorofenato de sódio",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-5-1988",
@@ -18442,6 +18754,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-6-1991",
+"norma": "Resolução CONAMA nº 6/1991",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1991,
+"ementa": "Dispõe sobre o tratamento de resíduos sólidos provenientes de estabelecimentos de saúde, portos e aeroportos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-8-1991",
 "norma": "Resolução CONAMA nº 8/1991",
 "tipo": "resolucao",
@@ -18449,6 +18773,42 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1991,
 "ementa": "Dispõe sobre a vedação da entrada no país de materiais residuais destinados à disposição final e incineração no Brasil.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-9-1987",
+"norma": "Resolução CONAMA nº 9/1987",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1987,
+"ementa": "Dispõe sobre a realização de Audiências Públicas no processo de licenciamento ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-9-1988",
+"norma": "Resolução CONAMA nº 9/1988",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1988,
+"ementa": "Dispõe sobre a alteração da Resolução nº 7/87.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-9-1996",
+"norma": "Resolução CONAMA nº 9/1996",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1996,
+"ementa": "Define “corredor de vegetação entre remanescentes” como área de trânsito para a fauna.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}

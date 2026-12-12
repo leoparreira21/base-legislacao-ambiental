@@ -15,7 +15,7 @@ texto: "transcrição do texto publicado na coletânea 1984–2012; relações c
 regulamenta: []
 regulamentado_por: []
 altera: []
-alterado_por: []
+alterado_por: ["[[resolucao-conama-27-1986]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-88351-1983]]", "[[decreto-federal-89336-1984]]", "[[decreto-federal-99274-1990]]", "[[lei-federal-8028-1990]]", "[[proposicao-conama-16-1984]]", "[[resolucao-conama-27-1986]]"]
@@ -51,3 +51,9 @@ Observações do conversor (não são texto normativo):
 - Notas editoriais 3 e 4 da coletânea separadas do corpo: “Decreto revogado pelo [[decreto-federal-99274-1990|Decreto nº 99.274, de 6 de junho de 1990]].” e “O Ministério do Interior foi extinto pela [[lei-federal-8028-1990|Lei nº 8.028, de 12 de abril de 1990]].”
 
 - O quadro de correlações informa complementação pela [[resolucao-conama-27-1986|Resolução CONAMA nº 27/1986]], ainda não transcrita neste lote.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Efeito |
+|---|---|---|
+| [[resolucao-conama-27-1986#inc1|Resolução CONAMA nº 27/1986]] | [[#disposicao1|Disposição única]] | Complementação: determina minuta para incluir a Reserva Ecológica do IBGE no perímetro da ARIE Capetinga-Taquara. |
