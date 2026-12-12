@@ -12,13 +12,7 @@ body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"
 main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
 header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
 header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
-.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
-.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
-.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
-.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
-.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
-.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
-@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
+.situacao{display:inline-block;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border-radius:4px;padding:2px 8px;margin-bottom:8px}
 .barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
 .barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
 .barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
@@ -77,7 +71,7 @@ code{font-size:.85em}
 </head>
 <body>
 <main>
-<header><button class="situacao" id="situacao" type="button" aria-expanded="false" aria-controls="detalhes-revogacao">Revogada</button><div class="revogacao-painel" id="detalhes-revogacao" inert><div class="revogacao-conteudo"><p>Revogada por: <a href="decreto-federal-6514-2008.html">Decreto Federal nº 6.514/2008</a>.</p></div></div><h1 id="decreto-federal-4592-2003">Decreto Federal nº 4.592, de 11 de fevereiro de 2003</h1><p class="ementa"><strong>Ementa:</strong> ACRESCE PARAGRAFO AO ARTIGO 47-A DO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE.</p><p class="ementa">DECRETO Nº 4.592, DE 11 DE FEVEREIRO DE 2003.</p><p class="ementa"><strong><em>Acresce parágrafo ao art. 47-A do Decreto no 3.179, de 21 de setembro de 1999, que dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente.</strong></em></p><p class="ementa"><strong>O PRESIDENTE DA REPÚBLICA</strong>, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto no Capítulo VI da Lei no 9.605, de 12 de fevereiro de 1998,</p><p class="ementa"><strong>DECRETA:</strong></p></header>
+<header><div class="situacao">Revogada</div><h1 id="decreto-federal-4592-2003">Decreto Federal nº 4.592, de 11 de fevereiro de 2003</h1><p class="ementa"><strong>Ementa:</strong> ACRESCE PARAGRAFO AO ARTIGO 47-A DO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE.</p><p class="ementa">DECRETO Nº 4.592, DE 11 DE FEVEREIRO DE 2003.</p><p class="ementa"><strong><em>Acresce parágrafo ao art. 47-A do Decreto no 3.179, de 21 de setembro de 1999, que dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente.</strong></em></p><p class="ementa"><strong>O PRESIDENTE DA REPÚBLICA</strong>, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto no Capítulo VI da Lei no 9.605, de 12 de fevereiro de 1998,</p><p class="ementa"><strong>DECRETA:</strong></p></header>
 <div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
 <details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="cpt" id="art1_cpt"><p class="texto">O art. 47-A do Decreto no 3.179, de 21 de setembro de 1999, passa a vigorar acrescido do seguinte parágrafo, renumerando-se o atual parágrafo único para § 1o:</p><p>"§ 2o Ficam isentas do pagamento da multa a que se refere este artigo as importações de pneumáticos reformados classificados nas NCM 4012.1100, 4012.1200, 4012.1300 e 4012.1900, procedentes dos Estados Partes do MERCOSUL, ao amparo do Acordo de Complementação Econômica no 18." (NR)</p></div></div></details><details class="art" id="art2"><summary>Art. 2º</summary><div class="corpo"><div class="cpt" id="art2_cpt"><p class="texto">Este Decreto entra em vigor na data de sua publicação.</p></div></div></details><details class="disp" id="fecho"><summary title="Fecho">Fecho</summary><div class="corpo"><p class="texto">Brasília, 11 de fevereiro de 2003; 182o da Independência e 115o da República.</p><p><strong>LUIZ INÁCIO LULA DA SILVA</strong></p><p>Celso Luiz Nunes Amorim</p></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p>Fonte: repositório <a href="https://github.com/leoparreira21/ctresb-leis">ctresb-leis</a>, commit <code>15eb09b618f</code>, arquivo <code>federal/decretos/2003/dec-4592-2003-02-11.md</code>. Texto convertido pelo ctresb a partir de https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2003-02-11;4592; versão do texto: original. Importado por <code>scripts/importar_ctresb.py</code>, sem revisão contra a publicação oficial.</p><p><strong>Texto original.</strong> Esta é a redação publicada, sem as alterações posteriores. Se a norma foi alterada, o texto não está atualizado.</p><p><strong>IDs e rótulos</strong> gerados pelo script a partir dos rótulos do texto. Os trechos de alteração de outras normas entre aspas e os rótulos repetidos ficaram sem ID. Tags temáticas não se aplicam a estas normas.</p><p>Mudanças feitas na importação: IDs LexML: 2 artigos, 2 dispositivos; relações da base: revogado_por 1; situacao: revogada (revogado_por na base); frontmatter e título no padrão da base.</p></div></details>
 </main>
@@ -86,15 +80,6 @@ code{font-size:.85em}
   // O estado fica no próprio botão (data-estado): a página salva pelo navegador
   // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
   // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
-  var situacao=document.getElementById('situacao');
-  if(situacao){
-    var painel=document.getElementById('detalhes-revogacao');
-    situacao.addEventListener('click',function(){
-      var aberto=situacao.getAttribute('aria-expanded')!=='true';
-      situacao.setAttribute('aria-expanded',String(aberto));
-      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
-    });
-  }
   var btn=document.getElementById('alternar');
   var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
   function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}

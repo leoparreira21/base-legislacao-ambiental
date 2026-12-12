@@ -12,13 +12,7 @@ body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"
 main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
 header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
 header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
-.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
-.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
-.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
-.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
-.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
-.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
-@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
+.situacao{display:inline-block;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border-radius:4px;padding:2px 8px;margin-bottom:8px}
 .barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
 .barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
 .barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
@@ -86,15 +80,6 @@ code{font-size:.85em}
   // O estado fica no próprio botão (data-estado): a página salva pelo navegador
   // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
   // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
-  var situacao=document.getElementById('situacao');
-  if(situacao){
-    var painel=document.getElementById('detalhes-revogacao');
-    situacao.addEventListener('click',function(){
-      var aberto=situacao.getAttribute('aria-expanded')!=='true';
-      situacao.setAttribute('aria-expanded',String(aberto));
-      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
-    });
-  }
   var btn=document.getElementById('alternar');
   var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
   function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}

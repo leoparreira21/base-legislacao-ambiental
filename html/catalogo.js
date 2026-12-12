@@ -6098,7 +6098,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra - IAT",
 "ano": 2025,
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Unidade de Gerenciamento de Lodo (UGL) e para o uso agrícola de lodo de esgoto higienizado e produtos derivados processados no estado do Paraná.",
-"situacao": "revogada",
+"situacao": "vigente",
 "apelidos": [],
 "temas": {
 "licenca-ampliacao": "",
