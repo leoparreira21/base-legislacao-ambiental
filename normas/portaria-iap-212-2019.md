@@ -14,9 +14,9 @@ situacao: vigente
 texto: "compilado (atualizado até a Portaria IAT nº 37/2023, que suspendeu os efeitos dos arts. 16 e 17; a Portaria IAT nº 33/2022 revogou o art. 9º); sem o texto revogado"
 regulamenta: []
 altera: []
-alterado_por: ["[[portaria-iat-37-2023]]"]
+alterado_por: ["[[portaria-iat-33-2022]]", "[[portaria-iat-37-2023]]"]
 revoga: ["[[portaria-iap-202-2016]]"]
-revogado_por: ["[[portaria-iat-33-2022]]"]
+revogado_por: []
 cita: ["[[abnt-nbr-10004]]", "[[abnt-nbr-10007]]", "[[decreto-estadual-472-2019]]", "[[decreto-lei-federal-2848-1940]]", "[[instrucao-normativa-ibama-1-2013]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-202-2016]]", "[[resolucao-cema-100-2017]]", "[[resolucao-cema-50-2005]]", "[[resolucao-cema-76-2009]]", "[[resolucao-conama-307-2002]]", "[[resolucao-sema-42-2008]]"]
 tags: [autorizacao-ambiental, residuo-solido, coprocessamento, transporte-residuos, destinacao-final, disposicao-final, lodo-esgoto, residuo-construcao-civil, residuo-servico-saude, mtr, inventario-residuos, laudo-tecnico, dispensa, caldeira, transbordo-residuos, armazenamento-residuo, uso-agricola]
 fonte: "SIA – Sistema de Informações Ambientais do Paraná (\"O texto abaixo não substitui o publicado no Diário Oficial\"): impressão em PDF de 10 páginas enviada por Leo (vai até o art. 17) e a mesma página do SIA (form_cons_ato1.asp?codigo=4252), lida em 11/12/2026 para os arts. 18 a 23 e a assinatura. Sem data e número do DIOE. Anexo 1 ausente."

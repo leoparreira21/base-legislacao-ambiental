@@ -12,9 +12,9 @@ situacao: vigente
 texto: "transcrição do PDF fornecido; relações conferidas no acervo em 2026-11-10"
 regulamenta: []
 regulamentado_por: []
-altera: []
+altera: ["[[portaria-iap-212-2019]]"]
 alterado_por: []
-revoga: ["[[portaria-iap-212-2019]]", "[[portaria-iat-248-2020]]"]
+revoga: ["[[portaria-iat-248-2020]]"]
 revogado_por: []
 cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-federal-10936-2022]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-12305-2010]]", "[[portaria-iap-212-2019]]", "[[portaria-iat-248-2020]]", "[[resolucao-cema-109-2021]]"]
 tags: [licenciamento-ambiental, prazo, residuo-solido]
@@ -85,7 +85,7 @@ JOSÉ VOLNEI BISOGNIN Diretor-Presidente do Instituto Água e Terra, em exercíc
 
 - Transcrição a partir do texto extraído do PDF fornecido. Cabeçalhos, rodapés e marcadores de página foram removidos; palavras partidas por mudança de linha/página foram reunidas. Grafia e redação originais preservadas.
 
-- Art. 2º: revoga apenas o art. 9º da Portaria IAP 212/2019 e integralmente a Portaria IAT 248/2020. Relação revoga no frontmatter não significa revogação total da primeira.
+- Art. 2º: revoga apenas o art. 9º da Portaria IAP 212/2019 e integralmente a Portaria IAT 248/2020. A revogação da Portaria IAP 212/2019 é parcial (só o art. 9º), por isso a relação está em `altera` e não em `revoga` (ajuste de 12/12/2026, a pedido de Leo).
 
 - Art. 1º, II: prazo de 18 meses a partir da publicação; art. 1º, I: distância de 150 km. Aplicabilidade temporal e fatos do caso exigem revisão.
 

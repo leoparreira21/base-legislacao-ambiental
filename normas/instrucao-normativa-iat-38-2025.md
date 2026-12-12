@@ -10,14 +10,14 @@ ano: 2025
 data_assinatura: 2025-04-28
 data_assinatura_digital: 2025-05-30
 ementa: "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Unidade de Gerenciamento de Lodo (UGL) e para o uso agrícola de lodo de esgoto higienizado e produtos derivados processados no estado do Paraná."
-situacao: vigente
+situacao: revogada
 publicacao: "Data e edição do DIOE não constam do PDF; assinatura digital em 30/05/2025"
 vigencia: "Na data da publicação, com efeitos a partir de 28/04/2025 (art. 109)"
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[instrucao-normativa-iat-14-2026]]"]
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-1940-1996]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-5503-2002]]", "[[decreto-estadual-6674-2002]]", "[[decreto-estadual-8680-2013]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6514-2008]]", "[[instrucao-normativa-ibama-13-2021]]", "[[instrucao-normativa-mapa-10-2004]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12493-1999]]", "[[lei-estadual-16346-2009]]", "[[lei-estadual-19848-2019]]", "[[lei-estadual-19857-2019]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-estadual-7109-1979]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9605-1998]]", "[[portaria-dnpm-231-1998]]", "[[portaria-iap-212-2019]]", "[[resolucao-conama-237-1997]]", "[[resolucao-conama-307-2002]]", "[[resolucao-conama-481-2017]]", "[[resolucao-conama-498-2020]]", "[[resolucao-conama-6-1986]]", "[[resolucao-sedest-2-2025]]"]
 tags: [licenca-ampliacao, app, car, certidao-municipal, condicionante, corpo-hidrico, ctf, dominialidade, efluente, embargo, estudo-ambiental, fauna, plano-gerenciamento-residuos-solidos, lac, licenciamento-monofasico, lasr, licenca-instalacao, lir, licenca-operacao, lodo, lodo-esgoto, lor, licenca-previa, manancial, monitoramento, nitrogenio, odor, outorga, pgrcc, porte, projeto-agronomico, publicacao-dioe, regularizacao, renovacao, reserva-legal, responsavel-tecnico, sancao, sinaflor, supressao-vegetacao, taxa-ambiental, unidade-conservacao, validade, vetor]
 anexos: "Modelos II, III e VII; termos IV, V, VI, VIII, IX (Seção III) e segundo X (RAP); normativos I, IX (demais partes) e primeiro X"
@@ -27,6 +27,8 @@ fonte: "PDF IN 38 2025.pdf, 117 páginas, enviado por Leo; título em 28/04/2025
 # Instrução Normativa IAT nº 38, de 28 de abril de 2025 {#instrucao-normativa-iat-38-2025}
 
 > **Súmula:** Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Unidade de Gerenciamento de Lodo (UGL) e para o uso agrícola de lodo de esgoto higienizado e produtos derivados processados no estado do Paraná.
+
+> **Situação:** revogada ("tornando sem efeito") pela [[instrucao-normativa-iat-14-2026#art110_cpt|IN IAT nº 14/2026, art. 110]] (ajuste de 12/12/2026, a pedido de Leo). O texto fica na base como registro histórico.
 
 O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 02 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
