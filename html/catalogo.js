@@ -15462,7 +15462,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra - IAT",
 "ano": 2020,
 "ementa": "Define usos de recursos hídricos considerados insignificantes e dispensados de outorga (ementa descritiva do conversor).",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },

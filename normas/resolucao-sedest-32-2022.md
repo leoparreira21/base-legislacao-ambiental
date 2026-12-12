@@ -15,7 +15,7 @@ vigencia: "na data da publicação (art. 14); revogada pelo Decreto Estadual nº
 regulamenta: []
 altera: []
 alterado_por: []
-revoga: ["[[resolucao-sema-3-2004]]"]
+revoga: ["[[resolucao-sema-3-2004]]", "[[portaria-iat-130-2020]]"]
 revogado_por: ["[[decreto-estadual-9541-2025]]"]
 cita: ["[[decreto-estadual-10613-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9957-2014]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-19848-2019]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-9605-1998]]", "[[portaria-iat-130-2020]]", "[[resolucao-cema-107-2020]]", "[[resolucao-conama-237-1997]]", "[[resolucao-sema-3-2004]]"]
 tags: [agua-subterranea, anuencia, captacao, dispensa, efluente, lac, licenca-vencida, licenciamento-ambiental, licenciamento-bifasico, licenciamento-monofasico, licenciamento-trifasico, outorga, outorga-previa, poco, recurso-hidrico, regularizacao, renovacao, uso-insignificante]
@@ -188,6 +188,8 @@ RESOLVE:
 Fonte: impressão do portal Legislação do Estado do Paraná (4 páginas, impressa em 12/12/2026), com a indicação "Publicado no Diário Oficial nº. 11192 de 7 de Junho de 2022" e o aviso "Este texto não substitui o publicado no Diário Oficial do Estado". O cabeçalho e o rodapé do portal (URL, data da impressão, "Página X de 4") foram removidos.
 
 Situação: a Resolução foi revogada pelo [[decreto-estadual-9541-2025#art175_cpt_inc4_aliq|Decreto Estadual nº 9.541/2025, art. 175, IV, "q"]], que já estava na base com esta revogação no campo `revoga`. Por isso a norma entra com `situacao: revogada`.
+
+Revogação global da [[portaria-iat-130-2020|Portaria IAT nº 130/2020]] (decisão de Leo, 12/12/2026): o art. 14 revoga expressamente só a Resolução SEMA nº 3/2004; a Portaria 130 é tratada como revogada por revogação global, porque a Resolução passou a disciplinar toda a matéria da integração entre outorga e licenciamento e a dos usos insignificantes (DUIO). O texto da Resolução ainda cita a Portaria 130 no preâmbulo e no [[#art4_cpt_inc12|art. 4º, XII]], e a [[portaria-iat-131-2020|Portaria IAT nº 131/2020]] também.
 
 Datas: o título do portal traz "Resolução SEDEST 32 - 03 de Junho de 2022", mas o fecho diz "Curitiba, 30 de maio de 2022", data que o Decreto 9.541/2025 também usa. Usada a do fecho (`data_assinatura: 2022-05-30`).
 
