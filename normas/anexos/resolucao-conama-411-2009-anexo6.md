@@ -1,14 +1,20 @@
 ---
 anexo: ANEXO VI
-titulo: "ROTEIRO PARA DETERMINAÇÃO DO COEFICIENTE DE RENDIMENTO VOLUMÉTRICO DE TORA COMERCIAL EM MADEIRA LAMINADA VÁLIDO PARA COEFICIENTE MENOR QUE O ESTABELECIDO NO ANEXO II"
+titulo: ROTEIRO PARA DETERMINAÇÃO DO COEFICIENTE DE RENDIMENTO VOLUMÉTRICO DE TORA COMERCIAL EM MADEIRA LAMINADA VÁLIDO PARA COEFICIENTE MENOR QUE O ESTABELECIDO NO ANEXO II
 norma_mae: "[[resolucao-conama-411-2009]]"
 arquivo: resolucao-conama-411-2009-anexo6
 tipo_anexo: termo-referencia
-estudo: "Estudo técnico de coeficiente de rendimento volumétrico (CRV) de laminação – TR simplificado"
-atividades: [industria-madeira]
+estudo: Estudo técnico de coeficiente de rendimento volumétrico (CRV) de laminação – TR simplificado
+atividades:
+  - industria-madeira
 modalidades: []
-tags: [industria-madeira, laminacao, cubagem, responsavel-tecnico]
-fonte: "PDF do portal do CONAMA (Word 2013, 16 páginas, 'Este texto não substitui o publicado no DOU de 08/05/2009'), páginas 12 a 14, enviado por Leo"
+tags:
+  - industria-madeira
+  - laminacao
+  - cubagem
+  - responsavel-tecnico
+fonte: PDF do portal do CONAMA (Word 2013, 16 páginas, 'Este texto não substitui o publicado no DOU de 08/05/2009'), páginas 12 a 14, enviado por Leo
+esfera: federal
 ---
 
 # Resolução CONAMA nº 411/2009 – ANEXO VI {#resolucao-conama-411-2009-anexo6}

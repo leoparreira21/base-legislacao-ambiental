@@ -3,11 +3,20 @@ anexo: ANEXO VII
 norma_mae: "[[instrucao-normativa-iat-14-2026]]"
 arquivo: instrucao-normativa-iat-14-2026-anexo7
 tipo_anexo: termo-referencia
-estudo: "Plano de Gerenciamento de Resíduos Sólidos – PGRS"
-atividades: [unidade-gerenciamento-lodo]
-modalidades: [lo, loa, lor]
-tags: [lodo-esgoto, plano-gerenciamento-residuos-solidos, residuo-solido, ugl]
-fonte: "PDF da Instrução Normativa IAT nº 14/2026 enviado pelo usuário; páginas 84–87."
+estudo: Plano de Gerenciamento de Resíduos Sólidos – PGRS
+atividades:
+  - unidade-gerenciamento-lodo
+modalidades:
+  - lo
+  - loa
+  - lor
+tags:
+  - lodo-esgoto
+  - plano-gerenciamento-residuos-solidos
+  - residuo-solido
+  - ugl
+fonte: PDF da Instrução Normativa IAT nº 14/2026 enviado pelo usuário; páginas 84–87.
+esfera: estadual
 ---
 
 # ANEXO VII — Plano de Gerenciamento de Resíduos Sólidos – PGRS

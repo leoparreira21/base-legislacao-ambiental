@@ -1,14 +1,19 @@
 ---
 anexo: ANEXO II
-titulo: "Diretrizes do IAP para elaboração e apresentação do Plano Simplificado de Gerenciamento de Resíduos de Serviços de Saúde"
+titulo: Diretrizes do IAP para elaboração e apresentação do Plano Simplificado de Gerenciamento de Resíduos de Serviços de Saúde
 norma_mae: "[[portaria-iap-26-2006]]"
 arquivo: portaria-iap-26-2006-anexo2
 tipo_anexo: diretriz-estudo
 estudo: PGRSS simplificado
-atividades: [servico-saude]
-modalidades: [cca]
-tags: [pgrss, residuo-servico-saude]
+atividades:
+  - servico-saude
+modalidades:
+  - cca
+tags:
+  - pgrss
+  - residuo-servico-saude
 fonte: PDF do SIA (Sistema de Informações Ambientais do Estado do Paraná) da Portaria IAP 26/2006, páginas 15 a 22; o título vem da lista de anexos da IN (item 8), porque a página do anexo só traz "ANEXO II"
+esfera: estadual
 ---
 
 # Portaria IAP nº 26/2006 (IN 003/2006 – DIRAM/IAP) – ANEXO II {#portaria-iap-26-2006-anexo2}

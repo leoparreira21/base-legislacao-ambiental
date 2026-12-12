@@ -1,14 +1,28 @@
 ---
 anexo: ANEXO VIII
-titulo: "DIRETRIZES PARA ELABORAÇÃO E APRESENTAÇÃO DE PLANO BÁSICOS DE CONTROLE AMBIENTAL EM EMPREENDIMENTOS/ATIVIDADES INDUSTRIAIS – PBCA"
+titulo: DIRETRIZES PARA ELABORAÇÃO E APRESENTAÇÃO DE PLANO BÁSICOS DE CONTROLE AMBIENTAL EM EMPREENDIMENTOS/ATIVIDADES INDUSTRIAIS – PBCA
 norma_mae: "[[instrucao-normativa-iat-65-2025]]"
 arquivo: instrucao-normativa-iat-65-2025-anexo8
 tipo_anexo: termo-referencia
 estudo: PBCA
-atividades: [industria]
-modalidades: [las, lasa, lasr]
-tags: [industria, pbca, efluente, emissao-atmosferica, residuo-solido, uso-agricola-efluente, classe-risco-solo, declividade, textura-solo]
+atividades:
+  - industria
+modalidades:
+  - las
+  - lasa
+  - lasr
+tags:
+  - industria
+  - pbca
+  - efluente
+  - emissao-atmosferica
+  - residuo-solido
+  - uso-agricola-efluente
+  - classe-risco-solo
+  - declividade
+  - textura-solo
 fonte: texto integral da IN IAT 65/2025 enviado por Leo (extração de texto do PDF, com anexos)
+esfera: estadual
 ---
 
 # Instrução Normativa IAT nº 65/2025 – ANEXO VIII {#instrucao-normativa-iat-65-2025-anexo8}

@@ -1,14 +1,27 @@
 ---
 anexo: ANEXO VII
-titulo: "TERMO DE REFERÊNCIA PARA ELABORAÇÃO DE RELATÓRIO AMBIENTAL PRELIMINAR - RAP"
+titulo: TERMO DE REFERÊNCIA PARA ELABORAÇÃO DE RELATÓRIO AMBIENTAL PRELIMINAR - RAP
 norma_mae: "[[instrucao-normativa-iat-25-2025]]"
 arquivo: instrucao-normativa-iat-25-2025-anexo7
 tipo_anexo: termo-referencia
 estudo: RAP
-atividades: [patio-caminhao, patio-container]
-modalidades: [lp, lpa]
-tags: [relatorio-ambiental-preliminar, area-influencia, diagnostico-ambiental, impacto-ambiental, medida-mitigadora, unidade-conservacao, patio-caminhao, patio-container]
+atividades:
+  - patio-caminhao
+  - patio-container
+modalidades:
+  - lp
+  - lpa
+tags:
+  - relatorio-ambiental-preliminar
+  - area-influencia
+  - diagnostico-ambiental
+  - impacto-ambiental
+  - medida-mitigadora
+  - unidade-conservacao
+  - patio-caminhao
+  - patio-container
 fonte: PDF da republicação da IN IAT 25/2025 (eProtocolo 23.733.183-4, assinado em 15/12/2025), páginas 73 a 79
+esfera: estadual
 ---
 
 # Instrução Normativa IAT nº 25/2025 – ANEXO VII {#instrucao-normativa-iat-25-2025-anexo7}

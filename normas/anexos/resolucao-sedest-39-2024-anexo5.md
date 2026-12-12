@@ -1,14 +1,25 @@
 ---
 anexo: ANEXO V
-titulo: "PLANO DE GERENCIAMENTO DE RESÍDUOS SÓLIDOS – PGRS"
+titulo: PLANO DE GERENCIAMENTO DE RESÍDUOS SÓLIDOS – PGRS
 norma_mae: "[[resolucao-sedest-39-2024]]"
 arquivo: resolucao-sedest-39-2024-anexo5
 tipo_anexo: termo-referencia
 estudo: PGRS
-atividades: [patio-caminhao, patio-container]
-modalidades: [lo, rlas, rlo, lasr, lor]
-tags: [patio-caminhao, patio-container, plano-gerenciamento-residuos-solidos]
+atividades:
+  - patio-caminhao
+  - patio-container
+modalidades:
+  - lo
+  - rlas
+  - rlo
+  - lasr
+  - lor
+tags:
+  - patio-caminhao
+  - patio-container
+  - plano-gerenciamento-residuos-solidos
 fonte: PDF dos anexos da Resolução SEDEST 39/2024 (Res__SEDEST_39_2024_-_ANEXOS.pdf), páginas 24 a 28
+esfera: estadual
 ---
 
 # Resolução SEDEST nº 39/2024 – ANEXO V {#resolucao-sedest-39-2024-anexo5}

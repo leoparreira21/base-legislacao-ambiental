@@ -3,11 +3,15 @@ anexo: ANEXO III
 norma_mae: "[[resolucao-sedest-10-2021]]"
 arquivo: resolucao-sedest-10-2021-anexo3
 tipo_anexo: termo-referencia
-estudo: "Plano Básico de Controle Ambiental – PBCA"
-atividades: [cogeracao-energia]
-modalidades: [las]
-tags: [pbca]
-fonte: "PDF do eProtocolo da Resolução SEDEST nº 10/2021 (documento assinado digitalmente em 05/03/2021)."
+estudo: Plano Básico de Controle Ambiental – PBCA
+atividades:
+  - cogeracao-energia
+modalidades:
+  - las
+tags:
+  - pbca
+fonte: PDF do eProtocolo da Resolução SEDEST nº 10/2021 (documento assinado digitalmente em 05/03/2021).
+esfera: estadual
 ---
 
 # ANEXO III — Termo de Referência do Plano Básico de Controle Ambiental – PBCA

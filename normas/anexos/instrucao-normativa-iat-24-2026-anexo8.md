@@ -1,14 +1,49 @@
 ---
 anexo: ANEXO VIII
-titulo: "TERMO DE REFERÊNCIA PARA ELABORAÇÃO E APRESENTAÇÃO DE PROJETOS DE SISTEMAS DE CONTROLE DE POLUIÇÃO AMBIENTAL - PCA DE EMPREENDIMENTOS DE SUINOCULTURA"
+titulo: TERMO DE REFERÊNCIA PARA ELABORAÇÃO E APRESENTAÇÃO DE PROJETOS DE SISTEMAS DE CONTROLE DE POLUIÇÃO AMBIENTAL - PCA DE EMPREENDIMENTOS DE SUINOCULTURA
 norma_mae: "[[instrucao-normativa-iat-24-2026]]"
 arquivo: instrucao-normativa-iat-24-2026-anexo8
 tipo_anexo: termo-referencia
 estudo: PCA
-atividades: [suinocultura]
-modalidades: [las, li, lasa, lia, lasr, lir]
-tags: [sistema-drenagem, licenca-ampliacao, animal-morto, area-construida, bacia-hidrografica, captacao, cnpj, corpo-hidrico, dejeto-animal, dimensionamento, disposicao-final, lancamento, medida-mitigadora, nascente, pca, pcpa, porte, residuo-solido, responsavel-tecnico, suinocultura, supressao-vegetacao, terraplanagem, tratamento-efluente, tratamento-residuo, uso-agricola-efluente, vazao, vetor]
+atividades:
+  - suinocultura
+modalidades:
+  - las
+  - li
+  - lasa
+  - lia
+  - lasr
+  - lir
+tags:
+  - sistema-drenagem
+  - licenca-ampliacao
+  - animal-morto
+  - area-construida
+  - bacia-hidrografica
+  - captacao
+  - cnpj
+  - corpo-hidrico
+  - dejeto-animal
+  - dimensionamento
+  - disposicao-final
+  - lancamento
+  - medida-mitigadora
+  - nascente
+  - pca
+  - pcpa
+  - porte
+  - residuo-solido
+  - responsavel-tecnico
+  - suinocultura
+  - supressao-vegetacao
+  - terraplanagem
+  - tratamento-efluente
+  - tratamento-residuo
+  - uso-agricola-efluente
+  - vazao
+  - vetor
 fonte: PDF da IN IAT 24/2026 (eProtocolo 23.753.432-8), páginas 75 a 78 (fls. 251 a 254)
+esfera: estadual
 ---
 
 # Instrução Normativa IAT nº 24/2026 – ANEXO VIII {#instrucao-normativa-iat-24-2026-anexo8}

@@ -1,13 +1,27 @@
 ---
 anexo: ANEXO VII
-titulo: "TERMO DE REFERÊNCIA PARA ELABORAÇÃO E APRESENTAÇÃO DE PLANO DE GERENCIAMENTO DE RESÍDUOS SÓLIDOS"
+titulo: TERMO DE REFERÊNCIA PARA ELABORAÇÃO E APRESENTAÇÃO DE PLANO DE GERENCIAMENTO DE RESÍDUOS SÓLIDOS
 norma_mae: "[[instrucao-normativa-iat-28-2025]]"
 arquivo: instrucao-normativa-iat-28-2025-anexo7
 tipo_anexo: termo-referencia
 estudo: PGRS
-atividades: [armazenamento-agrotoxico]
-modalidades: [rlac, rlas, rlo, loa, lor]
-tags: [armazenamento-residuo, autorizacao-ambiental, classificacao-residuo, destinacao-final, mtr, residuo-perigoso, sinir, transporte]
+atividades:
+  - armazenamento-agrotoxico
+modalidades:
+  - rlac
+  - rlas
+  - rlo
+  - loa
+  - lor
+tags:
+  - armazenamento-residuo
+  - autorizacao-ambiental
+  - classificacao-residuo
+  - destinacao-final
+  - mtr
+  - residuo-perigoso
+  - sinir
+  - transporte
 fonte: PDF da republicação da IN IAT 28/2025 (eProtocolo 23.735.459-1, inserido em 18/11/2025), páginas 83 a 87
 ---
 

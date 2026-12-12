@@ -1,14 +1,33 @@
 ---
 anexo: ANEXO V
-titulo: "TERMO DE REFERÊNCIA PARA ELABORAÇÃO DO PLANO BÁSICO DE CONTROLE AMBIENTAL – PBCA"
+titulo: TERMO DE REFERÊNCIA PARA ELABORAÇÃO DO PLANO BÁSICO DE CONTROLE AMBIENTAL – PBCA
 norma_mae: "[[instrucao-normativa-iat-25-2025]]"
 arquivo: instrucao-normativa-iat-25-2025-anexo5
 tipo_anexo: termo-referencia
 estudo: PBCA
-atividades: [patio-caminhao, patio-container]
-modalidades: [las, lasa]
-tags: [pbca, patio-caminhao, patio-container, diagnostico-ambiental, impacto-ambiental, medida-mitigadora, terraplanagem, efluente, esgoto-sanitario, impermeabilizacao, sistema-drenagem, emissao-atmosferica, plano-gerenciamento-residuos-solidos, residuo-solido]
+atividades:
+  - patio-caminhao
+  - patio-container
+modalidades:
+  - las
+  - lasa
+tags:
+  - pbca
+  - patio-caminhao
+  - patio-container
+  - diagnostico-ambiental
+  - impacto-ambiental
+  - medida-mitigadora
+  - terraplanagem
+  - efluente
+  - esgoto-sanitario
+  - impermeabilizacao
+  - sistema-drenagem
+  - emissao-atmosferica
+  - plano-gerenciamento-residuos-solidos
+  - residuo-solido
 fonte: PDF da republicação da IN IAT 25/2025 (eProtocolo 23.733.183-4, assinado em 15/12/2025), páginas 57 a 62
+esfera: estadual
 ---
 
 # Instrução Normativa IAT nº 25/2025 – ANEXO V {#instrucao-normativa-iat-25-2025-anexo5}

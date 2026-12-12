@@ -4,10 +4,19 @@ norma_mae: "[[instrucao-normativa-iat-28-2026]]"
 arquivo: instrucao-normativa-iat-28-2026-anexo5
 tipo_anexo: termo-referencia
 estudo: PCPA
-atividades: [posto-abastecimento-combustiveis]
-modalidades: [li, lia, lor]
-tags: [pcpa, sistema-drenagem, residuo-solido, emissao-atmosferica]
-fonte: "PDF fornecido, pp. 97–101 (paginação impressa)."
+atividades:
+  - posto-abastecimento-combustiveis
+modalidades:
+  - li
+  - lia
+  - lor
+tags:
+  - pcpa
+  - sistema-drenagem
+  - residuo-solido
+  - emissao-atmosferica
+fonte: PDF fornecido, pp. 97–101 (paginação impressa).
+esfera: estadual
 ---
 
 # ANEXO V — Diretrizes para elaboração e apresentação do Projeto de Controle de Poluição Ambiental

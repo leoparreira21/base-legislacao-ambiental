@@ -3,11 +3,20 @@ anexo: ANEXO I
 norma_mae: "[[resolucao-cema-7-2001]]"
 arquivo: resolucao-cema-7-2001-anexo1
 tipo_anexo: diretriz-estudo
-estudo: "Auditoria Ambiental – Diretrizes para Realização de Auditoria (CONAMA 265/2000)"
-atividades: [petroleo-derivados]
-modalidades: [lo, rlo]
-tags: [auditoria, petroleo, licenciamento-ambiental, licenca-operacao, renovacao]
-fonte: "PDF da Resolução CEMA nº 7/2001 enviado pelo usuário; Anexo I (páginas 1 a 5 do anexo)."
+estudo: Auditoria Ambiental – Diretrizes para Realização de Auditoria (CONAMA 265/2000)
+atividades:
+  - petroleo-derivados
+modalidades:
+  - lo
+  - rlo
+tags:
+  - auditoria
+  - petroleo
+  - licenciamento-ambiental
+  - licenca-operacao
+  - renovacao
+fonte: PDF da Resolução CEMA nº 7/2001 enviado pelo usuário; Anexo I (páginas 1 a 5 do anexo).
+esfera: estadual
 ---
 
 # ANEXO I — Diretrizes para Realização de Auditoria

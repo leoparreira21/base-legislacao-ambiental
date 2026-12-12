@@ -3,11 +3,19 @@ anexo: ANEXO 11
 norma_mae: "[[resolucao-cema-70-2009]]"
 arquivo: resolucao-cema-70-2009-anexo11
 tipo_anexo: diretriz-estudo
-estudo: "DCP – Declaração de Carga Poluidora"
-atividades: [industria]
-modalidades: [rlo]
-tags: [dcp, carga-poluidora, efluente, automonitoramento, industria]
-fonte: "PDF do Anexo 11 da Resolução CEMA 70/2009 enviado por Leo"
+estudo: DCP – Declaração de Carga Poluidora
+atividades:
+  - industria
+modalidades:
+  - rlo
+tags:
+  - dcp
+  - carga-poluidora
+  - efluente
+  - automonitoramento
+  - industria
+fonte: PDF do Anexo 11 da Resolução CEMA 70/2009 enviado por Leo
+esfera: estadual
 ---
 
 # ANEXO 11 — Diretrizes para apresentação de Declaração de Carga Poluidora

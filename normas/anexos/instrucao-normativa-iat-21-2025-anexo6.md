@@ -3,11 +3,24 @@ anexo: ANEXO VI
 norma_mae: "[[instrucao-normativa-iat-21-2025]]"
 arquivo: instrucao-normativa-iat-21-2025-anexo6
 tipo_anexo: termo-referencia
-estudo: "Laudo Geológico-Geotécnico"
-atividades: [empreendimento-imobiliario]
-modalidades: [aa, las, lasa, lp, lpa]
-tags: [agua-subterranea, app, ensaio-percolacao, geotecnia, karst, sondagem]
-fonte: "PDF IN 21 2025.pdf, Instituto Água e Terra, enviado pelo usuário; páginas 61–65."
+estudo: Laudo Geológico-Geotécnico
+atividades:
+  - empreendimento-imobiliario
+modalidades:
+  - aa
+  - las
+  - lasa
+  - lp
+  - lpa
+tags:
+  - agua-subterranea
+  - app
+  - ensaio-percolacao
+  - geotecnia
+  - karst
+  - sondagem
+fonte: PDF IN 21 2025.pdf, Instituto Água e Terra, enviado pelo usuário; páginas 61–65.
+esfera: estadual
 ---
 
 # ANEXO VI — TERMO DE REFERÊNCIA — LAUDO GEOLÓGICO-GEOTÉCNICO
