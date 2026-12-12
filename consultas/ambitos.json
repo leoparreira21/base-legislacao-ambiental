@@ -1,6 +1,15 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "resolucao-conama-268-2000": ["ruido de motocicleta", "motociclo", "metodo alternativo de ruido"],
+  "resolucao-conama-3-1988": ["mutirao ambiental", "fiscalizacao por entidade civil", "entidade ambientalista"],
+  "resolucao-conama-11-1989": ["arquipelago das cagarras", "ilhas cagarras", "arie cagarras"],
+  "resolucao-conama-300-2002": ["especie da flora ameacada", "corte de especie ameacada", "exploracao eventual de flora"],
+  "resolucao-conama-421-2010": ["dragagem", "material a ser dragado", "sedimento dragado"],
+  "resolucao-conama-286-2001": ["regiao endemica de malaria", "malaria", "licenciamento em area endemica"],
+  "resolucao-conama-319-2002": ["posto de combustivel", "sasc", "certificado de conformidade de tanque"],
+  "resolucao-conama-240-1998": ["atividade madeireira na bahia", "mata atlantica da bahia", "extracao madeireira na bahia"],
+  "resolucao-conama-11-1990": ["mata atlantica", "plano de manejo de mata atlantica", "exploracao de floresta nativa"],
   "resolucao-conama-6-1991": ["residuo de servico de saude", "residuo de porto", "residuo de aeroporto"],
   "resolucao-conama-16-1993": ["novo combustivel", "licenciamento de combustivel", "proconve"],
   "resolucao-conama-5-1985": ["pentaclorofenol", "pentaclorofenato de sodio", "transporte de pentaclorofenol", "estocagem de pentaclorofenol"],
