@@ -1,5 +1,7 @@
 # Lições aprendidas
 
+- 2026-12-12, cópia local no Windows: caminhos longos impediram o checkout do repositório. Fazer: executar o checkout com `git -c core.longpaths=true` e preservar alterações locais preexistentes em outra cópia.
+
 - 2026-11-15, apresentação da logo: JPEG com quadriculado não possui transparência. Usar PNG RGBA e conferir dimensões, canal alpha e aparência nos dois temas. A logo de 512×512 ocupa 64×64 ao lado do título (antes, 200×158 acima dele, consumindo ~130 px extras). Sobre azul escuro, usar a apresentação monocromática clara por filtro CSS, mantendo o arquivo colorido intacto. No Parcel, a regra `data-url:*.{jpeg,png}` preserva o PNG no HTML. Caches já rastreados por outros commits não pertencem à mudança de identidade.
 
 - 2026-11-15, identidade AmbLegis na biblioteca: a logo JPEG original é incorporada pelo import `data-url:` do Parcel, que requer `@parcel/transformer-inline-string` e `@parcel/optimizer-data-url` na mesma versão do empacotador (dependências agora fixadas). No Windows, `pnpm exec` tentou reinstalar scripts nativos e falhou com `ERR_PNPM_IGNORED_BUILDS`; após instalar as dependências, usar `node node_modules/parcel/lib/bin.js build index.html --dist-dir dist --no-source-maps --no-autoinstall` e `node node_modules/html-inline/bin/cmd.js dist/index.html` evita a reinstalação incidental. Não versionar `.parcel-cache` ou o `pnpm-workspace.yaml` gerado. Ao mudar o dourado de destaque, ajustar também a cor do texto em `localizador.ts` e `gerar_html.py` para manter contraste no tema escuro.
