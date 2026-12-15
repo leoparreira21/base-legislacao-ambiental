@@ -15,8 +15,8 @@ regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: ["[[resolucao-sema-34-2006]]"]
-cita: ["[[decreto-estadual-4514-2001]]", "[[decreto-estadual-6358-2006]]", "[[decreto-federal-3179-1999]]", "[[decreto-federal-750-1993]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-8485-1987]]", "[[lei-federal-4771-1965]]", "[[lei-federal-9605-1998]]", "[[resolucao-sema-34-2006]]"]
+revogado_por: ["[[resolucao-sema-34-2006]]", "[[resolucao-sema-35-2006]]"]
+cita: ["[[decreto-estadual-4514-2001]]", "[[decreto-estadual-6358-2006]]", "[[decreto-federal-3179-1999]]", "[[decreto-federal-750-1993]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-8485-1987]]", "[[lei-federal-4771-1965]]", "[[lei-federal-9605-1998]]", "[[resolucao-sema-34-2006]]", "[[resolucao-sema-35-2006]]"]
 tags: [autorizacao-florestal, mata-atlantica]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1410); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1410); texto digitado n
 # Resolução SEMA nº 32, de 4 de agosto de 2006 {#resolucao-sema-32-2006}
 
 > **Ementa (cadastro do SIA):** Determina que as autorizações florestais devam estar em consonância com o [[decreto-federal-750-1993|Decreto Federal 750/93]] e os demais atos normativos de proteção aplicados ao Bioma Mata Atlântica.
+
+> **Situação:** Revogada por [[resolucao-sema-35-2006#art1]]. A Resolução SEMA 34/2006 também registra sua revogação.
 
 > **Situação:** Revogada por [[resolucao-sema-34-2006#art1]]. O cadastro do SIA registra a revogação.
 

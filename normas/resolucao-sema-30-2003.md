@@ -16,8 +16,9 @@ altera: []
 alterado_por: ["[[resolucao-sema-32-2003]]", "[[resolucao-sema-34-2003]]", "[[resolucao-sema-37-2003]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-11-2003]]", "[[decreto-estadual-4514-2001]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13448-2002]]", "[[lei-estadual-8485-1987]]"]
+cita: ["[[decreto-estadual-11-2003]]", "[[decreto-estadual-4514-2001]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13448-2002]]", "[[lei-estadual-8485-1987]]", "[[resolucao-sema-34-2003]]", "[[resolucao-sema-37-2003]]"]
 tags: [auditoria]
+texto: compilado (composição atualizada até a Resolução SEMA 37/2003)
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1500); texto digitado no sistema, não é a publicação oficial"
 ---
 
@@ -39,7 +40,9 @@ RESOLVE:
 
 **Disposição 5 (sem numeração no original)** {#disposicao5} Margit Hauer Instituto Ambiental do Paraná - IAP
 
-**Disposição 6 (sem numeração no original)** {#disposicao6} Ricardo Lorenzon Empresa Paranaense de Assistência Técnica e Extensão Rural - EMATER
+**Disposição 6 (sem numeração no original)** {#disposicao6} #redacao-alterada ANTÔNIO RICARDO LORENZON — Empresa Paranaense de Assistência Técnica e Extensão Rural – EMATER, Secretaria de Estado da Agricultura e do Abastecimento – SEAB. *(Retificado pela [[resolucao-sema-37-2003|Resolução SEMA 37/2003]])*
+
+- **Composição, membro incluído** {#disposicao1_mrc1} #incluido Advogada MARLENE ZANNIN, representante da Ordem dos Advogados do Brasil. *(Incluída pela [[resolucao-sema-34-2003|Resolução SEMA 34/2003]])*
 
 **Disposição 7 (sem numeração no original)** {#disposicao7} Paulo Roberto Stoberl Organização das Cooperativas do Estado do Paraná -OCEPAR
 
@@ -66,6 +69,13 @@ RESOLVE:
 Observação do conversor (não é texto normativo):
 
 - Observação do cadastro do SIA: "Retificada pela Res. Sema 032/2003 e alterada pelas Res. Sema 034 e 37/2003"
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivos | Efeito |
+|---|---|---|
+| [[resolucao-sema-34-2003]] | Composição | Inclui representante da OAB. |
+| [[resolucao-sema-37-2003]] | Composição | Corrige o nome do representante da SEAB. |
 
 ## Notas de transcrição {#notas-transcricao}
 

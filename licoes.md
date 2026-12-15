@@ -681,3 +681,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 
 - O SIA tem duas epígrafes 028/03 e duas 032/03 com datas e objetos distintos. A fila usou identificadores alternativos para evitar colisão. A revisão registra a epígrafe conferida nos metadados e conserva o identificador alternativo. Evitar ligar “32/2003” à ficha errada, especialmente nas retificações.
 - Na 24/2006, o conversor juntou os cinco anexos de bacias hidrográficas às assinaturas. O pós-processamento recupera as fronteiras na fonte e separa os quadros das comissões. Os pares da 24/2004 e da 33/2004 registram a substituição pontual de um integrante, preservando o identificador de sua linha.
+
+## 15/12/2026: lote cx-006 (18 resoluções SEMA)
+
+- Quando uma resolução nova da fila altera uma redação antiga que foi posteriormente revogada, registrar o fato no histórico da norma afetada. A SEMA 5/2001 alterou os arts. 116, 117, 119, 120 e 121 da SEMA 31/1998. Todos já estavam marcados como revogados pela SEDEST 2/2020 e mantiveram essa situação.
+- A SEMA 35/2006 revoga duas resoluções no mesmo artigo, sem repetir o tipo e o órgão. Conferir ambas e gravar reciprocidade. A SEMA 32/2006 tem dois revogadores expressos em 22/08/2006, a SEMA 34/2006 e a 35/2006.
+- A indicação “01/01/2001” da SEMA 5/2001 é indevida como data confirmada. A ficha informa que não confirmou assinatura nem publicação. Preservar o ano e retirar os dois campos de data.

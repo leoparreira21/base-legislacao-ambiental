@@ -23186,7 +23186,9 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
-"auditoria": ""
+"auditoria": "",
+"redacao-alterada": "disposicao6",
+"incluido": "disposicao1_mrc1"
 }
 },
 {
@@ -23298,5 +23300,251 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "zona-costeira": ""
 }
+},
+{
+"arquivo": "resolucao-sema-34-2003",
+"norma": "Resolução SEMA nº 34/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Inclui representante da OAB na Câmara Técnica da Auditoria Ambiental Compulsória.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": ""
+}
+},
+{
+"arquivo": "resolucao-sema-34-2006",
+"norma": "Resolução SEMA nº 34/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Determina o estreito cumprimento dos critérios de caracterização de vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"mata-atlantica": ""
+}
+},
+{
+"arquivo": "resolucao-sema-35-2003",
+"norma": "Resolução SEMA nº 35/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Institui grupo de trabalho para propor política estadual de produção sustentada de palmito nativo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"mata-atlantica": ""
+}
+},
+{
+"arquivo": "resolucao-sema-35-2004",
+"norma": "Resolução SEMA nº 35/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "Estabelece requisitos e condições técnicas para a concessão de Licenciamento Ambiental de Armazenadoras de Produtos Agrotóxicos, seus componentes e afins",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "resolucao-sema-35-2006",
+"norma": "Resolução SEMA nº 35/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Revoga as Resoluções 024/2006 e 034/2006",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"mata-atlantica": ""
+}
+},
+{
+"arquivo": "resolucao-sema-37-2003",
+"norma": "Resolução SEMA nº 37/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Corrige o nome de representante da SEAB na Câmara de regulamentação da Auditoria Ambiental Compulsória.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": ""
+}
+},
+{
+"arquivo": "resolucao-sema-37-2006",
+"norma": "Resolução SEMA nº 37/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Designa o Diretor-Geral, ALLAN JONES DOS SANTOS, para responder pelo Instituto Ambiental do Paraná",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sema-38-2004",
+"norma": "Resolução SEMA nº 38/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "A Servidora Angela Maria de Oliveira Carvalho - RG 12.828.799, Chefe do Escritório Regional de Londrina e Coordenadora da Região de Londrina - SEMA do Núcleo Gerencial do Programa Mata Ciliar para res",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"restauracao-ecologica": ""
+}
+},
+{
+"arquivo": "resolucao-sema-4-1995",
+"norma": "Resolução SEMA nº 4/1995",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 1995,
+"ementa": "SÚMULA: Regulamenta o Decreto Estadual nº 4.262 de 21 de novembro de 1994 e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"rppn": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "resolucao-sema-40-2003",
+"norma": "Resolução SEMA nº 40/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "ÂNGELA MARIA DE OLIVEIRA CARVALHO, RG. 1.282.879-9 para exercer a função de Chefe do Escritório Regional da SEMA, em Londrina",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sema-40-2004",
+"norma": "Resolução SEMA nº 40/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "Altera a composição do Comitê Estadual da Reserva da Biosfera da Mata Atlântica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"mata-atlantica": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "resolucao-sema-44-2003",
+"norma": "Resolução SEMA nº 44/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Que o uso de telefone, fax, computadores, impressoras, serviço de reprografia, veículos e demais equipamentos patrimoniados desta Secretaria, seja efetuado exclusivamente quando em serviço, ficando",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sema-45-2003",
+"norma": "Resolução SEMA nº 45/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "O servidor JOSÉ ROSA DE OLIVEIRA, RG nº 2.245.919-8, Técnico em Recursos Naturais Renováveis do Instituto Ambiental do Paraná, para responder pelas funções de Chefe do Escritório Regional desta Secret",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sema-48-2003",
+"norma": "Resolução SEMA nº 48/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "O Servidor LAERTY DUDAS, RG nº 1.614.324-3, para responder pelas funções de Coordenador de Resíduos Sólidos desta Secretaria, a partir de 18 de novembro de 2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"residuo-solido": ""
+}
+},
+{
+"arquivo": "resolucao-sema-5-2001",
+"norma": "Resolução SEMA nº 5/2001",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2001,
+"ementa": "Empreendimentos Minerários dá nova redação aos artigos 116, 117, 119, 120 e 121 da Resolução SEMA n° 031/98, publicada no Diário Oficial do Estado n° 5.327, de 02 de setembro de 1998.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"mineracao": ""
+}
+},
+{
+"arquivo": "resolucao-sema-8-2004",
+"norma": "Resolução SEMA nº 8/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "DETERMINAR a todos os Coordenadores, Chefes de Grupos, Conselhos, Assessorias e Encarregados de Setores o rigoroso cumprimento de horário de trabalho de seus subordinados, adotando sistema próprio de",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sema-8-2006",
+"norma": "Resolução SEMA nº 8/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "SUBSTITUIR os membros do CREA/PR, anteriormente designados pela [[resolucao-sema-3-2006|Resolução nº 003/2006-SEMA]]",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"zona-costeira": ""
+}
+},
+{
+"arquivo": "resolucao-sema-9-2004",
+"norma": "Resolução SEMA nº 9/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "Os deslocamentos fora da região de jurisdição de trabalho, inclusive por Servidores de Unidades Regionais, sejam previamente submetidos à apreciação do Gabinete Secretarial, ainda que as despesas...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 }
 ];

@@ -1,6 +1,17 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "resolucao-sema-35-2003": ["palmito nativo", "producao de palmito"],
+  "resolucao-sema-34-2003": ["auditoria ambiental compulsoria"],
+  "resolucao-sema-34-2006": ["mata atlantica", "vegetacao primaria", "vegetacao secundaria"],
+  "resolucao-sema-35-2004": ["armazenamento de agrotoxico", "armazenadora de agrotoxico"],
+  "resolucao-sema-35-2006": ["mata atlantica", "autorizacao florestal"],
+  "resolucao-sema-37-2003": ["auditoria ambiental compulsoria"],
+  "resolucao-sema-38-2004": ["programa mata ciliar", "nucleo gerencial"],
+  "resolucao-sema-4-1995": ["rppn", "reserva particular do patrimonio natural"],
+  "resolucao-sema-40-2004": ["reserva da biosfera da mata atlantica", "cerbma"],
+  "resolucao-sema-5-2001": ["mineracao", "licenciamento de empreendimento minerario"],
+  "resolucao-sema-8-2006": ["conselho de desenvolvimento do litoral", "crea"],
   "resolucao-sema-24-2003": ["zona de risco ambiental"],
   "resolucao-sema-24-2006": ["bacia hidrografica", "escritorio regional", "gestao de aguas"],
   "resolucao-sema-25-2004": ["confauna", "conselho de protecao a fauna"],

@@ -8,7 +8,7 @@ from cx_001 import RAIZ, CONSULTAS, sia, campo, ler, nota, trocar
 NOTAS = '## Notas de transcrição'
 
 
-def consolidar(textos, ambitos, lote, descartes=None):
+def consolidar(textos, ambitos, lote, descartes=None, incluidas=None):
     """Grava os textos revistos, os índices de consulta e as linhas da fila."""
     descartes = descartes or {}
     caminho = CONSULTAS / 'ambitos.json'
@@ -46,7 +46,7 @@ def consolidar(textos, ambitos, lote, descartes=None):
         w = csv.DictWriter(f, fieldnames=fila[0], delimiter=';', lineterminator='\n')
         w.writeheader()
         w.writerows(fila)
-    sia.marcar(set(textos), 'convertida', lote, responsavel='codex')
+    sia.marcar(set(textos) if incluidas is None else set(incluidas), 'convertida', lote, responsavel='codex')
 
 
 def editorial(s, ementa):
