@@ -636,3 +636,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - `sia.py`: o preâmbulo engolia o "CAPÍTULO I" quando ele vinha antes do art. 1º (Lei 11.054). Agora o preâmbulo e os considerandos param em CAPÍTULO/TÍTULO/SEÇÃO. "§ 3º-A" não perde mais o "-A", e "Projeto de Lei nº" não vira link.
 - Norma revogada que alguma norma da base cita entra como texto histórico (LC 59/1991, Lei 9.491/1990, Lei 13.039/2001), com `situacao: revogada` e `revogado_por` (mesmo que o revogador não esteja na base). Norma revogada que ninguém cita é descartada.
 - Normas de pessoal (cargos, vencimentos: Leis 15.512/2007 e 10.692/1993) são descartadas, como o Decreto 225/1995.
+
+## 15/12/2026: lote cx-002 (portarias IAP)
+
+- O HTML do SIA traz comparadores de tabelas sem escape. Na 79/2018, a limpeza interpretava tudo entre “< 8” e “>20” como uma tag e perdia duas linhas da tabela. Preservar o sinal antes de limpar o HTML e cotejar os números com a fonte. O conversor também reconhece continuações com “fl02”, artigos grafados “Art. – 1º”, parágrafos por extenso com algarismo e incisos com parêntese.
+- Buscar revogações no corpo do ato. A 311/2018 cita em considerando revogações feitas por uma lei federal, que o conversor atribuía à Portaria. Conferir grafias ambíguas no DIOE e cruzar matéria, número e data. O art. 22 da 302/2013 traz “83/03/2013”, referência à Portaria 83 de março de 2013. A fila registrou o revogador.
+- Em atos do SIA, anexos depois das assinaturas podem acabar no último artigo ou no campo de assinaturas. O pós-processamento de cx-002 reaproveita as linhas do HTML em cache para recuperar os quadros, identificar modelos e gerar os três anexos técnicos da 97/2012. Em caso de reconversão, rodar o conversor nas 15 linhas convertidas e depois `pos/cx_002.py` com o mesmo `SIA_CACHE`.
+- A 55/2014 declara alterado o art. 5º da 249/2013 sem fornecer redação literal. A compilação preserva a âncora e aponta para o dispositivo alterador. Confirmar possíveis sobreposições posteriores com a 73/2017 e a 311/2018 antes de atribuir efeito revogatório.

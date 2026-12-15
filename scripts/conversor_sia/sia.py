@@ -82,6 +82,8 @@ def baixar(link):
 def _limpa(cel):
     cel = re.sub(r'(?i)<br\s*/?>', '\n', cel)
     cel = re.sub(r'(?is)</p\s*>', '\n', cel)
+    # O SIA deixa comparadores de tabelas sem escape, como "< 8".
+    cel = re.sub(r'<(?=\s*\d)', '&lt;', cel)
     cel = re.sub(r'<[^>]+>', '', cel)
     cel = html.unescape(cel).replace('\xa0', ' ').replace('\r', '')
     return cel
@@ -240,7 +242,7 @@ RE_CONS = re.compile(r'^(?:Considerando\b|[•·ü]\s+|v\s+CONSIDERANDO\b|§\s+[
 RE_RESOLVE = re.compile(r'^(R\s?E\s?S\s?O\s?L\s?V\s?E|D\s?E\s?C\s?R\s?E\s?T\s?A|DETERMINA|PORTARIA|RESOLVEM?)\s*[:.]?\s*$', re.I)
 RE_RESOLVE_INI = re.compile(r'^(RESOLVE|DECRETA|DETERMINA)\s*[:.]?\s*', re.I)
 RE_DIVISAO = re.compile(r'^(CAP[ÍI]TULO|T[ÍI]TULO|SE[ÇC][ÃA]O)\s+[IVXLC\d]+\b')   # 1º capítulo logo após o preâmbulo
-RE_ART_ANY = re.compile(r'^(Art(igo)?\.?\s*\d+)', re.I)
+RE_ART_ANY = re.compile(r'^(Art(igo)?\.?\s*(?:[–—-]\s*)?\d+)', re.I)
 RE_FECHO = re.compile(r'^(Curitiba|Gabinete|Pal[áa]cio|Sala|Dado|Dada|Publique|Registre|Cumpra)', re.I)
 RE_MARC = re.compile(r'^(Art\.|Artigo|§|Par[áa]grafo|[IVXLC]+\s*[-–—)]|[a-z]\)|\d+[.)-])')
 ORDINAL_PAR = {'primeiro': 1, 'segundo': 2, 'terceiro': 3, 'quarto': 4, 'quinto': 5, 'sexto': 6, 'sétimo': 7, 'setimo': 7,
@@ -250,7 +252,7 @@ ORDINAL_PAR = {'primeiro': 1, 'segundo': 2, 'terceiro': 3, 'quarto': 4, 'quinto'
 def dividir(linhas):
     ln, notas = [], []
     for linha in linhas:
-        if re.fullmatch(r'Continuação da Portaria .{1,180}fl\.\s*\d+\.?', linha, re.I):
+        if re.fullmatch(r'Continuação da Portaria .{1,180}fl\.?\s*\d+\.?', linha, re.I):
             notas.append(f'Linha do SIA omitida por ser cabeçalho de página: "{linha}".')
         else:
             ln.append(linha)
@@ -424,6 +426,9 @@ def preparar_corpo(corpo, notas):
         else:
             unidas.append(l)
     for l in unidas:
+        l = re.sub(r'^Art\.\s*[–—-]\s*(?=\d)', 'Art. ', l)
+        l = re.sub(r'^Par[áa]grafo\s+(\d+)\s*[º°o]?\s*[.–—:-]?\s*', r'§ \1º ', l, flags=re.I)
+        l = re.sub(r'^([IVXLC]+)\)\s+', r'\1 - ', l)
         if re.match(r'^§\s*[úu]nico\b', l, re.I):
             l = re.sub(r'^§\s*[úu]nico\s*[-–—:.]?\s*', 'Parágrafo único - ', l, flags=re.I)
             notas.append('O marcador "§ Único" do SIA foi padronizado como "Parágrafo único".')
@@ -679,7 +684,7 @@ def converter(item, forcar=False):
 
     # relações
     revoga = set()
-    for m in re.finditer(r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)){0,200}', texto_total, re.I):
+    for m in re.finditer(r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)){0,200}', ' '.join(corpo), re.I):
         for mm in RE_CIT.finditer(m.group(0)):
             sl = alvo_citacao(mm, pref)
             if sl and sl != arquivo:
@@ -711,7 +716,7 @@ def converter(item, forcar=False):
         rev.append('altera ' + ', '.join(sorted(altera)) + ': se a norma alterada estiver na base, compilar a nova redação nela e preencher alterado_por')
     if revoga:
         rev.append('revoga ' + ', '.join(sorted(revoga)) + ' (detectado pelo texto "revoga..."): conferir e, se a norma revogada estiver na base, atualizá-la (situacao/revogado_por)')
-    if re.search(r'revogad[ao]s?,? as (?:demais )?disposi|demais disposi[cç][õo]es em contr', texto_total, re.I):
+    if re.search(r'revoga\w*(?:-se)?,? [aà]s (?:demais )?disposi|demais disposi[cç][õo]es em contr', texto_total, re.I):
         rev.append('cláusula de revogação genérica ("revogadas as disposições em contrário"): sinalizar revogação tácita, se houver')
     rec = relacoes_reciprocas(arquivo)
     # observação do SIA: "Revogada pela Portaria ...", "Alterada pela ..."
