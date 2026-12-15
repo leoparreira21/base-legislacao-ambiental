@@ -10,13 +10,13 @@ data_assinatura: 2005-08-19
 data_publicacao: 2005-08-25
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Estabelece normas e procedimentos administrativos a serem observados para a emissão de Guia de Recolhimento Bancário para pagamento de Multas Ambientais através da internet."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]"]
+revogado_por: ["[[portaria-iap-257-2016]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-257-2016]]"]
 tags: [divida-ativa, multa]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1168); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1168); texto digitado n
 # Portaria IAP nº 136, de 19 de agosto de 2005 {#portaria-iap-136-2005}
 
 > **Ementa:** Estabelece normas e procedimentos administrativos a serem observados para a emissão de Guia de Recolhimento Bancário para pagamento de Multas Ambientais através da internet.
+
+> **Situação:** Revogada por [[portaria-iap-257-2016#art10]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-48-2003|Decreto n° 48, de 02 de janeiro de 2003]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei n° 10.066, de 27 de julho de 1992]] e alterações posteriores e pelo seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502, de 04 de agosto de 1992]], [[lei-estadual-11352-1996|Lei nº 11.352 de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425 de 07 de janeiro de 2002]], e considerando: - a necessidade de simplificar os procedimentos administrativos para que o devedor/infrator, pague o seu débito com o IAP; - a não existência de nenhuma penalidade, caso o infrator não cumpra o Termo de Compromisso de quitação do débito ambiental em parcelas;
 

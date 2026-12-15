@@ -758,3 +758,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A fórmula “em especial o previsto no art. 4º da Portaria” pode expressar revogação parcial. A 234/2010 revoga só esse dispositivo da 224/2007. A compilação conserva a revogação integral posterior, indicada pela 202/2016.
 - A tabela de tamanhos mínimos da 220/2011 estava na linha da assinatura. O último artigo repete o número 3º e a ficha tem grafias divergentes para referências e espécies. Os mapas das Portarias 218/2005, 229/2015, 230/2004 e 233/2004 não vieram na ficha. A 233/2004 conserva em texto parte do Anexo III, com os quadros linearizados.
 - O Diário Oficial confirma a grafia “Artigo 10, 20, 30, 40” na Portaria 229/2016. Como a sequência curta também aparece na publicação, não se aplicou a normalização automática usada quando a série chega ao art. 10 verdadeiro.
+
+## Lote cx-018 do SIA
+
+- A divisão do texto reconhece “RESOLVE:” no fim da linha do preâmbulo antes de processar o corpo. Na Portaria IAP 242/2013, isso recuperou as duas disposições e a revogação expressa da 186/2013. O SIA aponta a 141/2018 como revogadora da 242/2013.
+- Os anexos de cadastro e adesão ao voluntariado da 242/2004 vieram agregados à assinatura. O mapa da zona de amortecimento do Parque Estadual Lago Azul, o manual da 246/2011, o lacre da 245/1998 e o formulário S da 252/1998 estão pendentes de conferência.
+- A Portaria 257/2016 revoga expressamente a 136/2005. A 25/2013 reitera a revogação parcial da 136/2011. A data de publicação da 256/2014 foi corrigida após consulta ao Diário Oficial.

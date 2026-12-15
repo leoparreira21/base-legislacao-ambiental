@@ -17816,7 +17816,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2005,
 "ementa": "Estabelece normas e procedimentos administrativos a serem observados para a emissão de Guia de Recolhimento Bancário para pagamento de Multas Ambientais através da internet.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "divida-ativa": "",
@@ -20320,6 +20320,82 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-iap-239-2010",
+"norma": "Portaria IAP nº 239/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Estabelece critérios, prazos e procedimentos para a impermeabilização das lagoas de armazenamento e canais mestres ou primários para transporte da vinhaça, gerada pelas usinas de beneficiamento de cana-de-açúcar para produção de etanol, açúcar e energia elétrica no Estado do Paraná e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cana-de-acucar": "",
+"vinhaca": "",
+"vinhaça": "art1_cpt_inc1",
+"canais mestres ou primários": "art1_cpt_inc2"
+}
+},
+{
+"arquivo": "portaria-iap-24-2003",
+"norma": "Portaria IAP nº 24/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Determina que nenhuma Licença ou Autorização Ambiental, de obras de significativos Impactos Ambientais, sejam emitidas sem análise e apreciação da Procuradoria Jurídica (sede Curitiba).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"estudo-impacto-ambiental": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-240-2010",
+"norma": "Portaria IAP nº 240/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Redefine zona de amortecimento do Parque Estadual Lago Azul",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": "",
+"zona-amortecimento": ""
+}
+},
+{
+"arquivo": "portaria-iap-242-2004",
+"norma": "Portaria IAP nº 242/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Cria o Programa de Voluntariado em Unidades de Conservação do Instituto Ambiental do Paraná – IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": "",
+"voluntariado": ""
+}
+},
+{
+"arquivo": "portaria-iap-242-2013",
+"norma": "Portaria IAP nº 242/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Cria o Grupo de Trabalho em Cavernas para apoiar o licenciamento e revoga a Portaria IAP nº 186/2013.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
 "arquivo": "portaria-iap-243-2009",
 "norma": "Portaria IAP nº 243/2009",
 "tipo": "portaria",
@@ -20332,6 +20408,115 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "dispensa": "",
 "licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-243-2015",
+"norma": "Portaria IAP nº 243/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Retifica a Portaria IAP nº 206/2015 quanto ao requerente e à composição da equipe.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-244-1998",
+"norma": "Portaria IAP nº 244/1998",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1998,
+"ementa": "Estabelece índices de conversão dos volumes de matéria-prima florestal de palmáceas para lançamento de débitos em árvores.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reposicao-florestal": "",
+"serflor": ""
+}
+},
+{
+"arquivo": "portaria-iap-244-2008",
+"norma": "Portaria IAP nº 244/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Proíbe banho e pesca em toda a àrea do Reservatório da Usina Hidrelétrica de Foz do Areia.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"balneabilidade": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-244-2015",
+"norma": "Portaria IAP nº 244/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Torna sem efeito a Portaria IAP nº 222/2015.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-245-1998",
+"norma": "Portaria IAP nº 245/1998",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1998,
+"ementa": "Cria o Lacre de Controle de Qualidade Ambiental para controle da origem do palmito comercializado in natura.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"serflor": ""
+}
+},
+{
+"arquivo": "portaria-iap-246-2011",
+"norma": "Portaria IAP nº 246/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Aprovar o Manual de Fiscalização ambiental - versão 2011",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-247-2015",
+"norma": "Portaria IAP nº 247/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Torna sem efeito a Portaria IAP nº 223/2015.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-248-2011",
+"norma": "Portaria IAP nº 248/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Suspende a LO 2737 - Calcário Calponta Ltda - Municipio de Ponta Grossa",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenca-operacao": ""
 }
 },
 {
@@ -20349,6 +20534,67 @@ window.CATALOGO_NORMAS = [
 "licenciamento-ambiental": "",
 "reserva-legal": "",
 "redacao-alterada": "art5"
+}
+},
+{
+"arquivo": "portaria-iap-25-2013",
+"norma": "Portaria IAP nº 25/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Disciplina o licenciamento do acondicionamento, da movimentação, do transporte e do armazenamento temporário de BHC e de outros agrotóxicos proibidos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"armazenamento-temporario": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-25-2019",
+"norma": "Portaria IAP nº 25/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Proibição da pesca no Rio Piquiri.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-251-2010",
+"norma": "Portaria IAP nº 251/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Estabelece os critérios para armazenamento de fertilizantes na área dos Portos organizados do Paraná, abrangendo os municípios de Paranaguá e Antonina.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fertilizante": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-252-1998",
+"norma": "Portaria IAP nº 252/1998",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1998,
+"ementa": "Dispõe que o detentor de Plano de Manejo Florestal terá adiantamento do crédito de árvore relativo à reposição florestal obrigatória e institui formulário S.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manejo-florestal": "",
+"reposicao-florestal": "",
+"serflor": ""
 }
 },
 {
@@ -20394,6 +20640,50 @@ window.CATALOGO_NORMAS = [
 "tanque-pulmao": "",
 "toxicidade": "",
 "tratamento-efluente": ""
+}
+},
+{
+"arquivo": "portaria-iap-256-2014",
+"norma": "Portaria IAP nº 256/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Reestrutura a Comissão de Controle de Legalidade da Inscrição em Dívida Ativa.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"divida-ativa": ""
+}
+},
+{
+"arquivo": "portaria-iap-257-2016",
+"norma": "Portaria IAP nº 257/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Determinar que todos os Autos e Multas oriundas de Infrações Ambientais serão pagos através de Guia de Recolhimento Bancário.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"divida-ativa": "",
+"multa": ""
+}
+},
+{
+"arquivo": "portaria-iap-258-1998",
+"norma": "Portaria IAP nº 258/1998",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1998,
+"ementa": "Dispõe sobre utilização dos selos de transporte de matéria prima de origem florestal.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"materia-prima-florestal": "",
+"reposicao-florestal": ""
 }
 },
 {

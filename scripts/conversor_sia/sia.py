@@ -285,7 +285,12 @@ def dividir(linhas):
                                    or (k > ip and (RE_RESOLVE_INI.match(ln[k]) or RE_DIVISAO.match(ln[k])))):
             preambulo.append(ln[k])
             k += 1
+            if re.search(r'\bRESOLVE\s*:\s*$', preambulo[-1], re.I):
+                break
         ln = ln[k:]
+        if preambulo and (final := re.search(r'\bRESOLVE\s*:\s*$', preambulo[-1], re.I)):
+            preambulo[-1] = preambulo[-1][:final.start()].rstrip()
+            ln.insert(0, final[0].strip())
     else:
         k = 0
         while k < len(ln) and not (RE_CONS.match(ln[k]) or RE_RESOLVE.match(ln[k]) or RE_ART_ANY.match(ln[k])):
