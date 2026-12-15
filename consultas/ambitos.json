@@ -1240,6 +1240,13 @@
   "resolucao-sema-3-2019": ["compensacao em supressao de mata atlantica"],
   "resolucao-sema-4-2019": ["desmembramento de propriedade rural"],
   "resolucao-sema-46-2015": ["empreendimento viario"],
-  "resolucao-sema-80-2015": ["pagamento por servicos ambientais", "rppn"]
+  "resolucao-sema-80-2015": ["pagamento por servicos ambientais", "rppn"],
+  "resolucao-conjunta-sema-iap-1-2010": ["compensacao ambiental de unidade de conservacao"],
+  "resolucao-conjunta-sema-iap-3-2015": ["camara tecnica florestal"],
+  "resolucao-conjunta-sema-iap-7-2015": ["sicar", "programa de regularizacao ambiental"],
+  "resolucao-conjunta-sedest-iap-17-2019": ["centro de apoio a fauna silvestre"],
+  "resolucao-conjunta-sedest-iap-10-2019": ["soltura de fauna silvestre", "programa voo livre"],
+  "portaria-der-62-2016": ["corte de arvores na faixa de dominio"],
+  "portaria-aguasparana-46-2015": ["dispensa de outorga", "aguas pluviais"]
  }
 }

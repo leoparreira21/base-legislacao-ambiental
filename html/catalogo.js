@@ -17149,6 +17149,38 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-aguasparana-46-2015",
+"norma": "Portaria AGUASPARANÁ nº 46/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto das Águas do Paraná – AGUASPARANÁ (sucedido pelo IAT)",
+"ano": 2015,
+"ementa": "Fica dispensado de procedimento de Outorga, o Lançamento Concentrado de Águas Pluviais previsto no Manual Técnico de Outorga, aprovado pela Portaria nº 46/2010 do Instituto das Águas do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": "",
+"dispensa": ""
+}
+},
+{
+"arquivo": "portaria-der-62-2016",
+"norma": "Portaria DER nº 62/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Departamento de Estradas de Rodagem do Estado do Paraná – DER/PR",
+"ano": 2016,
+"ementa": "Padronizar os procedimentos para o corte, retirada e doação das árvores contidas na faixa de domínio das rodovias estaduais e federais delegadas e concedidas",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento-rodoviario": "",
+"supressao-vegetacao": "",
+"doacao": ""
+}
+},
+{
 "arquivo": "portaria-iap-1-2008",
 "norma": "Portaria IAP nº 1/2008",
 "tipo": "portaria",
@@ -21483,6 +21515,47 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conjunta-sedest-iap-10-2019",
+"norma": "Resolução Conjunta SEDEST/IAP nº 10/2019",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Desenvolvimento Sustentável e do Turismo – SEDEST e Instituto Ambiental do Paraná – IAP (atual IAT)",
+"ano": 2019,
+"ementa": "Institui o Programa Voo Livre que cria o cadastro de Áreas de Reabilitação de Animais Silvestres (ARAS) e de Áreas de Soltura de Animais Silvestres (ASAS) e estabelece outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"programa-ambiental": "",
+"termo-compromisso": "",
+"monitoramento": "art3_cpt_inc5",
+"aclimatação": "art3_cpt_inc1",
+"animal recém-capturado": "art3_cpt_inc2",
+"áreas de reabilitação": "art3_cpt_inc3",
+"áreas de soltura": "art3_cpt_inc4",
+"reabilitação": "art3_cpt_inc6",
+"reintrodução ou repovoamento": "art3_cpt_inc7",
+"revigoramento ou incremento (reforço) populacional": "art3_cpt_inc8",
+"soltura": "art3_cpt_inc9",
+"soltura imediata": "art3_cpt_inc10",
+"soltura mediata": "art3_cpt_inc11"
+}
+},
+{
+"arquivo": "resolucao-conjunta-sedest-iap-17-2019",
+"norma": "Resolução Conjunta SEDEST/IAP nº 17/2019",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Desenvolvimento Sustentável e do Turismo – SEDEST e Instituto Ambiental do Paraná – IAP (atual IAT)",
+"ano": 2019,
+"ementa": "Cria a categoria de manejo de fauna Centro de Apoio à Fauna Silvestres (CAFS), e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": ""
+}
+},
+{
 "arquivo": "resolucao-conjunta-sedest-iat-9-2022",
 "norma": "Resolução Conjunta SEDEST/IAT nº 9/2022",
 "tipo": "resolucao",
@@ -21504,6 +21577,58 @@ window.CATALOGO_NORMAS = [
 "residuo-solido": "",
 "tecnologia-inovacao": "",
 "validade": ""
+}
+},
+{
+"arquivo": "resolucao-conjunta-sema-iap-1-2010",
+"norma": "Resolução Conjunta SEMA/IAP nº 1/2010",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA e Instituto Ambiental do Paraná – IAP (atual IAT)",
+"ano": 2010,
+"ementa": "Altera a metodologia para a gradação de impacto ambiental visando estabelecer critérios de valoração da compensação referente a unidades de proteção integral em licenciamentos ambientais e os procedimentos para a sua aplicação.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"compensacao": "",
+"unidade-conservacao": "",
+"licenciamento-ambiental": "",
+"impacto-ambiental": ""
+}
+},
+{
+"arquivo": "resolucao-conjunta-sema-iap-3-2015",
+"norma": "Resolução Conjunta SEMA/IAP nº 3/2015",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA e Instituto Ambiental do Paraná – IAP (atual IAT)",
+"ano": 2015,
+"ementa": "Institui Câmara Técnica Florestal para análise e parecer técnico em procedimentos de licenciamento ambiental que envolva a supressão de vegetação, no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"supressao-vegetacao": "",
+"parecer-tecnico": "",
+"orgao-gestor": ""
+}
+},
+{
+"arquivo": "resolucao-conjunta-sema-iap-7-2015",
+"norma": "Resolução Conjunta SEMA/IAP nº 7/2015",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA e Instituto Ambiental do Paraná – IAP (atual IAT)",
+"ano": 2015,
+"ementa": "Dispõe sobre procedimentos operacionais do SISTEMA DE CADASTRO AMBIENTAL RURAL, SICAR Paraná, no âmbito do Programa de Regularização Ambiental no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"sicar": "",
+"car": "",
+"pra": "",
+"reserva-legal": "",
+"regularizacao": ""
 }
 },
 {
