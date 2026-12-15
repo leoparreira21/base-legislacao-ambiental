@@ -1164,6 +1164,7 @@
   "decreto-estadual-1940-1996": ["reposicao florestal", "serflor", "consumo de materia-prima florestal", "credito de reposicao florestal"],
   "decreto-estadual-3320-2004": ["reserva legal", "sisleg", "compensacao de reserva legal", "averbacao de reserva legal"],
   "decreto-estadual-387-1999": ["reserva legal", "sisleg", "recuperacao de reserva legal", "corredores de biodiversidade"],
-  "decreto-estadual-4154-2004": ["plantas medicinais", "materia-prima vegetal", "comercializacao de plantas medicinais"]
+  "decreto-estadual-4154-2004": ["plantas medicinais", "materia-prima vegetal", "comercializacao de plantas medicinais"],
+  "decreto-estadual-974-1991": ["icms ecologico", "repasse de icms por mananciais", "repasse de icms por unidades de conservacao"]
  }
 }

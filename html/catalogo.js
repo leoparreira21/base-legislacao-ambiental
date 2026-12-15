@@ -211,7 +211,8 @@ window.CATALOGO_NORMAS = [
 "fiscalizacao": "",
 "licenciamento-ambiental": "",
 "unidade-conservacao": "",
-"redacao-alterada": "anexo1_art4_cpt_inc3"
+"redacao-alterada": "anexo1_art4_cpt_inc3",
+"revogado": "anexo1_art9_par1u"
 }
 },
 {
@@ -893,6 +894,81 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-6390-2006",
+"norma": "Decreto Estadual nº 6390/2006",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2006,
+"ementa": "Declara as áreas de interesse de Mananciais de Abastecimento Público da Região Metropolitana de Curitiba e dá outras providências",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"abastecimento": "",
+"bacia-hidrografica": "",
+"captacao": "",
+"karst": "",
+"manancial": "",
+"regiao-metropolitana": ""
+}
+},
+{
+"arquivo": "decreto-estadual-6537-2006",
+"norma": "Decreto Estadual nº 6537/2006",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2006,
+"ementa": "Cria o PARQUE ESTADUAL DE SANTA CLARA, nos Municípios de Candói, Foz do Jordão e Pinhão...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-6538-2006",
+"norma": "Decreto Estadual nº 6538/2006",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2006,
+"ementa": "Cria o Monumento Natural Gruta da Lancinha, no Município de Rio Branco do Sul.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-6594-1990",
+"norma": "Decreto Estadual nº 6594/1990",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1990,
+"ementa": "CRIA A FLORESTA ESTADUAL DO PASSA DOIS, NO MUNICÍPIO E COMARCA DA LAPA - PR...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-6595-1990",
+"norma": "Decreto Estadual nº 6595/1990",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1990,
+"ementa": "CRIA A RESERVA BIOLÓGICA DE SÃO CAMILO,DO IMÓVEL RIO AZUL - PIQUEROBY, MUNICÍPIO DE PALOTINA - PR...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
 "arquivo": "decreto-estadual-6674-2002",
 "norma": "Decreto Estadual nº 6.674/2002",
 "tipo": "decreto",
@@ -942,6 +1018,161 @@ window.CATALOGO_NORMAS = [
 "suderhsa": "",
 "transporte": "",
 "tratamento-residuo": ""
+}
+},
+{
+"arquivo": "decreto-estadual-669-2003",
+"norma": "Decreto Estadual nº 669/2003",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2003,
+"ementa": "Revoga e tornado sem efeito o Decreto nº 4.799, de 21 de setembro de 1998.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"desapropriacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-6706-2002",
+"norma": "Decreto Estadual nº 6706/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Aprova o Zoneamento Ecológico-Econômico da Área de Proteção Ambiental do Piraquara",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"manancial": "",
+"regiao-metropolitana": "",
+"unidade-conservacao": "",
+"uso-solo": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-7300-1990",
+"norma": "Decreto Estadual nº 7300/1990",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1990,
+"ementa": "CRIA O PARQUE ESTADUAL PICO DO MORUMBI NA COMARCA DE MORRETES COMO MENCIONADO NESSE DECRETO...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-7301-1990",
+"norma": "Decreto Estadual nº 7301/1990",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1990,
+"ementa": "CRIA O PARQUE ESTADUAL AGUDO DA COTIA SITUADO NO MUNICÍPIO E COMARCA DE ANTONINA, ESTADO DO PARANÁ...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-7302-1990",
+"norma": "Decreto Estadual nº 7302/1990",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1990,
+"ementa": "CRIA O PARQUE ESTADUAL DA GRACIOSA SITUADO NO MUNICÍPIO E COMARCA DE MORRETES, NO ESTADO DO PARANÁ...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-7456-1990",
+"norma": "Decreto Estadual nº 7456/1990",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1990,
+"ementa": "DECLARAÇÃO DE ÁREAS DE RELEVANTE INTERESSE ECOLÓGICO - ARIES , OS IMÓVEIS INTEGRANTES DO PATRIMÔNIO DO ITCF ...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"arie": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-808-1999",
+"norma": "Decreto Estadual nº 808/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manancial": "",
+"parcelamento-solo": "",
+"regiao-metropolitana": "",
+"uso-solo": "",
+"zoneamento": "",
+"redacao-alterada": "art7_cpt"
+}
+},
+{
+"arquivo": "decreto-estadual-809-1999",
+"norma": "Decreto Estadual nº 809/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manancial": "",
+"parcelamento-solo": "",
+"regiao-metropolitana": "",
+"uso-solo": "",
+"zoneamento": "",
+"redacao-alterada": "art1",
+"revogado": "art12_cpt"
+}
+},
+{
+"arquivo": "decreto-estadual-884-1995",
+"norma": "Decreto Estadual nº 884/1995",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1995,
+"ementa": "Altera denominação Diretorias do Instituto Ambiental do Paraná",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "decreto-estadual-952-1999",
+"norma": "Decreto Estadual nº 952/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Institui a Unidade de Gerenciamento do Programa Rede da Biodiversidade.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"biodiversidade": ""
 }
 },
 {
@@ -1119,6 +1350,22 @@ window.CATALOGO_NORMAS = [
 "termo de ajustamento de conduta - tac": "art6_cpt_inc20",
 "termo de referência - tr": "art6_cpt_inc21",
 "uso de recursos hídricos": "art6_cpt_inc22"
+}
+},
+{
+"arquivo": "decreto-estadual-974-1991",
+"norma": "Decreto Estadual nº 974/1991",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1991,
+"ementa": "Os critérios técnicos de alocação de recursos a que alude o art. 5º da Lei Complementar nº 59, de 01 de outubro de 1991, relativos a mananciais destinados a abastecimento público, ...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"manancial": "",
+"unidade-conservacao": ""
 }
 },
 {
@@ -8641,6 +8888,22 @@ window.CATALOGO_NORMAS = [
 "certidao-negativa-debito": "",
 "redacao-alterada": "art4_cpt",
 "revogado": "art4_cpt_inc1"
+}
+},
+{
+"arquivo": "lei-estadual-10247-1993",
+"norma": "Lei Estadual nº 10247/1993",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1993,
+"ementa": "Dispõe que é competência do IAP, a fiscalização pelo cumprimento de normas de proteção da flora e da fauna no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"fiscalizacao": "",
+"flora": ""
 }
 },
 {

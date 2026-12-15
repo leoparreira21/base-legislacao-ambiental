@@ -110,6 +110,8 @@ FED_LEI = [(1934, 1), (1965, 4771), (1973, 5869), (1979, 6766), (1981, 6938), (1
 PR_LEI = [(1950, 1), (1953, 1292), (1972, 6316), (1979, 7109), (1984, 8014), (1992, 10066), (1995, 11054), (1999, 12726), (2002, 13448), (2006, 15001), (2009, 16346),
           (2014, 18295), (2019, 20070), (2024, 22252), (2025, 22830), (2027, 23500)]
 
+FED_LC = [(1967, 1), (1990, 64), (2000, 101), (2006, 123), (2011, 140), (2017, 160), (2023, 198), (2027, 215)]
+
 
 def _interp(tab, ano):
     for (a1, n1), (a2, n2) in zip(tab, tab[1:]):
@@ -156,7 +158,10 @@ def alvo_citacao(m, tipo_proprio):
     if 'conjunta' in qual:
         return None
     if tipo == 'lei complementar':
-        pref = 'lei-complementar-federal' if 'federal' in qual else ('lei-complementar-estadual' if 'estadual' in qual else None)
+        if 'federal' in qual or 'estadual' in qual:
+            pref = 'lei-complementar-federal' if 'federal' in qual else 'lei-complementar-estadual'
+        else:   # sem qualificação: federal só se o número estiver perto da numeração federal do ano
+            pref = 'lei-complementar-federal' if abs(num - _interp(FED_LC, ano)) <= 5 else 'lei-complementar-estadual'
     elif tipo == 'lei':
         if 'federal' in qual:
             pref = 'lei-federal'
@@ -338,7 +343,7 @@ def _romano(n):
 
 def preparar_corpo(corpo, notas):
     out = []
-    ext = artigo = sem_art = ali_ponto = inc_ponto = juntas = ult_art = 0
+    ext = artigo = sem_art = ali_ponto = inc_ponto = juntas = ult_art = par_var = 0
     quebrado = []
     for l in corpo:
         m = re.search(r'(?<=[:])\s*(?=[“"]\s*(Art\.|§|CAP[IÍ]TULO|T[IÍ]TULO|SE[ÇC][ÃA]O|Se[çc][ãa]o|[IVXLC]+\s*[-–]))', l)
@@ -390,6 +395,14 @@ def preparar_corpo(corpo, notas):
         else:
             unidas.append(l)
     for l in unidas:
+        m = re.match(r'^(?:Par[áa]grafo|§)\s*[úu]nico\s*[-–—:.]?\s*', l, re.I)
+        if m and not l.startswith('Parágrafo único'):
+            l = 'Parágrafo único - ' + l[m.end():]
+            par_var += 1
+        m = re.match(r'^Par[áa]grafo\s+(\d+)\s*[º°o]?\.?\s*[-–—:.]?\s*', l)
+        if m:
+            l = f'§ {m.group(1)}º ' + l[m.end():]
+            par_var += 1
         m = re.match(r'^Par[áa]grafo\s+(' + '|'.join(ORDINAL_PAR) + r')\b\s*[-–—:.]?\s*', l, re.I)
         if m:
             n = ORDINAL_PAR[m.group(1).lower()]
@@ -427,6 +440,8 @@ def preparar_corpo(corpo, notas):
         out.append(l)
     if ext:
         notas.append(f'Parágrafos grafados por extenso no SIA ("Parágrafo Primeiro", "Parágrafo Segundo"...) ({ext}): o rótulo usa "§ 1º", "§ 2º"..., e o texto do dispositivo é o publicado.')
+    if par_var:
+        notas.append(f'Parágrafos grafados "§ único" ou "Parágrafo 1º" no SIA ({par_var}): o rótulo usa "Parágrafo único" e "§ 1º".')
     if artigo:
         notas.append(f'Artigos grafados "Artigo N" no SIA ({artigo}): o rótulo usa "Art. Nº".')
     if inc_ponto:
