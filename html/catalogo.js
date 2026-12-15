@@ -37,6 +37,20 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-1006-1999",
+"norma": "Decreto Estadual nº 1006/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Altera o Decreto nº 951, que institui o Programa Rede da Biodiversidade.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"biodiversidade": ""
+}
+},
+{
 "arquivo": "decreto-estadual-10285-2014",
 "norma": "Decreto Estadual nº 10.285/2014",
 "tipo": "decreto",
@@ -76,6 +90,73 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-1228-1992",
+"norma": "Decreto Estadual nº 1228/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "DECLARAÇÃO DE ÁREA DE PROTEÇÃO AMBIENTAL ESTADUAL, DENOMINADA GUARAQUEÇABA ,LOCALIZADA NO MUNICÍPIO DE GUARAQUEÇABA ,COM O OBJETIVO DE ASSEGURAR A PROTEÇÃO DE ÁREA REPRESENTATIVA DA FLORESTA ATLÂNTICA",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"manancial": "",
+"mata-atlantica": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1230-1992",
+"norma": "Decreto Estadual nº 1230/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "CRIA DA ESTAÇÃO ECOLÓGICA DE GUARAGUAÇU, NO MUNICÍPIO DE PARANAGUÁ, COM A FINALIDADE DE PROTEÇÃO MÁXIMA PARA A ÁREA...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1231-1992",
+"norma": "Decreto Estadual nº 1231/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "DECLARAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL PARA ASSEGURAR A PROTEÇÃO DO LIMITE NATURAL ENTRE OS PLANALTOS PARANAENSE E LOCAIS DE BELEZA CÊNICA E DE VESTÍGIOS ARQUEOLÓGICOS E PRÉ-HISTÓRICOS...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1234-1992",
+"norma": "Decreto Estadual nº 1234/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "DECLARAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL - APA DOS MUNIICÍPIOS DESCRITOS PARA COMPATIBILIZAR O USO RACIONAL DOS RECURSOS AMBIENTAIS DA REGIÃO E DISCIPLINAR O USO TURÍSTICO...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"manancial": "",
+"mata-atlantica": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
 "arquivo": "decreto-estadual-12799-2026",
 "norma": "Decreto Estadual nº 12.799/2026",
 "tipo": "decreto",
@@ -96,6 +177,371 @@ window.CATALOGO_NORMAS = [
 "esgotamento-sanitario": "",
 "publicacao-dioe": "",
 "tratamento-efluente": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1454-1999",
+"norma": "Decreto Estadual nº 1454/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Declarada para os fins de que trata o inciso da Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"loteamento": "",
+"manancial": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1502-1992",
+"norma": "Decreto Estadual nº 1502/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "Fica aprovado o Regulamento do Instituto Ambiental do Paraná - IAP, na forma do Anexo que integra o presente Decreto.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"licenciamento-ambiental": "",
+"unidade-conservacao": "",
+"redacao-alterada": "anexo1_art4_cpt_inc3"
+}
+},
+{
+"arquivo": "decreto-estadual-1611-1999",
+"norma": "Decreto Estadual nº 1611/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"geotecnia": "",
+"manancial": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1612-1999",
+"norma": "Decreto Estadual nº 1612/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"manancial": "",
+"turismo": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1654-1992",
+"norma": "Decreto Estadual nº 1654/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "Altera Decreto nº 1.502, de 04 de agosto de 1992.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1752-1996",
+"norma": "Decreto Estadual nº 1752/1996",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1996,
+"ementa": "Cria a Área de Proteção Ambiental - APA do Pequeno.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"bacia-hidrografica": "",
+"manancial": "",
+"regiao-metropolitana": "",
+"saneamento": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1753-1996",
+"norma": "Decreto Estadual nº 1753/1996",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1996,
+"ementa": "Cria a Área de Proteção Ambiental - APA do Irai.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"bacia-hidrografica": "",
+"manancial": "",
+"regiao-metropolitana": "",
+"saneamento": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1754-1996",
+"norma": "Decreto Estadual nº 1754/1996",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1996,
+"ementa": "Cria a Área de Proteção Ambiental - APA de Piraquara",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"bacia-hidrografica": "",
+"manancial": "",
+"regiao-metropolitana": "",
+"saneamento": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1940-1996",
+"norma": "Decreto Estadual nº 1940/1996",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1996,
+"ementa": "Institui o Sistema Estadual de Reposição Florestal Obrigatória - SERFLOR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"floresta-plantada": "",
+"lenha": "",
+"manejo-florestal": "",
+"materia-prima-florestal": "",
+"reposicao-florestal": "",
+"serflor": "",
+"vistoria": ""
+}
+},
+{
+"arquivo": "decreto-estadual-2139-1996",
+"norma": "Decreto Estadual nº 2139/1996",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1996,
+"ementa": "Cria o Parque Estadual Bosque das Araucárias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"desapropriacao": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-2200-2000",
+"norma": "Decreto Estadual nº 2200/2000",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2000,
+"ementa": "Acresce o nome do município de Campina Grande do Sul na redação, do Decreto Estadual nº 1753, de 06/05/96 e aprova o Zoneamento Ecológico - Econômico da Área de Proteção Ambiental do Iraí - APA...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"anuencia": "",
+"apa": "",
+"area-urbana": "",
+"loteamento": "",
+"manancial": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-2320-1993",
+"norma": "Decreto Estadual nº 2320/1993",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1993,
+"ementa": "Incumbe ao Instituto Ambiental do Paraná - IAP, a fiscalização pelo cumprimento das normas federais e estaduais de proteção ambiental, impondo as respectivas sanções administrativas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apreensao": "",
+"auto-infracao": "",
+"divida-ativa": "",
+"fiscalizacao": "",
+"infracao-ambiental": "",
+"multa": ""
+}
+},
+{
+"arquivo": "decreto-estadual-2322-2000",
+"norma": "Decreto Estadual nº 2322/2000",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2000,
+"ementa": "Cria o PARQUE ESTADUAL DO RIO GUARANI",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-2375-2000",
+"norma": "Decreto Estadual nº 2375/2000",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2000,
+"ementa": "Institui a Área de Proteção Ambiental do Rio Verde",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"manancial": "",
+"regiao-metropolitana": "",
+"saneamento": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-2377-2000",
+"norma": "Decreto Estadual nº 2377/2000",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2000,
+"ementa": "Aprova o Regulamento do Fundo de Preservação Ambiental da Região Metropolitana de Curitiba - FPA-RMC",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fundo-ambiental": "",
+"manancial": "",
+"regiao-metropolitana": ""
+}
+},
+{
+"arquivo": "decreto-estadual-2924-2004",
+"norma": "Decreto Estadual nº 2924/2004",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2004,
+"ementa": "Institui o Comitê da Bacia do Paraná III e designa seus integrantes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"bacia-hidrografica": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "decreto-estadual-3240-2000",
+"norma": "Decreto Estadual nº 3240/2000",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2000,
+"ementa": "Aprova o Regulamento do Fundo Estadual do Meio Ambiente - FEMA",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fundo-ambiental": ""
+}
+},
+{
+"arquivo": "decreto-estadual-3256-1997",
+"norma": "Decreto Estadual nº 3256/1997",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1997,
+"ementa": "Cria o Parque Estadual do Lago Azul.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-3320-2004",
+"norma": "Decreto Estadual nº 3320/2004",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2004,
+"ementa": "Aprova os critérios, normas, procedimentos e conceitos aplicáveis ao SISLEG",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"area-prioritaria": "",
+"averbacao": "",
+"biodiversidade": "",
+"compensacao-reserva-legal": "",
+"estagio-sucessional": "",
+"reserva-legal": "",
+"restauracao": "",
+"termo-compromisso": "",
+"vegetacao-nativa": ""
+}
+},
+{
+"arquivo": "decreto-estadual-3446-1997",
+"norma": "Decreto Estadual nº 3446/1997",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1997,
+"ementa": "SÚMULA: Cria as Áreas Especiais de Uso Regulamentado - ARESUR no Estado do Paraná e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"comunidade-tradicional": "",
+"faxinal": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-3502-1997",
+"norma": "Decreto Estadual nº 3502/1997",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1997,
+"ementa": "Delegados ao Instituto Ambiental do Paraná - IAP os poderes necessários à fiel execução das atribuições conferidas ao Estado do Paraná da Secretaria Geral do Ministério da Fazenda - SEMA...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"concessao-uso": "",
+"ilha-do-mel": ""
 }
 },
 {
@@ -125,6 +571,325 @@ window.CATALOGO_NORMAS = [
 "cemiterio": "",
 "piscina": "",
 "redacao-alterada": "anexo1_art176_cpt_inc1_alie"
+}
+},
+{
+"arquivo": "decreto-estadual-387-1999",
+"norma": "Decreto Estadual nº 387/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Institui o Sistema de Manutenção, Recuperação e Proteção da Reserva Florestal Legal e Áreas de Preservação Permanente",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"biodiversidade": "",
+"compensacao-reserva-legal": "",
+"mata-atlantica": "",
+"reserva-legal": "",
+"incluido": "art4_cpt_alig"
+}
+},
+{
+"arquivo": "decreto-estadual-4056-1998",
+"norma": "Decreto Estadual nº 4056/1998",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1998,
+"ementa": "Cria o Parque Estadual do Boguaçu.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4154-2004",
+"norma": "Decreto Estadual nº 4154/2004",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2004,
+"ementa": "Aprova o Regulamento Técnico para Produção e Comercialização de Matérias-Primas Vegetais",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"comercializacao": "",
+"planta-medicinal": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4229-2001",
+"norma": "Decreto Estadual nº 4229/2001",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2001,
+"ementa": "Cria a ESTAÇÃO ECOLÓGICA DO RIO DOS TOUROS",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4230-2001",
+"norma": "Decreto Estadual nº 4230/2001",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2001,
+"ementa": "Cria a ESTAÇÃO ECOLÓGICA DE FERNANDES PINHEIRO",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4404-1988",
+"norma": "Decreto Estadual nº 4404/1988",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1988,
+"ementa": "CRIA A FLORESTA ESTADUAL METROPOLITANA, NO MUNICÍPIO E COMARCA DE PIRAQUARA...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4466-2001",
+"norma": "Decreto Estadual nº 4466/2001",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2001,
+"ementa": "Altera o Zoneamento do Uso e Ocupação do Solo da Unidade Territorial de Planejamento de Pinhais, criada pelo Decreto nº 808, de 31 de maio de 1999",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manancial": "",
+"parcelamento-solo": "",
+"regiao-metropolitana": "",
+"uso-solo": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4493-1998",
+"norma": "Decreto Estadual nº 4493/1998",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1998,
+"ementa": "Cria a Floresta Estadual do Palmito.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-457-1991",
+"norma": "Decreto Estadual nº 457/1991",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1991,
+"ementa": "CRIA O PARQUE ESTADUAL DO PENHASCO VERDE NO MUNICÍPIO E COMARCA DA SÃO JERÔNIMO DA SERRA ESTADO DO PARANÁ...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-458-1991",
+"norma": "Decreto Estadual nº 458/1991",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1991,
+"ementa": "DISPÔE SOBRE A CRIAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL LOCALIZADA NOS MUNICÍPIOS DE ALMIRANTE TAMANDARÉ, ARAUCÁRIA, CAMPO LARGO E CURITIBA",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"manancial": "",
+"regiao-metropolitana": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4800-1998",
+"norma": "Decreto Estadual nº 4800/1998",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1998,
+"ementa": "Cria o Parque Estadual das Araucárias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5063-2001",
+"norma": "Decreto Estadual nº 5063/2001",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2001,
+"ementa": "Altera e atualiza o Zoneamento Ecológico Econômico da Área de Proteção Ambiental denominada APA Estadual do Passaúna da Secretaria da Estado do Meio Ambiente e Recursos Hídricos - SEMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"area-urbana": "",
+"manancial": "",
+"regiao-metropolitana": "",
+"unidade-conservacao": "",
+"uso-solo": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5150-1989",
+"norma": "Decreto Estadual nº 5150/1989",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1989,
+"ementa": "CRIA DO PARQUE ESTADUAL MATA DOS GODOY...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5304-2002",
+"norma": "Decreto Estadual nº 5304/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Institui o Comitê das Bacias do Alto Iguaçu/ Alto Ribeira e designa seus integrantes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"bacia-hidrografica": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5506-2002",
+"norma": "Decreto Estadual nº 5506/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Cria o Parque Estadual da Ilha do Mel, localizado no município de Paranaguá.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5765-2002",
+"norma": "Decreto Estadual nº 5765/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Cria o Parque Estadual da Serra da Baitaca, localizado nos municípios de Quatro Barras e Piraquara.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5767-2002",
+"norma": "Decreto Estadual nº 5767/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Amplia a área do Parque Estadual de Vila Velha.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5768-2002",
+"norma": "Decreto Estadual nº 5768/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Amplia a área do Parque Estadual de Campinhos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5769-2002",
+"norma": "Decreto Estadual nº 5769/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Cria o Parque Estadual Pico Paraná, localizado nos municípios de Campina Grande do Sul e Antonina...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5894-1989",
+"norma": "Decreto Estadual nº 5894/1989",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1989,
+"ementa": "DISPÕE DE NOVA REDAÇÃO DADA AOS ARTIGOS 1º E 2º DO DECRETO ESTADUAL Nº 729, DE 27 DE JUNHO DE 1979...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-6314-2006",
+"norma": "Decreto Estadual nº 6314/2006",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2006,
+"ementa": "Dispõe sobre o Decreto Estadual nº809, de 31 de maio de 1999",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manancial": "",
+"parcelamento-solo": "",
+"regiao-metropolitana": "",
+"uso-solo": "",
+"zoneamento": ""
 }
 },
 {
@@ -15161,6 +15926,25 @@ window.CATALOGO_NORMAS = [
 "situacao": "revogada",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iap-224-2015",
+"norma": "Portaria IAP nº 224/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Dispõe sobre a concessão de autorizações florestais para supressão de vegetação – corte raso solicitadas ao IAP relacionadas ou não a atividades e empreendimentos licenciados pelo IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"anuencia": "",
+"autorizacao-florestal": "",
+"parecer-tecnico": "",
+"reposicao-florestal": "",
+"supressao-vegetacao": "",
+"vistoria": ""
+}
 },
 {
 "arquivo": "portaria-iap-232-1998",

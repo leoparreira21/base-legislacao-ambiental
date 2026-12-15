@@ -284,14 +284,15 @@ class Parser:
             s.log.append('"S eção" no original, lido como "Seção"')
             t = 'Seção' + t[6:]
         # bloco citado (nova redação de outra norma), entre aspas
-        if s.art is not None and (getattr(s, 'in_quote', False) or re.match(r'^[“"]\s*(Art\.|§|[IVXLC]+\s*[-–]|[a-z]\)|\.{5}|CAP[IÍ]TULO|T[IÍ]TULO|Se[çc][ãa]o)', t)):
+        if s.art is not None and (getattr(s, 'in_quote', False) or re.match(r'^[“"]\s*(Art\.|§|[IVXLC]+\s*[-–]|[a-z]\)|\.{5}|CAP[IÍ]TULO|T[IÍ]TULO|Se[çc][ãa]o|SE[ÇC][ÃA]O|Subse[çc][ãa]o|SUBSE[ÇC][ÃA]O|TABELA|QUADRO)', t)):
             host = s.last
             novo = re.match(r'^[“"]\s*Art\.\s*([\d.]+[º°o]?(?:-[A-Z])?)', t)
             if not getattr(s, 'in_quote', False) or novo:
                 host.alts = getattr(host, 'alts', [])
                 host.alts.append({'id': f'{host.id}_alt{len(host.alts) + 1}', 'art': novo.group(1).rstrip('.') if novo else '', 'paras': []})
             ps = host.alts[-1]['paras']
-            if ps and not re.match(r'^([“"]|Art\.|§|Par[áa]grafo|[IVXLC]+\s*[-–]|[a-z]\)|\d+\s*[.)-]|\.{5})', t):
+            tabela = bool(ps) and re.match(r'^[“"]\s*(TABELA|QUADRO)', ps[0])   # tabela citada: uma linha por parágrafo
+            if ps and not tabela and not re.match(r'^([“"]|Art\.|§|Par[áa]grafo|[IVXLC]+\s*[-–]|[a-z]\)|\d+\s*[.)-]|\.{5})', t):
                 ps[-1] = ps[-1] + ' ' + t
             else:
                 ps.append(t)
