@@ -731,3 +731,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - O conversor agora lê o ano em datas citadas como “datada de 06 de junho de 2013” e todos os números de listas como “097/2003, nº 098/2003, nº 099/2003 e nº 100/2003”. Assim registrou quatro revogações expressas na Portaria IAP 183/2003. O vínculo da 100/2003 aponta a disposição sem número que traz a revogação.
 - O cabeçalho abreviado “Cont. Portaria … fl. 05” também é reconhecido como continuação de página. Na 18/2003, os anexos não aparecem na ficha e o art. 8º parece incompleto. A 176/2005 traz a tabela de tamanhos mínimos na linha da assinatura. Na 186/2006, o mapa de pesca da Baía de Guaratuba está ausente e duas coordenadas merecem conferência.
 - Os atos de queima de 178/2010 e 185/2010 devem ser comparados para avaliar a revogação tácita. A 185/2010 introduz condições específicas para a cana-de-açúcar. O DIOE consultado mostra publicação em 09/09/2010, mas o cadastro indica 06/09/2010.
+
+## Lote cx-014 do SIA
+
+- A fórmula “revoga a Portaria …, exclusivamente no que se refere” agora indica alteração parcial. A Portaria 194/2016 só revoga o trecho da 35/2016 sobre armazenamento temporário. A 35/2016 segue na fila.
+- Incisos romanos seguidos de texto em minúsculas e sem travessão são reconhecidos, inclusive “II a menos de” na Portaria 190/2008. A junção “2007no” vem da ficha e foi registrada para conferência.
+- A 190/2006 revoga expressamente a 186/2006, mas, como ela, traz apenas o título do mapa. A 195/2011 exige o RAF para novos requerimentos de manejo de bracatinga. O art. 2º da 108/2007 recebeu a anotação do novo formulário e da transição para processos antigos.
+- O DIOE confirmou as datas das Portarias 186/2016 e 194/2016. A Portaria 194/2014 tem datas da ficha incompatíveis com o título e exige confirmação de publicação.

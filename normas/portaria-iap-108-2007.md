@@ -13,10 +13,10 @@ ementa: "Estabelece os procedimentos administrativos para o Manejo da Bracatinga
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[portaria-iap-195-2011]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-77-2007]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-11428-2006]]", "[[lei-federal-4771-1965]]", "[[portaria-iap-233-2004]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-77-2007]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-11428-2006]]", "[[lei-federal-4771-1965]]", "[[portaria-iap-195-2011]]", "[[portaria-iap-233-2004]]"]
 tags: [autorizacao-florestal]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1974); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -59,6 +59,8 @@ RESOLVE:
   - **Art. 2º, caput, inciso II, alínea "i"** {#art2_cpt_inc2_alii} Mapa de uso atual do solo georeferenciado, assinalando os remanescentes florestais, áreas de preservação permanente, reserva legal, reflorestamentos, hidrografia, estradas, e o local objeto da solicitação devidamente identificado no mapa em formato digital ou impresso conforme estabelecido na [[portaria-iap-233-2004|Portaria 233/04]];
   - **Art. 2º, caput, inciso II, alínea "j"** {#art2_cpt_inc2_alij} Anotação de Responsabilidade Técnica do CREA de elaboração do Plano de Manejo e de Elaboração da planta conforme matricula objeto do requerimento;
   - **Art. 2º, caput, inciso II, alínea "k"** {#art2_cpt_inc2_alik} Comprovante de pagamento da Guia de Recolhimento Bancário – GRB relativa ao serviço.
+
+*(O requerimento previsto neste artigo deve seguir o RAF, instituído pelo art. 1º da [[portaria-iap-195-2011#art1]]. Os processos já protocolados com D1 seguem a transição dos arts. 3º e 5º da [[portaria-iap-195-2011]].)*
 
 ###### Art. 3º {#art3}
 

@@ -10,13 +10,13 @@ data_assinatura: 2006-10-20
 data_publicacao: 2006-10-25
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Proíbe a pesca com redes na Baía de Guaratuba e estabelece exceção para a pesca profissional de caceio."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]"]
+revogado_por: ["[[portaria-iap-190-2006]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-190-2006]]"]
 tags: [pesca]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1705); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1705); texto digitado n
 # Portaria IAP nº 186, de 20 de outubro de 2006 {#portaria-iap-186-2006}
 
 > **Ementa (síntese editorial):** Proíbe a pesca com redes na Baía de Guaratuba e estabelece exceção para a pesca profissional de caceio.
+
+> **Situação:** Revogada por [[portaria-iap-190-2006#art2]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-48-2003|Decreto n° 48, de 02 de janeiro de 2003]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis n° 11.352, de 13 de fevereiro de 1996 e n° 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502, de 04 de agosto de 1992]],
 

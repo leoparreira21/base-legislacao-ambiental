@@ -470,7 +470,7 @@ def preparar_corpo(corpo, notas):
             l = 'Art. ' + l[m.start(1):]
             sem_art += 1
         l = re.sub(r'^(§\s*\d+\s*[º°o]?)\s*[-–—](?![A-Z]{1,2}\s)\s*', r'\1 ', l)   # "§ 3º-A" fica
-        mi = re.match(r'^([IVXLCl]+)(?:\.\s*(?=[A-Za-zÀ-ú0-9])|\s+(?=[A-ZÀ-Ú][a-zà-ú]))', l)
+        mi = re.match(r'^([IVXLCl]+)(?:\.\s*(?=[A-Za-zÀ-ú0-9])|\s+(?=[A-Za-zÀ-ú][a-zà-ú]|a\b))', l)
         if mi and mi.group(1) != 'l' and re.fullmatch(r'M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})', mi.group(1).replace('l', 'I')):
             l = mi.group(1).replace('l', 'I') + ' - ' + l[mi.end():]
             inc_ponto += 1
@@ -707,7 +707,13 @@ def converter(item, forcar=False):
             sl = alvo_citacao(mm, pref)
             if sl and sl != arquivo:
                 trecho = m[0][:mm.start()]
-                if re.match(r'^revoga\S*\s+(?:[oa]s?\s+)?(?:art(?:igo)?\.?\s+\d|inciso\s|alínea\s|parágrafo\s|§)', trecho, re.I):
+                dispositivo = re.match(
+                    r'^revoga\S*\s+(?:[oa]s?\s+)?(?:art(?:igo)?\.?\s+\d|inciso\s|alínea\s|parágrafo\s|§)',
+                    trecho, re.I)
+                restricao = re.match(
+                    r'\s*,?\s*(?:exclusivamente|apenas|somente)\s+no que se refere\b',
+                    m[0][mm.end():], re.I)
+                if dispositivo or restricao:
                     altera.add(sl)
                 else:
                     revoga.add(sl)
