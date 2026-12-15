@@ -13,6 +13,7 @@ orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Institui o sistema de Proteção do Meio Ambiente e adota outras providências."
 situacao: vigente
 regulamenta: []
+regulamentado_por: ["[[decreto-estadual-857-1979]]"]
 altera: []
 alterado_por: []
 revoga: []
@@ -92,3 +93,4 @@ Fonte: portal Legislação Estadual do Paraná, Casa Civil (https://www.legislac
 
 - Convertido automaticamente pelo `scripts/conversor_sia/portal.py` (texto do portal, parser do `sia.py`).
 - Título no portal: "Lei 7109 - 17 de Janeiro de 1979".
+- Regulamentada pelo [[decreto-estadual-857-1979|Decreto nº 857/1979]], que aprova o Regulamento da Lei (relação registrada ao incluir o decreto na base).
