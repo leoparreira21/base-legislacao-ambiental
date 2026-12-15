@@ -15,8 +15,8 @@ situacao: vigente
 texto: "compilado conforme as anotações do portal Legislação Estadual do Paraná; sem as redações anteriores e sem o texto dos dispositivos revogados"
 regulamenta: []
 altera: ["[[lei-estadual-11987-1998]]"]
-alterado_por: ["[[lei-estadual-17134-2012]]", "[[lei-estadual-20087-2019]]", "[[lei-estadual-20742-2021]]"]
-revoga: ["[[lei-estadual-18295-2014]]"]
+alterado_por: ["[[lei-estadual-17134-2012]]", "[[lei-estadual-18295-2014]]", "[[lei-estadual-20087-2019]]", "[[lei-estadual-20742-2021]]"]
+revoga: []
 revogado_por: []
 cita: ["[[lei-estadual-11987-1998]]", "[[lei-estadual-17134-2012]]", "[[lei-estadual-18295-2014]]", "[[lei-estadual-20087-2019]]", "[[lei-estadual-20742-2021]]", "[[lei-federal-7347-1985]]"]
 tags: [fundo-ambiental, multa, educacao-ambiental, unidade-conservacao]

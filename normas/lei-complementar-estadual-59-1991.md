@@ -9,22 +9,22 @@ ano: 1991
 data_assinatura: 1991-10-01
 data_publicacao: 1991-10-01
 orgao: Assembleia Legislativa do Estado do Paraná
-ementa: "Dispõe sobre a repartição de 5% do ICMS, a que alude o art.2º da Lei 9.491/90, aos municípios com mananciais de abastecimento e unidades de conservação ambiental, assim como adota outras providências."
+ementa: "Dispõe sobre a repartição do ICMS, a que alude o art. 2º da Lei nº 9.491, de 21 de dezembro de 1990, aos municípios com mananciais de abastecimento e unidades de conservação ambiental."
 situacao: revogada
 texto: "compilado até a revogação (redações da Lei Complementar 67/1993 e da Lei 20.070/2019); o SIA traz o texto original"
 regulamenta: []
 altera: ["[[lei-estadual-9491-1990]]"]
-alterado_por: ["[[lei-complementar-estadual-67-1993]]", "[[lei-estadual-20070-2019]]"]
+alterado_por: ["[[lei-complementar-estadual-170-2014]]", "[[lei-complementar-estadual-67-1993]]", "[[lei-estadual-20070-2019]]"]
 revoga: []
 revogado_por: ["[[lei-complementar-estadual-249-2022]]"]
-cita: ["[[decreto-estadual-2124-1993]]", "[[decreto-estadual-2791-1996]]", "[[decreto-estadual-3446-1997]]", "[[decreto-estadual-974-1991]]", "[[lei-complementar-estadual-249-2022]]", "[[lei-complementar-estadual-67-1993]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-9491-1990]]", "[[portaria-iap-232-1998]]"]
+cita: ["[[decreto-estadual-2124-1993]]", "[[decreto-estadual-2791-1996]]", "[[decreto-estadual-3446-1997]]", "[[decreto-estadual-974-1991]]", "[[lei-complementar-estadual-170-2014]]", "[[lei-complementar-estadual-249-2022]]", "[[lei-complementar-estadual-67-1993]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-9491-1990]]", "[[portaria-iap-232-1998]]"]
 tags: [icms-ecologico, manancial, unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=446); texto digitado no sistema, não é a publicação oficial"
 ---
 
 # Lei Complementar Estadual nº 59, de 1º de outubro de 1991 {#lei-complementar-estadual-59-1991}
 
-> **Ementa:** Dispõe sobre a repartição de 5% do ICMS, a que alude o art.2º da [[lei-estadual-9491-1990|Lei 9.491/90]], aos municípios com mananciais de abastecimento e unidades de conservação ambiental, assim como adota outras providências.
+> **Ementa:** Dispõe sobre a repartição do ICMS, a que alude o art. 2º da [[lei-estadual-9491-1990|Lei nº 9.491, de 21 de dezembro de 1990]], aos municípios com mananciais de abastecimento e unidades de conservação ambiental. *(Redação dada pela [[lei-complementar-estadual-170-2014#art1_cpt|Lei Complementar 170 de 31/03/2014]])*
 
 **Preâmbulo** {#preambulo} A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARA DECRETOU E EU SANCIONO A SEGUINTE LEI:
 
@@ -40,11 +40,11 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=446); texto digitado no
 
 ###### Art. 3º {#art3}
 
-**Art. 3º, caput** {#art3_cpt} Os municípios contemplados na presente lei pelo critério de mananciais, são aqueles que abrigam em seu território parte ou o todo de bacias hidrográficas de mananciais de abastecimento público para municípios vizinhos.
+**Art. 3º, caput** {#art3_cpt} #redacao-alterada Os municípios contemplados na presente Lei pelo critério de mananciais são aqueles que abrigam em seu território parte ou o todo de bacias hidrográficas e mananciais de abastecimento público atual para municípios vizinhos, e aqueles que abrigam em seu território parte ou o todo de áreas de interesse de mananciais de abastecimento público reconhecidas por decreto estadual. *(Redação dada pela [[lei-complementar-estadual-170-2014#art1_cpt|Lei Complementar 170 de 31/03/2014]])*
 
 ###### Art. 4º {#art4}
 
-**Art. 4º, caput** {#art4_cpt} A repartição de cinco por cento(5%) do ICMS a que alude o artigo 2º da [[lei-estadual-9491-1990|Lei Estadual nº 9491, de 21 de dezembro de 1990]], será feita da seguinte maneira: - cinqüenta por cento(50%) para municípios com mananciais de abastecimento. - cinqüenta por cento(50%) para municípios com unidades de conservação ambiental.
+**Art. 4º, caput** {#art4_cpt} #redacao-alterada A repartição de cinco por cento do ICMS ecológico a que alude o art. 2º da [[lei-estadual-9491-1990|Lei nº 9.491, de 21 de dezembro de 1990]], será feita a seguinte maneira: - cinqüenta por cento(50%) para municípios com mananciais de abastecimento. - cinqüenta por cento(50%) para municípios com unidades de conservação ambiental. *(Redação dada pela [[lei-complementar-estadual-170-2014#art1_cpt|Lei Complementar 170 de 31/03/2014]])*
 
 **Art. 4º, parágrafo único** {#art4_par1u} No caso de municípios com sobreposição de áreas com mananciais de abastecimento e unidades de conservação ambiental, será considerado o critério de maior compensação financeira.
 
@@ -84,6 +84,9 @@ Observação do conversor (não é texto normativo):
 |---|---|---|
 | [[lei-complementar-estadual-67-1993|Lei Complementar 67/1993]] | [[#art2_cpt|Art. 2º, caput]] | nova redação |
 | [[lei-estadual-20070-2019|Lei 20.070/2019]] | [[#art6_cpt|Art. 6º, caput]] | nova redação |
+| [[lei-complementar-estadual-170-2014|Lei Complementar 170/2014]] | Súmula (ementa) | nova redação |
+| [[lei-complementar-estadual-170-2014|Lei Complementar 170/2014]] | [[#art3_cpt|Art. 3º, caput]] | nova redação |
+| [[lei-complementar-estadual-170-2014|Lei Complementar 170/2014]] | [[#art4_cpt|Art. 4º, caput]] | nova redação |
 
 ## Notas de transcrição {#notas-transcricao}
 
@@ -97,3 +100,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - [[#art6_cpt|Art. 6º, caput]]: nova redação dada pelo [[lei-estadual-20070-2019#art30|art. 30 da Lei 20.070/2019]], que limita os efeitos aos cálculos das parcelas entregues em 2020 ([[lei-estadual-20070-2019#art31|art. 31]]).
 - O [[#art7_cpt|art. 7º]] altera o percentual do art. 1º, I, da [[lei-estadual-9491-1990|Lei 9.491/1990]] (de 80% para 75%); a alteração foi compilada lá.
 - Preâmbulo no SIA: "ESTADO DO PARA DECRETOU" (falta "NÁ"); mantido. As duas linhas iniciadas por hífen no [[#art4_cpt|art. 4º]] ("- cinqüenta por cento (50%) para municípios com mananciais..." e "...com unidades de conservação...") não têm marcador no SIA e ficaram no caput.
+- Súmula (ementa), [[#art3_cpt|art. 3º]] e [[#art4_cpt|caput do art. 4º]] com a redação da [[lei-complementar-estadual-170-2014|LC 170/2014]]. Redações originais (SIA): súmula "Dispõe sobre a repartição de 5% do ICMS, a que alude o art.2º da Lei 9.491/90, aos municípios com mananciais de abastecimento e unidades de conservação ambiental, assim como adota outras providências."; art. 3º, caput, "Os municípios contemplados na presente lei pelo critério de mananciais, são aqueles que abrigam em seu território parte ou o todo de bacias hidrográficas de mananciais de abastecimento público para municípios vizinhos."; art. 4º, caput, "A repartição de cinco por cento(5%) do ICMS a que alude o artigo 2º da Lei Estadual nº 9491, de 21 de dezembro de 1990, será feita da seguinte maneira:". A lista de 50%/50% que o SIA deixou colada ao caput do art. 4º é a original (incisos que a LC 170 não cita).

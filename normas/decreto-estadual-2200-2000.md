@@ -14,10 +14,10 @@ ementa: "Acresce o nome do município de Campina Grande do Sul na redação, do 
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[decreto-estadual-11660-2014]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-1753-1996]]", "[[decreto-federal-99274-1990]]", "[[lei-estadual-12248-1998]]", "[[lei-federal-6902-1981]]", "[[lei-federal-6938-1981]]", "[[resolucao-conama-10-1988]]"]
+cita: ["[[decreto-estadual-11660-2014]]", "[[decreto-estadual-1753-1996]]", "[[decreto-federal-99274-1990]]", "[[lei-estadual-12248-1998]]", "[[lei-federal-6902-1981]]", "[[lei-federal-6938-1981]]", "[[resolucao-conama-10-1988]]"]
 tags: [anuencia, apa, area-urbana, loteamento, manancial, unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1632); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -54,6 +54,7 @@ DECRETA:
   - **Art. 3º, caput, inciso II, alínea "e"** {#art3_cpt_inc2_alie} CICS - Corredor Especial de Indústria, Comércio e Serviços: Compreende as áreas marginais a BR-116, loteadas ou não (excetuando os trechos urbanística e ambientalmente não aptos à ocupação), e a área marginal oeste da Rua Luiz Berlesi, no trecho compreendido entre a BR-116 e o loteamento Jardim Paraná (Colombo).
   - **Art. 3º, caput, inciso II, alínea "f"** {#art3_cpt_inc2_alif} ZEIS I - Zona Especial de Indústria e Serviços I: Compreende as áreas comprometidas com usos industriais de médio e grande porte.
   - **Art. 3º, caput, inciso II, alínea "g"** {#art3_cpt_inc2_alig} ZEIS II - Zona Especial de Indústria e Serviços II:. Compreende as áreas comprometidas com usos industriais e de serviços.
+  - **Art. 3º, caput, inciso II, alínea "h"** {#art3_cpt_inc2_alih} #incluido ZES – Zona Especial de Serviços: Compreende áreas marginais ao Contorno Leste, delimitadas em mapa, com potencial para implantação de atividades terciárias não poluidoras. *(Incluído pelo [[decreto-estadual-11660-2014#art1_cpt|Decreto 11660 de 15/07/2014]])*
 - **Art. 3º, caput, inciso III** {#art3_cpt_inc3} ÁREAS DE RESTRIÇÃO Ä OCUPAÇÃO: são as áreas de interesse de preservação com o objetivo de promover a recuperação e a conservação dos recursos naturais, assegurando a manutenção da biodiversidade e a conservação do ecossistema, que subdividem-se em:
   - **Art. 3º, caput, inciso III, alínea "a"** {#art3_cpt_inc3_alia} ZPFV - Zona de Preservação de Fundo de Vale. Compreende a faixa de 30m de cada margem de rios e córregos e de 50m no entorno das nascentes.
   - **Art. 3º, caput, inciso III, alínea "b"** {#art3_cpt_inc3_alib} ZPRE - Zona de Preservação da Represa. Compreende a faixa de 30 m. ao longo do reservatório do Irai.
@@ -141,6 +142,13 @@ Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
 
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[decreto-estadual-11660-2014|Decreto 11660/2014]] | [[#art3_cpt_inc2_alih|Art. 3º, caput, inciso II, alínea "h"]] | incluída |
+| [[decreto-estadual-11660-2014|Decreto 11660/2014]] | Anexos II e III e Mapa | substituídos (não transcritos) |
+
 ## Notas de transcrição {#notas-transcricao}
 
 Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consulta de atos normativos (https://celepar7.pr.gov.br/sia/atosnormativos/form_cons_ato1.asp?Codigo=1632). O texto do SIA é digitado no sistema e não é a publicação oficial.
@@ -151,3 +159,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Indicação de publicação no SIA, antes do preâmbulo: "Publicado no Diário Oficial Nº 5763 de 14/06/2000".
 - 1 parágrafo(s) sem marcador de dispositivo foram unidos ao dispositivo anterior (listas, quadros, títulos internos).
 - Remissão errada no original: "Lei Estadual nº 12.248/88". A Lei Estadual nº 12.248 é de 31 de julho de 1998 (mananciais da RMC); o link aponta para ela.
+- Compilado o [[decreto-estadual-11660-2014|Decreto 11.660/2014]]: alínea "h" (ZES) do inciso II do art. 3º. O art. 2º do 11.660 substituiu os anexos II e III e o Mapa; as tabelas novas não estão no portal e os anexos originais não constam do SIA, então nenhum dos dois foi transcrito.

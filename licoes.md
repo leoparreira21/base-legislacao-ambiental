@@ -637,6 +637,26 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Norma revogada que alguma norma da base cita entra como texto histórico (LC 59/1991, Lei 9.491/1990, Lei 13.039/2001), com `situacao: revogada` e `revogado_por` (mesmo que o revogador não esteja na base). Norma revogada que ninguém cita é descartada.
 - Normas de pessoal (cargos, vencimentos: Leis 15.512/2007 e 10.692/1993) são descartadas, como o Decreto 225/1995.
 
+## 15/12/2026: lote pr-001 (16 leis e 1 lei complementar estaduais, fonte `legislacao-pr`)
+
+- Itens da fila com `fonte=legislacao-pr` têm link do portal, não do SIA: o `portal.py` só consulta o SIA quando o link tem `Codigo=`. Lotes dessa fonte usam o prefixo `pr-NNN` (o `pos/sia_006.py` é o do lote pr-001).
+- Erro herdado do lote sia-005, achado ao converter a Lei 18.295/2014: anotação combinada "(Incluído pela X; Revogado pela Y)" só tinha o primeiro trecho lido por `RE_LIGADA`, então a Lei 12.945/2000 ficou com `revoga: [18295]` e a 18.295 apareceu como revogada. Corrigido (regex agora lê cada trecho depois de "(" ou ";"). Fazer: nunca aceitar `revoga` de norma do portal sem conferir o texto; revogação que aparece em anotação é de outra norma. Revogação de só um dispositivo é `altera`/`alterado_por`, não `revoga`/`revogado_por`.
+- Revogação em lista ("Revoga: I – o art. 7º ... II – a Lei 13.448/2002") não é detectada pelo conversor: ler o caput das leis curtas de alteração e preencher `altera`/`revoga` à mão (Lei 18.189/2014).
+- Norma revogada por inteiro: o portal só mostra a anotação, sem texto (Lei 13.448/2002, 45 palavras). Se alguma norma da base a cita, é preciso outra fonte (SIA/ALEP) para entrar como texto histórico; senão, descartar. Ficou pendente na fila, com `obs`.
+- O portal às vezes põe a súmula dentro do "Preâmbulo" ou junto da fórmula "A Assembleia Legislativa ... decretou" na mesma linha, e a ementa sai vazia ou com a fórmula. `sumula()` em `pos/sia_006.py` separa as duas partes.
+- "Decreto nº 8.680/2013" sem qualificação foi ligado como federal; era o decreto estadual do Sicar/PR. Conferir o ano e o órgão dos decretos citados em leis estaduais.
+- Lei geral de licitações (15.608/2007, 173 arts.), sem relação ambiental e sem citação na base: não converter sem decisão de Leo.
+
+## 15/12/2026: lote pr-002 (17 decretos estaduais e a Lei 13.448/2002, fonte `legislacao-pr`)
+
+- Norma revogada por inteiro: na visualização "Alterado" todo o texto vem riscado (o `_bloco` descarta como versão antiga) e só a anotação sobra. O `portal.buscar` agora cai para a visualização "Original" quando `linhas()` devolve menos de 8 linhas; o `fonte` e a nota dizem isso. Isso resolve o caso da Lei 13.448/2002 (revogada pela 18.189/2014) e serve para as próximas revogadas citadas.
+- Dois atos com o mesmo número e ano no portal (Decreto 4.167/2009: codAto 50220, com texto, e 53558, só o nome do governador): o `portal.py` usa o `codAto` do link da fila para escolher.
+- Citação de alteração sem aspas de fechamento: o conversor engoliu os arts. 2º e 3º do Decreto 11.660/2014 dentro da citação da alínea "h". Conferir sempre decretos curtos de alteração: a nova redação não pode conter "Art. 2º"/"Art. 3º" do próprio ato.
+- Título numerado sem a palavra CAPÍTULO ("I - DA DELIMITAÇÃO...", "II - DAS DIRETRIZES...") entra como inciso de parágrafo. Foi corrigido à mão no Decreto 4.435/2016 (cabeçalhos `sub1` a `sub4`). Fazer: se um "inciso" tem texto todo em maiúsculas e aparece depois de um artigo completo, é título.
+- Numeração repetida do original ("IX" no lugar de "XIX", Decreto 1.591/2015): usar a posição na sequência para o ID e registrar o erro nas notas; apagar a nota automática do parser.
+- Erro de data na citação de lei ("Lei 12.243 de 31 de junho de 1988", Decreto 10.855/2014; o 10.856 traz 1998): descobrir o ano certo pela faixa de numeração e deixar o link no ano certo, com nota.
+- `pos/sia_007.py` compila os Decretos 11.660/2014 (no 2.200/2000) e 11.684/2014 (no 1.454/1999); as tabelas e mapas substituídos não estão no portal e ficaram só registrados no histórico e nas notas. Reaplicar o script exige restaurar do git os dois alvos.
+- Cuidado: `git checkout -- fila` descarta as marcações da fila ainda não commitadas; restaurar só `normas/` e `consultas/` ao repetir um pos script.
 ## 15/12/2026: lote cx-002 (portarias IAP)
 
 - O HTML do SIA traz comparadores de tabelas sem escape. Na 79/2018, a limpeza interpretava tudo entre “< 8” e “>20” como uma tag e perdia duas linhas da tabela. Preservar o sinal antes de limpar o HTML e cotejar os números com a fonte. O conversor também reconhece continuações com “fl02”, artigos grafados “Art. – 1º”, parágrafos por extenso com algarismo e incisos com parêntese.

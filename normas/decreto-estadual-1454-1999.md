@@ -14,10 +14,10 @@ ementa: "Declarada para os fins de que trata o inciso da Lei Especial de Proteç
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[decreto-estadual-11684-2014]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-1751-1996]]", "[[lei-estadual-12248-1998]]"]
+cita: ["[[decreto-estadual-11684-2014]]", "[[decreto-estadual-1751-1996]]", "[[lei-estadual-12248-1998]]"]
 tags: [apa, loteamento, manancial, unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1633); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -66,19 +66,21 @@ DECRETA:
 
 ###### Art. 7º {#art7}
 
-**Art. 7º, caput** {#art7_cpt} Constituem-se Áreas de Ocupação Orientada as áreas onde será permitido parcelamento de média e baixa densidade, podendo haver acréscimo de potencial construtivo, desde que não cause qualquer tipo de poluição ou danos nos corpos d'água superficiais ou subterrâneos. Nas Áreas de Ocupação Orientada, os empreendimentos na forma de loteamentos ou edificações em condomínio horizontal deverão efetuar a doação de áreas proporcionalmente ao número de frações geradas, em locais previamente estabelecidos pela Prefeitura Municipal, a ser detalhada em legislação própria.
+**Art. 7º, caput** {#art7_cpt} #redacao-alterada Constituem-se Áreas de Ocupação Orientada as áreas onde será permitido parcelamento de baixa densidade, podendo receber acréscimo de potencial construtivo em algumas zonas, desde que não cause qualquer tipo de poluição ou danos nos corpos d’água superficiais ou subterrâneos. *(Redação dada pelo [[decreto-estadual-11684-2014#art1_cpt|Decreto 11684 de 18/07/2014]])*
+
+**Art. 7º, parágrafo único** {#art7_par1u} #incluido Nas Áreas de Ocupação Orientada, os empreendimentos na forma de loteamentos ou edificações em condomínio horizontal deverão efetuar a doação de áreas proporcionalmente ao número de frações geradas, em locais previamente estabelecidos pela Prefeitura Municipal, a ser detalhada em legislação própria. *(Incluído pelo [[decreto-estadual-11684-2014#art1_cpt|Decreto 11684 de 18/07/2014]])*
 
 ###### Art. 8º {#art8}
 
-**Art. 8º, caput** {#art8_cpt} As Áreas de Ocupação Orientada subdividem-se em: Zona de Ocupação Orientada I - áreas de média densidade de ocupação, onde poderá ocorrer aquisição de potencial construtivo e taxa de ocupação, com taxa de ocupação máxima equivalente a 25% uma fração média de 20.000,00 m² e lote mínimo de 10.000,00 m². Zona de Ocupação Orientada II - áreas de média densidade de ocupação onde poderá ocorrer aquisição de potencial construtivo e taxa de ocupação, com taxa de ocupação máxima equivalente a 25%, uma fração média de 10.000,00 m² de lote mínimo de 5.000,00 m². Zona de Ocupação Orientada III - áreas onde será mantida a baixa densidade, com uma fração média de 4.000,00 m² e lote mínimo de 2.000,00 m², preservando as condições atuais de ocupação. Zona de Ocupação Orientada IV - áreas de média densidade de ocupação, onde poderá ocorrer acréscimo de potencial construtivo e taxa de ocupação, com taxa de ocupação máxima equivalente a 30%, uma fração média de 5.000,00 m² e lote mínimo de 3.000,00 m².
+**Art. 8º, caput** {#art8_cpt} #redacao-alterada As Áreas de Ocupação Orientada subdividem-se em: I - Zona de Ocupação Orientada I - áreas de baixa densidade de ocupação, onde poderá ocorrer acréscimo de potencial construtivo, mediante o aumento do coeficiente de aproveitamento e da taxa de ocupação, conforme tabela I deste Decreto, com uma fração ideal média de 20.000,00 m² e área do lote mínimo ou área da unidade de uso exclusivo mínima com 10.000,00 m². II - Zona de Ocupação Orientada II - áreas de baixa densidade de ocupação, onde poderá ocorrer acréscimo de potencial construtivo, mediante o aumento do coeficiente de aproveitamento e da taxa de ocupação, conforme tabela I deste Decreto, com uma fração média de 10.000,00 m² e área do lote mínimo ou área da unidade de uso exclusivo mínima com 5.000,00 m². III - Zona de Ocupação Orientada III - áreas onde será mantida a baixa densidade de ocupação, preservando as condições atuais de ocupação, onde poderá ocorrer acréscimo de potencial construtivo, mediante o aumento do coeficiente de aproveitamento e da taxa de ocupação, conforme tabela I deste Decreto, atendendo aos seguintes parâmetros: Para condomínio residencial horizontal: fração média de 2.000 m² e unidade de uso exclusivo com área mínima de 1.000 m², sendo permitida uma residência por unidade; Para os demais usos permitidos ou permissíveis para a zona: fração média de 4.000 m² e lote mínimo de 2.000 m². IV - Zona de Ocupação Orientada IV - áreas de baixa densidade de ocupação, onde poderá ocorrer acréscimo de potencial construtivo, mediante o aumento do coeficiente de aproveitamento e da taxa de ocupação, conforme tabela I deste Decreto, com uma fração ideal média de 5.000,00 m² e área do lote mínimo ou área da unidade de uso exclusivo mínima com 3.000,00 m². *(Redação dada pelo [[decreto-estadual-11684-2014#art2_cpt|Decreto 11684 de 18/07/2014]])*
 
-**Art. 8º, parágrafo único** {#art8_par1u} Caberá ao município estabelecer, através de lei própria, as normas quanto à permuta do potencial construtivo.
+**Art. 8º, parágrafo único** {#art8_par1u} #redacao-alterada Caberá ao Município estabelecer, através de lei própria, as normas quanto à aquisição de potencial construtivo e à transferência do direito de construir. *(Redação dada pelo [[decreto-estadual-11684-2014#art2_cpt|Decreto 11684 de 18/07/2014]])*
 
 ###### Art. 9º {#art9}
 
 **Art. 9º, caput** {#art9_cpt} Constituem-se Áreas de Urbanização Consolidada as áreas com possibilidade de adensamento em relação a outras abrangidas por esta lei, onde as ocupações humanas já se consolidaram e que suportem maiores densidades, conforme e disponibilidade das redes existentes de infra-estrutura, ou após investimentos viáveis para sua expansão, sendo permitida uma habilitação por lote em loteamentos já aprovados. As Áreas de Urbanização Consolidada ficam subdivididas em: Zona de Urbanização Consolidada I: Áreas onde serão mantidos os padrões atuais de ocupação, sendo permitida uma moradia por lote em loteamentos já aprovados. Nas áreas não parceladas será permitida a subdivisão em fração média de 1.000,00 m² e lote mínimo de 600,00 m². Zona de Urbanização Consolidada II: Áreas contidas no Distrito Industrial de São José dos Pinhais, cujos parâmetros de parcelamento, uso e ocupação estão definidos em legislação própria.
 
-**Art. 9º, parágrafo único** {#art9_par1u} Excepcionalmente, nas Áreas de Urbanização Consolidada, observadas as normas da Lei Estadual n² 12.248/98 e deste Decreto, poderão ser criadas através de Decreto do Poder Executivo Municipal, Áreas de Interesse Social de Ocupação destinadas a: assentamentos habitacionais precários, objetos de interesse público para recuperação ambiental; atendimento habitacional das famílias residentes em áreas de risco e reassentamento de famílias removidas das Áreas de Restrição à Ocupação e das Áreas de Ocupação Orientada, de acordo com o Plano de Proteção Ambiental e Reordenamento Territorial da RMC e desde que aprovados pelo Conselho Gestor dos Mananciais da RMC.
+**Art. 9º, parágrafo único** {#art9_par1u} #redacao-alterada Excepcionalmente, na Zona de Urbanização Consolidada I, observadas as normas da Lei Estadual nº 12.248/98 e deste Decreto, e desde que aprovado pelo Conselho Gestor dos Mananciais da RMC, poderão ser criadas por meio de Decreto do Poder Executivo Municipal, Áreas de Interesse Social de Ocupação, destinadas a: I - regularização de assentamentos habitacionais precários, objetos de interesse público para recuperação ambiental, desde que não sejam alteradas as densidades previstas para a Unidade Territorial de Planejamento do Itaqui; II - atendimento habitacional das famílias residentes em áreas de risco e reassentamento de famílias removidas das Áreas de Restrição à Ocupação e das Áreas de Ocupação Orientada. *(Redação dada pelo [[decreto-estadual-11684-2014#art3_cpt|Decreto 11684 de 18/07/2014]])*
 
 ###### Art. 10 {#art10}
 
@@ -90,7 +92,7 @@ DECRETA:
 
 ###### Art. 12 {#art12}
 
-**Art. 12, caput** {#art12_cpt} Os parâmetros de Uso e Ocupação do Solo previstos no Zoneamento e os parâmetros para transferência de área em troca de potencial construtivo encontram-se, respectivamente, nas Tabelas I, II e III anexas a este Decreto.
+**Art. 12, caput** {#art12_cpt} #redacao-alterada Os parâmetros de Parcelamento, Ocupação e Uso do solo previstos no Zoneamento e os parâmetros para transferência de área para aquisição de potencial construtivo encontram-se, respectivamente, nas Tabelas I, II e III anexas a este Decreto. *(Redação dada pelo [[decreto-estadual-11684-2014#art4_cpt|Decreto 11684 de 18/07/2014]])*
 
 ###### Art. 13 {#art13}
 
@@ -110,6 +112,16 @@ Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
 
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[decreto-estadual-11684-2014|Decreto 11684/2014]] | [[#art7_cpt|Art. 7º, caput]] e [[#art7_par1u|parágrafo único]] | nova redação (o parágrafo único passa a ser dispositivo próprio) |
+| [[decreto-estadual-11684-2014|Decreto 11684/2014]] | [[#art8_cpt|Art. 8º, caput]] e [[#art8_par1u|parágrafo único]] | nova redação |
+| [[decreto-estadual-11684-2014|Decreto 11684/2014]] | [[#art9_par1u|Art. 9º, parágrafo único]] | nova redação |
+| [[decreto-estadual-11684-2014|Decreto 11684/2014]] | [[#art12_cpt|Art. 12, caput]] | nova redação |
+| [[decreto-estadual-11684-2014|Decreto 11684/2014]] | Tabelas I, II e III e Mapa | substituídos (não transcritos) |
+
 ## Notas de transcrição {#notas-transcricao}
 
 Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consulta de atos normativos (https://celepar7.pr.gov.br/sia/atosnormativos/form_cons_ato1.asp?Codigo=1633). O texto do SIA é digitado no sistema e não é a publicação oficial.
@@ -119,3 +131,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Indicação de publicação no SIA, antes do preâmbulo: "Publicado no Diário Oficial Nº 5608 de 27/10/1999".
 - 10 parágrafo(s) sem marcador de dispositivo foram unidos ao dispositivo anterior (listas, quadros, títulos internos).
 - Conferência automática do parser: ID duplicado: art5_cpt_inc1; sequência de inciso: art5_cpt_inc1-dup2 após art5_cpt_inc1; sequência de inciso: art5_cpt_inc3 após art5_cpt_inc1-dup2.
+- Compilado o [[decreto-estadual-11684-2014|Decreto 11.684/2014]] (arts. 1º a 5º). Redações anteriores (SIA): art. 7º, caput (com o parágrafo único dentro do caput): "Constituem-se Áreas de Ocupação Orientada as áreas onde será permitido parcelamento de média e baixa densidade, podendo haver acréscimo de potencial construtivo, desde que não cause qualquer tipo de poluição ou danos nos corpos d'água superficiais ou subterrâneos. Nas Áreas de Ocupação Orientada, os empreendimentos na forma de loteamentos ou edificações em condomínio horizontal deverão efetuar a doação de áreas proporcionalmente ao número de frações geradas, em locais previamente estabelecidos pela Prefeitura Municipal, a ser detalhada em legislação própria."; art. 8º, caput: "As Áreas de Ocupação Orientada subdividem-se em: Zona de Ocupação Orientada I - áreas de média densidade de ocupação, onde poderá ocorrer aquisição de potencial construtivo e taxa de ocupação, com taxa de ocupação máxima equivalente a 25% uma fração média de 20.000,00 m² e lote mínimo de 10.000,00 m². Zona de Ocupação Orientada II - áreas de média densidade de ocupação onde poderá ocorrer aquisição de potencial construtivo e taxa de ocupação, com taxa de ocupação máxima equivalente a 25%, uma fração média de 10.000,00 m² de lote mínimo de 5.000,00 m². Zona de Ocupação Orientada III - áreas onde será mantida a baixa densidade, com uma fração média de 4.000,00 m² e lote mínimo de 2.000,00 m², preservando as condições atuais de ocupação. Zona de Ocupação Orientada IV - áreas de média densidade de ocupação, onde poderá ocorrer acréscimo de potencial construtivo e taxa de ocupação, com taxa de ocupação máxima equivalente a 30%, uma fração média de 5.000,00 m² e lote mínimo de 3.000,00 m²."; art. 8º, parágrafo único: "Caberá ao município estabelecer, através de lei própria, as normas quanto à permuta do potencial construtivo."; art. 9º, parágrafo único: "Excepcionalmente, nas Áreas de Urbanização Consolidada, observadas as normas da Lei Estadual n² 12.248/98 e deste Decreto, poderão ser criadas através de Decreto do Poder Executivo Municipal, Áreas de Interesse Social de Ocupação destinadas a: assentamentos habitacionais precários, objetos de interesse público para recuperação ambiental; atendimento habitacional das famílias residentes em áreas de risco e reassentamento de famílias removidas das Áreas de Restrição à Ocupação e das Áreas de Ocupação Orientada, de acordo com o Plano de Proteção Ambiental e Reordenamento Territorial da RMC e desde que aprovados pelo Conselho Gestor dos Mananciais da RMC."; art. 12: "Os parâmetros de Uso e Ocupação do Solo previstos no Zoneamento e os parâmetros para transferência de área em troca de potencial construtivo encontram-se, respectivamente, nas Tabelas I, II e III anexas a este Decreto.". O art. 5º do 11.684 substituiu as Tabelas I, II e III e o Mapa: as tabelas novas não estão no portal e as antigas, que o SIA também não traz, não foram transcritas.
