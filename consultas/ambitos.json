@@ -1518,6 +1518,15 @@
   "portaria-der-62-2016": ["corte de arvores na faixa de dominio"],
   "portaria-aguasparana-46-2015": ["dispensa de outorga", "aguas pluviais"],
   "decreto-estadual-5040-1989": ["macrozoneamento do litoral", "zoneamento do litoral paranaense"],
-  "decreto-estadual-857-1979": ["regulamento da lei 7109 de 1979"]
+  "decreto-estadual-857-1979": ["regulamento da lei 7109 de 1979"],
+  "resolucao-conama-10-1993": ["estagio sucessional da mata atlantica", "vegetacao secundaria da mata atlantica", "parametros basicos de estagio de regeneracao"],
+  "resolucao-conama-2-1994": ["estagio sucessional da mata atlantica no parana", "especie indicadora da vegetacao secundaria", "vegetacao secundaria do parana"],
+  "resolucao-conama-5-1993": ["residuo de porto e aeroporto", "residuo de terminal ferroviario e rodoviario", "plano de gerenciamento de residuos de servicos de saude"],
+  "resolucao-conama-306-2002": ["auditoria ambiental", "auditoria de instalacao de petroleo", "auditoria ambiental de refinaria"],
+  "resolucao-conama-417-2009": ["vegetacao de restinga", "estagio sucessional da restinga", "restinga da mata atlantica"],
+  "resolucao-conama-432-2011": ["emissao de motocicleta", "promot", "emissao de ciclomotor", "limite de emissao de motociclo"],
+  "resolucao-conama-447-2011": ["especie indicadora de restinga", "estagio sucessional da restinga no parana", "lista de especie da restinga"],
+  "resolucao-conama-470-2015": ["aeroporto regional", "licenciamento de aeroporto", "rca de aeroporto", "ampliacao de aeroporto"],
+  "resolucao-conama-474-2016": ["coeficiente de rendimento volumetrico", "crv", "inspecao de industria madeireira", "glossario de produto de madeira"]
  }
 }

@@ -23407,6 +23407,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-10-1993",
+"norma": "Resolução CONAMA nº 10/1993",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1993,
+"ementa": "Estabelece os parâmetros básicos para análise dos estágios de sucessão de Mata Atlântica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-11-1984",
 "norma": "Resolução CONAMA nº 11/1984",
 "tipo": "resolucao",
@@ -23564,6 +23576,18 @@ window.CATALOGO_NORMAS = [
 "poluicao-sonora": "",
 "educacao-ambiental": ""
 }
+},
+{
+"arquivo": "resolucao-conama-2-1994",
+"norma": "Resolução CONAMA nº 2/1994",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1994,
+"ementa": "Define formações vegetais primárias e estágios sucessionais de vegetação secundária, com finalidade de orientar os procedimentos de licenciamento de exploração da vegetação nativa no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-237-1997",
@@ -23902,6 +23926,20 @@ window.CATALOGO_NORMAS = [
 "tabuleiro ou chapada": "art2_cpt_inc11",
 "escarpa": "art2_cpt_inc12",
 "área urbana consolidada": "art2_cpt_inc13"
+}
+},
+{
+"arquivo": "resolucao-conama-306-2002",
+"norma": "Resolução CONAMA nº 306/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Estabelece os requisitos mínimos e o termo de referência para realização de auditorias ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art4_cpt"
 }
 },
 {
@@ -24620,7 +24658,10 @@ window.CATALOGO_NORMAS = [
 "licenciamento-ambiental": "",
 "prazo": "",
 "sancao": "",
-"sisnama": ""
+"sisnama": "",
+"redacao-alterada": "art6_cpt",
+"revogado": "art6_par3",
+"incluido": "art9_par7"
 }
 },
 {
@@ -24683,6 +24724,18 @@ window.CATALOGO_NORMAS = [
 "central de armazenamento": "art2_cpt_inc8",
 "mercado de reposição de pneus é o resultante da fórmula a seguir": "art2_cpt_inc9"
 }
+},
+{
+"arquivo": "resolucao-conama-417-2009",
+"norma": "Resolução CONAMA nº 417/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Dispõe sobre parâmetros básicos para definição de vegetação primária e dos estágios sucessionais secundários da vegetação de Restinga na Mata Atlântica e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-420-2009",
@@ -24762,6 +24815,37 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-428-2010",
+"norma": "Resolução CONAMA nº 428/2010",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2010,
+"ementa": "Dispõe, no âmbito do licenciamento ambiental sobre a autorização do órgão responsável pela administração da Unidade de Conservação (UC), de que trata o § 3º do artigo 36 da Lei nº 9.985 de 18 de julho de 2000, bem como sobre a ciência do órgão responsável pela administração da UC no caso de licenciamento ambiental de empreendimentos não sujeitos a EIA-RIMA e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art1_par2"
+}
+},
+{
+"arquivo": "resolucao-conama-429-2011",
+"norma": "Resolução CONAMA nº 429/2011",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2011,
+"ementa": "Dispõe sobre a metodologia de recuperação das Áreas de Preservação Permanente - APPs.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"espécie exótica": "art2_cpt_inc1",
+"espécie exótica invasora": "art2_cpt_inc2",
+"espécie nativa": "art2_cpt_inc3",
+"sistemas agroflorestais – saf": "art2_cpt_inc4"
+}
+},
+{
 "arquivo": "resolucao-conama-430-2011",
 "norma": "Resolução CONAMA nº 430/2011",
 "tipo": "resolucao",
@@ -24834,6 +24918,30 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-432-2011",
+"norma": "Resolução CONAMA nº 432/2011",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2011,
+"ementa": "Estabelece novas fases de controle de emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-447-2011",
+"norma": "Resolução CONAMA nº 447/2011",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2011,
+"ementa": "Aprova a lista de espécies indicadoras dos estágios sucessionais de vegetação de restinga para o Estado do Paraná, de acordo com a Resolução nº 417, de 23 de novembro de 2009.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-450-2012",
 "norma": "Resolução CONAMA nº 450/2012",
 "tipo": "resolucao",
@@ -24872,6 +24980,27 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-470-2015",
+"norma": "Resolução CONAMA nº 470/2015",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2015,
+"ementa": "Estabelece critérios e diretrizes para o licenciamento ambiental dos aeroportos regionais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aeroporto regional": "art2_cpt_inc1",
+"sítio aeroportuário": "art2_cpt_inc2",
+"ampliação": "art2_cpt_inc3",
+"regularização ambiental": "art2_cpt_inc4",
+"operador do aeroporto regional": "art2_cpt_inc5",
+"relatório ambiental simplificado – ras": "art2_cpt_inc6",
+"relatório de controle ambiental – rca": "art2_cpt_inc7",
+"plano de controle ambiental – pca": "art2_cpt_inc8"
+}
+},
+{
 "arquivo": "resolucao-conama-473-2015",
 "norma": "Resolução CONAMA nº 473/2015",
 "tipo": "resolucao",
@@ -24882,6 +25011,20 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "resolucao-conama-474-2016",
+"norma": "Resolução CONAMA nº 474/2016",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2016,
+"ementa": "Altera a Resolução nº 411, de 6 de maio de 2009, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incluido": "art6_par1"
+}
 },
 {
 "arquivo": "resolucao-conama-481-2017",
@@ -24989,6 +25132,20 @@ window.CATALOGO_NORMAS = [
 "esgotamento-sanitario": "",
 "sistema-drenagem": "",
 "licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "resolucao-conama-5-1993",
+"norma": "Resolução CONAMA nº 5/1993",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1993,
+"ementa": "Dispõe sobre o gerenciamento de resíduos sólidos gerados nos portos, aeroportos, terminais ferroviários e rodoviários e estabelecimentos prestadores de serviços de saúde.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"revogado": "art2_cpt"
 }
 },
 {

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resolução CONAMA nº 2, de 18 de março de 1994</title>
+<style>
+:root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#0D2238;--texto:#F6F7F5;--suave:#C6D5DE;--linha:#4B6A7C;--realce:#A6D36A;--realce-fundo:#1B4B3E;--revogado:#A7B9C4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
+header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
+.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
+.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
+.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
+.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
+.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
+.barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
+.barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
+.barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
+details{margin:2px 0}
+summary{cursor:pointer;list-style:none;padding:3px 6px;border-radius:4px;font-family:system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--suave);margin:0 .5em 1px .1em;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:var(--realce-fundo)}
+.corpo{margin-left:1.1em;padding-left:10px;border-left:1px solid var(--linha)}
+.sec>summary{font-weight:700;text-transform:none}
+.sec.n2>summary{font-size:1.05rem}
+.sec.extra>summary{font-weight:500;color:var(--suave)}
+.sec.anexo>summary{font-weight:700;color:var(--texto)}
+.art>summary{font-weight:600;color:var(--realce)}
+.disp>summary{display:inline-block;font-size:.92rem;color:var(--realce)}
+.disp[open]>summary{float:left;margin-right:6px;line-height:1.6;padding-top:0;padding-bottom:0}
+.disp[open]>.corpo{margin-left:0;padding-left:0;border-left:none;display:flow-root}
+.disp[open]>.corpo>.texto:first-child{margin-top:0}
+.disp[open]>.corpo>details{margin-left:1.6em}
+p{margin:4px 0}
+.texto{margin:2px 0 6px}
+.lin{margin:3px 0}
+.nota{font:.8rem/1.4 system-ui,sans-serif;color:var(--suave);margin:6px 0}
+.item{padding-left:1em}
+.item.r1{padding-left:2em}.item.r2{padding-left:3em}.item.r3{padding-left:4em}.item.r4{padding-left:5em}
+.revogado>summary,.revogado .texto{color:var(--revogado)}
+del{color:var(--revogado)}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--linha);color:var(--suave)}
+a{color:var(--realce)}
+.pendente{border-bottom:1px dotted var(--suave)}
+.extra{font-weight:400;font-size:.85rem}
+.tabela{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+th,td{border:1px solid var(--linha);padding:4px 8px;vertical-align:top;text-align:left}
+th{background:var(--realce-fundo);font-weight:600}
+tr.revogado td{color:var(--revogado);text-decoration:line-through}
+td.alvo,tr.alvo td{background:var(--marca)}
+img{max-width:100%;height:auto}
+code{font-size:.85em}
+.alvo{background:var(--marca);color:var(--marca-texto);border-radius:4px}
+.alvo summary,.alvo a,.alvo .texto,.alvo del{color:var(--marca-texto)}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-thumb{background:var(--scrollbar);border:2px solid var(--fundo);border-radius:6px}
+*::-webkit-scrollbar-thumb:hover{background:var(--suave)}
+:focus-visible{outline:2px solid var(--realce);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important}}
+@media(forced-colors:active){*{scrollbar-color:auto}.alvo{background:Highlight;color:HighlightText}.alvo summary,.alvo a,.alvo .texto,.alvo del{color:HighlightText}}
+.niveis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0 8px;font:.78rem system-ui,sans-serif;color:var(--suave)}
+.niveis span{margin-right:2px}
+.niveis button{font:inherit;padding:2px 8px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--suave);cursor:pointer}
+.niveis button:hover{border-color:var(--realce);color:var(--realce)}
+.niveis button.ativo{background:var(--realce-fundo);border-color:var(--realce);color:var(--realce);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="resolucao-conama-2-1994">Resolução CONAMA nº 2, de 18 de março de 1994</h1><p class="ementa"><strong>Súmula:</strong> Define formações vegetais primárias e estágios sucessionais de vegetação secundária, com finalidade de orientar os procedimentos de licenciamento de exploração da vegetação nativa no Estado do Paraná.</p></header>
+<div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
+<details class="disp" id="preambulo"><summary title="Preâmbulo">Preâmbulo</summary><div class="corpo"><p class="texto">O PRESIDENTE DO CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, AD REFERENDUM do Plenário, no uso de suas atribuições e tendo em vista o disposto no artigo 9º, do <a href="decreto-federal-99274-1990.html">Decreto nº 99.274, de 6 de junho de 1990</a>;</p><p>Considerando ação conjunta entre o Secretário de Meio Ambiente do Estado do Paraná e o Superintendente do IBAMA no Estado do Paraná;</p><p>Considerando a necessidade de se definir as formações vegetais primárias, bem como os estágios sucessionais de vegetação secundária, com finalidade de orientar os procedimentos de licenciamento de exploração da vegetação nativa no Estado do Paraná, resolve:</p></div></details><details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="cpt" id="art1_cpt"><p class="texto">Considera-se como vegetação primária, toda comunidade vegetal, de máxima expressão local, com grande diversidade biológica, sendo os efeitos antrópicos mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécie.</p></div></div></details><details class="art" id="art2"><summary>Art. 2º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" title="Abre o texto até: §§">§§</button><button type="button" data-nivel="2" class="ativo" title="Abre o texto até: alíneas">alíneas</button></div><div class="cpt" id="art2_cpt"><p class="texto">As formações florestais abrangidas pela Floresta Ombrófila Densa (terras baixas, submontana e montana), Floresta Ombrófila Mista (montana) e a Floresta Estacional Semidecidual (submontana), em seus diferentes estágios de sucessão de vegetação secundária, apresentam os seguintes parâmetros, no Estado do Paraná, tendo como critério a amostragem dos indivíduos arbóreos com DAP igual ou maior que 20 cm.</p></div><details class="disp" id="art2_par1" data-p="1"><summary title="Art. 2º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">Estágio inicial:</p><details class="disp" id="art2_par1_alia" data-p="2"><summary title="Art. 2º, § 1º, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">fisionomia herbáceo/arbustiva, formando um estrato, variando de fechado a aberto, com a presença de espécies predominantemente heliófitas;</p></div></details><details class="disp" id="art2_par1_alib" data-p="2"><summary title="Art. 2º, § 1º, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">espécies lenhosas ocorrentes variam entre um a dez espécies, apresentam amplitude diamétrica pequena e amplitude de altura pequena, podendo a altura das espécies lenhosas do dossel chegar até 10 m, com área basal (m2/ha) variando entre 8 a 20 m2/ha; com distribuição diamétrica variando entre 5 a 15 cm, e média da amplitude do DAP 10 cm;</p></div></details><details class="disp" id="art2_par1_alic" data-p="2"><summary title="Art. 2º, § 1º, alínea &quot;c&quot;">c)</summary><div class="corpo"><p class="texto">o crescimento das árvores do dossel é rápido e a vida média das árvores do dossel é curta;</p></div></details><details class="disp" id="art2_par1_alid" data-p="2"><summary title="Art. 2º, § 1º, alínea &quot;d&quot;">d)</summary><div class="corpo"><p class="texto">as epífitas são raras, as lianas herbáceas abundantes, e as lianas lenhosas apresentam-se ausentes. As espécies gramíneas são abundantes. A serapilheira quando presente pode ser contínua ou não, formando uma camada fina pouco decomposta;</p></div></details><details class="disp" id="art2_par1_alie" data-p="2"><summary title="Art. 2º, § 1º, alínea &quot;e&quot;">e)</summary><div class="corpo"><p class="texto">a regeneração das árvores do dossel é ausente;</p></div></details><details class="disp" id="art2_par1_alif" data-p="2"><summary title="Art. 2º, § 1º, alínea &quot;f&quot;">f)</summary><div class="corpo"><p class="texto">as espécies mais comuns, indicadoras do estágio inicial de regeneração, entre outras podem ser consideradas: bracatinga (Mimosa scabrella), vassourão (Vernonia discolor), aroeira (Schinus terebenthi folius), jacatirão (Tibouchina selowiana e Miconia circrescens), embaúba (Cecropia adenopus), maricá (Mimosa bimucronata), taquara e taquaruçu (Bambusaa spp).</p></div></details></div></details><details class="disp" id="art2_par2" data-p="1"><summary title="Art. 2º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">Estágio médio:</p><details class="disp" id="art2_par2_alia" data-p="2"><summary title="Art. 2º, § 2º, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">fisionomia arbustiva e/ou arbórea, formando de 1 a 2 estratos, com a presença de espécies predominantemente facultativas;</p></div></details><details class="disp" id="art2_par2_alib" data-p="2"><summary title="Art. 2º, § 2º, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">as espécies lenhosas ocorrentes variam entre 5 e 30 espécies, apresentam amplitude diamétrica média e amplitude de altura média. A altura das espécies lenhosas do dossel varia entre 8 e 17 m, com área basal (m2/ha) variando entre 15 e 35 m2/ha; com distribuição diamétrica variando entre 10 a 40 cm, e média da amplitude do DAP 25 cm;</p></div></details><details class="disp" id="art2_par2_alic" data-p="2"><summary title="Art. 2º, § 2º, alínea &quot;c&quot;">c)</summary><div class="corpo"><p class="texto">o crescimento das árvores do dossel é moderado e a vida média das árvores do dossel é média;</p></div></details><details class="disp" id="art2_par2_alid" data-p="2"><summary title="Art. 2º, § 2º, alínea &quot;d&quot;">d)</summary><div class="corpo"><p class="texto">as epífitas são poucas, as lianas herbáceas poucas e as lianas lenhosas raras. As espécies gramíneas são poucas. A serapilheira pode apresentar variações de espessura de acordo com a estação do ano e de um lugar a outro;</p></div></details><details class="disp" id="art2_par2_alie" data-p="2"><summary title="Art. 2º, § 2º, alínea &quot;e&quot;">e)</summary><div class="corpo"><p class="texto">a regeneração das árvores do dossel é pouca;</p></div></details><details class="disp" id="art2_par2_alif" data-p="2"><summary title="Art. 2º, § 2º, alínea &quot;f&quot;">f)</summary><div class="corpo"><p class="texto">as espécies mais comuns, indicadoras do estágio médio de regeneração, entre outras, podem ser consideradas: congonha (Ilex theezans), vassourão-branco (Piptocarpha angustifolia), canela guaica (Ocotea puberula), palmito (Euterpe edulis), guapuruvu (Schizolobium parayba), guaricica (Vochsia bifalcata), cedro (Cedrela fissilis), caxeta (Tabebuia cassinoides), etc.</p></div></details></div></details><details class="disp" id="art2_par3" data-p="1"><summary title="Art. 2º, § 3º">§ 3º</summary><div class="corpo"><p class="texto">Estágio avançado:</p><details class="disp" id="art2_par3_alia" data-p="2"><summary title="Art. 2º, § 3º, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">fisionomia arbórea dominante sobre as demais, formando dossel fechado e uniforme do porte, com a presença de mais de 2 estratos e espécies predominantemente umbrófilas;</p></div></details><details class="disp" id="art2_par3_alib" data-p="2"><summary title="Art. 2º, § 3º, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">as espécies lenhosas ocorrentes apresentam número superior a 30 espécies, amplitude diamétrica grande e amplitude de altura grande. A altura das espécies lenhosas do dossel é superior a 15 m, com área basal (m2/ha) superior a 30 m2/ha; com distribuição diamétrica variando entre 20 a 60 cm, e média da amplitude do DAP 40 cm;</p></div></details><details class="disp" id="art2_par3_alic" data-p="2"><summary title="Art. 2º, § 3º, alínea &quot;c&quot;">c)</summary><div class="corpo"><p class="texto">o crescimento das árvores do dossel é lento e a vida média da árvore do dossel é longa;</p></div></details><details class="disp" id="art2_par3_alid" data-p="2"><summary title="Art. 2º, § 3º, alínea &quot;d&quot;">d)</summary><div class="corpo"><p class="texto">as epífitas são abundantes, as lianas herbáceas raras e as lianas lenhosas encontramse presentes. As gramíneas são raras. A serapilheira está presente, variando em função do tempo e da localização, apresentando intensa decomposição;</p></div></details><details class="disp" id="art2_par3_alie" data-p="2"><summary title="Art. 2º, § 3º, alínea &quot;e&quot;">e)</summary><div class="corpo"><p class="texto">a regeneração das árvores do dossel é intensa;</p></div></details><details class="disp" id="art2_par3_alif" data-p="2"><summary title="Art. 2º, § 3º, alínea &quot;f&quot;">f)</summary><div class="corpo"><p class="texto">as espécies mais comuns, indicadoras do estágio avançado de regeneração, entre outras podem ser consideradas: pinheiro (Araucaria angustifolia), imbuia (Ocotea porosa), canafístula (Peltophorum dubgium), ipê (Tabebuia alba), angico (Parapiptadenia rigida), figueira (Ficus sp.).</p></div></details></div></details></div></details><details class="art" id="art3"><summary>Art. 3º</summary><div class="corpo"><div class="cpt" id="art3_cpt"><p class="texto">Difere deste contexto, a vegetação da Floresta Ombrófila Densa altomontana, por ser constituída por um número menor de espécies arbóreas, ser de porte baixo e com pequena amplitude diamétrica e de altura.</p></div></div></details><details class="art" id="art4"><summary>Art. 4º</summary><div class="corpo"><div class="cpt" id="art4_cpt"><p class="texto">Os parâmetros definidos para tipificar os diferentes estágios de sucessão da vegetação secundária, podem variar de uma região geográfica para outra, dependendo das condições topográficas e edafo-climáticas, localização geográfica, bem como do uso anterior da área em que se encontra uma determinada formação florestal.</p></div></div></details><details class="art" id="art5"><summary>Art. 5º</summary><div class="corpo"><div class="cpt" id="art5_cpt"><p class="texto">De acordo com o artigo 3º do <span class="pendente" title="Norma ainda não incluída na base: decreto-federal-750-1993">Decreto nº 750, de 10 de fevereiro de 1993</span>, e para os efeitos desta Resolução, considera-se Mata Atlântica, no Estado do Paraná, as formações florestais e ecossistemas associados inseridos no domínio Mata Atlântica, com as respectivas delimitações estabelecidas pelo Mapa de Vegetação do Brasil, IBGE 1988: Floresta Ombrófila Densa Atlântica, Floresta Ombrófila Mista, Floresta Estacional Semidecidual, Manguezais e restingas.</p></div></div></details><details class="art" id="art6"><summary>Art. 6º</summary><div class="corpo"><div class="cpt" id="art6_cpt"><p class="texto">Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.</p></div></div></details><details class="sec anexo n2"><summary>ANEXOS</summary><div class="corpo"><details class="sec anexo n3" id="anexo1"><summary>ANEXO</summary><div class="corpo"><p><strong>PARÂMETROS DE CLASSIFICAÇÃO DOS ESTÁGIOS SUCESSIONAIS DA VEGETAÇÃO</strong></p><details class="disp" id="anexo1_tab1"><summary title="Anexo, Tabela 1 (sem título no original)">Tabela 1 (sem título no original)</summary><div class="corpo"><div class="tabela"><table><tbody><tr class="cab"><th>PARÂMETROS</th><th>INICIAL</th><th>SECUNDÁRIA INTERMEDIÁRIA</th><th>AVANÇADA</th></tr><tr id="anexo1_tab1_lin1" title="Anexo, Tabela 1, linha 1"><td>Nº de estratos</td><td>1</td><td>1 a 2</td><td>≥ 2</td></tr><tr id="anexo1_tab1_lin2" title="Anexo, Tabela 1, linha 2"><td>Nº de espécies lenhosas</td><td>1 a 10</td><td>5 a 30</td><td>≥ 30</td></tr><tr id="anexo1_tab1_lin3" title="Anexo, Tabela 1, linha 3"><td>Área basal (m²/ha)</td><td>8 a 20</td><td>15 a 35</td><td>≥ 30</td></tr><tr id="anexo1_tab1_lin4" title="Anexo, Tabela 1, linha 4"><td>Altura das espécies lenhosas do dossel (m)</td><td>Até 10</td><td>8 a 17</td><td>≥ 30</td></tr><tr id="anexo1_tab1_lin5" title="Anexo, Tabela 1, linha 5"><td>Média de amplitude dos diâmetros - DAP (cm)</td><td>10</td><td>25</td><td>40</td></tr><tr id="anexo1_tab1_lin6" title="Anexo, Tabela 1, linha 6"><td>Distribuição diamétrica (cm)</td><td>5 a 15</td><td>10 a 40</td><td>20 a 60</td></tr><tr id="anexo1_tab1_lin7" title="Anexo, Tabela 1, linha 7"><td>Crescimento das árvores do dossel</td><td>Rápido</td><td>Moderado</td><td>Lento</td></tr><tr id="anexo1_tab1_lin8" title="Anexo, Tabela 1, linha 8"><td>Vida média das árvores</td><td>Curta</td><td>Média</td><td>Longa</td></tr><tr id="anexo1_tab1_lin9" title="Anexo, Tabela 1, linha 9"><td>Amplitude diamétrica</td><td>Pequena</td><td>Média</td><td>Grande</td></tr><tr id="anexo1_tab1_lin10" title="Anexo, Tabela 1, linha 10"><td>Amplitude da altura</td><td>Pequena</td><td>Média</td><td>Grande</td></tr><tr id="anexo1_tab1_lin11" title="Anexo, Tabela 1, linha 11"><td>Epífitas</td><td>Raras</td><td>Poucas</td><td>Abundante</td></tr><tr id="anexo1_tab1_lin12" title="Anexo, Tabela 1, linha 12"><td>Lianas herbáceas</td><td>Abundantes</td><td>Poucas</td><td>Raras</td></tr><tr id="anexo1_tab1_lin13" title="Anexo, Tabela 1, linha 13"><td>Lianas lenhosas</td><td>Ausente</td><td>Rara</td><td>Presente</td></tr><tr id="anexo1_tab1_lin14" title="Anexo, Tabela 1, linha 14"><td>Gramíneas</td><td>Abundantes</td><td>Poucas</td><td>Raras</td></tr><tr id="anexo1_tab1_lin15" title="Anexo, Tabela 1, linha 15"><td>Regeneração das árvores do dossel</td><td>Ausente</td><td>Pouca</td><td>Intensa</td></tr></tbody></table></div></div></details></div></details></div></details><details class="sec extra n2" id="notas-rodape"><summary>Notas de rodapé do original</summary><div class="corpo"><p>O número da nota fica fora do texto; o original o imprime colado à palavra "ANEXO".</p><p class="item r0"><strong>41</strong> (título do Anexo): Retificado no DOU nº 73, de 19 de abril de 1994, pág. 5759. O PDF já traz a redação retificada; a anterior não consta.</p></div></details><details class="sec extra n2" id="relacao-outras-normas"><summary>Relação com outras normas</summary><div class="corpo"><p>Observações do conversor, sem efeito sobre o texto:</p><p class="item r0"><strong>Âmbito.</strong> Resolução editada pelo Presidente do CONAMA <em>ad referendum</em> do Plenário, a partir de ação conjunta da Secretaria do Meio Ambiente do Paraná e do IBAMA/PR, para o licenciamento de exploração da vegetação nativa no Estado do Paraná.</p><p class="item r0"><strong>Remissões.</strong> Segundo o quadro "Correlações" do PDF, foi editada em atendimento ao art. 6º do Decreto nº 750/93 e ao art. 1º, § 1º da <a href="resolucao-conama-10-1993.html">Resolução CONAMA nº 10/93</a>. Foi convalidada pela <a href="resolucao-conama-388-2007.html">Resolução CONAMA nº 388/07</a> para fins do disposto na Lei nº 11.428/2006.</p><p class="item r0"><strong>Decreto nº 750/1993.</strong> Citado no art. 5º e na Correlação; foi revogado pela Lei nº 11.428/2006 (Lei da Mata Atlântica). Os links apontam para o decreto tal como citado, sem juízo sobre a aplicação atual dos parâmetros.</p><p class="item r0"><strong>Cláusula de revogação.</strong> O art. 6º traz "revogadas as disposições em contrário"; não foi convertida em revogação de norma identificada.</p></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p class="item r0">Fonte: PDF do portal do CONAMA extraído da publicação "Resoluções do CONAMA" (3 páginas), com o quadro "Correlações" no alto. Foram removidos o cabeçalho e o rodapé de cada página, a etiqueta lateral "Biomas", a assinatura (Rubens Ricupero, Presidente do Conselho) e a linha "Este texto não substitui o publicado no DOU, de 28 de março de 1994". A nota de rodapé foi transcrita em seção própria.</p><p class="item r0">Correções de extração: as alíneas "f" dos §§ 2º e 3º do art. 2º vinham coladas ao fim da alínea "e" e foram separadas; a tabela do Anexo foi transcrita da imagem da página (o texto extraído vinha embaralhado) e conferida célula a célula.</p><p class="item r0">A tabela do Anexo não tem título próprio no original; vale o título do Anexo. A coluna "SECUNDÁRIA INTERMEDIÁRIA" é o cabeçalho do original.</p><p class="item r0">Ordinais: o original imprime "o" sobrescrito; foram transcritos como "º".</p></div></details>
+</main>
+<script>
+(function(){
+  // O estado fica no próprio botão (data-estado): a página salva pelo navegador
+  // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
+  // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var situacao=document.getElementById('situacao');
+  if(situacao){
+    var painel=document.getElementById('detalhes-revogacao');
+    situacao.addEventListener('click',function(){
+      var aberto=situacao.getAttribute('aria-expanded')!=='true';
+      situacao.setAttribute('aria-expanded',String(aberto));
+      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
+    });
+  }
+  var btn=document.getElementById('alternar');
+  var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
+  function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
+  btn.textContent=rotulos[estado()];
+  btn.addEventListener('click',function(){
+    var e=estado(), todos=document.querySelectorAll('main details');
+    if(e===0){todos.forEach(function(d){d.open=true;});}
+    else if(e===1){todos.forEach(function(d){d.open=d.classList.contains('estrutura');});}
+    else{todos.forEach(function(d){d.open=false;});}
+    e=(e+1)%3; btn.setAttribute('data-estado',e); btn.textContent=rotulos[e];
+  });
+  // abrir um artigo abre todos os dispositivos dele, com os textos
+  function nivel(art,n){
+    art.querySelectorAll('details.disp[data-p]').forEach(function(d){d.open=n<0||(+d.dataset.p)<=n;});
+    art.querySelectorAll('.niveis button').forEach(function(b){
+      var bn=+b.dataset.nivel, max=art.querySelectorAll('.niveis button').length-1;
+      b.classList.toggle('ativo', n<0 ? bn===max : bn===n);
+    });
+  }
+  // Refaz o layout de cada bloco recém-aberto no quadro seguinte. Alguns navegadores
+  // calculavam o espaço dos subitens antes de abri-los (sobravam vãos vazios até o
+  // usuário fechar e reabrir); display:none e de volta recria as caixas, como esse
+  // fechar/abrir, sem mudar o que está aberto.
+  var pendentes=[];
+  function reajustar(){
+    var lista=pendentes, x=window.scrollX, y=window.scrollY; pendentes=[];
+    lista.forEach(function(d){
+      for(var p=d.parentElement; p; p=p.parentElement){ if(lista.indexOf(p)>=0) return; }
+      d.style.display='none'; void d.offsetHeight; d.style.display=''; if(!d.getAttribute('style')) d.removeAttribute('style');
+    });
+    window.scrollTo(x,y);
+  }
+  document.addEventListener('toggle',function(e){
+    var d=e.target; if(!d.tagName||d.tagName!=='DETAILS'||!d.open) return;
+    if(d.classList.contains('art')&&!document.documentElement.dataset.localizarOcorrencias) nivel(d,-1);
+    if(!pendentes.length) requestAnimationFrame(reajustar);
+    pendentes.push(d);
+  },true);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.niveis button'); if(!b) return;
+    nivel(b.closest('details.art'),+b.dataset.nivel);
+  });
+  function irPara(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    for(var p=el; p; p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    document.querySelectorAll('.alvo').forEach(function(e){e.classList.remove('alvo');});
+    el.classList.add('alvo'); el.scrollIntoView({block:'center'});
+    // abrir o artigo também abre os incisos dele (evento toggle, depois desta função),
+    // o que empurra o alvo para baixo: rola de novo quando tudo já abriu
+    setTimeout(function(){ requestAnimationFrame(function(){ el.scrollIntoView({block:'center'}); }); },0);
+  }
+  window.addEventListener('hashchange',irPara); irPara();
+})();
+</script>
+</body>
+</html>

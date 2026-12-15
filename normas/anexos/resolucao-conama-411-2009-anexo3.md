@@ -17,7 +17,7 @@ fonte: "PDF do portal do CONAMA (Word 2013, 16 páginas, 'Este texto não substi
 > Anexo de [[resolucao-conama-411-2009#anexo3|Resolução CONAMA nº 411/2009, ANEXO III]]. Exigido em: [[resolucao-conama-411-2009#art6_par4|art. 6º, § 4º]] (coeficiente acima do Anexo II → estudo conforme TR padrão, Anexos III e IV). Relacionados: [[resolucao-conama-411-2009#art6_par7|art. 6º, § 7º]] (novo estudo a qualquer tempo); [[resolucao-conama-411-2009#art7_par1u|art. 7º, parágrafo único]] (intervalo de confiança do estudo usado na inspeção); [[resolucao-conama-411-2009#anexo2_tab1_lin3|Anexo II, linha 3]] (CRV padrão tora/torete → madeira serrada = 45%); [[resolucao-conama-411-2009#anexo1_lin49|Anexo I, item 4.2]] (a inspeção verifica se o CRV da empresa está de acordo com o estudo, respeitado o intervalo de confiança).
 > Aplica-se a **indústrias que transformam tora comercial em madeira serrada** (serrarias; atividade: industria-madeira) e querem usar CRV **maior** que o do Anexo II. Não está ligado a modalidade de licença (modalidades: nenhuma): o estudo é apresentado ao órgão ambiental competente para alterar o CRV usado na conversão de produtos no DOF/Sinaflor ou no sistema eletrônico estadual integrado. Para lâminas (madeira laminada), o TR padrão é o Anexo IV.
 >
-> **Aviso – texto original de 2009.** A [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] (DOU 02/05/2016) alterou os arts. 6º e 9º e os Anexos II, III e VII da 411/2009. A 474/2016 ainda não está na base, e o PDF usado não traz a nova redação: o texto abaixo é o **original de 2009**. No Anexo III, a 474/2016 (art. 4º) deu nova redação ao item 3.6, que passou a admitir o estudo por **grupo de espécies** que representem a maior parte (50% + 1) das espécies usadas nos últimos 12 meses, com o CRV médio calculado a partir dos CRVs individuais por espécie e a relação completa das espécies. A mesma resolução mudou o § 4º do art. 6º (o CRV do estudo "dependerá de aprovação do órgão ambiental competente", em vez de "adoção imediata") e baixou o CRV padrão tora/torete → madeira serrada do Anexo II de 45% para **35%** (art. 7º da 474/2016, a partir de 365 dias da publicação). Ver a síntese, "Alterações posteriores".
+> **Texto compilado.** A [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] (DOU nº 82, de 02/05/2016) deu nova redação ao item 3.6 deste anexo (art. 4º), já aplicada abaixo: o estudo pode considerar **grupo de espécies** que representem a maior parte (50% + 1) das espécies usadas nos últimos 12 meses, com o CRV médio calculado a partir dos CRVs individuais por espécie e a relação completa das espécies. A mesma resolução mudou o § 4º do art. 6º (o CRV do estudo "dependerá de aprovação do órgão ambiental competente", em vez de "adoção imediata") e baixou o CRV padrão tora/torete → madeira serrada do Anexo II de 45% para **35%** (art. 7º da 474/2016, a partir de 365 dias da publicação). Os demais itens seguem o texto de 2009.
 
 ## Texto do anexo {#texto-anexo}
 
@@ -56,9 +56,10 @@ fonte: "PDF do portal do CONAMA (Word 2013, 16 páginas, 'Este texto não substi
 - **Anexo III, item 3.4.1, linha 33** {#anexo3_lin33} Para cada tora amostrada, informar as dimensões (comprimento, largura e espessura) das peças produzidas e as respectivas quantidades.
 - **Anexo III, item 3.4.2, linha 34** {#anexo3_lin34} 3.4.2 Volume de madeira serrada
 - **Anexo III, item 3.4.2, linha 35** {#anexo3_lin35} Para cada tora amostrada, determinar o volume de madeira serrada obtido a partir da quantidade de peças.
-- **Anexo III, item 3.6, linha 36** {#anexo3_lin36} 3.6 Determinação do coeficiente de rendimento volumétrico ( CRV)
+- **Anexo III, item 3.6, linha 36** {#anexo3_lin36} #redacao-alterada 3.6 Determinação do coeficiente de rendimento volumétrico (CRV) *(Redação dada pela [[resolucao-conama-474-2016#art4_cpt_alt1|Resolução CONAMA nº 474/2016, art. 4º]])*
 - **Anexo III, item 3.6, linha 37** {#anexo3_lin37} O CRV é determinado pela relação entre o volume da tora processada e o volume obtido de madeira serrada devidamente comercializada.
-- **Anexo III, item 3.6, linha 38** {#anexo3_lin38} Deverá ser determinado por espécie pela média dos CRV determinados individualmente para cada tora.
+- **Anexo III, item 3.6, linha 38** {#anexo3_lin38} #redacao-alterada Deverá ser determinado por espécie pela média dos CRVs determinados individualmente para cada tora.
+- **Anexo III, item 3.6, linha 38-A** {#anexo3_lin38a} #incluido Também será admitida a apresentação do estudo considerando grupo de espécies que representem a maior parte (50% + 1) das espécies utilizadas nos últimos 12 meses pela empresa. Nesta situação, o cálculo do CRV médio terá por base os CRVs individuais por espécie, sendo obrigatório informar a relação completa de todas as espécies consideradas no estudo. *(Parágrafo incluído pela [[resolucao-conama-474-2016#art4_cpt_alt1|Resolução CONAMA nº 474/2016, art. 4º]])*
 - **Anexo III, item 3.7, linha 39** {#anexo3_lin39} 3.7 Análise estatística
 - **Anexo III, item 3.7.1, linha 40** {#anexo3_lin40} 3.7.1 Estatística descritiva
 - **Anexo III, item 3.7.1, linha 41** {#anexo3_lin41} Determinar a média, a variância, o desvio padrão e o coeficiente de variação para cada espécie estudada.
@@ -137,7 +138,7 @@ O anexo chama o documento de **relatório técnico-científico**, com as planilh
 | Análise estatística | Média, variância, desvio padrão, CV, tamanho ideal da amostra (erro de 10%) e IC 95% (item 3.7) | Nenhuma |
 | Cubagem, volume serrado, ART | Iguais | Iguais |
 
-### Alterações posteriores (Res. CONAMA 474/2016, fora da base)
+### Alterações posteriores (Res. CONAMA 474/2016, já aplicadas neste anexo)
 
 - **Item 3.6 do Anexo III** (art. 4º da 474/2016): mantém o cálculo por espécie e acrescenta a opção de estudo por **grupo de espécies** que representem a maior parte (50% + 1) das espécies usadas nos últimos 12 meses, com CRV médio calculado a partir dos CRVs individuais por espécie e relação completa das espécies. A 484/2018 acrescentou ao art. 6º da 474/2016 prazo de até 36 meses para estudos complementares e regra de 50% + 1 para empreendimentos novos.
 - **Art. 6º, § 4º, da 411/2009** (art. 1º da 474/2016): o CRV do estudo passa a depender de **aprovação** do órgão ambiental; antes era de "adoção imediata". A 474/2016 também manda o órgão criar procedimentos de análise dos estudos com base no Anexo III (art. 6º) e permite fixar CRV provisório de até 45% (art. 7º, § 4º, incluído pela 484/2018).
@@ -148,7 +149,7 @@ O anexo chama o documento de **relatório técnico-científico**, com as planilh
 ### Referências normativas citadas
 
 - [[resolucao-conama-411-2009|Res. CONAMA 411/2009]]: art. 6º, §§ 3º, 4º e 7º; art. 7º, parágrafo único; Anexo I, item 3.2 (fórmula de Smalian) e item 4.2; Anexo II; Anexo VII (glossário de produtos de madeira).
-- [[resolucao-conama-474-2016|Res. CONAMA 474/2016]] e [[resolucao-conama-484-2018|Res. CONAMA 484/2018]]: alterações, ainda fora da base.
+- [[resolucao-conama-474-2016|Res. CONAMA 474/2016]] e [[resolucao-conama-484-2018|Res. CONAMA 484/2018]]: alterações (a 474/2016 já está na base e aplicada; a 484/2018 não).
 - [[lei-federal-6938-1981|Lei 6.938/1981]], art. 17, II, e Anexo VIII: CTF/APP ("Registro no IBAMA").
 - [[lei-federal-6496-1977|Lei 6.496/1977]]: ART.
 - IN IBAMA nº 21/2014 (alterada pela IN 9/2016) e IN IBAMA nº 16/2022 (DOF+ Rastreabilidade): sistema DOF/Sinaflor, em que o CRV é aplicado. A IN 16/2022, art. 13, também remete à 411/2009 o estudo para produzir "madeira serrada de aproveitamento" a partir de resíduos (ver glossário).
@@ -182,4 +183,4 @@ O anexo chama o documento de **relatório técnico-científico**, com as planilh
 - A linha "ANEXO III" não virou entrada (é o cabeçalho do arquivo). O título em maiúsculas e o subtítulo "TERMO DE REFERÊNCIA PADRÃO" foram transcritos como linhas 1 e 2 e reunidos no `titulo:` do frontmatter com um travessão.
 - Títulos numerados (1. OBJETIVO, 3.1 ...) viraram entradas próprias; o texto que vem depois de cada título é outra entrada com o mesmo número de item no rótulo. Quando título e texto estão emendados no original (itens 3.2, 3.3 e 3.7.2), ficou uma entrada só.
 - Conferência por contagem de palavras (`collections.Counter`) entre o texto montado (sem rótulos, IDs e tags) e o `pdftotext` do anexo: a única diferença é a linha "ANEXO III" (cabeçalho).
-- O texto é o original de 2009: a nova redação do item 3.6 pela Res. CONAMA 474/2016 não está no PDF e não foi incorporada (ver "Alterações posteriores").
+- O item 3.6 foi compilado com a nova redação da Res. CONAMA 474/2016 (art. 4º), a partir do texto compilado do portal do CONAMA; as linhas 36 e 38 estão marcadas e a linha 38-A é nova. Os demais itens são o original de 2009.

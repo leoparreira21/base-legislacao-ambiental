@@ -125,7 +125,7 @@ fonte: "PDF do portal do CONAMA (Word 2013, 16 páginas, 'Este texto não substi
 - Espécie pelo nome comum e científico ([[#anexo4_lin25|linha 25]]).
 - Diâmetros cruzados (maior e menor), sem casca, nas duas extremidades: quatro valores por tora, em metros ([[#anexo4_lin27|linha 27]]); maior e menor comprimento, em metros ([[#anexo4_lin28|linha 28]]).
 - Volume pela equação de Smalian, com a média dos diâmetros cruzados e a média dos comprimentos ([[#anexo4_lin30|linha 30]]): o volume é a média das áreas das duas seções extremas multiplicada pelo comprimento (ver glossário).
-- Lâmina torneada e lâmina faqueada têm definição oficial no glossário da própria Resolução (tora e torete também, nos itens 15 e 16 do Anexo VII): [[resolucao-conama-411-2009#anexo7_lin5|Anexo VII, item 5]] (lâmina torneada, obtida "pelo método de processamento rotativo ou torneamento, resultante do giro contínuo da tora sobre mecanismo de corte") e [[resolucao-conama-411-2009#anexo7_lin6|item 6]] (lâmina faqueada, obtida "pelo processamento da tora no sentido longitudinal ou rotacional por método de laminação contínua e repetitiva"). [interpretação] O Anexo VII foi alterado pela 474/2016 (ver aviso).
+- Lâmina torneada e lâmina faqueada têm definição oficial no glossário da própria Resolução (tora e torete também, nos itens 28 e 29 do Anexo VII (redação da 474/2016)): [[resolucao-conama-411-2009#anexo7_lin9|Anexo VII, item 9]] (lâmina torneada, obtida "pelo método de processamento rotativo ou torneamento, resultante do giro contínuo da tora sobre mecanismo de corte") e [[resolucao-conama-411-2009#anexo7_lin10|item 10]] (lâmina faqueada, obtida "pelo processamento da tora no sentido longitudinal ou rotacional por método de laminação contínua e repetitiva"). O Anexo VII foi renumerado pela 474/2016 (ver aviso); os números acima são os da nova redação.
 
 #### 4. Volume laminado em torno ([[#anexo4_lin31|linha 31]])
 - Planilhas por espécie, no anexo do relatório ([[#anexo4_lin31|linha 31]]).
@@ -172,7 +172,7 @@ No texto original de 2009, os dois anexos de laminação são **quase idênticos
 | Torno laminador (desenrolamento, laminação rotativa) | Ver item 1 acima. | Bortoletto Júnior 2008; Ferreira 2017 |
 | Faqueadeira (faqueamento) | Ver item 1 acima. | Cassens 2004; Ferreira 2017 |
 | Secador de lâminas, guilhotina, prensa | Ver item 1 acima. | Ferreira 2017; Jankowsky 1978; Bortoletto Júnior 2008 |
-| Rolo-resto (rolete) | Ver item 4 acima. | [[resolucao-conama-411-2009#anexo7_lin14\|Anexo VII, item 14]]; Bortoletto Júnior 2008 |
+| Rolo-resto (rolete) | Ver item 4 acima. | [[resolucao-conama-411-2009#anexo7_lin24\|Anexo VII, item 24]]; Bortoletto Júnior 2008 |
 | Sobra de faqueamento | Ver item 5 acima. | Cassens 2004 |
 
 Fontes:
@@ -184,7 +184,7 @@ Fontes:
 ### Referências normativas citadas
 
 - [[resolucao-conama-411-2009|Resolução CONAMA nº 411/2009]]: arts. 6º e 7º e Anexos I, II e VII (texto original na base).
-- [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]]: alterou os arts. 6º e 9º e os Anexos II, III e VII da 411/2009. Fora da base; não verificada nesta conversão.
+- [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]]: alterou os arts. 6º e 9º e os Anexos II, III e VII da 411/2009; já compilada na norma.
 - [[lei-federal-6496-1977|Lei 6.496/1977]] (ART) (ver glossário).
 - O anexo não cita norma de forma expressa. "Registro no IBAMA" remete ao CTF (ver glossário).
 

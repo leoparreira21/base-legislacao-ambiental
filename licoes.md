@@ -685,6 +685,16 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - O `estruturar.py` lê "Art. 5º - A Secretaria" como rótulo "Art. 5º - A" (hífen + maiúscula = artigo com letra). Em texto antigo com hífen depois do rótulo, trate "- X" seguido de palavra como início do texto, não como sufixo "-A". Conferir os rótulos "§ 1º - A/O" e "Art. N - A" no rascunho.
 - Notas de rodapé de alteração em PDF antigo ("Redação deste Capítulo dada pelo Decreto ...") ficam coladas ao título da divisão no rascunho: separar, pôr uma linha "Alterações:" sob o título e a tag `#redacao-alterada` com a nota em cada artigo do capítulo. Nota "Incisos XIX e XX acrescidos..." vira `#incluido` nos dois incisos.
 
+## 15/12/2026: lote conama-001 (resoluções CONAMA do portal)
+
+- O `planalto.gov.br` e o `in.gov.br` não respondem nas sessões na nuvem ("Empty reply from server"). Atos do Planalto dependem de PDF enviado pelo Leo; o CONAMA (`conama.mma.gov.br`) responde. Não testar outros hosts: relatar o bloqueio.
+- O PDF do portal do CONAMA é texto **compilado**: traz as redações antigas tachadas (428/2010, 306/2002, 5/1993). O tachado não sai no `pdftotext`; conferir nas imagens e não transcrever a redação superada (ela vai para o Histórico de alterações). As notas de rodapé do "Livro CONAMA" podem embaralhar a ordem de parágrafos e dígitos: conferir a ordem dos artigos na imagem.
+- O download do portal pode vir truncado (204800 bytes, PDF sem `trailer`): `pdftotext` acusa "Couldn't find trailer dictionary". Repetir não adiantou (3 tentativas na 479/2017); deixar a norma pendente com nota na fila.
+- `sia.ligar` liga "Decreto nº N" a `decreto-estadual-`; em norma federal, trocar por `decreto-federal-` (feito no `acabar.py` local; vale para qualquer conversor federal que reutilize `sia.ligar`).
+- `estruturar.py` descarta como cabeçalho de página as linhas que se repetem (ex.: "b) Estágio inicial de regeneração" nas listas de espécies da 447/2011). Proteger essas linhas com marcador único antes de rodar e restaurar depois, e conferir a contagem de grupos.
+- Anexo de resolução com termo de referência (RCA, RAS, PCA da 470/2015) é tipo 2: arquivo próprio em `normas/anexos/`, com síntese; a seção do anexo na norma traz só título e link. O PDF perde os marcadores de lista ("• •" soltos): removê-los e registrar nas Notas.
+- Alteração de norma já na base por norma nova (474/2016 sobre a 411/2009): a nova redação do Anexo VII (glossário) renumera os itens e quebra remissões em outros arquivos. Antes de compilar, `grep` das remissões `#anexoN_linM` em `normas/` e atualizar tudo. IDs de linha inserida entre linhas existentes: usar sufixo de letra (`anexo3_lin38a`) para não renumerar.
+- Ato exaurido e temporário (Resolução CONAMA 494/2020, audiência pública remota na pandemia) foi descartado na fila, com motivo em `obs`.
 ## 15/12/2026: lote cx-004 (20 resoluções SEMA)
 
 - A ficha da Resolução 12/2004 repete o fecho, as assinaturas e os itens 2 e 3 em torno da lista de integrantes. Mantida uma ocorrência de cada item, com a composição abaixo do item 1.

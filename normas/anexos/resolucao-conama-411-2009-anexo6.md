@@ -23,7 +23,7 @@ esfera: federal
 > **TERMO DE REFERÊNCIA SIMPLIFICADO**
 > Anexo de [[resolucao-conama-411-2009#anexo6|Resolução CONAMA nº 411/2009, ANEXO VI]]. Exigido em: [[resolucao-conama-411-2009#art6_par3|art. 6º, § 3º]] (CRV inferior ao do Anexo II → estudo conforme TR simplificado, Anexos V e VI); [[resolucao-conama-411-2009#art6_par7|art. 6º, § 7º]] (novo estudo a qualquer tempo); [[resolucao-conama-411-2009#art7_par1u|art. 7º, parágrafo único]] (o intervalo de confiança do estudo é considerado na inspeção); [[resolucao-conama-411-2009#anexo1_lin49|Anexo I, item 4.2]] (a inspeção verifica se o CRV da empresa está de acordo com o estudo, respeitado o intervalo de confiança). CRVs padrão de comparação: [[resolucao-conama-411-2009#anexo2_tab1_lin4|Anexo II, linha 4]] (tora/torete → lâmina faqueada, 45%) e [[resolucao-conama-411-2009#anexo2_tab1_lin5|Anexo II, linha 5]] (tora/torete → lâmina torneada, 55%).
 > Aplica-se a **indústrias de laminação** (torno laminador e/ou faqueadeira) que queiram usar CRV **menor** que o do Anexo II. O estudo não está ligado a modalidade de licença: é apresentado ao órgão ambiental para alterar o CRV usado na conversão de produtos no Sistema DOF ou no sistema eletrônico estadual integrado (art. 6º, caput, da Resolução); por isso `modalidades: []`.
-> **Aviso – anexo revogado em 2016; texto original de 2009.** A [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] alterou os arts. 6º e 9º e os Anexos II, III e VII da 411/2009 e, no seu art. 8º, **revogou o § 3º do art. 6º e os Anexos V e VI** (conforme o texto compilado consultado na pesquisa do Anexo V; ver o glossário). A 474/2016 ainda não está na base, e o PDF usado não marca a revogação: o texto abaixo é o **original de 2009**, mantido para consulta histórica. O Anexo II (CRVs padrão, inclusive os 45% e 55% citados) também pode ter mudado; conferir antes de aplicar.
+> **Aviso – anexo revogado em 2016; texto original de 2009.** A [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] (DOU nº 82, de 02/05/2016) revogou, no seu art. 8º, o § 3º do art. 6º e os Anexos V e VI da 411/2009, e a revogação já está marcada na norma. O texto abaixo é o **original de 2009**, mantido para processos e consultas históricas. Depois de 2016 só existe o termo de referência padrão (Anexos III e IV), exigido para CRV acima do Anexo II; o CRV padrão tora/torete → madeira serrada passou a 35% (art. 7º da 474/2016).
 
 ## Texto do anexo {#texto-anexo}
 
@@ -131,7 +131,7 @@ esfera: federal
 - Espécie pelo nome comum e científico ([[#anexo6_lin24|linha 24]]).
 - Diâmetros cruzados (maior e menor), sem casca, nas duas extremidades: quatro valores por tora, em metros ([[#anexo6_lin26|linha 26]]); maior e menor comprimento, em metros ([[#anexo6_lin27|linha 27]]).
 - Volume pela equação de Smalian, com a média dos diâmetros cruzados e a média dos comprimentos ([[#anexo6_lin29|linha 29]]): o volume é a média das áreas das duas seções extremas multiplicada pelo comprimento (ver glossário).
-- Lâmina torneada e lâmina faqueada têm definição oficial no glossário da própria Resolução (tora e torete também, nos itens 15 e 16 do Anexo VII): [[resolucao-conama-411-2009#anexo7_lin5|Anexo VII, item 5]] (lâmina torneada, obtida "pelo método de processamento rotativo ou torneamento, resultante do giro contínuo da tora sobre mecanismo de corte") e [[resolucao-conama-411-2009#anexo7_lin6|item 6]] (lâmina faqueada, obtida "pelo processamento da tora no sentido longitudinal ou rotacional por método de laminação contínua e repetitiva"). [interpretação] O Anexo VII foi alterado pela 474/2016 (ver aviso).
+- Lâmina torneada e lâmina faqueada têm definição oficial no glossário da própria Resolução (tora e torete também, nos itens 28 e 29 do Anexo VII (redação da 474/2016)): [[resolucao-conama-411-2009#anexo7_lin9|Anexo VII, item 9]] (lâmina torneada, obtida "pelo método de processamento rotativo ou torneamento, resultante do giro contínuo da tora sobre mecanismo de corte") e [[resolucao-conama-411-2009#anexo7_lin10|item 10]] (lâmina faqueada, obtida "pelo processamento da tora no sentido longitudinal ou rotacional por método de laminação contínua e repetitiva"). O Anexo VII foi renumerado pela 474/2016 (ver aviso); os números acima são os da nova redação.
 
 #### 4. Volume laminado em torno ([[#anexo6_lin30|linha 30]], [[#anexo6_lin31|linha 31]])
 - Planilhas por espécie, no anexo do relatório ([[#anexo6_lin30|linha 30]], [[#anexo6_lin31|linha 31]]).
@@ -178,7 +178,7 @@ No texto original de 2009, os dois anexos de laminação são **quase idênticos
 | Torno laminador (desenrolamento, laminação rotativa) | Ver item 1 acima. | Bortoletto Júnior 2008; Ferreira 2017 |
 | Faqueadeira (faqueamento) | Ver item 1 acima. | Cassens 2004; Ferreira 2017 |
 | Secador de lâminas, guilhotina, prensa | Ver item 1 acima. | Ferreira 2017; Jankowsky 1978; Bortoletto Júnior 2008 |
-| Rolo-resto (rolete) | Ver item 4 acima. | [[resolucao-conama-411-2009#anexo7_lin14\|Anexo VII, item 14]]; Bortoletto Júnior 2008 |
+| Rolo-resto (rolete) | Ver item 4 acima. | [[resolucao-conama-411-2009#anexo7_lin24\|Anexo VII, item 24]]; Bortoletto Júnior 2008 |
 | Sobra de faqueamento | Ver item 5 acima. | Cassens 2004 |
 
 Fontes:
@@ -190,7 +190,7 @@ Fontes:
 ### Referências normativas citadas
 
 - [[resolucao-conama-411-2009|Resolução CONAMA nº 411/2009]]: arts. 6º e 7º e Anexos I, II e VII (texto original na base).
-- [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]]: alterou os arts. 6º e 9º e os Anexos II, III e VII da 411/2009. Fora da base; não verificada nesta conversão.
+- [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]]: alterou os arts. 6º e 9º e os Anexos II, III e VII da 411/2009; já compilada na norma.
 - [[lei-federal-6496-1977|Lei 6.496/1977]] (ART) (ver glossário).
 - O anexo não cita norma de forma expressa. "Registro no IBAMA" remete ao CTF (ver glossário).
 
