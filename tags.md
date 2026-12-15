@@ -69,7 +69,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#atuacao-supletiva` | 2 |
 | `#audiencia-publica` | 10 |
 | `#auditoria` | 22 |
-| `#auto-infracao` | 14 |
+| `#auto-infracao` | 15 |
 | `#automonitoramento` | 30 |
 | `#autorizacao-ambiental` | 88 |
 | `#autorizacao-florestal` | 59 |
@@ -264,7 +264,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fca` | 1 |
 | `#fds` | 1 |
 | `#fertilizante` | 9 |
-| `#fiscalizacao` | 74 |
+| `#fiscalizacao` | 75 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
 | `#flora` | 47 |
@@ -348,7 +348,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#informacao-falsa` | 6 |
 | `#informacao-pessoal` | 3 |
 | `#infracao` | 1 |
-| `#infracao-ambiental` | 54 |
+| `#infracao-ambiental` | 55 |
 | `#infracao-sanitaria` | 4 |
 | `#injecao` | 1 |
 | `#insalubridade` | 1 |
@@ -359,7 +359,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#instalacao-sanitaria` | 1 |
 | `#instrucao-processual` | 1 |
 | `#integridade` | 1 |
-| `#interdicao` | 1 |
+| `#interdicao` | 2 |
 | `#interesse-social` | 9 |
 | `#intimacao` | 1 |
 | `#invalidacao-ato` | 1 |
@@ -397,7 +397,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 50 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 247 |
+| `#licenciamento-ambiental` | 248 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 1 |
 | `#licenciamento-monofasico` | 49 |
@@ -469,7 +469,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#movimentacao-solo` | 15 |
 | `#mtr` | 13 |
 | `#mudanca-uso` | 1 |
-| `#multa` | 29 |
+| `#multa` | 30 |
 | `#multa-ambiental` | 1 |
 | `#multa-diaria` | 1 |
 | `#municipio` | 21 |
@@ -584,7 +584,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#poder-calorifico` | 1 |
 | `#poder-publico` | 7 |
 | `#poluente-organico-persistente` | 1 |
-| `#poluicao` | 1 |
+| `#poluicao` | 2 |
 | `#poluicao-sonora` | 18 |
 | `#ponto-abastecimento` | 1 |
 | `#pop` | 2 |
@@ -602,7 +602,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#prevencao-incendio` | 1 |
 | `#prioridade` | 7 |
 | `#prioridade-tramitacao` | 1 |
-| `#processo-administrativo` | 15 |
+| `#processo-administrativo` | 16 |
 | `#processo-industrial` | 2 |
 | `#processo-produtivo` | 1 |
 | `#processo-termico` | 1 |
@@ -649,7 +649,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#recomposicao-vegetacao` | 1 |
 | `#recuperacao-energetica` | 2 |
 | `#recurso-hidrico` | 61 |
-| `#recursos-hidricos` | 12 |
+| `#recursos-hidricos` | 13 |
 | `#redacao-alterada` | 35 |
 | `#rede-eletrica` | 2 |
 | `#rede-esgoto` | 4 |
@@ -699,7 +699,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#risco-ambiental` | 14 |
 | `#rppn` | 3 |
 | `#ruido` | 12 |
-| `#sancao` | 93 |
+| `#sancao` | 94 |
 | `#saneamento` | 35 |
 | `#saneante-desinfestante` | 1 |
 | `#saude-ocupacional` | 19 |
