@@ -19171,7 +19171,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2006,
 "ementa": "Dispõe sobre a concessão de Autorizações Florestais para Plano de Manejo Florestal em Regime de Rendimento Sustentado, Corte Raso em áreas superiores a 10 hectares, Corte Isolado em Ambientes Florestais e Ambientes Agropastoris conforme Art. 7º da Portaria nº 193/06, de 27/10/2006, Informação de Corte de Manejo de Bracatinga (Formulário D1) em áreas acima de 10 hectares por ano e outras autorizações;",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "autorizacao-florestal": "",
@@ -19226,6 +19226,252 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-195-2015",
+"norma": "Portaria IAP nº 195/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Designa chefia temporária do Escritório Regional de Cianorte.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-196-2000",
+"norma": "Portaria IAP nº 196/2000",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2000,
+"ementa": "Altera Portaria IAP nº 132/2000, que designa e constitui Comissão para revisão e elaboração de Normas do Licenciamento Ambiental do IAP, considerando o Memorando nº 198/2000/DIRAM.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-196-2004",
+"norma": "Portaria IAP nº 196/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Torna sem efeito a Portaria IAP n° 029, de 13 de fevereiro de 1995.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-196-2006",
+"norma": "Portaria IAP nº 196/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Dispõe sobre a concessão de Autorizações Florestais para Plano de Manejo Florestal em Regime de Rendimento Sustentado, Corte Raso em áreas superiores a 10 hectares, Corte Isolado em Ambientes Florestais e Ambientes Agropastoris conforme Art. 7º da Portaria nº 193/06, de 26/10/2006, Informação de Corte de Manejo de Bracatinga (Formulário D1) em áreas acima de 10 hectares por ano e outras autorizações; e, revoga a Portaria IAP nº 097/06.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"manejo-florestal": "",
+"supressao-vegetacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-196-2011",
+"norma": "Portaria IAP nº 196/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Referente necessidade disciplinar de venda, doação e transferência de mudas e sementes florestais nativas dos viveiros do IAP",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"semente": "",
+"viveiro": ""
+}
+},
+{
+"arquivo": "portaria-iap-197-2004",
+"norma": "Portaria IAP nº 197/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE de Salto Caxias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-197-2008",
+"norma": "Portaria IAP nº 197/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Determina a proibição de expedição de licenciamentos para serrarias móveis.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-198-2007",
+"norma": "Portaria IAP nº 198/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Vincula a Coordenadoria Estadual de Acidentes Ambientais ao Departamento de Fiscalização Ambiental do IAP e determina a atualização de seus procedimentos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-199-2019",
+"norma": "Portaria IAP nº 199/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Institui grupo de trabalho para analisar o plano de conservação e uso do entorno do reservatório da UHE Governador Pedro Viriato Parigot de Souza.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": ""
+}
+},
+{
+"arquivo": "portaria-iap-2-2000",
+"norma": "Portaria IAP nº 2/2000",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2000,
+"ementa": "Suspende a utilização da Informação de Corte com Declaração de Origem, Formulário D para corte de essência florestal nativa, por prazo indeterminado.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-2-2003",
+"norma": "Portaria IAP nº 2/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Proíbe banho e pesca em 19 locais considerados impróprios no Boletim de Balneabilidade nº 005 de 2002/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"balneabilidade": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-20-2003",
+"norma": "Portaria IAP nº 20/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Institui o Plano de Manejo da Unidade de Conservação denominada Parque Estadual de Campinhos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-20-2009",
+"norma": "Portaria IAP nº 20/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Normatiza o gerenciamento do Setor de Recepção e trâmite administrativo dos processos nos Escritórios Regionais do IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iap-201-2007",
+"norma": "Portaria IAP nº 201/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Fixa o período de defeso da piracema nas águas de domínio estadual e disciplina a pesca e suas exceções.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-203-2006",
+"norma": "Portaria IAP nº 203/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Fixa o defeso da piracema de 1º de novembro de 2006 a 28 de fevereiro de 2007 nos rios de domínio estadual.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-203-2007",
+"norma": "Portaria IAP nº 203/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Estabelece os critérios para exigência e emissão de autorizações ambientais para as atividades de Gerenciamento de Resíduos Sólidos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"residuo-solido": ""
+}
+},
+{
+"arquivo": "portaria-iap-203-2009",
+"norma": "Portaria IAP nº 203/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Estabelece procedimentos de monitoramento e fiscalização ambiental do tratamento e da destinação final de resíduos sólidos urbanos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"residuo-solido-urbano": ""
+}
+},
+{
 "arquivo": "portaria-iap-203-2016",
 "norma": "Portaria IAP nº 203/2016",
 "tipo": "portaria",
@@ -19254,6 +19500,21 @@ window.CATALOGO_NORMAS = [
 "anuencia": "",
 "licenciamento-ambiental": "",
 "patrimonio-cultural": ""
+}
+},
+{
+"arquivo": "portaria-iap-206-2016",
+"norma": "Portaria IAP nº 206/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Estabelece normas para a pesca durante o defeso da piracema nas águas de domínio estadual.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
 }
 },
 {

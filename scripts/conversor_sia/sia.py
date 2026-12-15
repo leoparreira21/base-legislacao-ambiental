@@ -407,6 +407,12 @@ def preparar_corpo(corpo, notas):
             notas.append(f'Anotação do SIA intercalada no texto, não faz parte do ato, retirada do corpo: "{l.strip()}".')
             continue
         limpas.append(l)
+    artigos = [(i, int(m[1])) for i, l in enumerate(limpas)
+               if (m := re.match(r'^Art(?:igo)?\.?\s*(\d+)', l, re.I))]
+    if [n for _, n in artigos[:10]] == list(range(10, 100, 10)) + [10]:
+        for i, _ in artigos[:9]:
+            limpas[i] = re.sub(r'^(Art(?:igo)?\.?\s*[1-9])0(?=\s*[-–—])', r'\1º', limpas[i], flags=re.I)
+        notas.append('Os nove primeiros artigos aparecem com ordinal grafado como zero, antes do art. 10. A sequência de 1º a 9º foi restabelecida.')
     # nova redação sem aspas: depois de "... com a seguinte redação:", tudo até o próximo artigo do próprio ato
     # vai entre aspas, para virar bloco de citação (alteração de outra norma)
     host = 0
@@ -749,7 +755,7 @@ def converter(item, forcar=False):
     rec = relacoes_reciprocas(arquivo)
     revogadores_base = set(rec.get('revogado_por', ()))
     # observação do SIA: "Revogada pela Portaria ...", "Alterada pela ..."
-    for m in re.finditer(r'(revogad|alterad|nova reda|composi[cç][ãa]o alterad)\w*[^.;]{0,160}', obs, re.I):
+    for m in re.finditer(r'(revogad|alterad|retificad|nova reda|composi[cç][ãa]o alterad)\w*[^.;]{0,160}', obs, re.I):
         campo = 'revogado_por' if m.group(1).lower().startswith('revogad') else 'alterado_por'
         if campo == 'revogado_por' and re.search(r'\b(art|§|inciso|par[áa]grafo|parcial)', m.group(0), re.I):
             campo = 'alterado_por'

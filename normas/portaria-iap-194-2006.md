@@ -10,13 +10,13 @@ data_assinatura: 2006-10-27
 data_publicacao: 2006-10-31
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Dispõe sobre a concessão de Autorizações Florestais para Plano de Manejo Florestal em Regime de Rendimento Sustentado, Corte Raso em áreas superiores a 10 hectares, Corte Isolado em Ambientes Florestais e Ambientes Agropastoris conforme Art. 7º da Portaria nº 193/06, de 27/10/2006, Informação de Corte de Manejo de Bracatinga (Formulário D1) em áreas acima de 10 hectares por ano e outras autorizações;"
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-750-1993]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-4771-1965]]", "[[portaria-iap-193-2006]]", "[[resolucao-conama-237-1997]]"]
+revogado_por: ["[[portaria-iap-196-2006]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-750-1993]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-4771-1965]]", "[[portaria-iap-193-2006]]", "[[portaria-iap-196-2006]]", "[[resolucao-conama-237-1997]]"]
 tags: [autorizacao-florestal, manejo-florestal, supressao-vegetacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1700); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1700); texto digitado n
 # Portaria IAP nº 194, de 27 de outubro de 2006 {#portaria-iap-194-2006}
 
 > **Ementa:** Dispõe sobre a concessão de Autorizações Florestais para Plano de Manejo Florestal em Regime de Rendimento Sustentado, Corte Raso em áreas superiores a 10 hectares, Corte Isolado em Ambientes Florestais e Ambientes Agropastoris conforme Art. 7º da [[portaria-iap-193-2006|Portaria nº 193/06]], de 27/10/2006, Informação de Corte de Manejo de Bracatinga (Formulário D1) em áreas acima de 10 hectares por ano e outras autorizações;
+
+> **Situação:** Revogada por [[portaria-iap-196-2006#art13]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O DIRETOR PRESIDENTE DO INSTITUTO AMBIENTAL DO PARANÁ - IAP, no uso das atribuições legais que lhe são conferidas pela [[lei-estadual-10066-1992|Lei nº 10.066, de 27 de julho de 1992]] e seu regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], [[lei-estadual-11352-1996|Lei nº 11.352, de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425, de 07 de janeiro de 2002]] e combinado com o [[decreto-estadual-48-2003|Decreto nº 048, de 02 de janeiro de 2003]] e a Resolução SEMA/IAP nº 031/98 e o disposto na [[lei-federal-4771-1965|Lei Federal nº 4.771/65]] – Código Florestal Brasileiro e a [[lei-estadual-11054-1995|Lei Estadual nº 11.054/95]] – Lei Florestal do Estado, tendo em vista a necessidade de disciplinar os procedimentos referentes a “CONCESSÃO DE AUTORIZAÇÕES FLORESTAIS”, RESOLVE DETERMINAR:
 

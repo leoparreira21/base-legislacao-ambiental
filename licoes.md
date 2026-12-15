@@ -738,3 +738,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Incisos romanos seguidos de texto em minúsculas e sem travessão são reconhecidos, inclusive “II a menos de” na Portaria 190/2008. A junção “2007no” vem da ficha e foi registrada para conferência.
 - A 190/2006 revoga expressamente a 186/2006, mas, como ela, traz apenas o título do mapa. A 195/2011 exige o RAF para novos requerimentos de manejo de bracatinga. O art. 2º da 108/2007 recebeu a anotação do novo formulário e da transição para processos antigos.
 - O DIOE confirmou as datas das Portarias 186/2016 e 194/2016. A Portaria 194/2014 tem datas da ficha incompatíveis com o título e exige confirmação de publicação.
+
+## Lote cx-015 do SIA
+
+- A sequência SIA “ARTIGO 10, 20, …, 90” seguida por “ARTIGO 10º” é reconhecida como os artigos 1º a 9º seguidos do artigo 10. A transformação exige a sequência completa e registra a correção. A Portaria IAP 201/2007 também traz datas de defeso anteriores à assinatura, preservadas para conferência.
+- A expressão “Retificada pela Portaria” no campo de observação passa a preencher `alterado_por`, como na IAP 2/2000. A 196/2006 revoga expressamente a 194/2006, incluída no lote anterior.
+- A lista de servidores da 20/2009 foi separada do fecho. O item 12 da tabela traz somente a sigla da regional. A 206/2016 teve os incisos realocados nas listas dos arts. 3º e 4º e a data de publicação conferida no DIOE. O plano de Campinhos e os anexos de Salto Caxias da 197/2004 não aparecem nas respectivas fichas.
