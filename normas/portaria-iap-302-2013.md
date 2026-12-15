@@ -10,13 +10,13 @@ data_assinatura: 2013-11-25
 data_publicacao: 2013-11-27
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Estabelecer a doação das mudas produzidas pelo IAP."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: ["[[portaria-iap-83-2013]]"]
-revogado_por: []
-cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[decreto-federal-5153-2004]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-6174-1970]]", "[[lei-federal-10711-2003]]", "[[portaria-iap-83-2013]]", "[[resolucao-conama-237-1997]]"]
+revogado_por: ["[[portaria-iap-266-2014]]"]
+cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[decreto-federal-5153-2004]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-6174-1970]]", "[[lei-federal-10711-2003]]", "[[portaria-iap-266-2014]]", "[[portaria-iap-83-2013]]", "[[resolucao-conama-237-1997]]"]
 tags: [educacao-ambiental, restauracao-ecologica, semente, viveiro]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2785); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2785); texto digitado n
 # Portaria IAP nº 302, de 25 de novembro de 2013 {#portaria-iap-302-2013}
 
 > **Ementa (cadastro do SIA):** Estabelecer a doação das mudas produzidas pelo IAP.
+
+> **Situação:** Revogada por [[portaria-iap-266-2014#art17]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-114-2011|Decreto n° 114 de 06 de janeiro de 2011]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis n° 11.352, de 13 de fevereiro de 1996 e n° 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502, de 04 de agosto de 1992]] e considerando o disposto na [[resolucao-conama-237-1997|Resolução CONAMA Nº 237/97]], RESOLVE:
 

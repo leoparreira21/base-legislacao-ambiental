@@ -9,13 +9,13 @@ ano: 2018
 data_assinatura: 2018-05-21
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Disciplina a análise de processos de licenciamento ambiental e identifica os técnicos habilitados no IAP."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: ["[[portaria-iap-34-2018]]"]
-revogado_por: []
-cita: ["[[decreto-estadual-4696-2016]]", "[[decreto-estadual-9302-2018]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-17358-2012]]", "[[lei-estadual-6174-1970]]", "[[portaria-iap-105-2015]]", "[[portaria-iap-202-2016]]", "[[portaria-iap-203-2016]]", "[[portaria-iap-224-2015]]", "[[portaria-iap-34-2018]]"]
+revogado_por: ["[[portaria-iap-303-2019]]"]
+cita: ["[[decreto-estadual-4696-2016]]", "[[decreto-estadual-9302-2018]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-17358-2012]]", "[[lei-estadual-6174-1970]]", "[[portaria-iap-105-2015]]", "[[portaria-iap-202-2016]]", "[[portaria-iap-203-2016]]", "[[portaria-iap-224-2015]]", "[[portaria-iap-303-2019]]", "[[portaria-iap-34-2018]]"]
 tags: [autorizacao-florestal, licenciamento-ambiental, responsavel-tecnico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=3851); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -23,6 +23,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=3851); texto digitado n
 # Portaria IAP nº 91, de 21 de maio de 2018 {#portaria-iap-91-2018}
 
 > **Ementa (síntese editorial):** Disciplina a análise de processos de licenciamento ambiental e identifica os técnicos habilitados no IAP.
+
+> **Situação:** Revogada por [[portaria-iap-303-2019#art9]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-9302-2018|Decreto nº 9302, de 10 de abril de 2018]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis n° 11.352, de 13 de fevereiro de 1996 e n° 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-4696-2016|Decreto n° 4696 de 27 de julho de 2016]], e
 

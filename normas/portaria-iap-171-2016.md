@@ -14,10 +14,11 @@ ementa: "Define as siglas das unidades da estrutura organizacional básica do IA
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+texto: compilado (atualizado até portaria-iap-27-2017)
+alterado_por: ["[[portaria-iap-27-2017]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-4696-2016]]", "[[decreto-estadual-85-2015]]", "[[lei-estadual-10066-1992]]"]
+cita: ["[[decreto-estadual-4696-2016]]", "[[decreto-estadual-85-2015]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-27-2017]]"]
 tags: []
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=3228); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -59,7 +60,7 @@ RESOLVE:
 - **ANEXO ÚNICO, linha 4** {#anexo1_lin4} a) Gabinete do Diretor-Presidente GDP
 - **ANEXO ÚNICO, linha 5** {#anexo1_lin5} II – Nível de Assessoramento
 - **ANEXO ÚNICO, linha 6** {#anexo1_lin6} a) Chefia de Gabinete CHG
-- **ANEXO ÚNICO, linha 7** {#anexo1_lin7} b) Assessoria Técnica ATE
+- **ANEXO ÚNICO, linha 7** {#anexo1_lin7} #revogado *(Revogado pelo art. 1º da [[portaria-iap-27-2017#art1]].)*
 - **ANEXO ÚNICO, linha 8** {#anexo1_lin8} c) Assessoria de Integração Regional e Relações Parlamentares APA
 - **ANEXO ÚNICO, linha 9** {#anexo1_lin9} d) Assessoria de Comunicação ACS
 - **ANEXO ÚNICO, linha 10** {#anexo1_lin10} e) Assessoria de Planejamento APL
@@ -101,6 +102,12 @@ RESOLVE:
 Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-27-2017#art1]] | Anexo Único, item II, alínea b | Revogação da Assessoria Técnica |
 
 ## Notas de transcrição {#notas-transcricao}
 
