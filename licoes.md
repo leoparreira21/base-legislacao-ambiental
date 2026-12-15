@@ -725,3 +725,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - O conversor reconhece cabeçalhos de continuação com ou sem “da” e com linha pontilhada no lugar do número da folha. Isso retirou cabeçalhos do corpo das Portarias IAP 17/2009 e 167/2012. O art. 3º repetido na 17/2009 está na ficha e foi preservado.
 - Os anexos de despalha, pesquisa científica, triagem de resíduos e siglas do IAP foram repostos depois da assinatura. Na 167/2012, sete formulários e modelos estavam incorporados ao art. 16 na conversão. No Anexo I da 170/2006, o SIA fornece quatro valores para cinco cabeçalhos, por isso a transcrição conserva a ordem das células sem atribuí-las a zonas.
 - A confirmação da publicação no DIOE recuperou datas omitidas das Portarias 167/2012, 171/2016, 160/2018 e 171/2019. O link da última página de 12/07/2018 cadastrado na ficha da 117/2010 de fato pertence à Portaria 160/2018.
+
+## Lote cx-013 do SIA
+
+- O conversor agora lê o ano em datas citadas como “datada de 06 de junho de 2013” e todos os números de listas como “097/2003, nº 098/2003, nº 099/2003 e nº 100/2003”. Assim registrou quatro revogações expressas na Portaria IAP 183/2003. O vínculo da 100/2003 aponta a disposição sem número que traz a revogação.
+- O cabeçalho abreviado “Cont. Portaria … fl. 05” também é reconhecido como continuação de página. Na 18/2003, os anexos não aparecem na ficha e o art. 8º parece incompleto. A 176/2005 traz a tabela de tamanhos mínimos na linha da assinatura. Na 186/2006, o mapa de pesca da Baía de Guaratuba está ausente e duas coordenadas merecem conferência.
+- Os atos de queima de 178/2010 e 185/2010 devem ser comparados para avaliar a revogação tácita. A 185/2010 introduz condições específicas para a cana-de-açúcar. O DIOE consultado mostra publicação em 09/09/2010, mas o cadastro indica 06/09/2010.

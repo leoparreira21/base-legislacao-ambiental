@@ -26,7 +26,7 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=615); texto digitado no
 
 > **Ementa:** Institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Salto Osório no território do Estado do Paraná.
 
-> **Situação:** Revogada por [[portaria-iap-183-2003#art1]]. A ficha do SIA identifica o revogador.
+> **Situação:** Revogada por [[portaria-iap-183-2003#disposicao1]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná - IAP, no uso das atribuições legais que lhe são conferidas pela [[lei-estadual-10066-1992|Lei nº 10.066, de 27 de julho de 1992]] e seu regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], [[lei-estadual-11352-1996|Lei nº 11.352, de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425, de 07 de janeiro de 2002]], combinado com o [[decreto-estadual-48-2003|Decreto nº 048, de 02 de janeiro de 2003]] e a Resolução SEMA/IAP nº 031/98,
 

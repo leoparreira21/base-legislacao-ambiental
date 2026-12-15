@@ -141,7 +141,7 @@ def esfera_lei(num, ano):
     return 'federal' if abs(num - f) < abs(num - e) else 'estadual'
 
 
-DATA = (r'(?:\s*,?\s*(?:de\s+)?\d{1,2}\s*[º°o]?\s*(?:de\s+)?,?\s*(?:' + RE_MES + r')\s*(?:de\s+)?(?P<ano>\d{4}|\d\.\d{3})(?!\d)'
+DATA = (r'(?:\s*,?\s*(?:datad[ao]\s+)?(?:de\s+)?\d{1,2}\s*[º°o]?\s*(?:de\s+)?,?\s*(?:' + RE_MES + r')\s*(?:de\s+)?(?P<ano>\d{4}|\d\.\d{3})(?!\d)'
         r'|\s*,?\s*(?:de\s+)?\d{1,2}[./]\d{1,2}[./]\s*(?P<ano3>\d{4}|\d{2})(?!\d)'
         r'|\s*/\s*(?P<ano2>\d{4}|\d{2})(?!\d)'
         r'|\s*,?\s*de\s+(?P<ano4>\d{4})(?!\d))')
@@ -259,7 +259,7 @@ RE_ORDINAL_PAR = re.compile(r'^Par[áa]grafo\s+(' +
 def dividir(linhas):
     ln, notas = [], []
     for linha in linhas:
-        if re.fullmatch(r'Continuação (?:da )?Portaria\s+.{1,180}(?:fl\.?\s*\d+\.?|\.{4,})', linha, re.I):
+        if re.fullmatch(r'(?:Continuação|Cont\.) (?:da )?Portaria\s+.{1,180}(?:fl\.?\s*\d+\.?|\.{4,})', linha, re.I):
             notas.append(f'Linha do SIA omitida por ser cabeçalho de página: "{linha}".')
         else:
             ln.append(linha)
@@ -711,9 +711,10 @@ def converter(item, forcar=False):
                     altera.add(sl)
                 else:
                     revoga.add(sl)
-        # Listas do tipo "Portarias IAP nos. 046/06, 060/06 e 097/06".
-        lista = re.search(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(?:n[º°o]s?\.?\s*)?'
-                          r'(\d+/\d{2,4}(?:(?:,\s*|\s+e\s+)\d+/\d{2,4})*)', m[0], re.I)
+        # Listas de portarias com ou sem abreviação de número em cada referência.
+        item_lista = r'(?:n\.?[º°o]s?\.?\s*)?\d+/\d{2,4}'
+        lista = re.search(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(' + item_lista +
+                          r'(?:(?:,\s*e\s+|,\s*|\s+e\s+)' + item_lista + r')*)', m[0], re.I)
         if lista:
             for ref in re.findall(r'\d+/\d{2,4}', lista[2]):
                 cit = RE_CIT.fullmatch(f'Portaria {lista[1] or ""} {ref}')

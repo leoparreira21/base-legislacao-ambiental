@@ -18676,6 +18676,258 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-174-2013",
+"norma": "Portaria IAP nº 174/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Revoga os efeitos da Portaria IAP nº 162, de 6 de junho de 2013.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-175-2019",
+"norma": "Portaria IAP nº 175/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Designa servidor para acompanhar e fiscalizar a locação do imóvel do Escritório Regional do IAP em Irati.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-176-2005",
+"norma": "Portaria IAP nº 176/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Fixa o defeso da piracema nas águas de domínio estadual e disciplina exceções e tamanhos mínimos de captura.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-178-2004",
+"norma": "Portaria IAP nº 178/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Altera a Portaria IAP n° 041/04, incluindo a MINEROPAR no Conselho Consultivo do Parque Estadual de Vila Velha.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conselho-consultivo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-178-2010",
+"norma": "Portaria IAP nº 178/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Proibir queimadas e uso de fogo, mesmo que controlado, em todo o território paranaense.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incendio-florestal": "",
+"queima-ceu-aberto": ""
+}
+},
+{
+"arquivo": "portaria-iap-179-2014",
+"norma": "Portaria IAP nº 179/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Revoga os efeitos da Portaria IAP nº 154, de 1º de agosto de 2014, em cumprimento a decisão judicial.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-18-2003",
+"norma": "Portaria IAP nº 18/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Institui o zoneamento ambiental e define critérios de licenciamento no entorno do reservatório da UHE Taquaruçu.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-18-2005",
+"norma": "Portaria IAP nº 18/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Suspende a interdição da indústria Carti Fios Ltda.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-18-2009",
+"norma": "Portaria IAP nº 18/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Proibe a venda de qualquer tipo de produtos e serviços, sem a regulamentação do IAP, a turistas nos espaços públicos da Ilha do Mel/Paranaguá.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-180-2002",
+"norma": "Portaria IAP nº 180/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Proíbe, em qualquer época do ano, a captura, a manutenção em cativeiro, o transporte, o beneficiamento, a industrialização e o armazenamento de fêmeas de qualquer tamanho e dos machos cuja largura ...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-181-2014",
+"norma": "Portaria IAP nº 181/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Designa chefia temporária do Escritório Regional de Umuarama.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-182-2008",
+"norma": "Portaria IAP nº 182/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Estabelece Comissão para realização de procedimentos de seleção para compras na modalidade “shopping” para aquisições do Projeto Paraná Biodiversidade.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"biodiversidade": ""
+}
+},
+{
+"arquivo": "portaria-iap-182-2015",
+"norma": "Portaria IAP nº 182/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Cancela autorizações ambientais identificadas por número e protocolo no art. 1º.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-183-2002",
+"norma": "Portaria IAP nº 183/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Revoga Portaria IAP nº 051, de 14 de março de 2001.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-183-2003",
+"norma": "Portaria IAP nº 183/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Revoga Portarias IAP n° 097/2003, nº 098/2003, nº 099/2003 e nº 100/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-184-2019",
+"norma": "Portaria IAP nº 184/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Institui a Câmara Técnica Florestal e adota outras providencias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"supressao-vegetacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-185-2010",
+"norma": "Portaria IAP nº 185/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Dispõe sobre a proibição de queimadas e de uso de fogo, mesmo que controlado, em todo o território paranaense.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cana-de-acucar": "",
+"incendio-florestal": "",
+"queima-ceu-aberto": ""
+}
+},
+{
+"arquivo": "portaria-iap-186-2006",
+"norma": "Portaria IAP nº 186/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Proíbe a pesca com redes na Baía de Guaratuba e estabelece exceção para a pesca profissional de caceio.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
 "arquivo": "portaria-iap-190-2015",
 "norma": "Portaria IAP nº 190/2015",
 "tipo": "portaria",
@@ -18885,7 +19137,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2015,
 "ementa": "Dispõe sobre a concessão de autorizações florestais para supressão de vegetação – corte raso solicitadas ao IAP relacionadas ou não a atividades e empreendimentos licenciados pelo IAP.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "anuencia": "",
