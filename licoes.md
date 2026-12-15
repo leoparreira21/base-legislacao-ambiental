@@ -744,3 +744,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A sequência SIA “ARTIGO 10, 20, …, 90” seguida por “ARTIGO 10º” é reconhecida como os artigos 1º a 9º seguidos do artigo 10. A transformação exige a sequência completa e registra a correção. A Portaria IAP 201/2007 também traz datas de defeso anteriores à assinatura, preservadas para conferência.
 - A expressão “Retificada pela Portaria” no campo de observação passa a preencher `alterado_por`, como na IAP 2/2000. A 196/2006 revoga expressamente a 194/2006, incluída no lote anterior.
 - A lista de servidores da 20/2009 foi separada do fecho. O item 12 da tabela traz somente a sigla da regional. A 206/2016 teve os incisos realocados nas listas dos arts. 3º e 4º e a data de publicação conferida no DIOE. O plano de Campinhos e os anexos de Salto Caxias da 197/2004 não aparecem nas respectivas fichas.
+
+## Lote cx-016 do SIA
+
+- A sequência de ordinais grafados como zero também aparece na Portaria IAP 208/2009, inclusive com “ARTIGO 20” sem hífen. O conversor limita a normalização aos nove primeiros artigos, deixando o art. 10 verdadeiro intacto. A observação “Re-ratificada” passa a gerar o vínculo de alteração, como na 218/2004.
+- A 207/2002 traz o agrupamento do SISLEG e só os títulos dos três formulários. Foi anotada a revogação do art. 7º pela 135/2003. A ficha atribui a revogação integral à 128/2003 e menciona o Decreto 3.320/2004, que contém cláusula genérica. A 135/2003 também revogou a 128/2003, de modo que a sequência exige conferência jurídica.
+- A 21/2012 revoga parcialmente a 136/2011 quanto ao armazenamento temporário de agrotóxicos proibidos. A 216/2005 prorrogou, só para o grupo indicado, os prazos de auditoria e de entrega de relatórios da 100/2005. As duas normas afetadas foram compiladas.
+- Os formulários de infração e de conversão de multas da 210/2008 e da 211/2008 estavam agregados ao fecho. Os anexos foram separados, preservando a ordem das linhas da ficha. O PDF indicado para os anexos de pesca da 211/2012 retornou 404. Na 211/2009, o Diário Oficial confirmou Maringá, embora a ementa cadastrada indique Ponta Grossa.

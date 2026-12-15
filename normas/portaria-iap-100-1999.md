@@ -11,13 +11,13 @@ data_publicacao: 1999-08-06
 publicacao: "D.O.E.PR. Nº 0000 DE 06/08/1999"
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Fica prorrogado em 01 (um) ano a eficácia do item \"g\" do art. 12, pela Portaria IAP nº 209, de 16 de dezembro de 1999 (D.O.E.PR. de 22/12/1999), vigência a partir de 22 de dezembro de 1999."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-96-1999]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-209-1999]]"]
+revogado_por: ["[[portaria-iap-207-2002]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-96-1999]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-207-2002]]", "[[portaria-iap-209-1999]]"]
 tags: [app, reserva-legal]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1020); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1020); texto digitado n
 # Portaria IAP nº 100, de 26 de julho de 1999 {#portaria-iap-100-1999}
 
 > **Ementa:** Fica prorrogado em 01 (um) ano a eficácia do item "g" do art. [[#art12|12]], pela [[portaria-iap-209-1999|Portaria IAP nº 209, de 16 de dezembro de 1999]] (D.O.E.PR. de 22/12/1999), vigência a partir de 22 de dezembro de 1999.
+
+> **Situação:** Revogada por [[portaria-iap-207-2002#art19]]. Revogação expressa histórica.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná - IAP, no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei nº 10.066, de 27 de julho de 1992]] e seu regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], combinado com o [[decreto-estadual-96-1999|Decreto nº 096, de 14 de janeiro de 1999]], tendo em vista o disposto no [[decreto-estadual-387-1999|Decreto Estadual nº 387, de 03 de março de 1999]], e havendo a necessidade do estabelecimento de critérios e procedimentos para o gerenciamento de Manutenção, Restauração e Proteção da Reserva Florestal Legal e Áreas de Preservação Permanente,
 

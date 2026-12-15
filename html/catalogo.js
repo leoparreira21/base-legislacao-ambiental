@@ -17010,7 +17010,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 1999,
 "ementa": "Fica prorrogado em 01 (um) ano a eficácia do item \\\"g\\\" do art. 12, pela Portaria IAP nº 209, de 16 de dezembro de 1999 (D.O.E.PR. de 22/12/1999), vigência a partir de 22 de dezembro de 1999.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "app": "",
@@ -19518,6 +19518,123 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-207-2002",
+"norma": "Portaria IAP nº 207/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Institui Sistema de Manutenção, Recuperação e Proteção da Reserva Legal e Áreas de Preservação Permanente que passa a ser denominado SISLEG.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"app": "",
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-207-2008",
+"norma": "Portaria IAP nº 207/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Dispõe sobre o encaminhamento de processos administrativos de empreendimentos estratégicos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-207-2009",
+"norma": "Portaria IAP nº 207/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Autoriza a destinação final de residuos solidos em Ponta Grossa.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aterro-sanitario": "",
+"residuo-solido-urbano": ""
+}
+},
+{
+"arquivo": "portaria-iap-208-2009",
+"norma": "Portaria IAP nº 208/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Fixa o defeso da piracema de 1º de novembro de 2009 a 28 de fevereiro de 2010 na rede hidrográfica de domínio estadual.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-208-2019",
+"norma": "Portaria IAP nº 208/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Revogar os efeitos da Portaria IAP nº 11/2016.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-21-2012",
+"norma": "Portaria IAP nº 21/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Estabelece os critérios para o licenciamento ambiental das atividades de movimentação, transporte e armazenamento temporário de resíduos de BHC e de outros agrotóxicos proibidos por lei no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"armazenamento-temporario": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-21-2014",
+"norma": "Portaria IAP nº 21/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Submete à deliberação da Presidência do IAP o licenciamento ambiental na área do litoral delimitada pelo decreto citado.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-210-2008",
+"norma": "Portaria IAP nº 210/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Dispõe sobre o processo administrativo de apuração de infrações administrativas ambientais no âmbito do Instituto Ambiental do Paraná e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"multa": "",
+"processo-administrativo": ""
+}
+},
+{
 "arquivo": "portaria-iap-210-2018",
 "norma": "Portaria IAP nº 210/2018",
 "tipo": "portaria",
@@ -19536,6 +19653,91 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-211-2005",
+"norma": "Portaria IAP nº 211/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Aprovar o Plano de Manejo da Escarpa Devoniana.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"plano-manejo": ""
+}
+},
+{
+"arquivo": "portaria-iap-211-2008",
+"norma": "Portaria IAP nº 211/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Institui procedimentos para a aplicação da conversão de multa administrativa imposta antes da entrada em vigor da Portaria nº 210/2008 em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, a ser formalizada mediante celebração de Termo de Compromisso, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conversao-multa": "",
+"multa": ""
+}
+},
+{
+"arquivo": "portaria-iap-211-2009",
+"norma": "Portaria IAP nº 211/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Autoriza excepcionalmente a destinação final de resíduos sólidos urbanos gerados no Município de Maringá, sob as condições que estabelece.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aterro-sanitario": "",
+"residuo-solido-urbano": ""
+}
+},
+{
+"arquivo": "portaria-iap-211-2012",
+"norma": "Portaria IAP nº 211/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Estabelece normas e define os locais, formas e quantidades de captura de peixes oriundos da pesca amadora e profissional nas bacias hidrográficas dos Rios Paraná, Paranapanema, Iguaçu e seus afluentes.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-212-2002",
+"norma": "Portaria IAP nº 212/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Suspende a entrada de materiais de construção na Ilha do Mel.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-212-2004",
+"norma": "Portaria IAP nº 212/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Institui e designa Comissão de Controle de Legalidade da Inscrição em Dívida Ativa e revoga Portaria IAP nº 057/2004",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"divida-ativa": ""
+}
+},
+{
 "arquivo": "portaria-iap-212-2013",
 "norma": "Portaria IAP nº 212/2013",
 "tipo": "portaria",
@@ -19548,6 +19750,20 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "fiscalizacao": "",
 "licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-212-2014",
+"norma": "Portaria IAP nº 212/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Estabelece normas e define os locais, formas e quantidades de captura de peixes oriundos da pesca amadora e profissional na bacia hidrográfica do rio Ivaí.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
 }
 },
 {
@@ -19609,6 +19825,80 @@ window.CATALOGO_NORMAS = [
 "uso de resíduos para fins agrícolas": "art2_cpt_inc29",
 "revogado": "art9",
 "anexo-pendente": "anexo1"
+}
+},
+{
+"arquivo": "portaria-iap-215-2011",
+"norma": "Portaria IAP nº 215/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Substituir o anexo III da Portaria IAP 005/2002, estabelece limites da represa Capivari",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-216-2005",
+"norma": "Portaria IAP nº 216/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Súmula: Altera os prazos para a realização de Auditoria Ambiental Compulsória, definidos na Portaria IAP nº 100/2005, de 16 de junho de 2005, exclusivamente para as empresas e empreendimentos sucroalcoleiros, em virtude de Mandato de Segurança.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": ""
+}
+},
+{
+"arquivo": "portaria-iap-217-2002",
+"norma": "Portaria IAP nº 217/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Institui planos de manejo de unidades de conservação estaduais, entre elas os parques do Guartelá, das Lauráceas, do Cerrado, do Monge e do Rio Guarani.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-217-2012",
+"norma": "Portaria IAP nº 217/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Disciplina a protocolização e a análise de solicitações de licença prévia para pequenas centrais hidrelétricas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenca-previa": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-218-2004",
+"norma": "Portaria IAP nº 218/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Fixa o período de 01 de novembro de 2004 a 28 de fevereiro de 2005 o defeso da piracema nos rios de Domínio do Estado",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
 }
 },
 {

@@ -13,10 +13,10 @@ ementa: "Suspende a emissão de Licenças Ambientais para as atividades de Armaz
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[portaria-iap-21-2012]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]"]
+cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-21-2012]]"]
 tags: [armazenamento-temporario, transbordo-residuos]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2462); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -34,6 +34,8 @@ RESOLVE:
 **Art. 1º, caput** {#art1_cpt} Suspender, à partir da data de publicação desta Portaria, a emissão de Licenças Prévia, de Instalação, de Operação e Autorizações Ambientais para empreendimento e atividades de Armazenamento Temporário e Transbordo de Resíduos Sólidos.
 
 **Art. 1º, parágrafo único** {#art1_par1u} A suspensão a que se refere o caput deste artigo não se aplica aos empreendimentos para transbordo de resíduos sólidos urbanos, que atendam às prefeituras municipais, tendo em vista o caráter de utilidade pública desses empreendimentos.
+
+*(O art. 4º da norma posterior revogou a suspensão exclusivamente quanto ao armazenamento temporário de BHC e de outros agrotóxicos proibidos por lei, nos termos ali definidos. [[portaria-iap-21-2012]].)*
 
 ###### Art. 2º {#art2}
 

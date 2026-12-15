@@ -13,10 +13,10 @@ ementa: "Súmula: Altera os prazos para a realização de Auditoria Ambiental Co
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[portaria-iap-216-2005]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-2076-2003]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-estadual-13448-2002]]", "[[portaria-iap-49-2005]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-2076-2003]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-estadual-13448-2002]]", "[[portaria-iap-216-2005]]", "[[portaria-iap-49-2005]]"]
 tags: [auditoria]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1136); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -34,6 +34,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1136); texto digitado n
 ###### Art. 2º {#art2}
 
 **Art. 2º, caput** {#art2_cpt} Fica, também, prorrogado para 30 de novembro o prazo para entrega dos Relatórios destas Auditorias Ambientais Compulsórias ao IAP, mantendo o prazo de entrega dos Planos de Correção de Não Conformidades até 31 de dezembro de 2005.
+
+*(Os prazos de realização e entrega dos relatórios das auditorias foram prorrogados até 20/02/2006, exclusivamente para as empresas e os empreendimentos indicados no art. 1º da norma posterior. [[portaria-iap-216-2005]].)*
 
 ###### Art. 3º {#art3}
 
