@@ -17801,7 +17801,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2003,
 "ementa": "Revoga art. 7° da Portaria IAP n° 207/2002, SISLEG, ficando revogada a Portaria IAP n° 128/2003.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "app": "",
@@ -18950,7 +18950,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2007,
 "ementa": "Estabelece critérios para exigências de medidas mitigadoras, compensação ambiental por impactos de empreendimentos impactantes e compensação ambiental por utilização de recursos ambientais.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "compensacao-ambiental": "",
@@ -19155,7 +19155,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2004,
 "ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Chavantes.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "licenciamento-ambiental": "",
@@ -19902,6 +19902,78 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-218-2005",
+"norma": "Portaria IAP nº 218/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Proibir o exercício da pesca com o emprego de redes de quaisquer tipos, na baía de Guaratuba, no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-219-2010",
+"norma": "Portaria IAP nº 219/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Estabelece o Conselho Consultivo da Unidade de Conservação Estadual Estação Ecológica do Caiuá, Municipio de Diamante do Norte",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conselho-consultivo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-220-2004",
+"norma": "Portaria IAP nº 220/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Baixa normas para exercício da pesca profissional em águas do território paranaense",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-220-2010",
+"norma": "Portaria IAP nº 220/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Fixar o período da piracema ano de 2010/2011",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-220-2011",
+"norma": "Portaria IAP nº 220/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Baixar as normas para exercício da pesca profissional e amoadora em águas do território paranaense.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
 "arquivo": "portaria-iap-221-2012",
 "norma": "Portaria IAP nº 221/2012",
 "tipo": "portaria",
@@ -19932,6 +20004,21 @@ window.CATALOGO_NORMAS = [
 "area-urbana": "",
 "autorizacao-florestal": "",
 "supressao-vegetacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-224-2004",
+"norma": "Portaria IAP nº 224/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Cria o Programa de Voluntariado em Unidades de Conservação do Instituto Ambiental do Paraná - IAP",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": "",
+"voluntariado": ""
 }
 },
 {
@@ -19982,6 +20069,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-227-2007",
+"norma": "Portaria IAP nº 227/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Estabelecem critérios para exigências de medidas compensatórias por impactos de empreendimentos impactantes e compensação ambiental por utilização de recursos ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"compensacao-ambiental": "",
+"licenciamento-ambiental": ""
+}
+},
+{
 "arquivo": "portaria-iap-227-2018",
 "norma": "Portaria IAP nº 227/2018",
 "tipo": "portaria",
@@ -19996,6 +20098,96 @@ window.CATALOGO_NORMAS = [
 "impacto-ambiental": "",
 "licenciamento-ambiental": "",
 "unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-229-2015",
+"norma": "Portaria IAP nº 229/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Altera o zoneamento ambiental da área de entorno do reservatório de Rosana, aprovado pela Portaria IAP nº 80/2005.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-229-2016",
+"norma": "Portaria IAP nº 229/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Institui grupo de trabalho para revisar e atualizar o Manual de Fiscalização do IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-23-2004",
+"norma": "Portaria IAP nº 23/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Proíbe a entrada de Animais Domésticos, no imóvel Ilha do Mel, a fim de controlar problemas relacionados a Zoonóses",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": ""
+}
+},
+{
+"arquivo": "portaria-iap-23-2009",
+"norma": "Portaria IAP nº 23/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Estabelece exceções à Resolução SEMA nº 57/2008 para a destinação de pneumáticos inservíveis.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pneu": "",
+"residuo-solido": ""
+}
+},
+{
+"arquivo": "portaria-iap-23-2017",
+"norma": "Portaria IAP nº 23/2017",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2017,
+"ementa": "Estabelecer a taxa ambiental para desarquivamento de processos de licenciamento ambiental",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"taxa-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-230-2004",
+"norma": "Portaria IAP nº 230/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Chavantes",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
 }
 },
 {
@@ -20025,6 +20217,107 @@ window.CATALOGO_NORMAS = [
 "unidade-conservacao": "",
 "vistoria": ""
 }
+},
+{
+"arquivo": "portaria-iap-233-2004",
+"norma": "Portaria IAP nº 233/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Aprova os mecanismos de operacionalização aplicáveis ao SISLEG, no âmbito do IAP, para o Estado do Paraná e, revoga as Portarias IAP nº 100, de 26 de julho de 1999, nº 207, de 29 de novembro de 2002, nº 054, de 17 de abril de 2003, nº 128, de 14 de agosto de 2003 e nº 135, de 27 de agosto de 2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-234-2006",
+"norma": "Portaria IAP nº 234/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Proibir por tempo indeterminado, o banho, qualquer atividade de pesca, e outras atividades em toda a área do Reservatório da Usina Hidrelétrica de Foz do Arei",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"balneabilidade": "",
+"cianobacteria": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-234-2008",
+"norma": "Portaria IAP nº 234/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Proibir a entrada de animais domésticos não cadastrados, na Ilha do Mel.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": ""
+}
+},
+{
+"arquivo": "portaria-iap-234-2009",
+"norma": "Portaria IAP nº 234/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Aprovar a Revisão do Plano de Manejo da Estação Ecologica do Caiua",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-234-2010",
+"norma": "Portaria IAP nº 234/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Dispõe sobre a dispensa de Autorização Ambiental para o uso agrícola de resíduos gerados pelas usinas de beneficiamento de cana-de-açúcar para produção de etanol, açúcar e energia elétrica e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"cana-de-acucar": ""
+}
+},
+{
+"arquivo": "portaria-iap-237-2016",
+"norma": "Portaria IAP nº 237/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Determina o encaminhamento de cópias de solicitações e respostas à Diretoria Jurídica e disciplina o controle do atendimento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iap-238-2014",
+"norma": "Portaria IAP nº 238/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Revoga os efeitos da Portaria IAP nº 19, de 21 de janeiro de 2014.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-iap-243-2009",

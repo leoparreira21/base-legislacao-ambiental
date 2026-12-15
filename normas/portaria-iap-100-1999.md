@@ -16,7 +16,7 @@ regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: ["[[portaria-iap-207-2002]]"]
+revogado_por: ["[[portaria-iap-207-2002]]", "[[portaria-iap-233-2004]]"]
 cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-96-1999]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-207-2002]]", "[[portaria-iap-209-1999]]"]
 tags: [app, reserva-legal]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1020); texto digitado no sistema, não é a publicação oficial"
@@ -591,3 +591,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - 42 parágrafo(s) sem marcador de dispositivo foram unidos ao dispositivo anterior (listas, quadros, títulos internos).
 - Conferência automática do parser: sequência de alínea: art12_cpt_alif após art12_cpt_alid.
 - O art. 19 anula o ato anterior de mesmo número, publicado em 15/07/1999. A ficha atual é da publicação de 06/08/1999. Os municípios do Anexo II foram separados dentro de cada grupo.
+- O dispositivo [[portaria-iap-233-2004#art36]] revoga expressamente este ato.

@@ -12,10 +12,10 @@ ementa: "Estabelece os critérios para exigência e emissão de Autorizações A
 situacao: revogada
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[portaria-iap-234-2010]]"]
 revoga: ["[[portaria-iap-7-1998]]"]
 revogado_por: ["[[portaria-iap-202-2016]]"]
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-6674-2002]]", "[[decreto-estadual-77-2007]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10233-1992]]", "[[lei-estadual-12493-1999]]", "[[resolucao-cema-50-2005]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-6674-2002]]", "[[decreto-estadual-77-2007]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10233-1992]]", "[[lei-estadual-12493-1999]]", "[[portaria-iap-212-2019]]", "[[portaria-iap-234-2010]]", "[[resolucao-cema-50-2005]]"]
 tags: ["armazenamento-residuo", "autorizacao-ambiental", "coprocessamento", "dispensa", "transporte-residuos", "incineracao", "laudo-tecnico", "parecer-tecnico", "prazo", "relatorio", "residuo-perigoso", "residuo-solido", "taxa-ambiental", "uso-agricola", "tratamento-residuo", "disposicao-final", "residuo-outro-estado"]
 fonte: "Portaria_IAP_224_2007.md fornecido por Leo; revisão de formato e comparação integral com o texto já existente na base em 12/12/2026. Publicação indicada no MD: 14/12/2007, cadastro SIA código 2025. PDF desta norma não foi fornecido."
 ---
@@ -44,6 +44,8 @@ fonte: "Portaria_IAP_224_2007.md fornecido por Leo; revisão de formato e compar
 **Art. 3º, caput** {#art3_cpt} A Autorização Ambiental deverá ser requerida pelo gerador ou pelo responsável pelo transporte, armazenamento, tratamento e/ou disposição final do(s) resíduo(s).
 
 ###### Art. 4º {#art4}
+
+*(Revogado pelo art. 2º da [[portaria-iap-234-2010#art2]].)*
 
 **Art. 4º, caput** {#art4_cpt} Estão dispensadas de Autorização Ambiental as atividades de transporte, armazenamento, tratamento e disposição final de resíduos Classe I e II gerados em empreendimentos/atividades localizados no Estado do Paraná e destinados para empreendimentos licenciados no território paranaense , com exceção de:
 - **Art. 4º, caput, item 1** {#art4_cpt_ite1} Uso agrícola de resíduos;

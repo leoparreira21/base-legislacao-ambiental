@@ -751,3 +751,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A 207/2002 traz o agrupamento do SISLEG e só os títulos dos três formulários. Foi anotada a revogação do art. 7º pela 135/2003. A ficha atribui a revogação integral à 128/2003 e menciona o Decreto 3.320/2004, que contém cláusula genérica. A 135/2003 também revogou a 128/2003, de modo que a sequência exige conferência jurídica.
 - A 21/2012 revoga parcialmente a 136/2011 quanto ao armazenamento temporário de agrotóxicos proibidos. A 216/2005 prorrogou, só para o grupo indicado, os prazos de auditoria e de entrega de relatórios da 100/2005. As duas normas afetadas foram compiladas.
 - Os formulários de infração e de conversão de multas da 210/2008 e da 211/2008 estavam agregados ao fecho. Os anexos foram separados, preservando a ordem das linhas da ficha. O PDF indicado para os anexos de pesca da 211/2012 retornou 404. Na 211/2009, o Diário Oficial confirmou Maringá, embora a ementa cadastrada indique Ponta Grossa.
+
+## Lote cx-017 do SIA
+
+- O detector agora lê listas de portarias identificadas por número e data por extenso. O art. 36 da Portaria IAP 233/2004 registrou cinco revogações expressas, inclusive as da 100/1999, 207/2002 e 135/2003. Os vínculos foram compilados na base.
+- A fórmula “em especial o previsto no art. 4º da Portaria” pode expressar revogação parcial. A 234/2010 revoga só esse dispositivo da 224/2007. A compilação conserva a revogação integral posterior, indicada pela 202/2016.
+- A tabela de tamanhos mínimos da 220/2011 estava na linha da assinatura. O último artigo repete o número 3º e a ficha tem grafias divergentes para referências e espécies. Os mapas das Portarias 218/2005, 229/2015, 230/2004 e 233/2004 não vieram na ficha. A 233/2004 conserva em texto parte do Anexo III, com os quadros linearizados.
+- O Diário Oficial confirma a grafia “Artigo 10, 20, 30, 40” na Portaria 229/2016. Como a sequência curta também aparece na publicação, não se aplicou a normalização automática usada quando a série chega ao art. 10 verdadeiro.

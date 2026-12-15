@@ -11,13 +11,13 @@ data_publicacao: 2003-08-27
 publicacao: "D.O.E.PR. Nº 0000 DE 00/08/2003"
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Revoga art. 7° da Portaria IAP n° 207/2002, SISLEG, ficando revogada a Portaria IAP n° 128/2003."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: ["[[portaria-iap-207-2002]]"]
 alterado_por: []
 revoga: ["[[portaria-iap-128-2003]]"]
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-128-2003]]", "[[portaria-iap-207-2002]]"]
+revogado_por: ["[[portaria-iap-233-2004]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-128-2003]]", "[[portaria-iap-207-2002]]", "[[portaria-iap-233-2004]]"]
 tags: [app, reserva-legal]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=580); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=580); texto digitado no
 # Portaria IAP nº 135, de 27 de agosto de 2003 {#portaria-iap-135-2003}
 
 > **Ementa:** Revoga art. 7° da [[portaria-iap-207-2002|Portaria IAP n° 207/2002]], SISLEG, ficando revogada a [[portaria-iap-128-2003|Portaria IAP n° 128/2003]].
+
+> **Situação:** Revogada por [[portaria-iap-233-2004#art36]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná - IAP, no uso das atribuições legais que lhe são conferidas pela [[lei-estadual-10066-1992|Lei nº 10.066, de 27 de julho de 1992]] e seu regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], [[lei-estadual-11352-1996|Lei nº 11.352, de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425, de 07 de janeiro de 2002]], combinado com o [[decreto-estadual-48-2003|Decreto nº 048, de 02 de janeiro de 2003]] e a Resolução SEMA/IAP nº 031/98,
 

@@ -707,7 +707,9 @@ def converter(item, forcar=False):
     # relações
     revoga = set()
     altera = set()
-    trecho_revoga = r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)|(?<=\bn)\.(?=[º°])){0,200}'
+    trecho_revoga = r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)|(?<=\bn)\.(?=[º°])){0,400}'
+    data_lista = re.sub(r'\(\?P<[^>]+>', '(?:', DATA)
+    item_lista = r'(?:n\.?[º°o]s?\.?\s*)?\d+' + data_lista
     for m in re.finditer(trecho_revoga, '\n'.join(corpo), re.I):
         for mm in RE_CIT.finditer(m.group(0)):
             sl = alvo_citacao(mm, pref)
@@ -716,19 +718,20 @@ def converter(item, forcar=False):
                 dispositivo = re.match(
                     r'^revoga\S*\s+(?:[oa]s?\s+)?(?:art(?:igo)?\.?\s+\d|inciso\s|alínea\s|parágrafo\s|§)',
                     trecho, re.I)
+                dispositivo_antes_da_norma = re.search(
+                    r'\b(?:art(?:igo)?\.?\s+\d+[º°o]?|§\s*\d+[º°o]?)\s+d[ao]\s*$', trecho, re.I)
                 restricao = re.match(
                     r'\s*,?\s*(?:exclusivamente|apenas|somente)\s+no que se refere\b',
                     m[0][mm.end():], re.I)
-                if dispositivo or restricao:
+                if dispositivo or dispositivo_antes_da_norma or restricao:
                     altera.add(sl)
                 else:
                     revoga.add(sl)
         # Listas de portarias com ou sem abreviação de número em cada referência.
-        item_lista = r'(?:n\.?[º°o]s?\.?\s*)?\d+/\d{2,4}'
         lista = re.search(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(' + item_lista +
                           r'(?:(?:,\s*e\s+|,\s*|\s+e\s+)' + item_lista + r')*)', m[0], re.I)
         if lista:
-            for ref in re.findall(r'\d+/\d{2,4}', lista[2]):
+            for ref in re.findall(item_lista, lista[2], re.I):
                 cit = RE_CIT.fullmatch(f'Portaria {lista[1] or ""} {ref}')
                 sl = alvo_citacao(cit, pref) if cit else None
                 if sl and sl != arquivo:

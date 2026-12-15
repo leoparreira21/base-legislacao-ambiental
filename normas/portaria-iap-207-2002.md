@@ -14,7 +14,7 @@ regulamenta: []
 altera: []
 alterado_por: ["[[portaria-iap-135-2003]]"]
 revoga: ["[[portaria-iap-100-1999]]", "[[portaria-iap-111-1999]]", "[[portaria-iap-209-1999]]"]
-revogado_por: ["[[portaria-iap-128-2003]]"]
+revogado_por: ["[[portaria-iap-128-2003]]", "[[portaria-iap-233-2004]]"]
 cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3494-2001]]", "[[decreto-estadual-387-1999]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10233-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-100-1999]]", "[[portaria-iap-111-1999]]", "[[portaria-iap-128-2003]]", "[[portaria-iap-135-2003]]", "[[portaria-iap-209-1999]]"]
 tags: [app, reserva-legal]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=946); texto digitado no sistema, não é a publicação oficial"
@@ -432,3 +432,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - 25 parágrafo(s) sem marcador de dispositivo foram unidos ao dispositivo anterior (listas, quadros, títulos internos).
 - O dia e o número da edição do Diário Oficial estão zerados na ficha. Conferir a publicação.
 - O Decreto Estadual 3.320/2004 também é referido na ficha como revogador e contém cláusula genérica. Conferir a sequência e o alcance da repristinação antes de concluir sobre vigência. Os Anexos I a III aparecem só como títulos. O Anexo IV está linearizado na ficha.
+- O dispositivo [[portaria-iap-233-2004#art36]] revoga expressamente este ato.
