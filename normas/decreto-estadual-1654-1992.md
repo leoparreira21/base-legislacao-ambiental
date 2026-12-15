@@ -14,7 +14,7 @@ ementa: "Altera Decreto nº 1.502, de 04 de agosto de 1992."
 situacao: vigente
 regulamenta: []
 altera: ["[[decreto-estadual-1502-1992]]"]
-alterado_por: []
+alterado_por: ["[[decreto-estadual-884-1995]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-1502-1992]]"]
@@ -101,3 +101,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Convertido automaticamente pelo `scripts/conversor_sia/sia.py` (sem ementa no texto; ementa do cadastro do SIA).
 - Título no SIA: "DECRETO N° 1.654, DE 20 DE OUTUBRO DE 1992".
 - Indicação de publicação no SIA, antes do preâmbulo: "(D.O.E.PR. N° 3871 DE 20/10/1992)".
+- Revogado em parte pelo [[decreto-estadual-884-1995#art2|Decreto nº 884/1995]] (art. 2º): "nas partes em que a ela [Diretoria Jurídica] se referem". As novas redações do art. 9º do Regulamento do IAP foram, por sua vez, substituídas pelo art. 3º do mesmo Decreto 884/1995.

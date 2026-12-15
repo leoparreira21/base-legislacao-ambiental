@@ -34,7 +34,7 @@ DECRETA:
 
 **Art. 1º, caput** {#art1_cpt} O [[decreto-estadual-809-1999|Decreto Estadual nº809, de 31 de maio de 1999]], que dispõe sobre as áreas de intervenção na Unidade Territorial de Planejamento do Guarituba – UTP do Guarituba, passa a vigorar com a seguinte redação:
 
-> **Nova redação – Decreto Estadual nº809, de 31 de maio de 1999, art. 1º** {#art1_cpt_alt1}
+> **Nova redação de todo o [[decreto-estadual-809-1999|Decreto nº 809/1999]] (arts. 1º a 11)** {#art1_cpt_alt1}
 > "Art. 1º - Fica declarada para os fins de que trata o item II do artigo 2º da Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento, a área do Município de Piraquara, doravante denominada Guarituba, a seguir descrita: O ponto de partida está localizado na confluência da PR-415 (Rodovia do Encanamento) com o Rio Iraí. Seguindo pelo Rio Iraí, sentido a montante, até encontrar a estrada de ferro pertencente a RFFSA; continuando pela estrada de ferro sentido Leste, até a sua intersecção com a rodovia denominada de Contorno Leste; seguindo pela rodovia, sentido sul, até o Rio Itaqui; prosseguindo pelo Rio Itaqui até a sua foz, no Rio Iraí; seguindo a montante pelo Rio Iraí, até encontrar a PR-415, fechando o perímetro da área acima mencionada.
 >
 > Art. 2º. Ficam criadas na Unidade Territorial de Planejamento do Guarituba, áreas de intervenção, com o objetivo de assegurar as condições ambientais adequadas à preservação dos mananciais, mediante a preservação e recuperação do ambiente natural e antrópico com o efetivo controle de processos de degradação e de poluição ambiental.

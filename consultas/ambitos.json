@@ -1175,6 +1175,13 @@
   "decreto-estadual-1940-1996": ["reposicao florestal", "serflor", "consumo de materia-prima florestal", "credito de reposicao florestal"],
   "decreto-estadual-3320-2004": ["reserva legal", "sisleg", "compensacao de reserva legal", "averbacao de reserva legal"],
   "decreto-estadual-387-1999": ["reserva legal", "sisleg", "recuperacao de reserva legal", "corredores de biodiversidade"],
-  "decreto-estadual-4154-2004": ["plantas medicinais", "materia-prima vegetal", "comercializacao de plantas medicinais"]
+  "decreto-estadual-4154-2004": ["plantas medicinais", "materia-prima vegetal", "comercializacao de plantas medicinais"],
+  "decreto-estadual-974-1991": ["icms ecologico", "repasse de icms por mananciais", "repasse de icms por unidades de conservacao"],
+  "decreto-estadual-2124-1993": ["icms ecologico"],
+  "decreto-estadual-2791-1996": ["icms ecologico", "repasse de icms por mananciais", "repasse de icms por unidades de conservacao"],
+  "lei-complementar-estadual-59-1991": ["icms ecologico", "repasse de icms por mananciais", "repasse de icms por unidades de conservacao"],
+  "lei-complementar-estadual-67-1993": ["icms ecologico"],
+  "lei-estadual-9491-1990": ["icms ecologico", "indice de participacao dos municipios no icms"],
+  "lei-estadual-13039-2001": ["medicamentos vencidos", "industria farmaceutica", "distribuidora de medicamentos", "farmacia"]
  }
 }

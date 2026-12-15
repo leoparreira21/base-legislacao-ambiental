@@ -42,12 +42,15 @@ ORGAO = {
     'portaria-surehma': 'Superintendência dos Recursos Hídricos e Meio Ambiente – SUREHMA (sucedida pelo IAP)',
     'decreto-estadual': 'Governo do Estado do Paraná',
     'lei-estadual': 'Assembleia Legislativa do Estado do Paraná',
+    'lei-complementar-estadual': 'Assembleia Legislativa do Estado do Paraná',
 }
 TIPO = {'portaria-iap': 'portaria', 'portaria-iat': 'portaria', 'resolucao-sema': 'resolucao', 'portaria-suderhsa': 'portaria',
-        'portaria-surehma': 'portaria', 'decreto-estadual': 'decreto', 'lei-estadual': 'lei'}
+        'portaria-surehma': 'portaria', 'decreto-estadual': 'decreto', 'lei-estadual': 'lei',
+        'lei-complementar-estadual': 'lei-complementar'}
 ROTULO = {'portaria-iap': 'Portaria IAP', 'portaria-iat': 'Portaria IAT', 'resolucao-sema': 'Resolução SEMA',
           'portaria-suderhsa': 'Portaria SUDERHSA', 'portaria-surehma': 'Portaria SUREHMA',
-          'decreto-estadual': 'Decreto Estadual', 'lei-estadual': 'Lei Estadual'}
+          'decreto-estadual': 'Decreto Estadual', 'lei-estadual': 'Lei Estadual',
+          'lei-complementar-estadual': 'Lei Complementar Estadual'}
 
 
 # ------------------------------------------------------------------ download e campos
@@ -120,6 +123,8 @@ FED_LEI = [(1934, 1), (1965, 4771), (1973, 5869), (1979, 6766), (1981, 6938), (1
 PR_LEI = [(1950, 1), (1953, 1292), (1972, 6316), (1979, 7109), (1984, 8014), (1992, 10066), (1995, 11054), (1999, 12726), (2002, 13448), (2006, 15001), (2009, 16346),
           (2014, 18295), (2019, 20070), (2024, 22252), (2025, 22830), (2027, 23500)]
 
+FED_LC = [(1967, 1), (1990, 64), (2000, 101), (2006, 123), (2011, 140), (2017, 160), (2023, 198), (2027, 215)]
+
 
 def _interp(tab, ano):
     for (a1, n1), (a2, n2) in zip(tab, tab[1:]):
@@ -166,7 +171,10 @@ def alvo_citacao(m, tipo_proprio):
     if 'conjunta' in qual:
         return None
     if tipo == 'lei complementar':
-        pref = 'lei-complementar-federal' if 'federal' in qual else ('lei-complementar-estadual' if 'estadual' in qual else None)
+        if 'federal' in qual or 'estadual' in qual:
+            pref = 'lei-complementar-federal' if 'federal' in qual else 'lei-complementar-estadual'
+        else:   # sem qualificação: federal só se o número estiver perto da numeração federal do ano
+            pref = 'lei-complementar-federal' if abs(num - _interp(FED_LC, ano)) <= 5 else 'lei-complementar-estadual'
     elif tipo == 'lei':
         if 'federal' in qual:
             pref = 'lei-federal'
@@ -210,7 +218,9 @@ def ligar(t, proprio, tipo_proprio, citadas):
         if p.startswith('[['):
             out.append(p)
             continue
-        def rep(m):
+        def rep(m, p=p):
+            if re.search(r'Projeto\s+de\s*$', p[:m.start()]):   # "Projeto de Lei nº 531/06" não é lei
+                return m.group(0)
             sl = alvo_citacao(m, tipo_proprio)
             if not sl or sl == proprio:
                 return m.group(0)
@@ -229,6 +239,7 @@ RE_PREAMB = re.compile(r'\b(no uso d|usando d|nos termos d|com fundamento n|tend
 RE_CONS = re.compile(r'^(?:Considerando\b|[•·ü]\s+|v\s+CONSIDERANDO\b|§\s+[AO]\s+Resolução\b)', re.I)
 RE_RESOLVE = re.compile(r'^(R\s?E\s?S\s?O\s?L\s?V\s?E|D\s?E\s?C\s?R\s?E\s?T\s?A|DETERMINA|PORTARIA|RESOLVEM?)\s*[:.]?\s*$', re.I)
 RE_RESOLVE_INI = re.compile(r'^(RESOLVE|DECRETA|DETERMINA)\s*[:.]?\s*', re.I)
+RE_DIVISAO = re.compile(r'^(CAP[ÍI]TULO|T[ÍI]TULO|SE[ÇC][ÃA]O)\s+[IVXLC\d]+\b')   # 1º capítulo logo após o preâmbulo
 RE_ART_ANY = re.compile(r'^(Art(igo)?\.?\s*\d+)', re.I)
 RE_FECHO = re.compile(r'^(Curitiba|Gabinete|Pal[áa]cio|Sala|Dado|Dada|Publique|Registre|Cumpra)', re.I)
 RE_MARC = re.compile(r'^(Art\.|Artigo|§|Par[áa]grafo|[IVXLC]+\s*[-–—)]|[a-z]\)|\d+[.)-])')
@@ -260,7 +271,7 @@ def dividir(linhas):
         ementa_txt = ln[:ip]
         k = ip
         while k < len(ln) and not (RE_CONS.match(ln[k]) or RE_RESOLVE.match(ln[k]) or RE_ART_ANY.match(ln[k])
-                                   or (k > ip and RE_RESOLVE_INI.match(ln[k]))):
+                                   or (k > ip and (RE_RESOLVE_INI.match(ln[k]) or RE_DIVISAO.match(ln[k])))):
             preambulo.append(ln[k])
             k += 1
         ln = ln[k:]
@@ -270,7 +281,8 @@ def dividir(linhas):
             k += 1
         ementa_txt, ln = ln[:k], ln[k:]
     cons = []
-    while ln and not RE_RESOLVE.match(ln[0]) and not RE_ART_ANY.match(ln[0]) and not RE_RESOLVE_INI.match(ln[0]):
+    while ln and not RE_RESOLVE.match(ln[0]) and not RE_ART_ANY.match(ln[0]) and not RE_RESOLVE_INI.match(ln[0]) \
+            and not RE_DIVISAO.match(ln[0]):
         l = ln.pop(0)
         if RE_CONS.match(l) or not cons:
             cons.append(l)
@@ -357,7 +369,7 @@ def _romano(n):
 
 def preparar_corpo(corpo, notas):
     out = []
-    ext = artigo = sem_art = ali_ponto = inc_ponto = juntas = ult_art = 0
+    ext = artigo = sem_art = ali_ponto = inc_ponto = juntas = ult_art = par_var = 0
     quebrado = []
     for l in corpo:
         m = re.search(r'(?<=[:])\s*(?=[“"]\s*(Art\.|§|CAP[IÍ]TULO|T[IÍ]TULO|SE[ÇC][ÃA]O|Se[çc][ãa]o|[IVXLC]+\s*[-–]))', l)
@@ -415,6 +427,14 @@ def preparar_corpo(corpo, notas):
         if re.match(r'^§\s*[úu]nico\b', l, re.I):
             l = re.sub(r'^§\s*[úu]nico\s*[-–—:.]?\s*', 'Parágrafo único - ', l, flags=re.I)
             notas.append('O marcador "§ Único" do SIA foi padronizado como "Parágrafo único".')
+        m = re.match(r'^(?:Par[áa]grafo|§)\s*[úu]nico\s*[-–—:.]?\s*', l, re.I)
+        if m and not l.startswith('Parágrafo único'):
+            l = 'Parágrafo único - ' + l[m.end():]
+            par_var += 1
+        m = re.match(r'^Par[áa]grafo\s+(\d+)\s*[º°o]?\.?\s*[-–—:.]?\s*', l)
+        if m:
+            l = f'§ {m.group(1)}º ' + l[m.end():]
+            par_var += 1
         m = re.match(r'^Par[áa]grafo\s+(' + '|'.join(ORDINAL_PAR) + r')\b\s*[-–—:.]?\s*', l, re.I)
         if m:
             n = ORDINAL_PAR[m.group(1).lower()]
@@ -428,7 +448,7 @@ def preparar_corpo(corpo, notas):
         if m:
             l = 'Art. ' + l[m.start(1):]
             sem_art += 1
-        l = re.sub(r'^(§\s*\d+\s*[º°o]?)\s*[-–—]\s*', r'\1 ', l)
+        l = re.sub(r'^(§\s*\d+\s*[º°o]?)\s*[-–—](?![A-Z]{1,2}\s)\s*', r'\1 ', l)   # "§ 3º-A" fica
         mi = re.match(r'^([IVXLCl]+)(?:\.\s*(?=[A-Za-zÀ-ú0-9])|\s+(?=[A-ZÀ-Ú][a-zà-ú]))', l)
         if mi and mi.group(1) != 'l' and re.fullmatch(r'M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})', mi.group(1).replace('l', 'I')):
             l = mi.group(1).replace('l', 'I') + ' - ' + l[mi.end():]
@@ -452,6 +472,8 @@ def preparar_corpo(corpo, notas):
         out.append(l)
     if ext:
         notas.append(f'Parágrafos grafados por extenso no SIA ("Parágrafo Primeiro", "Parágrafo Segundo"...) ({ext}): o rótulo usa "§ 1º", "§ 2º"..., e o texto do dispositivo é o publicado.')
+    if par_var:
+        notas.append(f'Parágrafos grafados "§ único" ou "Parágrafo 1º" no SIA ({par_var}): o rótulo usa "Parágrafo único" e "§ 1º".')
     if artigo:
         notas.append(f'Artigos grafados "Artigo N" no SIA ({artigo}): o rótulo usa "Art. Nº".')
     if inc_ponto:
