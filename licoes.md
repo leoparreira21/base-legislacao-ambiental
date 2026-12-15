@@ -695,3 +695,101 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Anexo de resolução com termo de referência (RCA, RAS, PCA da 470/2015) é tipo 2: arquivo próprio em `normas/anexos/`, com síntese; a seção do anexo na norma traz só título e link. O PDF perde os marcadores de lista ("• •" soltos): removê-los e registrar nas Notas.
 - Alteração de norma já na base por norma nova (474/2016 sobre a 411/2009): a nova redação do Anexo VII (glossário) renumera os itens e quebra remissões em outros arquivos. Antes de compilar, `grep` das remissões `#anexoN_linM` em `normas/` e atualizar tudo. IDs de linha inserida entre linhas existentes: usar sufixo de letra (`anexo3_lin38a`) para não renumerar.
 - Ato exaurido e temporário (Resolução CONAMA 494/2020, audiência pública remota na pandemia) foi descartado na fila, com motivo em `obs`.
+## 15/12/2026: lote cx-004 (20 resoluções SEMA)
+
+- A ficha da Resolução 12/2004 repete o fecho, as assinaturas e os itens 2 e 3 em torno da lista de integrantes. Mantida uma ocorrência de cada item, com a composição abaixo do item 1.
+- As referências com órgão no fim (“Resolução 013/05-SEMA”) exigem conferência de relações. A 21/2006 revoga expressamente a 13/2005. A 16/2005 altera a 19/2004, com nova redação do art. 3º e de duas alíneas do art. 4º. A 19/2004 revoga a 27/2003, cuja data diverge da informada pela fila.
+- A ficha da 18/2004 traz só o título do anexo de prazos. Marcar anexo pendente. O formulário D da 23/2004 é modelo e recebe seção própria mesmo quando o SIA só traz a remissão. A revisão do lote é reaplicável com `pos/cx_004.py` e o cache do SIA.
+
+## 15/12/2026: lote cx-005 (18 resoluções SEMA)
+
+- O SIA tem duas epígrafes 028/03 e duas 032/03 com datas e objetos distintos. A fila usou identificadores alternativos para evitar colisão. A revisão registra a epígrafe conferida nos metadados e conserva o identificador alternativo. Evitar ligar “32/2003” à ficha errada, especialmente nas retificações.
+- Na 24/2006, o conversor juntou os cinco anexos de bacias hidrográficas às assinaturas. O pós-processamento recupera as fronteiras na fonte e separa os quadros das comissões. Os pares da 24/2004 e da 33/2004 registram a substituição pontual de um integrante, preservando o identificador de sua linha.
+
+## 15/12/2026: lote cx-006 (18 resoluções SEMA)
+
+- Quando uma resolução nova da fila altera uma redação antiga que foi posteriormente revogada, registrar o fato no histórico da norma afetada. A SEMA 5/2001 alterou os arts. 116, 117, 119, 120 e 121 da SEMA 31/1998. Todos já estavam marcados como revogados pela SEDEST 2/2020 e mantiveram essa situação.
+- A SEMA 35/2006 revoga duas resoluções no mesmo artigo, sem repetir o tipo e o órgão. Conferir ambas e gravar reciprocidade. A SEMA 32/2006 tem dois revogadores expressos em 22/08/2006, a SEMA 34/2006 e a 35/2006.
+- A indicação “01/01/2001” da SEMA 5/2001 é indevida como data confirmada. A ficha informa que não confirmou assinatura nem publicação. Preservar o ano e retirar os dois campos de data.
+
+## 15/12/2026: lote cx-007 (18 portarias IAP)
+
+- Distinguir os atos com o mesmo número e ano quando o próprio texto indica nova publicação. A Portaria 100/1999 do SISLEG anula a publicação anterior de 15/07/1999, e a ficha da fila corresponde à publicação de 06/08/1999.
+- As duas tabelas da Portaria 100/2003 usam títulos com reservatórios diferentes. A segunda tem níveis de altura em linhas separadas que precisam ser unidos aos valores de cada linha de zona. As duas tabelas e a divergência foram recuperadas do SIA. A Portaria 183/2003 revoga a 100/2003.
+- Na 11/2012, artigos em anexo são trechos da Lei 9.985/2000. Mantê-los no anexo, com identificadores próprios, para não confundi-los com artigos da Portaria. A posição de algumas células dos fatores de conservação precisa de cotejo com a publicação.
+
+## Lote cx-008 do SIA
+
+- A grafia “Art.° 5°” da Portaria IAP 112/2005 fazia o parser juntar o artigo ao parágrafo anterior. O conversor agora reconhece o ordinal deslocado no marcador e registra a normalização. No pós-processamento, os itens 2.1 a 2.3 do art. 6º separam as alíneas de cada licença. A lacuna da alínea i na fonte foi preservada.
+- O SIA pode incorporar formulários inteiros à linha de assinatura quando a publicação usa o nome do formulário como título em vez da palavra ANEXO. Na Portaria IAP 117/2010, cinco formulários foram recuperados da ficha e separados do fecho. O link de publicação cadastrado leva a uma edição de 2018. Na Portaria IAP 119/2016, a página do DIOE confirma a publicação, mas não contém o modelo citado.
+- Um relatório que diz “a base já registra revogação” pode estar refletindo a observação da própria ficha, como na Portaria IAP 117/2003. O descarte prévio usa o campo `revoga` dos atos efetivamente presentes na base.
+
+## Lote cx-009 do SIA
+
+- O conversor distingue a revogação registrada por outra norma da base da revogação indicada pela observação do próprio cadastro. Também sinaliza títulos terminados em “- REVOGADA”, como o da Portaria IAP 120/2004, quando o SIA não identifica o revogador.
+- Conferir datas da ficha contra o cabeçalho normativo ou o Diário Oficial. A Portaria IAP 120/2004 informa no cabeçalho a publicação de 27/05/2004. A Portaria IAP 122/2017 traz na ficha o texto válido republicado com a Portaria IAP 126/2017, embora a data cadastrada seja a da edição que saiu com o texto trocado. As páginas do DIOE confirmaram datas omitidas nas Portarias IAP 132/2015, 123/2019 e 130/2019.
+- No art. 1º da Portaria IAP 123/2010, as alíneas integram o item 3 das condições do aterro. A ficha perdeu esse nível de recuo e repetiu outro número de portaria no cabeçalho de continuação.
+
+## Lote cx-010 do SIA
+
+- A detecção de revogação distingue a supressão de um dispositivo da revogação integral. Na Portaria IAP 135/2003, apenas a 128/2003 vai para descarte. A Portaria 207/2002 segue na fila com o art. 7º a compilar quando for incluída.
+- O conversor reconhece ordinais compostos em parágrafos, como “Parágrafo décimo primeiro”, sem confundi-los com o décimo. A conferência de palavras tira o marcador ordinal da comparação e ainda confere o texto após ele. O fecho também reconhece “GABINETE DO” em maiúsculas e separa comandos como “CUMPRA-SE” dos dispositivos.
+- Quadros do SIA sem colunas exigem conferência com o Diário Oficial. Os Anexos II das Portarias IAP 133/2009 e 134/2009 puderam ser separados e transcritos na ordem da ficha. Os mapas do Anexo I não aparecem na ficha. A Portaria 134/1997 tem os quatro anexos com dados linearizados, e a 142/2009 tem os POPs 017 e 018 com parte dos elementos gráficos ausente.
+- A Portaria IAP 139/2004 mudou “Revogar” para “Anular” no art. 5º da 124/2004. A compilação preserva a data de cessação dos efeitos da 117/2003 e aponta a redação que a determinou.
+
+## Lote cx-011 do SIA
+
+- O detector de revogação não deve encerrar a frase no ponto de “n.º”. O art. 28 da Portaria IAP 146/2006 passou a registrar corretamente a revogação da 225/2004. A 149/2008 forneceu o revogador que faltava à 120/2004.
+- O conversor agora aceita a forma “§ Paragrafo Único” e reconhece “ARTIGO” em maiúsculas. Na Portaria IAP 157/2003, isso deixou o último artigo fora do corpo do anterior.
+- Os anexos da Portaria IAP 146/2006 renderam dois quadros de Salto Caxias. No segundo, células qualificadas como “PE (só para COPEL)” ficam inteiras. A ficha não confirma a data de publicação. Separa-se também o parecer técnico no fecho da 152/2002, cujos anexos constam apenas como títulos.
+- Na tabela de renovação do SISPASS da Portaria IAP 148/2014, as duas primeiras faixas se sobrepõem em cinco pássaros também no Diário Oficial. A tabela foi mantida com o valor publicado em ambas as linhas.
+
+## Lote cx-012 do SIA
+
+- O conversor reconhece cabeçalhos de continuação com ou sem “da” e com linha pontilhada no lugar do número da folha. Isso retirou cabeçalhos do corpo das Portarias IAP 17/2009 e 167/2012. O art. 3º repetido na 17/2009 está na ficha e foi preservado.
+- Os anexos de despalha, pesquisa científica, triagem de resíduos e siglas do IAP foram repostos depois da assinatura. Na 167/2012, sete formulários e modelos estavam incorporados ao art. 16 na conversão. No Anexo I da 170/2006, o SIA fornece quatro valores para cinco cabeçalhos, por isso a transcrição conserva a ordem das células sem atribuí-las a zonas.
+- A confirmação da publicação no DIOE recuperou datas omitidas das Portarias 167/2012, 171/2016, 160/2018 e 171/2019. O link da última página de 12/07/2018 cadastrado na ficha da 117/2010 de fato pertence à Portaria 160/2018.
+
+## Lote cx-013 do SIA
+
+- O conversor agora lê o ano em datas citadas como “datada de 06 de junho de 2013” e todos os números de listas como “097/2003, nº 098/2003, nº 099/2003 e nº 100/2003”. Assim registrou quatro revogações expressas na Portaria IAP 183/2003. O vínculo da 100/2003 aponta a disposição sem número que traz a revogação.
+- O cabeçalho abreviado “Cont. Portaria … fl. 05” também é reconhecido como continuação de página. Na 18/2003, os anexos não aparecem na ficha e o art. 8º parece incompleto. A 176/2005 traz a tabela de tamanhos mínimos na linha da assinatura. Na 186/2006, o mapa de pesca da Baía de Guaratuba está ausente e duas coordenadas merecem conferência.
+- Os atos de queima de 178/2010 e 185/2010 devem ser comparados para avaliar a revogação tácita. A 185/2010 introduz condições específicas para a cana-de-açúcar. O DIOE consultado mostra publicação em 09/09/2010, mas o cadastro indica 06/09/2010.
+
+## Lote cx-014 do SIA
+
+- A fórmula “revoga a Portaria …, exclusivamente no que se refere” agora indica alteração parcial. A Portaria 194/2016 só revoga o trecho da 35/2016 sobre armazenamento temporário. A 35/2016 segue na fila.
+- Incisos romanos seguidos de texto em minúsculas e sem travessão são reconhecidos, inclusive “II a menos de” na Portaria 190/2008. A junção “2007no” vem da ficha e foi registrada para conferência.
+- A 190/2006 revoga expressamente a 186/2006, mas, como ela, traz apenas o título do mapa. A 195/2011 exige o RAF para novos requerimentos de manejo de bracatinga. O art. 2º da 108/2007 recebeu a anotação do novo formulário e da transição para processos antigos.
+- O DIOE confirmou as datas das Portarias 186/2016 e 194/2016. A Portaria 194/2014 tem datas da ficha incompatíveis com o título e exige confirmação de publicação.
+
+## Lote cx-015 do SIA
+
+- A sequência SIA “ARTIGO 10, 20, …, 90” seguida por “ARTIGO 10º” é reconhecida como os artigos 1º a 9º seguidos do artigo 10. A transformação exige a sequência completa e registra a correção. A Portaria IAP 201/2007 também traz datas de defeso anteriores à assinatura, preservadas para conferência.
+- A expressão “Retificada pela Portaria” no campo de observação passa a preencher `alterado_por`, como na IAP 2/2000. A 196/2006 revoga expressamente a 194/2006, incluída no lote anterior.
+- A lista de servidores da 20/2009 foi separada do fecho. O item 12 da tabela traz somente a sigla da regional. A 206/2016 teve os incisos realocados nas listas dos arts. 3º e 4º e a data de publicação conferida no DIOE. O plano de Campinhos e os anexos de Salto Caxias da 197/2004 não aparecem nas respectivas fichas.
+
+## Lote cx-016 do SIA
+
+- A sequência de ordinais grafados como zero também aparece na Portaria IAP 208/2009, inclusive com “ARTIGO 20” sem hífen. O conversor limita a normalização aos nove primeiros artigos, deixando o art. 10 verdadeiro intacto. A observação “Re-ratificada” passa a gerar o vínculo de alteração, como na 218/2004.
+- A 207/2002 traz o agrupamento do SISLEG e só os títulos dos três formulários. Foi anotada a revogação do art. 7º pela 135/2003. A ficha atribui a revogação integral à 128/2003 e menciona o Decreto 3.320/2004, que contém cláusula genérica. A 135/2003 também revogou a 128/2003, de modo que a sequência exige conferência jurídica.
+- A 21/2012 revoga parcialmente a 136/2011 quanto ao armazenamento temporário de agrotóxicos proibidos. A 216/2005 prorrogou, só para o grupo indicado, os prazos de auditoria e de entrega de relatórios da 100/2005. As duas normas afetadas foram compiladas.
+- Os formulários de infração e de conversão de multas da 210/2008 e da 211/2008 estavam agregados ao fecho. Os anexos foram separados, preservando a ordem das linhas da ficha. O PDF indicado para os anexos de pesca da 211/2012 retornou 404. Na 211/2009, o Diário Oficial confirmou Maringá, embora a ementa cadastrada indique Ponta Grossa.
+
+## Lote cx-017 do SIA
+
+- O detector agora lê listas de portarias identificadas por número e data por extenso. O art. 36 da Portaria IAP 233/2004 registrou cinco revogações expressas, inclusive as da 100/1999, 207/2002 e 135/2003. Os vínculos foram compilados na base.
+- A fórmula “em especial o previsto no art. 4º da Portaria” pode expressar revogação parcial. A 234/2010 revoga só esse dispositivo da 224/2007. A compilação conserva a revogação integral posterior, indicada pela 202/2016.
+- A tabela de tamanhos mínimos da 220/2011 estava na linha da assinatura. O último artigo repete o número 3º e a ficha tem grafias divergentes para referências e espécies. Os mapas das Portarias 218/2005, 229/2015, 230/2004 e 233/2004 não vieram na ficha. A 233/2004 conserva em texto parte do Anexo III, com os quadros linearizados.
+- O Diário Oficial confirma a grafia “Artigo 10, 20, 30, 40” na Portaria 229/2016. Como a sequência curta também aparece na publicação, não se aplicou a normalização automática usada quando a série chega ao art. 10 verdadeiro.
+
+## Lote cx-018 do SIA
+
+- A divisão do texto reconhece “RESOLVE:” no fim da linha do preâmbulo antes de processar o corpo. Na Portaria IAP 242/2013, isso recuperou as duas disposições e a revogação expressa da 186/2013. O SIA aponta a 141/2018 como revogadora da 242/2013.
+- Os anexos de cadastro e adesão ao voluntariado da 242/2004 vieram agregados à assinatura. O mapa da zona de amortecimento do Parque Estadual Lago Azul, o manual da 246/2011, o lacre da 245/1998 e o formulário S da 252/1998 estão pendentes de conferência.
+- A Portaria 257/2016 revoga expressamente a 136/2005. A 25/2013 reitera a revogação parcial da 136/2011. A data de publicação da 256/2014 foi corrigida após consulta ao Diário Oficial.
+
+## Integração da branch de lotes Codex com o main
+
+- A fila foi combinada por ID e por campo, preservando a ordem das linhas e as alterações dos dois ramos. O catálogo e as tags foram regenerados.
+- A validação na árvore combinada identificou a revogação expressa da Resolução SEMA 28/1998, incluída no cx-005, pelo art. 13 da Resolução SEDEST 27/2021, incluída no main. A situação, o vínculo com o revogador e o índice de consultas foram atualizados.

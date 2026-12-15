@@ -147,7 +147,7 @@ def esfera_lei(num, ano):
     return 'federal' if abs(num - f) < abs(num - e) else 'estadual'
 
 
-DATA = (r'(?:\s*,?\s*(?:de\s+)?\d{1,2}\s*[º°o]?\s*(?:de\s+)?,?\s*(?:' + RE_MES + r')\s*(?:de\s+)?(?P<ano>\d{4}|\d\.\d{3})(?!\d)'
+DATA = (r'(?:\s*,?\s*(?:datad[ao]\s+)?(?:de\s+)?\d{1,2}\s*[º°o]?\s*(?:de\s+)?,?\s*(?:' + RE_MES + r')\s*(?:de\s+)?(?P<ano>\d{4}|\d\.\d{3})(?!\d)'
         r'|\s*,?\s*(?:de\s+)?\d{1,2}[./]\d{1,2}[./]\s*(?P<ano3>\d{4}|\d{2})(?!\d)'
         r'|\s*/\s*(?P<ano2>\d{4}|\d{2})(?!\d)'
         r'|\s*,?\s*de\s+(?P<ano4>\d{4})(?!\d))')
@@ -248,17 +248,24 @@ RE_CONS = re.compile(r'^(?:Considerando\b|[-\uf0b7]\s+Considerando\b|[•·ü]\s
 RE_RESOLVE = re.compile(r'^(R\s?E\s?S\s?O\s?L\s?V\s?E|D\s?E\s?C\s?R\s?E\s?T\s?A|DETERMINA|PORTARIA|RESOLVEM?)\s*[:.]?\s*$', re.I)
 RE_RESOLVE_INI = re.compile(r'^(RESOLVE|DECRETA|DETERMINA)\s*[:.]?\s*', re.I)
 RE_DIVISAO = re.compile(r'^(CAP[ÍI]TULO|T[ÍI]TULO|SE[ÇC][ÃA]O)\s+[IVXLC\d]+\b')   # 1º capítulo logo após o preâmbulo
-RE_ART_ANY = re.compile(r'^(Art(igo)?\.?\s*(?:[–—-]\s*)?\d+)', re.I)
+RE_ART_ANY = re.compile(r'^(Art(igo)?\.?(?:[º°])?\s*(?:[–—-]\s*)?\d+)', re.I)
 RE_FECHO = re.compile(r'^(Curitiba|Gabinete|Pal[áa]cio|Sala|Dado|Dada|Publique|Registre|Cumpra)', re.I)
 RE_MARC = re.compile(r'^(Art\.|Artigo|§|Par[áa]grafo|[IVXLC]+\s*[-–—)]|[a-z]\)|\d+[.)-])')
 ORDINAL_PAR = {'primeiro': 1, 'segundo': 2, 'terceiro': 3, 'quarto': 4, 'quinto': 5, 'sexto': 6, 'sétimo': 7, 'setimo': 7,
                'oitavo': 8, 'nono': 9, 'décimo': 10, 'decimo': 10}
+ORDINAL_PAR.update({
+    f'{dezena} {unidade}': 10 + numero
+    for dezena in ('décimo', 'decimo') for unidade, numero in ORDINAL_PAR.items() if numero < 10
+})
+RE_ORDINAL_PAR = re.compile(r'^Par[áa]grafo\s+(' +
+                            '|'.join(sorted(ORDINAL_PAR, key=len, reverse=True)) +
+                            r')\b\s*[-–—:.]?\s*', re.I)
 
 
 def dividir(linhas):
     ln, notas = [], []
     for linha in linhas:
-        if re.fullmatch(r'Continuação da Portaria .{1,180}fl\.?\s*\d+\.?', linha, re.I):
+        if re.fullmatch(r'(?:Continuação|Cont\.) (?:da )?Portaria\s+.{1,180}(?:fl\.?\s*\d+\.?|\.{4,})', linha, re.I):
             notas.append(f'Linha do SIA omitida por ser cabeçalho de página: "{linha}".')
         else:
             ln.append(linha)
@@ -284,7 +291,12 @@ def dividir(linhas):
                                    or (k > ip and (RE_RESOLVE_INI.match(ln[k]) or RE_DIVISAO.match(ln[k])))):
             preambulo.append(ln[k])
             k += 1
+            if re.search(r'\bRESOLVE\s*:\s*$', preambulo[-1], re.I):
+                break
         ln = ln[k:]
+        if preambulo and (final := re.search(r'\bRESOLVE\s*:\s*$', preambulo[-1], re.I)):
+            preambulo[-1] = preambulo[-1][:final.start()].rstrip()
+            ln.insert(0, final[0].strip())
     else:
         k = 0
         while k < len(ln) and not (RE_CONS.match(ln[k]) or RE_RESOLVE.match(ln[k]) or RE_ART_ANY.match(ln[k])):
@@ -319,7 +331,10 @@ def dividir(linhas):
     # cauda: fecho ("Curitiba, ...", "Palácio ...") e assinaturas; depois delas pode vir um anexo com artigos
     # (Regulamento, Regimento) aprovado pelo ato
     i_art = next((i for i, l in enumerate(ln) if RE_ART_ANY.match(l)), 0)
-    i_fecho = next((i for i, l in enumerate(ln) if i > i_art and re.match(r'^(Curitiba|Pal[áa]cio|Gabinete)\b', l)), None)
+    i_fecho = next((i for i, l in enumerate(ln) if i > i_art and
+                    re.match(r'^(Curitiba|Pal[áa]cio|Gabinete|GABINETE DO)\b', l)), None)
+    while i_fecho and re.fullmatch(r'(?:Publique|Cumpra|Registre)-se\.?', ln[i_fecho - 1], re.I):
+        i_fecho -= 1
     anexo = None
     if i_fecho is not None:
         corpo, resto = ln[:i_fecho], ln[i_fecho:]
@@ -382,6 +397,9 @@ def preparar_corpo(corpo, notas):
     ext = artigo = sem_art = ali_ponto = inc_ponto = juntas = ult_art = par_var = 0
     quebrado = []
     for l in corpo:
+        if re.match(r'^Art\.[º°]\s*(?=\d)', l, re.I):
+            l = re.sub(r'^Art\.[º°]\s*', 'Art. ', l, flags=re.I)
+            notas.append('O ordinal deslocado para depois de “Art.” foi retirado do rótulo.')
         m = re.search(r'(?<=[:])\s*(?=[“"]\s*(Art\.|§|CAP[IÍ]TULO|T[IÍ]TULO|SE[ÇC][ÃA]O|Se[çc][ãa]o|[IVXLC]+\s*[-–]))', l)
         if m and m.start() > 10:
             quebrado += [l[:m.start()].rstrip(), l[m.end():]]
@@ -400,6 +418,12 @@ def preparar_corpo(corpo, notas):
             notas.append(f'Anotação do SIA intercalada no texto, não faz parte do ato, retirada do corpo: "{l.strip()}".')
             continue
         limpas.append(l)
+    artigos = [(i, int(m[1])) for i, l in enumerate(limpas)
+               if (m := re.match(r'^Art(?:igo)?\.?\s*(\d+)', l, re.I))]
+    if [n for _, n in artigos[:10]] == list(range(10, 100, 10)) + [10]:
+        for i, _ in artigos[:9]:
+            limpas[i] = re.sub(r'^(Art(?:igo)?\.?\s*[1-9])0\b', r'\1º', limpas[i], flags=re.I)
+        notas.append('Os nove primeiros artigos aparecem com ordinal grafado como zero, antes do art. 10. A sequência de 1º a 9º foi restabelecida.')
     # nova redação sem aspas: depois de "... com a seguinte redação:", tudo até o próximo artigo do próprio ato
     # vai entre aspas, para virar bloco de citação (alteração de outra norma)
     host = 0
@@ -435,6 +459,7 @@ def preparar_corpo(corpo, notas):
             unidas.append(l)
     for l in unidas:
         l = re.sub(r'^Art\.\s*[–—-]\s*(?=\d)', 'Art. ', l)
+        l = re.sub(r'^§\s*(?=Par[áa]grafo\s+[úu]nico\b)', '', l, flags=re.I)
         l = re.sub(r'^Par[áa]grafo\s+(\d+)\s*[º°o]?\s*[.–—:-]?\s*', r'§ \1º ', l, flags=re.I)
         l = re.sub(r'^([IVXLC]+)\)\s+', r'\1 - ', l)
         if re.match(r'^§\s*[úu]nico\b', l, re.I):
@@ -448,12 +473,12 @@ def preparar_corpo(corpo, notas):
         if m:
             l = f'§ {m.group(1)}º ' + l[m.end():]
             par_var += 1
-        m = re.match(r'^Par[áa]grafo\s+(' + '|'.join(ORDINAL_PAR) + r')\b\s*[-–—:.]?\s*', l, re.I)
+        m = RE_ORDINAL_PAR.match(l)
         if m:
             n = ORDINAL_PAR[m.group(1).lower()]
             l = f'§ {n}º ' + l[m.end():]
             ext += 1
-        m = re.match(r'^Artigo\s+(\d+)\s*([º°o])?\s*[-–—.]?\s*', l)
+        m = re.match(r'^Artigo\s+(\d+)\s*([º°o])?\s*[-–—.]?\s*', l, re.I)
         if m:
             l = f'Art. {m.group(1)}º ' + l[m.end():]
             artigo += 1
@@ -462,7 +487,7 @@ def preparar_corpo(corpo, notas):
             l = 'Art. ' + l[m.start(1):]
             sem_art += 1
         l = re.sub(r'^(§\s*\d+\s*[º°o]?)\s*[-–—](?![A-Z]{1,2}\s)\s*', r'\1 ', l)   # "§ 3º-A" fica
-        mi = re.match(r'^([IVXLCl]+)(?:\.\s*(?=[A-Za-zÀ-ú0-9])|\s+(?=[A-ZÀ-Ú][a-zà-ú]))', l)
+        mi = re.match(r'^([IVXLCl]+)(?:\.\s*(?=[A-Za-zÀ-ú0-9])|\s+(?=[A-Za-zÀ-ú][a-zà-ú]|a\b))', l)
         if mi and mi.group(1) != 'l' and re.fullmatch(r'M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})', mi.group(1).replace('l', 'I')):
             l = mi.group(1).replace('l', 'I') + ' - ' + l[mi.end():]
             inc_ponto += 1
@@ -692,21 +717,36 @@ def converter(item, forcar=False):
 
     # relações
     revoga = set()
-    for m in re.finditer(r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)){0,200}', ' '.join(corpo), re.I):
+    altera = set()
+    trecho_revoga = r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)|(?<=\bn)\.(?=[º°])){0,400}'
+    data_lista = re.sub(r'\(\?P<[^>]+>', '(?:', DATA)
+    item_lista = r'(?:n\.?[º°o]s?\.?\s*)?\d+' + data_lista
+    for m in re.finditer(trecho_revoga, '\n'.join(corpo), re.I):
         for mm in RE_CIT.finditer(m.group(0)):
             sl = alvo_citacao(mm, pref)
             if sl and sl != arquivo:
-                revoga.add(sl)
-        # Listas do tipo "Portarias IAP nos. 046/06, 060/06 e 097/06".
-        lista = re.search(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(?:n[º°o]s?\.?\s*)?'
-                          r'(\d+/\d{2,4}(?:(?:,\s*|\s+e\s+)\d+/\d{2,4})*)', m[0], re.I)
+                trecho = m[0][:mm.start()]
+                dispositivo = re.match(
+                    r'^revoga\S*\s+(?:[oa]s?\s+)?(?:art(?:igo)?\.?\s+\d|inciso\s|alínea\s|parágrafo\s|§)',
+                    trecho, re.I)
+                dispositivo_antes_da_norma = re.search(
+                    r'\b(?:art(?:igo)?\.?\s+\d+[º°o]?|§\s*\d+[º°o]?)\s+d[ao]\s*$', trecho, re.I)
+                restricao = re.match(
+                    r'\s*,?\s*(?:exclusivamente|apenas|somente)\s+no que se refere\b',
+                    m[0][mm.end():], re.I)
+                if dispositivo or dispositivo_antes_da_norma or restricao:
+                    altera.add(sl)
+                else:
+                    revoga.add(sl)
+        # Listas de portarias com ou sem abreviação de número em cada referência.
+        lista = re.search(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(' + item_lista +
+                          r'(?:(?:,\s*e\s+|,\s*|\s+e\s+)' + item_lista + r')*)', m[0], re.I)
         if lista:
-            for ref in re.findall(r'\d+/\d{2,4}', lista[2]):
+            for ref in re.findall(item_lista, lista[2], re.I):
                 cit = RE_CIT.fullmatch(f'Portaria {lista[1] or ""} {ref}')
                 sl = alvo_citacao(cit, pref) if cit else None
                 if sl and sl != arquivo:
                     revoga.add(sl)
-    altera = set()
     def _alts(n):
         if getattr(n, 'alts', None):
             alvo = re.findall(r'\[\[([a-z0-9-]+)[|#]', rd.links(n.text, 'corpo'))
@@ -727,8 +767,9 @@ def converter(item, forcar=False):
     if re.search(r'revoga\w*(?:-se)?,? [aà]s (?:demais )?disposi|demais disposi[cç][õo]es em contr', texto_total, re.I):
         rev.append('cláusula de revogação genérica ("revogadas as disposições em contrário"): sinalizar revogação tácita, se houver')
     rec = relacoes_reciprocas(arquivo)
+    revogadores_base = set(rec.get('revogado_por', ()))
     # observação do SIA: "Revogada pela Portaria ...", "Alterada pela ..."
-    for m in re.finditer(r'(revogad|alterad|nova reda|composi[cç][ãa]o alterad)\w*[^.;]{0,160}', obs, re.I):
+    for m in re.finditer(r'(revogad|alterad|retificad|re-?ratificad|nova reda|composi[cç][ãa]o alterad)\w*[^.;]{0,160}', obs, re.I):
         campo = 'revogado_por' if m.group(1).lower().startswith('revogad') else 'alterado_por'
         if campo == 'revogado_por' and re.search(r'\b(art|§|inciso|par[áa]grafo|parcial)', m.group(0), re.I):
             campo = 'alterado_por'
@@ -738,7 +779,14 @@ def converter(item, forcar=False):
                 rec[campo].add(sl)
     if rec.get('revogado_por'):
         situacao = 'revogada'
-        rev.append('a base já registra revogação por ' + ', '.join(sorted(rec['revogado_por'])))
+        if revogadores_base:
+            rev.append('a base já registra revogação por ' + ', '.join(sorted(revogadores_base)))
+        revogadores_ficha = rec['revogado_por'] - revogadores_base
+        if revogadores_ficha:
+            rev.append('a ficha do SIA indica revogação por ' + ', '.join(sorted(revogadores_ficha)))
+    elif re.search(r'\s[-–—]\s*REVOGAD[AO]\s*\.?$', d['titulo'], re.I):
+        situacao = 'revogada'
+        rev.append('título da ficha marcado como revogado, sem identificação do revogador')
 
     cabecalho = ['---', f'norma: {rot} nº {num}/{ano}', f'arquivo: {arquivo}', f'tipo: {TIPO.get(pref, "portaria")}',
                  'esfera: estadual', 'uf: PR', f'numero: {num}', f'ano: {ano}']
@@ -821,7 +869,8 @@ def converter(item, forcar=False):
     txt_md = re.sub(r'\*\*[^*\n]+\*\*|\{#[^}]+\}|\[\[[^|\]]*\||\]\]|^#+ ', ' ', txt_md, flags=re.M)
     txt_md += ' ' + d['titulo'] + ' ' + pub_txt
     txt_md += ' ' + ' '.join(n for n in notas if n.startswith(('Anotação do SIA', 'Linha do SIA', 'Linhas do SIA')))
-    cf = collections.Counter(w.lower() for w in re.findall(r'\w+', texto_total))
+    texto_conferencia = ' '.join(RE_ORDINAL_PAR.sub('', l) for l in c['linhas'])
+    cf = collections.Counter(w.lower() for w in re.findall(r'\w+', texto_conferencia))
     cm = collections.Counter(w.lower() for w in re.findall(r'\w+', txt_md))
     marcador = re.compile(r'^(art|artigo|par[áa]grafo|[úu]nico|primeiro|segundo|terceiro|quarto|quinto|sexto|[ivxlc]+|[a-z]|\d+[º°o]?)$')
     falta = collections.Counter({w: n for w, n in (cf - cm).items() if not marcador.match(w)})

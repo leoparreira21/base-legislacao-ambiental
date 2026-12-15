@@ -1,0 +1,113 @@
+---
+norma: Portaria IAP nº 234/2008
+arquivo: portaria-iap-234-2008
+tipo: portaria
+esfera: estadual
+uf: PR
+numero: 234
+ano: 2008
+data_assinatura: 2008-12-11
+data_publicacao: 2008-12-15
+orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
+ementa: "Proibir a entrada de animais domésticos não cadastrados, na Ilha do Mel."
+situacao: vigente
+regulamenta: []
+altera: []
+alterado_por: []
+revoga: []
+revogado_por: []
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3179-1999]]", "[[decreto-estadual-77-2007]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-9605-1998]]"]
+tags: [fauna]
+fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2131); texto digitado no sistema, não é a publicação oficial"
+---
+
+# Portaria IAP nº 234, de 11 de dezembro de 2008 {#portaria-iap-234-2008}
+
+> **Ementa (cadastro do SIA):** Proibir a entrada de animais domésticos não cadastrados, na Ilha do Mel.
+
+**Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-77-2007|Decreto n° 077 de 12 de fevereiro de 2007]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis n° 11.352, de 13 de fevereiro de 1996 e n° 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502, de 04 de agosto de 1992]] e considerando:
+
+- **Considerando 1** {#preambulo_cons1} · Que toda pessoa que convive familiarmente com um animal doméstico, será considerada responsável pelo mesmo e sendo assim, terá que prover de suas necessidades básicas de abrigo, higiene, alimentação e saúde; e
+- **Considerando 2** {#preambulo_cons2} · Objetivando o controle das populações animais, a prevenção e a erradicação das zoonoses na Ilha do Mel,
+
+RESOLVE:
+
+###### Art. 1º {#art1}
+
+**Art. 1º, caput** {#art1_cpt} Proibir a entrada de animais domésticos não cadastrados, na Ilha do Mel.
+
+**Art. 1º, parágrafo único** {#art1_par1u} O cadastramento só será permitido a moradores e veranistas devidamente regularizados junto ao IAP, como ocupantes.
+
+###### Art. 2º {#art2}
+
+**Art. 2º, caput** {#art2_cpt} Definir que a permanência de animais domésticos na Ilha do Mel deverá seguir as seguintes determinações:
+- **Art. 2º, caput, inciso I** {#art2_cpt_inc1} É obrigatório o cadastramento do animal, de moradores e veranistas que possuem ocupações devidamente regularizadas junto ao IAP;
+- **Art. 2º, caput, inciso II** {#art2_cpt_inc2} Todos os proprietários de animais domésticos na Ilha do Mel, deverão manter seus animais restritos à área de sua ocupação;
+- **Art. 2º, caput, inciso III** {#art2_cpt_inc3} Fica proibido o abandono de animais domésticos em área pública ou privada;
+- **Art. 2º, caput, inciso IV** {#art2_cpt_inc4} É proibido o banho de animais domésticos nas praias, rios e bicas;
+- **Art. 2º, caput, inciso V** {#art2_cpt_inc5} È proibida a permanência, manutenção e trânsito dos animais domésticos nos logradouros públicos ou locais de livre acesso ao público.
+
+###### Art. 3º {#art3}
+
+**Art. 3º, caput** {#art3_cpt} Excetuam-se da proibição prevista no item V do artigo [[#art2|2º]] quando:
+- **Art. 3º, caput, inciso I** {#art3_cpt_inc1} Se tratar de cães ou gatos vacinados, com registro atualizado devidamente identificado, pertencente a ocupantes regularizados, devendo ser conduzidos com guia pelo proprietário ou responsável, com idade e força física suficiente para controlar os movimentos do animal;
+- **Art. 3º, caput, inciso II** {#art3_cpt_inc2} Se tratar de cães-guia, de pessoas deficientes visuais e;
+- **Art. 3º, caput, inciso III** {#art3_cpt_inc3} Se tratar de animais utilizados pelas Polícias, Corpo de Bombeiros ou organizações de utilidade pública.
+
+**Art. 3º, parágrafo único** {#art3_par1u} Os cães potencialmente perigosos e com peso igual ou superior a 20 (vinte) quilos, além de atender o item I deste Artigo deverão utilizar focinheira e guia reforçada.
+
+###### Art. 4º {#art4}
+
+**Art. 4º, caput** {#art4_cpt} Em caso de morte do animal, cabe ao proprietário, dar destinação adequada ao cadáver.
+
+###### Art. 5º {#art5}
+
+**Art. 5º, caput** {#art5_cpt} È obrigatório o recolhimento e a destinação adequada dos dejetos deixados pelo animal.
+
+###### Art. 6º {#art6}
+
+**Art. 6º, caput** {#art6_cpt} O responsável que descumprir os parágrafos da presente Portaria, responderá civil, penalmente e administrativamente.
+
+###### Art. 7º {#art7}
+
+**Art. 7º, caput** {#art7_cpt} O proprietário será responsabilizado pelos danos que o animal eventualmente vier a causar a terceiros.
+
+**Art. 7º, parágrafo único** {#art7_par1u} O abandono e/ou qualquer ato que implique em maus tratos e/ou abusos aos animais de qualquer espécie, importará nas sanções administrativas penais e civis na [[lei-federal-9605-1998|Lei n° 9.605/98]] (Lei de Crimes Ambientais) – Art. 32, e seu [[decreto-estadual-3179-1999|decreto n° 3.179/99]] – Art. 17, Lei 10.406 – Art. 936 (Código Civil), Lei das contravenções Penais Art. 31.
+
+###### Art. 8º {#art8}
+
+**Art. 8º, caput** {#art8_cpt} Para efeito desta Portaria, entende-se por:
+- **Art. 8º, caput, inciso I** {#art8_cpt_inc1} ZOONOSE: Infecção ou doença infecciosa transmissível naturalmente entre animais vertebrados e o homem, e vice-versa;
+- **Art. 8º, caput, inciso II** {#art8_cpt_inc2} ANIMAIS DE ESTIMAÇÃO: O de valores afetivos, passíveis de conviver com o homem;
+- **Art. 8º, caput, inciso III** {#art8_cpt_inc3} ANIMAIS SOLTOS: Todo e qualquer animal errante, encontrado sem nenhum processo de contenção;
+- **Art. 8º, caput, inciso IV** {#art8_cpt_inc4} VERANISTAS: Pessoas que tem residência na ilha do Mel e não são domiciliados e;
+- **Art. 8º, caput, inciso V** {#art8_cpt_inc5} CÃES POTENCIALMENTE PERIGOSOS: Cães acima de 20 (vinte) quilos e de raças popularmente conhecidas como agressivas, por exemplo: rottweiler, american pitbull, pastor alemão etc.
+
+###### Art. 9º {#art9}
+
+**Art. 9º, caput** {#art9_cpt} Esta Portaria entrará em vigor na data de sua publicação, ficando em conseqüência revogadas a demais disposições em contrário.
+
+---
+
+**Fecho** {#fecho} Curitiba, 11 de dezembro de 2008.
+
+**Assinaturas** {#assinaturas} Vitor Hugo Ribeiro Burko – Diretor Presidente do Instituto Ambiental do Paraná - IAP
+
+---
+
+## Relação com outras normas {#relacao-outras-normas}
+
+Observação do conversor (não é texto normativo):
+
+- Sem observações no cadastro do SIA.
+
+## Notas de transcrição {#notas-transcricao}
+
+Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consulta de atos normativos (https://celepar7.pr.gov.br/sia/atosnormativos/form_cons_ato1.asp?Codigo=2131). O texto do SIA é digitado no sistema e não é a publicação oficial.
+
+- Convertido automaticamente pelo `scripts/conversor_sia/sia.py` (sem ementa no texto; ementa do cadastro do SIA).
+- Título no SIA: "PORTARIA Nº 234, DE 11 DE DEZEMBRO DE 2008".
+- Linha do SIA omitida por ser cabeçalho de página: "Continuação da Portaria nº 234/2008/IAP/GP fl.02".
+- Parágrafos grafados "§ único" ou "Parágrafo 1º" no SIA (2): o rótulo usa "Parágrafo único" e "§ 1º".
+- Incisos grafados "I." no SIA (13): o rótulo usa "inciso I".
+- Cláusula genérica de revogação. Conferir incompatibilidades com atos anteriores.
