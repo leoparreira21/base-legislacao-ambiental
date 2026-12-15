@@ -23004,6 +23004,206 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-sema-24-2003",
+"norma": "Resolução SEMA nº 24/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Determina o cadastramento das zonas de risco ambiental pelas regionais da SEMA, do IAP e da SUDERHSA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"risco-ambiental": ""
+}
+},
+{
+"arquivo": "resolucao-sema-24-2004",
+"norma": "Resolução SEMA nº 24/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "Define a composição e o prazo do grupo de trabalho sobre a empresa Vega do Sul S.A.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"redacao-alterada": "disposicao4"
+}
+},
+{
+"arquivo": "resolucao-sema-24-2006",
+"norma": "Resolução SEMA nº 24/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Institui as diretrizes para a gestão de Bacias Hidrográficas",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"bacia-hidrografica": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "resolucao-sema-25-2003",
+"norma": "Resolução SEMA nº 25/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "O servidor Paulo Roberto Castella RG 2.078.220-0/PR, para responder pela Coordenadoria de Biodiversidade e Florestas",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sema-25-2004",
+"norma": "Resolução SEMA nº 25/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "Cria grupo de trabalho para implementar o Conselho Estadual de Proteção à Fauna.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": ""
+}
+},
+{
+"arquivo": "resolucao-sema-25-2006",
+"norma": "Resolução SEMA nº 25/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Revogar, em todos os seus efeitos, a [[resolucao-sema-14-2006|Resolução 014/06-SEMA de 29 de março de 2006]].",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"biomassa": "",
+"emissao-atmosferica": ""
+}
+},
+{
+"arquivo": "resolucao-sema-26-2003",
+"norma": "Resolução SEMA nº 26/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "CRIAR o Grupo de Trabalho do Portal do Meio Ambiente, abaixo discriminado, que será composto por representantes do Sistema SEMA, em conjunto com a CELEPAR",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"publicidade": ""
+}
+},
+{
+"arquivo": "resolucao-sema-26-2004",
+"norma": "Resolução SEMA nº 26/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "A alteração do valor anual de doação de tubos de concreto, por Município, para atendimento às suas necessidades prioritárias, mediante solicitação escrita e protocolada do Prefeito em exercício...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"drenagem": ""
+}
+},
+{
+"arquivo": "resolucao-sema-28-1998",
+"norma": "Resolução SEMA nº 28/1998",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 1998,
+"ementa": "Implementa, no Estado do Paraná, o Programa de Substituição de Florestas Homogêneas com Espécies Exóticas localizadas às margens de rios e cursos d`água, por Florestas Heterogêneas com Espécies Nativas, apropriadas ao desempenho da função de preservação permanente.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"especie-exotica": "",
+"restauracao-ecologica": ""
+}
+},
+{
+"arquivo": "resolucao-sema-28-2003",
+"norma": "Resolução SEMA nº 28/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Proibir expressamente a entrada de visitantes nas dependências do Parque Estadual de Vila Velha",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "resolucao-sema-28-2006",
+"norma": "Resolução SEMA nº 28/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Institui grupo de trabalho para acompanhar a elaboração do PROÁGUA Nacional.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"bacia-hidrografica": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "resolucao-sema-282003-2003",
+"norma": "Resolução SEMA nº 28/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Institui grupo de trabalho para propor o Sistema Estadual de Unidades de Conservação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "resolucao-sema-30-2003",
+"norma": "Resolução SEMA nº 30/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Cria Câmara Técnica para propor a regulamentação da Auditoria Ambiental Compulsória.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": ""
+}
+},
+{
+"arquivo": "resolucao-sema-30-2006",
+"norma": "Resolução SEMA nº 30/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Estabelece procedimentos a serem adotados para o pleito de 2006.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
 "arquivo": "resolucao-sema-31-1998",
 "norma": "Resolução SEMA nº 31/1998",
 "tipo": "resolucao",
@@ -23040,6 +23240,63 @@ window.CATALOGO_NORMAS = [
 "transporte-residuos": "",
 "taxa-ambiental": "",
 "revogado": "art1"
+}
+},
+{
+"arquivo": "resolucao-sema-32-2006",
+"norma": "Resolução SEMA nº 32/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Determina que as autorizações florestais devam estar em consonância com o Decreto Federal 750/93 e os demais atos normativos de proteção aplicados ao Bioma Mata Atlântica.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"mata-atlantica": ""
+}
+},
+{
+"arquivo": "resolucao-sema-322003-2003",
+"norma": "Resolução SEMA nº 32/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Determina o aprofundamento do cadastro de zonas de risco ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"risco-ambiental": ""
+}
+},
+{
+"arquivo": "resolucao-sema-33-2004",
+"norma": "Resolução SEMA nº 33/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "Altera a composição do grupo de trabalho sobre a empresa Vega do Sul S.A.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "resolucao-sema-33-2006",
+"norma": "Resolução SEMA nº 33/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Institui Grupo de Trabalho para efetuar o levantamento, tabulação e formatação das informações sócio-econômicas dos municípios do litoral paranaense.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"zona-costeira": ""
 }
 }
 ];

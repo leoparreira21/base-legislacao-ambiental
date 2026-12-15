@@ -30,7 +30,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#anvisa` | 4 |
 | `#apa` | 19 |
 | `#apicultura` | 1 |
-| `#app` | 110 |
+| `#app` | 111 |
 | `#apreensao` | 5 |
 | `#aquicultura` | 13 |
 | `#arborizacao-urbana` | 3 |
@@ -68,15 +68,15 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#atividade-vinculada` | 7 |
 | `#atuacao-supletiva` | 2 |
 | `#audiencia-publica` | 10 |
-| `#auditoria` | 12 |
+| `#auditoria` | 13 |
 | `#auto-infracao` | 14 |
 | `#automonitoramento` | 30 |
 | `#autorizacao-ambiental` | 85 |
-| `#autorizacao-florestal` | 42 |
+| `#autorizacao-florestal` | 43 |
 | `#avaliacao-risco` | 7 |
 | `#averbacao` | 7 |
 | `#avicultura` | 4 |
-| `#bacia-hidrografica` | 23 |
+| `#bacia-hidrografica` | 25 |
 | `#bacia-pirapo` | 1 |
 | `#bacia-tibagi` | 1 |
 | `#bagaco-cana` | 1 |
@@ -90,7 +90,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#biodiversidade` | 9 |
 | `#bioeconomia` | 1 |
 | `#biogas` | 8 |
-| `#biomassa` | 2 |
+| `#biomassa` | 3 |
 | `#biosseguridade` | 2 |
 | `#bovinocultura` | 7 |
 | `#cadastro-tecnico-federal` | 1 |
@@ -211,6 +211,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#dominialidade` | 19 |
 | `#dominio-uniao` | 3 |
 | `#dragagem` | 3 |
+| `#drenagem` | 1 |
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
 | `#educacao-ambiental` | 20 |
@@ -219,7 +220,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 63 |
+| `#emissao-atmosferica` | 64 |
 | `#emissao-evaporativa` | 2 |
 | `#emissario-submarino` | 1 |
 | `#emolumento` | 1 |
@@ -238,7 +239,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#esgoto-sanitario` | 27 |
 | `#espaco-confinado` | 1 |
 | `#especie-ameacada` | 19 |
-| `#especie-exotica` | 23 |
+| `#especie-exotica` | 24 |
 | `#estabilidade-solo` | 1 |
 | `#estacao-de-tratamento` | 1 |
 | `#estagio-sucessional` | 6 |
@@ -251,12 +252,12 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#evento-hidrologico-critico` | 3 |
 | `#expansao-urbana` | 3 |
 | `#fabricante` | 8 |
-| `#fauna` | 69 |
+| `#fauna` | 70 |
 | `#faxinal` | 1 |
 | `#fca` | 1 |
 | `#fds` | 1 |
 | `#fertilizante` | 8 |
-| `#fiscalizacao` | 61 |
+| `#fiscalizacao` | 64 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
 | `#flora` | 47 |
@@ -421,7 +422,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#manutencao-reparacao` | 6 |
 | `#maricultura` | 5 |
 | `#massa-referencia` | 1 |
-| `#mata-atlantica` | 16 |
+| `#mata-atlantica` | 17 |
 | `#materia-prima-florestal` | 3 |
 | `#materiais-sedimentaveis` | 5 |
 | `#material-particulado` | 7 |
@@ -617,7 +618,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#publicacao-anexos` | 1 |
 | `#publicacao-dioe` | 30 |
 | `#publicacao-licenca` | 2 |
-| `#publicidade` | 3 |
+| `#publicidade` | 4 |
 | `#qualidade-ar` | 10 |
 | `#qualidade-solo` | 2 |
 | `#qualificacao` | 1 |
@@ -637,7 +638,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#recomposicao-vegetacao` | 1 |
 | `#recuperacao-energetica` | 2 |
 | `#recurso-hidrico` | 61 |
-| `#recursos-hidricos` | 9 |
+| `#recursos-hidricos` | 11 |
 | `#redacao-alterada` | 35 |
 | `#rede-eletrica` | 2 |
 | `#rede-esgoto` | 4 |
@@ -679,12 +680,12 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#responsavel-legal` | 10 |
 | `#responsavel-tecnico` | 97 |
 | `#restauracao` | 3 |
-| `#restauracao-ecologica` | 9 |
+| `#restauracao-ecologica` | 10 |
 | `#restricao-locacional` | 1 |
 | `#restricao-temporaria` | 4 |
 | `#reutilizacao` | 13 |
 | `#revogado` | 28 |
-| `#risco-ambiental` | 12 |
+| `#risco-ambiental` | 14 |
 | `#rppn` | 2 |
 | `#ruido` | 12 |
 | `#sancao` | 93 |
@@ -791,7 +792,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#turbina-gas` | 1 |
 | `#turismo` | 6 |
 | `#ugl` | 6 |
-| `#unidade-conservacao` | 145 |
+| `#unidade-conservacao` | 147 |
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 8 |
 | `#uso-agricola-efluente` | 6 |
@@ -824,5 +825,5 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#vrq` | 1 |
 | `#xisto` | 1 |
 | `#zona-amortecimento` | 11 |
-| `#zona-costeira` | 5 |
+| `#zona-costeira` | 6 |
 | `#zoneamento` | 35 |

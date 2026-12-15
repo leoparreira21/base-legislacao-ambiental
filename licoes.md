@@ -676,3 +676,8 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A ficha da Resolução 12/2004 repete o fecho, as assinaturas e os itens 2 e 3 em torno da lista de integrantes. Mantida uma ocorrência de cada item, com a composição abaixo do item 1.
 - As referências com órgão no fim (“Resolução 013/05-SEMA”) exigem conferência de relações. A 21/2006 revoga expressamente a 13/2005. A 16/2005 altera a 19/2004, com nova redação do art. 3º e de duas alíneas do art. 4º. A 19/2004 revoga a 27/2003, cuja data diverge da informada pela fila.
 - A ficha da 18/2004 traz só o título do anexo de prazos. Marcar anexo pendente. O formulário D da 23/2004 é modelo e recebe seção própria mesmo quando o SIA só traz a remissão. A revisão do lote é reaplicável com `pos/cx_004.py` e o cache do SIA.
+
+## 15/12/2026: lote cx-005 (18 resoluções SEMA)
+
+- O SIA tem duas epígrafes 028/03 e duas 032/03 com datas e objetos distintos. A fila usou identificadores alternativos para evitar colisão. A revisão registra a epígrafe conferida nos metadados e conserva o identificador alternativo. Evitar ligar “32/2003” à ficha errada, especialmente nas retificações.
+- Na 24/2006, o conversor juntou os cinco anexos de bacias hidrográficas às assinaturas. O pós-processamento recupera as fronteiras na fonte e separa os quadros das comissões. Os pares da 24/2004 e da 33/2004 registram a substituição pontual de um integrante, preservando o identificador de sua linha.
