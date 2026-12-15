@@ -242,7 +242,7 @@ RE_CONS = re.compile(r'^(?:Considerando\b|[-\uf0b7]\s+Considerando\b|[•·ü]\s
 RE_RESOLVE = re.compile(r'^(R\s?E\s?S\s?O\s?L\s?V\s?E|D\s?E\s?C\s?R\s?E\s?T\s?A|DETERMINA|PORTARIA|RESOLVEM?)\s*[:.]?\s*$', re.I)
 RE_RESOLVE_INI = re.compile(r'^(RESOLVE|DECRETA|DETERMINA)\s*[:.]?\s*', re.I)
 RE_DIVISAO = re.compile(r'^(CAP[ÍI]TULO|T[ÍI]TULO|SE[ÇC][ÃA]O)\s+[IVXLC\d]+\b')   # 1º capítulo logo após o preâmbulo
-RE_ART_ANY = re.compile(r'^(Art(igo)?\.?\s*(?:[–—-]\s*)?\d+)', re.I)
+RE_ART_ANY = re.compile(r'^(Art(igo)?\.?(?:[º°])?\s*(?:[–—-]\s*)?\d+)', re.I)
 RE_FECHO = re.compile(r'^(Curitiba|Gabinete|Pal[áa]cio|Sala|Dado|Dada|Publique|Registre|Cumpra)', re.I)
 RE_MARC = re.compile(r'^(Art\.|Artigo|§|Par[áa]grafo|[IVXLC]+\s*[-–—)]|[a-z]\)|\d+[.)-])')
 ORDINAL_PAR = {'primeiro': 1, 'segundo': 2, 'terceiro': 3, 'quarto': 4, 'quinto': 5, 'sexto': 6, 'sétimo': 7, 'setimo': 7,
@@ -376,6 +376,9 @@ def preparar_corpo(corpo, notas):
     ext = artigo = sem_art = ali_ponto = inc_ponto = juntas = ult_art = par_var = 0
     quebrado = []
     for l in corpo:
+        if re.match(r'^Art\.[º°]\s*(?=\d)', l, re.I):
+            l = re.sub(r'^Art\.[º°]\s*', 'Art. ', l, flags=re.I)
+            notas.append('O ordinal deslocado para depois de “Art.” foi retirado do rótulo.')
         m = re.search(r'(?<=[:])\s*(?=[“"]\s*(Art\.|§|CAP[IÍ]TULO|T[IÍ]TULO|SE[ÇC][ÃA]O|Se[çc][ãa]o|[IVXLC]+\s*[-–]))', l)
         if m and m.start() > 10:
             quebrado += [l[:m.start()].rstrip(), l[m.end():]]

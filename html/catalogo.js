@@ -17222,11 +17222,284 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2007,
 "ementa": "Proibir o exercício da pesca com o emprego de redes de quaisquer tipos, na Baía de Guaratuba.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "fauna": "",
 "pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-110-2010",
+"norma": "Portaria IAP nº 110/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Define critérios administrativos para Renovações de Licenciamentos Ambientais",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": "",
+"licenciamento-ambiental": "",
+"renovacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-111-2009",
+"norma": "Portaria IAP nº 111/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Institui Comissão Técnica Multidisciplinar para análise dos EIA’, RIMA’s das Usinas UHE Mauá, UHE Telêmaco Borba, UHE Salto Grande, UHE Baixo Iguaçu.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"estudo-impacto-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-111-2010",
+"norma": "Portaria IAP nº 111/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Define critérios administrativos para Renovações de Licenciamentos Ambientais",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": "",
+"licenciamento-ambiental": "",
+"renovacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-112-2005",
+"norma": "Portaria IAP nº 112/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Estabelece os procedimentos para licenciamento ambiental em Projetos de Aqüicultura em tanques-rede e outras modalidades de cultivo que utilizem os espaços físicos de corpos de água de Domínio do Estado e em seus limítrofes",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aquicultura": "",
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"tanque-rede": ""
+}
+},
+{
+"arquivo": "portaria-iap-112-2011",
+"norma": "Portaria IAP nº 112/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Avocar para o Diretor Presidente do IAP a anuencia prévia das emissões de autorizações ambientais em empreendimentos de CGH",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"anuencia": ""
+}
+},
+{
+"arquivo": "portaria-iap-113-1996",
+"norma": "Portaria IAP nº 113/1996",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1996,
+"ementa": "Institui o formulário “B”, para apresentação da PROPOSTA TÉCNICA DE REFLORESTAMENTO junto ao SERFLOR, a ser utilizado para o “Crédito Antecipado” a que se refere o Decreto nº 1.940/96.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reposicao-florestal": "",
+"serflor": ""
+}
+},
+{
+"arquivo": "portaria-iap-114-1996",
+"norma": "Portaria IAP nº 114/1996",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1996,
+"ementa": "Institui o formulário “C” destinado à apresentação ao IAP de projetos técnicos de reflorestamento ou de levantamento circunstanciado de reflorestamento realizado, com a finalidade de vinculação de reflorestamento junto ao SERFLOR, para fins de lançamento de créditos em árvores nas contas do declarante.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reposicao-florestal": "",
+"serflor": ""
+}
+},
+{
+"arquivo": "portaria-iap-114-1998",
+"norma": "Portaria IAP nº 114/1998",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1998,
+"ementa": "Dispõe sobre faixa de preservação permanente das margens dos cursos hídricos, em áreas urbanas, rurais e região litorânea.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"autorizacao-florestal": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-115-1996",
+"norma": "Portaria IAP nº 115/1996",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1996,
+"ementa": "Institui o formulário “E”, destinado à apresentação ao IAP de Planos de Corte para desbaste ou corte raso de empreendimentos florestais vinculados ao SERFLOR pela reposição florestal obrigatória ou incentivos fiscais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reposicao-florestal": "",
+"serflor": ""
+}
+},
+{
+"arquivo": "portaria-iap-115-2007",
+"norma": "Portaria IAP nº 115/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Proibir o exercício da pesca com o emprego de redes de quaisquer tipos, na Baía de Guaratuba, no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-116-1996",
+"norma": "Portaria IAP nº 116/1996",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1996,
+"ementa": "Institui a “Informação de Corte com Declaração de Origem” e a “Informação de Desbaste com Declaração de origem”, destinadas a dar origem à matéria de origem à matéria prima florestal proveniente de florestas plantadas nativas ou exóticas e/ou de árvores isoladas de essências florestais exóticas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"arvore-isolada": "",
+"floresta-plantada": "",
+"reposicao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-117-2003",
+"norma": "Portaria IAP nº 117/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Disciplina e uniformiza procedimentos de análise de projetos ambientais e de análise de riscos e, de concessão de Licença e Monitoramento, institui Câmara Técnica de Postos de Combustíveis.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"posto-combustivel": ""
+}
+},
+{
+"arquivo": "portaria-iap-117-2010",
+"norma": "Portaria IAP nº 117/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Estabelece normas e procedimentos para a proteção, o plantio e o corte de palmito e institui formulários do SERFLOR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"reposicao-florestal": "",
+"serflor": ""
+}
+},
+{
+"arquivo": "portaria-iap-118-1996",
+"norma": "Portaria IAP nº 118/1996",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1996,
+"ementa": "Institui o formulário “F”, destinado ao registro junto ao SERFLOR das autorizações de corte de essências florestais nativas concedidas pela DIRAM/IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reposicao-florestal": "",
+"serflor": ""
+}
+},
+{
+"arquivo": "portaria-iap-118-2004",
+"norma": "Portaria IAP nº 118/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Dispõe sobre a concessão de autorizações florestais para Plano de Manejo Florestal em Rendimento Sustentado, Corte Raso em áreas superiores a 15 hectares, Sistemas Silviculturais Sustentáveis Econômicos (raleamento florestal), Aproveitamento de Material Lenhoso de Espécies Ameaçadas de Extinção acima de 100,00m³, e outras autorizações; e, revoga a Portaria IAP nº 130/2002.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"especie-ameacada": "",
+"manejo-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-118-2016",
+"norma": "Portaria IAP nº 118/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Torna sem efeito a Portaria IAP nº 111, de 13 de junho de 2016.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-119-1996",
+"norma": "Portaria IAP nº 119/1996",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1996,
+"ementa": "Institui o formulário “H”, destinado ao registro junto ao SERFLOR de Laudo de Vistoria Técnica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"laudo-tecnico": "",
+"reposicao-florestal": "",
+"serflor": "",
+"vistoria": ""
+}
+},
+{
+"arquivo": "portaria-iap-119-2016",
+"norma": "Portaria IAP nº 119/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Instituir o modelo de REQUERIMENTO DE CANCELAMENTO DO CAR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"sicar": ""
 }
 },
 {

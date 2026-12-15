@@ -693,3 +693,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Distinguir os atos com o mesmo número e ano quando o próprio texto indica nova publicação. A Portaria 100/1999 do SISLEG anula a publicação anterior de 15/07/1999, e a ficha da fila corresponde à publicação de 06/08/1999.
 - As duas tabelas da Portaria 100/2003 usam títulos com reservatórios diferentes. A segunda tem níveis de altura em linhas separadas que precisam ser unidos aos valores de cada linha de zona. As duas tabelas e a divergência foram recuperadas do SIA. A Portaria 183/2003 revoga a 100/2003.
 - Na 11/2012, artigos em anexo são trechos da Lei 9.985/2000. Mantê-los no anexo, com identificadores próprios, para não confundi-los com artigos da Portaria. A posição de algumas células dos fatores de conservação precisa de cotejo com a publicação.
+
+## Lote cx-008 do SIA
+
+- A grafia “Art.° 5°” da Portaria IAP 112/2005 fazia o parser juntar o artigo ao parágrafo anterior. O conversor agora reconhece o ordinal deslocado no marcador e registra a normalização. No pós-processamento, os itens 2.1 a 2.3 do art. 6º separam as alíneas de cada licença. A lacuna da alínea i na fonte foi preservada.
+- O SIA pode incorporar formulários inteiros à linha de assinatura quando a publicação usa o nome do formulário como título em vez da palavra ANEXO. Na Portaria IAP 117/2010, cinco formulários foram recuperados da ficha e separados do fecho. O link de publicação cadastrado leva a uma edição de 2018. Na Portaria IAP 119/2016, a página do DIOE confirma a publicação, mas não contém o modelo citado.
+- Um relatório que diz “a base já registra revogação” pode estar refletindo a observação da própria ficha, como na Portaria IAP 117/2003. O descarte prévio usa o campo `revoga` dos atos efetivamente presentes na base.

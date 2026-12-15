@@ -10,13 +10,13 @@ data_assinatura: 2007-06-19
 data_publicacao: 2007-06-21
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Proibir o exercício da pesca com o emprego de redes de quaisquer tipos, na Baía de Guaratuba."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3179-1999]]", "[[decreto-estadual-77-2007]]", "[[decreto-lei-federal-221-1967]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-9605-1988]]"]
+revogado_por: ["[[portaria-iap-115-2007]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3179-1999]]", "[[decreto-estadual-77-2007]]", "[[decreto-lei-federal-221-1967]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-9605-1988]]", "[[portaria-iap-115-2007]]"]
 tags: [fauna, pesca]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1975); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1975); texto digitado n
 # Portaria IAP nº 110, de 19 de junho de 2007 {#portaria-iap-110-2007}
 
 > **Ementa (cadastro do SIA):** Proibir o exercício da pesca com o emprego de redes de quaisquer tipos, na Baía de Guaratuba.
+
+> **Situação:** Revogada por [[portaria-iap-115-2007#art4]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-77-2007|Decreto n° 077 de 12 de fevereiro de 2007]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis n° 11.352, de 13 de fevereiro de 1996 e n° 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502, de 04 de agosto de 1992]], e considerando o [[decreto-lei-federal-221-1967|Decreto Lei nº 221, de 28 de fevereiro de 1967]], na Lei nº 7679, de novembro de 1988, na [[lei-estadual-9605-1988|Lei nº 9605, de 12 de fevereiro de 1988]], no [[decreto-estadual-3179-1999|Decreto nº 3179, de 21 de setembro de 1999]] e demais regulamentações pertinentes,
 
