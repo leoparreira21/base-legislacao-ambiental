@@ -618,3 +618,12 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - `conv.py`: "Decreto nº 1.654, de 20 de outubro do mesmo ano" virava `decreto-federal-1654-2020` ("de 20" lido como ano). O ano de 2 dígitos agora só vale depois de data numérica ("20.07.60").
 - `sia.py`: "§ único", "Parágrafo 1º -" e "Lei Complementar nº 59/1991" sem qualificação (estadual: só é federal se o número estiver perto da numeração federal do ano, tabela `FED_LC`).
 - Os scripts `pos/sia_NNN.py` não são idempotentes nas normas de lotes anteriores (acrescentam notas de novo). Reaplicar só depois de reconverter as normas do lote; nas de lotes anteriores, restaurar do git antes.
+
+## 15/12/2026: lote sia-005 (13 leis, 2 leis complementares e 2 decretos estaduais)
+
+- O texto do SIA da Lei 11.054/1995 (Lei Florestal) era OCR ruim e sem as alterações. Novo `scripts/conversor_sia/portal.py`: busca no portal legislacao.pr.gov.br (visualização "Alterado": cada versão num `<p>`, as antigas riscadas) e passa o texto pelo `sia.py`. A visualização "Compilado" omite artigos revogados inteiros (art. 63 da 11.054). Caracteres U+0080–U+009F do portal são bytes cp1252.
+- "(Revogado pela Lei X)" no texto compilado não quer dizer que esta norma revoga X: o `portal.py` tira de `revoga` as normas que aparecem nas anotações e as põe em `alterado_por`.
+- A planilha classifica como "Lei" decretos e leis complementares (2.124/1993, 2.791/1996, LC 59/1991, LC 67/1993). Conferir o tipo no portal antes de converter e renomear a linha da fila, com `obs`.
+- `sia.py`: o preâmbulo engolia o "CAPÍTULO I" quando ele vinha antes do art. 1º (Lei 11.054). Agora o preâmbulo e os considerandos param em CAPÍTULO/TÍTULO/SEÇÃO. "§ 3º-A" não perde mais o "-A", e "Projeto de Lei nº" não vira link.
+- Norma revogada que alguma norma da base cita entra como texto histórico (LC 59/1991, Lei 9.491/1990, Lei 13.039/2001), com `situacao: revogada` e `revogado_por` (mesmo que o revogador não esteja na base). Norma revogada que ninguém cita é descartada.
+- Normas de pessoal (cargos, vencimentos: Leis 15.512/2007 e 10.692/1993) são descartadas, como o Decreto 225/1995.

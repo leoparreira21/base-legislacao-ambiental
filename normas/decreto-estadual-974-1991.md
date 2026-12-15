@@ -10,12 +10,13 @@ data_assinatura: 1991-12-09
 data_publicacao: 1991-12-09
 orgao: Governo do Estado do Paraná
 ementa: "Os critérios técnicos de alocação de recursos a que alude o art. 5º da Lei Complementar nº 59, de 01 de outubro de 1991, relativos a mananciais destinados a abastecimento público, ..."
-situacao: vigente
+situacao: revogada
+texto: "compilado até a revogação (alínea incluída pelo Decreto 2.124/1993)"
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[decreto-estadual-2124-1993]]"]
 revoga: []
-revogado_por: []
+revogado_por: ["[[decreto-estadual-2791-1996]]"]
 cita: ["[[decreto-federal-98914-1990]]", "[[lei-complementar-estadual-59-1991]]", "[[lei-estadual-9491-1990]]"]
 tags: [icms-ecologico, manancial, unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=448); texto digitado no sistema, não é a publicação oficial"
@@ -65,6 +66,7 @@ DECRETA:
   - **Art. 3º, § 1º, inciso II, alínea "d"** {#art3_par1_inc2_alid} Hortos Florestais
   - **Art. 3º, § 1º, inciso II, alínea "e"** {#art3_par1_inc2_alie} Refúgio de Vida Silvestre
   - **Art. 3º, § 1º, inciso II, alínea "f"** {#art3_par1_inc2_alif} Monumentos Naturais
+  - **Art. 3º, § 1º, inciso II, alínea "g"** {#art3_par1_inc2_alig} #incluido Reservas Indígenas. *(Incluída pelo [[decreto-estadual-2124-1993#art1_cpt|Decreto 2124 de 25/02/1993]])*
 - **Art. 3º, § 1º, inciso III** {#art3_par1_inc3} Áreas de Relevante Interesse, sob domínio privado
   - **Art. 3º, § 1º, inciso III, alínea "a"** {#art3_par1_inc3_alia} Áreas de Proteção Ambiental - APAs
   - **Art. 3º, § 1º, inciso III, alínea "b"** {#art3_par1_inc3_alib} Áreas Especiais e Locais de Interesse Turístico
@@ -106,6 +108,12 @@ Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
 
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[decreto-estadual-2124-1993|Decreto 2.124/1993]] | [[#art3_par1_inc2_alig|Art. 3º, § 1º, II, "g"]] | incluída |
+
 ## Notas de transcrição {#notas-transcricao}
 
 Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consulta de atos normativos (https://celepar7.pr.gov.br/sia/atosnormativos/form_cons_ato1.asp?Codigo=448). O texto do SIA é digitado no sistema e não é a publicação oficial.
@@ -116,3 +124,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - 5 linha(s) do SIA partidas no meio da frase foram unidas ao parágrafo anterior.
 - 29 parágrafo(s) sem marcador de dispositivo foram unidos ao dispositivo anterior (listas, quadros, títulos internos).
 - No art. 1º, o SIA passa do "Parágrafo 1º" ao "Parágrafo 3º", sem § 2º. As fórmulas do § 3º vêm no SIA quebradas em linhas soltas (numerador, denominador, índices) e foram mantidas como estão; conferir na publicação oficial.
+- Revogado expressamente pelo [[decreto-estadual-2791-1996#art8_cpt|art. 8º do Decreto 2.791/1996]], que redefiniu os critérios técnicos de alocação do ICMS Ecológico (revogação vista na conversão do lote sia-005; o lote sia-004 tinha registrado este decreto como vigente). A alínea "g" do art. 3º, § 1º, II, foi incluída pelo [[decreto-estadual-2124-1993|Decreto 2.124/1993]], depois da [[lei-complementar-estadual-67-1993|Lei Complementar 67/1993]], que pôs as reservas indígenas entre as unidades de conservação da LC 59/1991.

@@ -346,6 +346,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-2124-1993",
+"norma": "Decreto Estadual nº 2124/1993",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1993,
+"ementa": "DISPÕE SOBRE A INCLUSÃO DA ALINEA AO INCISO II, DO PARAGRÁFO 1º, DO ARTIGO 3º DO DECRETO N° 974 ,DE 09 DE DEZEMBRO DE 1991 COM A REDAÇÃO MENCIONADA NESSE DECRETO.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"unidade-conservacao": "",
+"terra-indigena": ""
+}
+},
+{
 "arquivo": "decreto-estadual-2139-1996",
 "norma": "Decreto Estadual nº 2139/1996",
 "tipo": "decreto",
@@ -446,6 +462,25 @@ window.CATALOGO_NORMAS = [
 "fundo-ambiental": "",
 "manancial": "",
 "regiao-metropolitana": ""
+}
+},
+{
+"arquivo": "decreto-estadual-2791-1996",
+"norma": "Decreto Estadual nº 2791/1996",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1996,
+"ementa": "Define critérios técnicos de alocação de recursos a que alude o art. 5º da Lei Complementar nº 59, de 01/10/1991, relativos a mananciais destinados a abastecimento público.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"manancial": "",
+"unidade-conservacao": "",
+"abastecimento": "",
+"redacao-alterada": "art1_par2_inc1",
+"incluido": "art1_par3-a"
 }
 },
 {
@@ -1360,12 +1395,13 @@ window.CATALOGO_NORMAS = [
 "orgao": "Governo do Estado do Paraná",
 "ano": 1991,
 "ementa": "Os critérios técnicos de alocação de recursos a que alude o art. 5º da Lei Complementar nº 59, de 01 de outubro de 1991, relativos a mananciais destinados a abastecimento público, ...",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "icms-ecologico": "",
 "manancial": "",
-"unidade-conservacao": ""
+"unidade-conservacao": "",
+"incluido": "art3_par1_inc2_alig"
 }
 },
 {
@@ -8527,6 +8563,39 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-complementar-estadual-59-1991",
+"norma": "Lei Complementar Estadual nº 59/1991",
+"tipo": "lei-complementar",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1991,
+"ementa": "Dispõe sobre a repartição de 5% do ICMS, a que alude o art.2º da Lei 9.491/90, aos municípios com mananciais de abastecimento e unidades de conservação ambiental, assim como adota outras providências.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"manancial": "",
+"unidade-conservacao": "",
+"redacao-alterada": "art2_cpt"
+}
+},
+{
+"arquivo": "lei-complementar-estadual-67-1993",
+"norma": "Lei Complementar Estadual nº 67/1993",
+"tipo": "lei-complementar",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1993,
+"ementa": "Dá nova redação ao art. 2º., da Lei Complementar nº. 59, de 1º. de outubro de 1991.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"unidade-conservacao": "",
+"terra-indigena": ""
+}
+},
+{
 "arquivo": "lei-complementar-federal-101-2000",
 "norma": "Lei Complementar Federal nº 101/2000",
 "tipo": "lei-complementar",
@@ -8907,6 +8976,64 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-estadual-10671-1993",
+"norma": "Lei Estadual nº 10671/1993",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1993,
+"ementa": "Acresce parágrafo ao art. 4º, da Lei 10.233, de 28.12.92 ( Lei da Taxa Ambiental).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"taxa-ambiental": "",
+"isencao": "",
+"imovel-rural": ""
+}
+},
+{
+"arquivo": "lei-estadual-11054-1995",
+"norma": "Lei Estadual nº 11054/1995",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1995,
+"ementa": "Dispõe sobre a Lei Florestal do Estado.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reserva-legal": "",
+"app": "",
+"manejo-florestal": "",
+"reposicao-florestal": "",
+"supressao-vegetacao": "",
+"vegetacao-nativa": "",
+"unidade-conservacao": "",
+"mata-atlantica": "",
+"fiscalizacao": "",
+"incendio-florestal": "",
+"lenha": "",
+"revogado": "art7_cpt",
+"redacao-alterada": "art35_cpt",
+"incluido": "art57_par3"
+}
+},
+{
+"arquivo": "lei-estadual-11067-1995",
+"norma": "Lei Estadual nº 11067/1995",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1995,
+"ementa": "Dispõe que ficam proibidas, no Estado do Paraná, a utilização, perseguição, destruição, caça, apanha, coleta ou captura de exemplares da fauna ameaçada de extinção, bem como a remoção, comércio de espécies, produtos e objetos que impliquem nas atividades proibidas, conforme especifica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"especie-ameacada": ""
+}
+},
+{
 "arquivo": "lei-estadual-11352-1996",
 "norma": "Lei Estadual nº 11.352/1996",
 "tipo": "lei",
@@ -8981,6 +9108,20 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-estadual-12684-1999",
+"norma": "Lei Estadual nº 12684/1999",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1999,
+"ementa": "Dispõe que a Floresta Estadual Metropolitana, de que trata o Decreto nº 4.404/98, passa a ter 409,6587 ha de área, com as delimitações que descreve.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
 "arquivo": "lei-estadual-12726-1999",
 "norma": "Lei Estadual nº 12.726/1999",
 "tipo": "lei",
@@ -9031,6 +9172,42 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-estadual-12945-2000",
+"norma": "Lei Estadual nº 12945/2000",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2000,
+"ementa": "Institui o Fundo Estadual do Meio Ambiente - FEMA, conforme especifica e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fundo-ambiental": "",
+"multa": "",
+"educacao-ambiental": "",
+"unidade-conservacao": "",
+"redacao-alterada": "art2_cpt_inc3",
+"incluido": "art2_cpt_inc8",
+"revogado": "art2_par3_inc8"
+}
+},
+{
+"arquivo": "lei-estadual-13039-2001",
+"norma": "Lei Estadual nº 13039/2001",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2001,
+"ementa": "Súmula: Dispõe que é de responsabilidade das indústrias farmacêuticas e das empresas de distribuição de medicamentos, dar destinação adequada a medicamentos com prazos de validade vencidos e adota outras providências.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"medicamento": "",
+"residuo-servico-saude": "",
+"logistica-reversa": ""
+}
+},
+{
 "arquivo": "lei-estadual-13331-2001",
 "norma": "Lei Estadual nº 13.331/2001",
 "tipo": "lei",
@@ -9052,6 +9229,93 @@ window.CATALOGO_NORMAS = [
 "saude-ocupacional": "",
 "redacao-alterada": "art22_par2",
 "incluido": "art22_par3"
+}
+},
+{
+"arquivo": "lei-estadual-13425-2002",
+"norma": "Lei Estadual nº 13425/2002",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2002,
+"ementa": "Altera os dispositivos que especifica, das Leis nº 10.066/92 e 11.352/96, assim como cria e extingue cargos de provimento em comissão na estrutura do Instituto Ambiental do Paraná – IAP e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"laboratorio": "",
+"orgao-gestor": "",
+"redacao-alterada": "art2_cpt"
+}
+},
+{
+"arquivo": "lei-estadual-13806-2002",
+"norma": "Lei Estadual nº 13806/2002",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2002,
+"ementa": "Dispõe sobre as atividades pertinentes ao controle da poluição atmosférica, padrões e gestão da qualidade do ar, conforme especifica e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"qualidade-ar": "",
+"emissao-atmosferica": "",
+"padrao-emissao": "",
+"fonte-fixa": "",
+"fonte-movel": "",
+"episodio-critico": "",
+"automonitoramento": "",
+"monitoramento": "",
+"licenciamento-ambiental": "",
+"redacao-alterada": "art27_cpt",
+"incluido": "art27_par2"
+}
+},
+{
+"arquivo": "lei-estadual-13979-2002",
+"norma": "Lei Estadual nº 13979/2002",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2002,
+"ementa": "Redefine, conforme especifica, os limites do Parque Estadual do Boguaçu, no município de Guaratuba, Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": "",
+"desapropriacao": ""
+}
+},
+{
+"arquivo": "lei-estadual-14703-2005",
+"norma": "Lei Estadual nº 14703/2005",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2005,
+"ementa": "Autoriza o Poder Executivo a promover a regularização dos imóveis rurais e urbanos que especifica, localizados no Município de São Pedro do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"regularizacao-fundiaria": "",
+"imovel-rural": ""
+}
+},
+{
+"arquivo": "lei-estadual-15431-2007",
+"norma": "Lei Estadual nº 15431/2007",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2007,
+"ementa": "Altera o art. 4º da Lei nº 10.233, de 28.12.92. (Institui a Taxa Ambiental).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"taxa-ambiental": "",
+"isencao": "",
+"imovel-rural": "",
+"baixo-impacto-ambiental": ""
 }
 },
 {
@@ -9413,6 +9677,36 @@ window.CATALOGO_NORMAS = [
 "classificacao-corpo-agua": "",
 "reassentamento": "",
 "incluido": "art3_par3"
+}
+},
+{
+"arquivo": "lei-estadual-9491-1990",
+"norma": "Lei Estadual nº 9491/1990",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1990,
+"ementa": "Súmula: Estabelece critérios para fixação dos índices de participação dos municípios no produto da arrecadação do ICMS.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"redacao-alterada": "art1_cpt_inc1"
+}
+},
+{
+"arquivo": "lei-estadual-9905-1992",
+"norma": "Lei Estadual nº 9905/1992",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1992,
+"ementa": "Cria Área de Proteção Ambiental - APA, na Serra Geral, conhecida como Serra da Esperança, no Estado do Paraná e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"unidade-conservacao": ""
 }
 },
 {

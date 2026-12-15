@@ -15,7 +15,7 @@ Pegue os itens `pendente` da sua faixa, pela ordem de `prioridade` (1 primeiro) 
 
 ## Fluxo de um lote do SIA
 
-1. Converter: `SIA_CACHE=<pasta temporária> python scripts/conversor_sia/sia.py <arquivos> [--forcar]`. Cada norma gera `normas/<arquivo>.md` e um relatório em `$SIA_CACHE/<arquivo>.log.txt`.
+1. Converter: `SIA_CACHE=<pasta temporária> python scripts/conversor_sia/sia.py <arquivos> [--forcar]`. Cada norma gera `normas/<arquivo>.md` e um relatório em `$SIA_CACHE/<arquivo>.log.txt`. Para leis, leis complementares e decretos estaduais, usar `scripts/conversor_sia/portal.py` (mesmos argumentos), que pega o texto compilado do portal legislacao.pr.gov.br.
 2. Ler o relatório de cada norma: palavras ausentes, parágrafos sem marcador, IDs duplicados, ementa do cadastro, revogação/alteração detectada, anexos citados.
 3. Corrigir no conversor o que for defeito geral do SIA (vale para os próximos lotes). Corrigir à mão só o que for próprio da norma.
 4. As edições manuais do lote (tags, remissões erradas, tabelas, compilação de alteração, linhas de `consultas/uso-normas.csv` e `consultas/ambitos.json`) vão num script `scripts/conversor_sia/pos/<lote>.py`, no modelo de `pos/sia_003.py`, para poder reconverter sem perder a revisão. Depois de editar, não rodar o conversor de novo com `--forcar` sem rodar esse script em seguida.

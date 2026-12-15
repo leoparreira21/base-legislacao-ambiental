@@ -40,12 +40,15 @@ ORGAO = {
     'portaria-surehma': 'Superintendência dos Recursos Hídricos e Meio Ambiente – SUREHMA (sucedida pelo IAP)',
     'decreto-estadual': 'Governo do Estado do Paraná',
     'lei-estadual': 'Assembleia Legislativa do Estado do Paraná',
+    'lei-complementar-estadual': 'Assembleia Legislativa do Estado do Paraná',
 }
 TIPO = {'portaria-iap': 'portaria', 'portaria-iat': 'portaria', 'resolucao-sema': 'resolucao', 'portaria-suderhsa': 'portaria',
-        'portaria-surehma': 'portaria', 'decreto-estadual': 'decreto', 'lei-estadual': 'lei'}
+        'portaria-surehma': 'portaria', 'decreto-estadual': 'decreto', 'lei-estadual': 'lei',
+        'lei-complementar-estadual': 'lei-complementar'}
 ROTULO = {'portaria-iap': 'Portaria IAP', 'portaria-iat': 'Portaria IAT', 'resolucao-sema': 'Resolução SEMA',
           'portaria-suderhsa': 'Portaria SUDERHSA', 'portaria-surehma': 'Portaria SUREHMA',
-          'decreto-estadual': 'Decreto Estadual', 'lei-estadual': 'Lei Estadual'}
+          'decreto-estadual': 'Decreto Estadual', 'lei-estadual': 'Lei Estadual',
+          'lei-complementar-estadual': 'Lei Complementar Estadual'}
 
 
 # ------------------------------------------------------------------ download e campos
@@ -205,7 +208,9 @@ def ligar(t, proprio, tipo_proprio, citadas):
         if p.startswith('[['):
             out.append(p)
             continue
-        def rep(m):
+        def rep(m, p=p):
+            if re.search(r'Projeto\s+de\s*$', p[:m.start()]):   # "Projeto de Lei nº 531/06" não é lei
+                return m.group(0)
             sl = alvo_citacao(m, tipo_proprio)
             if not sl or sl == proprio:
                 return m.group(0)
@@ -224,6 +229,7 @@ RE_PREAMB = re.compile(r'\b(no uso d|usando d|nos termos d|com fundamento n|tend
 RE_CONS = re.compile(r'^Considerando\b', re.I)
 RE_RESOLVE = re.compile(r'^(R\s?E\s?S\s?O\s?L\s?V\s?E|D\s?E\s?C\s?R\s?E\s?T\s?A|DETERMINA|PORTARIA|RESOLVEM?)\s*[:.]?\s*$', re.I)
 RE_RESOLVE_INI = re.compile(r'^(RESOLVE|DECRETA|DETERMINA)\s*[:.]?\s*', re.I)
+RE_DIVISAO = re.compile(r'^(CAP[ÍI]TULO|T[ÍI]TULO|SE[ÇC][ÃA]O)\s+[IVXLC\d]+\b')   # 1º capítulo logo após o preâmbulo
 RE_ART_ANY = re.compile(r'^(Art(igo)?\.?\s*\d+)', re.I)
 RE_FECHO = re.compile(r'^(Curitiba|Gabinete|Pal[áa]cio|Sala|Dado|Dada|Publique|Registre|Cumpra)', re.I)
 RE_MARC = re.compile(r'^(Art\.|Artigo|§|Par[áa]grafo|[IVXLC]+\s*[-–—)]|[a-z]\)|\d+[.)-])')
@@ -251,7 +257,7 @@ def dividir(linhas):
         ementa_txt = ln[:ip]
         k = ip
         while k < len(ln) and not (RE_CONS.match(ln[k]) or RE_RESOLVE.match(ln[k]) or RE_ART_ANY.match(ln[k])
-                                   or (k > ip and RE_RESOLVE_INI.match(ln[k]))):
+                                   or (k > ip and (RE_RESOLVE_INI.match(ln[k]) or RE_DIVISAO.match(ln[k])))):
             preambulo.append(ln[k])
             k += 1
         ln = ln[k:]
@@ -261,7 +267,8 @@ def dividir(linhas):
             k += 1
         ementa_txt, ln = ln[:k], ln[k:]
     cons = []
-    while ln and not RE_RESOLVE.match(ln[0]) and not RE_ART_ANY.match(ln[0]) and not RE_RESOLVE_INI.match(ln[0]):
+    while ln and not RE_RESOLVE.match(ln[0]) and not RE_ART_ANY.match(ln[0]) and not RE_RESOLVE_INI.match(ln[0]) \
+            and not RE_DIVISAO.match(ln[0]):
         l = ln.pop(0)
         if RE_CONS.match(l) or not cons:
             cons.append(l)
@@ -416,7 +423,7 @@ def preparar_corpo(corpo, notas):
         if m:
             l = 'Art. ' + l[m.start(1):]
             sem_art += 1
-        l = re.sub(r'^(§\s*\d+\s*[º°o]?)\s*[-–—]\s*', r'\1 ', l)
+        l = re.sub(r'^(§\s*\d+\s*[º°o]?)\s*[-–—](?![A-Z]{1,2}\s)\s*', r'\1 ', l)   # "§ 3º-A" fica
         mi = re.match(r'^([IVXLCl]+)(?:\.\s*(?=[A-Za-zÀ-ú0-9])|\s+(?=[A-ZÀ-Ú][a-zà-ú]))', l)
         if mi and re.fullmatch(r'M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})', mi.group(1).replace('l', 'I')):
             l = mi.group(1).replace('l', 'I') + ' - ' + l[mi.end():]
