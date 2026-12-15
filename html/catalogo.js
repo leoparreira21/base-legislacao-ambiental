@@ -51,6 +51,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-10266-2014",
+"norma": "Decreto Estadual nº 10266/2014",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2014,
+"ementa": "Define critérios e estabelece as condições necessárias para a inclusão de áreas úmidas como áreas de preservação permanente e para sua utilização.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-umida": "",
+"app": ""
+}
+},
+{
 "arquivo": "decreto-estadual-10285-2014",
 "norma": "Decreto Estadual nº 10.285/2014",
 "tipo": "decreto",
@@ -87,6 +102,141 @@ window.CATALOGO_NORMAS = [
 "serviço ou atendimento presencial": "art5_cpt_inc20",
 "serviço ou atendimento eletrônico": "art5_cpt_inc21",
 "tabela de documentos, dados e informações sigilosas e pessoais": "art5_cpt_inc22"
+}
+},
+{
+"arquivo": "decreto-estadual-10499-2022",
+"norma": "Decreto Estadual nº 10499/2022",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2022,
+"ementa": "Regulamenta o ordenamento territorial das áreas de mananciais de abastecimento público situadas na Região Metropolitana de Curitiba.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manancial": "",
+"regiao-metropolitana": "",
+"parcelamento-solo": "",
+"zoneamento": "",
+"áreas urbanas": "art2_cpt_inc1",
+"áreas rurais": "art2_cpt_inc2",
+"áreas de interesse de mananciais": "art2_cpt_inc3",
+"áreas institucionais": "art2_cpt_inc4",
+"capacidade de suporte do território": "art2_cpt_inc5",
+"carste ou karst": "art2_cpt_inc6",
+"condomínio edilício": "art2_cpt_inc7",
+"condomínio edilício residencial horizontal ou condomínio horizontal": "art2_cpt_inc8",
+"condomínio edilício residencial vertical ou condomínio vertical": "art2_cpt_inc9",
+"condomínio de lotes": "art2_cpt_inc10",
+"conjuntos habitacionais": "art2_cpt_inc11",
+"desmembramento": "art2_cpt_inc12",
+"loteamento": "art2_cpt_inc13",
+"parcelamento do solo urbano": "art2_cpt_inc14",
+"unidades de conservação": "art2_cpt_inc15",
+"unidades territoriais de planejamento – utp’s": "art2_cpt_inc16",
+"zonas especiais de interesse social": "art2_cpt_inc17",
+"manancial superficial": "art2_cpt_inc18",
+"sistema integrado de produção (sip) de água": "art2_cpt_inc19"
+}
+},
+{
+"arquivo": "decreto-estadual-10855-2014",
+"norma": "Decreto Estadual nº 10855/2014",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2014,
+"ementa": "Estabelece o Zoneamento, Uso e Ocupação do Solo para o Município de Guaratuba, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"zoneamento": "",
+"uso-solo": "",
+"parcelamento-solo": ""
+}
+},
+{
+"arquivo": "decreto-estadual-10856-2014",
+"norma": "Decreto Estadual nº 10856/2014",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2014,
+"ementa": "Estabelece o Zoneamento, Uso e Ocupação do Solo para o Município de Matinhos e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"zoneamento": "",
+"uso-solo": "",
+"parcelamento-solo": ""
+}
+},
+{
+"arquivo": "decreto-estadual-11515-2018",
+"norma": "Decreto Estadual nº 11515/2018",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2018,
+"ementa": "Regulamenta a Lei nº 18.295, de 10 de novembro de 2014, que dispõe sobre as formas, prazos e procedimentos para a regularização ambiental das propriedades rurais no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pra": "",
+"car": "",
+"reserva-legal": "",
+"app": "",
+"termo-compromisso": "",
+"regularizacao": "",
+"imovel-rural": "",
+"área em recuperação": "art2_cpt_inc1",
+"área de servidão administrativa": "art2_cpt_inc2",
+"área degradada": "art2_cpt_inc3",
+"área alterada": "art2_cpt_inc4",
+"servidão ambiental": "art2_cpt_inc5",
+"área de remanescente de vegetação nativa": "art2_cpt_inc6",
+"recomposição ou recuperação": "art2_cpt_inc7",
+"restauração": "art2_cpt_inc8",
+"projeto de recomposição de áreas degradadas e/ou alteradas – prad": "art2_cpt_inc9",
+"readequação da reserva legal": "art2_cpt_inc10",
+"retificação de reserva legal": "art2_cpt_inc11",
+"realocação de reserva legal": "art2_cpt_inc12",
+"imóvel cedente": "art2_cpt_inc13",
+"imóvel receptor": "art2_cpt_inc14"
+}
+},
+{
+"arquivo": "decreto-estadual-11660-2014",
+"norma": "Decreto Estadual nº 11660/2014",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2014,
+"ementa": "Altera e atualiza o Zoneamento Ecológico-Econômico da APA do Iraí, definido pelo Decreto Estadual nº 2.200, de 12 de junho de 2000.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"zoneamento": "",
+"apa": "",
+"manancial": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-11684-2014",
+"norma": "Decreto Estadual nº 11684/2014",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2014,
+"ementa": "Altera e Atualiza o Zoneamento do Uso e Ocupação do Solo da Unidade Territorial de Planejamento do Itaqui, instituído pelo Decreto Estadual nº 1.454, de 26 de outubro de 1999.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"zoneamento": "",
+"manancial": "",
+"parcelamento-solo": ""
 }
 },
 {
@@ -180,6 +330,20 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-140-2015",
+"norma": "Decreto Estadual nº 140/2015",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2015,
+"ementa": "Altera o Decreto Estadual nº 7.969, de 16 abril de 2013, que regulamenta o disposto no artigo 1.º da Lei nº 17.445, de 27 de dezembro de 2012, que dispõe sobre a Taxa de Fiscalização do Uso ou Ocupação da Faixa de Domínio das Rodovias no Estado do Paraná, administradas pelo DER – Departamento de Estradas de Rodagem do Estado do Paraná. Republicado Dioe 9387 - 06/02/2015",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento-rodoviario": ""
+}
+},
+{
 "arquivo": "decreto-estadual-1454-1999",
 "norma": "Decreto Estadual nº 1454/1999",
 "tipo": "decreto",
@@ -194,7 +358,9 @@ window.CATALOGO_NORMAS = [
 "loteamento": "",
 "manancial": "",
 "unidade-conservacao": "",
-"zoneamento": ""
+"zoneamento": "",
+"redacao-alterada": "art7_cpt",
+"incluido": "art7_par1u"
 }
 },
 {
@@ -213,6 +379,58 @@ window.CATALOGO_NORMAS = [
 "unidade-conservacao": "",
 "redacao-alterada": "anexo1_art4_cpt_inc3",
 "revogado": "anexo1_art9_par1u"
+}
+},
+{
+"arquivo": "decreto-estadual-1562-2011",
+"norma": "Decreto Estadual nº 1562/2011",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2011,
+"ementa": "Declara de utilidade pública as áreas do Macro Zoneamento da Área do Porto Organizado de Paranaguá configurada como as áreas de expansão, para fins de intervenção em área de Preservação Permanente - APP, onde serão instalados investimentos e obras de interesse público.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"utilidade-publica": "",
+"porto": "",
+"app": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1589-2015",
+"norma": "Decreto Estadual nº 1589/2015",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2015,
+"ementa": "Cria o Projeto de Revitalização do Rio Iguaçu.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"bacia-hidrografica": "",
+"recursos-hidricos": "",
+"revogado": "art2_cpt_inc1",
+"redacao-alterada": "art2_par1u"
+}
+},
+{
+"arquivo": "decreto-estadual-1591-2015",
+"norma": "Decreto Estadual nº 1591/2015",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2015,
+"ementa": "Regulamenta as normas da Lei Estadual nº 17.134, de 25 de abril de 2012, que instituiu o Pagamento por Serviços Ambientais e o Biocrédito no âmbito do Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incentivo": "",
+"programa-ambiental": "",
+"vegetacao-nativa": "",
+"redacao-alterada": "art3_cpt_inc2",
+"revogado": "art5_par3",
+"incluido": "art13_par3"
 }
 },
 {
@@ -346,6 +564,20 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-2076-2003",
+"norma": "Decreto Estadual nº 2076/2003",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2003,
+"ementa": "Aprova o Regulamento da Lei nº 13.448, de 2002, que dispõe sobre Auditoria Ambiental Compulsória e adota outras providências, da Secretaria de Estado do Meio Ambiente e Recursos Hídricos - SEMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": ""
+}
+},
+{
 "arquivo": "decreto-estadual-2124-1993",
 "norma": "Decreto Estadual nº 2124/1993",
 "tipo": "decreto",
@@ -393,7 +625,8 @@ window.CATALOGO_NORMAS = [
 "loteamento": "",
 "manancial": "",
 "unidade-conservacao": "",
-"zoneamento": ""
+"zoneamento": "",
+"incluido": "art3_cpt_inc2_alih"
 }
 },
 {
@@ -462,6 +695,21 @@ window.CATALOGO_NORMAS = [
 "fundo-ambiental": "",
 "manancial": "",
 "regiao-metropolitana": ""
+}
+},
+{
+"arquivo": "decreto-estadual-2458-2000",
+"norma": "Decreto Estadual nº 2458/2000",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2000,
+"ementa": "Aprovação do Regulamento do Departamento de Estradas de Rodagem - DER.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento-rodoviario": "",
+"orgao-gestor": ""
 }
 },
 {
@@ -658,6 +906,23 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-4167-2009",
+"norma": "Decreto Estadual nº 4167/2009",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2009,
+"ementa": "Dispõe sobre a obrigatoriedade da separação seletiva dos resíduos sólidos recicláveis gerados pelos órgãos e entidades da administração pública estadual direta e indireta.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"coleta-seletiva": "",
+"residuo-solido": "",
+"coleta seletiva solidária": "art2_cpt_inc1",
+"resíduos sólidos recicláveis": "art2_cpt_inc2"
+}
+},
+{
 "arquivo": "decreto-estadual-4229-2001",
 "norma": "Decreto Estadual nº 4229/2001",
 "tipo": "decreto",
@@ -686,6 +951,36 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-4333-1988",
+"norma": "Decreto Estadual nº 4333/1988",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1988,
+"ementa": "AUTORIZAÇÃO AO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DO PARANÁ - DER/PR A CONCEDER A PARTICULARES PERMISSÃO DE USO DE FAIXAS DE DOMÍNIO DE RODOVIAS ESTADUAIS.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento-rodoviario": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4336-2009",
+"norma": "Decreto Estadual nº 4336/2009",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2009,
+"ementa": "Os bens móveis e outros classificados como material permanente de propriedade do Estado do Paraná, poderão ser doados, para fins de interesse social.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"poder-publico": "",
+"redacao-alterada": "art1_cpt",
+"incluido": "art1_par1u"
+}
+},
+{
 "arquivo": "decreto-estadual-4404-1988",
 "norma": "Decreto Estadual nº 4404/1988",
 "tipo": "decreto",
@@ -697,6 +992,22 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4435-2016",
+"norma": "Decreto Estadual nº 4435/2016",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2016,
+"ementa": "Declara as Áreas de Interesse de Mananciais de Abastecimento Público da Região Metropolitana de Curitiba e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manancial": "",
+"regiao-metropolitana": "",
+"zoneamento": ""
 }
 },
 {
@@ -9317,6 +9628,22 @@ window.CATALOGO_NORMAS = [
 "laboratorio": "",
 "orgao-gestor": "",
 "redacao-alterada": "art2_cpt"
+}
+},
+{
+"arquivo": "lei-estadual-13448-2002",
+"norma": "Lei Estadual nº 13448/2002",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2002,
+"ementa": "Dispõe sobre Auditoria Ambiental Compulsória e adota outras providências.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"auditoria": "",
+"potencial-poluidor": "",
+"relatorio": ""
 }
 },
 {

@@ -42,7 +42,7 @@ def _curl(url, data=None, cj=None):
     return r.stdout.decode('utf-8', 'replace')
 
 
-def buscar(pref, num, ano):
+def buscar(pref, num, ano, cod=None):
     """(codAto, html da visualização "Alterado") do ato no portal; None se não achar. Guarda em SIA_CACHE."""
     os.makedirs(sia.CACHE, exist_ok=True)
     f = os.path.join(sia.CACHE, f'portal-{pref}-{num}-{ano}-alterado.html')
@@ -57,11 +57,19 @@ def buscar(pref, num, ano):
               f'&nroAto={num}&anoAto={ano}&tema=0&optTexto=1', cj=cj)
     ids = re.findall(r"exibir\('(\d+)'\)", r)
     if len(ids) != 1:
+        ids = [cod] if cod in ids else []   # mais de um ato com o mesmo número/ano: vale o codAto do link da fila
+    if len(ids) != 1:
         return None
     s = _curl(BASE + f'pesquisarAto.do?action=exibir&codAto={ids[0]}&codTipoAto=&tipoVisualizacao=alterado', cj=cj)
     if 'labelAto' not in s:
         return None
-    open(f, 'w', encoding='utf-8').write(f'<!-- codAto={ids[0]} -->\n' + s)
+    marca = ''
+    if len(linhas(s)) < 8:   # norma revogada por inteiro: no "Alterado" todo o texto está riscado (descartado como versão antiga); a "Original" traz o texto
+        o = _curl(BASE + f'pesquisarAto.do?action=exibir&codAto={ids[0]}&codTipoAto=&tipoVisualizacao=original', cj=cj)
+        if len(linhas(o)) > len(linhas(s)) + 3:
+            s, marca = o, ' original'
+    s = f'<!-- codAto={ids[0]}{marca} -->\n' + s
+    open(f, 'w', encoding='utf-8').write(s)
     return ids[0], s
 
 
@@ -117,6 +125,7 @@ def linhas(pagina):
         if not l:
             continue
         l = re.sub(r'^Súmula:\s*', '', l)
+        l = re.sub(r'^((?:Art\.|§)\s*\d+)\s+([ºo°])(?=[\s.\-]|$)', r'\1\2', l)   # "Art. 1 º" → "Art. 1º"
         # "§ 3ºA." / "Art. 4º A." → "§ 3º-A" (dispositivo acrescentado)
         l = re.sub(r'^((?:Art\.|§)\s*\d+\s*[ºo°]?)\s*[-–]?\s*([A-Z])\.(?=\s)', r'\1-\2', l)
         l = re.sub(r'^((?:Art\.|§)\s*\d+[ºo°]?(?:-[A-Z])?\.?|Parágrafo único\.?)\s*\.?\s*', lambda m: m.group(1).rstrip('.') + ('. ' if m.group(1).startswith('Parágrafo') else ' '), l)
@@ -213,7 +222,8 @@ def intertitulos(md, lin):
 def converter(item, forcar=False):
     arquivo = item['arquivo']
     pref, num, ano = re.match(r'^(.*)-(\d+)-(\d{4})$', arquivo).groups()
-    achou = buscar(pref, num, ano)
+    mc = re.search(r'codAto=(\d+)', item.get('link', ''))
+    achou = buscar(pref, num, ano, mc.group(1) if mc else None)
     if not achou:
         print(f'{arquivo}: não achei no portal (use o sia.py)')
         return None
@@ -262,6 +272,11 @@ def converter(item, forcar=False):
                 '(todas as redações; a base guarda só a em vigor: as anteriores, tachadas no portal, não foram transcritas). '
                 f'O portal diz: "Este texto não substitui o publicado no Diário Oficial do Estado". '
                 + (f'Cadastro no SIA: {item["link"]}.' if 'Codigo=' in item.get('link', '') else ''), md, count=1, flags=re.M)
+    if re.match(r'<!-- codAto=\d+ original', pagina[:60]):
+        md = md.replace('visualização "Alterado" (todas as redações; a base guarda só a em vigor: as anteriores, tachadas no portal, não foram transcritas)',
+                        'visualização "Original" (norma revogada por inteiro: no "Alterado" todo o texto vem riscado; o texto é o da publicação original)')
+        md = md.replace('texto compilado a partir da visualização \\"Alterado\\"', 'texto da visualização \\"Original\\" (norma revogada por inteiro)')
+        md = md.replace('tipoVisualizacao=alterado', 'tipoVisualizacao=original')
     md = md.replace('- Convertido automaticamente pelo `scripts/conversor_sia/sia.py`',
                     '- Convertido automaticamente pelo `scripts/conversor_sia/portal.py` (texto do portal, parser do `sia.py`)')
     md = md.replace('- Título no SIA: ', '- Título no portal: ')
