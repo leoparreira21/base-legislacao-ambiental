@@ -16974,6 +16974,57 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-139-2016",
+"norma": "Portaria IAP nº 139/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Suspende por 60 dias a Portaria IAP nº 108/2014 e a concessão de novas autorizações florestais nas hipóteses previstas nos arts. 2º e 3º.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"especie-ameacada": "",
+"supressao-vegetacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-156-2009",
+"norma": "Portaria IAP nº 156/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Cria e estabelece diretrizes para o Licenciamento Ambiental para obras e serviços de conservação, manutenção, restauração e melhorias permanentes em Rodovias Estaduais e vias Municipais e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"empreendimento-rodoviario": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-157-1998",
+"norma": "Portaria IAP nº 157/1998",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1998,
+"ementa": "que dispõe sobre competências para decisão administrativa sobre procedimentos administrativos de Licenciamento Ambiental, Autorização Ambiental, Autorização Florestal, Anuência Prévia para Desmembramento e/ou Parcelamento de Gleba Rural e, Fiscalização Ambiental ...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"anuencia": "",
+"autorizacao-ambiental": "",
+"autorizacao-florestal": "",
+"delegacao-competencia": "",
+"fiscalizacao": "",
+"licenciamento-ambiental": ""
+}
+},
+{
 "arquivo": "portaria-iap-157-2011",
 "norma": "Portaria IAP nº 157/2011",
 "tipo": "portaria",
@@ -16992,6 +17043,22 @@ window.CATALOGO_NORMAS = [
 "parecer-tecnico": "",
 "prazo": "",
 "termo-compromisso": ""
+}
+},
+{
+"arquivo": "portaria-iap-158-2009",
+"norma": "Portaria IAP nº 158/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Aprova a Matriz de Impactos Ambientais Provocáveis por Empreendimentos/ Atividades potencial ou efetivamente impactantes, respectivos Termos de Referência Padrão e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"estudo-ambiental": "",
+"impacto-ambiental": "",
+"licenciamento-ambiental": ""
 }
 },
 {
@@ -17021,6 +17088,120 @@ window.CATALOGO_NORMAS = [
 "regularizacao": "",
 "renovacao": "",
 "substancia-perigosa": ""
+}
+},
+{
+"arquivo": "portaria-iap-166-2008",
+"norma": "Portaria IAP nº 166/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Dispõe sobre conceitos e a documentação necessária para instrução dos procedimentos administrativos das diversas modalidades de licenciamentos ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"autorizacao-florestal": "",
+"licenca-previa": "",
+"licenciamento-ambiental": "",
+"taxa-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-190-2015",
+"norma": "Portaria IAP nº 190/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Designa a Câmara Técnica Multidisciplinar para analisar processos de licenciamento ambiental do litoral do Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"supressao-vegetacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-193-2006",
+"norma": "Portaria IAP nº 193/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Estabelece critérios para corte de vegetação nativa em Estágio Inicial de Regeneração, Corte Isolado de Árvores Nativas e Aproveitamento de Material Lenhoso em Ambientes Florestais e Agropastoris nos imóveis rurais do Estado do Paraná",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"especie-ameacada": "",
+"supressao-vegetacao": "",
+"vegetacao-nativa": ""
+}
+},
+{
+"arquivo": "portaria-iap-203-2016",
+"norma": "Portaria IAP nº 203/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Designar os servidores abaixo relacionados para comporem a Câmara Técnica Multidisciplinar CTM.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-204-2016",
+"norma": "Portaria IAP nº 204/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Exige anuência da Secretaria de Estado de Cultura no licenciamento de empreendimentos que afetem bens tombados, em processo de tombamento ou seu entorno.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"anuencia": "",
+"licenciamento-ambiental": "",
+"patrimonio-cultural": ""
+}
+},
+{
+"arquivo": "portaria-iap-210-2018",
+"norma": "Portaria IAP nº 210/2018",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2018,
+"ementa": "Estabelece critérios de compensação pela supressão florestal nos termos do art. 17 da Lei da Mata Atlântica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"compensacao": "",
+"mata-atlantica": "",
+"supressao-vegetacao": "",
+"termo-compromisso": ""
+}
+},
+{
+"arquivo": "portaria-iap-212-2013",
+"norma": "Portaria IAP nº 212/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Alterar a distribuição das atividades entre as Diretorias do IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"licenciamento-ambiental": ""
 }
 },
 {
@@ -17085,6 +17266,39 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-221-2012",
+"norma": "Portaria IAP nº 221/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Estabelece os procedimentos administrativos para a Substituição de Florestas Homogêneas com Espécies Exóticas por Florestas Heterogêneas com Espécies Nativas em Áreas de Preservação Permanente.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"autorizacao-ambiental": "",
+"especie-exotica": "",
+"restauracao-ecologica": ""
+}
+},
+{
+"arquivo": "portaria-iap-222-2012",
+"norma": "Portaria IAP nº 222/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Complementa a Portaria IAP nº 225/2011 com quadro de exigências de publicação e certidão em áreas urbanas e rurais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-urbana": "",
+"autorizacao-florestal": "",
+"supressao-vegetacao": ""
+}
+},
+{
 "arquivo": "portaria-iap-224-2007",
 "norma": "Portaria IAP nº 224/2007",
 "tipo": "portaria",
@@ -17113,6 +17327,39 @@ window.CATALOGO_NORMAS = [
 "reposicao-florestal": "",
 "supressao-vegetacao": "",
 "vistoria": ""
+}
+},
+{
+"arquivo": "portaria-iap-225-2011",
+"norma": "Portaria IAP nº 225/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Ref. as autorizações florestais, nas modalidades de cortes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-urbana": "",
+"autorizacao-florestal": "",
+"supressao-vegetacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-227-2018",
+"norma": "Portaria IAP nº 227/2018",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2018,
+"ementa": "Suspende por seis meses a cobrança de compensação ambiental e cria grupo de trabalho para propor regulamentação estadual.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"compensacao": "",
+"impacto-ambiental": "",
+"licenciamento-ambiental": "",
+"unidade-conservacao": ""
 }
 },
 {
@@ -17156,6 +17403,23 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "dispensa": "",
 "licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-249-2013",
+"norma": "Portaria IAP nº 249/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Definir orientações técnico-jurídicas para os procedimentos do IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"licenciamento-ambiental": "",
+"reserva-legal": "",
+"redacao-alterada": "art5"
 }
 },
 {
@@ -17287,6 +17551,37 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-269-2014",
+"norma": "Portaria IAP nº 269/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Designa gerentes para as unidades de conservação administradas pelo IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-302-2013",
+"norma": "Portaria IAP nº 302/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Estabelecer a doação das mudas produzidas pelo IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"educacao-ambiental": "",
+"restauracao-ecologica": "",
+"semente": "",
+"viveiro": ""
+}
+},
+{
 "arquivo": "portaria-iap-304-2013",
 "norma": "Portaria IAP nº 304/2013",
 "tipo": "portaria",
@@ -17297,6 +17592,53 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iap-311-2018",
+"norma": "Portaria IAP nº 311/2018",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2018,
+"ementa": "Disciplina a Reserva Legal de imóveis rurais inseridos em perímetro urbano ou de expansão urbana.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-verde-urbana": "",
+"expansao-urbana": "",
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-35-2010",
+"norma": "Portaria IAP nº 35/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Aprova o Cadastro Voluntário de Consultores Ambientais e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"estudo-ambiental": "",
+"responsavel-tecnico": ""
+}
+},
+{
+"arquivo": "portaria-iap-38-2010",
+"norma": "Portaria IAP nº 38/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Estabelece critérios de composição e qualificação das equipes responsáveis por EPIA e RIMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"estudo-impacto-ambiental": "",
+"licenciamento-ambiental": "",
+"responsavel-tecnico": ""
+}
 },
 {
 "arquivo": "portaria-iap-40-2010",
@@ -17318,6 +17660,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-48-2011",
+"norma": "Portaria IAP nº 48/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-ameacada": "",
+"semente": ""
+}
+},
+{
 "arquivo": "portaria-iap-51-2010",
 "norma": "Portaria IAP nº 51/2010",
 "tipo": "portaria",
@@ -17335,6 +17692,22 @@ window.CATALOGO_NORMAS = [
 "licenca-operacao": "",
 "prazo": "",
 "renovacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-55-2014",
+"norma": "Portaria IAP nº 55/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Estabelece procedimentos para retificação, readequação e realocação de Reserva Legal averbada.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-verde-urbana": "",
+"reserva-legal": "",
+"restauracao-ecologica": ""
 }
 },
 {
@@ -17363,6 +17736,100 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-63-2006",
+"norma": "Portaria IAP nº 63/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Estabelece restrições para a emissão de informação de Corte com Declaração de Origem (Formulário D) para o corte de Araucária angustifólia (Pinheiro do Paraná), plantados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"especie-ameacada": "",
+"supressao-vegetacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-73-2017",
+"norma": "Portaria IAP nº 73/2017",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2017,
+"ementa": "Institui Câmara Técnica Setorial e define procedimentos relativos à realocação, retificação e readequação de Reserva Legal.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-79-2018",
+"norma": "Portaria IAP nº 79/2018",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2018,
+"ementa": "Define critérios para uso e regularização de áreas úmidas rurais não consolidadas e de seus entornos protetivos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-umida": "",
+"regularizacao": "",
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-8-2008",
+"norma": "Portaria IAP nº 8/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Estabelece critérios para licenciamento de pequenas cascalheiras de interesse de Prefeituras Municipais e Departamento de Estradas de Rodagem – DER.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento-rodoviario": "",
+"licenciamento-ambiental": "",
+"mineracao": ""
+}
+},
+{
+"arquivo": "portaria-iap-86-2012",
+"norma": "Portaria IAP nº 86/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Exige encaminhamento à FUNAI de solicitações de licenciamento na Bacia do Tibagi nas hipóteses do art. 1º.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"anuencia": "",
+"estudo-impacto-ambiental": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-91-2018",
+"norma": "Portaria IAP nº 91/2018",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2018,
+"ementa": "Disciplina a análise de processos de licenciamento ambiental e identifica os técnicos habilitados no IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"licenciamento-ambiental": "",
+"responsavel-tecnico": ""
+}
+},
+{
 "arquivo": "portaria-iap-96-2007",
 "norma": "Portaria IAP nº 96/2007",
 "tipo": "portaria",
@@ -17384,6 +17851,23 @@ window.CATALOGO_NORMAS = [
 "serflor": "",
 "taxa-ambiental": "",
 "transporte-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-97-2012",
+"norma": "Portaria IAP nº 97/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Dispõe sobre conceito, documentação necessária e instrução para procedimentos administrativos de Autorizações Ambientais para Manejo de Fauna em processos de Licenciamento Ambiental",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"fauna": "",
+"licenciamento-ambiental": "",
+"monitoramento": ""
 }
 },
 {
