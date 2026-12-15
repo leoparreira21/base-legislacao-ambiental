@@ -783,3 +783,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 
 - A fila foi combinada por ID e por campo, preservando a ordem das linhas e as alterações dos dois ramos. O catálogo e as tags foram regenerados.
 - A validação na árvore combinada identificou a revogação expressa da Resolução SEMA 28/1998, incluída no cx-005, pelo art. 13 da Resolução SEDEST 27/2021, incluída no main. A situação, o vínculo com o revogador e o índice de consultas foram atualizados.
+
+## Lote cx-019 do SIA
+
+- O conversor reconhece “revogar no anexo” como revogação de dispositivo. A Portaria IAP 27/2017 revogou apenas a alínea da Assessoria Técnica no Anexo Único da 171/2016. A compilação conserva o ID da linha revogada. A 30/2012 substituiu a lista de locais do Anexo I da 21/2012.
+- Na Portaria 299/2013, o SIA incorporou os anexos ao último artigo. As oito diretrizes foram separadas em arquivos próprios, os formulários foram identificados pelos nomes e as listas foram mantidas no ato. O Anexo 9 aparece só como rótulo. As tabelas da 263/1998 e da 30/2012 foram preservadas na ordem da ficha para conferência das colunas.
+- A publicação da 263/1998 precisa de confirmação: epígrafe, cadastro e fecho trazem datas diferentes. A 279/2013 cita SEMA no lugar de CEMA para a Resolução 65/2008. A grafia da ficha foi preservada e o link aponta para o ato de licenciamento.
