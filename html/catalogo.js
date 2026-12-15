@@ -1138,6 +1138,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-5040-1989",
+"norma": "Decreto Estadual nº 5040/1989",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1989,
+"ementa": "Aprovação do Regulamento que define o macro-zoneamento da Região do Litoral Paranaense.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"zoneamento": "",
+"uso-solo": "",
+"unidade-conservacao": ""
+}
+},
+{
 "arquivo": "decreto-estadual-5063-2001",
 "norma": "Decreto Estadual nº 5063/2001",
 "tipo": "decreto",
