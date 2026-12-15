@@ -610,3 +610,20 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Nova redação sem aspas: o SIA costuma omitir as aspas depois de "passa a vigorar com a seguinte redação:". O `sia.py` agora põe entre aspas tudo até o próximo artigo do próprio ato (pela sequência), e o trecho vira bloco de citação. Tabelas citadas ("TABELA 02 ...") também viram citação, uma linha por parágrafo (`conv.py`). As tabelas do SIA vêm com as colunas coladas: transcrever como estão e mandar conferir no DIOE.
 - Esfera de "Decreto nº" sem qualificação: número ≥ 50.000 a partir de 1964 é federal (Decreto 99.274/1990 tinha virado estadual nos lotes 1 e 3). Esfera de "Lei nº" sem qualificação: a tabela de interpolação precisava de pontos nos anos 1950–1970 (Leis estaduais 1.292/1953, 6.316/1972, 6.937/1977 e 7.109/1979). Fazer: ao fim de cada lote, listar os alvos de link do lote e conferir esfera e ano dos que não existem na base.
 - Revogação expressa de norma que ainda está na fila (Decreto 832/1995, revogado pelo 5.063/2001): marcar a revogada como `descartada` na fila, com o revogador em `obs`.
+
+## 15/12/2026: lote sia-004 (17 decretos e leis estaduais do SIA)
+
+- Antes de converter, cruzar o lote com a base nos dois sentidos: o Decreto 951/1999 estava pendente na fila, mas o Decreto 1.006/1999 (lote 1) já o revoga. Fazer: ao montar o lote, descartar da fila as normas que alguma norma da base revoga (`revoga` no frontmatter); as que a base altera entram e são compiladas (808 e 809/1999, alterados por normas do lote 3).
+- Nova redação de todo o decreto (Decreto 6.314/2006 sobre o 809/1999, com renumeração): o arquivo compilado traz a nova redação inteira, com `Alterações:` e `Tags: #redacao-alterada` em cada artigo; os artigos do original que deixaram de existir ficam com o ID e `#revogado` ("suprimido pela nova redação"). O `pos/sia_004.py` faz isso trocando, no próprio conversor, o corpo do 809 pelo texto citado no 6.314.
+- `conv.py`: "Decreto nº 1.654, de 20 de outubro do mesmo ano" virava `decreto-federal-1654-2020` ("de 20" lido como ano). O ano de 2 dígitos agora só vale depois de data numérica ("20.07.60").
+- `sia.py`: "§ único", "Parágrafo 1º -" e "Lei Complementar nº 59/1991" sem qualificação (estadual: só é federal se o número estiver perto da numeração federal do ano, tabela `FED_LC`).
+- Os scripts `pos/sia_NNN.py` não são idempotentes nas normas de lotes anteriores (acrescentam notas de novo). Reaplicar só depois de reconverter as normas do lote; nas de lotes anteriores, restaurar do git antes.
+
+## 15/12/2026: lote sia-005 (13 leis, 2 leis complementares e 2 decretos estaduais)
+
+- O texto do SIA da Lei 11.054/1995 (Lei Florestal) era OCR ruim e sem as alterações. Novo `scripts/conversor_sia/portal.py`: busca no portal legislacao.pr.gov.br (visualização "Alterado": cada versão num `<p>`, as antigas riscadas) e passa o texto pelo `sia.py`. A visualização "Compilado" omite artigos revogados inteiros (art. 63 da 11.054). Caracteres U+0080–U+009F do portal são bytes cp1252.
+- "(Revogado pela Lei X)" no texto compilado não quer dizer que esta norma revoga X: o `portal.py` tira de `revoga` as normas que aparecem nas anotações e as põe em `alterado_por`.
+- A planilha classifica como "Lei" decretos e leis complementares (2.124/1993, 2.791/1996, LC 59/1991, LC 67/1993). Conferir o tipo no portal antes de converter e renomear a linha da fila, com `obs`.
+- `sia.py`: o preâmbulo engolia o "CAPÍTULO I" quando ele vinha antes do art. 1º (Lei 11.054). Agora o preâmbulo e os considerandos param em CAPÍTULO/TÍTULO/SEÇÃO. "§ 3º-A" não perde mais o "-A", e "Projeto de Lei nº" não vira link.
+- Norma revogada que alguma norma da base cita entra como texto histórico (LC 59/1991, Lei 9.491/1990, Lei 13.039/2001), com `situacao: revogada` e `revogado_por` (mesmo que o revogador não esteja na base). Norma revogada que ninguém cita é descartada.
+- Normas de pessoal (cargos, vencimentos: Leis 15.512/2007 e 10.692/1993) são descartadas, como o Decreto 225/1995.

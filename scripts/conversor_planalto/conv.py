@@ -22,7 +22,7 @@ RE_NORMA = re.compile(
     r'Emenda Constitucional de Revis[ãa]o|Emenda Constitucional)\s+'
     r'(?:n[º°o]s?\.?\s*|N[º°o]\s*)(?P<num>\d{1,3}(?:\.\d{3})*(?:-[A-Z0-9]+)?)'
     r'(?P<data>\s*,?\s*(?:de\s+)?(?:(?:\d{1,2}[º°o]?\s*(?:de\s+)?(?:' + MESES + r')\s+de\s+)|(?:\d{1,2}[./]\d{1,2}[./]\s*))?'
-    r'(?P<ano>\d{4}|\d{2})(?!\d))?')
+    r'(?P<ano>\d{4}|(?<=[./])\d{2}|(?<=[./]\s)\d{2})(?!\d))?')  # ano de 2 dígitos só depois de data numérica ("de 20 de outubro" não é ano)
 
 def slug_norma(tipo, num, ano):
     num = num.replace('.', '').lower()

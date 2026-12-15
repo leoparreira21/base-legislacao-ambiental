@@ -11,10 +11,10 @@ data_publicacao: 1992-08-04
 orgao: Governo do Estado do Paraná
 ementa: "Fica aprovado o Regulamento do Instituto Ambiental do Paraná - IAP, na forma do Anexo que integra o presente Decreto."
 situacao: vigente
-texto: compilado (atualizado até o Decreto nº 1.654/1992)
+texto: compilado (atualizado até o Decreto nº 884/1995)
 regulamenta: []
 altera: []
-alterado_por: ["[[decreto-estadual-1654-1992]]"]
+alterado_por: ["[[decreto-estadual-1654-1992]]", "[[decreto-estadual-884-1995]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-1654-1992]]", "[[decreto-estadual-20-1991]]", "[[decreto-estadual-2810-1980]]", "[[decreto-estadual-6343-1985]]", "[[decreto-estadual-857-1979]]", "[[decreto-lei-federal-221-1967]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-7109-1979]]", "[[lei-estadual-7389-1980]]", "[[lei-estadual-8096-1985]]", "[[lei-estadual-8485-1987]]", "[[lei-estadual-8681-1987]]", "[[lei-federal-24649-1934]]", "[[lei-federal-4771-1965]]", "[[lei-federal-6766-1979]]", "[[lei-federal-6938-1981]]"]
@@ -99,15 +99,15 @@ D E C R E T A :
 ### TÍTULO II – DA ESTRUTURA ORGANIZACIONAL BÁSICA DO INSTITUTO AMBIENTAL DO PARANÁ
 
 ###### Anexo, Art. 4º {#anexo1_art4}
-Alterações: [[decreto-estadual-1654-1992|Decreto nº 1.654/1992]] (nova redação: caput, inciso III e itens 1 a 3)
+Alterações: [[decreto-estadual-1654-1992|Decreto nº 1.654/1992]] (nova redação: caput, inciso III e itens 1 a 3); [[decreto-estadual-884-1995|Decreto nº 884/1995]] (novas denominações das diretorias do inciso III: Técnico-Científica → Biodiversidade e Áreas Protegidas; Fiscalização e Licenciamento → Controle de Recursos Ambientais; Informações Ambientais → Desenvolvimento Florestal; Administrativa-Financeira → Administrativo-Financeira; a Diretoria Jurídica volta a ser Procuradoria Jurídica)
 
 **Anexo, Art. 4º, caput** {#anexo1_art4_cpt} A estrutura organizacional básica do Instituto Ambiental do Paraná compreende:
 - **Anexo, Art. 4º, caput, inciso I** {#anexo1_art4_cpt_inc1} Nível de Direção - Conselho de Administração - Diretoria
 - **Anexo, Art. 4º, caput, inciso II** {#anexo1_art4_cpt_inc2} Nível de Assessoramento - Gabinete - Assessoria de Planejamento - Comitê Técnico-Científico - Auditoria Interna
-- **Anexo, Art. 4º, caput, inciso III** {#anexo1_art4_cpt_inc3} #redacao-alterada Nível de Execução - Diretoria Administrativa-Financeira Departamento de Contabilidade e Finanças Departamento de Administração de Pessoal Departamento de Patrimônio Departamento de Suprimento e Serviços Gerais Departamento de Transportes - Diretoria Técnica-Científica *(Redação dada pelo [[decreto-estadual-1654-1992#art1|Decreto nº 1.654/1992]])*
+- **Anexo, Art. 4º, caput, inciso III** {#anexo1_art4_cpt_inc3} #redacao-alterada Nível de Execução - Diretoria Administrativa-Financeira Departamento de Contabilidade e Finanças Departamento de Administração de Pessoal Departamento de Patrimônio Departamento de Suprimento e Serviços Gerais Departamento de Transportes - Diretoria Técnica-Científica *(Redação dada pelo [[decreto-estadual-1654-1992#art1|Decreto nº 1.654/1992]])* *(Denominações das diretorias alteradas pelo [[decreto-estadual-884-1995#art1|Decreto nº 884/1995]], arts. 1º e 2º)*
   - **Anexo, Art. 4º, caput, inciso III, item 1** {#anexo1_art4_cpt_inc3_ite1} #redacao-alterada Áreas Técnicas *(Redação dada pelo [[decreto-estadual-1654-1992#art1|Decreto nº 1.654/1992]])*
   - **Anexo, Art. 4º, caput, inciso III, item 2** {#anexo1_art4_cpt_inc3_ite2} #redacao-alterada Áreas de Apoio Técnico *(Redação dada pelo [[decreto-estadual-1654-1992#art1|Decreto nº 1.654/1992]])*
-  - **Anexo, Art. 4º, caput, inciso III, item 3** {#anexo1_art4_cpt_inc3_ite3} #redacao-alterada Programas e Projetos - Diretoria de Fiscalização e Licenciamento Departamento de Fiscalização Ambiental Departamento de Licenciamento Ambiental - Diretoria de Informações Ambientais Departamento de Difusão de Informações Ambientais Departamento de Estatísticas Ambientais - Diretoria Jurídica Procuradoria Administrativa Procuradoria Judicial *(Redação dada pelo [[decreto-estadual-1654-1992#art1|Decreto nº 1.654/1992]])*
+  - **Anexo, Art. 4º, caput, inciso III, item 3** {#anexo1_art4_cpt_inc3_ite3} #redacao-alterada Programas e Projetos - Diretoria de Fiscalização e Licenciamento Departamento de Fiscalização Ambiental Departamento de Licenciamento Ambiental - Diretoria de Informações Ambientais Departamento de Difusão de Informações Ambientais Departamento de Estatísticas Ambientais - Diretoria Jurídica Procuradoria Administrativa Procuradoria Judicial *(Redação dada pelo [[decreto-estadual-1654-1992#art1|Decreto nº 1.654/1992]])* *(Denominações das diretorias alteradas pelo [[decreto-estadual-884-1995#art1|Decreto nº 884/1995]], arts. 1º e 2º)*
 - **Anexo, Art. 4º, caput, inciso IV** {#anexo1_art4_cpt_inc4} Nível de Atuação Regional - Escritórios Regionais e Locais
 
 ###### Anexo, Art. 5º {#anexo1_art5}
@@ -154,11 +154,11 @@ Alterações: [[decreto-estadual-1654-1992|Decreto nº 1.654/1992]] (nova redaç
 ##### SEÇÃO II – DA DIRETORIA
 
 ###### Anexo, Art. 9º {#anexo1_art9}
-Alterações: [[decreto-estadual-1654-1992|Decreto nº 1.654/1992]] (nova redação: caput e parágrafo único)
+Alterações: [[decreto-estadual-1654-1992|Decreto nº 1.654/1992]] (nova redação: caput e parágrafo único); [[decreto-estadual-884-1995|Decreto nº 884/1995]] (nova redação do caput; revogado o parágrafo único)
 
-**Anexo, Art. 9º, caput** {#anexo1_art9_cpt} #redacao-alterada O Instituto Ambiental do Paraná será administrado por uma Diretoria com funções executivas, composta pelo Diretor Presidente, pelo Diretor Geral da Secretaria de Estado do Meio Ambiente acumulando as funções de Diretor Administrativo-Financeiro e percebendo, unicamente, a remuneração correspondente à simbologia DAS-1, pelo Diretor Técnico-Científico, pelo Diretor de Fiscalização e Licenciamento, pelo Diretor de Informações Ambientais e pelo Diretor Jurídico, os quais serão nomeados pelo Governador do Estado, sendo o Diretor Jurídico indicado pelo Procurador Geral do Estado. *(Redação dada pelo [[decreto-estadual-1654-1992#art1|Decreto nº 1.654/1992]])*
+**Anexo, Art. 9º, caput** {#anexo1_art9_cpt} #redacao-alterada O Instituto Ambiental do Paraná serão administrado por uma Diretoria com funções executivas composta de 5 (cinco) membros, sendo, um Diretor-Presidente, um Diretor Administrativo-Financeira, um Diretor de Biodiversidade e Áreas Protegidas, um Diretor de Controle de Recursos Ambientais e um Diretor de Desenvolvimento Florestal, os quais serão nomeados pelo Governador do Estado. *(Redação dada pelo [[decreto-estadual-884-1995#art3|Decreto nº 884/1995]])*
 
-**Anexo, Art. 9º, parágrafo único** {#anexo1_art9_par1u} #redacao-alterada O cargo de Diretor Presidente do Instituto Ambiental do Paraná será exercido, cumulativamente, pelo Secretário de Estado do Meio Ambiente. *(Redação dada pelo [[decreto-estadual-1654-1992#art1|Decreto nº 1.654/1992]])*
+**Anexo, Art. 9º, parágrafo único** {#anexo1_art9_par1u} #revogado *(Revogado pelo [[decreto-estadual-884-1995#art3|Decreto nº 884/1995]])*
 
 ###### Anexo, Art. 10 {#anexo1_art10}
 
@@ -447,6 +447,8 @@ Observação do conversor (não é texto normativo):
 | [[decreto-estadual-1654-1992\|Decreto nº 1.654/1992]] | [[#anexo1_art4_cpt_inc3\|Regulamento, art. 4º, III (e itens 1 a 3)]] | Nova redação |
 | [[decreto-estadual-1654-1992\|Decreto nº 1.654/1992]] | [[#anexo1_art9\|Regulamento, art. 9º, caput e parágrafo único]] | Nova redação |
 | [[decreto-estadual-1654-1992\|Decreto nº 1.654/1992]] | [[#anexo1_art19\|Regulamento, Seção VIII e art. 19]] | Nova redação |
+| [[decreto-estadual-884-1995\|Decreto nº 884/1995]] | [[#anexo1_art4_cpt_inc3\|Regulamento, art. 4º, III]] | Novas denominações das diretorias (arts. 1º e 2º do 884); o texto do inciso não foi reescrito |
+| [[decreto-estadual-884-1995\|Decreto nº 884/1995]] | [[#anexo1_art9\|Regulamento, art. 9º]] | Nova redação do caput; revogação do parágrafo único |
 
 ## Notas de transcrição {#notas-transcricao}
 
@@ -459,3 +461,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Parágrafos grafados por extenso no SIA ("Parágrafo Primeiro", "Parágrafo Segundo"...) (3): o rótulo usa "§ 1º", "§ 2º"..., e o texto do dispositivo é o publicado.
 - 29 parágrafo(s) sem marcador de dispositivo foram unidos ao dispositivo anterior (listas, quadros, títulos internos).
 - Conferência automática do parser: sequência de inciso: anexo1_art18_cpt_inc10 após anexo1_art18_cpt_inc6.
+- Decreto nº 884/1995: o art. 1º muda só a denominação das diretorias do art. 4º, III (tabela "DE / PARA"), sem dar nova redação ao inciso; o texto do inciso ficou como estava, com a anotação. O art. 2º revoga o Decreto 1.654/1992 nas partes que tratam da Diretoria Jurídica, que volta a ser Procuradoria Jurídica.
