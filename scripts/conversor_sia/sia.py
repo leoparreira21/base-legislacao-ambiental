@@ -13,12 +13,14 @@ em HTML, numa página por ato (form_cons_ato1.asp?Codigo=N). Este script:
 Uso:
   python scripts/conversor_sia/sia.py <arquivo-da-fila> [...]     # lê link e dados de fila/fila.csv
   python scripts/conversor_sia/sia.py --lote N [--prioridade P]   # converte as N primeiras pendentes do SIA
-  opções: --forcar (sobrescreve arquivo existente), --so-baixar
+  opções: --forcar (sobrescreve arquivo existente), --so-baixar (preenche o cache sem converter)
 
 O resultado é um RASCUNHO: as tags e a seção "Relação com outras normas" saem automáticas e precisam de revisão,
 e o texto do SIA é uma redigitação (não é a publicação oficial; conferir com o DIOE quando houver link).
 Depois de converter: python scripts/validar.py e revisão do relatório.
 """
+from pathlib import Path
+
 import csv, html, os, re, sys, collections, unicodedata, urllib.request
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -61,12 +63,20 @@ def baixar(link):
     if not os.path.exists(f):
         req = urllib.request.Request(link, headers={'User-Agent': 'Mozilla/5.0 (base-legislacao)'})
         with urllib.request.urlopen(req, timeout=60) as r:
-            open(f, 'wb').write(r.read())
-    raw = open(f, 'rb').read()
+            raw = r.read()
+    else:
+        with open(f, 'rb') as entrada:
+            raw = entrada.read()
     try:
-        return raw.decode('utf-8')
+        pagina = raw.decode('utf-8')
     except UnicodeDecodeError:
-        return raw.decode('cp1252', errors='replace')
+        pagina = raw.decode('cp1252', errors='replace')
+    if not campos(pagina)['linhas']:
+        raise ValueError(f'SIA {m.group(1)} sem texto no campo Documento (verifique a resposta e o cache {f})')
+    if not os.path.exists(f):
+        with open(f, 'wb') as saida:
+            saida.write(raw)
+    return pagina
 
 
 def _limpa(cel):
@@ -135,7 +145,7 @@ DATA = (r'(?:\s*,?\s*(?:de\s+)?\d{1,2}\s*[º°o]?\s*(?:de\s+)?,?\s*(?:' + RE_MES
         r'|\s*,?\s*de\s+(?P<ano4>\d{4})(?!\d))')
 RE_CIT = re.compile(
     r'(?P<tipo>Lei Complementar|Lei|Decreto\s?-?\s?Lei|Decreto|Resolu[çc][ãa]o|Portaria|Instru[çc][ãa]o Normativa)'
-    r'(?P<qual>(?:\s+Conjunta)?(?:\s+(?:Estadual|Federal|CONAMA|SEMA|CEMA|CERH|SEDEST|IAP|IAT|SUDERHSA|SUREHMA|IBAMA|ICMBio|MMA|'
+    r'(?P<qual>(?:\s+Conjunta)?(?:\s+(?:Estadual|Federal|CONAMA|SEMA|CEMA/PR|CEMA|CERH|SEDEST|IAP/GP|IAP|IAT|SUDERHSA|SUREHMA|IBAMA|ICMBio|MMA|'
     r'SEMA/IAP|IAP/SEMA|SEMA/IAP/IBAMA))*)'
     r'\s*(?:n[º°o]s?\.?\s*|N[º°o]\.?\s*|n\.[º°o]\.?\s*|nº\s*)?(?P<num>\d{1,3}(?:\.\s?\d{3})+|\d{1,5})(?![\d.]\d)'
     r'(?P<data>' + DATA + r')?', re.I)
@@ -179,10 +189,10 @@ def alvo_citacao(m, tipo_proprio):
         # os estaduais do PR ficaram abaixo disso até os anos 2000)
         pref = 'decreto-federal' if 'federal' in qual or ('estadual' not in qual and num >= 50000 and ano >= 1964) else 'decreto-estadual'
     elif tipo == 'resolucao':
-        q = qual.split()[0] if qual else ''
+        q = 'cema' if qual == 'cema/pr' else (qual.split()[0] if qual else '')
         pref = QUAL_PREF.get(q.split('/')[0]) if '/' not in q else None
     elif tipo == 'portaria':
-        if 'iap' in qual and '/' not in qual:
+        if qual == 'iap/gp' or ('iap' in qual and '/' not in qual):
             pref = 'portaria-iat' if ano >= 2020 else 'portaria-iap'
         elif 'iat' in qual:
             pref = 'portaria-iat'
@@ -226,7 +236,7 @@ RE_TITULO = re.compile(r'^(PORTARIA|RESOLU|DECRETO|LEI|INSTRU)', re.I)
 RE_PREAMB = re.compile(r'\b(no uso d|usando d|nos termos d|com fundamento n|tendo em vista o dispost|'
                        r'considerando o que (disp|consta))|^(O|A)\s+(DIRETOR|Diretor|SECRET|Secret|GOVERNADOR|Governador|PRESIDENTE|Presidente|'
                        r'SUPERINTENDENTE|Superintendente|CONSELHO|Conselho|ASSEMBL)', re.I)
-RE_CONS = re.compile(r'^Considerando\b', re.I)
+RE_CONS = re.compile(r'^(?:Considerando\b|[•·ü]\s+|v\s+CONSIDERANDO\b|§\s+[AO]\s+Resolução\b)', re.I)
 RE_RESOLVE = re.compile(r'^(R\s?E\s?S\s?O\s?L\s?V\s?E|D\s?E\s?C\s?R\s?E\s?T\s?A|DETERMINA|PORTARIA|RESOLVEM?)\s*[:.]?\s*$', re.I)
 RE_RESOLVE_INI = re.compile(r'^(RESOLVE|DECRETA|DETERMINA)\s*[:.]?\s*', re.I)
 RE_DIVISAO = re.compile(r'^(CAP[ÍI]TULO|T[ÍI]TULO|SE[ÇC][ÃA]O)\s+[IVXLC\d]+\b')   # 1º capítulo logo após o preâmbulo
@@ -238,8 +248,12 @@ ORDINAL_PAR = {'primeiro': 1, 'segundo': 2, 'terceiro': 3, 'quarto': 4, 'quinto'
 
 
 def dividir(linhas):
-    ln = list(linhas)
-    notas = []
+    ln, notas = [], []
+    for linha in linhas:
+        if re.fullmatch(r'Continuação da Portaria .{1,180}fl\.\s*\d+\.?', linha, re.I):
+            notas.append(f'Linha do SIA omitida por ser cabeçalho de página: "{linha}".')
+        else:
+            ln.append(linha)
     titulo = ''
     if ln and RE_TITULO.match(ln[0]) and not RE_ART_ANY.match(ln[0]):
         titulo = ln.pop(0)
@@ -287,6 +301,11 @@ def dividir(linhas):
         mm = RE_RESOLVE_INI.match(ln[0])
         resolve = mm.group(0).strip()
         ln[0] = ln[0][mm.end():]
+    if preambulo and not resolve:
+        final = re.search(r'\bRESOLVE\s*:\s*$', preambulo[-1])
+        if final:
+            resolve = final.group().strip()
+            preambulo[-1] = preambulo[-1][:final.start()].rstrip()
     # cauda: fecho ("Curitiba, ...", "Palácio ...") e assinaturas; depois delas pode vir um anexo com artigos
     # (Regulamento, Regimento) aprovado pelo ato
     i_art = next((i for i, l in enumerate(ln) if RE_ART_ANY.match(l)), 0)
@@ -312,7 +331,7 @@ def dividir(linhas):
         while j > 0:
             l = ln[j - 1]
             curta = len(l) < 140 and not re.search(r'[.;:]$', l) and not RE_MARC.match(l)
-            if RE_FECHO.match(l) or curta:
+            if RE_FECHO.match(l) or curta or re.match(r'^Diretor Presidente do Instituto Ambiental do Paraná\s*\.$', l):
                 j -= 1
                 continue
             break
@@ -357,7 +376,10 @@ def preparar_corpo(corpo, notas):
         if m and m.start() > 10:
             quebrado += [l[:m.start()].rstrip(), l[m.end():]]
         else:
-            quebrado.append(l)
+            partes = re.split(r'(?<=;)(?=[a-z]\.\s+)', l) if re.match(r'^[a-z]\.\s+', l) else [l]
+            if len(partes) > 1:
+                notas.append(f'{len(partes)} alíneas na mesma linha do SIA foram separadas.')
+            quebrado.extend(partes)
     limpas = []
     for l in quebrado:
         if re.fullmatch(r'\S*[/\\]\S*\.(docx?|rtf|pdf|odt)\.?', l.strip(), re.I):
@@ -402,6 +424,9 @@ def preparar_corpo(corpo, notas):
         else:
             unidas.append(l)
     for l in unidas:
+        if re.match(r'^§\s*[úu]nico\b', l, re.I):
+            l = re.sub(r'^§\s*[úu]nico\s*[-–—:.]?\s*', 'Parágrafo único - ', l, flags=re.I)
+            notas.append('O marcador "§ Único" do SIA foi padronizado como "Parágrafo único".')
         m = re.match(r'^(?:Par[áa]grafo|§)\s*[úu]nico\s*[-–—:.]?\s*', l, re.I)
         if m and not l.startswith('Parágrafo único'):
             l = 'Parágrafo único - ' + l[m.end():]
@@ -425,7 +450,7 @@ def preparar_corpo(corpo, notas):
             sem_art += 1
         l = re.sub(r'^(§\s*\d+\s*[º°o]?)\s*[-–—](?![A-Z]{1,2}\s)\s*', r'\1 ', l)   # "§ 3º-A" fica
         mi = re.match(r'^([IVXLCl]+)(?:\.\s*(?=[A-Za-zÀ-ú0-9])|\s+(?=[A-ZÀ-Ú][a-zà-ú]))', l)
-        if mi and re.fullmatch(r'M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})', mi.group(1).replace('l', 'I')):
+        if mi and mi.group(1) != 'l' and re.fullmatch(r'M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})', mi.group(1).replace('l', 'I')):
             l = mi.group(1).replace('l', 'I') + ' - ' + l[mi.end():]
             inc_ponto += 1
         if re.match(r'^[a-z]\.\s+\S', l):
@@ -470,7 +495,7 @@ def _sa(s):
 def vocab_tags():
     f = os.path.join(RAIZ, 'tags.md')
     out = {}
-    for m in re.finditer(r'^\| `#([a-z0-9-]+)` \| (\d+) \|', open(f, encoding='utf-8').read(), re.M):
+    for m in re.finditer(r'^\| `#([a-z0-9-]+)` \| (\d+) \|', Path(f).read_text(encoding='utf-8'), re.M):
         out[m.group(1)] = int(m.group(2))
     return out
 
@@ -521,7 +546,7 @@ def relacoes_reciprocas(arquivo):
     for f in os.listdir(pasta):
         if not f.endswith('.md') or f[:-3] == arquivo:
             continue
-        head = open(os.path.join(pasta, f), encoding='utf-8').read().split('\n---\n', 1)[0]
+        head = Path(pasta, f).read_text(encoding='utf-8').split('\n---\n', 1)[0]
         for campo, recip in rec.items():
             mm = re.search(rf'^{campo}: (.*)$', head, re.M)
             if mm and f'[[{arquivo}]]' in mm.group(1):
@@ -601,6 +626,12 @@ def converter(item, forcar=False):
     num = str(int(re.sub(r'\D', '', c['numero']) or re.search(r'-(\d+)-\d{4}$', arquivo).group(1)))
     data = iso(c['data']) or item.get('data', '')
     ano = arquivo.rsplit('-', 1)[1]
+    if not data:
+        dt = re.search(r'(\d{1,2})\s+de\s+(' + RE_MES + r')\s+de\s+' + ano + r'\b', d['titulo'].lower())
+        if dt:
+            mes = MESES.index(dt[2].replace('marco', 'março')) + 1
+            data = f'{ano}-{mes:02}-{int(dt[1]):02}'
+            notas.append('Data de assinatura extraída do título do ato no SIA.')
     pub = iso(c['data_pub'])
     rot = ROTULO.get(pref, pref)
     titulo = f'{rot} nº {num}, de {data_extenso(data)}' if data else f'{rot} nº {num}/{ano}'
@@ -618,6 +649,12 @@ def converter(item, forcar=False):
         ementa = c['ementa_sia']
         ementa_nota = ' (sem ementa no texto; ementa do cadastro do SIA)'
         rev.append('ementa tirada do cadastro do SIA (o texto não traz ementa): conferir se resume o ato')
+    if not ementa:
+        rev.append('ementa ausente no texto e no cadastro do SIA')
+    elif re.match(r'^PORTARIA\s+(?:GABINETE$|(?:IAP|IAT)\s+N[º°])', ementa, re.I):
+        rev.append('ementa contém apenas identificação do ato ou gabinete: conferir')
+    elif re.search(r'(?:\.{3}|…)\s*$', ementa) or (not d['ementa_txt'] and len(ementa) >= 180 and ementa[-1].isalpha()):
+        rev.append('ementa possivelmente truncada: conferir o final na publicação')
 
     texto_total = ' '.join(c['linhas'])
     situacao = 'vigente'
@@ -642,11 +679,20 @@ def converter(item, forcar=False):
 
     # relações
     revoga = set()
-    for m in re.finditer(r'[Rr]evoga(?:-se|m-se|das?|dos?|r)?\b[^.;]{0,200}', texto_total):
+    for m in re.finditer(r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)){0,200}', texto_total, re.I):
         for mm in RE_CIT.finditer(m.group(0)):
             sl = alvo_citacao(mm, pref)
             if sl and sl != arquivo:
                 revoga.add(sl)
+        # Listas do tipo "Portarias IAP nos. 046/06, 060/06 e 097/06".
+        lista = re.search(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(?:n[º°o]s?\.?\s*)?'
+                          r'(\d+/\d{2,4}(?:(?:,\s*|\s+e\s+)\d+/\d{2,4})*)', m[0], re.I)
+        if lista:
+            for ref in re.findall(r'\d+/\d{2,4}', lista[2]):
+                cit = RE_CIT.fullmatch(f'Portaria {lista[1] or ""} {ref}')
+                sl = alvo_citacao(cit, pref) if cit else None
+                if sl and sl != arquivo:
+                    revoga.add(sl)
     altera = set()
     def _alts(n):
         if getattr(n, 'alts', None):
@@ -665,7 +711,7 @@ def converter(item, forcar=False):
         rev.append('altera ' + ', '.join(sorted(altera)) + ': se a norma alterada estiver na base, compilar a nova redação nela e preencher alterado_por')
     if revoga:
         rev.append('revoga ' + ', '.join(sorted(revoga)) + ' (detectado pelo texto "revoga..."): conferir e, se a norma revogada estiver na base, atualizá-la (situacao/revogado_por)')
-    if re.search(r'revogad[ao]s? as disposi|demais disposi[cç][õo]es em contr', texto_total, re.I):
+    if re.search(r'revogad[ao]s?,? as (?:demais )?disposi|demais disposi[cç][õo]es em contr', texto_total, re.I):
         rev.append('cláusula de revogação genérica ("revogadas as disposições em contrário"): sinalizar revogação tácita, se houver')
     rec = relacoes_reciprocas(arquivo)
     # observação do SIA: "Revogada pela Portaria ...", "Alterada pela ..."
@@ -711,10 +757,15 @@ def converter(item, forcar=False):
         fim.append('- Revoga, segundo o próprio texto: ' + ', '.join(f'[[{x}]]' for x in sorted(revoga)) + '.')
     if not obs and not revoga:
         fim.append('- Sem observações no cadastro do SIA.')
+    complemento = item.get('link_pdf', '').strip()
+    if complemento == item['link']:
+        complemento = ''
+    rotulo = ('publicação no Diário Oficial do Estado' if re.match(r'https?://(?:www\.)?dioe\.pr\.gov\.br/', complemento, re.I)
+              else 'link complementar da fila')
     fim += ['', '## Notas de transcrição {#notas-transcricao}', '',
             f'Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consulta de atos normativos ({item["link"]}). '
             'O texto do SIA é digitado no sistema e não é a publicação oficial'
-            + (f'; publicação no Diário Oficial do Estado: {item["link_pdf"]}' if item.get('link_pdf') else '') + '.', '',
+            + (f'; {rotulo}: {complemento}' if complemento else '') + '.', '',
             f'- Convertido automaticamente pelo `scripts/conversor_sia/sia.py`{ementa_nota}.']
     if d['titulo']:
         fim.append(f'- Título no SIA: "{d["titulo"]}".')
@@ -728,7 +779,7 @@ def converter(item, forcar=False):
     if outros:
         fim.append('- Conferência automática do parser: ' + '; '.join(outros) + '.')
 
-    if re.search(r'\(?Anexo\s+[IVX\d]+\)?|\bAnexo (único|que integra)', ' '.join(corpo)) and not d['anexo_corpo']:
+    if re.search(r'\banexos?\s+(?:[ivxlcdm]+|\d+|[úu]nico|que integra)\b(?!\s+d[ao]\s+(?:Resolução|Lei|Decreto|Portaria)\b)', ' '.join(corpo), re.I) and not d['anexo_corpo']:
         rev.append('o texto cita anexo, mas o SIA não traz anexo: buscar no DIOE e marcar #anexo-pendente se for o caso')
         fim.insert(fim.index('## Notas de transcrição {#notas-transcricao}') + 4, '- O texto cita anexo(s) que não constam do SIA (não transcritos).')
     corpo_total = corpo_md + '\n'.join(fim)
@@ -741,7 +792,7 @@ def converter(item, forcar=False):
     md = '\n'.join(cabecalho + fm2 + [f'# {titulo} {{#{arquivo}}}', '', f'> **Ementa{ementa_nota and " (cadastro do SIA)"}:** {L(ementa)}', '', '']) \
         + corpo_md + '\n' + '\n'.join(fim) + '\n'
     md = re.sub(r'\n{3,}', '\n\n', md)
-    open(destino, 'w', encoding='utf-8').write(md)
+    Path(destino).write_text(md, encoding='utf-8')
 
     # relatório
     if narts == 0:
@@ -767,7 +818,7 @@ def converter(item, forcar=False):
     if falta:
         rev.append('palavras do SIA ausentes no Markdown: ' + ', '.join(f'{w}×{n}' for w, n in falta.most_common(15)))
     os.makedirs(CACHE, exist_ok=True)
-    open(os.path.join(CACHE, f'{arquivo}.log.txt'), 'w', encoding='utf-8').write('\n'.join(rev) + '\n')
+    Path(CACHE, f'{arquivo}.log.txt').write_text('\n'.join(rev) + '\n', encoding='utf-8')
     return rev
 
 
@@ -793,7 +844,8 @@ def marcar(arqs, situacao, lote, responsavel='claude'):
 if __name__ == '__main__':
     args = sys.argv[1:]
     forcar = '--forcar' in args
-    args = [a for a in args if a != '--forcar']
+    so_baixar = '--so-baixar' in args
+    args = [a for a in args if a not in ('--forcar', '--so-baixar')]
     rows = ler_fila()
     if args and args[0] == '--lote':
         n = int(args[1])
@@ -802,10 +854,18 @@ if __name__ == '__main__':
                 and r['esfera'] == 'estadual' and (prio is None or r['prioridade'] == prio)][:n]
     else:
         alvo = [r for r in rows if r['arquivo'] in args]
+    falhas = 0
     for r in alvo:
         try:
+            if so_baixar:
+                baixar(r['link'])
+                print(f'{r["arquivo"]}: em cache')
+                continue
             rv = converter(r, forcar)
             if rv:
                 print(f'== {r["arquivo"]}\n  ' + '\n  '.join(rv))
         except Exception as e:  # segue o lote; o erro vai para a revisão
+            falhas += 1
             print(f'== {r["arquivo"]}: ERRO {type(e).__name__}: {e}')
+    if falhas:
+        sys.exit(f'{falhas} falha(s) em {len(alvo)} ato(s) do SIA')
