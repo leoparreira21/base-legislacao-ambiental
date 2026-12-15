@@ -259,7 +259,7 @@ RE_ORDINAL_PAR = re.compile(r'^Par[áa]grafo\s+(' +
 def dividir(linhas):
     ln, notas = [], []
     for linha in linhas:
-        if re.fullmatch(r'Continuação da Portaria .{1,180}fl\.?\s*\d+\.?', linha, re.I):
+        if re.fullmatch(r'Continuação (?:da )?Portaria\s+.{1,180}(?:fl\.?\s*\d+\.?|\.{4,})', linha, re.I):
             notas.append(f'Linha do SIA omitida por ser cabeçalho de página: "{linha}".')
         else:
             ln.append(linha)

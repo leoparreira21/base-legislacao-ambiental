@@ -18333,6 +18333,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-157-2005",
+"norma": "Portaria IAP nº 157/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Normatiza o uso de espécies arbóreas exóticas na Reserva Legal.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica": "",
+"reserva-legal": ""
+}
+},
+{
 "arquivo": "portaria-iap-157-2011",
 "norma": "Portaria IAP nº 157/2011",
 "tipo": "portaria",
@@ -18399,6 +18414,94 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-160-2008",
+"norma": "Portaria IAP nº 160/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Regulamenta a Resolução SEMA/PR nº 51/2008 quanto aos procedimentos para despalha da cana-de-açúcar no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cana-de-acucar": ""
+}
+},
+{
+"arquivo": "portaria-iap-160-2018",
+"norma": "Portaria IAP nº 160/2018",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2018,
+"ementa": "Estabelecer o valor da contribuição do ingresso/taxa de visitação na Unidade de Conservação, para a caminhada noturna",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-163-2005",
+"norma": "Portaria IAP nº 163/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Estabelece critérios normativos para emissão de autorização florestal - modalidade estágio sucessional inicial e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"vegetacao-nativa": ""
+}
+},
+{
+"arquivo": "portaria-iap-163-2008",
+"norma": "Portaria IAP nº 163/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Estabelece conceitos e critérios para o trâmite de processos administrativos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iap-165-2011",
+"norma": "Portaria IAP nº 165/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Altera o Plano de Manejo da Escarpa Devoniana",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"ogm": "",
+"plano-manejo": ""
+}
+},
+{
+"arquivo": "portaria-iap-165-2015",
+"norma": "Portaria IAP nº 165/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Estabelece critérios para o licenciamento ambiental simplificado de empreendimentos habitacionais de interesse social.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"habitacao": "",
+"licenciamento-ambiental": ""
+}
+},
+{
 "arquivo": "portaria-iap-166-2008",
 "norma": "Portaria IAP nº 166/2008",
 "tipo": "portaria",
@@ -18414,6 +18517,162 @@ window.CATALOGO_NORMAS = [
 "licenca-previa": "",
 "licenciamento-ambiental": "",
 "taxa-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-167-2012",
+"norma": "Portaria IAP nº 167/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Barracões para Triagem de Resíduos Sólidos Urbanos Não Perigosos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"residuo-solido-urbano": "",
+"estudos ambientais específicos": "art2_cpt_inc1",
+"fonte de poluição": "art2_cpt_inc2",
+"licenciamento ambiental": "art2_cpt_inc3",
+"licença ambiental": "art2_cpt_inc4",
+"barracão de triagem de resíduos sólidos não perigosos": "art2_cpt_inc5"
+}
+},
+{
+"arquivo": "portaria-iap-168-2005",
+"norma": "Portaria IAP nº 168/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Torna sem efeito a Portaria IAP nº 161, de 21 de outubro de 2005.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-169-2004",
+"norma": "Portaria IAP nº 169/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Proíbe pesca, coleta, práticas desportivas e outros usos da água nos trechos de rios que especifica.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-169-2005",
+"norma": "Portaria IAP nº 169/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Torna sem efeito a Portaria IAP nº 162, de 21 de outubro de 2005.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-17-2007",
+"norma": "Portaria IAP nº 17/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Normatiza o desenvolvimento de pesquisa científica em Unidades de Conservação Estaduais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesquisa-cientifica": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-17-2009",
+"norma": "Portaria IAP nº 17/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Proibe a entrada de animais domésticos não cadastrados, na Ilha do Mel.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": ""
+}
+},
+{
+"arquivo": "portaria-iap-170-2006",
+"norma": "Portaria IAP nº 170/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento ambiental para o uso e ocupação do solo da área de entorno dos reservatórios das Usinas Hidrelétricas Canoas I e II.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-171-2005",
+"norma": "Portaria IAP nº 171/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Proíbe por tempo indeterminado a pesca, a coleta e outros usos da água em trecho do rio Pai João.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-171-2016",
+"norma": "Portaria IAP nº 171/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Define as siglas das unidades da estrutura organizacional básica do IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-171-2019",
+"norma": "Portaria IAP nº 171/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Revogar os efeitos da Portaria IAP nº 306/2018.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-172-2015",
+"norma": "Portaria IAP nº 172/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "O Conselho Consultivo do Parque Estadual Mata dos Godoy passa a ter a seguinte composição:",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conselho-consultivo": "",
+"unidade-conservacao": ""
 }
 },
 {

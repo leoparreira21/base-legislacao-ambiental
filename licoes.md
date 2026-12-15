@@ -719,3 +719,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - O conversor agora aceita a forma “§ Paragrafo Único” e reconhece “ARTIGO” em maiúsculas. Na Portaria IAP 157/2003, isso deixou o último artigo fora do corpo do anterior.
 - Os anexos da Portaria IAP 146/2006 renderam dois quadros de Salto Caxias. No segundo, células qualificadas como “PE (só para COPEL)” ficam inteiras. A ficha não confirma a data de publicação. Separa-se também o parecer técnico no fecho da 152/2002, cujos anexos constam apenas como títulos.
 - Na tabela de renovação do SISPASS da Portaria IAP 148/2014, as duas primeiras faixas se sobrepõem em cinco pássaros também no Diário Oficial. A tabela foi mantida com o valor publicado em ambas as linhas.
+
+## Lote cx-012 do SIA
+
+- O conversor reconhece cabeçalhos de continuação com ou sem “da” e com linha pontilhada no lugar do número da folha. Isso retirou cabeçalhos do corpo das Portarias IAP 17/2009 e 167/2012. O art. 3º repetido na 17/2009 está na ficha e foi preservado.
+- Os anexos de despalha, pesquisa científica, triagem de resíduos e siglas do IAP foram repostos depois da assinatura. Na 167/2012, sete formulários e modelos estavam incorporados ao art. 16 na conversão. No Anexo I da 170/2006, o SIA fornece quatro valores para cinco cabeçalhos, por isso a transcrição conserva a ordem das células sem atribuí-las a zonas.
+- A confirmação da publicação no DIOE recuperou datas omitidas das Portarias 167/2012, 171/2016, 160/2018 e 171/2019. O link da última página de 12/07/2018 cadastrado na ficha da 117/2010 de fato pertence à Portaria 160/2018.
