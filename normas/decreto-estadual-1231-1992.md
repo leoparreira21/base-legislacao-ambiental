@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-99274-1990]]", "[[lei-federal-7804-1989]]"]
+cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-7804-1989]]"]
 tags: [apa, unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1741); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -26,7 +26,7 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1741); texto digitado n
 
 > **Ementa (cadastro do SIA):** DECLARAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL PARA ASSEGURAR A PROTEÇÃO DO LIMITE NATURAL ENTRE OS PLANALTOS PARANAENSE E LOCAIS DE BELEZA CÊNICA E DE VESTÍGIOS ARQUEOLÓGICOS E PRÉ-HISTÓRICOS...
 
-**Preâmbulo** {#preambulo} O GOVERNADOR DOESTADO DO PARANÁ, no uso das atribuições que lhe confere o art. 87, item V, da Constituição Estadual e com base nas Leis Federais nºs 6.902, de 27 de abril de 1981 e 6.938, de 31 de agosto de 1981, com as alterações da [[lei-federal-7804-1989|Lei nº 7.804, de 18 de julho de 1989]] e no [[decreto-estadual-99274-1990|Decreto nº 99.274, de 06 de junho de 1990]],
+**Preâmbulo** {#preambulo} O GOVERNADOR DOESTADO DO PARANÁ, no uso das atribuições que lhe confere o art. 87, item V, da Constituição Estadual e com base nas Leis Federais nºs 6.902, de 27 de abril de 1981 e 6.938, de 31 de agosto de 1981, com as alterações da [[lei-federal-7804-1989|Lei nº 7.804, de 18 de julho de 1989]] e no [[decreto-federal-99274-1990|Decreto nº 99.274, de 06 de junho de 1990]],
 
 D E C R E T A :
 

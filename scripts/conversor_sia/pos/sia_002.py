@@ -145,7 +145,7 @@ USO = {  # arquivo: (uso, ambito, motivo)
     'decreto-estadual-1940-1996': ('ambos', 'reposicao florestal | serflor | consumo de materia-prima florestal', 'setorial em ambitos.json'),
     'decreto-estadual-2139-1996': ('norma', 'parque estadual bosque das araucarias | uniao da vitoria', 'incluída na conversão'),
     'decreto-estadual-2200-2000': ('norma', 'apa do irai | zoneamento ecologico-economico da apa do irai', 'incluída na conversão'),
-    'decreto-estadual-225-1995': ('dispositivo', '', 'padrão: fora de ambitos.json (transversal)'),
+    # decreto-estadual-225-1995: descartado por Leo (cargos em comissão do IAP)
     'decreto-estadual-2320-1993': ('dispositivo', '', 'padrão: fora de ambitos.json (transversal)'),
     'decreto-estadual-2322-2000': ('norma', 'parque estadual do rio guarani | tres barras do parana', 'incluída na conversão'),
     'decreto-estadual-2375-2000': ('norma', 'apa do rio verde | araucaria | campo largo', 'incluída na conversão'),

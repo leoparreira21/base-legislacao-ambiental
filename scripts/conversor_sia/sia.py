@@ -105,9 +105,9 @@ def data_extenso(d):
 
 
 # ------------------------------------------------------------------ links
-FED_LEI = [(1934, 1), (1965, 4771), (1979, 6766), (1981, 6938), (1988, 7661), (1991, 8171), (1994, 8847), (1998, 9605),
+FED_LEI = [(1934, 1), (1965, 4771), (1973, 5869), (1979, 6766), (1981, 6938), (1988, 7661), (1991, 8171), (1994, 8847), (1998, 9605),
            (2000, 9985), (2006, 11428), (2010, 12305), (2012, 12651), (2016, 13303), (2021, 14133), (2025, 15190), (2027, 15400)]
-PR_LEI = [(1950, 1), (1984, 8014), (1992, 10066), (1995, 11054), (1999, 12726), (2002, 13448), (2006, 15001), (2009, 16346),
+PR_LEI = [(1950, 1), (1953, 1292), (1972, 6316), (1979, 7109), (1984, 8014), (1992, 10066), (1995, 11054), (1999, 12726), (2002, 13448), (2006, 15001), (2009, 16346),
           (2014, 18295), (2019, 20070), (2024, 22252), (2025, 22830), (2027, 23500)]
 
 
@@ -167,7 +167,9 @@ def alvo_citacao(m, tipo_proprio):
     elif tipo == 'decreto-lei':
         pref = 'decreto-lei-federal'
     elif tipo == 'decreto':
-        pref = 'decreto-federal' if 'federal' in qual else 'decreto-estadual'
+        # sem qualificação: estadual, salvo numeração federal (de 1964 em diante os decretos federais passam de 50.000;
+        # os estaduais do PR ficaram abaixo disso até os anos 2000)
+        pref = 'decreto-federal' if 'federal' in qual or ('estadual' not in qual and num >= 50000 and ano >= 1964) else 'decreto-estadual'
     elif tipo == 'resolucao':
         q = qual.split()[0] if qual else ''
         pref = QUAL_PREF.get(q.split('/')[0]) if '/' not in q else None
@@ -354,6 +356,32 @@ def preparar_corpo(corpo, notas):
             notas.append(f'Anotação do SIA intercalada no texto, não faz parte do ato, retirada do corpo: "{l.strip()}".')
             continue
         limpas.append(l)
+    # nova redação sem aspas: depois de "... com a seguinte redação:", tudo até o próximo artigo do próprio ato
+    # vai entre aspas, para virar bloco de citação (alteração de outra norma)
+    host = 0
+    i = 0
+    sem_aspas = 0
+    while i < len(limpas):
+        ma = re.match(r'^Art\.?\s*(\d+)', limpas[i])
+        if ma and int(ma.group(1)) == host + 1:
+            host += 1
+        if (re.search(r'(seguinte|nova)\s+reda[çc][ãa]o\s*:\s*$', limpas[i], re.I) and i + 1 < len(limpas)
+                and not re.match(r'^\s*[“"]', limpas[i + 1])):
+            j = i + 1
+            while j < len(limpas):
+                mj = re.match(r'^Art\.?\s*(\d+)', limpas[j])
+                if mj and int(mj.group(1)) == host + 1:
+                    break
+                j += 1
+            if j > i + 1:
+                limpas[i + 1] = '“' + limpas[i + 1]
+                limpas[j - 1] = limpas[j - 1] + '”'
+                sem_aspas += 1
+            i = j
+            continue
+        i += 1
+    if sem_aspas:
+        notas.append(f'{sem_aspas} nova(s) redação(ões) sem aspas no SIA, depois de "seguinte redação:": o trecho até o artigo seguinte do ato foi tratado como citação.')
     unidas = []
     for l in limpas:   # linha partida no meio da frase (quebra de linha do SIA): começa em minúscula e a anterior não fecha frase
         if unidas and re.match(r'^[a-zà-ú]', l) and not re.match(r'^[a-z]\)|^[a-z]\.\s', l) and not re.search(r'[.;:!?]["”]?$', unidas[-1]):

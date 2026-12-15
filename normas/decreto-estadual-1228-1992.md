@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-99274-1990]]", "[[lei-federal-7804-1990]]"]
+cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-7804-1989]]"]
 tags: [apa, manancial, mata-atlantica, unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1740); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -26,7 +26,7 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1740); texto digitado n
 
 > **Ementa (cadastro do SIA):** DECLARAÇÃO DE ÁREA DE PROTEÇÃO AMBIENTAL ESTADUAL, DENOMINADA GUARAQUEÇABA ,LOCALIZADA NO MUNICÍPIO DE GUARAQUEÇABA ,COM O OBJETIVO DE ASSEGURAR A PROTEÇÃO DE ÁREA REPRESENTATIVA DA FLORESTA ATLÂNTICA
 
-**Preâmbulo** {#preambulo} O GOVERNADOR DO ESTADO DO PARANÁ, no uso das atribuições que lhe são conferidas pelo art. 87, item V, da Constituição Estadual e com base nas Leis Federais nºs 6.902, de 17 de abril de 1981 e 6.938, de 31 de agosto de 1981, com as alterações da [[lei-federal-7804-1990|Lei nº 7.804, de 18 de julho de 1990]] e no [[decreto-estadual-99274-1990|Decreto nº 99.274, de 06 de junho de 1990]],
+**Preâmbulo** {#preambulo} O GOVERNADOR DO ESTADO DO PARANÁ, no uso das atribuições que lhe são conferidas pelo art. 87, item V, da Constituição Estadual e com base nas Leis Federais nºs 6.902, de 17 de abril de 1981 e 6.938, de 31 de agosto de 1981, com as alterações da [[lei-federal-7804-1989|Lei nº 7.804, de 18 de julho de 1990]] e no [[decreto-federal-99274-1990|Decreto nº 99.274, de 06 de junho de 1990]],
 
 D E C R E T A :
 
@@ -103,3 +103,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Título no SIA: "DECRETO Nº 1228 - 27/03/92".
 - Indicação de publicação no SIA, antes do preâmbulo: "Publicado no Diário Oficial Nº 3732 de 30/03/92".
 - 1 parágrafo(s) sem marcador de dispositivo foram unidos ao dispositivo anterior (listas, quadros, títulos internos).
+- Data errada no original: "Lei nº 7.804, de 18 de julho de 1990". A Lei Federal nº 7.804 é de 18 de julho de 1989; o link aponta para ela.

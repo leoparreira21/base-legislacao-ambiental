@@ -380,18 +380,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "decreto-estadual-225-1995",
-"norma": "Decreto Estadual nº 225/1995",
-"tipo": "decreto",
-"esfera": "estadual",
-"orgao": "Governo do Estado do Paraná",
-"ano": 1995,
-"ementa": "Altera na forma do Anexo, cargos de provimento em comissão integrantes da estrutura organizacional do IAP.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "decreto-estadual-2320-1993",
 "norma": "Decreto Estadual nº 2320/1993",
 "tipo": "decreto",
@@ -631,6 +619,277 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "comercializacao": "",
 "planta-medicinal": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4229-2001",
+"norma": "Decreto Estadual nº 4229/2001",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2001,
+"ementa": "Cria a ESTAÇÃO ECOLÓGICA DO RIO DOS TOUROS",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4230-2001",
+"norma": "Decreto Estadual nº 4230/2001",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2001,
+"ementa": "Cria a ESTAÇÃO ECOLÓGICA DE FERNANDES PINHEIRO",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4404-1988",
+"norma": "Decreto Estadual nº 4404/1988",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1988,
+"ementa": "CRIA A FLORESTA ESTADUAL METROPOLITANA, NO MUNICÍPIO E COMARCA DE PIRAQUARA...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4466-2001",
+"norma": "Decreto Estadual nº 4466/2001",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2001,
+"ementa": "Altera o Zoneamento do Uso e Ocupação do Solo da Unidade Territorial de Planejamento de Pinhais, criada pelo Decreto nº 808, de 31 de maio de 1999",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manancial": "",
+"parcelamento-solo": "",
+"regiao-metropolitana": "",
+"uso-solo": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4493-1998",
+"norma": "Decreto Estadual nº 4493/1998",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1998,
+"ementa": "Cria a Floresta Estadual do Palmito.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-457-1991",
+"norma": "Decreto Estadual nº 457/1991",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1991,
+"ementa": "CRIA O PARQUE ESTADUAL DO PENHASCO VERDE NO MUNICÍPIO E COMARCA DA SÃO JERÔNIMO DA SERRA ESTADO DO PARANÁ...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-458-1991",
+"norma": "Decreto Estadual nº 458/1991",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1991,
+"ementa": "DISPÔE SOBRE A CRIAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL LOCALIZADA NOS MUNICÍPIOS DE ALMIRANTE TAMANDARÉ, ARAUCÁRIA, CAMPO LARGO E CURITIBA",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"manancial": "",
+"regiao-metropolitana": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4800-1998",
+"norma": "Decreto Estadual nº 4800/1998",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1998,
+"ementa": "Cria o Parque Estadual das Araucárias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5063-2001",
+"norma": "Decreto Estadual nº 5063/2001",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2001,
+"ementa": "Altera e atualiza o Zoneamento Ecológico Econômico da Área de Proteção Ambiental denominada APA Estadual do Passaúna da Secretaria da Estado do Meio Ambiente e Recursos Hídricos - SEMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"area-urbana": "",
+"manancial": "",
+"regiao-metropolitana": "",
+"unidade-conservacao": "",
+"uso-solo": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5150-1989",
+"norma": "Decreto Estadual nº 5150/1989",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1989,
+"ementa": "CRIA DO PARQUE ESTADUAL MATA DOS GODOY...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5304-2002",
+"norma": "Decreto Estadual nº 5304/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Institui o Comitê das Bacias do Alto Iguaçu/ Alto Ribeira e designa seus integrantes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"bacia-hidrografica": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5506-2002",
+"norma": "Decreto Estadual nº 5506/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Cria o Parque Estadual da Ilha do Mel, localizado no município de Paranaguá.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5765-2002",
+"norma": "Decreto Estadual nº 5765/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Cria o Parque Estadual da Serra da Baitaca, localizado nos municípios de Quatro Barras e Piraquara.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5767-2002",
+"norma": "Decreto Estadual nº 5767/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Amplia a área do Parque Estadual de Vila Velha.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5768-2002",
+"norma": "Decreto Estadual nº 5768/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Amplia a área do Parque Estadual de Campinhos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5769-2002",
+"norma": "Decreto Estadual nº 5769/2002",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2002,
+"ementa": "Cria o Parque Estadual Pico Paraná, localizado nos municípios de Campina Grande do Sul e Antonina...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5894-1989",
+"norma": "Decreto Estadual nº 5894/1989",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1989,
+"ementa": "DISPÕE DE NOVA REDAÇÃO DADA AOS ARTIGOS 1º E 2º DO DECRETO ESTADUAL Nº 729, DE 27 DE JUNHO DE 1979...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-6314-2006",
+"norma": "Decreto Estadual nº 6314/2006",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2006,
+"ementa": "Dispõe sobre o Decreto Estadual nº809, de 31 de maio de 1999",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manancial": "",
+"parcelamento-solo": "",
+"regiao-metropolitana": "",
+"uso-solo": "",
+"zoneamento": ""
 }
 },
 {

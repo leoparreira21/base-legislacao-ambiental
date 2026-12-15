@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-99274-1990]]", "[[lei-federal-6902-1981]]"]
+cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6902-1981]]"]
 tags: [unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1739); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -26,7 +26,7 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1739); texto digitado n
 
 > **Ementa (cadastro do SIA):** CRIA DA ESTAÇÃO ECOLÓGICA DE GUARAGUAÇU, NO MUNICÍPIO DE PARANAGUÁ, COM A FINALIDADE DE PROTEÇÃO MÁXIMA PARA A ÁREA...
 
-**Preâmbulo** {#preambulo} O GOVERNADOR DO ESTADO DO PARANÁ, no uso das atribuições que lhe são conferidas pelo art. 87, item V, da Constituição Estadual e com base na [[lei-federal-6902-1981|Lei Federal nº 6.902, de 27 de abril de 1981]] e no [[decreto-estadual-99274-1990|Decreto nº 99.274, de 06 de junho de 1990]],
+**Preâmbulo** {#preambulo} O GOVERNADOR DO ESTADO DO PARANÁ, no uso das atribuições que lhe são conferidas pelo art. 87, item V, da Constituição Estadual e com base na [[lei-federal-6902-1981|Lei Federal nº 6.902, de 27 de abril de 1981]] e no [[decreto-federal-99274-1990|Decreto nº 99.274, de 06 de junho de 1990]],
 
 D E C R E T A :
 
