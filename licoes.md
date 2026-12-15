@@ -11,6 +11,8 @@
 
 - 2026-12-15, mudanças de design (pedido de Leo): toda alteração visual na biblioteca ou nas páginas precisa de prévia antes do commit. Fazer: recompilar, abrir `site/biblioteca.html` no Chromium do Playwright (`file://`, tema claro e escuro, `deviceScaleFactor: 2`), capturar os estados mudados (esperar ~400 ms após cliques por causa das transições CSS) e enviar as imagens ao usuário. O `pnpm install` e o Parcel alteram `biblioteca/.parcel-cache` (rastreado): restaurar com `git checkout -- biblioteca/.parcel-cache` antes do commit.
 
+- 2026-12-15, Motion na biblioteca (página de arquivo único): o `motion` padrão do Motion 15 carrega o recurso de layout por `import()` dinâmico, e o Parcel gerou arquivos à parte (`layout-fetched`, `drag-measure`) que o `html-inline` não embute. Fazer: usar `LazyMotion features={domMax}` com `m` e conferir que `dist/` tem um só `.js`. Para animar botões que somem, `AnimatePresence` em modo `popLayout` exige contêiner `relative` e cruza os botões que saem com os que deslizam; o modo padrão (sai no lugar, depois desliza) com a altura real animada por `ResizeObserver` ficou limpo. Capturas de tela não pegam transições de ~150 ms: gravar vídeo com `recordVideo` do Playwright e converter com `ffmpeg`.
+
 Armadilhas e contornos encontrados pelos agentes ao converter e atualizar normas. Leia antes de começar; acrescente ao encontrar atrito (ver "Comportamento Adaptativo" no CLAUDE.md).
 
 Formato: uma lição por item, com data, contexto e o que fazer.
