@@ -16,8 +16,8 @@ regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]"]
+revogado_por: ["[[portaria-iap-149-2008]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-149-2008]]"]
 tags: [avaliacao-ambiental-estrategica, licenciamento-ambiental]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=243); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -26,7 +26,7 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=243); texto digitado no
 
 > **Ementa:** Condiciona o licenciamento ambiental atinentes aos empreendimentos de Geração de Energia Hidrelétrica do Estado do Paraná, a realização de avaliação ambiental estratégica relativas às Bacias Hidrográficas.
 
-> **Situação:** A ficha do SIA marca o ato como revogado e não identifica o revogador.
+> **Situação:** Revogada expressamente pelo art. 3º da [[portaria-iap-149-2008#art3]].
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná - IAP, no uso das atribuições legais que lhe são conferidas pela [[lei-estadual-10066-1992|Lei nº 10.066, de 27 de julho de 1992]] e seu regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], [[lei-estadual-11352-1996|Lei nº 11.352, de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425, de 07 de janeiro de 2002]], combinado com o [[decreto-estadual-48-2003|Decreto n° 048, de 02 de janeiro de 2003]], e,
 

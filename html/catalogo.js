@@ -18037,6 +18037,252 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-iap-145-2005",
+"norma": "Portaria IAP nº 145/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Estabelece os critérios para classificação e descredenciamento de auditores para a realização de Auditoria Ambiental Compulsória, os critérios para a análise dos Relatórios de Auditorias Ambientais e Planos de Correção de Não Conformidades, em cumprimento a Lei Estadual nº 13.448/02, Decreto Estadual nº 2.076/03 e Portaria IAP nº 049/2005",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": ""
+}
+},
+{
+"arquivo": "portaria-iap-145-2015",
+"norma": "Portaria IAP nº 145/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Proceder o cancelamento da Dispensa de Licenciamento Ambiental Estadual",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"dispensa-licenciamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-146-2003",
+"norma": "Portaria IAP nº 146/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Aprova Manual de Fiscalização Ambiental elaborado pela equipe designada através da Portaria IAP n° 043/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-146-2006",
+"norma": "Portaria IAP nº 146/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE de Salto Caxias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-146-2011",
+"norma": "Portaria IAP nº 146/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Suspende a LO 9336 SPIELMANN E SPIELMANN LTDA",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenca-operacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-147-2005",
+"norma": "Portaria IAP nº 147/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Fica instituído no âmbito do Gabinete da Presidência do IAP a Coordenação de Representação dos Escritórios Regionais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-148-2014",
+"norma": "Portaria IAP nº 148/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Institui e Estabelece valores para a taxa de renovação do cadastro no SISPASS – Sistema de Gestão dos Criadores Amadoristas de Passeriformes Silvestres Nativos, no IAP. .",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"taxa-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-148-2016",
+"norma": "Portaria IAP nº 148/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Estabelece procedimentos internos para solicitações de viagem, comprovação de deslocamento, relatórios técnicos e prestação de contas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-149-2008",
+"norma": "Portaria IAP nº 149/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Possibilitar a análise de licenciamento ambiental de Pequenas Centrais Hidrelétricas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"avaliacao-ambiental-estrategica": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-151-2007",
+"norma": "Portaria IAP nº 151/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Aprovar o Plano de Manejo da Reserva Florestal do Pinhão.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-152-2002",
+"norma": "Portaria IAP nº 152/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Revoga Portaria IAP nº 036/2002 e demais disposições em contrário.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"balneabilidade": ""
+}
+},
+{
+"arquivo": "portaria-iap-152-2007",
+"norma": "Portaria IAP nº 152/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Aprovar o Plano de Manejo da Reserva Biológica de São Camilo .",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-152-2016",
+"norma": "Portaria IAP nº 152/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Disciplina a execução do licenciamento ambiental pelos municípios aprovados pelo Conselho Estadual do Meio Ambiente e o apoio do IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-153-2007",
+"norma": "Portaria IAP nº 153/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Aprovar o Plano de Manejo da Área de Relevante Interesse Ecológico da Cabeça do Cachorro.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-154-2003",
+"norma": "Portaria IAP nº 154/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Loteamentos e Condomínios nas Áreas de Entorno de Reservatórios de Hidrelétricas, Concessão de Licenciamento Ambiental em consonância com os Planos de Uso e Ocupação Aprovados e derroga a Portaria IAP nº 072/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"condominio": "",
+"licenciamento-ambiental": "",
+"parcelamento-solo": "",
+"reservatorio": ""
+}
+},
+{
+"arquivo": "portaria-iap-154-2007",
+"norma": "Portaria IAP nº 154/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Aprovar o Plano de Manejo da Estação Ecológica do Rio dos Touros.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-156-2006",
+"norma": "Portaria IAP nº 156/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Súmula: Institui a Zona de Amortecimento do Parque Estadual São Camilo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": "",
+"zona-amortecimento": ""
+}
+},
+{
 "arquivo": "portaria-iap-156-2009",
 "norma": "Portaria IAP nº 156/2009",
 "tipo": "portaria",
@@ -18069,6 +18315,21 @@ window.CATALOGO_NORMAS = [
 "delegacao-competencia": "",
 "fiscalizacao": "",
 "licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-157-2003",
+"norma": "Portaria IAP nº 157/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Fixa período de 15/11/2003 a 29/02/2004 como defeso da piracema nos rios de Domínio do Estado existentes no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
 }
 },
 {

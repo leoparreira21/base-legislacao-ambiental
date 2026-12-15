@@ -442,6 +442,7 @@ def preparar_corpo(corpo, notas):
             unidas.append(l)
     for l in unidas:
         l = re.sub(r'^Art\.\s*[–—-]\s*(?=\d)', 'Art. ', l)
+        l = re.sub(r'^§\s*(?=Par[áa]grafo\s+[úu]nico\b)', '', l, flags=re.I)
         l = re.sub(r'^Par[áa]grafo\s+(\d+)\s*[º°o]?\s*[.–—:-]?\s*', r'§ \1º ', l, flags=re.I)
         l = re.sub(r'^([IVXLC]+)\)\s+', r'\1 - ', l)
         if re.match(r'^§\s*[úu]nico\b', l, re.I):
@@ -460,7 +461,7 @@ def preparar_corpo(corpo, notas):
             n = ORDINAL_PAR[m.group(1).lower()]
             l = f'§ {n}º ' + l[m.end():]
             ext += 1
-        m = re.match(r'^Artigo\s+(\d+)\s*([º°o])?\s*[-–—.]?\s*', l)
+        m = re.match(r'^Artigo\s+(\d+)\s*([º°o])?\s*[-–—.]?\s*', l, re.I)
         if m:
             l = f'Art. {m.group(1)}º ' + l[m.end():]
             artigo += 1
@@ -700,7 +701,8 @@ def converter(item, forcar=False):
     # relações
     revoga = set()
     altera = set()
-    for m in re.finditer(r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)){0,200}', '\n'.join(corpo), re.I):
+    trecho_revoga = r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)|(?<=\bn)\.(?=[º°])){0,200}'
+    for m in re.finditer(trecho_revoga, '\n'.join(corpo), re.I):
         for mm in RE_CIT.finditer(m.group(0)):
             sl = alvo_citacao(mm, pref)
             if sl and sl != arquivo:

@@ -712,3 +712,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - O conversor reconhece ordinais compostos em parágrafos, como “Parágrafo décimo primeiro”, sem confundi-los com o décimo. A conferência de palavras tira o marcador ordinal da comparação e ainda confere o texto após ele. O fecho também reconhece “GABINETE DO” em maiúsculas e separa comandos como “CUMPRA-SE” dos dispositivos.
 - Quadros do SIA sem colunas exigem conferência com o Diário Oficial. Os Anexos II das Portarias IAP 133/2009 e 134/2009 puderam ser separados e transcritos na ordem da ficha. Os mapas do Anexo I não aparecem na ficha. A Portaria 134/1997 tem os quatro anexos com dados linearizados, e a 142/2009 tem os POPs 017 e 018 com parte dos elementos gráficos ausente.
 - A Portaria IAP 139/2004 mudou “Revogar” para “Anular” no art. 5º da 124/2004. A compilação preserva a data de cessação dos efeitos da 117/2003 e aponta a redação que a determinou.
+
+## Lote cx-011 do SIA
+
+- O detector de revogação não deve encerrar a frase no ponto de “n.º”. O art. 28 da Portaria IAP 146/2006 passou a registrar corretamente a revogação da 225/2004. A 149/2008 forneceu o revogador que faltava à 120/2004.
+- O conversor agora aceita a forma “§ Paragrafo Único” e reconhece “ARTIGO” em maiúsculas. Na Portaria IAP 157/2003, isso deixou o último artigo fora do corpo do anterior.
+- Os anexos da Portaria IAP 146/2006 renderam dois quadros de Salto Caxias. No segundo, células qualificadas como “PE (só para COPEL)” ficam inteiras. A ficha não confirma a data de publicação. Separa-se também o parecer técnico no fecho da 152/2002, cujos anexos constam apenas como títulos.
+- Na tabela de renovação do SISPASS da Portaria IAP 148/2014, as duas primeiras faixas se sobrepõem em cinco pássaros também no Diário Oficial. A tabela foi mantida com o valor publicado em ambas as linhas.
