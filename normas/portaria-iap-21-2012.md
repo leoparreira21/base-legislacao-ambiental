@@ -13,10 +13,11 @@ ementa: "Estabelece os critérios para o licenciamento ambiental das atividades 
 situacao: vigente
 regulamenta: []
 altera: ["[[portaria-iap-136-2011]]"]
-alterado_por: []
+texto: compilado (atualizado até portaria-iap-30-2012)
+alterado_por: ["[[portaria-iap-30-2012]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-16082-2009]]", "[[portaria-iap-136-2011]]", "[[portaria-iap-224-2007]]", "[[resolucao-sema-51-2009]]"]
+cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-16082-2009]]", "[[portaria-iap-136-2011]]", "[[portaria-iap-224-2007]]", "[[portaria-iap-30-2012]]", "[[resolucao-sema-51-2009]]"]
 tags: [agrotoxico, armazenamento-temporario, licenciamento-ambiental]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2599); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -66,31 +67,40 @@ RESOLVE:
 ### ANEXO I — Locais de armazenamento temporário {#anexo1}
 
 - **ANEXO I, linha 1** {#anexo1_lin1} Município Local Endereço
-- **ANEXO I, linha 2** {#anexo1_lin2} Apucarana P. M. Apucarana - Águas PR Estrada da Ucrânia, km 1 - Aterro sanitário municipal
-- **ANEXO I, linha 3** {#anexo1_lin3} Arapongas Águas PR – Fábrica de tubos Avenida Maracanã 3765,Parque Industrial
+- **ANEXO I, linha 2** {#anexo1_lin2} Apucarana P. M. Apucarana - Aterro Sanitário Municipal Estrada da Ucrânia, km 1 - Aterro sanitário municipal
+- **ANEXO I, linha 3** {#anexo1_lin3} Arapongas Fábrica de tubos - Águas PR Avenida Maracanã 3765,Parque Industrial
 - **ANEXO I, linha 4** {#anexo1_lin4} Assai Assaimenka Estrada saída para Uraí, km 1 (frente ao cemitério municipal)
-- **ANEXO I, linha 5** {#anexo1_lin5} Astorga IBC / Emater Rua Rodolfo Bernardelli s/n (saída para Maringá)
+- **ANEXO I, linha 5** {#anexo1_lin5} Astorga IBC Rua Rodolfo Bernardelli s/n (saída para Maringá)
 - **ANEXO I, linha 6** {#anexo1_lin6} Campo Mourão Coamo Rodovia BR 487, n° 1500, km 163 –Jardim Araucária
-- **ANEXO I, linha 7** {#anexo1_lin7} Cascavel Parque de Exposições / SEAB Rodovia BR 277, Km 597 (saída para Foz do Iguaçú)
-- **ANEXO I, linha 8** {#anexo1_lin8} Cornélio Procópio Santa Mariana Fazenda Santa Iraídes / SEAB Rodovia BR 369, km 79 (ao lado da Cargill) Bairro Água Linda
+- **ANEXO I, linha 7** {#anexo1_lin7} Cascavel Parque de Exposições Rodovia BR 277, Km 597 (saída para Foz do Iguaçú)
+- **ANEXO I, linha 8** {#anexo1_lin8} Cornélio Procópio Santa Mariana Fazenda Santa Iraídes Rodovia BR 369, km 79 (ao lado da Cargill) Bairro Água Linda
 - **ANEXO I, linha 9** {#anexo1_lin9} Cruzeiro do Sul Sítio Alto Alegre Rodovia PR 463 – Santa Cruz.Sul - Nova Esperança. Estrada Gleba Vagalume
-- **ANEXO I, linha 10** {#anexo1_lin10} Guarapuava Coamo Rodovia BR 277, s/n°, km 359 - Bairro Vassoural
-- **ANEXO I, linha 11** {#anexo1_lin11} Ivaiporã Coamo Rodovia PR 466, s/n°, km 152 -Zona Rural
-- **ANEXO I, linha 12** {#anexo1_lin12} JacarezinhoSanto Antonio da Platina SEAB /Águas PR Rodovia PR 092, km 08, s/n - Bairro Taquaral - Estrada para Barra do Jacaré.
-- **ANEXO I, linha 13** {#anexo1_lin13} Londrina Cambé Cocamar / Corol Avenida Tiradentes 4946, Jardim São Francisco
-- **ANEXO I, linha 14** {#anexo1_lin14} LondrinaSelva Cooperativa Integrada Rodovia Celso Garcia Cid (PR 445), s/n°, Km 367
-- **ANEXO I, linha 15** {#anexo1_lin15} Mandaguari Cocari (sede) Rua Lord Lovat, 420
-- **ANEXO I, linha 16** {#anexo1_lin16} Maringá Cocamar Rodovia PR 317 Km 12 lotes 207B, 208 E 209 Estrada Osvaldo de Morais Correia, 1000
-- **ANEXO I, linha 17** {#anexo1_lin17} Paranavaí Águas PR – Fábrica de tubos Rua Luiz Spigolon 3195 – Jardim Panorama
-- **ANEXO I, linha 18** {#anexo1_lin18} Ponta Grossa Coop. Batavo Rodovia BR 376, km 495
-- **ANEXO I, linha 19** {#anexo1_lin19} Sertaneja Sítio São Luis / Emater Rodovia PR 160, km 35 (saída para Assis-SP / lado direito) - Água do Almeida
-- **ANEXO I, linha 20** {#anexo1_lin20} Umuarama C.Vale Rodovia PR 323 -s/n - Km 315 Estrada para Perobal
+- **ANEXO I, linha 10** {#anexo1_lin10} Diamante do Norte Fazenda Sandra Rodovia PR 182, km 01 saída para Primavera - SP
+- **ANEXO I, linha 11** {#anexo1_lin11} Guarapuava Coamo Rodovia BR 277, s/n°, km 359 - Bairro Vassoural
+- **ANEXO I, linha 12** {#anexo1_lin12} Ivaiporã Coamo Rodovia PR 466, s/n°, km 152 -Zona Rural
+- **ANEXO I, linha 13** {#anexo1_lin13} JacarezinhoSanto Antonio da Platina Mitriso Agrícola Ltda Rodovia PR 092, km 08, s/n - Bairro Taquaral - Estrada para Barra do Jacaré.
+- **ANEXO I, linha 14** {#anexo1_lin14} Londrina Cambé Cocamar / Corol Avenida Tiradentes 4946, Jardim São Francisco
+- **ANEXO I, linha 15** {#anexo1_lin15} LondrinaSelva Cooperativa Integrada Rodovia Celso Garcia Cid (PR 445), s/n°, Km 367
+- **ANEXO I, linha 16** {#anexo1_lin16} Mandaguari Cocari (sede) Rua Lord Lovat, 420
+- **ANEXO I, linha 17** {#anexo1_lin17} Maringá Cocamar Rodovia PR 317 Km 12 lotes 207B, 208 E 209 Estrada Osvaldo de Morais Correia, 1000
+- **ANEXO I, linha 18** {#anexo1_lin18} Paranavaí Fábrica de tubos - Águas PR Rua Luiz Spigolon 3195 – Jardim Panorama
+- **ANEXO I, linha 19** {#anexo1_lin19} Ponta Grossa Coop. Batavo Rodovia BR 376, km 495
+- **ANEXO I, linha 20** {#anexo1_lin20} Sertaneja Sítio São Luis Rodovia PR 160, km 35 (saída para Assis-SP / lado direito) - Água do Almeida
+- **ANEXO I, linha 21** {#anexo1_lin21} Umuarama C.Vale Rodovia PR 323 -s/n - Km 315 Estrada para Perobal
+
+#redacao-alterada *(Redação dada pelo art. 1º da [[portaria-iap-30-2012#art1]].)*
 
 ## Relação com outras normas {#relacao-outras-normas}
 
 Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-30-2012#art1]] | Anexo I | Substituição da lista de locais de armazenamento temporário |
 
 ## Notas de transcrição {#notas-transcricao}
 

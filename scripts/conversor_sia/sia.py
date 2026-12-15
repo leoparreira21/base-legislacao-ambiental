@@ -727,7 +727,7 @@ def converter(item, forcar=False):
             if sl and sl != arquivo:
                 trecho = m[0][:mm.start()]
                 dispositivo = re.match(
-                    r'^revoga\S*\s+(?:[oa]s?\s+)?(?:art(?:igo)?\.?\s+\d|inciso\s|alínea\s|parágrafo\s|§)',
+                    r'^revoga\S*\s+(?:[oa]s?\s+)?(?:art(?:igo)?\.?\s+\d|inciso\s|alínea\s|parágrafo\s|n[oa]\s+anexo\b|§)',
                     trecho, re.I)
                 dispositivo_antes_da_norma = re.search(
                     r'\b(?:art(?:igo)?\.?\s+\d+[º°o]?|§\s*\d+[º°o]?)\s+d[ao]\s*$', trecho, re.I)
