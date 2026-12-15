@@ -37,6 +37,20 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-1006-1999",
+"norma": "Decreto Estadual nº 1006/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Altera o Decreto nº 951, que institui o Programa Rede da Biodiversidade.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"biodiversidade": ""
+}
+},
+{
 "arquivo": "decreto-estadual-10285-2014",
 "norma": "Decreto Estadual nº 10.285/2014",
 "tipo": "decreto",
@@ -76,6 +90,73 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-1228-1992",
+"norma": "Decreto Estadual nº 1228/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "DECLARAÇÃO DE ÁREA DE PROTEÇÃO AMBIENTAL ESTADUAL, DENOMINADA GUARAQUEÇABA ,LOCALIZADA NO MUNICÍPIO DE GUARAQUEÇABA ,COM O OBJETIVO DE ASSEGURAR A PROTEÇÃO DE ÁREA REPRESENTATIVA DA FLORESTA ATLÂNTICA",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"manancial": "",
+"mata-atlantica": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1230-1992",
+"norma": "Decreto Estadual nº 1230/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "CRIA DA ESTAÇÃO ECOLÓGICA DE GUARAGUAÇU, NO MUNICÍPIO DE PARANAGUÁ, COM A FINALIDADE DE PROTEÇÃO MÁXIMA PARA A ÁREA...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1231-1992",
+"norma": "Decreto Estadual nº 1231/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "DECLARAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL PARA ASSEGURAR A PROTEÇÃO DO LIMITE NATURAL ENTRE OS PLANALTOS PARANAENSE E LOCAIS DE BELEZA CÊNICA E DE VESTÍGIOS ARQUEOLÓGICOS E PRÉ-HISTÓRICOS...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1234-1992",
+"norma": "Decreto Estadual nº 1234/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "DECLARAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL - APA DOS MUNIICÍPIOS DESCRITOS PARA COMPATIBILIZAR O USO RACIONAL DOS RECURSOS AMBIENTAIS DA REGIÃO E DISCIPLINAR O USO TURÍSTICO...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"manancial": "",
+"mata-atlantica": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
 "arquivo": "decreto-estadual-12799-2026",
 "norma": "Decreto Estadual nº 12.799/2026",
 "tipo": "decreto",
@@ -96,6 +177,131 @@ window.CATALOGO_NORMAS = [
 "esgotamento-sanitario": "",
 "publicacao-dioe": "",
 "tratamento-efluente": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1454-1999",
+"norma": "Decreto Estadual nº 1454/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Declarada para os fins de que trata o inciso da Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"loteamento": "",
+"manancial": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1502-1992",
+"norma": "Decreto Estadual nº 1502/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "Fica aprovado o Regulamento do Instituto Ambiental do Paraná - IAP, na forma do Anexo que integra o presente Decreto.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"licenciamento-ambiental": "",
+"unidade-conservacao": "",
+"redacao-alterada": "anexo1_art4_cpt_inc3"
+}
+},
+{
+"arquivo": "decreto-estadual-1611-1999",
+"norma": "Decreto Estadual nº 1611/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"geotecnia": "",
+"manancial": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1612-1999",
+"norma": "Decreto Estadual nº 1612/1999",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1999,
+"ementa": "Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"manancial": "",
+"turismo": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1654-1992",
+"norma": "Decreto Estadual nº 1654/1992",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1992,
+"ementa": "Altera Decreto nº 1.502, de 04 de agosto de 1992.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1752-1996",
+"norma": "Decreto Estadual nº 1752/1996",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1996,
+"ementa": "Cria a Área de Proteção Ambiental - APA do Pequeno.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"bacia-hidrografica": "",
+"manancial": "",
+"regiao-metropolitana": "",
+"saneamento": "",
+"unidade-conservacao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "decreto-estadual-1753-1996",
+"norma": "Decreto Estadual nº 1753/1996",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1996,
+"ementa": "Cria a Área de Proteção Ambiental - APA do Irai.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"bacia-hidrografica": "",
+"manancial": "",
+"regiao-metropolitana": "",
+"saneamento": "",
+"unidade-conservacao": "",
+"zoneamento": ""
 }
 },
 {
@@ -15161,6 +15367,25 @@ window.CATALOGO_NORMAS = [
 "situacao": "revogada",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iap-224-2015",
+"norma": "Portaria IAP nº 224/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Dispõe sobre a concessão de autorizações florestais para supressão de vegetação – corte raso solicitadas ao IAP relacionadas ou não a atividades e empreendimentos licenciados pelo IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"anuencia": "",
+"autorizacao-florestal": "",
+"parecer-tecnico": "",
+"reposicao-florestal": "",
+"supressao-vegetacao": "",
+"vistoria": ""
+}
 },
 {
 "arquivo": "portaria-iap-232-1998",

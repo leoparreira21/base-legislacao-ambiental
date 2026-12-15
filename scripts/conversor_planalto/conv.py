@@ -284,7 +284,7 @@ class Parser:
             s.log.append('"S eção" no original, lido como "Seção"')
             t = 'Seção' + t[6:]
         # bloco citado (nova redação de outra norma), entre aspas
-        if s.art is not None and (getattr(s, 'in_quote', False) or re.match(r'^[“"]\s*(Art\.|§|[IVXLC]+\s*[-–]|[a-z]\)|\.{5}|CAP[IÍ]TULO|T[IÍ]TULO|Se[çc][ãa]o)', t)):
+        if s.art is not None and (getattr(s, 'in_quote', False) or re.match(r'^[“"]\s*(Art\.|§|[IVXLC]+\s*[-–]|[a-z]\)|\.{5}|CAP[IÍ]TULO|T[IÍ]TULO|Se[çc][ãa]o|SE[ÇC][ÃA]O|Subse[çc][ãa]o|SUBSE[ÇC][ÃA]O)', t)):
             host = s.last
             novo = re.match(r'^[“"]\s*Art\.\s*([\d.]+[º°o]?(?:-[A-Z])?)', t)
             if not getattr(s, 'in_quote', False) or novo:

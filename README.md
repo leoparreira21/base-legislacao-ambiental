@@ -10,6 +10,9 @@ normas/anexos/     anexos de diretrizes de estudos e termos de referência (tipo
 normas/comentarios/ comentários oficiais a uma norma (ex.: versão comentada da Anvisa), um arquivo por documento
 scripts/validar.py validação da base (rodar antes de cada commit)
 scripts/conversor_planalto/ conversor de PDF compilado (Planalto/Câmara) para o padrão da base
+scripts/conversor_sia/ conversor das páginas do SIA (celepar7.pr.gov.br/sia) para o padrão da base (rascunho + relatório)
+scripts/triar_fila.py monta fila/fila.csv a partir da planilha de normas a incluir
+fila/fila.csv      fila de normas a incluir: fonte, prioridade, situação, lote e responsável (ver "Fila de inclusão")
 html/              versão HTML de consulta de cada norma e catalogo.js (gerados por scripts/gerar_html.py; não editar à mão)
 biblioteca/        código-fonte da biblioteca (site/biblioteca.html): lista das normas com busca, filtros e leitor
 tags.md            lista das tags em uso (gerada pelo script)
@@ -181,6 +184,15 @@ Cada comentário leva o ID do dispositivo comentado com o sufixo `_coment` e com
 Texto do comentário...
 ```
 Na norma, o dispositivo comentado termina com o link de volta: `[[rdc-anvisa-222-2018-coment#art5_par1_coment|(comentário)]]`, e o frontmatter da norma aponta o arquivo em `comentarios:`. Comentários gerais de capítulo ou seção usam o ID do título na norma (`cap3_sec1` → `cap3_sec1_coment`); por isso, nas normas com comentários, capítulos e seções recebem ID (`## CAPÍTULO III – ... {#cap3}`, `### Seção I – ... {#cap3_sec1}`). O arquivo de comentários não repete o texto dos dispositivos: vale o texto oficial, e as diferenças entre a versão comentada e a oficial ficam nas notas de transcrição da norma. O `validar.py` confere se cada `X_coment` tem o dispositivo `X` na norma-mãe.
+
+## Fila de inclusão
+
+`fila/fila.csv` (separador `;`, UTF-8 com BOM) lista as normas a incluir, montada por `python scripts/triar_fila.py <planilha.xlsx>` a partir da planilha "Normas SIA - conferência DER" (abas Normas, Conferência DER e Planilha1). Rodar de novo preserva `situacao`, `responsavel`, `lote` e `obs`; `python scripts/triar_fila.py --status` dá o resumo.
+
+- `categoria`: `normativa`, `efeito-concreto` (RPPN de um imóvel, retificação, prorrogação, revogação simples: prioridade 4), `administrativa`, `exaurida`, `revogada` (as três últimas entram como `descartada` até decisão de Leo) ou `indefinida` (sem ementa).
+- `prioridade`: 1 = leis, decretos e resoluções estaduais e atos da coletânea do DER; 2 = portarias IAP/IAT; 3 = SUDERHSA/SUREHMA; 4 = efeito concreto e federais do DER; 5 = demais federais.
+- `situacao`: `pendente` → `em-andamento` (quem pegou o lote marca `responsavel` e `lote`, para duas ferramentas não pegarem a mesma norma) → `convertida` → `revisada` (depois da revisão de Leo); `na-base` quando o arquivo já existe; `descartada`.
+- Fonte `sia`: `python scripts/conversor_sia/sia.py --lote N --prioridade P` (ou `sia.py <arquivo> ...`) grava o rascunho em `normas/` e um relatório por norma em `$SIA_CACHE` (padrão `~/.cache/sia`): palavras do SIA ausentes no Markdown, parágrafos sem marcador, IDs duplicados, ementa do cadastro, revogação/alteração detectada, anexos citados e tags sugeridas. O texto do SIA é redigitado (não é a publicação oficial). Revisar o relatório, as tags e a seção "Relação com outras normas", acrescentar `consultas/uso-normas.csv` (e `ambitos.json`, se setorial), compilar na norma alterada as alterações detectadas e marcar a fila (`sia.marcar`). Depois de editar à mão, não rodar de novo com `--forcar` (sobrescreve).
 
 ## Alterações e revogações (texto compilado)
 
