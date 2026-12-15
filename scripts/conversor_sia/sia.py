@@ -244,7 +244,7 @@ RE_TITULO = re.compile(r'^(PORTARIA|RESOLU|DECRETO|LEI|INSTRU)', re.I)
 RE_PREAMB = re.compile(r'\b(no uso d|usando d|nos termos d|com fundamento n|tendo em vista o dispost|'
                        r'considerando o que (disp|consta))|^(O|A)\s+(DIRETOR|Diretor|SECRET|Secret|GOVERNADOR|Governador|PRESIDENTE|Presidente|'
                        r'SUPERINTENDENTE|Superintendente|CONSELHO|Conselho|ASSEMBL)', re.I)
-RE_CONS = re.compile(r'^(?:Considerando\b|[•·ü]\s+|v\s+CONSIDERANDO\b|§\s+[AO]\s+Resolução\b)', re.I)
+RE_CONS = re.compile(r'^(?:Considerando\b|[-\uf0b7]\s+Considerando\b|[•·ü]\s+|v\s+CONSIDERANDO\b|§\s+[AO]\s+Resolução\b)', re.I)
 RE_RESOLVE = re.compile(r'^(R\s?E\s?S\s?O\s?L\s?V\s?E|D\s?E\s?C\s?R\s?E\s?T\s?A|DETERMINA|PORTARIA|RESOLVEM?)\s*[:.]?\s*$', re.I)
 RE_RESOLVE_INI = re.compile(r'^(RESOLVE|DECRETA|DETERMINA)\s*[:.]?\s*', re.I)
 RE_DIVISAO = re.compile(r'^(CAP[ÍI]TULO|T[ÍI]TULO|SE[ÇC][ÃA]O)\s+[IVXLC\d]+\b')   # 1º capítulo logo após o preâmbulo
@@ -263,6 +263,8 @@ def dividir(linhas):
         else:
             ln.append(linha)
     titulo = ''
+    if len(ln) >= 2 and ln[0].upper() == 'INSTITUTO ÁGUA E TERRA' and RE_TITULO.match(ln[1]):
+        notas.append('Linha do SIA identificando o órgão na epígrafe: "' + ln.pop(0) + '".')
     if ln and RE_TITULO.match(ln[0]) and not RE_ART_ANY.match(ln[0]):
         titulo = ln.pop(0)
     # preâmbulo: primeira linha com "no uso das atribuições"/"O Diretor..." antes do primeiro Considerando/Art.

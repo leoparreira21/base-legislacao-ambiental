@@ -10,12 +10,12 @@ data_assinatura: 2012-05-29
 data_publicacao: 2012-06-05
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Dispõe sobre conceito, documentação necessária e instrução para procedimentos administrativos de Autorizações Ambientais para Manejo de Fauna em processos de Licenciamento Ambiental"
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: ["[[portaria-iap-94-2012]]"]
-revogado_por: []
+revogado_por: ["[[portaria-iat-28-2023]]"]
 cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-complementar-federal-140-2011]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10233-1992]]", "[[lei-federal-6938-1981]]", "[[portaria-iap-94-2012]]", "[[resolucao-cema-65-2008]]", "[[resolucao-conama-237-1997]]"]
 tags: [autorizacao-ambiental, fauna, licenciamento-ambiental, monitoramento]
 anexos: ["[[portaria-iap-97-2012-anexo1]]", "[[portaria-iap-97-2012-anexo2]]", "[[portaria-iap-97-2012-anexo3]]"]
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2633); texto digitado n
 # Portaria IAP nº 97, de 29 de maio de 2012 {#portaria-iap-97-2012}
 
 > **Ementa:** Dispõe sobre conceito, documentação necessária e instrução para procedimentos administrativos de Autorizações Ambientais para Manejo de Fauna em processos de Licenciamento Ambiental
+
+> **Situação:** Revogada pelo [[portaria-iat-28-2023#art59|art. 59 da Portaria IAT 28/2023]].
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-114-2011|Decreto n° 114 de 06 de janeiro de 2011]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis n° 11.352, de 13 de fevereiro de 1996 e n° 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502, de 04 de agosto de 1992]]; com alterações posteriores e,
 
@@ -101,6 +103,12 @@ RESOLVE:
 Observação do conversor (não é texto normativo):
 
 - Revoga, segundo o próprio texto: [[portaria-iap-94-2012]].
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Efeito |
+|---|---|---|
+| [[portaria-iat-28-2023#art59|art. 59 da Portaria IAT 28/2023]] | Art. 59 | Revogação integral em 01/02/2023. |
 
 ## Notas de transcrição {#notas-transcricao}
 
