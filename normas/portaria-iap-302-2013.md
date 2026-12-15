@@ -167,6 +167,7 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Linha do SIA omitida por ser cabeçalho de página: "Continuação da Portaria n° 302/2013/IAP/GP fl02.".
 - Linha do SIA omitida por ser cabeçalho de página: "Continuação da Portaria n° 302/2013/IAP/GP fl03.".
 - Linha do SIA omitida por ser cabeçalho de página: "Continuação da Portaria n° 302/2013/IAP/GP fl04.".
+- Parágrafos grafados "§ único" ou "Parágrafo 1º" no SIA (1): o rótulo usa "Parágrafo único" e "§ 1º".
 - Artigos grafados "Artigo N" no SIA (21): o rótulo usa "Art. Nº".
 - 1 linha(s) do SIA partidas no meio da frase foram unidas ao parágrafo anterior.
 - Publicação no DIOE nº 9094, pp. 38–39.

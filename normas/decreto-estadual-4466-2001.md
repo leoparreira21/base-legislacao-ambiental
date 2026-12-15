@@ -34,7 +34,7 @@ DECRETA:
 
 **Art. 1º, caput** {#art1_cpt} O artigo 7º do [[decreto-estadual-808-1999|Decreto nº 808, de 31 de maio de 1999]], fica alterado no que se refere à Zona de Ocupação Orientada III, passando a vigorar com a seguinte redação:
 
-> **Nova redação – Decreto nº 808, de 31 de maio de 1999, art. 7º** {#art1_cpt_alt1}
+> **Nova redação – [[decreto-estadual-808-1999#art7|Decreto nº 808/1999, art. 7º (Zona de Ocupação Orientada III)]]** {#art1_cpt_alt1}
 > “Art. 7º......................................................................................................................................................................... Zona de Ocupação Orientada III - Áreas de média densidade de ocupação, onde poderá ocorrer acréscimo de potencial construtivo. Esse acréscimo será concedido em 5% da área líquida do loteamento, com coeficiente de aproveitamento permissível equivalente a 1,0 (um) em lotes superiores a 2.000 m². Para habitação coletiva com unidades habitacionais superiores a 150 m² será permissível coeficiente de aproveitamento equivalente a 1,5 (um e meio), em lotes superiores a 2.000 m². Esses acréscimos de potencial construtivo estão condicionados à apresentação do plano de urbanização do imóvel, sendo que nos 95% restantes da área é permitida a subdivisão em fração média de 2.000 m² e lote mínimo de 700 m².”
 
 ###### Art. 2º {#art2}
@@ -45,7 +45,7 @@ DECRETA:
 
 **Art. 3º, caput** {#art3_cpt} A Tabela 02 - Macrozoneamento - Parcelamento e Ocupação do Solo - Pinhais, anexa ao [[decreto-estadual-808-1999|Decreto nº 808, de 31 de maio de 1999]], passa a vigorar com a seguinte redação:
 
-> **Nova redação – Decreto nº 808, de 31 de maio de 1999** {#art3_cpt_alt1}
+> **Nova redação – [[decreto-estadual-808-1999#art10|Decreto nº 808/1999, Tabela 02 anexa]]** {#art3_cpt_alt1}
 > “TABELA 02 - MACROZONEAMENTO - PARCELAMENTO E OCUPAÇÃO DO SOLO - PINHAIS
 >
 > ZONA FRAÇÃO MÍNIMA (m²) LOTE MÍNIMO (m²) COEFICIENTE DE APROVEITAMENTO TAXA DE OCUPAÇÃO (%) Nº MÁX. DE PAVIMENTOS
@@ -94,7 +94,7 @@ DECRETA:
 
 **Art. 4º, caput** {#art4_cpt} A Tabela 03 - PARÂMETROS PARA DOAÇÃO DE ÁREAS EM TROCA DE PONTENCIAL CONSTRUTIVO, anexa ao [[decreto-estadual-808-1999|Decreto nº 808, de 31 de maio de 1999]], passa a vigorar com a seguinte redação:
 
-> **Nova redação – Decreto nº 808, de 31 de maio de 1999** {#art4_cpt_alt1}
+> **Nova redação – [[decreto-estadual-808-1999#art10|Decreto nº 808/1999, Tabela 03 anexa]]** {#art4_cpt_alt1}
 > “TABELA 03 - PARÂMETROS PARA DOAÇÃO DE ÁREAS EM TROCA DE POTENCIAL CONSTRUTIVO
 >
 > P/M² DE ÁREA CONSTRUÍDA *

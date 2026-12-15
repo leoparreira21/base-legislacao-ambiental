@@ -316,6 +316,7 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Convertido automaticamente pelo `scripts/conversor_sia/sia.py` (sem ementa no texto; ementa do cadastro do SIA).
 - Título no SIA: "PORTARIA IAP Nº 038, DE 03 DE MARÇO DE 2010".
 - Parágrafos grafados por extenso no SIA ("Parágrafo Primeiro", "Parágrafo Segundo"...) (18): o rótulo usa "§ 1º", "§ 2º"..., e o texto do dispositivo é o publicado.
+- Parágrafos grafados "§ único" ou "Parágrafo 1º" no SIA (5): o rótulo usa "Parágrafo único" e "§ 1º".
 - Artigos grafados "Artigo N" no SIA (28): o rótulo usa "Art. Nº".
 - Incisos grafados "I." no SIA (20): o rótulo usa "inciso I".
 - Alíneas grafadas "a." no SIA (40): o rótulo usa "alínea \"a\"".

@@ -10,7 +10,7 @@ normas/anexos/     anexos de diretrizes de estudos e termos de referência (tipo
 normas/comentarios/ comentários oficiais a uma norma (ex.: versão comentada da Anvisa), um arquivo por documento
 scripts/validar.py validação da base (rodar antes de cada commit)
 scripts/conversor_planalto/ conversor de PDF compilado (Planalto/Câmara) para o padrão da base
-scripts/conversor_sia/ conversor das páginas do SIA (celepar7.pr.gov.br/sia) para o padrão da base (rascunho + relatório)
+scripts/conversor_sia/ conversor das páginas do SIA (celepar7.pr.gov.br/sia) para o padrão da base (rascunho + relatório); portal.py usa o portal legislacao.pr.gov.br para leis e decretos estaduais
 scripts/triar_fila.py monta fila/fila.csv a partir da planilha de normas a incluir
 fila/fila.csv      fila de normas a incluir: fonte, prioridade, situação, lote e responsável (ver "Fila de inclusão")
 html/              versão HTML de consulta de cada norma e catalogo.js (gerados por scripts/gerar_html.py; não editar à mão)
@@ -193,6 +193,7 @@ Na norma, o dispositivo comentado termina com o link de volta: `[[rdc-anvisa-222
 - `prioridade`: 1 = leis, decretos e resoluções estaduais e atos da coletânea do DER; 2 = portarias IAP/IAT; 3 = SUDERHSA/SUREHMA; 4 = efeito concreto e federais do DER; 5 = demais federais.
 - `situacao`: `pendente` → `em-andamento` (quem pegou o lote marca `responsavel` e `lote`, para duas ferramentas não pegarem a mesma norma) → `convertida` → `revisada` (depois da revisão de Leo); `na-base` quando o arquivo já existe; `descartada`.
 - Fonte `sia`: `python scripts/conversor_sia/sia.py --lote N --prioridade P` (ou `sia.py <arquivo> ...`) grava o rascunho em `normas/` e um relatório por norma em `$SIA_CACHE` (padrão `~/.cache/sia`): palavras do SIA ausentes no Markdown, parágrafos sem marcador, IDs duplicados, ementa do cadastro, revogação/alteração detectada, anexos citados e tags sugeridas. O texto do SIA é redigitado (não é a publicação oficial). Revisar o relatório, as tags e a seção "Relação com outras normas", acrescentar `consultas/uso-normas.csv` (e `ambitos.json`, se setorial), compilar na norma alterada as alterações detectadas e marcar a fila (`sia.marcar`). Depois de editar à mão, não rodar de novo com `--forcar` (sobrescreve).
+- Leis, leis complementares e decretos estaduais: preferir `python scripts/conversor_sia/portal.py <arquivo> ...`, que busca o texto no portal da Casa Civil (legislacao.pr.gov.br, visualização "Alterado"), já com as anotações de redação dada, incluído e revogado ligadas, e passa pelo mesmo `sia.py`. O texto do SIA dessas normas costuma ser OCR ruim e sem as alterações. A visualização "Compilado" do portal omite artigos revogados inteiros; não usar.
 
 ## Alterações e revogações (texto compilado)
 

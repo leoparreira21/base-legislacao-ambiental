@@ -47,7 +47,7 @@ RESOLVE:
 
 **Art. 3º, caput** {#art3_cpt} Para emissão de Autorizações Florestais em imóveis rurais deverá ser estabelecida a seguinte condicionante: “O imóvel objeto deste licenciamento deverá estar registrado no Sistema de Cadastro Ambiental Rural - SICAR-PR, de acordo com artigo 1º do Decreto Estadual nº 8680-13 e artigo 29 da Lei Federal nº 12.651-12”.
 
-**Art. 3º, parágrafo único** {#art3_par1u} : As autorizações Florestais que envolvam as atividades de manejo de bracatinga, nativas plantadas e corte raso de vegetação nativa, serão emitidas após vistoria técnica que comprove a existência de remanescentes florestais suficientes para a composição dos 20% de Reserva Legal, conforme previsto no artigo 12 da Lei Federal n. 12.651/12 e mediante a condicionante acima e atendidos os critérios estabelecidos na [[lei-federal-11428-2006|Lei Federal nº 11.428/2006]] e [[decreto-federal-6660-2008|Decreto Federal nº 6660/2008]].
+**Art. 3º, parágrafo único** {#art3_par1u} As autorizações Florestais que envolvam as atividades de manejo de bracatinga, nativas plantadas e corte raso de vegetação nativa, serão emitidas após vistoria técnica que comprove a existência de remanescentes florestais suficientes para a composição dos 20% de Reserva Legal, conforme previsto no artigo 12 da Lei Federal n. 12.651/12 e mediante a condicionante acima e atendidos os critérios estabelecidos na [[lei-federal-11428-2006|Lei Federal nº 11.428/2006]] e [[decreto-federal-6660-2008|Decreto Federal nº 6660/2008]].
 
 ###### Art. 4º {#art4}
 
@@ -125,6 +125,7 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Linha do SIA omitida por ser cabeçalho de página: "Continuação da portaria n°249/2013/IAP/GP fl02.".
 - Linha do SIA omitida por ser cabeçalho de página: "Continuação da Portaria n°249/2013/IAP/GP fl03.".
 - Parágrafos grafados por extenso no SIA ("Parágrafo Primeiro", "Parágrafo Segundo"...) (2): o rótulo usa "§ 1º", "§ 2º"..., e o texto do dispositivo é o publicado.
+- Parágrafos grafados "§ único" ou "Parágrafo 1º" no SIA (1): o rótulo usa "Parágrafo único" e "§ 1º".
 - 1 linha(s) do SIA partidas no meio da frase foram unidas ao parágrafo anterior.
 - Artigos grafados "Art N" (sem ponto) no SIA (3): o rótulo usa "Art. Nº".
 - Publicação no DIOE nº 9040, p. 110.

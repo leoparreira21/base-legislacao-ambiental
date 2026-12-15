@@ -620,6 +620,22 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A Portaria 166/2008 traz sete alíneas juntas, separadas por ponto e vírgula, e “l.” virava inciso I. O conversor separa essas alíneas, preserva o “l” e reconhece “§ Único”. As citações aceitam IAP/GP e CEMA/PR. A detecção de revogações inclui “revogando” e listas como “Portarias IAP nos. 046/06, 060/06 e 097/06”. Na conversão compartilhada com o Planalto, foi aplicada a correção do lote sia-004 para não interpretar o dia de uma data incompleta como ano de dois dígitos.
 - Conferir a norma de origem do anexo. O art. 3º da 225/2011 menciona o Anexo 8 da CEMA 65/2008 (modelo no Anexo I da base). O conversor evita apontar anexos de outros atos como ausentes da portaria. Já a 158/2009 remete a arquivos XLS que o SIA não fornece. Na 210/2018 o modelo de termo após a assinatura gerou parágrafos duplicados no último artigo. O pós-processamento mantém apenas o título do modelo e separa o item 5 repetido do art. 3º.
 - Para refazer o lote, selecionar apenas as 15 linhas `convertida` de cx-001 (o lote também identifica descartes), executar `sia.py --forcar` nesses arquivos e depois `python scripts/conversor_sia/pos/cx_001.py`. O script preserva os demais registros da fila e evita repetir as inclusões nas consultas.
+## 15/12/2026: lote sia-004 (17 decretos e leis estaduais do SIA)
+
+- Antes de converter, cruzar o lote com a base nos dois sentidos: o Decreto 951/1999 estava pendente na fila, mas o Decreto 1.006/1999 (lote 1) já o revoga. Fazer: ao montar o lote, descartar da fila as normas que alguma norma da base revoga (`revoga` no frontmatter); as que a base altera entram e são compiladas (808 e 809/1999, alterados por normas do lote 3).
+- Nova redação de todo o decreto (Decreto 6.314/2006 sobre o 809/1999, com renumeração): o arquivo compilado traz a nova redação inteira, com `Alterações:` e `Tags: #redacao-alterada` em cada artigo; os artigos do original que deixaram de existir ficam com o ID e `#revogado` ("suprimido pela nova redação"). O `pos/sia_004.py` faz isso trocando, no próprio conversor, o corpo do 809 pelo texto citado no 6.314.
+- `conv.py`: "Decreto nº 1.654, de 20 de outubro do mesmo ano" virava `decreto-federal-1654-2020` ("de 20" lido como ano). O ano de 2 dígitos agora só vale depois de data numérica ("20.07.60").
+- `sia.py`: "§ único", "Parágrafo 1º -" e "Lei Complementar nº 59/1991" sem qualificação (estadual: só é federal se o número estiver perto da numeração federal do ano, tabela `FED_LC`).
+- Os scripts `pos/sia_NNN.py` não são idempotentes nas normas de lotes anteriores (acrescentam notas de novo). Reaplicar só depois de reconverter as normas do lote; nas de lotes anteriores, restaurar do git antes.
+
+## 15/12/2026: lote sia-005 (13 leis, 2 leis complementares e 2 decretos estaduais)
+
+- O texto do SIA da Lei 11.054/1995 (Lei Florestal) era OCR ruim e sem as alterações. Novo `scripts/conversor_sia/portal.py`: busca no portal legislacao.pr.gov.br (visualização "Alterado": cada versão num `<p>`, as antigas riscadas) e passa o texto pelo `sia.py`. A visualização "Compilado" omite artigos revogados inteiros (art. 63 da 11.054). Caracteres U+0080–U+009F do portal são bytes cp1252.
+- "(Revogado pela Lei X)" no texto compilado não quer dizer que esta norma revoga X: o `portal.py` tira de `revoga` as normas que aparecem nas anotações e as põe em `alterado_por`.
+- A planilha classifica como "Lei" decretos e leis complementares (2.124/1993, 2.791/1996, LC 59/1991, LC 67/1993). Conferir o tipo no portal antes de converter e renomear a linha da fila, com `obs`.
+- `sia.py`: o preâmbulo engolia o "CAPÍTULO I" quando ele vinha antes do art. 1º (Lei 11.054). Agora o preâmbulo e os considerandos param em CAPÍTULO/TÍTULO/SEÇÃO. "§ 3º-A" não perde mais o "-A", e "Projeto de Lei nº" não vira link.
+- Norma revogada que alguma norma da base cita entra como texto histórico (LC 59/1991, Lei 9.491/1990, Lei 13.039/2001), com `situacao: revogada` e `revogado_por` (mesmo que o revogador não esteja na base). Norma revogada que ninguém cita é descartada.
+- Normas de pessoal (cargos, vencimentos: Leis 15.512/2007 e 10.692/1993) são descartadas, como o Decreto 225/1995.
 
 ## 15/12/2026: lote cx-002 (portarias IAP)
 

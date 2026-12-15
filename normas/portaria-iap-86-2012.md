@@ -36,7 +36,7 @@ RESOLVE:
 
 **Art. 1º, caput** {#art1_cpt} Todas as solicitações de licenciamento ambiental de empreendimento e/ou atividades de aproveitamento hidráulico (PCH´s, CGH´s e UHE´s) e empreendimentos e/ou atividades sujeitas à apresentação de EIA/RIMA e que pretendam se localizar nos municípios componentes da Bacia Hidrográfica do Rio Tibagi, devem ser encaminhados à FUNAI para anuência.
 
-**Art. 1º, parágrafo único** {#art1_par1u} : Para os fins previstos nessa Portaria, são considerados componentes da Bacia Hidrográfica do Rio Tibagi os municípios de: Palmeira, Ponta Grossa, Porto Amazonas, São João do Triunfo, Fernandes Pinheiro, Irati, Campo Largo, Teixeira Soares, Imbituva, Guamiranga, Ivaí, Ipiranga, Castro, Carambeí, Reserva, Tibagi, Piraí do Sul, Imbaú, Ventania, Telêmaco Borba, Ortigueira, Faxinal, Mauá da Serra, Tamarana, Curiúva, Sapopema, Figueira, São Jerônimo da Serra, Marilândia do Sul, Califórnia, Apucarana, Arapongas, Rolândia, Cambé, Londrina, Nova Santa Bárbara, Santa Cecília do Pavão, Santo Antonio do Paraíso, Congoinhas, Nova Fátima, São Sebastião da Amoreira, Assaí, Nova América da Colina, Cornélio Procópio, Uraí, Jataizinho, Rancho Alegre, Leópolis, Ibiporã, Sertanópolis, Bela Vista do Paraíso, Primeiro de Maio e Sertaneja, totalizando 53 municípios.
+**Art. 1º, parágrafo único** {#art1_par1u} Para os fins previstos nessa Portaria, são considerados componentes da Bacia Hidrográfica do Rio Tibagi os municípios de: Palmeira, Ponta Grossa, Porto Amazonas, São João do Triunfo, Fernandes Pinheiro, Irati, Campo Largo, Teixeira Soares, Imbituva, Guamiranga, Ivaí, Ipiranga, Castro, Carambeí, Reserva, Tibagi, Piraí do Sul, Imbaú, Ventania, Telêmaco Borba, Ortigueira, Faxinal, Mauá da Serra, Tamarana, Curiúva, Sapopema, Figueira, São Jerônimo da Serra, Marilândia do Sul, Califórnia, Apucarana, Arapongas, Rolândia, Cambé, Londrina, Nova Santa Bárbara, Santa Cecília do Pavão, Santo Antonio do Paraíso, Congoinhas, Nova Fátima, São Sebastião da Amoreira, Assaí, Nova América da Colina, Cornélio Procópio, Uraí, Jataizinho, Rancho Alegre, Leópolis, Ibiporã, Sertanópolis, Bela Vista do Paraíso, Primeiro de Maio e Sertaneja, totalizando 53 municípios.
 
 ###### Art. 2º {#art2}
 
@@ -60,6 +60,7 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 
 - Convertido automaticamente pelo `scripts/conversor_sia/sia.py` (sem ementa no texto; ementa do cadastro do SIA).
 - Título no SIA: "PORTARIA IAP Nº 086 DE 15 DE MAIO DE 2012".
+- Parágrafos grafados "§ único" ou "Parágrafo 1º" no SIA (1): o rótulo usa "Parágrafo único" e "§ 1º".
 - Ementa editorial baseada nos dispositivos. Ementa do cadastro do SIA: “Todas as solicitações de licenciamento ambiental de empreendimento e/ou atividades de aproveitamento hidráulico.”.
 - Publicação no DIOE nº 8721, p. 49.
 - Cláusula de revogação das disposições em contrário. Conferir incompatibilidades antes de aplicar a atos específicos.
