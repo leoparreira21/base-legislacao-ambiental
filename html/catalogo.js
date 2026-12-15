@@ -17861,13 +17861,62 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2012,
 "ementa": "Dispõe sobre conceito, documentação necessária e instrução para procedimentos administrativos de Autorizações Ambientais para Manejo de Fauna em processos de Licenciamento Ambiental",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "autorizacao-ambiental": "",
 "fauna": "",
 "licenciamento-ambiental": "",
 "monitoramento": ""
+}
+},
+{
+"arquivo": "portaria-iap-97-2014",
+"norma": "Portaria IAP nº 97/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Define procedimentos do IAP para o Cadastro Ambiental Rural, a Reserva Legal e o licenciamento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reserva-legal": "",
+"sicar": ""
+}
+},
+{
+"arquivo": "portaria-iat-104-2024",
+"norma": "Portaria IAT nº 104/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Estabelece critérios e procedimentos para requerer autorização florestal na modalidade Uso Alternativo do Solo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"supressao-vegetacao": "",
+"uso-alternativo-solo": "",
+"áreas úmidas": "art2_cpt_inc1",
+"área de preservação permanente - app": "art2_cpt_inc2",
+"área verde urbana": "art2_cpt_inc3",
+"área urbana": "art2_cpt_inc4",
+"autorização florestal": "art2_cpt_inc5",
+"bioma": "art2_cpt_inc6",
+"compensação florestal": "art2_cpt_inc7",
+"documento de origem florestal - dof": "art2_cpt_inc8",
+"espécies ameaçadas": "art2_cpt_inc9",
+"espécies nativas": "art2_cpt_inc10",
+"inventário florestal": "art2_cpt_inc11",
+"inventário florístico": "art2_cpt_inc12",
+"levantamento fitossociológico": "art2_cpt_inc13",
+"reserva legal": "art2_cpt_inc14",
+"sinaflor": "art2_cpt_inc15",
+"supressão de vegetação nativa": "art2_cpt_inc16",
+"uso alternativo do solo - uas": "art2_cpt_inc17"
 }
 },
 {
@@ -17967,6 +18016,22 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-iat-20-2021",
+"norma": "Portaria IAT nº 20/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Disciplina o cálculo da compensação ambiental de empreendimentos de significativo impacto ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"compensacao": "",
+"impacto-ambiental": "",
+"unidade-conservacao": ""
+}
+},
+{
 "arquivo": "portaria-iat-204-2020",
 "norma": "Portaria IAT nº 204/2020",
 "tipo": "portaria",
@@ -18019,6 +18084,69 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-iat-250-2020",
+"norma": "Portaria IAT nº 250/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Instalar Câmara de Compensação Ambiental CCA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"compensacao": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-28-2023",
+"norma": "Portaria IAT nº 28/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece procedimentos para a autorização ambiental de estudos de fauna silvestre no licenciamento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"fauna": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-29-2023",
+"norma": "Portaria IAT nº 29/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece critérios para avaliar a relevância ecológica da fauna e o grau de degradação ambiental da paisagem.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"estudo-ambiental": "",
+"fauna": "",
+"impacto-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-300-2022",
+"norma": "Portaria IAT nº 300/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Disciplina a autorização para supressão de vegetação nativa e o resgate de flora.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"flora": "",
+"supressao-vegetacao": ""
+}
+},
+{
 "arquivo": "portaria-iat-33-2022",
 "norma": "Portaria IAT nº 33/2022",
 "tipo": "portaria",
@@ -18032,6 +18160,22 @@ window.CATALOGO_NORMAS = [
 "licenciamento-ambiental": "",
 "prazo": "",
 "residuo-solido": ""
+}
+},
+{
+"arquivo": "portaria-iat-331-2021",
+"norma": "Portaria IAT nº 331/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Regulamenta o aproveitamento de material lenhoso de espécies nativas dos biomas Mata Atlântica e Cerrado.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"lenha": "",
+"sinaflor": ""
 }
 },
 {
@@ -18074,6 +18218,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-37-2022",
+"norma": "Portaria IAT nº 37/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Disciplina a análise de pedidos de municípios para exercer o licenciamento ambiental de impacto local.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"licenciamento-municipal": ""
+}
+},
+{
 "arquivo": "portaria-iat-37-2023",
 "norma": "Portaria IAT nº 37/2023",
 "tipo": "portaria",
@@ -18106,6 +18265,60 @@ window.CATALOGO_NORMAS = [
 "fiscalizacao": "",
 "licenciamento-ambiental": "",
 "licenciamento-municipal": ""
+}
+},
+{
+"arquivo": "portaria-iat-386-2020",
+"norma": "Portaria IAT nº 386/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Normativas referentes à doação de mudas nativas proveniente dos viveiros do Instituto Água e Terra priorizando atendimento ao Programa de Regularização Ambiental e ao Paraná Mais Verde.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"restauracao-ecologica": "",
+"semente": "",
+"viveiro": ""
+}
+},
+{
+"arquivo": "portaria-iat-404-2021",
+"norma": "Portaria IAT nº 404/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Disciplina a doação de imóveis no interior de unidades de conservação estaduais para compensação de Reserva Legal.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"compensacao-reserva-legal": "",
+"regularizacao-fundiaria": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-42-2022",
+"norma": "Portaria IAT nº 42/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Estabelece a inclusão do Diagnóstico Climático no Estudo de Impacto Ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"estudo-impacto-ambiental": "",
+"inventario-emissoes": "",
+"adaptação": "art2_cpt_inc1",
+"diagnóstico climático": "art2_cpt_inc2",
+"gases de efeito estufa-gee": "art2_cpt_inc3",
+"inventário de emissões de gee": "art2_cpt_inc4",
+"mitigação": "art2_cpt_inc5",
+"nível de atividade": "art2_cpt_inc6",
+"serviços ecossistêmicos-se": "art2_cpt_inc7"
 }
 },
 {
@@ -22440,6 +22653,50 @@ window.CATALOGO_NORMAS = [
 "supressao-vegetacao": "",
 "taxa-ambiental": "",
 "validade": ""
+}
+},
+{
+"arquivo": "resolucao-sema-1-2003",
+"norma": "Resolução SEMA nº 1/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Instituir Grupo de Trabalho destinado a levantar e avaliar todos os Contratos e Convênios firmados por esta Secretaria de Estado do Meio Ambiente e Recursos Hídricos",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "resolucao-sema-1-2007",
+"norma": "Resolução SEMA nº 1/2007",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2007,
+"ementa": "Dispõe sobre licenciamento ambiental, estabelece condições e padrões ambientais e dá outras providências, para empreendimentos de saneamento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"esgoto-sanitario": "",
+"lodo-esgoto": "",
+"saneamento": ""
+}
+},
+{
+"arquivo": "resolucao-sema-10-2004",
+"norma": "Resolução SEMA nº 10/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "os servidores abaixo nominados, para nas funções correlacionadas, constituir o Núcleo Gerencial do Programa Mata Ciliar no âmbito do Sistema SEMA",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"restauracao-ecologica": ""
 }
 },
 {
