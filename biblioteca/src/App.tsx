@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Input } from '@/components/ui/input'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import { ArrowLeft, ArrowUp, ExternalLink, Search, TextSearch, X } from 'lucide-react'
+import { ArrowLeft, ArrowUp, ChevronDown, ExternalLink, Leaf, Search, TextSearch, X } from 'lucide-react'
 import MapaTemas from './MapaTemas'
 import ConsultaSQL, { apiDisponivel } from './ConsultaSQL'
 import LocalizadorOcorrencias from './LocalizadorOcorrencias'
@@ -33,8 +33,13 @@ let PASTA = PASTAS[0]
 
 const TIPOS: [string, string][] = [
   ['constituicao', 'Constituição'],
+  ['emenda-constitucional', 'Emendas constitucionais'],
+  ['emenda-constitucional-revisao', 'Emendas constitucionais de revisão'],
   ['lei-complementar', 'Leis complementares'],
   ['lei', 'Leis'],
+  ['decreto-lei', 'Decretos-leis'],
+  ['medida-provisoria', 'Medidas provisórias'],
+  ['decreto-legislativo', 'Decretos legislativos'],
   ['decreto', 'Decretos'],
   ['resolucao', 'Resoluções'],
   ['rdc', 'RDCs (Anvisa)'],
@@ -45,9 +50,38 @@ const TIPOS: [string, string][] = [
   ['resolucao-conjunta', 'Resoluções conjuntas'],
 ]
 const nomeTipo = (t: string) => TIPOS.find(([k]) => k === t)?.[1] ?? t
-const ordemTipo = (t: string) => {
-  const i = TIPOS.findIndex(([k]) => k === t)
-  return i < 0 ? 99 : i
+
+// Categorias ambientais: reconhecidas pelo início do nome do arquivo (órgão no padrão de nomes
+// do README), não pelo campo "orgao", que varia de grafia. Ordem = ordem dos botões e da lista.
+const AMBIENTAIS: [string, string, string[]][] = [
+  ['amb:conama', 'Resoluções CONAMA', ['resolucao-conama-']],
+  ['amb:portaria-ibama', 'Portarias IBAMA', ['portaria-ibama-']],
+  ['amb:in-ibama', 'Instruções normativas IBAMA', ['instrucao-normativa-ibama-']],
+  ['amb:portaria-mma', 'Portarias MMA', ['portaria-mma-']],
+  ['amb:cema', 'Resoluções CEMA', ['resolucao-cema-']],
+  ['amb:cerh', 'Resoluções CERH', ['resolucao-cerh-']],
+  ['amb:sedest', 'Resoluções SEDEST', ['resolucao-sedest-']],
+  ['amb:sema', 'Resoluções SEMA', ['resolucao-sema-']],
+  ['amb:portaria-iat', 'Portarias IAT/IAP', ['portaria-iat-', 'portaria-iap-', 'portaria-aguasparana-']],
+  ['amb:in-iat', 'Instruções normativas IAT/IAP', ['instrucao-normativa-iat-', 'instrucao-normativa-iap-']],
+  ['amb:conjunta', 'Resoluções conjuntas', ['resolucao-conjunta-']],
+]
+const DICA_CATEGORIA: Record<string, string> = {
+  'amb:portaria-iat': 'Inclui as portarias do IAP e do AguasParaná, sucedidos pelo IAT',
+  'amb:in-iat': 'Inclui as instruções normativas do IAP, antecessor do IAT',
+  'amb:sema': 'Secretaria de Estado do Meio Ambiente, antecessora da SEDEST',
+  'amb:cerh': 'Conselho Estadual de Recursos Hídricos',
+}
+const ehAmbiental = (c: string) => c.startsWith('amb:')
+// categoria da norma: a ambiental, se houver; senão o tipo (vai para "Outras normas")
+const categoria = (n: { arquivo: string; tipo: string }) =>
+  AMBIENTAIS.find(([, , ps]) => ps.some((p) => n.arquivo.startsWith(p)))?.[0] ?? n.tipo
+const nomeCategoria = (c: string) => AMBIENTAIS.find(([k]) => k === c)?.[1] ?? nomeTipo(c)
+const ordemCategoria = (c: string) => {
+  const a = AMBIENTAIS.findIndex(([k]) => k === c)
+  if (a >= 0) return a
+  const i = TIPOS.findIndex(([k]) => k === c)
+  return 100 + (i < 0 ? 99 : i)
 }
 
 // sem acento, minúsculas, "6.938" = "6938"
@@ -88,6 +122,26 @@ async function carregarCatalogo(): Promise<Norma[]> {
 
 const seletor = 'h-8 w-full rounded-md border bg-card px-2 text-xs text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring'
 
+function BotaoCategoria({ rotulo, dica, contagem, ativo, destaque, alternar }: {
+  rotulo: string; dica?: string; contagem: number; ativo: boolean; destaque?: boolean; alternar: () => void
+}) {
+  const base = destaque ? 'bg-card' : ''
+  return (
+    <button
+      aria-pressed={ativo}
+      title={dica}
+      onClick={alternar}
+      className={`rounded-full border px-2.5 py-0.5 text-xs transition-colors ${
+        ativo
+          ? destaque ? 'border-primary bg-primary font-semibold text-primary-foreground' : 'border-primary bg-accent font-semibold text-accent-foreground'
+          : `${base} text-muted-foreground hover:border-primary hover:text-foreground`
+      }`}
+    >
+      {rotulo} <span className="tabular-nums opacity-70">{contagem}</span>
+    </button>
+  )
+}
+
 export default function App() {
   const [normas, setNormas] = useState<Norma[] | null>(null)
   const [erro, setErro] = useState('')
@@ -95,6 +149,7 @@ export default function App() {
   const [esfera, setEsfera] = useState<'todas' | 'federal' | 'estadual'>('todas')
   const [situacao, setSituacao] = useState<'todas' | 'vigente' | 'revogada'>('todas')
   const [tipos, setTipos] = useState<string[]>([])
+  const [outrasAbertas, setOutrasAbertas] = useState(false)
   const [sel, setSel] = useState(lerHash)
   // endereço pedido ao leitor; muda só por escolha na lista ou no endereço da página,
   // não quando o leitor segue um link interno (senão recarregaria o documento)
@@ -179,8 +234,8 @@ export default function App() {
 
   const presentesTipos = useMemo(() => {
     const c = new Map<string, number>()
-    normas?.forEach((n) => c.set(n.tipo, (c.get(n.tipo) ?? 0) + 1))
-    return [...c.entries()].sort((a, b) => ordemTipo(a[0]) - ordemTipo(b[0]))
+    normas?.forEach((n) => { const k = categoria(n); c.set(k, (c.get(k) ?? 0) + 1) })
+    return [...c.entries()].sort((a, b) => ordemCategoria(a[0]) - ordemCategoria(b[0]))
   }, [normas])
 
   const filtradas = useMemo(() => {
@@ -189,7 +244,7 @@ export default function App() {
     return normas.filter((n) => {
       if (esfera !== 'todas' && n.esfera !== esfera) return false
       if (situacao !== 'todas' && n.situacao !== situacao) return false
-      if (tipos.length && !tipos.includes(n.tipo)) return false
+      if (tipos.length && !tipos.includes(categoria(n))) return false
       if (!termos.length) return true
       const alvo = normalizar([n.norma, n.arquivo, n.ementa, n.orgao, ...n.apelidos].join(' '))
       return termos.every((t) => alvo.includes(t))
@@ -198,9 +253,9 @@ export default function App() {
 
   const grupos = useMemo(() => {
     const g = new Map<string, Norma[]>()
-    filtradas.forEach((n) => g.set(n.tipo, [...(g.get(n.tipo) ?? []), n]))
+    filtradas.forEach((n) => { const k = categoria(n); g.set(k, [...(g.get(k) ?? []), n]) })
     return [...g.entries()]
-      .sort((a, b) => ordemTipo(a[0]) - ordemTipo(b[0]))
+      .sort((a, b) => ordemCategoria(a[0]) - ordemCategoria(b[0]))
       .map(([t, ns]) => [t, ns.sort((a, b) => (b.ano ?? 0) - (a.ano ?? 0) || numero(b) - numero(a))] as const)
   }, [filtradas])
 
@@ -348,30 +403,54 @@ export default function App() {
               <option value="revogada">Revogadas</option>
             </select>
           </div>
-          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Tipo de norma">
-            {presentesTipos.map(([t, c]) => {
-              const on = tipos.includes(t)
-              return (
-                <button
-                  key={t}
-                  aria-pressed={on}
-                  onClick={() => setTipos(on ? tipos.filter((x) => x !== t) : [...tipos, t])}
-                  className={`rounded-full border px-2.5 py-0.5 text-xs transition-colors ${
-                    on ? 'border-primary bg-accent font-semibold text-accent-foreground' : 'text-muted-foreground hover:border-primary hover:text-foreground'
-                  }`}
-                >
-                  {nomeTipo(t)} <span className="tabular-nums opacity-70">{c}</span>
-                </button>
-              )
-            })}
-            {filtrosAtivos ? (
+          <div className="space-y-1.5">
+            <div role="group" aria-labelledby="rotulo-ambiental" className="rounded-lg border border-primary/20 bg-accent/80 p-2">
+              <p id="rotulo-ambiental" className="mb-1.5 flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:text-accent-foreground">
+                <Leaf className="h-3.5 w-3.5" aria-hidden /> Legislação ambiental
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {presentesTipos.filter(([t]) => ehAmbiental(t)).map(([t, c]) => (
+                  <BotaoCategoria key={t} rotulo={nomeCategoria(t)} dica={DICA_CATEGORIA[t]} contagem={c} ativo={tipos.includes(t)} destaque
+                    alternar={() => setTipos(tipos.includes(t) ? tipos.filter((x) => x !== t) : [...tipos, t])} />
+                ))}
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center gap-1.5">
               <button
-                onClick={() => { setQ(''); setEsfera('todas'); setSituacao('todas'); setTipos([]) }}
-                className="px-1 text-xs text-primary underline-offset-2 hover:underline"
+                aria-expanded={outrasAbertas}
+                aria-controls="outras-normas"
+                onClick={() => {
+                  // ao recolher, desfaz a seleção que ficaria escondida
+                  if (outrasAbertas) setTipos(tipos.filter(ehAmbiental))
+                  setOutrasAbertas(!outrasAbertas)
+                }}
+                className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs transition-colors ${
+                  outrasAbertas ? 'border-foreground/40 bg-secondary font-semibold text-foreground' : 'text-muted-foreground hover:border-primary hover:text-foreground'
+                }`}
               >
-                Limpar filtros
+                Outras normas{' '}
+                <span className="tabular-nums opacity-70">
+                  {presentesTipos.filter(([t]) => !ehAmbiental(t)).reduce((s, [, c]) => s + c, 0)}
+                </span>
+                <ChevronDown className={`h-3 w-3 transition-transform ${outrasAbertas ? 'rotate-180' : ''}`} aria-hidden />
               </button>
-            ) : null}
+              {filtrosAtivos ? (
+                <button
+                  onClick={() => { setQ(''); setEsfera('todas'); setSituacao('todas'); setTipos([]); setOutrasAbertas(false) }}
+                  className="px-1 text-xs text-primary underline-offset-2 hover:underline"
+                >
+                  Limpar filtros
+                </button>
+              ) : null}
+            </div>
+            {outrasAbertas && (
+              <div id="outras-normas" role="group" aria-label="Outras normas" className="flex flex-wrap gap-1.5 rounded-lg border bg-secondary/50 p-2">
+                {presentesTipos.filter(([t]) => !ehAmbiental(t)).map(([t, c]) => (
+                  <BotaoCategoria key={t} rotulo={nomeCategoria(t)} contagem={c} ativo={tipos.includes(t)}
+                    alternar={() => setTipos(tipos.includes(t) ? tipos.filter((x) => x !== t) : [...tipos, t])} />
+                ))}
+              </div>
+            )}
           </div>
         </header>
 
@@ -388,7 +467,7 @@ export default function App() {
           {grupos.map(([t, ns]) => (
             <section key={t}>
               <h2 className="sticky top-0 z-10 border-b bg-background/95 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground backdrop-blur">
-                {nomeTipo(t)} · {ns.length}
+                {nomeCategoria(t)} · {ns.length}
               </h2>
               <ul>
                 {ns.map((n) => {

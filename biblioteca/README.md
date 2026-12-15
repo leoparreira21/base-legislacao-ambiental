@@ -42,7 +42,13 @@ A faixa "Consulta no texto" (`src/ConsultaSQL.tsx`) chama `/api/buscar` do Worke
 
 No modo Avançado, uma fileira de botões (`OR`, `AND`, `NOT`, `NEAR( , 10)`, aspas e `*`) abaixo do campo
 insere o operador no cursor; aspas e `NEAR` envolvem o trecho selecionado. No modo Simples ela não aparece.
-Na lista de normas, esfera e situação são duas listas de seleção numa linha; os tipos continuam como botões.
+Na lista de normas, esfera e situação são duas listas de seleção numa linha; as categorias são botões.
+Os botões ficam em dois grupos (`AMBIENTAIS` em `src/App.tsx`): o quadro verde "Legislação ambiental"
+(Resoluções CONAMA, CEMA, CERH, SEDEST, SEMA e conjuntas; Portarias e INs do IBAMA, do MMA e do IAT/IAP)
+e "Outras normas", recolhido de início, que mostra as demais por tipo (Leis, Decretos, Resoluções...).
+A categoria ambiental vem do início do nome do arquivo (`resolucao-conama-`, `portaria-iap-`...), não do
+campo `orgao`; órgão ambiental novo exige acrescentar o prefixo em `AMBIENTAIS` e recompilar.
+Ao recolher "Outras normas", a seleção feita ali é desfeita. A lista agrupa pelas mesmas categorias.
 
 Os cartões mostram o nome, a contagem de dispositivos e a súmula do catálogo (com a
 ementa da API como alternativa). Os trechos ficam apenas em "Ver os N dispositivos",
