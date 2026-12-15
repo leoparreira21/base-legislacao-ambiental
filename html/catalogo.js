@@ -22700,6 +22700,310 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-sema-11-2004",
+"norma": "Resolução SEMA nº 11/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "Institui grupo de trabalho para estruturar o Fórum Permanente de Licenciamento Ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "resolucao-sema-12-2004",
+"norma": "Resolução SEMA nº 12/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "Institui grupo de trabalho para investigar a empresa Vega do Sul S.A. e produzir relatório.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "resolucao-sema-13-2003",
+"norma": "Resolução SEMA nº 13/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Dispõe sobre a composição do Conselho de Chefias da SEMA e grupos de trabalho.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "resolucao-sema-13-2005",
+"norma": "Resolução SEMA nº 13/2005",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2005,
+"ementa": "Estabelece critérios para a qualificação de laboratórios ambientais.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"laboratorio": "",
+"qualificação de laboratórios": "art1_cpt_inc1",
+"parâmetro": "art1_cpt_inc2",
+"ensaio analítico": "art1_cpt_inc3",
+"certificado de qualificação de laboratório (cql)": "art1_cpt_inc4"
+}
+},
+{
+"arquivo": "resolucao-sema-14-2005",
+"norma": "Resolução SEMA nº 14/2005",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2005,
+"ementa": "Estabelecer os critérios para solicitações de viagens dos servidores desta Secretaria de Estado do Meio Ambiente e Recursos Hídricos",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "resolucao-sema-14-2006",
+"norma": "Resolução SEMA nº 14/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Concede prazo para a comprovação dos padrões de emissão em atividades de geração de calor e energia por combustão de biomassa.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"biomassa": "",
+"emissao-atmosferica": ""
+}
+},
+{
+"arquivo": "resolucao-sema-16-2005",
+"norma": "Resolução SEMA nº 16/2005",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2005,
+"ementa": "Alterar a Resolução 019/2004 - SEMA, que dispõe sobre o licenciamento ambiental de cemitérios",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cemiterio": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "resolucao-sema-16-2006",
+"norma": "Resolução SEMA nº 16/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "TRANSFERIR o Servidor Saulo Cavalli Gaspar",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sema-17-2006",
+"norma": "Resolução SEMA nº 17/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Cria grupo de trabalho para propor regimento e indicadores de desempenho ambiental por bacia hidrográfica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "resolucao-sema-18-2004",
+"norma": "Resolução SEMA nº 18/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "Estabelecer os prazos de validade de cada tipo de licença, autorização ambiental ou autorização florestal",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"validade": ""
+}
+},
+{
+"arquivo": "resolucao-sema-18-2005",
+"norma": "Resolução SEMA nº 18/2005",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2005,
+"ementa": "Estabelecer requisitos e condições técnicas para o recebimento, manuseio e transporte de embalagens vazias de agrotóxicos",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"residuo-solido": ""
+}
+},
+{
+"arquivo": "resolucao-sema-19-2004",
+"norma": "Resolução SEMA nº 19/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "Estabelecer requisitos e condições técnicas para a implantação de cemitérios",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cemiterio": "",
+"licenciamento-ambiental": "",
+"cemitério": "art2_cpt_inc1",
+"sepultar ou inumar": "art2_cpt_inc2",
+"sepultura": "art2_cpt_inc3",
+"construção tumular": "art2_cpt_inc4",
+"lóculo": "art2_cpt_inc5",
+"produto da coliqüação ou necrochorume": "art2_cpt_inc6",
+"exumar": "art2_cpt_inc7",
+"reinumar": "art2_cpt_inc8",
+"urna, caixão, ataúde ou esquife": "art2_cpt_inc9",
+"urna ossuária": "art2_cpt_inc10",
+"urna cinerária": "art2_cpt_inc11",
+"ossuário ou ossário": "art2_cpt_inc12",
+"cinerário": "art2_cpt_inc13",
+"columbário": "art2_cpt_inc14",
+"nicho": "art2_cpt_inc15",
+"translado": "art2_cpt_inc16",
+"redacao-alterada": "art3",
+"incluido": "art3_cpt_inc3"
+}
+},
+{
+"arquivo": "resolucao-sema-19-2005",
+"norma": "Resolução SEMA nº 19/2005",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2005,
+"ementa": "Concede prazo para a comprovação dos padrões de emissão em atividades de recebimento, beneficiamento e secagem de grãos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"emissao-atmosferica": ""
+}
+},
+{
+"arquivo": "resolucao-sema-2-2003",
+"norma": "Resolução SEMA nº 2/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "Ficam suspensos os pagamentos de parcelas oriundas de Contratos e Convênios firmados por esta SEMA e suas Autarquias vinculadas, pelo prazo de 30dias",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sema-2-2005",
+"norma": "Resolução SEMA nº 2/2005",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2005,
+"ementa": "A servidora CARMEN TEREZINHA LEAL, em substituição a JOSÉ ÁLVARO CARNEIRO, Secretário Executivo do Conselho de Desenvolvimento Territorial do Litoral Paranaense",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sema-20-2003",
+"norma": "Resolução SEMA nº 20/2003",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2003,
+"ementa": "DETERMINA a todos os setores desta Secretaria de Estado, bem como às suas autarquias vinculadas Instituto Ambiental do Paraná - IAP e Superintendência de Desenvolvimento de Recursos Hídricos e ...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "resolucao-sema-21-2006",
+"norma": "Resolução SEMA nº 21/2006",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2006,
+"ementa": "Estabelecer os critérios adotados para a QUALIFICAÇÃO DE LABORATÓRIOS, visando o atendimento aos programas de Automonitoramento e de Gestão de Recursos Hídricos dos Órgãos Ambientais do Estado ...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"laboratorio": "",
+"qualificação de laboratórios": "art1_cpt_inc1",
+"parâmetro": "art1_cpt_inc2",
+"ensaio analítico": "art1_cpt_inc3",
+"certificado de qualificação de laboratório (cql)": "art1_cpt_inc4"
+}
+},
+{
+"arquivo": "resolucao-sema-22-2004",
+"norma": "Resolução SEMA nº 22/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "CRIAR Grupo de Trabalho com a finalidade de definir e conduzir propostas e mecanismos de seleção de candidatos para o remanejamento de pessoal para atender o acordo com o Banco Alemão KFW,...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sema-22-2005",
+"norma": "Resolução SEMA nº 22/2005",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2005,
+"ementa": "Concede prazo até 29 de abril de 2007 para o atendimento das exigências relativas aos resíduos dos serviços de saúde.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"residuo-servico-saude": ""
+}
+},
+{
+"arquivo": "resolucao-sema-23-2004",
+"norma": "Resolução SEMA nº 23/2004",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2004,
+"ementa": "Institui o formulário D de Informação de Corte com Declaração de Origem para Manejo Florestal de Bracatinga.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"supressao-vegetacao": ""
+}
+},
+{
 "arquivo": "resolucao-sema-31-1998",
 "norma": "Resolução SEMA nº 31/1998",
 "tipo": "resolucao",

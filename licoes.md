@@ -670,3 +670,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Anexo ausente no relatório pode estar no Diário Oficial ou atribuído a outro ato. A Portaria 29/2023 tem matrizes nas pp. 30–35, inclusive uma linha de tabela na página seguinte. A camada de texto das matrizes da 42/2022 perde partes de células. Conferir a página renderizada antes de gravar a transcrição. O pós-processamento usa PyMuPDF para extrair as tabelas da 29/2023 da publicação em cache. As matrizes da 42/2022 estão transcritas em `pos/cx_003_clima.py`.
 - No ato de saneamento (Resolução SEMA 1/2007) e no Anexo I da Portaria IAT 20/2021, o SIA mistura colunas ou fornece células como linhas. Separe a parte normativa, os modelos e as diretrizes, preserve a ordem disponível onde o leiaute não é recuperável e assinale a necessidade de cotejo com a publicação. A Portaria 300/2022 distribui anexos em endereço que retornou 404.
 - A Portaria 28/2023 revoga a 97/2012 e as diretrizes de seus anexos. A norma anterior permanece no acervo como histórica, com o revogador e a data de publicação. Seus arquivos de diretrizes conservam os IDs e a vinculação à norma-mãe.
+
+## 15/12/2026: lote cx-004 (20 resoluções SEMA)
+
+- A ficha da Resolução 12/2004 repete o fecho, as assinaturas e os itens 2 e 3 em torno da lista de integrantes. Mantida uma ocorrência de cada item, com a composição abaixo do item 1.
+- As referências com órgão no fim (“Resolução 013/05-SEMA”) exigem conferência de relações. A 21/2006 revoga expressamente a 13/2005. A 16/2005 altera a 19/2004, com nova redação do art. 3º e de duas alíneas do art. 4º. A 19/2004 revoga a 27/2003, cuja data diverge da informada pela fila.
+- A ficha da 18/2004 traz só o título do anexo de prazos. Marcar anexo pendente. O formulário D da 23/2004 é modelo e recebe seção própria mesmo quando o SIA só traz a remissão. A revisão do lote é reaplicável com `pos/cx_004.py` e o cache do SIA.
