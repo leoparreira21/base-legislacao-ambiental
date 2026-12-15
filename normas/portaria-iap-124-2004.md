@@ -14,10 +14,10 @@ ementa: "Determina que a concessão de Licença Ambiental de Postos e/ou Sistema
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[portaria-iap-139-2004]]"]
 revoga: ["[[portaria-iap-117-2003]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-117-2003]]", "[[resolucao-conama-273-2000]]", "[[resolucao-sema-31-1998]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-117-2003]]", "[[portaria-iap-139-2004]]", "[[resolucao-conama-273-2000]]", "[[resolucao-sema-31-1998]]"]
 tags: [licenciamento-ambiental, posto-combustivel]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=247); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -54,7 +54,11 @@ Determinar:
 
 ###### Art. 5º {#art5}
 
-**Art. 5º, caput** {#art5_cpt} Revogar a [[portaria-iap-117-2003|Portaria IAP nº 117/2003]], tendo seus efeitos cessados a partir de 01 de janeiro de 2004 e demais disposições em contrário. CUMPRA-SE.
+**Art. 5º, caput** {#art5_cpt} Anular a [[portaria-iap-117-2003|Portaria IAP nº 117/2003]], tendo seus efeitos cessados a partir de 01 de janeiro de 2004 e demais disposições em contrário.
+
+*(Redação dada pelo art. 1º da [[portaria-iap-139-2004#art1]].)*
+
+CUMPRA-SE.
 
 ---
 

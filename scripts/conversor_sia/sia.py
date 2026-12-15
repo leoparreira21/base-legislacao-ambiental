@@ -247,6 +247,13 @@ RE_FECHO = re.compile(r'^(Curitiba|Gabinete|Pal[áa]cio|Sala|Dado|Dada|Publique|
 RE_MARC = re.compile(r'^(Art\.|Artigo|§|Par[áa]grafo|[IVXLC]+\s*[-–—)]|[a-z]\)|\d+[.)-])')
 ORDINAL_PAR = {'primeiro': 1, 'segundo': 2, 'terceiro': 3, 'quarto': 4, 'quinto': 5, 'sexto': 6, 'sétimo': 7, 'setimo': 7,
                'oitavo': 8, 'nono': 9, 'décimo': 10, 'decimo': 10}
+ORDINAL_PAR.update({
+    f'{dezena} {unidade}': 10 + numero
+    for dezena in ('décimo', 'decimo') for unidade, numero in ORDINAL_PAR.items() if numero < 10
+})
+RE_ORDINAL_PAR = re.compile(r'^Par[áa]grafo\s+(' +
+                            '|'.join(sorted(ORDINAL_PAR, key=len, reverse=True)) +
+                            r')\b\s*[-–—:.]?\s*', re.I)
 
 
 def dividir(linhas):
@@ -313,7 +320,10 @@ def dividir(linhas):
     # cauda: fecho ("Curitiba, ...", "Palácio ...") e assinaturas; depois delas pode vir um anexo com artigos
     # (Regulamento, Regimento) aprovado pelo ato
     i_art = next((i for i, l in enumerate(ln) if RE_ART_ANY.match(l)), 0)
-    i_fecho = next((i for i, l in enumerate(ln) if i > i_art and re.match(r'^(Curitiba|Pal[áa]cio|Gabinete)\b', l)), None)
+    i_fecho = next((i for i, l in enumerate(ln) if i > i_art and
+                    re.match(r'^(Curitiba|Pal[áa]cio|Gabinete|GABINETE DO)\b', l)), None)
+    while i_fecho and re.fullmatch(r'(?:Publique|Cumpra|Registre)-se\.?', ln[i_fecho - 1], re.I):
+        i_fecho -= 1
     anexo = None
     if i_fecho is not None:
         corpo, resto = ln[:i_fecho], ln[i_fecho:]
@@ -445,7 +455,7 @@ def preparar_corpo(corpo, notas):
         if m:
             l = f'§ {m.group(1)}º ' + l[m.end():]
             par_var += 1
-        m = re.match(r'^Par[áa]grafo\s+(' + '|'.join(ORDINAL_PAR) + r')\b\s*[-–—:.]?\s*', l, re.I)
+        m = RE_ORDINAL_PAR.match(l)
         if m:
             n = ORDINAL_PAR[m.group(1).lower()]
             l = f'§ {n}º ' + l[m.end():]
@@ -689,11 +699,16 @@ def converter(item, forcar=False):
 
     # relações
     revoga = set()
-    for m in re.finditer(r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)){0,200}', ' '.join(corpo), re.I):
+    altera = set()
+    for m in re.finditer(r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)){0,200}', '\n'.join(corpo), re.I):
         for mm in RE_CIT.finditer(m.group(0)):
             sl = alvo_citacao(mm, pref)
             if sl and sl != arquivo:
-                revoga.add(sl)
+                trecho = m[0][:mm.start()]
+                if re.match(r'^revoga\S*\s+(?:[oa]s?\s+)?(?:art(?:igo)?\.?\s+\d|inciso\s|alínea\s|parágrafo\s|§)', trecho, re.I):
+                    altera.add(sl)
+                else:
+                    revoga.add(sl)
         # Listas do tipo "Portarias IAP nos. 046/06, 060/06 e 097/06".
         lista = re.search(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(?:n[º°o]s?\.?\s*)?'
                           r'(\d+/\d{2,4}(?:(?:,\s*|\s+e\s+)\d+/\d{2,4})*)', m[0], re.I)
@@ -703,7 +718,6 @@ def converter(item, forcar=False):
                 sl = alvo_citacao(cit, pref) if cit else None
                 if sl and sl != arquivo:
                     revoga.add(sl)
-    altera = set()
     def _alts(n):
         if getattr(n, 'alts', None):
             alvo = re.findall(r'\[\[([a-z0-9-]+)[|#]', rd.links(n.text, 'corpo'))
@@ -826,7 +840,8 @@ def converter(item, forcar=False):
     txt_md = re.sub(r'\*\*[^*\n]+\*\*|\{#[^}]+\}|\[\[[^|\]]*\||\]\]|^#+ ', ' ', txt_md, flags=re.M)
     txt_md += ' ' + d['titulo'] + ' ' + pub_txt
     txt_md += ' ' + ' '.join(n for n in notas if n.startswith(('Anotação do SIA', 'Linha do SIA', 'Linhas do SIA')))
-    cf = collections.Counter(w.lower() for w in re.findall(r'\w+', texto_total))
+    texto_conferencia = ' '.join(RE_ORDINAL_PAR.sub('', l) for l in c['linhas'])
+    cf = collections.Counter(w.lower() for w in re.findall(r'\w+', texto_conferencia))
     cm = collections.Counter(w.lower() for w in re.findall(r'\w+', txt_md))
     marcador = re.compile(r'^(art|artigo|par[áa]grafo|[úu]nico|primeiro|segundo|terceiro|quarto|quinto|sexto|[ivxlc]+|[a-z]|\d+[º°o]?)$')
     falta = collections.Counter({w: n for w, n in (cf - cm).items() if not marcador.match(w)})

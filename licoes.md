@@ -705,3 +705,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - O conversor distingue a revogação registrada por outra norma da base da revogação indicada pela observação do próprio cadastro. Também sinaliza títulos terminados em “- REVOGADA”, como o da Portaria IAP 120/2004, quando o SIA não identifica o revogador.
 - Conferir datas da ficha contra o cabeçalho normativo ou o Diário Oficial. A Portaria IAP 120/2004 informa no cabeçalho a publicação de 27/05/2004. A Portaria IAP 122/2017 traz na ficha o texto válido republicado com a Portaria IAP 126/2017, embora a data cadastrada seja a da edição que saiu com o texto trocado. As páginas do DIOE confirmaram datas omitidas nas Portarias IAP 132/2015, 123/2019 e 130/2019.
 - No art. 1º da Portaria IAP 123/2010, as alíneas integram o item 3 das condições do aterro. A ficha perdeu esse nível de recuo e repetiu outro número de portaria no cabeçalho de continuação.
+
+## Lote cx-010 do SIA
+
+- A detecção de revogação distingue a supressão de um dispositivo da revogação integral. Na Portaria IAP 135/2003, apenas a 128/2003 vai para descarte. A Portaria 207/2002 segue na fila com o art. 7º a compilar quando for incluída.
+- O conversor reconhece ordinais compostos em parágrafos, como “Parágrafo décimo primeiro”, sem confundi-los com o décimo. A conferência de palavras tira o marcador ordinal da comparação e ainda confere o texto após ele. O fecho também reconhece “GABINETE DO” em maiúsculas e separa comandos como “CUMPRA-SE” dos dispositivos.
+- Quadros do SIA sem colunas exigem conferência com o Diário Oficial. Os Anexos II das Portarias IAP 133/2009 e 134/2009 puderam ser separados e transcritos na ordem da ficha. Os mapas do Anexo I não aparecem na ficha. A Portaria 134/1997 tem os quatro anexos com dados linearizados, e a 142/2009 tem os POPs 017 e 018 com parte dos elementos gráficos ausente.
+- A Portaria IAP 139/2004 mudou “Revogar” para “Anular” no art. 5º da 124/2004. A compilação preserva a data de cessação dos efeitos da 117/2003 e aponta a redação que a determinou.

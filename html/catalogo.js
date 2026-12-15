@@ -17746,6 +17746,152 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-iap-133-2009",
+"norma": "Portaria IAP nº 133/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do Reservatório da Usina Hidrelétrica Salto Osório.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-134-1997",
+"norma": "Portaria IAP nº 134/1997",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1997,
+"ementa": "Cria, organiza e atualiza o Cadastro Estadual de Unidades de Conservação e Áreas Protegidas (CEUC); define conceitos, parâmetros e procedimentos para o cálculo dos Coeficientes de Conservação da Biodiversidade e dos Índices Ambientais dos Municípios por Unidades de Conservação, bem como fixa procedimentos para publicação, democratização de informações, planejamento, gestão, avaliação e capacitação, normatizando o cumprimento das Leis Complementares Estadual nº 059/91 e nº 067/93.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"biodiversidade": "",
+"icms-ecologico": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-134-2009",
+"norma": "Portaria IAP nº 134/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do Reservatório da Usina Hidrelétrica Salto Santiago.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-135-2003",
+"norma": "Portaria IAP nº 135/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Revoga art. 7° da Portaria IAP n° 207/2002, SISLEG, ficando revogada a Portaria IAP n° 128/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-136-2005",
+"norma": "Portaria IAP nº 136/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Estabelece normas e procedimentos administrativos a serem observados para a emissão de Guia de Recolhimento Bancário para pagamento de Multas Ambientais através da internet.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"divida-ativa": "",
+"multa": ""
+}
+},
+{
+"arquivo": "portaria-iap-136-2006",
+"norma": "Portaria IAP nº 136/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Estabelece os critérios para exigência de Auditoria Ambiental Compensatória, das tipologias listadas na Lei n°13.448/02 e Decreto n°2.076/03",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": ""
+}
+},
+{
+"arquivo": "portaria-iap-136-2011",
+"norma": "Portaria IAP nº 136/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Suspende a emissão de Licenças Ambientais para as atividades de Armazenamento Temporário e de Transbordo de Resíduos e da outras Providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"armazenamento-temporario": "",
+"transbordo-residuos": ""
+}
+},
+{
+"arquivo": "portaria-iap-137-2016",
+"norma": "Portaria IAP nº 137/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Dispõe sobre o depósito e a guarda provisórios de animais silvestres apreendidos ou resgatados pelo Instituto Ambiental do Paraná,como também oriundos de entrega voluntária, quando houver justificada impossibilidade das destinações previstas no §1o do art. 25, da Lei no 9.605, de 12 de fevereiro de 1998 e estabelece condições, procedimentos para a manutenção de animais silvestres nativos em cativeiros domésticos e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apreensao": "",
+"fauna": "",
+"animal apreendido": "art2_cpt_inc1",
+"animal oriundo de entrega espontânea": "art2_cpt_inc2",
+"animal resgatado": "art2_cpt_inc3",
+"cativeiro domiciliar": "art2_cpt_inc4",
+"termo de depósito de animal silvestre - tdas": "art2_cpt_inc5",
+"termo de apreensão e depósito": "art2_cpt_inc6",
+"termo de guarda de animal silvestre - tgas": "art2_cpt_inc7",
+"trânsito de animal silvestre": "art2_cpt_inc8",
+"transporte de animal silvestre": "art2_cpt_inc9",
+"cadastro para guarda e/ou depósito de animais silvestres": "art2_cpt_inc10"
+}
+},
+{
+"arquivo": "portaria-iap-139-2004",
+"norma": "Portaria IAP nº 139/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Re-Ratificar Portaria IAP nº 124/2004, que anula a Portaria IAP nº 117/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"posto-combustivel": ""
+}
+},
+{
 "arquivo": "portaria-iap-139-2016",
 "norma": "Portaria IAP nº 139/2016",
 "tipo": "portaria",
@@ -17760,6 +17906,135 @@ window.CATALOGO_NORMAS = [
 "especie-ameacada": "",
 "supressao-vegetacao": ""
 }
+},
+{
+"arquivo": "portaria-iap-140-2006",
+"norma": "Portaria IAP nº 140/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Súmula: Determina prioridade nas vistorias e licenciamentos ambientais para fins de implementação do Programa de Irrigação Noturna - PIN",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"irrigacao": "",
+"licenciamento-ambiental": "",
+"vistoria": ""
+}
+},
+{
+"arquivo": "portaria-iap-140-2015",
+"norma": "Portaria IAP nº 140/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Revoga os efeitos da Portaria IAP nº 118/2015.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-141-2003",
+"norma": "Portaria IAP nº 141/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Aterro Sanitário para Resíduos Sólidos Urbanos no Município de Ponta Grossa, compõe grupo de análise, avaliação, monitoramento e fiscalização dos procedimentos técnicos e administrativos relacionados aos Processos de Licenciamento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aterro-sanitario": "",
+"residuo-solido-urbano": ""
+}
+},
+{
+"arquivo": "portaria-iap-142-2003",
+"norma": "Portaria IAP nº 142/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Aterro Sanitário para Resíduos Sólidos Urbanos no Município de Londrina, compõe grupo de análise, avaliação, monitoramento e fiscalização dos procedimentos técnicos e administrativos relacionados aos Processos de Licenciamento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aterro-sanitario": "",
+"residuo-solido-urbano": ""
+}
+},
+{
+"arquivo": "portaria-iap-142-2006",
+"norma": "Portaria IAP nº 142/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Súmula: Estabelece os critérios para exigência de Auditoria Ambiental Compulsória, das tipologias listadas na Lei nº 13.448/02 e Decreto nº 2.076/03.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": ""
+}
+},
+{
+"arquivo": "portaria-iap-142-2009",
+"norma": "Portaria IAP nº 142/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Aprova os Procedimentos Operacionais Padrão relativos aos fluxos de procedimentos administrativos de licenciamento e fiscalização ambiental em âmbito da Diretoria de Controle de Recursos Ambientais e nos Escritórios Regionais do IAP, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-142-2016",
+"norma": "Portaria IAP nº 142/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Cancela a Portaria IAP nº 17, de 2 de fevereiro de 2015, após a emissão de licença de operação de regularização.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-143-2006",
+"norma": "Portaria IAP nº 143/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Súmula: Determina prioridade nas vistorias e licenciamentos ambientais para fins de implementação do Programa de Irrigação Noturna - PIN.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"irrigacao": "",
+"licenciamento-ambiental": "",
+"vistoria": ""
+}
+},
+{
+"arquivo": "portaria-iap-145-2003",
+"norma": "Portaria IAP nº 145/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Ilha do Mel, suspende pelo prazo de 180 dias a concessão de autorizações para novas obras de construções.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-iap-156-2009",
