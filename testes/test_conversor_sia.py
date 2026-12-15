@@ -40,3 +40,24 @@ class TestSia(unittest.TestCase):
         md = (self.raiz / 'normas/portaria-iap-1-2000.md').read_text(encoding='utf-8')
         self.assertIn('Dispõe sobre...', md)
         self.assertNotIn('publicação no Diário Oficial do Estado:', md)
+
+    def test_portaria_com_lista_de_revogacoes(self):
+        html = ('<td>Data:</td><td>01/01/1900</td><td>Documento:</td><td>'
+                'PORTARIA IAP Nº 1 DE 02 DE JULHO DE 2010<br>'
+                'O Diretor Presidente do IAP<br>• Considerando a necessidade de revisão.<br>'
+                'Continuação da Portaria nº 1/2010/IAP/GP fl.02.<br>RESOLVE:<br>'
+                'Art. 1º Ficam revogadas as Portarias IAP nos. 046/06, 060/06 e 097/06.<br>'
+                'Art. 2º Aplica-se o Anexo 8 da Resolução CEMA/PR 65/2008.</td>')
+        self.cache.write_text(html, encoding='utf-8')
+        avisos = sia.converter(dict(arquivo='portaria-iap-1-2010', link=self.link))
+        md = (self.raiz / 'normas/portaria-iap-1-2010.md').read_text(encoding='utf-8')
+        self.assertIn('data_assinatura: 2010-07-02', md)
+        self.assertIn('revoga: ["[[portaria-iap-46-2006]]", "[[portaria-iap-60-2006]]", "[[portaria-iap-97-2006]]"]', md)
+        self.assertIn('[[resolucao-cema-65-2008|', md)
+        self.assertNotIn('Continuação da Portaria', md.split('## Notas de transcrição')[0])
+        self.assertFalse(any('cita anexo' in a for a in avisos))
+
+    def test_marcadores(self):
+        linhas = ['a. Um;b. Dois;', 'l. Doze;', '§ Único. Texto.']
+        self.assertEqual(sia.preparar_corpo(linhas, []),
+                         ['a) Um;', 'b) Dois;', 'l) Doze;', 'Parágrafo único - Texto.'])

@@ -1,6 +1,17 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "portaria-iap-139-2016": ["autorizacao florestal", "supressao de vegetacao", "floresta ombrofila mista", "corte de arvore"],
+  "portaria-iap-156-2009": ["rodovia", "via municipal", "malha viaria", "obra viaria", "faixa de dominio", "estrada"],
+  "portaria-iap-190-2015": ["licenciamento no litoral", "litoral do parana", "camara tecnica multidisciplinar", "colit"],
+  "portaria-iap-193-2006": ["corte isolado", "corte raso", "vegetacao nativa", "material lenhoso", "autorizacao florestal"],
+  "portaria-iap-203-2016": ["licenciamento no litoral", "litoral do parana", "camara tecnica multidisciplinar", "autorizacao florestal", "gerenciamento de residuos solidos", "posto de combustivel"],
+  "portaria-iap-204-2016": ["bem tombado", "bens tombados", "tombamento", "area tombada", "patrimonio cultural"],
+  "portaria-iap-210-2018": ["compensacao ambiental", "compensacao florestal", "mata atlantica", "supressao de vegetacao", "desmate"],
+  "portaria-iap-221-2012": ["substituicao de floresta", "especie exotica", "floresta homogenea", "app", "area de preservacao permanente", "mata ciliar"],
+  "portaria-iap-222-2012": ["autorizacao florestal", "corte isolado", "corte raso", "bracatinga", "material lenhoso", "substituicao de floresta", "supressao de vegetacao"],
+  "portaria-iap-225-2011": ["autorizacao florestal", "corte de vegetacao", "corte raso", "corte isolado", "supressao de vegetacao", "desmate"],
+  "portaria-iap-227-2018": ["compensacao ambiental", "significativo impacto ambiental", "camara de compensacao ambiental"],
   "resolucao-conama-268-2000": ["ruido de motocicleta", "motociclo", "metodo alternativo de ruido"],
   "resolucao-conama-3-1988": ["mutirao ambiental", "fiscalizacao por entidade civil", "entidade ambientalista"],
   "resolucao-conama-11-1989": ["arquipelago das cagarras", "ilhas cagarras", "arie cagarras"],
