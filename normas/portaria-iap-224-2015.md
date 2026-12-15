@@ -10,13 +10,13 @@ data_assinatura: 2015-11-16
 data_publicacao: 2015-11-18
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Dispõe sobre a concessão de autorizações florestais para supressão de vegetação – corte raso solicitadas ao IAP relacionadas ou não a atividades e empreendimentos licenciados pelo IAP."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: ["[[portaria-iap-78-2016]]"]
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-2415-2015]]", "[[decreto-estadual-85-2015]]", "[[decreto-federal-6660-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-18295-2014]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]"]
+revogado_por: ["[[portaria-iap-184-2019]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-2415-2015]]", "[[decreto-estadual-85-2015]]", "[[decreto-federal-6660-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-18295-2014]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[portaria-iap-184-2019]]"]
 tags: [anuencia, autorizacao-florestal, parecer-tecnico, reposicao-florestal, supressao-vegetacao, vistoria]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=3010); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=3010); texto digitado n
 # Portaria IAP nº 224, de 16 de novembro de 2015 {#portaria-iap-224-2015}
 
 > **Ementa:** Dispõe sobre a concessão de autorizações florestais para supressão de vegetação – corte raso solicitadas ao IAP relacionadas ou não a atividades e empreendimentos licenciados pelo IAP.
+
+> **Situação:** Revogada por [[portaria-iap-184-2019#art8]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP nomeado pelo [[decreto-estadual-85-2015|Decreto n° 85 de 08 de janeiro de 2015]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066 de 27 de julho de 1992]] com as alterações trazidas pelas Leis n° 11.352 de 13 de fevereiro de 1996 e n° 13.425 de 07 de janeiro de 2002 e de acordo com o seu Regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502 de 04 de agosto de 1992]],
 
