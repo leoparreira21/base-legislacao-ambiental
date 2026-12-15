@@ -16958,6 +16958,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-1-2003",
+"norma": "Portaria IAP nº 1/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Portaria IAP nº 131, de 22 de agosto de 2003 - revoga Portaria IAP nº 001/2003, que proíbe atividades no Reservatório de Alagados, Municípios de Ponta Grossa e Carambeí.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"balneabilidade": "",
+"pesca": ""
+}
+},
+{
 "arquivo": "portaria-iap-1-2008",
 "norma": "Portaria IAP nº 1/2008",
 "tipo": "portaria",
@@ -16971,6 +16986,247 @@ window.CATALOGO_NORMAS = [
 "automonitoramento": "",
 "emissao-atmosferica": "",
 "relatorio": ""
+}
+},
+{
+"arquivo": "portaria-iap-10-2007",
+"norma": "Portaria IAP nº 10/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Altera valores das taxas de ingresso para visitação no Parque Estadual de Vila Velha e revoga Portaria nº 015/2004/IAP/GP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-100-1999",
+"norma": "Portaria IAP nº 100/1999",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1999,
+"ementa": "Fica prorrogado em 01 (um) ano a eficácia do item \\\"g\\\" do art. 12, pela Portaria IAP nº 209, de 16 de dezembro de 1999 (D.O.E.PR. de 22/12/1999), vigência a partir de 22 de dezembro de 1999.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-100-2003",
+"norma": "Portaria IAP nº 100/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Salto Osório no território do Estado do Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-100-2005",
+"norma": "Portaria IAP nº 100/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Súmula: Altera os prazos para a realização de Auditoria Ambiental Compulsória, definidos na Portaria IAP 049/2005, de 10 de março de 2005.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": ""
+}
+},
+{
+"arquivo": "portaria-iap-100-2006",
+"norma": "Portaria IAP nº 100/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Aprovar o Plano de Manejo do Parque Estadual de Vila Rica do Espírito Santo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-101-2014",
+"norma": "Portaria IAP nº 101/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Estabelece critério técnico para aplicação do Decreto Estadual nº 9886 de 21 de janeiro de 2014.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"compensacao-reserva-legal": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-102-2015",
+"norma": "Portaria IAP nº 102/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Em cumprimento a decisão judicial exarada nos Agravos de Instrumento",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-103-2006",
+"norma": "Portaria IAP nº 103/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Aprovar o Plano de Manejo da Estação Ecológica do Guaraguaçú.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-103-2007",
+"norma": "Portaria IAP nº 103/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Aprovar o Plano de Manejo da APA de Guaratuba.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-103-2009",
+"norma": "Portaria IAP nº 103/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "retifica o contido no art.1º da Portaria IAP nº 099/2009",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-104-2017",
+"norma": "Portaria IAP nº 104/2017",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2017,
+"ementa": "Aprova a alteração de zoneamento do Reservatório de Taquaruçu",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-105-2008",
+"norma": "Portaria IAP nº 105/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Normatiza os instrumentos de compensação da Reserva Legal relativos à servidão florestal e às Reservas Coletivas no Estado do Paraná e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"compensacao-reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-107-2004",
+"norma": "Portaria IAP nº 107/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Institui no âmbito do SERFLOR, procedimentos para apresentação de Projetos Técnicos de Reflorestamento – PTR e/ou Levantamento Circunstanciado – LC para fins da Conciliação de Área de Reflorestamento nos casos de processos de replantios de áreas de corte de pinus com populus.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reposicao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-108-2007",
+"norma": "Portaria IAP nº 108/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Estabelece os procedimentos administrativos para o Manejo da Bracatinga (Mimosa Scabrella) na Região de ocorrência da espécie no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-11-2010",
+"norma": "Portaria IAP nº 11/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Siutação sanitária e ambiental em Londrina em função do depósito municipal de Resíduos Sólidos Urbanos",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"residuo-solido": ""
+}
+},
+{
+"arquivo": "portaria-iap-11-2012",
+"norma": "Portaria IAP nº 11/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Estabelece conceitos para algumas categorias de manejo de unidades de conservação conforme estipulado pela Lei Federal n 9958/2000",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-110-2007",
+"norma": "Portaria IAP nº 110/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Proibir o exercício da pesca com o emprego de redes de quaisquer tipos, na Baía de Guaratuba.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"pesca": ""
 }
 },
 {

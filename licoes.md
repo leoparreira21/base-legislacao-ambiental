@@ -687,3 +687,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Quando uma resolução nova da fila altera uma redação antiga que foi posteriormente revogada, registrar o fato no histórico da norma afetada. A SEMA 5/2001 alterou os arts. 116, 117, 119, 120 e 121 da SEMA 31/1998. Todos já estavam marcados como revogados pela SEDEST 2/2020 e mantiveram essa situação.
 - A SEMA 35/2006 revoga duas resoluções no mesmo artigo, sem repetir o tipo e o órgão. Conferir ambas e gravar reciprocidade. A SEMA 32/2006 tem dois revogadores expressos em 22/08/2006, a SEMA 34/2006 e a 35/2006.
 - A indicação “01/01/2001” da SEMA 5/2001 é indevida como data confirmada. A ficha informa que não confirmou assinatura nem publicação. Preservar o ano e retirar os dois campos de data.
+
+## 15/12/2026: lote cx-007 (18 portarias IAP)
+
+- Distinguir os atos com o mesmo número e ano quando o próprio texto indica nova publicação. A Portaria 100/1999 do SISLEG anula a publicação anterior de 15/07/1999, e a ficha da fila corresponde à publicação de 06/08/1999.
+- As duas tabelas da Portaria 100/2003 usam títulos com reservatórios diferentes. A segunda tem níveis de altura em linhas separadas que precisam ser unidos aos valores de cada linha de zona. As duas tabelas e a divergência foram recuperadas do SIA. A Portaria 183/2003 revoga a 100/2003.
+- Na 11/2012, artigos em anexo são trechos da Lei 9.985/2000. Mantê-los no anexo, com identificadores próprios, para não confundi-los com artigos da Portaria. A posição de algumas células dos fatores de conservação precisa de cotejo com a publicação.
