@@ -17,7 +17,7 @@ fonte: "PDF do portal do CONAMA (Word 2013, 16 páginas, 'Este texto não substi
 > Anexo de [[resolucao-conama-411-2009#anexo5|Resolução CONAMA nº 411/2009, ANEXO V]]. Exigido em: [[resolucao-conama-411-2009#art6_par3|art. 6º, § 3º]] (coeficiente inferior ao Anexo II → estudo conforme TR simplificado, Anexos V e VI). Relacionados: [[resolucao-conama-411-2009#art6_par7|art. 6º, § 7º]] (novo estudo a qualquer tempo); [[resolucao-conama-411-2009#art7_par1u|art. 7º, parágrafo único]] (intervalo de confiança do estudo usado na inspeção); [[resolucao-conama-411-2009#anexo2_tab1_lin3|Anexo II, linha 3]] (CRV padrão tora/torete → madeira serrada = 45%); [[resolucao-conama-411-2009#anexo1_lin49|Anexo I, item 4.2]] (a inspeção verifica se o CRV da empresa está de acordo com o estudo, respeitado o intervalo de confiança).
 > Aplica-se a **indústrias que transformam tora comercial em madeira serrada** (serrarias; atividade: industria-madeira) cujo CRV é **menor** que o do Anexo II. Não está ligado a modalidade de licença (modalidades: nenhuma): o estudo é apresentado ao órgão ambiental competente para alterar o CRV usado na conversão de produtos no DOF/Sinaflor ou no sistema eletrônico estadual integrado. Para lâminas (madeira laminada), o TR simplificado é o Anexo VI.
 >
-> **Aviso – anexo revogado em 2016; texto original de 2009.** A [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] (DOU 02/05/2016) alterou os arts. 6º e 9º e os Anexos II, III e VII da 411/2009 e, no seu art. 8º, **revogou o § 3º do art. 6º e os Anexos V e VI**. A 474/2016 ainda não está na base, e o PDF usado não traz a nova redação nem marca a revogação: o texto abaixo é o **original de 2009**, mantido para processos e consultas históricas. Depois de 2016 só existe o TR padrão (Anexos III e IV), exigido para CRV acima do Anexo II; o CRV padrão tora/torete → madeira serrada passou a 35% (art. 7º da 474/2016). Ver a síntese, "Alterações posteriores".
+> **Aviso – anexo revogado em 2016; texto original de 2009.** A [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] (DOU nº 82, de 02/05/2016) revogou, no seu art. 8º, o § 3º do art. 6º e os Anexos V e VI da 411/2009, e a revogação já está marcada na norma. O texto abaixo é o **original de 2009**, mantido para processos e consultas históricas. Depois de 2016 só existe o termo de referência padrão (Anexos III e IV), exigido para CRV acima do Anexo II; o CRV padrão tora/torete → madeira serrada passou a 35% (art. 7º da 474/2016).
 
 ## Texto do anexo {#texto-anexo}
 
@@ -131,7 +131,7 @@ O anexo chama o documento de **relatório técnico-científico**, com as planilh
 | Numeração | Contínua (3.1 a 3.6) | Salta do 3.4 para o 3.6 |
 | Cubagem, volume serrado, ART | Iguais | Iguais |
 
-### Alterações posteriores (Res. CONAMA 474/2016, fora da base)
+### Alterações posteriores (Res. CONAMA 474/2016, na base)
 
 - **Art. 8º da 474/2016**: revoga o § 3º do art. 6º e os Anexos V e VI da 411/2009.
 - **Anexo II**: CRV tora/torete → madeira serrada passa de 45% para **35%**, 365 dias após a publicação (art. 7º da 474/2016). [interpretação] Com o padrão menor e sem TR simplificado, a empresa com rendimento abaixo de 35% não tem mais um estudo previsto para reduzir o CRV; a redução pode vir da inspeção ([[resolucao-conama-411-2009#art7_par1u|art. 7º, parágrafo único]]).
@@ -140,7 +140,7 @@ O anexo chama o documento de **relatório técnico-científico**, com as planilh
 ### Referências normativas citadas
 
 - [[resolucao-conama-411-2009|Res. CONAMA 411/2009]]: art. 6º, §§ 3º e 7º; art. 7º, parágrafo único; Anexo I, itens 3.2 e 4.2; Anexo II; Anexo VII.
-- [[resolucao-conama-474-2016|Res. CONAMA 474/2016]]: revogação deste anexo; ainda fora da base.
+- [[resolucao-conama-474-2016|Res. CONAMA 474/2016]]: revogação deste anexo (já marcada na norma).
 - [[lei-federal-6938-1981|Lei 6.938/1981]], art. 17, II, e Anexo VIII: CTF/APP ("Registro no IBAMA").
 - [[lei-federal-6496-1977|Lei 6.496/1977]]: ART.
 
@@ -168,4 +168,4 @@ O anexo chama o documento de **relatório técnico-científico**, com as planilh
 - Títulos numerados viraram entradas próprias; o texto de cada item é outra entrada com o mesmo número no rótulo.
 - **Hífen restaurado** na [[#anexo5_lin23|linha 23]]: o `pdftotext` sem `-layout` juntou "técnico-" (fim de linha no PDF) e "científico" em "técnicocientífico"; a imagem da página 11 e o `-layout` mostram "técnico-científico". Já "précortados" ([[#anexo5_lin19|linha 19]]) está sem hífen no meio da linha do original e foi mantido.
 - Conferência por contagem de palavras (`collections.Counter`) entre o texto montado (sem rótulos, IDs e tags) e o `pdftotext` do anexo: as diferenças são só a linha "ANEXO V" (cabeçalho) e o hífen restaurado ("técnico-científico" × "técnicocientífico").
-- O texto é o original de 2009; a revogação pela Res. CONAMA 474/2016 não aparece no PDF e não foi marcada no corpo (ver "Alterações posteriores").
+- O texto é o original de 2009, mantido para consulta histórica; a revogação pela Res. CONAMA 474/2016 está marcada na norma (art. 8º).
