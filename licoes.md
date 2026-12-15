@@ -699,3 +699,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A grafia “Art.° 5°” da Portaria IAP 112/2005 fazia o parser juntar o artigo ao parágrafo anterior. O conversor agora reconhece o ordinal deslocado no marcador e registra a normalização. No pós-processamento, os itens 2.1 a 2.3 do art. 6º separam as alíneas de cada licença. A lacuna da alínea i na fonte foi preservada.
 - O SIA pode incorporar formulários inteiros à linha de assinatura quando a publicação usa o nome do formulário como título em vez da palavra ANEXO. Na Portaria IAP 117/2010, cinco formulários foram recuperados da ficha e separados do fecho. O link de publicação cadastrado leva a uma edição de 2018. Na Portaria IAP 119/2016, a página do DIOE confirma a publicação, mas não contém o modelo citado.
 - Um relatório que diz “a base já registra revogação” pode estar refletindo a observação da própria ficha, como na Portaria IAP 117/2003. O descarte prévio usa o campo `revoga` dos atos efetivamente presentes na base.
+
+## Lote cx-009 do SIA
+
+- O conversor distingue a revogação registrada por outra norma da base da revogação indicada pela observação do próprio cadastro. Também sinaliza títulos terminados em “- REVOGADA”, como o da Portaria IAP 120/2004, quando o SIA não identifica o revogador.
+- Conferir datas da ficha contra o cabeçalho normativo ou o Diário Oficial. A Portaria IAP 120/2004 informa no cabeçalho a publicação de 27/05/2004. A Portaria IAP 122/2017 traz na ficha o texto válido republicado com a Portaria IAP 126/2017, embora a data cadastrada seja a da edição que saiu com o texto trocado. As páginas do DIOE confirmaram datas omitidas nas Portarias IAP 132/2015, 123/2019 e 130/2019.
+- No art. 1º da Portaria IAP 123/2010, as alíneas integram o item 3 das condições do aterro. A ficha perdeu esse nível de recuo e repetiu outro número de portaria no cabeçalho de continuação.

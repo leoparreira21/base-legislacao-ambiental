@@ -724,6 +724,7 @@ def converter(item, forcar=False):
     if re.search(r'revoga\w*(?:-se)?,? [aà]s (?:demais )?disposi|demais disposi[cç][õo]es em contr', texto_total, re.I):
         rev.append('cláusula de revogação genérica ("revogadas as disposições em contrário"): sinalizar revogação tácita, se houver')
     rec = relacoes_reciprocas(arquivo)
+    revogadores_base = set(rec.get('revogado_por', ()))
     # observação do SIA: "Revogada pela Portaria ...", "Alterada pela ..."
     for m in re.finditer(r'(revogad|alterad|nova reda|composi[cç][ãa]o alterad)\w*[^.;]{0,160}', obs, re.I):
         campo = 'revogado_por' if m.group(1).lower().startswith('revogad') else 'alterado_por'
@@ -735,7 +736,14 @@ def converter(item, forcar=False):
                 rec[campo].add(sl)
     if rec.get('revogado_por'):
         situacao = 'revogada'
-        rev.append('a base já registra revogação por ' + ', '.join(sorted(rec['revogado_por'])))
+        if revogadores_base:
+            rev.append('a base já registra revogação por ' + ', '.join(sorted(revogadores_base)))
+        revogadores_ficha = rec['revogado_por'] - revogadores_base
+        if revogadores_ficha:
+            rev.append('a ficha do SIA indica revogação por ' + ', '.join(sorted(revogadores_ficha)))
+    elif re.search(r'\s[-–—]\s*REVOGAD[AO]\s*\.?$', d['titulo'], re.I):
+        situacao = 'revogada'
+        rev.append('título da ficha marcado como revogado, sem identificação do revogador')
 
     cabecalho = ['---', f'norma: {rot} nº {num}/{ano}', f'arquivo: {arquivo}', f'tipo: {TIPO.get(pref, "portaria")}',
                  'esfera: estadual', 'uf: PR', f'numero: {num}', f'ano: {ano}']

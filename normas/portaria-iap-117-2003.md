@@ -26,7 +26,7 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=598); texto digitado no
 
 > **Ementa:** Disciplina e uniformiza procedimentos de análise de projetos ambientais e de análise de riscos e, de concessão de Licença e Monitoramento, institui Câmara Técnica de Postos de Combustíveis.
 
-> **Situação:** Revogada por [[portaria-iap-124-2004]]. Revogação indicada na ficha do SIA.
+> **Situação:** Revogada por [[portaria-iap-124-2004#art5]], com cessação de efeitos a partir de 1º de janeiro de 2004.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente deste Instituto Ambiental do Paraná – IAP, no uso das atribuições legais que lhe são conferidas pela [[lei-estadual-10066-1992|Lei nº 10.066, de 27 de julho de 1992]] e seu regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], [[lei-estadual-11352-1996|Lei nº 11.352, de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425, de 07 de janeiro de 2002]], combinado com o [[decreto-estadual-48-2003|Decreto nº 048, de 02 de janeiro de 2003]] e a Resolução SEMA/IAP nº 031/98,
 

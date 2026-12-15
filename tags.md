@@ -26,14 +26,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#analise-solo` | 6 |
 | `#anexo-pendente` | 14 |
 | `#animal-morto` | 6 |
-| `#anuencia` | 30 |
+| `#anuencia` | 31 |
 | `#anvisa` | 4 |
 | `#apa` | 20 |
 | `#apicultura` | 1 |
 | `#app` | 113 |
 | `#apreensao` | 5 |
 | `#aquicultura` | 14 |
-| `#arborizacao-urbana` | 3 |
+| `#arborizacao-urbana` | 4 |
 | `#area-construida` | 7 |
 | `#area-contaminada` | 19 |
 | `#area-contigua` | 3 |
@@ -63,7 +63,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#asfalto` | 3 |
 | `#assentamento` | 5 |
 | `#aterro-residuos-perigosos` | 5 |
-| `#aterro-sanitario` | 14 |
+| `#aterro-sanitario` | 15 |
 | `#atividade-ensino` | 4 |
 | `#atividade-vinculada` | 7 |
 | `#atuacao-supletiva` | 2 |
@@ -73,6 +73,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#automonitoramento` | 30 |
 | `#autorizacao-ambiental` | 85 |
 | `#autorizacao-florestal` | 50 |
+| `#avaliacao-ambiental-estrategica` | 1 |
 | `#avaliacao-risco` | 7 |
 | `#averbacao` | 7 |
 | `#avicultura` | 4 |
@@ -239,7 +240,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#esgoto-sanitario` | 27 |
 | `#espaco-confinado` | 1 |
 | `#especie-ameacada` | 20 |
-| `#especie-exotica` | 24 |
+| `#especie-exotica` | 25 |
 | `#estabilidade-solo` | 1 |
 | `#estacao-de-tratamento` | 1 |
 | `#estagio-sucessional` | 6 |
@@ -389,7 +390,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 49 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 6 |
-| `#licenciamento-ambiental` | 206 |
+| `#licenciamento-ambiental` | 209 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 1 |
 | `#licenciamento-monofasico` | 49 |
@@ -528,7 +529,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#periculosidade-ambiental` | 1 |
 | `#periculosidade-ocupacional` | 1 |
 | `#perimetro-urbano` | 1 |
-| `#pesca` | 12 |
+| `#pesca` | 15 |
 | `#pesquisa` | 2 |
 | `#pesquisa-mineral` | 4 |
 | `#petroleo` | 6 |
@@ -581,7 +582,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#porte` | 48 |
 | `#porte-excepcional` | 10 |
 | `#porto` | 6 |
-| `#posto-combustivel` | 10 |
+| `#posto-combustivel` | 11 |
 | `#potabilidade` | 9 |
 | `#potencial-poluidor` | 20 |
 | `#pousio` | 3 |
@@ -623,6 +624,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#qualidade-solo` | 2 |
 | `#qualificacao` | 1 |
 | `#queima-ceu-aberto` | 5 |
+| `#queimada` | 1 |
 | `#radiografia-industrial` | 1 |
 | `#radioisotopo` | 2 |
 | `#radiologia` | 6 |
@@ -659,7 +661,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#renovacao` | 87 |
 | `#renovacao-extemporanea` | 2 |
 | `#renovacao-licenca-ambiental` | 13 |
-| `#reposicao-florestal` | 18 |
+| `#reposicao-florestal` | 19 |
 | `#reserva-legal` | 95 |
 | `#reservatorio` | 6 |
 | `#resgate-flora` | 3 |
@@ -674,7 +676,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-perigoso` | 28 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 26 |
-| `#residuo-solido` | 118 |
+| `#residuo-solido` | 119 |
 | `#residuo-solido-urbano` | 22 |
 | `#residuo-terceiro` | 1 |
 | `#responsavel-legal` | 10 |
@@ -700,7 +702,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#seguranca-maquina` | 1 |
 | `#seguranca-trabalho` | 34 |
 | `#semente` | 4 |
-| `#serflor` | 17 |
+| `#serflor` | 18 |
 | `#serraria` | 1 |
 | `#servico-limpeza-urbana` | 7 |
 | `#servico-saude` | 11 |
@@ -737,7 +739,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sucroalcooleira` | 4 |
 | `#suderhsa` | 2 |
 | `#suinocultura` | 7 |
-| `#supressao-vegetacao` | 111 |
+| `#supressao-vegetacao` | 112 |
 | `#suspensao-atividade` | 4 |
 | `#suspensao-licenca` | 5 |
 | `#suspensao-outorga` | 3 |

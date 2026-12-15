@@ -17503,6 +17503,249 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-120-1996",
+"norma": "Portaria IAP nº 120/1996",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1996,
+"ementa": "Institui o formulário “I” para a vinculação junto ao IAP de reflorestamentos vinculados anteriormente ao IBAMA, servindo o mesmo como “Declaração Autorizatória do IBAMA/SUPES/PR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reposicao-florestal": "",
+"serflor": ""
+}
+},
+{
+"arquivo": "portaria-iap-120-2003",
+"norma": "Portaria IAP nº 120/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Proíbe durante o período de 25/07/03 até 01/08/03 qualquer atividade de pesca, coleta de organismos aquáticos, uso de água ou práticas desportivas que impliquem em banho ou contato com a água, dos Rios da Santa e São João.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-120-2004",
+"norma": "Portaria IAP nº 120/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Condiciona o licenciamento ambiental atinentes aos empreendimentos de Geração de Energia Hidrelétrica do Estado do Paraná, a realização de avaliação ambiental estratégica relativas às Bacias Hidrográficas.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"avaliacao-ambiental-estrategica": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-121-2007",
+"norma": "Portaria IAP nº 121/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Regulamenta o corte de espécies florestais exóticas arbóreas em perímetro urbano.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"arborizacao-urbana": "",
+"especie-exotica": "",
+"supressao-vegetacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-122-2017",
+"norma": "Portaria IAP nº 122/2017",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2017,
+"ementa": "Inclui membro na Câmara Técnica referente à Ilha do Mel, instituída pela Portaria IAP nº 72/2017.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-123-2010",
+"norma": "Portaria IAP nº 123/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Autoriza excepcionalmente a destinação final de resíduos sólidos urbanos da Região Metropolitana de Curitiba, condicionada aos requisitos que estabelece.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aterro-sanitario": "",
+"residuo-solido": ""
+}
+},
+{
+"arquivo": "portaria-iap-123-2019",
+"norma": "Portaria IAP nº 123/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Revoga os efeitos da Portaria IAP nº 235, de 19 de dezembro de 2017.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-124-2001",
+"norma": "Portaria IAP nº 124/2001",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2001,
+"ementa": "Proíbe por tempo indeterminado, a pesca amadora e subsistência no Arroio Saldanha desde sua nascente até sua foz no Rio Barigui, vazamento óleo PETROBRÁS.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-124-2004",
+"norma": "Portaria IAP nº 124/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Determina que a concessão de Licença Ambiental de Postos e/ou Sistemas Retalhistas de Combustíveis, fica condicionado ao atendimento à Resolução CONAMA nº 273, de 29/11/2000 e Instrução Normativa DIRAM nº 105.008 e revoga Portaria IAP nº 117/2003, tendo seus efeitos cessados a partir de 01 de janeiro de 2004.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"posto-combustivel": ""
+}
+},
+{
+"arquivo": "portaria-iap-126-2017",
+"norma": "Portaria IAP nº 126/2017",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2017,
+"ementa": "Republica a Portaria IAP nº 122, de 6 de julho de 2017, para corrigir erro de publicação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-127-2008",
+"norma": "Portaria IAP nº 127/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Estabelece os critérios para exigência de anuencia junto a estabelecimentos creditícios.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"anuencia": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-127-2019",
+"norma": "Portaria IAP nº 127/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Fica retificada a Portaria nº 096/2019, de 13 de maio de 2019, que cita sobre o convênio celebrado entre o IAP e a Prefeitura de Tapira.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-128-2006",
+"norma": "Portaria IAP nº 128/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Súmula: Proíbe queimadas e uso de fogo, mesmo que controlado, em todo o território paranaense.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"queimada": ""
+}
+},
+{
+"arquivo": "portaria-iap-13-2004",
+"norma": "Portaria IAP nº 13/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Proíbe queima de fogos de artifício, bombas, foguetes, busca-pés, morteiros e outros fogos explosivos, perigosos ou ruidosos no território da Ilha do Mel e adota outras providências",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-130-2019",
+"norma": "Portaria IAP nº 130/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Súmula: Designa a servidor Álvaro Cesar de Goes, para exercer as funções de Diretor Presidente do Instituto Ambiental do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-131-2003",
+"norma": "Portaria IAP nº 131/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Revoga Portaria IAP nº 001/2003, que proíbe atividades no Reservatório de Alagados, Municípios de Ponta Grossa e Carambeí”.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-132-2004",
+"norma": "Portaria IAP nº 132/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Delega ao coordenador da Ilha do Mel, designado pela Portaria IAP n° 178/2003 os poderes necessários à decisão administrativa relativa ao fiel cumprimento do Plano de Uso da Ilha do Mel.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-132-2015",
+"norma": "Portaria IAP nº 132/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Revogar os efeitos da Portaria IAP nº 123, de 30 de junho de 2015, a partir desta data.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-iap-139-2016",
 "norma": "Portaria IAP nº 139/2016",
 "tipo": "portaria",
