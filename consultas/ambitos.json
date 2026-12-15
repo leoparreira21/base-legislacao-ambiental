@@ -1221,6 +1221,25 @@
   "decreto-estadual-4167-2009": ["coleta seletiva da administracao publica estadual"],
   "decreto-estadual-4333-1988": ["faixa de dominio de rodovia", "rodovia estadual"],
   "decreto-estadual-4336-2009": ["doacao de bens moveis"],
-  "decreto-estadual-4435-2016": ["area de manancial", "manancial da rmc"]
+  "decreto-estadual-4435-2016": ["area de manancial", "manancial da rmc"],
+  "decreto-estadual-4475-2005": ["departamento de estradas de rodagem"],
+  "decreto-estadual-4889-2005": ["madeira nativa em obras publicas"],
+  "decreto-estadual-4996-2016": ["zoneamento ecologico economico do litoral", "zee litoral"],
+  "decreto-estadual-5793-2016": ["zoneamento ecologico economico do litoral", "zee litoral"],
+  "decreto-estadual-5899-2017": ["sistema rodoviario estadual", "rodovia estadual"],
+  "decreto-estadual-5980-2017": ["pontal do parana", "zoneamento do litoral"],
+  "decreto-estadual-6040-2024": ["fauna ameacada de extincao", "especies ameacadas"],
+  "decreto-estadual-6252-2006": ["licitacao sustentavel"],
+  "decreto-estadual-7117-2013": ["emergencia ambiental", "produtos quimicos perigosos"],
+  "decreto-estadual-7969-2013": ["faixa de dominio de rodovia", "taxa de fiscalizacao de faixa de dominio"],
+  "decreto-estadual-8680-2013": ["sicar", "cadastro ambiental rural"],
+  "decreto-estadual-9886-2014": ["eixo modal de paranagua", "porto de paranagua"],
+  "resolucao-cema-98-2016": ["atropelamento de fauna"],
+  "resolucao-sedest-27-2021": ["especies exoticas em app"],
+  "resolucao-sema-28-2014": ["municipio capacitado"],
+  "resolucao-sema-3-2019": ["compensacao em supressao de mata atlantica"],
+  "resolucao-sema-4-2019": ["desmembramento de propriedade rural"],
+  "resolucao-sema-46-2015": ["empreendimento viario"],
+  "resolucao-sema-80-2015": ["pagamento por servicos ambientais", "rppn"]
  }
 }
