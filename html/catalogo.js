@@ -1670,6 +1670,31 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-857-1979",
+"norma": "Decreto Estadual nº 857/1979",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1979,
+"ementa": "Regulamenta a Lei nº 7.109, de 17 de janeiro de 1979, que institui o Sistema de Proteção do Meio Ambiente.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"poluicao": "",
+"licenciamento-ambiental": "",
+"multa": "",
+"fiscalizacao": "",
+"auto-infracao": "",
+"interdicao": "",
+"processo-administrativo": "",
+"infracao-ambiental": "",
+"sancao": "",
+"recursos-hidricos": "",
+"incluido": "anexo1_art6_par1u_inc19",
+"redacao-alterada": "anexo1_art10_cpt"
+}
+},
+{
 "arquivo": "decreto-estadual-8680-2013",
 "norma": "Decreto Estadual nº 8680/2013",
 "tipo": "decreto",
