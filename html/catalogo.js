@@ -1029,6 +1029,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-4475-2005",
+"norma": "Decreto Estadual nº 4475/2005",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2005,
+"ementa": "Inclusões no art. 3º. do Anexo ao Decreto 2458, de 14 de agosto de 2000, que aprovou o Regulamento do Departamento de Estradas de Rodagem - DER.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"orgao-gestor": "",
+"empreendimento-rodoviario": ""
+}
+},
+{
 "arquivo": "decreto-estadual-4493-1998",
 "norma": "Decreto Estadual nº 4493/1998",
 "tipo": "decreto",
@@ -1085,6 +1100,56 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-4889-2005",
+"norma": "Decreto Estadual nº 4889/2005",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2005,
+"ementa": "Estabelece procedimentos de controle ambiental para a utilização de produtos e subprodutos de madeira de origem nativa em obras e serviços de engenharia contratados pelo Estado do Paraná e dá providências correlatas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"materia-prima-florestal": "",
+"construcao-civil": "",
+"licitacao": "",
+"produto de madeira de origem nativa": "art2_cpt_inc1",
+"subproduto de madeira de origem nativa": "art2_cpt_inc2",
+"procedência legal": "art2_cpt_inc3"
+}
+},
+{
+"arquivo": "decreto-estadual-4996-2016",
+"norma": "Decreto Estadual nº 4996/2016",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2016,
+"ementa": "Aprova o Regulamento que define o documento técnico científico Zoneamento Ecológico-Econômico do Litoral Paranaense, ZEE PR – Litoral. REPUBLICADO DIOE 9779 - 12/09/2016",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"zoneamento": "",
+"uso-solo": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5040-1989",
+"norma": "Decreto Estadual nº 5040/1989",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 1989,
+"ementa": "Aprovação do Regulamento que define o macro-zoneamento da Região do Litoral Paranaense.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"zoneamento": "",
+"uso-solo": "",
 "unidade-conservacao": ""
 }
 },
@@ -1208,6 +1273,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-5793-2016",
+"norma": "Decreto Estadual nº 5793/2016",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2016,
+"ementa": "Altera o Regulamento que define o documento técnico científico Zoneamento Ecológico-Econômico do Litoral Paranaense, ZEE PR – Litoral.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"zoneamento": "",
+"uso-solo": ""
+}
+},
+{
 "arquivo": "decreto-estadual-5894-1989",
 "norma": "Decreto Estadual nº 5894/1989",
 "tipo": "decreto",
@@ -1219,6 +1299,68 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5899-2017",
+"norma": "Decreto Estadual nº 5899/2017",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2017,
+"ementa": "Aprova o Sistema Rodoviário Estadual - 2016 elaborado pela Secretaria de Estado de Infraestrutura e Logística - SEIL.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento-rodoviario": ""
+}
+},
+{
+"arquivo": "decreto-estadual-5980-2017",
+"norma": "Decreto Estadual nº 5980/2017",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2017,
+"ementa": "Estabelece o Zoneamento, Uso e Ocupação do Solo para o Município de Pontal do Paraná, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"zoneamento": "",
+"uso-solo": "",
+"parcelamento-solo": ""
+}
+},
+{
+"arquivo": "decreto-estadual-6040-2024",
+"norma": "Decreto Estadual nº 6040/2024",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2024,
+"ementa": "Reconhece as espécies da fauna ameaçada de extinção no Estado do Paraná e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"especie-ameacada": "",
+"redacao-alterada": "art1_par1u"
+}
+},
+{
+"arquivo": "decreto-estadual-6252-2006",
+"norma": "Decreto Estadual nº 6252/2006",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2006,
+"ementa": "Dispõe sobre a integração de considerações ambientais nas licitações e nos contratos públicos do Estado do Paraná a serem observadas pelos órgãos da administração direta, autarquias, inclusive as de regime especial, fundações públicas, fundos especiais não personificados, pelo seu gestor, sociedades de economia mista, empresas públicas e demais entidades de direito privado, controladas direta ou indiretamente pelo Estado do Paraná, prestadoras de serviço público.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licitacao": "",
+"contrato-administrativo": "",
+"poder-publico": ""
 }
 },
 {
@@ -1400,6 +1542,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-7117-2013",
+"norma": "Decreto Estadual nº 7117/2013",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2013,
+"ementa": "Institui a Comissão Estadual de Prevenção, Preparação e Resposta Rápida à Emergências Ambientais que envolvam Produtos Químicos Perigosos e revoga o Decreto Estadual 4.299, de 21 de junho de 2001.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-perigoso": "",
+"plano-atendimento-emergencia": ""
+}
+},
+{
 "arquivo": "decreto-estadual-7300-1990",
 "norma": "Decreto Estadual nº 7300/1990",
 "tipo": "decreto",
@@ -1457,6 +1614,23 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "decreto-estadual-7969-2013",
+"norma": "Decreto Estadual nº 7969/2013",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2013,
+"ementa": "Regulamenta o disposto no artigo 1º da Lei nº 17.445, de 27 de dezembro de 2012, que dispõe sobre a Taxa de Fiscalização do Uso ou Ocupação da Faixa de Domínio das Rodovias no Estado do Paraná, administradas pelo DER – Departamento de Estradas de Rodagem do Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento-rodoviario": "",
+"fiscalizacao": "",
+"incluido": "art2_par1u",
+"redacao-alterada": "art5_cpt"
+}
+},
+{
 "arquivo": "decreto-estadual-808-1999",
 "norma": "Decreto Estadual nº 808/1999",
 "tipo": "decreto",
@@ -1493,6 +1667,23 @@ window.CATALOGO_NORMAS = [
 "zoneamento": "",
 "redacao-alterada": "art1",
 "revogado": "art12_cpt"
+}
+},
+{
+"arquivo": "decreto-estadual-8680-2013",
+"norma": "Decreto Estadual nº 8680/2013",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2013,
+"ementa": "Institui o Sistema de Cadastro Ambiental Rural do Estado do Paraná SICAR-PR e adota demais providências - SEMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"car": "",
+"imovel-rural": "",
+"reserva-legal": "",
+"app": ""
 }
 },
 {
@@ -1713,6 +1904,22 @@ window.CATALOGO_NORMAS = [
 "manancial": "",
 "unidade-conservacao": "",
 "incluido": "art3_par1_inc2_alig"
+}
+},
+{
+"arquivo": "decreto-estadual-9886-2014",
+"norma": "Decreto Estadual nº 9886/2014",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2014,
+"ementa": "Institui e declara como sendo de utilidade pública e interesse social o Eixo Modal de Paranaguá e dá outras providências, da SEIL.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"utilidade-publica": "",
+"porto": "",
+"interesse-social": ""
 }
 },
 {
@@ -16958,6 +17165,38 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-aguasparana-46-2015",
+"norma": "Portaria AGUASPARANÁ nº 46/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto das Águas do Paraná – AGUASPARANÁ (sucedido pelo IAT)",
+"ano": 2015,
+"ementa": "Fica dispensado de procedimento de Outorga, o Lançamento Concentrado de Águas Pluviais previsto no Manual Técnico de Outorga, aprovado pela Portaria nº 46/2010 do Instituto das Águas do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": "",
+"dispensa": ""
+}
+},
+{
+"arquivo": "portaria-der-62-2016",
+"norma": "Portaria DER nº 62/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Departamento de Estradas de Rodagem do Estado do Paraná – DER/PR",
+"ano": 2016,
+"ementa": "Padronizar os procedimentos para o corte, retirada e doação das árvores contidas na faixa de domínio das rodovias estaduais e federais delegadas e concedidas",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento-rodoviario": "",
+"supressao-vegetacao": "",
+"doacao": ""
+}
+},
+{
 "arquivo": "portaria-iap-1-2008",
 "norma": "Portaria IAP nº 1/2008",
 "tipo": "portaria",
@@ -19287,6 +19526,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-cema-98-2016",
+"norma": "Resolução CEMA nº 98/2016",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Conselho Estadual do Meio Ambiente – CEMA/PR",
+"ano": 2016,
+"ementa": "Dispõe sobre a obrigatoriedade de diagnóstico, monitoramento e mitigação dos atropelamentos de animais silvestres nas estradas, rodovias e ferrovias do estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"empreendimento-rodoviario": "",
+"monitoramento": ""
+}
+},
+{
 "arquivo": "resolucao-cerh-100-2016",
 "norma": "Resolução CERH/PR nº 100/2016",
 "tipo": "resolucao",
@@ -21489,6 +21744,47 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conjunta-sedest-iap-10-2019",
+"norma": "Resolução Conjunta SEDEST/IAP nº 10/2019",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Desenvolvimento Sustentável e do Turismo – SEDEST e Instituto Ambiental do Paraná – IAP (atual IAT)",
+"ano": 2019,
+"ementa": "Institui o Programa Voo Livre que cria o cadastro de Áreas de Reabilitação de Animais Silvestres (ARAS) e de Áreas de Soltura de Animais Silvestres (ASAS) e estabelece outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"programa-ambiental": "",
+"termo-compromisso": "",
+"monitoramento": "art3_cpt_inc5",
+"aclimatação": "art3_cpt_inc1",
+"animal recém-capturado": "art3_cpt_inc2",
+"áreas de reabilitação": "art3_cpt_inc3",
+"áreas de soltura": "art3_cpt_inc4",
+"reabilitação": "art3_cpt_inc6",
+"reintrodução ou repovoamento": "art3_cpt_inc7",
+"revigoramento ou incremento (reforço) populacional": "art3_cpt_inc8",
+"soltura": "art3_cpt_inc9",
+"soltura imediata": "art3_cpt_inc10",
+"soltura mediata": "art3_cpt_inc11"
+}
+},
+{
+"arquivo": "resolucao-conjunta-sedest-iap-17-2019",
+"norma": "Resolução Conjunta SEDEST/IAP nº 17/2019",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Desenvolvimento Sustentável e do Turismo – SEDEST e Instituto Ambiental do Paraná – IAP (atual IAT)",
+"ano": 2019,
+"ementa": "Cria a categoria de manejo de fauna Centro de Apoio à Fauna Silvestres (CAFS), e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": ""
+}
+},
+{
 "arquivo": "resolucao-conjunta-sedest-iat-9-2022",
 "norma": "Resolução Conjunta SEDEST/IAT nº 9/2022",
 "tipo": "resolucao",
@@ -21510,6 +21806,58 @@ window.CATALOGO_NORMAS = [
 "residuo-solido": "",
 "tecnologia-inovacao": "",
 "validade": ""
+}
+},
+{
+"arquivo": "resolucao-conjunta-sema-iap-1-2010",
+"norma": "Resolução Conjunta SEMA/IAP nº 1/2010",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA e Instituto Ambiental do Paraná – IAP (atual IAT)",
+"ano": 2010,
+"ementa": "Altera a metodologia para a gradação de impacto ambiental visando estabelecer critérios de valoração da compensação referente a unidades de proteção integral em licenciamentos ambientais e os procedimentos para a sua aplicação.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"compensacao": "",
+"unidade-conservacao": "",
+"licenciamento-ambiental": "",
+"impacto-ambiental": ""
+}
+},
+{
+"arquivo": "resolucao-conjunta-sema-iap-3-2015",
+"norma": "Resolução Conjunta SEMA/IAP nº 3/2015",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA e Instituto Ambiental do Paraná – IAP (atual IAT)",
+"ano": 2015,
+"ementa": "Institui Câmara Técnica Florestal para análise e parecer técnico em procedimentos de licenciamento ambiental que envolva a supressão de vegetação, no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"supressao-vegetacao": "",
+"parecer-tecnico": "",
+"orgao-gestor": ""
+}
+},
+{
+"arquivo": "resolucao-conjunta-sema-iap-7-2015",
+"norma": "Resolução Conjunta SEMA/IAP nº 7/2015",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA e Instituto Ambiental do Paraná – IAP (atual IAT)",
+"ano": 2015,
+"ementa": "Dispõe sobre procedimentos operacionais do SISTEMA DE CADASTRO AMBIENTAL RURAL, SICAR Paraná, no âmbito do Programa de Regularização Ambiental no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"sicar": "",
+"car": "",
+"pra": "",
+"reserva-legal": "",
+"regularizacao": ""
 }
 },
 {
@@ -22039,6 +22387,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-sedest-27-2021",
+"norma": "Resolução SEDEST nº 27/2021",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Desenvolvimento Sustentável e do Turismo – SEDEST",
+"ano": 2021,
+"ementa": "Estabelece procedimentos administrativos para retirada de Espécies Exóticas em Áreas de Preservação Permanente.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica": "",
+"app": ""
+}
+},
+{
 "arquivo": "resolucao-sedest-3-2020",
 "norma": "Resolução SEDEST nº 03/2020",
 "tipo": "resolucao",
@@ -22197,6 +22560,22 @@ window.CATALOGO_NORMAS = [
 "car": "",
 "reserva-legal": "",
 "vegetacao-nativa": ""
+}
+},
+{
+"arquivo": "resolucao-sedest-38-2021",
+"norma": "Resolução SEDEST nº 38/2021",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Desenvolvimento Sustentável e do Turismo – SEDEST",
+"ano": 2021,
+"ementa": "Autoriza o IAT a expedir certidão atestando que está em análise técnica a solicitação de renovação da licença ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"certidao": "",
+"licenca-vencida": ""
 }
 },
 {
@@ -22700,6 +23079,53 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-sema-26-2013",
+"norma": "Resolução SEMA nº 26/2013",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2013,
+"ementa": "Dispõe sobre critérios e procedimentos para composição de Equipe Técnica Multidisciplinar, Consultores e Empresas de Consultoria Ambiental para elaboração de Estudo de Impacto Ambiental – EIA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"estudo-impacto-ambiental": "",
+"estudo-ambiental": ""
+}
+},
+{
+"arquivo": "resolucao-sema-28-2014",
+"norma": "Resolução SEMA nº 28/2014",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2014,
+"ementa": "Determinar o trâmite dos procedimentos administrativos protocolados pelos Municípios que informarem documentalmente o cumprimento do disposto no Artigo 3º da Resolução CEMA n.º 088/2013, demonstrando estarem capacitados para exercer as competências administrativas de licenciamento, controle e fiscalização ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"municipio-capacitado": "",
+"licenciamento-municipal": "",
+"orgao-ambiental-capacitado": ""
+}
+},
+{
+"arquivo": "resolucao-sema-3-2019",
+"norma": "Resolução SEMA nº 3/2019",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2019,
+"ementa": "Procedimentos para compensação ambiental em supressão de vegetação do Bioma Mata Atlântica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"mata-atlantica": "",
+"supressao-vegetacao": "",
+"compensacao": ""
+}
+},
+{
 "arquivo": "resolucao-sema-31-1998",
 "norma": "Resolução SEMA nº 31/1998",
 "tipo": "resolucao",
@@ -22736,6 +23162,53 @@ window.CATALOGO_NORMAS = [
 "transporte-residuos": "",
 "taxa-ambiental": "",
 "revogado": "art1"
+}
+},
+{
+"arquivo": "resolucao-sema-4-2019",
+"norma": "Resolução SEMA nº 4/2019",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2019,
+"ementa": "desmembramento, unificação e fusão de propriedade rural com",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"desmembramento": "",
+"imovel-rural": "",
+"averbacao": ""
+}
+},
+{
+"arquivo": "resolucao-sema-46-2015",
+"norma": "Resolução SEMA nº 46/2015",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2015,
+"ementa": "Estabelecer requisitos, definições, critérios, diretrizes e procedimentos administrativos referentes ao Licenciamento Ambiental e Regularização Ambiental de empreendimentos viários terrestres, públicos e privados, a serem cumpridos no território do Estado do Paraná, na forma da presente Resolução.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"empreendimento-rodoviario": ""
+}
+},
+{
+"arquivo": "resolucao-sema-80-2015",
+"norma": "Resolução SEMA nº 80/2015",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
+"ano": 2015,
+"ementa": "Institui diretrizes e normas para a execução de projetos de Pagamento por Serviços Ambientais destinados às Reservas Particulares do Patrimônio Natural (RPPN) no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": "",
+"incentivo": "",
+"programa-ambiental": ""
 }
 }
 ];

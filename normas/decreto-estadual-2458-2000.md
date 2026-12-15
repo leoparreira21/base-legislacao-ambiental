@@ -14,7 +14,7 @@ ementa: "Aprovação do Regulamento do Departamento de Estradas de Rodagem - DER
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[decreto-estadual-4475-2005]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-4475-2005]]", "[[decreto-estadual-5449-1989]]", "[[lei-estadual-8485-1987]]"]
@@ -57,3 +57,4 @@ Fonte: portal Legislação Estadual do Paraná, Casa Civil (https://www.legislac
 - O texto cita anexo(s) que não constam do SIA (não transcritos).
 - Convertido automaticamente pelo `scripts/conversor_sia/portal.py` (texto do portal, parser do `sia.py`).
 - Título no portal: "Decreto 2458 - 14 de Agosto de 2000".
+- O [[decreto-estadual-4475-2005|Decreto 4.475/2005]] incluiu unidades no art. 3º do Anexo (Regulamento do DER) e as seções e subseções correspondentes. Não compilado: o Anexo não consta do portal.
