@@ -1171,6 +1171,15 @@
   "lei-complementar-estadual-59-1991": ["icms ecologico", "repasse de icms por mananciais", "repasse de icms por unidades de conservacao"],
   "lei-complementar-estadual-67-1993": ["icms ecologico"],
   "lei-estadual-9491-1990": ["icms ecologico", "indice de participacao dos municipios no icms"],
-  "lei-estadual-13039-2001": ["medicamentos vencidos", "industria farmaceutica", "distribuidora de medicamentos", "farmacia"]
+  "lei-estadual-13039-2001": ["medicamentos vencidos", "industria farmaceutica", "distribuidora de medicamentos", "farmacia"],
+  "lei-complementar-estadual-170-2014": ["icms ecologico", "repasse de icms por mananciais", "repasse de icms por unidades de conservacao"],
+  "lei-estadual-1211-1953": ["tombamento", "patrimonio historico e artistico"],
+  "lei-estadual-12248-1998": ["manancial da rmc", "area de manancial"],
+  "lei-estadual-17445-2012": ["faixa de dominio de rodovia", "taxa de fiscalizacao de faixa de dominio"],
+  "lei-estadual-17722-2013": ["asfalto borracha", "pavimentacao com borracha de pneu"],
+  "lei-estadual-19219-2017": ["rodovia estadual", "acostamento"],
+  "lei-estadual-20223-2020": ["araucaria", "pinheiro do parana"],
+  "lei-estadual-21023-2022": ["areia descartada de fundicao", "fundicao"],
+  "lei-estadual-8014-1984": ["conservacao do solo agricola", "erosao rural"]
  }
 }

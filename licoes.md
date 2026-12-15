@@ -627,3 +627,13 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - `sia.py`: o preâmbulo engolia o "CAPÍTULO I" quando ele vinha antes do art. 1º (Lei 11.054). Agora o preâmbulo e os considerandos param em CAPÍTULO/TÍTULO/SEÇÃO. "§ 3º-A" não perde mais o "-A", e "Projeto de Lei nº" não vira link.
 - Norma revogada que alguma norma da base cita entra como texto histórico (LC 59/1991, Lei 9.491/1990, Lei 13.039/2001), com `situacao: revogada` e `revogado_por` (mesmo que o revogador não esteja na base). Norma revogada que ninguém cita é descartada.
 - Normas de pessoal (cargos, vencimentos: Leis 15.512/2007 e 10.692/1993) são descartadas, como o Decreto 225/1995.
+
+## 15/12/2026: lote pr-001 (16 leis e 1 lei complementar estaduais, fonte `legislacao-pr`)
+
+- Itens da fila com `fonte=legislacao-pr` têm link do portal, não do SIA: o `portal.py` só consulta o SIA quando o link tem `Codigo=`. Lotes dessa fonte usam o prefixo `pr-NNN` (o `pos/sia_006.py` é o do lote pr-001).
+- Erro herdado do lote sia-005, achado ao converter a Lei 18.295/2014: anotação combinada "(Incluído pela X; Revogado pela Y)" só tinha o primeiro trecho lido por `RE_LIGADA`, então a Lei 12.945/2000 ficou com `revoga: [18295]` e a 18.295 apareceu como revogada. Corrigido (regex agora lê cada trecho depois de "(" ou ";"). Fazer: nunca aceitar `revoga` de norma do portal sem conferir o texto; revogação que aparece em anotação é de outra norma. Revogação de só um dispositivo é `altera`/`alterado_por`, não `revoga`/`revogado_por`.
+- Revogação em lista ("Revoga: I – o art. 7º ... II – a Lei 13.448/2002") não é detectada pelo conversor: ler o caput das leis curtas de alteração e preencher `altera`/`revoga` à mão (Lei 18.189/2014).
+- Norma revogada por inteiro: o portal só mostra a anotação, sem texto (Lei 13.448/2002, 45 palavras). Se alguma norma da base a cita, é preciso outra fonte (SIA/ALEP) para entrar como texto histórico; senão, descartar. Ficou pendente na fila, com `obs`.
+- O portal às vezes põe a súmula dentro do "Preâmbulo" ou junto da fórmula "A Assembleia Legislativa ... decretou" na mesma linha, e a ementa sai vazia ou com a fórmula. `sumula()` em `pos/sia_006.py` separa as duas partes.
+- "Decreto nº 8.680/2013" sem qualificação foi ligado como federal; era o decreto estadual do Sicar/PR. Conferir o ano e o órgão dos decretos citados em leis estaduais.
+- Lei geral de licitações (15.608/2007, 173 arts.), sem relação ambiental e sem citação na base: não converter sem decisão de Leo.

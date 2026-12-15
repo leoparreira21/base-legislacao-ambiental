@@ -8563,13 +8563,30 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-complementar-estadual-170-2014",
+"norma": "Lei Complementar Estadual nº 170/2014",
+"tipo": "lei-complementar",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2014,
+"ementa": "Altera a Lei Complementar nº 59, de 1º de outubro de 1991.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"manancial": "",
+"unidade-conservacao": "",
+"abastecimento": ""
+}
+},
+{
 "arquivo": "lei-complementar-estadual-59-1991",
 "norma": "Lei Complementar Estadual nº 59/1991",
 "tipo": "lei-complementar",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
 "ano": 1991,
-"ementa": "Dispõe sobre a repartição de 5% do ICMS, a que alude o art.2º da Lei 9.491/90, aos municípios com mananciais de abastecimento e unidades de conservação ambiental, assim como adota outras providências.",
+"ementa": "Dispõe sobre a repartição do ICMS, a que alude o art. 2º da Lei nº 9.491, de 21 de dezembro de 1990, aos municípios com mananciais de abastecimento e unidades de conservação ambiental.",
 "situacao": "revogada",
 "apelidos": [],
 "temas": {
@@ -8932,6 +8949,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-estadual-10155-1992",
+"norma": "Lei Estadual nº 10155/1992",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1992,
+"ementa": "Dispõe que as pessoas físicas ou jurídicas que utilizem economicamente matéria-prima florestal nos termos dos arts. 20 e 21 da Lei nº 4.771/65, são obrigadas à sua reposição, conforme especifica e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reposicao-florestal": "",
+"materia-prima-florestal": "",
+"floresta-plantada": ""
+}
+},
+{
 "arquivo": "lei-estadual-10233-1992",
 "norma": "Lei Estadual nº 10.233/1992",
 "tipo": "lei",
@@ -9054,6 +9087,45 @@ window.CATALOGO_NORMAS = [
 "arborizacao-urbana": "",
 "educacao-ambiental": "",
 "floresta-plantada": ""
+}
+},
+{
+"arquivo": "lei-estadual-1211-1953",
+"norma": "Lei Estadual nº 1211/1953",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1953,
+"ementa": "Dispõe sôbre o patrimônio histórico, artístico e natural do Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"patrimonio-cultural": "",
+"bem-cultural": "",
+"multa": ""
+}
+},
+{
+"arquivo": "lei-estadual-12248-1998",
+"norma": "Lei Estadual nº 12248/1998",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1998,
+"ementa": "Cria o Sistema Integrado de Gestão e Proteção dos Mananciais da RMC.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manancial": "",
+"abastecimento": "",
+"bacia-hidrografica": "",
+"regiao-metropolitana": "",
+"parcelamento-solo": "",
+"zoneamento": "",
+"fiscalizacao": "",
+"multa": "",
+"redacao-alterada": "art4_cpt",
+"incluido": "art4_cpt_inc1"
 }
 },
 {
@@ -9302,6 +9374,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-estadual-15001-2006",
+"norma": "Lei Estadual nº 15001/2006",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2006,
+"ementa": "Altera o art. 7º, da Lei nº 11.054, de 14 de janeiro de 1995, alterada pela Lei nº 14.582, de 28 de dezembro de 2004. Lei Florestal do Estado.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reserva-legal": "",
+"vegetacao-nativa": "",
+"condominio": ""
+}
+},
+{
 "arquivo": "lei-estadual-15431-2007",
 "norma": "Lei Estadual nº 15431/2007",
 "tipo": "lei",
@@ -9381,6 +9469,97 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-estadual-16939-2011",
+"norma": "Lei Estadual nº 16939/2011",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2011,
+"ementa": "Assegura aos proprietários rurais o direito de explorar economicamente a madeira de árvores nativas vítimas de causas naturais (ventos, tempestades, raios).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"vegetacao-nativa": "",
+"manejo-florestal": "",
+"producao-florestal": ""
+}
+},
+{
+"arquivo": "lei-estadual-17445-2012",
+"norma": "Lei Estadual nº 17445/2012",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2012,
+"ementa": "Institui a Taxa de Fiscalização do Uso ou Ocupação da Faixa de Domínio das Rodovias no Estado do Paraná, administradas pelo DER – Departamento de Estradas de Rodagem do Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento-rodoviario": "",
+"fiscalizacao": "",
+"divida-ativa": "",
+"processo-administrativo": "",
+"incluido": "art9_cpt"
+}
+},
+{
+"arquivo": "lei-estadual-17722-2013",
+"norma": "Lei Estadual nº 17722/2013",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2013,
+"ementa": "Dispõe sobre a utilização de massa asfáltica produzida com borracha de pneumáticos inservíveis provenientes de reciclagem.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"asfalto": "",
+"reciclagem": "",
+"pneu": ""
+}
+},
+{
+"arquivo": "lei-estadual-18189-2014",
+"norma": "Lei Estadual nº 18189/2014",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2014,
+"ementa": "Revoga dispositivos da Lei Florestal do Estado bem como a Lei de auditoria ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": "",
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "lei-estadual-18295-2014",
+"norma": "Lei Estadual nº 18295/2014",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2014,
+"ementa": "Instituição, nos termos do art. 24 da Constituição Federal, do Programa de Regularização Ambiental das propriedades e imóveis rurais, criado pela Lei Federal nº 12.651, de 25 de maio de 2012.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pra": "",
+"car": "",
+"reserva-legal": "",
+"app": "",
+"termo-compromisso": "",
+"regularizacao": "",
+"area-rural-consolidada": "",
+"imovel-rural": "",
+"vegetacao-nativa": "",
+"utilidade-publica": "",
+"interesse-social": "",
+"supressao-vegetacao": "",
+"modulo-fiscal": ""
+}
+},
+{
 "arquivo": "lei-estadual-18730-2016",
 "norma": "Lei Estadual nº 18.730/2016",
 "tipo": "lei",
@@ -9391,6 +9570,20 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "lei-estadual-19219-2017",
+"norma": "Lei Estadual nº 19219/2017",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2017,
+"ementa": "Dispõe sobre normas de segurança nos entornos das rodovias estaduais do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento-rodoviario": ""
+}
 },
 {
 "arquivo": "lei-estadual-20070-2019",
@@ -9433,6 +9626,29 @@ window.CATALOGO_NORMAS = [
 "redacao-alterada": "art1_cpt",
 "revogado": "art9_cpt_inc9",
 "incluido": "art9_cpt_inc13-a"
+}
+},
+{
+"arquivo": "lei-estadual-20223-2020",
+"norma": "Lei Estadual nº 20223/2020",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2020,
+"ementa": "Estabelece regras de estímulo, plantio e exploração da espécie Araucaria angustifolia, e adota demais providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"mata-atlantica": "",
+"vegetacao-nativa": "",
+"manejo-florestal": "",
+"plantio-florestal": "",
+"producao-florestal": "",
+"plantação de araucaria angustifolia": "art2_cpt_inc1",
+"remanescente de vegetação nativa": "art2_cpt_inc2",
+"mata de araucárias": "art2_cpt_inc3",
+"exploração direta": "art2_cpt_inc4",
+"exploração indireta": "art2_cpt_inc5"
 }
 },
 {
@@ -9489,6 +9705,41 @@ window.CATALOGO_NORMAS = [
 "renovacao": "",
 "residuo-perigoso": "",
 "residuo-solido": ""
+}
+},
+{
+"arquivo": "lei-estadual-20929-2021",
+"norma": "Lei Estadual nº 20929/2021",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2021,
+"ementa": "Torna obrigatória compensação ambiental para empreendimentos geradores de impacto ambiental negativo não mitigável, no âmbito do Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"compensacao": "",
+"impacto-ambiental": "",
+"licenciamento-ambiental": "",
+"unidade-conservacao": "",
+"medida-compensatoria": ""
+}
+},
+{
+"arquivo": "lei-estadual-21023-2022",
+"norma": "Lei Estadual nº 21023/2022",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2022,
+"ementa": "Dispõe sobre a utilização de Areia Descartada de Fundição.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fundicao": "",
+"residuo-industrial": "",
+"gerador": "",
+"licenciamento-ambiental": ""
 }
 },
 {
@@ -9633,6 +9884,40 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "poluicao-sonora": "",
 "educacao-ambiental": ""
+}
+},
+{
+"arquivo": "lei-estadual-7109-1979",
+"norma": "Lei Estadual nº 7109/1979",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1979,
+"ementa": "Institui o sistema de Proteção do Meio Ambiente e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"poluicao": "",
+"licenciamento-ambiental": "",
+"multa": "",
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "lei-estadual-8014-1984",
+"norma": "Lei Estadual nº 8014/1984",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1984,
+"ementa": "Dispõe sobre a preservação do solo agrícola e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conservacao-solo": "",
+"erosao": "",
+"uso-solo": "",
+"area-prioritaria": ""
 }
 },
 {

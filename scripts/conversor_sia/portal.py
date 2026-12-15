@@ -137,7 +137,7 @@ NOTAS = []   # notas de transcrição das correções feitas em linhas()
 
 RE_ANOT = re.compile(r'\((Redação dada|Incluíd[oa]|Acrescid[oa]|Revogad[oa]|Suprimid[oa])\s+pel[oa]\s+'
                      r'(Lei Complementar|Lei|Decreto)\s+(?:n[º°.]\s*)?([\d.]+)\s+de\s+(\d{2})/(\d{2})/(\d{4})\)')
-RE_LIGADA = re.compile(r'\((?:Redação dada|Incluíd[oa]|Acrescid[oa]|Revogad[oa]|Suprimid[oa])\s+pel[oa]\s+\[\[([a-z0-9-]+)[|#\]]')
+RE_LIGADA = re.compile(r'(?:\(|;\s*)(?:Redação dada|Incluíd[oa]|Acrescid[oa]|Revogad[oa]|Suprimid[oa])\s+pel[oa]\s+\[\[([a-z0-9-]+)[|#\]]')
 RE_GRUPO = re.compile(r'(?:\s*' + RE_ANOT.pattern + r')+')
 
 
@@ -220,7 +220,7 @@ def converter(item, forcar=False):
     cod, pagina = achou
     NOTAS.clear()
     lin = linhas(pagina)
-    c_sia = sia.campos(sia.baixar(item['link'])) if item.get('link') else {}
+    c_sia = sia.campos(sia.baixar(item['link'])) if 'Codigo=' in item.get('link', '') else {}
     mpub = re.search(r'Publicado no Diário Oficial n[o°º]?\.?\s*(\d+)\s+de\s+(\d+) de (\w+) de (\d{4})', '\n'.join(lin))
     meses = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
     data_pub = ''
@@ -261,7 +261,7 @@ def converter(item, forcar=False):
                 f'Fonte: portal Legislação Estadual do Paraná, Casa Civil ({url}), visualização "Alterado" '
                 '(todas as redações; a base guarda só a em vigor: as anteriores, tachadas no portal, não foram transcritas). '
                 f'O portal diz: "Este texto não substitui o publicado no Diário Oficial do Estado". '
-                f'Cadastro no SIA: {item.get("link", "")}.', md, count=1, flags=re.M)
+                + (f'Cadastro no SIA: {item["link"]}.' if 'Codigo=' in item.get('link', '') else ''), md, count=1, flags=re.M)
     md = md.replace('- Convertido automaticamente pelo `scripts/conversor_sia/sia.py`',
                     '- Convertido automaticamente pelo `scripts/conversor_sia/portal.py` (texto do portal, parser do `sia.py`)')
     md = md.replace('- Título no SIA: ', '- Título no portal: ')
