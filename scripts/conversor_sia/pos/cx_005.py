@@ -66,6 +66,12 @@ def revisar(a, s, item, dados):
         s = s.replace('Resolução 014/06-SEMA de 29 de março de 2006', '[[resolucao-sema-14-2006|Resolução 014/06-SEMA de 29 de março de 2006]]')
         s = s.replace('Resolução 041/02-SEMA', '[[resolucao-sema-41-2002|Resolução 041/02-SEMA]]',1)
     elif chave == '28-1998':
+        revogador = 'resolucao-sedest-27-2021'
+        caminho = RAIZ / 'normas' / (revogador + '.md')
+        if caminho.is_file():
+            frontmatter = caminho.read_text(encoding='utf-8').split('\n---\n', 1)[0]
+            if re.search(r'^revoga: .*\[\[resolucao-sema-28-1998\]\]', frontmatter, re.M):
+                s = revogada(s, revogador, 'art13', 'Revogação expressa.')
         s = nota(s, 'Conferir a sobreposição com a Portaria IAP 221/2012, sobre substituição de florestas exóticas em APP.')
     elif chave == '32-2006':
         s = revogada(s, BASE+'34-2006', 'art1', 'O cadastro do SIA registra a revogação.')

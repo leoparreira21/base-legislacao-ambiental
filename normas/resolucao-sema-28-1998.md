@@ -11,13 +11,13 @@ data_publicacao: 1998-08-17
 publicacao: "D.O.E.PR. Nº 0000 DE 00/08/1998"
 orgao: Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR
 ementa: "Implementa, no Estado do Paraná, o Programa de Substituição de Florestas Homogêneas com Espécies Exóticas localizadas às margens de rios e cursos d`água, por Florestas Heterogêneas com Espécies Nativas, apropriadas ao desempenho da função de preservação permanente."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-8485-1987]]", "[[lei-federal-4771-1965]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7754-1989]]", "[[lei-federal-7803-1989]]"]
+revogado_por: ["[[resolucao-sedest-27-2021]]"]
+cita: ["[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-8485-1987]]", "[[lei-federal-4771-1965]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7754-1989]]", "[[lei-federal-7803-1989]]", "[[resolucao-sedest-27-2021]]"]
 tags: [app, especie-exotica, restauracao-ecologica]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1963); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1963); texto digitado n
 # Resolução SEMA nº 28, de 17 de agosto de 1998 {#resolucao-sema-28-1998}
 
 > **Ementa:** Implementa, no Estado do Paraná, o Programa de Substituição de Florestas Homogêneas com Espécies Exóticas localizadas às margens de rios e cursos d`água, por Florestas Heterogêneas com Espécies Nativas, apropriadas ao desempenho da função de preservação permanente.
+
+> **Situação:** Revogada por [[resolucao-sedest-27-2021#art13]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O SECRETÁRIO DE ESTADO DO MEIO AMBIENTE E RECURSOS HÍDRICOS, no uso das atribuições que lhe são conferidas pelas Leis Estaduais nº 10.066, de 27 de julho de 1992 e nº 11.352, de 13 de fevereiro de 1996, combinadas com o inciso XIV, art. 45 da [[lei-estadual-8485-1987|Lei Estadual nº 8.485, de 08 de junho de 1987]]; tendo em vista o disposto no parágrafo primeiro, art. 6º da [[lei-estadual-11054-1995|Lei Estadual nº 11.054, de 11 de janeiro de 1995]]; a letra b, Art. 4º da [[lei-federal-4771-1965|Lei Federal nº 4.771, de 15 de setembro de 1965]]; o inciso II, Art. 5º da Resolução nº 237 do CONAMA, publicada em 22 de dezembro de 1997; e,
 

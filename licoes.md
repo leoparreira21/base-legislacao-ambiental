@@ -663,6 +663,17 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Buscar revogações no corpo do ato. A 311/2018 cita em considerando revogações feitas por uma lei federal, que o conversor atribuía à Portaria. Conferir grafias ambíguas no DIOE e cruzar matéria, número e data. O art. 22 da 302/2013 traz “83/03/2013”, referência à Portaria 83 de março de 2013. A fila registrou o revogador.
 - Em atos do SIA, anexos depois das assinaturas podem acabar no último artigo ou no campo de assinaturas. O pós-processamento de cx-002 reaproveita as linhas do HTML em cache para recuperar os quadros, identificar modelos e gerar os três anexos técnicos da 97/2012. Em caso de reconversão, rodar o conversor nas 15 linhas convertidas e depois `pos/cx_002.py` com o mesmo `SIA_CACHE`.
 - A 55/2014 declara alterado o art. 5º da 249/2013 sem fornecer redação literal. A compilação preserva a âncora e aponta para o dispositivo alterador. Confirmar possíveis sobreposições posteriores com a 73/2017 e a 311/2018 antes de atribuir efeito revogatório.
+- Lote pr-003: o portal estadual junta, no mesmo parágrafo, a citação de um artigo e os artigos seguintes do decreto alterador (4.475/2005); o conversor deixa tudo na citação. Registrar nota em vez de reestruturar e pedir conferência no DIOE.
+- Alínea com letra maiúscula colada ("K)") ou rótulo repetido ("h" duas vezes) é erro do original/portal: corrigir pela sequência, dar ID próprio (`art5_par1_alik`) e registrar em Notas de transcrição.
+- "Revoga, segundo o próprio texto" gerado pelo conversor pode ser falso positivo quando o decreto altera um regulamento anexo e cita lei no novo texto (5.793/2016 e a Lei 8.935/1989). Conferir o verbo antes de manter `revoga`.
+- Funções comuns dos `pos/*.py` ficaram em `pos/_comum.py` (ler, gravar, troca, nota, historico, fm_add, fm_del, fm_set, recita, tags, consultas). Os próximos lotes devem importá-las em vez de copiar.
+- `impacto.py` (somente leitura) mostra, por norma do lote, o que ela altera/revoga/regulamenta na base e quem já a cita. Rodar antes de escrever o pós-processamento.
+- Lote pr-004: resoluções conjuntas e portarias de outros órgãos (DER, AGUASPARANÁ) entram no `portal.py` pelo nome de arquivo atribuído na fila (`resolucao-conjunta-sema-iap-N-AAAA`, `portaria-der-N-AAAA`, `portaria-aguasparana-N-AAAA`); os tipos novos estão em `sia.py` (ORGAO/TIPO/ROTULO) e em `TIPO_PORTAL`. As citações a resoluções conjuntas continuam sem link automático (`alvo_citacao` ignora "Conjunta").
+- Ato sem artigos (portaria com regulamento anexo em texto corrido): usar o padrão "Itens numerados" do README (`iteN-M`, alíneas `_aliX`), com títulos em `## N. TÍTULO {#iteN}`. Separar alíneas a), b)... em sequência, para não confundir com romanos i), ii) dentro delas.
+- O portal junta incisos e parágrafos únicos no mesmo parágrafo do artigo ("I ... II ... único ..."): o conversor deixa tudo no caput. Conferir arts. com "único" ou romano colado no meio do texto e separar à mão.
+- Resoluções conjuntas de grupos de trabalho, câmaras e comissões (administrativas, exauridas) foram descartadas na fila (lote pr-004), conforme a regra de descartar atos administrativos.
+- A base cita a Portaria AGUASPARANÁ 46/2010 com dois slugs (`portaria-aguas-parana-46-2010` e `portaria-aguasparana-46-2010`); o padrão é `portaria-aguasparana-N-AAAA`. Corrigir ao incluir a norma de 2010.
+- Lote pr-005: a Portaria IAP 120/2007 da fila é ato de pessoal e o portal devolve outro ato com o mesmo número (Portaria SEED). Conferir o título no portal ("Título no portal" nas Notas) antes de aceitar uma conversão; decretos antigos (2.722/1984, 857/1979, 6.120/1985) e atos de 2020 sem página no portal ficam para o fluxo de PDF.
 
 ## 15/12/2026: lote cx-003 (portarias IAP/IAT e resoluções SEMA)
 
@@ -764,3 +775,8 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A divisão do texto reconhece “RESOLVE:” no fim da linha do preâmbulo antes de processar o corpo. Na Portaria IAP 242/2013, isso recuperou as duas disposições e a revogação expressa da 186/2013. O SIA aponta a 141/2018 como revogadora da 242/2013.
 - Os anexos de cadastro e adesão ao voluntariado da 242/2004 vieram agregados à assinatura. O mapa da zona de amortecimento do Parque Estadual Lago Azul, o manual da 246/2011, o lacre da 245/1998 e o formulário S da 252/1998 estão pendentes de conferência.
 - A Portaria 257/2016 revoga expressamente a 136/2005. A 25/2013 reitera a revogação parcial da 136/2011. A data de publicação da 256/2014 foi corrigida após consulta ao Diário Oficial.
+
+## Integração da branch de lotes Codex com o main
+
+- A fila foi combinada por ID e por campo, preservando a ordem das linhas e as alterações dos dois ramos. O catálogo e as tags foram regenerados.
+- A validação na árvore combinada identificou a revogação expressa da Resolução SEMA 28/1998, incluída no cx-005, pelo art. 13 da Resolução SEDEST 27/2021, incluída no main. A situação, o vínculo com o revogador e o índice de consultas foram atualizados.

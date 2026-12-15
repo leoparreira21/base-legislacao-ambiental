@@ -26,7 +26,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sia  # noqa: E402
 
 BASE = 'https://www.legislacao.pr.gov.br/legislacao/'
-TIPO_PORTAL = {'lei-estadual': 1, 'lei-complementar-estadual': 3, 'decreto-estadual': 11}
+TIPO_PORTAL = {'lei-estadual': 1, 'lei-complementar-estadual': 3, 'decreto-estadual': 11, 'resolucao-sema': 13, 'resolucao-cema': 13,
+               'resolucao-sedest': 13, 'portaria-iap': 14, 'portaria-iat': 14,
+               'resolucao-conjunta-sema-iap': 13, 'resolucao-conjunta-sedest-iap': 13, 'portaria-der': 14, 'portaria-aguasparana': 14}
 PREF_ANOT = {'lei complementar': 'lei-complementar-estadual', 'lei': 'lei-estadual', 'decreto': 'decreto-estadual'}
 
 
