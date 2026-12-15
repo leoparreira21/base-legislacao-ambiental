@@ -1160,6 +1160,10 @@
   "instrucao-normativa-iat-4-2026": ["corte de arvore isolada", "arvore isolada nativa", "autorizacao para corte de arvore isolada"],
   "instrucao-normativa-iat-5-2026": ["supressao de vegetacao nativa", "uso alternativo do solo", "inventario de vegetacao nativa", "autorizacao de supressao de vegetacao"],
   "portaria-iat-37-2023": ["movimentacao de residuos", "mtr", "relatorio de recebimento de residuos", "autorizacao ambiental de residuos", "sga-mr"],
-  "portaria-iap-224-2015": ["autorizacao florestal", "corte raso", "camara tecnica florestal", "manejo de bracatinga"]
+  "portaria-iap-224-2015": ["autorizacao florestal", "corte raso", "camara tecnica florestal", "manejo de bracatinga"],
+  "decreto-estadual-1940-1996": ["reposicao florestal", "serflor", "consumo de materia-prima florestal", "credito de reposicao florestal"],
+  "decreto-estadual-3320-2004": ["reserva legal", "sisleg", "compensacao de reserva legal", "averbacao de reserva legal"],
+  "decreto-estadual-387-1999": ["reserva legal", "sisleg", "recuperacao de reserva legal", "corredores de biodiversidade"],
+  "decreto-estadual-4154-2004": ["plantas medicinais", "materia-prima vegetal", "comercializacao de plantas medicinais"]
  }
 }

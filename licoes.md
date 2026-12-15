@@ -596,3 +596,11 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Decreto 1.654/1992 altera o Regulamento do Decreto 1.502/1992: compilado à mão no 1.502 (`anexo1_art4_cpt_inc3`, `anexo1_art9`, `anexo1_art19`). O conversor só preenche `altera` na norma nova; a compilação na norma alterada é manual, e rodar o conversor de novo com `--forcar` apagaria a compilação.
 - `gerar_html.py` mudou o modelo de ~890 páginas antigas: mantidos só os HTML das normas novas, das que as citam e o `catalogo.js` (lição de 12/12/2026).
 
+
+## 15/12/2026: lote sia-002 (18 decretos estaduais do SIA)
+
+- O texto do SIA traz defeitos de digitação recorrentes; o `sia.py` agora normaliza e registra nas notas: incisos "I." / "lll." / "VI.Matéria" / "VIII Matéria" (romano com "l" minúsculo, sem espaço ou sem ponto), "CAPÍTULO 1" (arábico → romano), "Art. 1º" fora de ordem depois do Art. 9 ou mais (no SIA, "10" e "12" viraram "1º"; o rótulo segue a sequência), "0 GOVERNADOR" (zero por "O"), linhas "..", "." e "ANEXOS:" entre assinaturas e anexo, e linhas com nome de arquivo ("Diversos/decretofundo1.doc.").
+- O SIA intercala anotações próprias no texto ("A Lei Estadual nº 10.066/92 cria a SEMA e o IAP.", "Ver Lei Estadual nº ..."). O conversor as retira do corpo e as copia nas notas como "Anotação do SIA". Conferir se não pegou texto normativo.
+- Citações: "DecretoLei" (sem hífen) e número sem ponto de milhar ("Lei Federal No. 4771 de 15 de setembro de 1965") agora viram link. Conferir a lista de alvos do lote contra a base (`[[slug` inexistente) para achar remissões erradas no próprio original: neste lote, "Lei 12.248/88" (é de 1998) e "Lei nº 10.666, de 27 de julho de 1992" (é a 10.066). O link aponta para a norma certa e a nota registra o erro.
+- Edições manuais (tabela, compilação de alteração entre normas do mesmo lote, tags, remissões erradas, `uso-normas.csv`, `ambitos.json`) ficam em `scripts/conversor_sia/pos/sia_NNN.py`, reaplicável depois de `--forcar`. Fazer: um script desses por lote, para poder reconverter sem perder a revisão.
+- Ato sem artigos (ex.: Decreto 2.924/2004, composição de comitê) sai como "Disposição N (sem numeração no original)", uma por parágrafo.

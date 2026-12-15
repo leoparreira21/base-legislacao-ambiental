@@ -129,10 +129,10 @@ DATA = (r'(?:\s*,?\s*(?:de\s+)?\d{1,2}\s*[º°o]?\s*(?:de\s+)?,?\s*(?:' + RE_MES
         r'|\s*/\s*(?P<ano2>\d{4}|\d{2})(?!\d)'
         r'|\s*,?\s*de\s+(?P<ano4>\d{4})(?!\d))')
 RE_CIT = re.compile(
-    r'(?P<tipo>Lei Complementar|Lei|Decreto-Lei|Decreto|Resolu[çc][ãa]o|Portaria|Instru[çc][ãa]o Normativa)'
+    r'(?P<tipo>Lei Complementar|Lei|Decreto\s?-?\s?Lei|Decreto|Resolu[çc][ãa]o|Portaria|Instru[çc][ãa]o Normativa)'
     r'(?P<qual>(?:\s+Conjunta)?(?:\s+(?:Estadual|Federal|CONAMA|SEMA|CEMA|CERH|SEDEST|IAP|IAT|SUDERHSA|SUREHMA|IBAMA|ICMBio|MMA|'
     r'SEMA/IAP|IAP/SEMA|SEMA/IAP/IBAMA))*)'
-    r'\s*(?:n[º°o]s?\.?\s*|N[º°o]\.?\s*|n\.[º°o]\.?\s*|nº\s*)?(?P<num>\d{1,3}(?:\.\s?\d{3})*)(?!\d)'
+    r'\s*(?:n[º°o]s?\.?\s*|N[º°o]\.?\s*|n\.[º°o]\.?\s*|nº\s*)?(?P<num>\d{1,3}(?:\.\s?\d{3})+|\d{1,5})(?![\d.]\d)'
     r'(?P<data>' + DATA + r')?', re.I)
 
 QUAL_PREF = {'conama': 'resolucao-conama', 'sema': 'resolucao-sema', 'cema': 'resolucao-cema', 'cerh': 'resolucao-cerh',
@@ -141,6 +141,8 @@ QUAL_PREF = {'conama': 'resolucao-conama', 'sema': 'resolucao-sema', 'cema': 're
 
 def alvo_citacao(m, tipo_proprio):
     tipo = m.group('tipo').lower().replace('ç', 'c').replace('ã', 'a')
+    if re.fullmatch(r'decreto\s?-?\s?lei', tipo):
+        tipo = 'decreto-lei'
     qual = (m.group('qual') or '').strip().lower()
     num = int(re.sub(r'\D', '', m.group('num')))
     ano = m.group('ano') or m.group('ano2') or m.group('ano3') or m.group('ano4')
@@ -241,7 +243,8 @@ def dividir(linhas):
     if ip is not None:
         ementa_txt = ln[:ip]
         k = ip
-        while k < len(ln) and not (RE_CONS.match(ln[k]) or RE_RESOLVE.match(ln[k]) or RE_ART_ANY.match(ln[k])):
+        while k < len(ln) and not (RE_CONS.match(ln[k]) or RE_RESOLVE.match(ln[k]) or RE_ART_ANY.match(ln[k])
+                                   or (k > ip and RE_RESOLVE_INI.match(ln[k]))):
             preambulo.append(ln[k])
             k += 1
         ln = ln[k:]
@@ -266,7 +269,7 @@ def dividir(linhas):
             cons[-1] = cons[-1][:mm.start()].rstrip()
     if ln and RE_RESOLVE.match(ln[0]):
         resolve = ln.pop(0)
-    elif ln and RE_RESOLVE_INI.match(ln[0]) and not RE_ART_ANY.match(ln[0]):
+    elif ln and RE_RESOLVE_INI.match(ln[0]) and ':' in RE_RESOLVE_INI.match(ln[0]).group(0) and not RE_ART_ANY.match(ln[0]):
         mm = RE_RESOLVE_INI.match(ln[0])
         resolve = mm.group(0).strip()
         ln[0] = ln[0][mm.end():]
@@ -321,9 +324,19 @@ def dividir(linhas):
             'anexo_titulo': anexo_titulo, 'anexo_corpo': anexo_corpo}
 
 
+def _romano(n):
+    r = ''
+    for v, sym in ((1000, 'M'), (900, 'CM'), (500, 'D'), (400, 'CD'), (100, 'C'), (90, 'XC'), (50, 'L'), (40, 'XL'),
+                   (10, 'X'), (9, 'IX'), (5, 'V'), (4, 'IV'), (1, 'I')):
+        while n >= v:
+            r += sym
+            n -= v
+    return r
+
+
 def preparar_corpo(corpo, notas):
     out = []
-    ext = artigo = sem_art = ali_ponto = 0
+    ext = artigo = sem_art = ali_ponto = inc_ponto = juntas = ult_art = 0
     quebrado = []
     for l in corpo:
         m = re.search(r'(?<=[:])\s*(?=[“"]\s*(Art\.|§|CAP[IÍ]TULO|T[IÍ]TULO|SE[ÇC][ÃA]O|Se[çc][ãa]o|[IVXLC]+\s*[-–]))', l)
@@ -331,7 +344,24 @@ def preparar_corpo(corpo, notas):
             quebrado += [l[:m.start()].rstrip(), l[m.end():]]
         else:
             quebrado.append(l)
+    limpas = []
     for l in quebrado:
+        if re.fullmatch(r'\S*[/\\]\S*\.(docx?|rtf|pdf|odt)\.?', l.strip(), re.I):
+            notas.append(f'Linha do SIA com nome de arquivo, sem texto normativo, omitida: "{l.strip()}".')
+            continue
+        if len(l) < 300 and (re.match(r'^(Ver|Vide)\s+(a\s+|o\s+)?(Lei|Decreto|Resolu|Portaria)', l)
+                             or re.match(r'^(A|O)\s+(Lei|Decreto)\b[^.]{0,40}?n[º°]\s*[\d.]+/\d{2,4}\b', l)):
+            notas.append(f'Anotação do SIA intercalada no texto, não faz parte do ato, retirada do corpo: "{l.strip()}".')
+            continue
+        limpas.append(l)
+    unidas = []
+    for l in limpas:   # linha partida no meio da frase (quebra de linha do SIA): começa em minúscula e a anterior não fecha frase
+        if unidas and re.match(r'^[a-zà-ú]', l) and not re.match(r'^[a-z]\)|^[a-z]\.\s', l) and not re.search(r'[.;:!?]["”]?$', unidas[-1]):
+            unidas[-1] += ' ' + l
+            juntas += 1
+        else:
+            unidas.append(l)
+    for l in unidas:
         m = re.match(r'^Par[áa]grafo\s+(' + '|'.join(ORDINAL_PAR) + r')\b\s*[-–—:.]?\s*', l, re.I)
         if m:
             n = ORDINAL_PAR[m.group(1).lower()]
@@ -346,14 +376,35 @@ def preparar_corpo(corpo, notas):
             l = 'Art. ' + l[m.start(1):]
             sem_art += 1
         l = re.sub(r'^(§\s*\d+\s*[º°o]?)\s*[-–—]\s*', r'\1 ', l)
+        mi = re.match(r'^([IVXLCl]+)(?:\.\s*(?=[A-Za-zÀ-ú0-9])|\s+(?=[A-ZÀ-Ú][a-zà-ú]))', l)
+        if mi and re.fullmatch(r'M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})', mi.group(1).replace('l', 'I')):
+            l = mi.group(1).replace('l', 'I') + ' - ' + l[mi.end():]
+            inc_ponto += 1
         if re.match(r'^[a-z]\.\s+\S', l):
             l = l[0] + ') ' + l[2:].lstrip()
             ali_ponto += 1
+        mc = re.match(r'^(CAP[ÍI]TULO|T[ÍI]TULO|SE[ÇC][ÃA]O)\s+(\d+)\s*$', l, re.I)
+        if mc:   # numeral arábico no título de divisão: o rótulo usa o romano
+            rom = _romano(int(mc.group(2)))
+            l = f'{mc.group(1)} {rom}'
+            notas.append(f'"{mc.group(0).strip()}" grafado com algarismo arábico no SIA: o rótulo usa "{l}".')
+        ma = re.match(r'^Art\.\s*(\d+)', l)
+        if ma:
+            n = int(ma.group(1))
+            if n == 1 and ult_art >= 9:   # "Art. 1º" fora de ordem: no SIA, "10"/"12" viraram "1º"
+                l = f'Art. {ult_art + 1}' + l[ma.end():]
+                notas.append(f'No SIA, o artigo seguinte ao Art. {ult_art} está grafado "Art. 1º" (erro de digitação): o rótulo usa "Art. {ult_art + 1}", pela sequência.')
+                n = ult_art + 1
+            ult_art = n
         out.append(l)
     if ext:
         notas.append(f'Parágrafos grafados por extenso no SIA ("Parágrafo Primeiro", "Parágrafo Segundo"...) ({ext}): o rótulo usa "§ 1º", "§ 2º"..., e o texto do dispositivo é o publicado.')
     if artigo:
         notas.append(f'Artigos grafados "Artigo N" no SIA ({artigo}): o rótulo usa "Art. Nº".')
+    if inc_ponto:
+        notas.append(f'Incisos grafados "I." no SIA ({inc_ponto}): o rótulo usa "inciso I".')
+    if juntas:
+        notas.append(f'{juntas} linha(s) do SIA partidas no meio da frase foram unidas ao parágrafo anterior.')
     if ali_ponto:
         notas.append(f'Alíneas grafadas "a." no SIA ({ali_ponto}): o rótulo usa "alínea \\"a\\"".')
     if sem_art:
@@ -449,6 +500,13 @@ def converter(item, forcar=False):
     notas = []
     d = dividir(c['linhas'])
     notas += d['notas']
+    if re.match(r'^0\s+[A-ZÀ-Ú]{3}', d['preambulo']):
+        d['preambulo'] = 'O' + d['preambulo'][1:]
+        notas.append('O preâmbulo começa com o algarismo "0" no lugar da letra "O" no SIA: corrigido para "O".')
+    lixo = [l for l in d['assin'] if re.fullmatch(r'[.\s]*|ANEXOS?:?', l.strip())]
+    if lixo:
+        d['assin'] = [l for l in d['assin'] if l not in lixo]
+        notas.append('Linhas do SIA sem texto normativo entre as assinaturas e o anexo foram omitidas: ' + ', '.join(f'"{l.strip()}"' for l in lixo) + '.')
     corpo = preparar_corpo(d['corpo'], notas)
 
     cfg = {'arquivo': arquivo, 'niveis': {'TITULO': 2, 'CAPITULO': 3, 'SECAO': 4, 'SUBSECAO': 5}}
@@ -474,6 +532,11 @@ def converter(item, forcar=False):
         if it[0] == 'art':
             a = it[1]
             a.heading = a.kids[0].label.rsplit(', caput', 1)[0]
+    if not any(it[0] == 'art' for it in pr.items[:n_principal]) and corpo:
+        pr.items[:n_principal] = [('raw', f'**Disposição {i} (sem numeração no original)** {{#disposicao{i}}} {l}')
+                                  for i, l in enumerate(corpo, 1)]
+        n_principal = len(corpo)
+        notas.append('O ato não tem artigos: cada parágrafo virou uma "Disposição N (sem numeração no original)", com ID `disposicaoN`.')
     rd = Render(cfg, pr)
     todos = pr.items
     pr.items = todos[:n_principal]
@@ -642,7 +705,8 @@ def converter(item, forcar=False):
     # conferência palavra a palavra: o que está no SIA e não ficou no Markdown (fora rótulos, IDs e links)
     txt_md = md.split('\n---\n', 1)[1].split('## Relação com outras normas')[0]
     txt_md = re.sub(r'\*\*[^*\n]+\*\*|\{#[^}]+\}|\[\[[^|\]]*\||\]\]|^#+ ', ' ', txt_md, flags=re.M)
-    txt_md += ' ' + d['titulo']
+    txt_md += ' ' + d['titulo'] + ' ' + pub_txt
+    txt_md += ' ' + ' '.join(n for n in notas if n.startswith(('Anotação do SIA', 'Linha do SIA', 'Linhas do SIA')))
     cf = collections.Counter(w.lower() for w in re.findall(r'\w+', texto_total))
     cm = collections.Counter(w.lower() for w in re.findall(r'\w+', txt_md))
     marcador = re.compile(r'^(art|artigo|par[áa]grafo|[úu]nico|primeiro|segundo|terceiro|quarto|quinto|sexto|[ivxlc]+|[a-z]|\d+[º°o]?)$')
@@ -650,7 +714,7 @@ def converter(item, forcar=False):
     sobra = cm - cf
     rev.insert(0, f'artigos: {narts}; considerandos: {len(d["cons"])}; palavras no SIA: {sum(cf.values())}; '
                   f'ausentes no md: {sum(falta.values())}; acrescidas: {sum(sobra.values())}')
-    if sum(falta.values()) > 3:
+    if falta:
         rev.append('palavras do SIA ausentes no Markdown: ' + ', '.join(f'{w}×{n}' for w, n in falta.most_common(15)))
     os.makedirs(CACHE, exist_ok=True)
     open(os.path.join(CACHE, f'{arquivo}.log.txt'), 'w', encoding='utf-8').write('\n'.join(rev) + '\n')
