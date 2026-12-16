@@ -702,7 +702,7 @@ def converter(item, forcar=False):
     texto_total = ' '.join(c['linhas'])
     situacao = 'vigente'
     obs = c['obs']
-    if re.search(r'revogad', obs, re.I):
+    if re.search(r'revoi?gad', obs, re.I):
         rev.append(f'Observação do SIA fala em revogação: "{obs[:200]}" — conferir situação e revogado_por')
     if re.search(r'alterad|nova reda', obs, re.I):
         rev.append(f'Observação do SIA fala em alteração: "{obs[:200]}" — conferir alterado_por e texto compilado')
@@ -727,6 +727,7 @@ def converter(item, forcar=False):
                      r'(?:[^.;]|\.(?=\s*\d)|(?<=\bn)\.(?=[º°])){0,400}')
     data_lista = re.sub(r'\(\?P<[^>]+>', '(?:', DATA)
     item_lista = r'(?:n\.?[º°o]s?\.?\s*)?\d+' + data_lista
+    data_complementar = r'(?:\s*,?\s*datad[ao]\s+de\s+\d{1,2}/\d{1,2}/\d{4})?'
     revogacoes = list(re.finditer(trecho_revoga, '\n'.join(corpo), re.I))
     for m in revogacoes:
         for mm in RE_CIT.finditer(m.group(0)):
@@ -746,16 +747,18 @@ def converter(item, forcar=False):
                 else:
                     revoga.add(sl)
     # Listas de portarias com ou sem abreviação de número em cada referência.
-    lista_portarias = re.compile(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(' + item_lista +
-                                 r'(?:(?:,\s*e\s+|,\s*|\s+e\s+)' + item_lista + r')*)', re.I)
+    lista_portarias = re.compile(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(' + item_lista + data_complementar +
+                                 r'(?:(?:[,;]\s*(?:e\s+)?|\s+e\s+)' + item_lista + data_complementar + r')*)', re.I)
     trechos = [(m[0], revoga) for m in revogacoes]
+    trechos.extend((m[0], revoga) for l in corpo
+                   if (m := re.search(r'\brevogar\s+as\s+portarias\b.{1,500}', l, re.I)))
     trechos.extend((m[0], altera) for l in corpo
                    if (m := re.search(r'\balterar\s+as\s+portarias\b.{1,280}', l, re.I)))
     for trecho, relacao in trechos:
         lista = lista_portarias.search(trecho)
         if not lista:
             continue
-        for ref in re.findall(item_lista, lista[2], re.I):
+        for ref in re.findall(r'(?:^|(?<=[;,])|(?<= e ))\s*(' + item_lista + r')', lista[2], re.I):
             cit = RE_CIT.fullmatch(f'Portaria {lista[1] or ""} {ref}')
             sl = alvo_citacao(cit, pref) if cit else None
             if sl and sl != arquivo:
@@ -788,8 +791,8 @@ def converter(item, forcar=False):
     rec = relacoes_reciprocas(arquivo)
     revogadores_base = set(rec.get('revogado_por', ()))
     # observação do SIA: "Revogada pela Portaria ...", "Alterada pela ..."
-    for m in re.finditer(r'(revogad|alterad|retificad|re-?ratificad|nova reda|composi[cç][ãa]o alterad)\w*[^.;]{0,160}', obs, re.I):
-        campo = 'revogado_por' if m.group(1).lower().startswith('revogad') else 'alterado_por'
+    for m in re.finditer(r'(revoi?gad|alterad|retificad|re-?ratificad|nova reda|composi[cç][ãa]o alterad)\w*[^.;]{0,160}', obs, re.I):
+        campo = 'revogado_por' if re.fullmatch(r'revoi?gad', m.group(1), re.I) else 'alterado_por'
         if campo == 'revogado_por' and re.search(r'\b(art|§|inciso|par[áa]grafo|parcial)', m.group(0), re.I):
             campo = 'alterado_por'
         for mm in RE_CIT.finditer(m.group(0)):

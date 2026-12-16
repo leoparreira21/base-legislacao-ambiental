@@ -11,13 +11,13 @@ data_publicacao: 2014-09-30
 publicacao: "Diário Oficial nº 9301, p. 85"
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Estabelece normas e define os locais, formas e quantidades de captura de peixes oriundos da pesca amadora e profissional na bacia hidrográfica do rio Ivaí."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[decreto-federal-5583-2005]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-10683-2003]]", "[[lei-federal-9605-1998]]"]
+revogado_por: ["[[portaria-iap-97-2016]]"]
+cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[decreto-federal-5583-2005]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-10683-2003]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-97-2016]]"]
 tags: [pesca]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2878); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2878); texto digitado n
 # Portaria IAP nº 212, de 26 de setembro de 2014 {#portaria-iap-212-2014}
 
 > **Ementa:** Estabelece normas e define os locais, formas e quantidades de captura de peixes oriundos da pesca amadora e profissional na bacia hidrográfica do rio Ivaí.
+
+> **Situação:** Revogada por [[portaria-iap-97-2016#art1]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-114-2011|Decreto n° 114 de 06 de janeiro de 2011]], no uso das atribuições que lhes são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis n° 11.352, de 13 de fevereiro de 1996 e n° 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502, de 04 de agosto de 1992]] e: *Considerando o disposto no [[decreto-federal-5583-2005|Decreto nº. 5.583, de 16 de novembro de 2005]], que autoriza o IBAMA a estabelecer normas para a gestão do uso sustentável dos recursos pesqueiros de que trata o § 6º do art. 27 da [[lei-federal-10683-2003|Lei nº. 10.683, de 28 de maio de 2003]], combinado com a INSTRUÇÃO NORMATIVA N° 26, DE 2 DE SETEMBRO 2009 do IBAMA E RESOLUÇÃO CONJUNTA N° 006/2008 - IBAMA/SEMA/IAP.; *Considerando a necessidade de proteger as espécies de peixes nativas das referidas bacias hidrográficas para garantir a recuperação e manutenção de estoques em quantidade e qualidade genética satisfatória à evolução natural da biodiversidade envolvida; * Considerando a necessidade de combater o desenvolvimento das espécies de peixes não nativos, diminuir a pressão exercida por eles sobre as espécies nativas e oportunizar o desenvolvimento da pesca; * Considerando que a pesca, tanto profissional como amadora, é atividade legítima, que necessita ser regulamentada, de modo a permitir sua continuidade, respeitando-se a capacidade das espécies em manterem populações viáveis; * Considerando a necessidade de normas mais apropriadas às singularidades ambientais e sócio-econômicas para o exercício da pesca nas águas de domínio do Estado,
 

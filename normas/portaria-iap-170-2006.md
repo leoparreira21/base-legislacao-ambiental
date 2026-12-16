@@ -13,11 +13,11 @@ ementa: "Institui o Zoneamento Ambiental e define normas e critérios de licenci
 situacao: vigente
 regulamenta: []
 altera: []
-texto: compilado (atualizado até portaria-iap-51-2014)
-alterado_por: ["[[portaria-iap-51-2014]]"]
+texto: compilado (atualizado até portaria-iap-98-2016)
+alterado_por: ["[[portaria-iap-51-2014]]", "[[portaria-iap-98-2016]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-6766-1979]]", "[[lei-federal-9785-1999]]", "[[portaria-iap-188-2004]]", "[[portaria-iap-51-2014]]", "[[resolucao-conama-302-2002]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-6766-1979]]", "[[lei-federal-9785-1999]]", "[[portaria-iap-188-2004]]", "[[portaria-iap-51-2014]]", "[[portaria-iap-98-2016]]", "[[resolucao-conama-302-2002]]"]
 tags: [licenciamento-ambiental, reservatorio, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1712); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -232,6 +232,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1712); texto digitado n
 
 *(Substituído pelo art. 1º da [[portaria-iap-51-2014#art1]].)*
 
+**Alteração do zoneamento** {#anexo3_lin1} Área de Itambaracá passa de Zona de Proteção Ambiental a Zona Especial Turística, conforme [[portaria-iap-98-2016#art1]]. #redacao-alterada
+
 ## Relação com outras normas {#relacao-outras-normas}
 
 Observação do conversor (não é texto normativo):
@@ -243,6 +245,7 @@ Observação do conversor (não é texto normativo):
 | Norma | Dispositivo | Alteração |
 |---|---|---|
 | [[portaria-iap-51-2014#art1]] | Anexo III | Substituição do mapa de zoneamento, pendente de transcrição |
+| [[portaria-iap-98-2016#art1]] | Anexo III | Alteração da zona em Itambaracá |
 
 ## Notas de transcrição {#notas-transcricao}
 
