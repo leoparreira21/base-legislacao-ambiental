@@ -5,7 +5,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | Tag | Normas que usam |
 |---|---|
 | `#abastecimento` | 27 |
-| `#acidente-ambiental` | 2 |
+| `#acidente-ambiental` | 3 |
 | `#advertencia` | 5 |
 | `#aecr` | 1 |
 | `#aeroporto` | 11 |
@@ -231,6 +231,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#dispensa` | 45 |
 | `#dispensa-licenciamento` | 1 |
 | `#dispensa-licitacao` | 6 |
+| `#dispersante-quimico` | 2 |
 | `#disposicao-final` | 19 |
 | `#disposicao-material-dragado` | 1 |
 | `#disposicao-solo` | 16 |
@@ -543,7 +544,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#od` | 1 |
 | `#odor` | 18 |
 | `#ogm` | 3 |
-| `#oleo` | 5 |
+| `#oleo` | 7 |
 | `#oleo-combustivel` | 1 |
 | `#oleo-comestivel` | 1 |
 | `#oleo-diesel` | 1 |
@@ -608,7 +609,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pesquisa-cientifica` | 3 |
 | `#pesquisa-mineral` | 5 |
 | `#pesquisa-sismica` | 1 |
-| `#petroleo` | 9 |
+| `#petroleo` | 10 |
 | `#petroleo-gas` | 3 |
 | `#pev` | 4 |
 | `#pfnm` | 1 |
@@ -659,7 +660,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#politica-nacional-do-meio-ambiente` | 1 |
 | `#poluente-organico-persistente` | 2 |
 | `#poluicao` | 2 |
-| `#poluicao-por-oleo` | 4 |
+| `#poluicao-por-oleo` | 6 |
 | `#poluicao-sonora` | 20 |
 | `#poluicao-veicular` | 3 |
 | `#ponto-abastecimento` | 1 |
@@ -946,6 +947,6 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#vrq` | 1 |
 | `#xisto` | 1 |
 | `#zona-amortecimento` | 17 |
-| `#zona-costeira` | 10 |
+| `#zona-costeira` | 12 |
 | `#zona-de-mistura` | 1 |
 | `#zoneamento` | 69 |

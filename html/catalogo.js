@@ -30049,6 +30049,33 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-472-2015",
+"norma": "Resolução CONAMA nº 472/2015",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2015,
+"ementa": "Dispõe sobre o uso de dispersantes químicos em incidentes de poluição por óleo no mar.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aplicação subaquática": "art2_cpt_inc1",
+"aplicação prolongada de dispersante": "art2_cpt_inc2",
+"áreas ambientalmente sensíveis": "art2_cpt_inc3",
+"árvore de decisão": "art2_cpt_inc4",
+"descarga de óleo": "art2_cpt_inc5",
+"dispersantes químicos": "art2_cpt_inc6",
+"efetividade do dispersante químico": "art2_cpt_inc7",
+"incidente de poluição por óleo": "art2_cpt_inc8",
+"intemperização do óleo": "art2_cpt_inc9",
+"monitoramento da efetividade do dispersante químico": "art2_cpt_inc10",
+"óleo": "art2_cpt_inc11",
+"óleo emulsionado": "art2_cpt_inc12",
+"respondedor": "art2_cpt_inc13",
+"taxa de aplicação": "art2_cpt_inc14"
+}
+},
+{
 "arquivo": "resolucao-conama-473-2015",
 "norma": "Resolução CONAMA nº 473/2015",
 "tipo": "resolucao",
