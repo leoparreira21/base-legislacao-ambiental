@@ -1527,6 +1527,8 @@
   "resolucao-conama-432-2011": ["emissao de motocicleta", "promot", "emissao de ciclomotor", "limite de emissao de motociclo"],
   "resolucao-conama-447-2011": ["especie indicadora de restinga", "estagio sucessional da restinga no parana", "lista de especie da restinga"],
   "resolucao-conama-470-2015": ["aeroporto regional", "licenciamento de aeroporto", "rca de aeroporto", "ampliacao de aeroporto"],
-  "resolucao-conama-474-2016": ["coeficiente de rendimento volumetrico", "crv", "inspecao de industria madeireira", "glossario de produto de madeira"]
+  "resolucao-conama-474-2016": ["coeficiente de rendimento volumetrico", "crv", "inspecao de industria madeireira", "glossario de produto de madeira"],
+  "instrucao-normativa-ibama-1-2017": ["documento de origem florestal", "dof", "bloqueio de usuario do dof", "suspensao de acesso ao dof", "controle de origem de produto florestal"],
+  "instrucao-normativa-ibama-146-2007": ["manejo de fauna silvestre", "resgate de fauna", "monitoramento de fauna", "levantamento de fauna", "afugentamento de fauna", "fauna em empreendimento"]
  }
 }

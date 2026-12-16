@@ -9026,6 +9026,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-1-2017",
+"norma": "Instrução Normativa IBAMA nº 1/2017",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2017,
+"ementa": "Medidas de restrição e liberação de acesso no Módulo DOF (bloqueio gerencial, suspensão e liberação de usuários, empreendimentos, ofertas e unidades transportadoras).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-10-2026",
 "norma": "Instrução Normativa IBAMA nº 10/2026",
 "tipo": "instrucao-normativa",
@@ -9180,6 +9192,18 @@ window.CATALOGO_NORMAS = [
 "uso-recurso-natural": "",
 "validade": ""
 }
+},
+{
+"arquivo": "instrucao-normativa-ibama-146-2007",
+"norma": "Instrução Normativa IBAMA nº 146/2007",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2007,
+"ementa": "Estabelece critérios para procedimentos relativos ao manejo de fauna silvestre (levantamento, monitoramento, salvamento, resgate e destinação) em áreas de influência de empreendimentos e atividades sujeitas ao licenciamento ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "instrucao-normativa-ibama-19-2018",
