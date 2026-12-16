@@ -1,14 +1,47 @@
 ---
 anexo: ANEXO IX
-titulo: "DIRETRIZES PARA ELABORAÇÃO E APRESENTAÇÃO DE PROJETOS DE CONTROLE DE POLUIÇÃO AMBIENTAL – PCPA E PROJETO DE TERRAPLANAGEM EM EMPREENDIMENTOS/ATIVIDADES INDUSTRIAIS"
+titulo: DIRETRIZES PARA ELABORAÇÃO E APRESENTAÇÃO DE PROJETOS DE CONTROLE DE POLUIÇÃO AMBIENTAL – PCPA E PROJETO DE TERRAPLANAGEM EM EMPREENDIMENTOS/ATIVIDADES INDUSTRIAIS
 norma_mae: "[[instrucao-normativa-iat-65-2025]]"
 arquivo: instrucao-normativa-iat-65-2025-anexo9
 tipo_anexo: diretriz-estudo
 estudo: PCPA e Projeto de Terraplanagem
-atividades: [industria]
-modalidades: [li, lia, lir]
-tags: [analise-solo, app, automonitoramento, caracterizacao-agronomica, classe-risco-solo, declividade, destinacao-final, disposicao-solo, sistema-drenagem, esgoto-sanitario, frequencia-monitoramento, lancamento, licenciamento-ambiental, padrao-emissao, passivo-ambiental, patogeno, pcpa, pgr, qualidade-ar, residuo-industrial, substancia-inorganica, supressao-vegetacao, taxa-aplicacao, terraplanagem, textura-solo, tratamento-efluente, uso-agricola-efluente, vazao]
+atividades:
+  - industria
+modalidades:
+  - li
+  - lia
+  - lir
+tags:
+  - analise-solo
+  - app
+  - automonitoramento
+  - caracterizacao-agronomica
+  - classe-risco-solo
+  - declividade
+  - destinacao-final
+  - disposicao-solo
+  - sistema-drenagem
+  - esgoto-sanitario
+  - frequencia-monitoramento
+  - lancamento
+  - licenciamento-ambiental
+  - padrao-emissao
+  - passivo-ambiental
+  - patogeno
+  - pcpa
+  - pgr
+  - qualidade-ar
+  - residuo-industrial
+  - substancia-inorganica
+  - supressao-vegetacao
+  - taxa-aplicacao
+  - terraplanagem
+  - textura-solo
+  - tratamento-efluente
+  - uso-agricola-efluente
+  - vazao
 fonte: texto integral da IN IAT 65/2025 enviado por Leo (extração de texto do PDF, com anexos)
+esfera: estadual
 ---
 
 # Instrução Normativa IAT nº 65/2025 – ANEXO IX {#instrucao-normativa-iat-65-2025-anexo9}
