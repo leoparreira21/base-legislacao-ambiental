@@ -29798,6 +29798,20 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-491-2018",
+"norma": "Resolução CONAMA nº 491/2018",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2018,
+"ementa": "Dispõe sobre padrões de qualidade do ar.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"revogado": "art1_cpt"
+}
+},
+{
 "arquivo": "resolucao-conama-497-2020",
 "norma": "Resolução CONAMA nº 497/2020",
 "tipo": "resolucao",

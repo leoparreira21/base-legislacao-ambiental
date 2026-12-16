@@ -255,7 +255,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#energia-eletrica` | 1 |
 | `#ensaio` | 1 |
 | `#ensaio-percolacao` | 1 |
-| `#episodio-critico` | 4 |
+| `#episodio-critico` | 5 |
 | `#eprotocolo` | 2 |
 | `#ergonomia` | 2 |
 | `#erosao` | 4 |
@@ -396,7 +396,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#inventario-florestal` | 10 |
 | `#inventario-residuos` | 14 |
 | `#iphan` | 11 |
-| `#iqar` | 1 |
+| `#iqar` | 2 |
 | `#irregularidade` | 1 |
 | `#irrigacao` | 11 |
 | `#isencao` | 14 |
@@ -491,7 +491,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#modalidade` | 13 |
 | `#modalidade-licenciamento` | 1 |
 | `#modulo-fiscal` | 3 |
-| `#monitoramento` | 110 |
+| `#monitoramento` | 111 |
 | `#monitoramento-ambiental` | 7 |
 | `#monitoramento-continuo` | 6 |
 | `#monitoramento-descontinuo` | 2 |
@@ -544,7 +544,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#padrao-emissao` | 12 |
 | `#padrao-intermediario` | 1 |
 | `#padrao-lancamento` | 13 |
-| `#padrao-qualidade` | 13 |
+| `#padrao-qualidade` | 14 |
 | `#padroes-de-lancamento` | 1 |
 | `#papel-celulose` | 8 |
 | `#parcelamento-solo` | 23 |
@@ -674,7 +674,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#projeto-executivo` | 5 |
 | `#projeto-instalacao` | 3 |
 | `#projeto-tecnico` | 1 |
-| `#pronar` | 3 |
+| `#pronar` | 4 |
 | `#prorrogacao` | 13 |
 | `#prorrogacao-automatica` | 4 |
 | `#prorrogacao-prazo` | 6 |
@@ -686,7 +686,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#publicacao-dioe` | 30 |
 | `#publicacao-licenca` | 2 |
 | `#publicidade` | 4 |
-| `#qualidade-ar` | 9 |
+| `#qualidade-ar` | 10 |
 | `#qualidade-da-agua` | 2 |
 | `#qualidade-do-ar` | 1 |
 | `#qualidade-solo` | 3 |

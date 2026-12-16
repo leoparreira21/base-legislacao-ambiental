@@ -196,10 +196,10 @@ MARINA SILVA – Presidente do Conselho
 
 Observação do conversor (não é texto normativo):
 
-- O [[#art11|art. 11]] revoga **parcialmente** a Resolução CONAMA 491/2018 (arts. 1º a 8º, arts. 12 a 14 e Anexo I) e a Resolução CONAMA 5/1989 (itens 2.2.1 e 2.3). Como nenhuma das duas está na base, a relação foi registrada em `altera`; quando entrarem, devem receber `alterado_por` e a marcação dos dispositivos revogados.
+- O [[#art11|art. 11]] revoga **parcialmente** a [[resolucao-conama-491-2018|Resolução CONAMA 491/2018]] (arts. 1º a 8º, arts. 12 a 14 e Anexo I) e a Resolução CONAMA 5/1989 (itens 2.2.1 e 2.3). A 491/2018 já está na base, compilada, com `alterado_por` e os dispositivos revogados marcados com `#revogado`. A 5/1989 não está na base; a relação com ela ficou só no frontmatter (`altera`), e quando entrar deve receber `alterado_por` e a marcação dos itens revogados.
 - Os padrões de qualidade do ar do [[#anexo1|Anexo I]] são valores de concentração no ar ambiente, com etapas de vigência (PI-1 a PF, [[#art4|art. 4º]]). Para consultar o padrão vigente em uma data: até 31/12/2024, PI-1; de 01/01/2025 a 31/12/2032, PI-2; de 01/01/2033, PI-3; de 01/01/2044, PI-4 (data antecipável ou prorrogável). Para CO, PTS e Pb vale o PF desde a publicação ([[#art4_par6|art. 4º, § 6º]]). A data do PF depende de nova resolução do CONAMA.
 - O [[#art4_par7|art. 4º, § 7º]] remete ao órgão ambiental competente os critérios aplicáveis ao licenciamento, observado o padrão de qualidade do ar em vigor.
-- A Lei Federal nº 14.850/2024, citada nos arts. 5º a 8º, não está na base; os links ficam pendentes.
+- A Lei Federal nº 14.850/2024, citada nos arts. 5º a 8º, e a Resolução CONAMA 5/1989 não estão na base; os links ficam pendentes.
 
 ## Notas de transcrição {#notas-transcricao}
 
