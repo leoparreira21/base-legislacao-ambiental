@@ -11,14 +11,14 @@ data_publicacao: 2004-11-29
 publicacao: "D.O.E.PR. Nº 6862 DE 29/11/2004"
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Chavantes"
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 texto: compilado (atualizado até portaria-iat-160-2026)
 alterado_por: ["[[portaria-iap-91-2005]]", "[[portaria-iat-160-2026]]"]
 revoga: ["[[portaria-iap-194-2004]]"]
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-9785-1999]]", "[[portaria-iap-188-2004]]", "[[portaria-iap-194-2004]]", "[[portaria-iap-91-2005]]", "[[portaria-iat-160-2026]]", "[[resolucao-conama-302-2002]]", "[[resolucao-sema-31-1998]]"]
+revogado_por: ["[[portaria-iat-382-2026]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-9785-1999]]", "[[portaria-iap-188-2004]]", "[[portaria-iap-194-2004]]", "[[portaria-iap-91-2005]]", "[[portaria-iat-160-2026]]", "[[portaria-iat-382-2026]]", "[[resolucao-conama-302-2002]]", "[[resolucao-sema-31-1998]]"]
 tags: [licenciamento-ambiental, reservatorio, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=342); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -26,6 +26,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=342); texto digitado no
 # Portaria IAP nº 230, de 23 de novembro de 2004 {#portaria-iap-230-2004}
 
 > **Ementa (cadastro do SIA):** Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Chavantes
+
+> **Situação:** Revogada por [[portaria-iat-382-2026#art1]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O DIRETOR PRESIDENTE DO INSTITUTO AMBIENTAL DO PARANÁ – IAP, nomeado pelo [[decreto-estadual-48-2003|Decreto n° 48, de 02 de janeiro de 2003]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei n° 10.066, de 27 de julho de 1992]] e alterações posteriores e pelo seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502, de 04 de agosto de 1992]], [[lei-estadual-11352-1996|Lei nº 11.352, de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425, de 07 de janeiro de 2002]] e combinado com o [[decreto-estadual-48-2003|Decreto nº 48, de 02 de janeiro de 2003]] e a [[resolucao-sema-31-1998|Resolução SEMA n° 031/98]],
 

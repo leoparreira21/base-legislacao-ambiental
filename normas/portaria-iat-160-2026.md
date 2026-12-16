@@ -11,13 +11,13 @@ data_publicacao: 2026-03-06
 publicacao: "Diário Oficial nº 12100, p. 39"
 orgao: Instituto Água e Terra – IAT
 ementa: "Revoga três itens sobre usos permitidos no entorno do reservatório da UHE Chavantes."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: ["[[portaria-iap-230-2004]]"]
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[portaria-iap-230-2004]]", "[[portaria-iap-91-2005]]"]
+revogado_por: ["[[portaria-iat-382-2026]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[portaria-iap-230-2004]]", "[[portaria-iap-91-2005]]", "[[portaria-iat-382-2026]]"]
 tags: [reservatorio, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=7749); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=7749); texto digitado n
 # Portaria IAT nº 160, de 5 de março de 2026 {#portaria-iat-160-2026}
 
 > **Ementa (síntese editorial):** Revoga três itens sobre usos permitidos no entorno do reservatório da UHE Chavantes.
+
+> **Situação:** Revogada por [[portaria-iat-382-2026#art1]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra-IAT, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 02 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 

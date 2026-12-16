@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: ["[[portaria-iat-368-2024]]"]
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-5711-2024]]", "[[decreto-estadual-7258-2024]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-11959-2009]]", "[[lei-federal-7679-1988]]", "[[lei-federal-9605-1998]]", "[[portaria-iat-219-2022]]", "[[resolucao-cerh-49-2006]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-5711-2024]]", "[[decreto-estadual-7258-2024]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-11959-2009]]", "[[lei-federal-7679-1988]]", "[[lei-federal-9605-1998]]", "[[portaria-iat-219-2022]]", "[[portaria-iat-368-2024]]", "[[resolucao-cerh-49-2006]]"]
 tags: [pesca]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=6468); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=6468); texto digitado n
 # Portaria IAT nº 348, de 11 de setembro de 2024 {#portaria-iat-348-2024}
 
 > **Ementa (síntese editorial):** Estabelece proibição temporária de pesca nas bacias dos rios das Cinzas, Ivaí, Piquiri e Tibagi.
+
+> **Situação:** Revogada por [[portaria-iat-368-2024#art7]]. Revogação expressa no Diário Oficial nº 11754, p. 39.
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra-IAT, nomeado pelo [[decreto-estadual-5711-2024|Decreto Estadual nº 5.711, de 6 de maio de 2024]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]],
 

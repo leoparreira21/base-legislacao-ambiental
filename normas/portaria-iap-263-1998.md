@@ -9,14 +9,14 @@ ano: 1998
 data_assinatura: 1998-12-28
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Cria, organiza e atualiza o Cadastro Estadual de Unidades de Conservação e Áreas Protegidas (CEUC); define conceitos, parâmetros e procedimentos para o cálculo dos Coeficientes de Conservação da Biodiversidade e dos Índices Ambientais dos Municípios por Unidades de Conservação, bem como fixa procedimentos para publicação, democratização de informações, planejamento, gestão, avaliação e capacitação, normatizando o cumprimento das Leis Complementares Estadual nº 059/91 e nº 067/93."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 texto: compilado (atualizado até portaria-iat-186-2022)
 alterado_por: ["[[portaria-iat-186-2022]]"]
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-2791-1996]]", "[[decreto-estadual-3446-1997]]", "[[lei-complementar-estadual-59-1991]]", "[[lei-complementar-federal-63-1990]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-4771-1965]]", "[[portaria-iat-186-2022]]"]
+revogado_por: ["[[portaria-iat-4-2025]]"]
+cita: ["[[decreto-estadual-2791-1996]]", "[[decreto-estadual-3446-1997]]", "[[lei-complementar-estadual-59-1991]]", "[[lei-complementar-federal-63-1990]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-4771-1965]]", "[[portaria-iat-186-2022]]", "[[portaria-iat-4-2025]]"]
 tags: [icms-ecologico, unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1404); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1404); texto digitado n
 # Portaria IAP nº 263, de 28 de dezembro de 1998 {#portaria-iap-263-1998}
 
 > **Ementa:** Cria, organiza e atualiza o Cadastro Estadual de Unidades de Conservação e Áreas Protegidas (CEUC); define conceitos, parâmetros e procedimentos para o cálculo dos Coeficientes de Conservação da Biodiversidade e dos Índices Ambientais dos Municípios por Unidades de Conservação, bem como fixa procedimentos para publicação, democratização de informações, planejamento, gestão, avaliação e capacitação, normatizando o cumprimento das Leis Complementares Estadual nº 059/91 e nº 067/93.
+
+> **Situação:** Revogada por [[portaria-iat-4-2025#art29]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O DIRETOR PRESIDENTE DO INSTITUTO AMBIENTAL DO PARANÁ - IAP, no uso de suas atribuições legais, contidas na [[lei-estadual-10066-1992|Lei Estadual nº 10.066/92]] e seu Decreto Regulamentador sob nº 1.502/92, com fulcro nas Leis Complementares Estaduais nº 059/91 e nº 067/93, Decretos Estaduais nº 2.791/96, nº 2.142/93, nº 4.242/94, nº 3.446/97 e demais normas aplicáveis,
 

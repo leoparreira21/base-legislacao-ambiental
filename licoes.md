@@ -896,3 +896,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A matriz da Portaria IAT 347/2024 expôs dois problemas gerais do conversor. A limpeza de HTML agora preserva comparadores sem escape quando o sinal < é seguido por espaço, igualdade ou dígito. Indicadores compactos como “III.1” permanecem como rótulos de quadro, sem virar incisos. O teste cobre os dois casos.
 - Foram mantidos os dois arts. 6º da Portaria IAT 347/2024 conforme a ficha, com IDs distintos, e as linhas dos quadros ganharam âncoras próprias. Foram conferidas as 399 linhas do relatório oficial de áreas municipais de 2024 da Portaria IAT 319/2024.
 - A Portaria IAT 339/2025 já havia revogado a Portaria IAT 86/2023 quando a Portaria IAT 169/2026 repetiu essa revogação. As duas referências ficam registradas na norma afetada, com a ordem dos atos indicada na nota.
+
+## Lote cx-033 (portarias IAT)
+
+- O conversor geral permaneceu estável. A revisão reaplicável estruturou os quadros do CEUC e o relatório de áreas municipais de 2026, cruzado com as 399 linhas da planilha oficial. A nova redação do zoneamento do Guartelá veio do PDF oficial com o anexo, ausente da ficha do SIA.
+- O formulário de reforma na Ilha do Mel contém condicionantes materiais em um campo do próprio modelo. O lote identifica o modelo, vincula o PDF e transcreve as 15 condicionantes. O fluxograma de impermeabilização de lagoas veio de uma imagem no PDF oficial e foi revisado por ramos.
+- Quando o SIA informa revogação e o ato apontado designa nova composição sem cláusula expressa, registrar a possível substituição em nota de vigência e deixar a classificação jurídica para revisão. Exemplo: Portaria IAT 378/2022 e Portaria IAT 295/2024.

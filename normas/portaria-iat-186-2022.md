@@ -11,13 +11,13 @@ data_publicacao: 2022-06-03
 publicacao: "Diário Oficial nº 11190, p. 154"
 orgao: Instituto Água e Terra – IAT
 ementa: "Altera dispositivos do Cadastro Estadual de Unidades de Conservação e revoga disposições da Portaria IAP nº 263/1998."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: ["[[portaria-iap-263-1998]]"]
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-10700-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-federal-4449-2002]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[portaria-iap-263-1998]]"]
+revogado_por: ["[[portaria-iat-4-2025]]"]
+cita: ["[[decreto-estadual-10700-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-federal-4449-2002]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[portaria-iap-263-1998]]", "[[portaria-iat-4-2025]]"]
 tags: [icms-ecologico, unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5290); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5290); texto digitado n
 # Portaria IAT nº 186, de 2 de junho de 2022 {#portaria-iat-186-2022}
 
 > **Ementa (síntese editorial):** Altera dispositivos do Cadastro Estadual de Unidades de Conservação e revoga disposições da Portaria IAP nº 263/1998.
+
+> **Situação:** Revogada por [[portaria-iat-4-2025#art29]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-10700-2022|Decreto Estadual nº 10.700, de 05 de abril de 2022]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-4696-2016|Decreto Estadual nº 4.696 de 27 de julho de 2016]],
 

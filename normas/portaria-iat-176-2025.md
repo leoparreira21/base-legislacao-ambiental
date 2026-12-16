@@ -11,13 +11,13 @@ data_publicacao: 2025-04-09
 publicacao: "Diário Oficial nº 11881, p. 85"
 orgao: Instituto Água e Terra – IAT
 ementa: "Estabelece requisitos, critérios, diretrizes e procedimentos para impermeabilização de lagoas de tratamento, em empreendimentos novos ou em operação localizados no Paraná."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: ["[[portaria-iat-383-2023]]", "[[portaria-iat-666-2024]]"]
-revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-6496-1977]]", "[[portaria-iat-383-2023]]", "[[portaria-iat-666-2024]]", "[[resolucao-cema-129-2023]]", "[[resolucao-conama-420-2009]]"]
+revogado_por: ["[[portaria-iat-404-2025]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-6496-1977]]", "[[portaria-iat-383-2023]]", "[[portaria-iat-404-2025]]", "[[portaria-iat-666-2024]]", "[[resolucao-cema-129-2023]]", "[[resolucao-conama-420-2009]]"]
 tags: [efluente, impermeabilizacao, lagoa-tratamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=7007); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=7007); texto digitado n
 # Portaria IAT nº 176, de 8 de abril de 2025 {#portaria-iat-176-2025}
 
 > **Ementa (cadastro do SIA):** Estabelece requisitos, critérios, diretrizes e procedimentos para impermeabilização de lagoas de tratamento, em empreendimentos novos ou em operação localizados no Paraná.
+
+> **Situação:** Revogada por [[portaria-iat-404-2025#art14]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra-IAT, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 2 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
