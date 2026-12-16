@@ -28055,7 +28055,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1990,
 "ementa": "Dispõe sobre a revisão e elaboração de planos de manejo e licenciamento ambiental da Mata Atlântica",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
@@ -28091,7 +28091,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1986,
 "ementa": "Dispõe sobre o referendo à Resolução no 5/85.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
@@ -28494,6 +28494,20 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "resolucao-conama-297-2002",
+"norma": "Resolução CONAMA nº 297/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Estabelece os limites para emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"revogado": "art10_cpt"
+}
 },
 {
 "arquivo": "resolucao-conama-3-1988",
@@ -29281,6 +29295,46 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-398-2008",
+"norma": "Resolução CONAMA nº 398/2008",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2008,
+"ementa": "Dispõe sobre o conteúdo mínimo do Plano de Emergência Individual para incidentes de poluição por óleo em águas sob jurisdição nacional, originados em portos organizados, instalações portuárias, terminais, dutos, sondas terrestres, plataformas e suas instalações de apoio, refinarias, estaleiros, marinas, clubes náuticos e instalações similares, e orienta a sua elaboração.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"ações suplementares": "art2_cpt_inc1",
+"áreas ecologicamente sensíveis": "art2_cpt_inc2",
+"autoridade portuária": "art2_cpt_inc3",
+"bacia de evolução": "art2_cpt_inc4",
+"cenário acidental": "art2_cpt_inc5",
+"corpo hídrico lêntico": "art2_cpt_inc6",
+"corpo hídrico lótico": "art2_cpt_inc7",
+"derramamento ou descarga": "art2_cpt_inc8",
+"duto": "art2_cpt_inc9",
+"estaleiro": "art2_cpt_inc10",
+"incidente de poluição por óleo": "art2_cpt_inc11",
+"instalação": "art2_cpt_inc12",
+"instalações de apoio": "art2_cpt_inc13",
+"instalação portuária ou terminal": "art2_cpt_inc14",
+"intemperização": "art2_cpt_inc15",
+"mar territorial": "art2_cpt_inc16",
+"mistura oleosa": "art2_cpt_inc17",
+"navio": "art2_cpt_inc18",
+"óleo": "art2_cpt_inc19",
+"órgão ambiental competente": "art2_cpt_inc20",
+"plano de área": "art2_cpt_inc21",
+"plano de emergência individual-pei": "art2_cpt_inc22",
+"plataforma": "art2_cpt_inc23",
+"plataforma desabitada": "art2_cpt_inc24",
+"porto organizado": "art2_cpt_inc25",
+"instalação portuária publica de pequeno porte": "art2_cpt_inc26",
+"zona costeira": "art2_cpt_inc27"
+}
+},
+{
 "arquivo": "resolucao-conama-4-1993",
 "norma": "Resolução CONAMA nº 4/1993",
 "tipo": "resolucao",
@@ -29379,6 +29433,30 @@ window.CATALOGO_NORMAS = [
 "residuo-solido-urbano": "",
 "licenciamento-monofasico": ""
 }
+},
+{
+"arquivo": "resolucao-conama-407-2009",
+"norma": "Resolução CONAMA nº 407/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Dispõe sobre a revogação da Resolução CONAMA nº 400, de 29 de agosto de 2008.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-409-2009",
+"norma": "Resolução CONAMA nº 409/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Revoga a Resolução nº 408, de 14 de abril de 2009, em face da Decisão judicial liminar monocrática proferida pelo Tribunal Regional Federal da 4ª Região no Mandado de Segurança nº 2009.04.00.010675-9/PR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-410-2009",
@@ -29610,6 +29688,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-422-2010",
+"norma": "Resolução CONAMA nº 422/2010",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2010,
+"ementa": "Estabelece diretrizes para as campanhas, ações e projetos de Educação Ambiental, conforme Lei nº 9.795, de 27 de abril de 1999, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-424-2010",
 "norma": "Resolução CONAMA nº 424/2010",
 "tipo": "resolucao",
@@ -29617,6 +29707,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 2010,
 "ementa": "Revoga o parágrafo único do art. 16 da Resolução CONAMA nº 401/2008.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-425-2010",
+"norma": "Resolução CONAMA nº 425/2010",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2010,
+"ementa": "Dispõe sobre critérios para a caracterização de atividades e empreendimentos agropecuários sustentáveis do agricultor familiar, empreendedor rural familiar, e dos povos e comunidades tradicionais como de interesse social para fins de produção, intervenção e recuperação de Áreas de Preservação Permanente e outras de uso limitado.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -29748,6 +29850,25 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "redacao-alterada": "art11_par1"
+}
+},
+{
+"arquivo": "resolucao-conama-433-2011",
+"norma": "Resolução CONAMA nº 433/2011",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2011,
+"ementa": "Dispõe sobre a inclusão no Programa de Controle da Poluição do Ar por Veículos Automotores-PROCONVE e estabelece limites máximos de emissão de ruídos para máquinas agrícolas e rodoviárias novas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"configuração de motor": "art2_cpt_inc1",
+"família de motores": "art2_cpt_inc2",
+"máquina rodoviária": "art2_cpt_inc3",
+"máquina agrícola": "art2_cpt_inc4",
+"modelo de máquina agrícola ou rodoviária": "art2_cpt_inc5",
+"novo lançamento": "art2_cpt_inc6"
 }
 },
 {
@@ -29940,6 +30061,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-463-2014",
+"norma": "Resolução CONAMA nº 463/2014",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2014,
+"ementa": "Dispõe sobre o controle ambiental de produtos destinados à remediação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-465-2014",
 "norma": "Resolução CONAMA nº 465/2014",
 "tipo": "resolucao",
@@ -29955,6 +30088,18 @@ window.CATALOGO_NORMAS = [
 "unidade volante": "art2_cpt_inc3",
 "estabelecimento comercial": "art2_cpt_inc4"
 }
+},
+{
+"arquivo": "resolucao-conama-467-2015",
+"norma": "Resolução CONAMA nº 467/2015",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2015,
+"ementa": "Dispõe sobre critérios para a autorização de uso de produtos ou de agentes de processos físicos, químicos ou biológicos para o controle de organismos ou contaminantes em corpos hídricos superficiais e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-469-2015",
@@ -29990,6 +30135,33 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-472-2015",
+"norma": "Resolução CONAMA nº 472/2015",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2015,
+"ementa": "Dispõe sobre o uso de dispersantes químicos em incidentes de poluição por óleo no mar.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aplicação subaquática": "art2_cpt_inc1",
+"aplicação prolongada de dispersante": "art2_cpt_inc2",
+"áreas ambientalmente sensíveis": "art2_cpt_inc3",
+"árvore de decisão": "art2_cpt_inc4",
+"descarga de óleo": "art2_cpt_inc5",
+"dispersantes químicos": "art2_cpt_inc6",
+"efetividade do dispersante químico": "art2_cpt_inc7",
+"incidente de poluição por óleo": "art2_cpt_inc8",
+"intemperização do óleo": "art2_cpt_inc9",
+"monitoramento da efetividade do dispersante químico": "art2_cpt_inc10",
+"óleo": "art2_cpt_inc11",
+"óleo emulsionado": "art2_cpt_inc12",
+"respondedor": "art2_cpt_inc13",
+"taxa de aplicação": "art2_cpt_inc14"
+}
+},
+{
 "arquivo": "resolucao-conama-473-2015",
 "norma": "Resolução CONAMA nº 473/2015",
 "tipo": "resolucao",
@@ -30014,6 +30186,18 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "incluido": "art6_par1"
 }
+},
+{
+"arquivo": "resolucao-conama-480-2017",
+"norma": "Resolução CONAMA nº 480/2017",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2017,
+"ementa": "Reconhece a revogação das resoluções discriminadas neste ato.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-481-2017",
@@ -30045,6 +30229,37 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-482-2017",
+"norma": "Resolução CONAMA nº 482/2017",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2017,
+"ementa": "Dispõe sobre a utilização da técnica de queima controlada emergencial como ação de resposta a incidentes de poluição por óleo no mar.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"ação de resposta": "art2_cpt_inc1",
+"áreas ambientalmente sensíveis": "art2_cpt_inc2",
+"árvore de decisão": "art2_cpt_inc3",
+"descarga": "art2_cpt_inc4",
+"descarga contínua com volume relevante": "art2_cpt_inc5",
+"estudo de dispersão atmosférica – eda": "art2_cpt_inc6",
+"incidente de poluição por óleo": "art2_cpt_inc7",
+"incidente de poluição por óleo de significância nacional": "art2_cpt_inc8",
+"intemperização do óleo": "art2_cpt_inc9",
+"material particulado mp10": "art2_cpt_inc10",
+"material particulado mp2,5": "art2_cpt_inc11",
+"observador de bordo": "art2_cpt_inc12",
+"óleo": "art2_cpt_inc13",
+"plano de área - pa": "art2_cpt_inc14",
+"plano de emergência individual - pei": "art2_cpt_inc15",
+"pluma": "art2_cpt_inc17",
+"queima controlada": "art2_cpt_inc18",
+"respondedor": "art2_cpt_inc19"
+}
+},
+{
 "arquivo": "resolucao-conama-484-2018",
 "norma": "Resolução CONAMA nº 484/2018",
 "tipo": "resolucao",
@@ -30052,6 +30267,30 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 2018,
 "ementa": "Altera a Resolução nº 474, de 6 de abril de 2016, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de coeficientes de rendimento volumétricos de madeira serrada.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-486-2018",
+"norma": "Resolução CONAMA nº 486/2018",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2018,
+"ementa": "Reconhece a revogação das resoluções discriminadas neste ato.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-488-2018",
+"norma": "Resolução CONAMA nº 488/2018",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2018,
+"ementa": "Reconhece a revogação da Resolução nº 341, de 25 de setembro de 2003, que dispõe sobre critérios para a caracterização de atividades ou empreendimentos turísticos sustentáveis como de interesse social para fins de ocupação de dunas originalmente desprovidas de vegetação, na Zona Costeira.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -30212,7 +30451,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1985,
 "ementa": "Dispõe sobre o licenciamento das atividades de transporte, estocagem e uso de pentaclorofenol e pentaclorofenato de sódio",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },

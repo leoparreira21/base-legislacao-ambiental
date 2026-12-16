@@ -8,13 +8,13 @@ numero: 11
 ano: 1990
 data_assinatura: "1990-12-06"
 ementa: "Dispõe sobre a revisão e elaboração de planos de manejo e licenciamento ambiental da Mata Atlântica"
-situacao: vigente
+situacao: revogada
 regulamenta: []
 regulamentado_por: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[resolucao-conama-480-2017]]"]
 cita: ["[[decreto-federal-750-1993]]", "[[decreto-federal-99274-1990]]", "[[decreto-federal-99547-1990]]", "[[lei-federal-6938-1981]]", "[[lei-federal-8028-1990]]"]
 tags: ["mata-atlantica", "plano-manejo", "manejo-florestal"]
 fonte: "LivroConama.pdf, edição especial 1984–2012; páginas 150–150 do PDF; extração por glifos e conferência contra as imagens das páginas"
@@ -36,6 +36,7 @@ Considerando o [[decreto-federal-99547-1990|Decreto nº 99.547, de 25 de maio de
 Observações do conversor (não são texto normativo):
 
 A transcrição conserva o texto do livro. Cláusulas genéricas de revogação não foram convertidas em revogação de norma identificada.
+- **Revogação reconhecida.** A [[resolucao-conama-480-2017|Resolução CONAMA nº 480/2017]] (art. 1º) reconhece a revogação desta resolução.
 
 ## Notas de transcrição {#notas-transcricao}
 

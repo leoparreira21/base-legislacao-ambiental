@@ -10,14 +10,14 @@ data_assinatura: "1986-03-18"
 data_publicacao: "1986-05-02"
 publicacao: "DOU de 2 de maio de 1986, Seção 1, página 6346"
 ementa: "Dispõe sobre o referendo à Resolução no 5/85."
-situacao: vigente
+situacao: revogada
 texto: "transcrição do texto publicado na coletânea 1984–2012; relações conferidas no acervo em 12/12/2026"
 regulamenta: []
 regulamentado_por: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[resolucao-conama-480-2017]]"]
 cita: ["[[decreto-federal-88351-1983]]", "[[decreto-federal-99274-1990]]", "[[lei-federal-7739-1989]]", "[[resolucao-conama-5-1985]]"]
 tags: ["produto-perigoso", "transporte", "armazenamento"]
 fonte: "LivroConama.pdf, edição especial 1984–2012, p. 958 do PDF (p. 956 impressa), enviado pelo usuário; transcrição e revisão integral contra a imagem"
@@ -36,6 +36,7 @@ fonte: "LivroConama.pdf, edição especial 1984–2012, p. 958 do PDF (p. 956 im
 Observações do conversor (não são texto normativo):
 
 - Referenda a [[resolucao-conama-5-1985|Resolução CONAMA nº 5/1985]], cuja transcrição não integra este lote. O referendo foi registrado como citação, sem inventar alteração de redação.
+- **Revogação reconhecida.** A [[resolucao-conama-480-2017|Resolução CONAMA nº 480/2017]] (art. 1º) reconhece a revogação desta resolução.
 
 ## Notas de transcrição {#notas-transcricao}
 

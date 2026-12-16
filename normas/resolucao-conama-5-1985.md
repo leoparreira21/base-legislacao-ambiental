@@ -8,13 +8,13 @@ numero: 5
 ano: 1985
 data_assinatura: "1985-11-20"
 ementa: "Dispõe sobre o licenciamento das atividades de transporte, estocagem e uso de pentaclorofenol e pentaclorofenato de sódio"
-situacao: vigente
+situacao: revogada
 regulamenta: []
 regulamentado_por: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[resolucao-conama-480-2017]]"]
 cita: ["[[decreto-federal-88351-1983]]", "[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7735-1989]]", "[[portaria-ma-329-1985]]", "[[resolucao-conama-14-1986]]"]
 tags: ["produto-perigoso", "transporte", "armazenamento"]
 fonte: "LivroConama.pdf, edição especial 1984–2012; páginas 957–957 do PDF; extração por glifos e conferência contra as imagens das páginas"
@@ -52,6 +52,7 @@ Considerando que o Ministério da Agricultura proibiu a comercialização, o uso
 Observações do conversor (não são texto normativo):
 
 A transcrição conserva o texto do livro. Cláusulas genéricas de revogação não foram convertidas em revogação de norma identificada.
+- **Revogação reconhecida.** A [[resolucao-conama-480-2017|Resolução CONAMA nº 480/2017]] (art. 1º) reconhece a revogação desta resolução.
 
 ## Notas de transcrição {#notas-transcricao}
 

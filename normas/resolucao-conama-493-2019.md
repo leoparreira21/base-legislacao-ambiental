@@ -255,7 +255,7 @@ Considerando a [[resolucao-conama-2-1993|Resolução CONAMA nº 2, de 11 de feve
 Observações do conversor, sem efeito sobre o texto:
 
 - **Altera a [[resolucao-conama-432-2011|Resolução CONAMA 432/2011]]** (art. 22): dá nova redação ao § 1º do art. 11 (relatório semestral de valores de emissão da produção, RVEP), a partir de 1/1/2023. A data já passou, e a alteração está compilada no arquivo da 432/2011. O art. 9º também remete ao art. 10 e o art. 11, ao art. 11 da 432/2011, sem alterá-los.
-- **Revoga os arts. 10 e 11 da Resolução CONAMA 297/2002** (art. 23), que institui o PROMOT. A 297/2002 não está na base (pendente na fila); a revogação é de dispositivos, por isso a relação é `altera`.
+- **Revoga os arts. 10 e 11 da Resolução CONAMA 297/2002** (art. 23), que institui o PROMOT. A [[resolucao-conama-297-2002|Resolução CONAMA 297/2002]] entrou na base (lote conama-035) já compilada com essa revogação; a revogação é de dispositivos, por isso a relação é `altera`.
 - **Remissões a normas da base:** [[resolucao-conama-418-2009|Resolução CONAMA 418/2009]] (conceito de veículo flex e fator de diluição, arts. 6º e 7º e nota da Tabela 2). Remissões a normas fora da base: Resolução CONAMA 2/1993 (considerando) e 299/2001 (art. 12, § 3º), Lei 8.723/1993 e Instrução Normativa Ibama 17/2013.
 - **Vigência diferida.** Os limites da fase M5 valem para novos modelos a partir de 1/1/2023 e para todos os modelos a partir de 1/1/2025; o OBD M2, a partir de 1/1/2025 (novos modelos) e 1/1/2027 (todos). O portal não anota revogação.
 

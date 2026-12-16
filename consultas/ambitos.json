@@ -1854,6 +1854,14 @@
   "resolucao-conama-454-2012": ["dragagem", "material dragado", "sedimento", "disposicao de material dragado", "porto", "canal hidroviario"],
   "resolucao-conama-493-2019": ["poluicao veicular", "promot", "motociclo", "ciclomotor", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"],
   "resolucao-conama-492-2018": ["poluicao veicular", "proconve", "veiculo leve", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"],
-  "resolucao-conama-490-2018": ["poluicao veicular", "proconve", "veiculo pesado", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"]
+  "resolucao-conama-490-2018": ["poluicao veicular", "proconve", "veiculo pesado", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"],
+  "resolucao-conama-433-2011": ["poluicao veicular", "proconve", "maquina agricola", "maquina rodoviaria", "emissao veicular", "ruido"],
+  "resolucao-conama-398-2008": ["poluicao por oleo", "derramamento de oleo", "plano de emergencia individual", "porto", "terminal", "duto", "plataforma", "refinaria", "estaleiro", "marina"],
+  "resolucao-conama-472-2015": ["poluicao por oleo", "derramamento de oleo", "dispersante quimico", "incidente de poluicao por oleo no mar", "zona costeira"],
+  "resolucao-conama-482-2017": ["poluicao por oleo", "derramamento de oleo", "queima controlada", "incidente de poluicao por oleo no mar", "zona costeira"],
+  "resolucao-conama-467-2015": ["controle de organismos", "corpo hidrico", "cianobacteria", "recursos hidricos", "produto quimico em corpo hidrico"],
+  "resolucao-conama-463-2014": ["remediador", "remediacao", "biorremediacao", "area contaminada", "produto remediador"],
+  "resolucao-conama-488-2018": ["zona costeira", "duna", "turismo"],
+  "resolucao-conama-297-2002": ["emissao de motocicleta", "promot", "emissao de ciclomotor", "limite de emissao de motociclo"]
  }
 }
