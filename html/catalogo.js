@@ -28692,6 +28692,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-315-2002",
+"norma": "Resolução CONAMA nº 315/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Dispõe sobre a nova etapa do Programa de Controle de Emissões Veiculares – PROCONVE.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-316-2002",
 "norma": "Resolução CONAMA nº 316/2002",
 "tipo": "resolucao",
@@ -29398,6 +29410,18 @@ window.CATALOGO_NORMAS = [
 "incluido": "art6_par5",
 "redacao-alterada": "art10_cpt_inc2"
 }
+},
+{
+"arquivo": "resolucao-conama-414-2009",
+"norma": "Resolução CONAMA nº 414/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Altera a Resolução Conama nº 18, de 06 de maio de 1986, e reestrutura a Comissão de Acompanhamento e Avaliação do PROCONVE – CAP, em seus objetivos, competência, composição e funcionamento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-416-2009",

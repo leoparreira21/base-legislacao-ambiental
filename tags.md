@@ -74,6 +74,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#audiencia-publica` | 10 |
 | `#auditoria` | 25 |
 | `#auto-infracao` | 16 |
+| `#autodiagnose` | 1 |
 | `#automonitoramento` | 30 |
 | `#autorizacao-ambiental` | 96 |
 | `#autorizacao-florestal` | 66 |
@@ -146,6 +147,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#comercializacao` | 1 |
 | `#comercializacao-de-residuo` | 1 |
 | `#comercio` | 3 |
+| `#comissao-acompanhamento` | 1 |
 | `#compactacao-solo` | 3 |
 | `#compensacao` | 32 |
 | `#compensacao-ambiental` | 6 |
@@ -245,7 +247,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 74 |
+| `#emissao-atmosferica` | 76 |
 | `#emissao-evaporativa` | 2 |
 | `#emissario-submarino` | 1 |
 | `#emolumento` | 1 |
@@ -299,7 +301,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#florestas-publicas` | 1 |
 | `#fonte-existente` | 1 |
 | `#fonte-fixa` | 6 |
-| `#fonte-movel` | 12 |
+| `#fonte-movel` | 14 |
 | `#fonte-radioativa` | 1 |
 | `#formas-jovens` | 3 |
 | `#forno` | 1 |
@@ -506,7 +508,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#monitoramento-preventivo` | 2 |
 | `#motivacao` | 1 |
 | `#motociclo` | 1 |
-| `#motor-diesel` | 1 |
+| `#motor-diesel` | 2 |
 | `#motor-estacionario` | 1 |
 | `#motosserra` | 1 |
 | `#movimentacao-solo` | 15 |
@@ -549,7 +551,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pacuera` | 7 |
 | `#padrao-condicionamento` | 1 |
 | `#padrao-de-emissao` | 2 |
-| `#padrao-emissao` | 15 |
+| `#padrao-emissao` | 16 |
 | `#padrao-intermediario` | 1 |
 | `#padrao-lancamento` | 13 |
 | `#padrao-qualidade` | 14 |
@@ -667,7 +669,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#processo-industrial` | 2 |
 | `#processo-produtivo` | 1 |
 | `#processo-termico` | 1 |
-| `#proconve` | 5 |
+| `#proconve` | 7 |
 | `#procuracao` | 16 |
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 2 |
@@ -905,7 +907,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#vaso-pressao` | 1 |
 | `#vazao` | 15 |
 | `#vegetacao-nativa` | 46 |
-| `#veiculo-leve` | 2 |
+| `#veiculo-leve` | 3 |
+| `#veiculo-pesado` | 1 |
 | `#veterinario` | 1 |
 | `#vetor` | 17 |
 | `#via-urbana` | 2 |

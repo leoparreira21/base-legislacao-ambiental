@@ -52,11 +52,11 @@ Considerando que o Brasil já domina o conhecimento sobre os métodos e procedim
 - **Art. 2º, caput, alínea "c"** {#art2_cpt_alic} A partir de 1º de janeiro de 2001, para pelo menos 75% do total das vendas anuais previstas até 31 de dezembro de 2001;
 - **Art. 2º, caput, alínea "d"** {#art2_cpt_alid} A partir de 1º de janeiro de 2002, para a totalidade das vendas anuais.
 
-**Art. 2º, § 1º** {#art2_par1} #incluido Para os veículos que não tenham os fatores determinados, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que sejam declarados num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente, contados a partir da data de emissão do CAC/LCVM. *(Incluído pela [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]])*
+**Art. 2º, § 1º** {#art2_par1} #incluido Para os veículos que não tenham os fatores determinados, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que sejam declarados num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente, contados a partir da data de emissão do CAC/LCVM. *(Incluído pela [[resolucao-conama-315-2002#art29_cpt_alt1|Resolução CONAMA nº 315/2002, art. 29]])*
 
-**Art. 2º, § 2º** {#art2_par2} #incluido Durante este período, serão aplicados os fatores estabelecidos no art. 4º, § 4º, desta, para a emissão do CAC/LCVM. *(Incluído pela [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]])*
+**Art. 2º, § 2º** {#art2_par2} #incluido Durante este período, serão aplicados os fatores estabelecidos no art. 4º, § 4º, desta, para a emissão do CAC/LCVM. *(Incluído pela [[resolucao-conama-315-2002#art29_cpt_alt1|Resolução CONAMA nº 315/2002, art. 29]])*
 
-**Art. 2º, § 3º** {#art2_par3} #incluido Para os agrupamentos de motores que apresentarem um aumento na previsão do volume de vendas, no momento da revalidação do CAC/LCVM para o ano seguinte, superando o limite de quinze mil unidades por ano, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que estes sejam declarados num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente, contado a partir da data de emissão da revalidação do CAC/LCVM . *(Incluído pela [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]])*
+**Art. 2º, § 3º** {#art2_par3} #incluido Para os agrupamentos de motores que apresentarem um aumento na previsão do volume de vendas, no momento da revalidação do CAC/LCVM para o ano seguinte, superando o limite de quinze mil unidades por ano, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que estes sejam declarados num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente, contado a partir da data de emissão da revalidação do CAC/LCVM. *(Incluído pela [[resolucao-conama-315-2002#art29_cpt_alt1|Resolução CONAMA nº 315/2002, art. 29]])*
 
 ###### Art. 3º {#art3}
 
@@ -77,7 +77,7 @@ Considerando que o Brasil já domina o conhecimento sobre os métodos e procedim
 
 **Art. 4º, § 4º** {#art4_par4} A partir de 1º de janeiro de 2002, os fatores de deterioração devem ser: 20% para monóxido de carbono (CO); 20% para hidrocarbonetos (HC); 10% para óxidos de nitrogênio (NOx); 10% para aldeídos totais (CHO); 10% para emissão evaporativa.
 
-**Art. 4º, § 5º** {#art4_par5} #incluido Os agrupamentos de motores que apresentarem um aumento na previsão do volume de vendas, no momento da revalidação da CAC/LCVM para o ano seguinte, superando o limite de quinze mil unidades por ano, deverão respeitar o prazo estabelecido no art. 2º da Resolução CONAMA nº 14, de 1995, para a obtenção dos fatores de deterioração conforme a Norma NBR-14008. *(Incluído pela [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]])*
+**Art. 4º, § 5º** {#art4_par5} #incluido Os agrupamentos de motores que apresentarem um aumento na previsão do volume de vendas, no momento da revalidação da CAC/LCVM para o ano seguinte, superando o limite de quinze mil unidades por ano, deverão respeitar o prazo estabelecido no art. 2º da Resolução CONAMA nº 14, de 1995, para a obtenção dos fatores de deterioração conforme a Norma NBR-14008. *(Incluído pela [[resolucao-conama-315-2002#art30_cpt_alt1|Resolução CONAMA nº 315/2002, art. 30]])*
 
 ###### Art. 5º {#art5}
 
@@ -91,11 +91,11 @@ Considerando que o Brasil já domina o conhecimento sobre os métodos e procedim
 
 **Art. 7º, caput** {#art7_cpt} A partir de 1º de janeiro de 2002, os fabricantes de veículos automotores leves comerciais, equipados com motor do ciclo Otto, nacionais ou produzidos nos países do MERCOSUL, devem aplicar os fatores de deterioração obtidos conforme o projeto de norma ABNT 5:17.01-007 ou norma sucedânea, às emissões dos veículos cujos agrupamentos de motores, classificados conforme este mesmo projeto de norma ou norma sucedânea, tenham previsão de vendas anuais maiores do que 15.000 unidades, nas homologações efetuadas para o atendimento de limites.
 
-**Art. 7º, § 1º** {#art7_par1} #incluido Para os veículos que não tenham os fatores determinados, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que estes sejam declarados num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente, contado a partir da data de emissão do CAC/LCVM. *(Incluído pela [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]])*
+**Art. 7º, § 1º** {#art7_par1} #incluido Para os veículos que não tenham os fatores determinados, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que estes sejam declarados num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente, contado a partir da data de emissão do CAC/LCVM. *(Incluído pela [[resolucao-conama-315-2002#art31_cpt_alt1|Resolução CONAMA nº 315/2002, art. 31]])*
 
-**Art. 7º, § 2º** {#art7_par2} #incluido Durante este período, serão aplicados os fatores estabelecidos no art. 4º, § 4º, desta Resolução, para a emissão do CAC/LCVM. *(Incluído pela [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]])*
+**Art. 7º, § 2º** {#art7_par2} #incluido Durante este período, serão aplicados os fatores estabelecidos no art. 4º, § 4º, desta Resolução, para a emissão do CAC/LCVM. *(Incluído pela [[resolucao-conama-315-2002#art31_cpt_alt1|Resolução CONAMA nº 315/2002, art. 31]])*
 
-**Art. 7º, § 3º** {#art7_par3} #incluido Para os agrupamentos de motores que apresentarem um aumento na previsão do volume de vendas, no momento da revalidação do CAC/LCVM para o ano seguinte, superando o limite de quinze mil unidades por ano, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que estes sejam declarados num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente, contado a partir da data de emissão da revalidação do CAC/LCVM. *(Incluído pela [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]])*
+**Art. 7º, § 3º** {#art7_par3} #incluido Para os agrupamentos de motores que apresentarem um aumento na previsão do volume de vendas, no momento da revalidação do CAC/LCVM para o ano seguinte, superando o limite de quinze mil unidades por ano, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que estes sejam declarados num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente, contado a partir da data de emissão da revalidação do CAC/LCVM. *(Incluído pela [[resolucao-conama-315-2002#art31_cpt_alt1|Resolução CONAMA nº 315/2002, art. 31]])*
 
 ###### Art. 8º {#art8}
 
@@ -107,11 +107,11 @@ Considerando que o Brasil já domina o conhecimento sobre os métodos e procedim
 
 **Art. 9º, § 1º** {#art9_par1} Durante o ano de 1997 os importadores poderão utilizar o fator de deterioração de 10% para todos os poluentes.
 
-**Art. 9º, § 2º** {#art9_par2} #incluido Para os veículos que não tenham os fatores determinados, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que estes sejam declarados, num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente contado a partir da data de emissão da LCVM. *(Incluído pela [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]])*
+**Art. 9º, § 2º** {#art9_par2} #incluido Para os veículos que não tenham os fatores determinados, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que estes sejam declarados, num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente contado a partir da data de emissão da LCVM. *(Incluído pela [[resolucao-conama-315-2002#art32_cpt_alt1|Resolução CONAMA nº 315/2002, art. 32]])*
 
-**Art. 9º, § 3º** {#art9_par3} #incluido Durante este período, serão aplicados os fatores estabelecidos no art. 4º, § 4º, desta Resolução, para a emissão da LCVM. *(Incluído pela [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]])*
+**Art. 9º, § 3º** {#art9_par3} #incluido Durante este período, serão aplicados os fatores estabelecidos no art. 4º, § 4º, desta Resolução, para a emissão da LCVM. *(Incluído pela [[resolucao-conama-315-2002#art32_cpt_alt1|Resolução CONAMA nº 315/2002, art. 32]])*
 
-**Art. 9º, § 4º** {#art9_par4} #incluido Para os agrupamentos de motores que apresentarem um aumento na previsão do volume de vendas, no momento da revalidação da LCVM para o ano seguinte, superando o limite de quinze mil unidades por ano, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que estes sejam declarados num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente, contado a partir da data de emissão da revalidação da LCVM. *(Incluído pela [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]])*
+**Art. 9º, § 4º** {#art9_par4} #incluido Para os agrupamentos de motores que apresentarem um aumento na previsão do volume de vendas, no momento da revalidação da LCVM para o ano seguinte, superando o limite de quinze mil unidades por ano, admitir-se-á, em razão da duração dos ensaios para determinação dos fatores de deterioração, que estes sejam declarados num prazo máximo de trezentos e sessenta e cinco dias, fora o ano corrente, contado a partir da data de emissão da revalidação da LCVM. *(Incluído pela [[resolucao-conama-315-2002#art32_cpt_alt1|Resolução CONAMA nº 315/2002, art. 32]])*
 
 ###### Art. 10 {#art10}
 
@@ -143,23 +143,23 @@ O número da nota fica fora do texto; o original o imprime colado à palavra ant
 
 Observações do conversor, sem efeito sobre o texto:
 
-- **Alterada pela [[resolucao-conama-315-2002|Resolução CONAMA 315/2002]].** Os parágrafos marcados como incluídos (art. 2º, §§ 1º a 3º; art. 4º, § 5º; art. 7º, §§ 1º a 3º; art. 9º, §§ 2º a 4º) foram acrescentados pela 315/2002, segundo as notas do PDF do MMA. O texto deles foi tomado do PDF, não da 315/2002, que não está na base. A relação `alterado_por` fica pendente até a 315/2002 entrar.
+- **Alterada pela [[resolucao-conama-315-2002|Resolução CONAMA 315/2002]].** Os parágrafos marcados como incluídos (art. 2º, §§ 1º a 3º; art. 4º, § 5º; art. 7º, §§ 1º a 3º; art. 9º, §§ 2º a 4º) foram acrescentados pela 315/2002, segundo as notas do PDF do MMA. A 315/2002 está na base: os arts. 29 a 32 dela trazem esses parágrafos em citação, e o texto aqui foi conferido palavra por palavra com eles.
 - **Vigência.** Os cronogramas vão de 1996 a 2002. O portal não anota revogação expressa; fases posteriores do PROCONVE podem tê-los superado em parte, o que não foi verificado. Mantida como vigente.
 
 ## Histórico de alterações {#historico-alteracoes}
 
 | Norma | Dispositivo | Alteração |
 |---|---|---|
-| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art2_par1|Art. 2º, § 1º]] | Acrescentado: prazo de até 365 dias para declarar os fatores de deterioração de veículos que não os tenham determinados (fabricantes de veículos de passageiros). |
-| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art2_par2|Art. 2º, § 2º]] | Acrescentado: aplicação provisória dos fatores do art. 4º, § 4º, durante esse prazo. |
-| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art2_par3|Art. 2º, § 3º]] | Acrescentado: mesmo prazo para agrupamentos de motores que passarem de 15 mil unidades de vendas anuais previstas. |
-| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art4_par5|Art. 4º, § 5º]] | Acrescentado: agrupamentos que superarem 15 mil unidades devem respeitar o prazo do art. 2º para obter os fatores (NBR-14008). |
-| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art7_par1|Art. 7º, § 1º]] | Acrescentado: prazo de até 365 dias para declarar os fatores (fabricantes de veículos leves comerciais). |
-| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art7_par2|Art. 7º, § 2º]] | Acrescentado: aplicação provisória dos fatores do art. 4º, § 4º. |
-| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art7_par3|Art. 7º, § 3º]] | Acrescentado: prazo para agrupamentos que superarem 15 mil unidades. |
-| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art9_par2|Art. 9º, § 2º]] | Acrescentado: prazo de até 365 dias para declarar os fatores (importadores). |
-| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art9_par3|Art. 9º, § 3º]] | Acrescentado: aplicação provisória dos fatores do art. 4º, § 4º. |
-| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art9_par4|Art. 9º, § 4º]] | Acrescentado: prazo para agrupamentos que superarem 15 mil unidades. |
+| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art2_par1|Art. 2º, § 1º]] | Acrescentado pelo art. 29: prazo de até 365 dias para declarar os fatores de deterioração de veículos que não os tenham determinados (fabricantes de veículos de passageiros). |
+| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art2_par2|Art. 2º, § 2º]] | Acrescentado pelo art. 29: aplicação provisória dos fatores do art. 4º, § 4º, durante esse prazo. |
+| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art2_par3|Art. 2º, § 3º]] | Acrescentado pelo art. 29: mesmo prazo para agrupamentos de motores que passarem de 15 mil unidades de vendas anuais previstas. |
+| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art4_par5|Art. 4º, § 5º]] | Acrescentado pelo art. 30: agrupamentos que superarem 15 mil unidades devem respeitar o prazo do art. 2º para obter os fatores (NBR-14008). |
+| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art7_par1|Art. 7º, § 1º]] | Acrescentado pelo art. 31: prazo de até 365 dias para declarar os fatores (fabricantes de veículos leves comerciais). |
+| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art7_par2|Art. 7º, § 2º]] | Acrescentado pelo art. 31: aplicação provisória dos fatores do art. 4º, § 4º. |
+| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art7_par3|Art. 7º, § 3º]] | Acrescentado pelo art. 31: prazo para agrupamentos que superarem 15 mil unidades. |
+| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art9_par2|Art. 9º, § 2º]] | Acrescentado pelo art. 32: prazo de até 365 dias para declarar os fatores (importadores). |
+| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art9_par3|Art. 9º, § 3º]] | Acrescentado pelo art. 32: aplicação provisória dos fatores do art. 4º, § 4º. |
+| [[resolucao-conama-315-2002|Resolução CONAMA nº 315/2002]] | [[#art9_par4|Art. 9º, § 4º]] | Acrescentado pelo art. 32: prazo para agrupamentos que superarem 15 mil unidades. |
 
 ## Notas de transcrição {#notas-transcricao}
 
@@ -167,6 +167,7 @@ Observações do conversor, sem efeito sobre o texto:
 - **Ordinais.** O PDF imprime "o" no lugar de "º" ("1o", "§ 2o"); transcritos com o ordinal. O "nº" do preâmbulo e das remissões foi mantido como no original.
 - **Epígrafe.** O PDF traz o título "RESOLUÇÃO CONAMA nº N, de 13 de dezembro de 1995"; transcrita na grafia usual. Data de publicação (DOU nº 249, de 29/12/1995, Seção 1) tirada da linha "Publicada no DOU" do próprio PDF.
 - **Notas de alteração do PDF.** Cada parágrafo acrescentado traz no PDF a nota "(parágrafo acrescentado pela Resolução nº 315/02)"; no art. 9º, §§ 2º e 3º, a nota diz "crescentado", erro do original. As notas foram substituídas pela anotação padrão da base.
+- **Art. 2º, § 3º.** O PDF traz um espaço antes do ponto final ("CAC/LCVM ."); transcrito sem o espaço, como no art. 29 da 315/2002.
 - **Referência a si mesma.** O art. 4º, § 5º, acrescentado pela 315/2002, cita "o art. 2º da Resolução CONAMA nº 14, de 1995", isto é, esta própria resolução.
 - **Siglas.** "CAC/LCVM" (art. 2º, § 1º) e "LCVM" (art. 9º, § 2º) são a Licença para Uso da Configuração de Veículo ou Motor e o seu certificado, sem definição na resolução.
 - **Retificações.** As cinco retificações do DOU de 03/04/1996 já estão incorporadas ao PDF; as notas 96 a 100 estão na seção "Notas de rodapé do original".
