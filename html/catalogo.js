@@ -25399,6 +25399,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-484-2018",
+"norma": "Resolução CONAMA nº 484/2018",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2018,
+"ementa": "Altera a Resolução nº 474, de 6 de abril de 2016, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de coeficientes de rendimento volumétricos de madeira serrada.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-498-2020",
 "norma": "Resolução CONAMA nº 498/2020",
 "tipo": "resolucao",

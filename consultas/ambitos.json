@@ -1530,6 +1530,7 @@
   "resolucao-conama-474-2016": ["coeficiente de rendimento volumetrico", "crv", "inspecao de industria madeireira", "glossario de produto de madeira"],
   "instrucao-normativa-ibama-1-2017": ["documento de origem florestal", "dof", "bloqueio de usuario do dof", "suspensao de acesso ao dof", "controle de origem de produto florestal"],
   "instrucao-normativa-ibama-146-2007": ["manejo de fauna silvestre", "resgate de fauna", "monitoramento de fauna", "levantamento de fauna", "afugentamento de fauna", "fauna em empreendimento"],
-  "instrucao-normativa-ibama-21-2014": ["sinaflor", "documento de origem florestal", "dof", "controle de origem de produto florestal", "coeficiente de rendimento volumetrico", "glossario de produto florestal", "transporte de produto florestal", "patio de produto florestal"]
+  "instrucao-normativa-ibama-21-2014": ["sinaflor", "documento de origem florestal", "dof", "controle de origem de produto florestal", "coeficiente de rendimento volumetrico", "glossario de produto florestal", "transporte de produto florestal", "patio de produto florestal"],
+  "resolucao-conama-484-2018": ["coeficiente de rendimento volumetrico", "crv", "inspecao de industria madeireira", "estudo de crv por grupo de especies"]
  }
 }

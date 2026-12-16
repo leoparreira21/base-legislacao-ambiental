@@ -278,7 +278,7 @@ publicacao: "Publicada no DOU nº 82, de 2 de maio de 2016"
 Observações do conversor, sem efeito sobre o texto:
 
 - **Norma alterada.** A resolução altera a [[resolucao-conama-411-2009|Resolução CONAMA nº 411/2009]]: dá nova redação ao [[resolucao-conama-411-2009#art6_cpt|art. 6º]] (caput e §§ 1º, 2º, 4º e 10), acrescenta o [[resolucao-conama-411-2009#art9_par7|§ 7º ao art. 9º]], reescreve os Anexos [[resolucao-conama-411-2009#anexo2|II]], [[resolucao-conama-411-2009-anexo3|III (item 3.6)]] e [[resolucao-conama-411-2009#anexo7|VII]] e revoga o [[resolucao-conama-411-2009#art6_par3|§ 3º do art. 6º]] e os Anexos [[resolucao-conama-411-2009#anexo5|V]] e [[resolucao-conama-411-2009#anexo6|VI]]. As alterações já foram compiladas na 411/2009.
-- **Resolução CONAMA nº 484/2018.** O PDF do portal é texto compilado e traz os §§ 1º e 2º do art. 6º e o § 4º do art. 7º com a nota de acréscimo pela Resolução CONAMA nº 484/2018, que não está na base. Nesta norma esses dispositivos estão marcados `#incluido`.
+- **Resolução CONAMA nº 484/2018.** O PDF do portal é texto compilado e traz os §§ 1º e 2º do art. 6º e o § 4º do art. 7º com a nota de acréscimo pela Resolução CONAMA nº 484/2018, que agora está na base ([[resolucao-conama-484-2018|Resolução CONAMA nº 484/2018]]). Nesta norma esses dispositivos estão marcados `#incluido`.
 - **Vigência diferida.** O CRV de 35% para tora/torete em madeira serrada (Anexo II da 411, na redação desta resolução) passa a vigorar 365 dias após a publicação (art. 7º, caput), isto é, a partir de 2 de maio de 2017. Os §§ 2º, 3º e 4º do art. 7º tratam da transição.
 - **Cláusula de revogação.** Só o art. 8º (revogação expressa de dispositivos da 411/2009). Não há revogação genérica.
 
