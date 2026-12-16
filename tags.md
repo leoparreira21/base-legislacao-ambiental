@@ -100,6 +100,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#bioeconomia` | 1 |
 | `#biogas` | 8 |
 | `#biomassa` | 3 |
+| `#biosseguranca` | 2 |
 | `#biosseguridade` | 2 |
 | `#bovinocultura` | 7 |
 | `#cadastro-ambiental-rural` | 3 |
@@ -187,6 +188,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#crematorio` | 1 |
 | `#crime-ambiental` | 10 |
 | `#ctf` | 31 |
+| `#ctnbio` | 1 |
 | `#cubagem` | 4 |
 | `#curtume` | 2 |
 | `#dano-ambiental` | 9 |
@@ -243,7 +245,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#educacao-ambiental` | 21 |
 | `#efluente` | 112 |
 | `#efluentes` | 1 |
-| `#eia-rima` | 4 |
+| `#eia-rima` | 6 |
 | `#eletroeletronico` | 3 |
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
@@ -429,13 +431,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#lavagem-veiculo` | 4 |
 | `#ldm` | 1 |
 | `#lenha` | 9 |
+| `#liberacao-comercial` | 1 |
 | `#licenca-ampliacao` | 39 |
 | `#licenca-instalacao` | 56 |
 | `#licenca-operacao` | 59 |
 | `#licenca-previa` | 51 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 320 |
+| `#licenciamento-ambiental` | 322 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
@@ -530,7 +533,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#obra-engenharia` | 3 |
 | `#od` | 1 |
 | `#odor` | 18 |
-| `#ogm` | 1 |
+| `#ogm` | 3 |
 | `#oleo` | 1 |
 | `#oleo-combustivel` | 1 |
 | `#oleo-comestivel` | 1 |

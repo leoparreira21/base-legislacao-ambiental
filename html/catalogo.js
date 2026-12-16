@@ -28588,6 +28588,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-305-2002",
+"norma": "Resolução CONAMA nº 305/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Dispõe sobre Licenciamento Ambiental, Estudo de Impacto Ambiental e Relatório de Impacto no Meio Ambiente de atividades e empreendimentos com Organismos Geneticamente Modificados e seus derivados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-306-2002",
 "norma": "Resolução CONAMA nº 306/2002",
 "tipo": "resolucao",
