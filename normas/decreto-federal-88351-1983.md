@@ -9,7 +9,7 @@ data_assinatura: 1983-06-01
 ementa: "REGULAMENTA A LEI 6.938, DE 31 DE AGOSTO DE 1981, E A LEI 6.902, DE 27 DE ABRIL DE 1981, QUE DISPÕEM, RESPECTIVAMENTE, SOBRE A POLITICA NACIONAL DO MEIO AMBIENTE E SOBRE A CRIAÇÃO DE ESTAÇÕES ECOLOGICAS E AREAS DE PROTEÇÃO AMBIENTAL, E DA OUTRAS PROVIDENCIAS."
 situacao: vigente
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
-regulamenta: []
+regulamenta: ["[[lei-federal-6902-1981]]"]
 regulamentado_por: []
 altera: []
 alterado_por: []

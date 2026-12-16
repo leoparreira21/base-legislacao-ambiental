@@ -10,7 +10,7 @@ ementa: "Dispõe sobre o Sistema de Cadastro Ambiental Rural, o Cadastro Ambient
 situacao: vigente
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
-regulamentado_por: []
+regulamentado_por: ["[[instrucao-normativa-mma-2-2014]]"]
 altera: []
 alterado_por: []
 revoga: []

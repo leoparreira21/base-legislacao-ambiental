@@ -10,15 +10,15 @@ data_assinatura: "1991-09-19"
 data_publicacao: "1991-10-30"
 publicacao: "DOU de 30 de outubro de 1991, Seção 1, página 24063"
 ementa: "Dispõe sobre a vedação da entrada no país de materiais residuais destinados à disposição final e incineração no Brasil."
-situacao: vigente
+situacao: revogada
 texto: "transcrição do texto publicado na coletânea 1984–2012; relações conferidas no acervo em 12/12/2026"
 regulamenta: []
 regulamentado_por: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7804-1989]]", "[[lei-federal-8028-1990]]"]
+revogado_por: ["[[resolucao-conama-452-2012]]"]
+cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7804-1989]]", "[[lei-federal-8028-1990]]", "[[resolucao-conama-452-2012]]"]
 tags: ["transporte-residuos", "disposicao-final", "incineracao"]
 fonte: "LivroConama.pdf, edição especial 1984–2012, p. 747 do PDF (p. 745 impressa), enviado pelo usuário; transcrição e revisão integral contra a imagem"
 ---
@@ -44,6 +44,8 @@ fonte: "LivroConama.pdf, edição especial 1984–2012, p. 747 do PDF (p. 745 im
 ## Relação com outras normas {#relacao-outras-normas}
 
 Observações do conversor (não são texto normativo):
+
+- **Revogação expressa.** Revogada pelo art. 15 da [[resolucao-conama-452-2012|Resolução CONAMA nº 452/2012]] (controle da importação de resíduos).
 
 - A vedação é reproduzida como publicada no livro. A cláusula “revogadas as disposições em contrário” não identifica normas atingidas e não gerou revogações automáticas.
 

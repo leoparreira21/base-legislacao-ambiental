@@ -12,7 +12,7 @@ texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []
 altera: []
-alterado_por: []
+alterado_por: ["[[lei-federal-7804-1989]]"]
 revoga: []
 revogado_por: []
 cita: ["[[lei-complementar-federal-14-1973]]"]

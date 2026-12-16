@@ -2465,6 +2465,18 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "decreto-federal-1775-1996",
+"norma": "Decreto Federal nº 1.775/1996",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "",
+"ano": 1996,
+"ementa": "Dispõe sobre o procedimento administrativo de demarcação das terras indígenas e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "decreto-federal-1922-1996",
 "norma": "Decreto Federal nº 1.922/1996",
 "tipo": "decreto",
@@ -3110,6 +3122,19 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "decreto-federal-76470-1975",
+"norma": "Decreto Federal nº 76.470/1975",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "",
+"ano": 1975,
+"ementa": "Cria o Programa Nacional de Conservação dos Solos - P.N.C.S., e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "decreto-federal-7709-2012",
 "norma": "Decreto Federal nº 7.709/2012",
 "tipo": "decreto",
@@ -3369,6 +3394,19 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2018,
 "ementa": "Regulamenta o Decreto-Lei nº 227, de 28 de fevereiro de 1967, a Lei nº 6.567, de 24 de setembro de 1978, a Lei nº 7.805, de 18 de julho de 1989, e a Lei nº 13.575, de 26 de dezembro de 2017.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-94076-1987",
+"norma": "Decreto Federal nº 94.076/1987",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "",
+"ano": 1987,
+"ementa": "Institui o Programa Nacional de Microbacias Hidrográficas e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {},
@@ -9026,6 +9064,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-1-2017",
+"norma": "Instrução Normativa IBAMA nº 1/2017",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2017,
+"ementa": "Medidas de restrição e liberação de acesso no Módulo DOF (bloqueio gerencial, suspensão e liberação de usuários, empreendimentos, ofertas e unidades transportadoras).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-10-2026",
 "norma": "Instrução Normativa IBAMA nº 10/2026",
 "tipo": "instrucao-normativa",
@@ -9052,6 +9102,18 @@ window.CATALOGO_NORMAS = [
 "puçá": "art2_cpt_inc6",
 "recipiente de contenção - rc": "art2_cpt_inc7"
 }
+},
+{
+"arquivo": "instrucao-normativa-ibama-11-2013",
+"norma": "Instrução Normativa IBAMA nº 11/2013",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2013,
+"ementa": "Altera a Instrução Normativa nº 08/2011, que regulamenta, no âmbito do IBAMA, o procedimento para a Compensação Ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "instrucao-normativa-ibama-12-2021",
@@ -9182,6 +9244,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-146-2007",
+"norma": "Instrução Normativa IBAMA nº 146/2007",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2007,
+"ementa": "Estabelece critérios para procedimentos relativos ao manejo de fauna silvestre (levantamento, monitoramento, salvamento, resgate e destinação) em áreas de influência de empreendimentos e atividades sujeitas ao licenciamento ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-19-2018",
 "norma": "Instrução Normativa IBAMA nº 19/2018",
 "tipo": "instrucao-normativa",
@@ -9222,6 +9296,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-21-2014",
+"norma": "Instrução Normativa IBAMA nº 21/2014",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2014,
+"ementa": "Institui o Sistema Nacional de Controle da Origem dos Produtos Florestais – Sinaflor, em observância ao disposto no art. 35 da Lei nº 12.651, de 2012, com a finalidade de controlar a origem da madeira, do carvão e de outros produtos e subprodutos florestais e integrar os respectivos dados dos diferentes entes federativos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incluido": "art20-a_cpt",
+"redacao-alterada": "art31_cpt",
+"revogado": "art32_cpt_inc1_alig"
+}
+},
+{
 "arquivo": "instrucao-normativa-ibama-23-2025",
 "norma": "Instrução Normativa IBAMA nº 23/2025",
 "tipo": "instrucao-normativa",
@@ -9245,6 +9335,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-5-2012",
+"norma": "Instrução Normativa IBAMA nº 5/2012",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2012,
+"ementa": "Dispõe sobre o procedimento transitório de autorização ambiental para o exercício da atividade de transporte marítimo e interestadual, terrestre e fluvial, de produtos perigosos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-5-2026",
 "norma": "Instrução Normativa IBAMA nº 5/2026",
 "tipo": "instrucao-normativa",
@@ -9262,6 +9364,56 @@ window.CATALOGO_NORMAS = [
 "inventario-florestal": "",
 "alteracao": ""
 }
+},
+{
+"arquivo": "instrucao-normativa-ibama-6-2009",
+"norma": "Instrução Normativa IBAMA nº 6/2009",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2009,
+"ementa": "Disciplina os procedimentos relativos às autorizações de supressão de vegetação (ASV) e de utilização de matéria-prima florestal (AUMPF) nos empreendimentos licenciados pela Diretoria de Licenciamento Ambiental do Ibama.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "instrucao-normativa-ibama-8-2011",
+"norma": "Instrução Normativa IBAMA nº 8/2011",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2011,
+"ementa": "Regulamenta, no âmbito do IBAMA, o procedimento da Compensação Ambiental, conforme disposto nos Decretos nº 4.340, de 22 de agosto de 2002, com as alterações introduzidas pelo Decreto 6.848, de 14 de maio de 2009.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art9_par1"
+}
+},
+{
+"arquivo": "instrucao-normativa-mma-2-2014",
+"norma": "Instrução Normativa MMA nº 2/2014",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – MMA",
+"ano": 2014,
+"ementa": "Dispõe sobre os procedimentos para a integração, execução e compatibilização do Sistema de Cadastro Ambiental Rural-SICAR e define os procedimentos gerais do Cadastro Ambiental Rural-CAR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "instrucao-normativa-mma-3-2014",
+"norma": "Instrução Normativa MMA nº 3/2014",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – MMA",
+"ano": 2014,
+"ementa": "Institui a Política de Integração e Segurança da Informação do Sistema de Cadastro Ambiental Rural e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "lei-complementar-estadual-170-2014",
@@ -14935,6 +15087,19 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-federal-6902-1981",
+"norma": "Lei Federal nº 6.902/1981",
+"tipo": "lei",
+"esfera": "federal",
+"orgao": "",
+"ano": 1981,
+"ementa": "Dispõe sobre a criação de Estações Ecológicas, Áreas de Proteção Ambiental e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "lei-federal-6938-1981",
 "norma": "Lei Federal nº 6.938/1981",
 "tipo": "lei",
@@ -15231,6 +15396,19 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 1989,
 "ementa": "Altera a redação da Lei nº 4.771, de 15 de setembro de 1965, e revoga as Leis nºs 6.535, de 15 de junho de 1978, e 7.511, de 7 de julho de 1986.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "lei-federal-7804-1989",
+"norma": "Lei Federal nº 7.804/1989",
+"tipo": "lei",
+"esfera": "federal",
+"orgao": "",
+"ano": 1989,
+"ementa": "Altera a Lei nº 6.938, de 31 de agosto de 1981, que dispõe sobre a Política Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação, a Lei nº 7.735, de 22 de fevereiro de 1989, a Lei nº 6.803, de 2 de julho de 1980, a Lei 6902, de 21 de abril de 1981, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {},
@@ -17507,6 +17685,18 @@ window.CATALOGO_NORMAS = [
 "recursos-hidricos": "",
 "dispensa": ""
 }
+},
+{
+"arquivo": "portaria-conjunta-mma-ibama-icmbio-225-2011",
+"norma": "Portaria Conjunta MMA/IBAMA/ICMBio nº 225/2011",
+"tipo": "portaria-conjunta",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente; Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA; Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio",
+"ano": 2011,
+"ementa": "Cria, no âmbito do IBAMA, o Comitê de Compensação Ambiental Federal - CCAF (composição, presidência, atribuições e apoio técnico-administrativo).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-der-62-2016",
@@ -26495,6 +26685,30 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-interministerial-60-2015",
+"norma": "Portaria Interministerial MMA/MJ/MinC/MS nº 60/2015",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente; Ministério da Justiça; Ministério da Cultura; Ministério da Saúde",
+"ano": 2015,
+"ementa": "Estabelece procedimentos administrativos que disciplinam a atuação dos órgãos e entidades da administração pública federal em processos de licenciamento ambiental de competência do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iphan-271-2025",
+"norma": "Portaria IPHAN nº 271/2025",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto do Patrimônio Histórico e Artístico Nacional – IPHAN",
+"ano": 2025,
+"ementa": "Estabelece os requisitos para aptidão e cadastro de Instituições de Guarda e Pesquisa de Bens Arqueológicos, seus deveres e as normas para emissão de Declaração de Endosso Institucional.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-mma-280-2020",
 "norma": "Portaria MMA nº 280/2020",
 "tipo": "portaria",
@@ -26557,6 +26771,18 @@ window.CATALOGO_NORMAS = [
 "resíduos perigosos": "art3_cpt_inc26",
 "resíduos sólidos urbanos": "art3_cpt_inc27"
 }
+},
+{
+"arquivo": "portaria-mma-422-2011",
+"norma": "Portaria MMA nº 422/2011",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – MMA",
+"ano": 2011,
+"ementa": "Dispõe sobre procedimentos para o licenciamento ambiental federal de atividades e empreendimentos de exploração e produção de petróleo e gás natural no ambiente marinho e em zona de transição terra-mar.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-ms-2914-2011",
@@ -28065,7 +28291,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1998,
 "ementa": "Exclui item do anexo 10 da Resolução CONAMA nº 23, de 12 de dezembro de 1996",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
@@ -28878,6 +29104,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-397-2008",
+"norma": "Resolução CONAMA nº 397/2008",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2008,
+"ementa": "Altera o inciso II do § 4º e a Tabela X do § 5º, ambos do art. 34 da Resolução do Conselho Nacional do Meio Ambiente- CONAMA nº 357, de 2005, que dispõe sobre a classificação dos corpos de água e diretrizes ambientais para o seu enquadramento, bem como estabelece as condições e padrões de lançamento de efluentes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-4-1993",
 "norma": "Resolução CONAMA nº 4/1993",
 "tipo": "resolucao",
@@ -28984,7 +29222,7 @@ window.CATALOGO_NORMAS = [
 "esfera": "federal",
 "orgao": "Conselho Nacional do Meio Ambiente - CONAMA",
 "ano": 2009,
-"ementa": "Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.",
+"ementa": "Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos florestais madeireiros brutos e processados de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
@@ -29002,7 +29240,7 @@ window.CATALOGO_NORMAS = [
 "prazo": "",
 "sancao": "",
 "sisnama": "",
-"redacao-alterada": "art6_cpt",
+"redacao-alterada": "art1_cpt",
 "revogado": "art6_par3",
 "incluido": "art9_par7"
 }
@@ -29118,7 +29356,9 @@ window.CATALOGO_NORMAS = [
 "valores orientadores": "art6_cpt_inc21",
 "valor de referência de qualidade-vrq": "art6_cpt_inc22",
 "valor de prevenção-vp": "art6_cpt_inc23",
-"valor de investigação-vi": "art6_cpt_inc24"
+"valor de investigação-vi": "art6_cpt_inc24",
+"redacao-alterada": "art8_cpt",
+"incluido": "art8_par3"
 }
 },
 {
@@ -29285,6 +29525,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-448-2012",
+"norma": "Resolução CONAMA nº 448/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2012,
+"ementa": "Altera os arts. 2º, 4º, 5º, 6º, 8º, 9º, 10 e 11 da Resolução nº 307, de 5 de julho de 2002, do Conselho Nacional do Meio Ambiente- CONAMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-450-2012",
 "norma": "Resolução CONAMA nº 450/2012",
 "tipo": "resolucao",
@@ -29295,6 +29547,28 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "resolucao-conama-452-2012",
+"norma": "Resolução CONAMA nº 452/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2012,
+"ementa": "Dispõe sobre os procedimentos de controle da importação de resíduos, conforme as normas adotadas pela Convenção da Basiléia sobre o Controle de Movimentos Transfronteiriços de Resíduos Perigosos e seu Depósito.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"resíduos perigosos - classe i": "art2_cpt_inc1",
+"resíduos não inertes - classe iia": "art2_cpt_inc2",
+"resíduos inertes - classe iib": "art2_cpt_inc3",
+"outros resíduos": "art2_cpt_inc4",
+"rejeitos": "art2_cpt_inc5",
+"resíduos controlados": "art2_cpt_inc6",
+"destinador de resíduos": "art2_cpt_inc7",
+"reciclagem": "art2_cpt_inc8",
+"importadores de resíduos": "art2_cpt_inc9"
+}
 },
 {
 "arquivo": "resolucao-conama-458-2013",
@@ -29321,6 +29595,30 @@ window.CATALOGO_NORMAS = [
 "uso alternativo do solo": "art2_cpt_inc6",
 "empreendimentos de infraestrutura": "art2_cpt_inc7"
 }
+},
+{
+"arquivo": "resolucao-conama-460-2013",
+"norma": "Resolução CONAMA nº 460/2013",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2013,
+"ementa": "Altera a Resolução CONAMA nº 420, de 28 de dezembro de 2009, que dispõe sobre critérios e valores orientadores de qualidade do solo quanto à presença de substâncias químicas e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-469-2015",
+"norma": "Resolução CONAMA nº 469/2015",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2015,
+"ementa": "Altera a Resolução CONAMA nº 307, de 05 de julho de 2002, que estabelece diretrizes, critérios e procedimentos para a gestão dos resíduos da construção civil.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-470-2015",
@@ -29397,6 +29695,30 @@ window.CATALOGO_NORMAS = [
 "resíduos sólidos urbanos": "art2_cpt_inc13",
 "unidade de compostagem": "art2_cpt_inc14"
 }
+},
+{
+"arquivo": "resolucao-conama-484-2018",
+"norma": "Resolução CONAMA nº 484/2018",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2018,
+"ementa": "Altera a Resolução nº 474, de 6 de abril de 2016, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de coeficientes de rendimento volumétricos de madeira serrada.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-497-2020",
+"norma": "Resolução CONAMA nº 497/2020",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2020,
+"ementa": "Altera a Resolução nº 411, de 6 de maio de 2009, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-498-2020",
@@ -29688,6 +30010,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-6-1987",
+"norma": "Resolução CONAMA nº 6/1987",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1987,
+"ementa": "Dispõe sobre o licenciamento ambiental de obras do setor de geração de energia elétrica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-6-1991",
 "norma": "Resolução CONAMA nº 6/1991",
 "tipo": "resolucao",
@@ -29700,6 +30034,32 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-7-1987",
+"norma": "Resolução CONAMA nº 7/1987",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1987,
+"ementa": "Dispõe sobre a regulamentação do uso de amianto (asbestos) no Brasil.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art6_cpt"
+}
+},
+{
+"arquivo": "resolucao-conama-8-1990",
+"norma": "Resolução CONAMA nº 8/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre o estabelecimento de limites máximos de emissão de poluentes no ar para processos de combustão externa de fontes fixas de poluição.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-8-1991",
 "norma": "Resolução CONAMA nº 8/1991",
 "tipo": "resolucao",
@@ -29707,7 +30067,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1991,
 "ementa": "Dispõe sobre a vedação da entrada no país de materiais residuais destinados à disposição final e incineração no Brasil.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
@@ -29731,6 +30091,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1988,
 "ementa": "Dispõe sobre a alteração da Resolução nº 7/87.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-9-1990",
+"norma": "Resolução CONAMA nº 9/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre normas específicas para o licenciamento ambiental de extração mineral, classes I, III a IX.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -32045,6 +32417,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
 "ano": 2004,
 "ementa": "Os deslocamentos fora da região de jurisdição de trabalho, inclusive por Servidores de Unidades Regionais, sejam previamente submetidos à apreciação do Gabinete Secretarial, ainda que as despesas...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sfb-16-2012",
+"norma": "Resolução SFB nº 16/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Serviço Florestal Brasileiro – SFB",
+"ano": 2012,
+"ementa": "Estabelece os parâmetros para a fixação do valor da garantia dos contratos de concessão florestal federais, as hipóteses e formas de sua atualização, execução e recomposição, revoga as Resoluções nº 06, de 06 de dezembro de 2011, e nº 09, de 31 de janeiro de 2012, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
