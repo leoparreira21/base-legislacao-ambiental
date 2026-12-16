@@ -1826,6 +1826,9 @@
   "resolucao-conama-460-2013": ["valor de referencia de qualidade do solo", "vrq", "area contaminada", "solo contaminado"],
   "resolucao-conama-497-2020": ["coeficiente de rendimento volumetrico", "crv", "inspecao de industria madeireira", "glossario de produto de madeira", "madeira beneficiada", "documento de transporte"],
   "resolucao-conama-9-1990": ["mineracao", "extracao mineral", "lavra", "pesquisa mineral", "portaria de lavra", "guia de utilizacao"],
-  "resolucao-conama-499-2020": ["coprocessamento", "forno de clinquer", "forno de cimento", "cimenteira", "combustivel alternativo", "teste de queima", "estudo de viabilidade de queima", "teste em branco"]
+  "resolucao-conama-499-2020": ["coprocessamento", "forno de clinquer", "forno de cimento", "cimenteira", "combustivel alternativo", "teste de queima", "estudo de viabilidade de queima", "teste em branco"],
+  "resolucao-conama-10-1990": ["mineracao", "extracao mineral", "lavra", "classe ii", "registro de licenciamento", "dnpm"],
+  "resolucao-conama-10-1996": ["tartaruga marinha", "desova", "praia", "projeto tamar", "licenciamento em praia"],
+  "resolucao-conama-23-1994": ["petroleo", "gas natural", "exploracao de petroleo", "perfuracao de pocos", "exproper", "lpper", "lppro"]
  }
 }

@@ -949,3 +949,5 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 
 
 - **Anexo em lista com colunas quebradas no PDF (CONAMA 499/2020, Anexos I e III).** Valor de célula compartilhado entre linhas (PCDF/PCDD; os quatro éteres bromodifenílicos) vem uma vez só no texto extraído: repetir o valor em cada linha e conferir na imagem da página. Remissão "ANEXO / III." partida em duas linhas pelo PDF vira item solto: reunir antes de converter.
+
+- **PDF da compilação "Resoluções do CONAMA" (resoluções antigas, de 1986 a 2000).** O PDF traz cabeçalho "LICENCIAMENTO AMBIENTAL – Por atividade", número de página e **notas de rodapé do MMA** (ex.: "Decreto revogado pelo Decreto nº ...") com a chamada numérica fundida ao texto (`Classe II177`, `Marinha201`, `1994183`). A extração por texto pode inverter a ordem dos artigos (CONAMA 23/1994: arts. 7º e 8º antes do 6º): conferir a ordem na imagem da página. As notas do MMA não fazem parte do ato; vão para a Relação/Notas, nunca para o texto.

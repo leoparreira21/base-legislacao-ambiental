@@ -27976,6 +27976,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-10-1990",
+"norma": "Resolução CONAMA nº 10/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre normas específicas para o licenciamento ambiental de extração mineral, classe II.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-10-1993",
 "norma": "Resolução CONAMA nº 10/1993",
 "tipo": "resolucao",
@@ -27983,6 +27995,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1993,
 "ementa": "Estabelece os parâmetros básicos para análise dos estágios de sucessão de Mata Atlântica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-10-1996",
+"norma": "Resolução CONAMA nº 10/1996",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1996,
+"ementa": "Regulamenta o licenciamento ambiental em praias onde ocorre a desova de tartarugas marinhas.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -28154,6 +28178,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1994,
 "ementa": "Define formações vegetais primárias e estágios sucessionais de vegetação secundária, com finalidade de orientar os procedimentos de licenciamento de exploração da vegetação nativa no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-23-1994",
+"norma": "Resolução CONAMA nº 23/1994",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1994,
+"ementa": "Institui procedimentos específicos para o licenciamento de atividades relacionadas à exploração e lavra de jazidas de combustíveis líquidos e gás natural.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}

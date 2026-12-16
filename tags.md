@@ -214,7 +214,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#diluicao` | 4 |
 | `#dimensionamento` | 9 |
 | `#direcao-vento` | 2 |
-| `#direito-minerario` | 1 |
+| `#direito-minerario` | 2 |
 | `#direito-transicao` | 3 |
 | `#dispensa` | 45 |
 | `#dispensa-licenciamento` | 1 |
@@ -278,6 +278,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#expansao-urbana` | 3 |
 | `#fabricante` | 9 |
 | `#fauna` | 89 |
+| `#fauna-marinha` | 1 |
 | `#faxinal` | 2 |
 | `#fca` | 1 |
 | `#fds` | 1 |
@@ -305,7 +306,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fundo-ambiental` | 3 |
 | `#galvanoplastia` | 4 |
 | `#garantia-contratual` | 1 |
-| `#gas-natural` | 3 |
+| `#gas-natural` | 4 |
 | `#gee` | 2 |
 | `#geologia` | 12 |
 | `#georreferenciamento` | 27 |
@@ -420,7 +421,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 51 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 308 |
+| `#licenciamento-ambiental` | 311 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
@@ -474,8 +475,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#microbacias-hidrograficas` | 1 |
 | `#microempresa` | 5 |
 | `#microrregiao` | 3 |
-| `#mineracao` | 37 |
-| `#minerais-nao-metalicos` | 7 |
+| `#mineracao` | 38 |
+| `#minerais-nao-metalicos` | 8 |
 | `#ministerio-publico` | 8 |
 | `#mobilidade-urbana` | 1 |
 | `#modalidade` | 13 |
@@ -571,8 +572,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pesquisa-cientifica` | 3 |
 | `#pesquisa-mineral` | 5 |
 | `#pesquisa-sismica` | 1 |
-| `#petroleo` | 7 |
-| `#petroleo-gas` | 1 |
+| `#petroleo` | 8 |
+| `#petroleo-gas` | 2 |
 | `#pev` | 4 |
 | `#pfnm` | 1 |
 | `#pgr` | 17 |
@@ -630,6 +631,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pousio` | 3 |
 | `#pra` | 8 |
 | `#prad` | 1 |
+| `#praia` | 1 |
 | `#prazo` | 108 |
 | `#prescricao` | 1 |
 | `#prevencao` | 1 |
@@ -805,6 +807,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tanque-pulmao` | 1 |
 | `#tanque-rede` | 4 |
 | `#tanque-subterraneo` | 1 |
+| `#tartaruga-marinha` | 1 |
 | `#taxa-ambiental` | 68 |
 | `#taxa-aplicacao` | 6 |
 | `#taxa-licenciamento` | 1 |

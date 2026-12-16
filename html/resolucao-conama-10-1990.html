@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resolução nº 10, de 6 de dezembro de 1990</title>
+<style>
+:root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#0D2238;--texto:#F6F7F5;--suave:#C6D5DE;--linha:#4B6A7C;--realce:#A6D36A;--realce-fundo:#1B4B3E;--revogado:#A7B9C4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
+header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
+.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
+.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
+.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
+.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
+.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
+.barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
+.barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
+.barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
+details{margin:2px 0}
+summary{cursor:pointer;list-style:none;padding:3px 6px;border-radius:4px;font-family:system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--suave);margin:0 .5em 1px .1em;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:var(--realce-fundo)}
+.corpo{margin-left:1.1em;padding-left:10px;border-left:1px solid var(--linha)}
+.sec>summary{font-weight:700;text-transform:none}
+.sec.n2>summary{font-size:1.05rem}
+.sec.extra>summary{font-weight:500;color:var(--suave)}
+.sec.anexo>summary{font-weight:700;color:var(--texto)}
+.art>summary{font-weight:600;color:var(--realce)}
+.disp>summary{display:inline-block;font-size:.92rem;color:var(--realce)}
+.disp[open]>summary{float:left;margin-right:6px;line-height:1.6;padding-top:0;padding-bottom:0}
+.disp[open]>.corpo{margin-left:0;padding-left:0;border-left:none;display:flow-root}
+.disp[open]>.corpo>.texto:first-child{margin-top:0}
+.disp[open]>.corpo>details{margin-left:1.6em}
+p{margin:4px 0}
+.texto{margin:2px 0 6px}
+.lin{margin:3px 0}
+.nota{font:.8rem/1.4 system-ui,sans-serif;color:var(--suave);margin:6px 0}
+.item{padding-left:1em}
+.item.r1{padding-left:2em}.item.r2{padding-left:3em}.item.r3{padding-left:4em}.item.r4{padding-left:5em}
+.revogado>summary,.revogado .texto{color:var(--revogado)}
+del{color:var(--revogado)}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--linha);color:var(--suave)}
+a{color:var(--realce)}
+.pendente{border-bottom:1px dotted var(--suave)}
+.extra{font-weight:400;font-size:.85rem}
+.tabela{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+th,td{border:1px solid var(--linha);padding:4px 8px;vertical-align:top;text-align:left}
+th{background:var(--realce-fundo);font-weight:600}
+tr.revogado td{color:var(--revogado);text-decoration:line-through}
+td.alvo,tr.alvo td{background:var(--marca)}
+img{max-width:100%;height:auto}
+code{font-size:.85em}
+.alvo{background:var(--marca);color:var(--marca-texto);border-radius:4px}
+.alvo summary,.alvo a,.alvo .texto,.alvo del{color:var(--marca-texto)}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-thumb{background:var(--scrollbar);border:2px solid var(--fundo);border-radius:6px}
+*::-webkit-scrollbar-thumb:hover{background:var(--suave)}
+:focus-visible{outline:2px solid var(--realce);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important}}
+@media(forced-colors:active){*{scrollbar-color:auto}.alvo{background:Highlight;color:HighlightText}.alvo summary,.alvo a,.alvo .texto,.alvo del{color:HighlightText}}
+.niveis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0 8px;font:.78rem system-ui,sans-serif;color:var(--suave)}
+.niveis span{margin-right:2px}
+.niveis button{font:inherit;padding:2px 8px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--suave);cursor:pointer}
+.niveis button:hover{border-color:var(--realce);color:var(--realce)}
+.niveis button.ativo{background:var(--realce-fundo);border-color:var(--realce);color:var(--realce);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="resolucao-conama-10-1990">Resolução nº 10, de 6 de dezembro de 1990</h1><p class="ementa"><strong>Súmula:</strong> Dispõe sobre normas específicas para o licenciamento ambiental de extração mineral, classe II.</p></header>
+<div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
+<details class="disp" id="preambulo"><summary title="Preâmbulo">Preâmbulo</summary><div class="corpo"><p class="texto">O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela <a href="lei-federal-6938-1981.html">Lei nº 6.938, de 31 de agosto de 1981</a>, alterada pela <a href="lei-federal-8028-1990.html">Lei nº 8.028, de 12 de abril de 1990</a>, regulamentadas pelo <a href="decreto-federal-99274-1990.html">Decreto nº 99.274, de 6 de junho de 1990</a>, e tendo em vista o disposto em seu Regimento Interno, e</p><p>Considerando a necessidade de serem estabelecidos critérios específicos para o Licenciamento Ambiental de extração mineral da Classe II (<a href="decreto-lei-federal-227-1967.html">Decreto-Lei nº 227, de 28/02/1967</a>), visando o melhor controle dessa atividade conforme preconizam as Leis nº 6.567/76, 6.938/81, 7.804/89 e 7.805/89, bem como os Decretos Presidenciais, resolve:</p></div></details><details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art1_cpt"><p class="texto">A explotação de bens minerais da Classe II deverá ser precedida de licenciamento ambiental do órgão estadual de meio ambiente ou do IBAMA, quando couber, nos termos da legislação vigente e desta Resolução.</p></div><details class="disp" id="art1_par1u" data-p="1"><summary title="Art. 1º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">Para a solicitação da Licença Prévia-LP, de Instalação-LI e de Operação-LO deverão ser apresentados os documentos relacionados nos anexos I, II, III desta Resolução, de acordo com o tipo de empreendimento e fase em que se encontre.</p></div></details></div></details><details class="art" id="art2"><summary>Art. 2º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art2_cpt"><p class="texto">Caso o empreendimento necessite ser licenciado por mais de um Estado, dada a sua localização ou abrangência de sua área de influência, os órgãos estaduais deverão manter entendimento prévio no sentido de, na medida possível, uniformizar as exigências.</p></div><details class="disp" id="art2_par1u" data-p="1"><summary title="Art. 2º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">O IBAMA será coordenador entre os entendimentos previstos neste artigo.</p></div></details></div></details><details class="art" id="art3"><summary>Art. 3º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art3_cpt"><p class="texto">A critério do órgão ambiental competente, o empreendimento, em função de sua natureza, localização, porte e demais peculiaridades, poderá ser dispensado da apresentação dos Estudos de Impacto Ambiental - EIA e respectivo Relatório de Impacto Ambiental - RIMA.</p></div><details class="disp" id="art3_par1u" data-p="1"><summary title="Art. 3º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">Na hipótese da dispensa de apresentação do EIA/RIMA, o empreendedor deverá apresentar um Relatório de Controle Ambiental-RCA, elaborado de acordo com as diretrizes a serem estabelecidas pelo órgão ambiental competente.</p></div></details></div></details><details class="art" id="art4"><summary>Art. 4º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art4_cpt"><p class="texto">A Licença Prévia deverá ser requerida ao órgão ambiental competente, ocasião em que o empreendedor deverá apresentar os Estudos de Impacto Ambiental com o respectivo Relatório de Impacto Ambiental ou o Relatório de Controle Ambiental e demais documentos necessários.</p></div><details class="disp" id="art4_par1u" data-p="1"><summary title="Art. 4º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">O órgão ambiental competente, após a análise da documentação pertinente, decidirá sobre a concessão da LP.</p></div></details></div></details><details class="art" id="art5"><summary>Art. 5º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art5_cpt"><p class="texto">A Licença de Instalação deverá ser requerida ao órgão ambiental competente, ocasião em que o empreendedor deverá apresentar o Plano de Controle Ambiental - PCA, que conterá os projetos executivos de minimização dos impactos ambientais avaliados na fase da LP, acompanhado dos demais documentos necessários.</p></div><details class="disp" id="art5_par1" data-p="1"><summary title="Art. 5º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">O órgão ambiental competente, após a análise do PCA do empreendimento e da documentação pertinente, decidirá sobre a concessão da LI.</p></div></details><details class="disp" id="art5_par2" data-p="1"><summary title="Art. 5º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">O órgão ambiental competente solicitará ao empreendedor a autorização de desmatamento, quando couber.</p></div></details><details class="disp" id="art5_par3" data-p="1"><summary title="Art. 5º, § 3º">§ 3º</summary><div class="corpo"><p class="texto">O órgão ambiental competente após a análise de aprovação do Plano de Controle Ambiental - PCA, expedirá a Licença de Instalação - LI, comunicando ao empreendedor, que deverá solicitar a Licença de Operação - LO.</p></div></details></div></details><details class="art" id="art6"><summary>Art. 6º</summary><div class="corpo"><div class="cpt" id="art6_cpt"><p class="texto">O empreendedor deverá apresentar ao DNPM a Licença de Instalação, para obtenção do Registro de Licenciamento.</p></div></div></details><details class="art" id="art7"><summary>Art. 7º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art7_cpt"><p class="texto">Após a obtenção do Registro de Licenciamento e a implantação dos projetos constantes do PCA, aprovados quando da concessão da Licença de Instalação, o empreendedor deverá requerer a Licença de Operação, apresentando a documentação necessária.</p></div><details class="disp" id="art7_par1u" data-p="1"><summary title="Art. 7º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">O órgão ambiental competente, após a verificação e comprovação da implantação dos projetos constantes do PCA e a análise da documentação pertinente, decidirá sobre a concessão de LO, decidirá sobre a concessão de LO.</p></div></details></div></details><details class="art" id="art8"><summary>Art. 8º</summary><div class="corpo"><div class="cpt" id="art8_cpt"><p class="texto">O órgão ambiental competente, ao negar a concessão da licença, em qualquer de suas modalidades, comunicará o fato ao empreendedor e DNPM, informando os motivos do indeferimento.</p></div></div></details><details class="art" id="art9"><summary>Art. 9º</summary><div class="corpo"><div class="cpt" id="art9_cpt"><p class="texto">O não cumprimento do disposto nesta Resolução acarretará aos infratores as sanções previstas nas Leis nº 6.938, de 31/08/81 e nº 7.805, de 18/07/89, regulamentadas pelos Decretos nº 99.274, de 06/06/90 e nº 98.812, de 9/01/90, e demais leis específicas.</p></div></div></details><details class="art" id="art10"><summary>Art. 10</summary><div class="corpo"><div class="cpt" id="art10_cpt"><p class="texto">Esta Resolução entra em vigor na data da sua publicação, revogadas as disposições em contrário.</p></div></div></details><details class="sec anexo n2"><summary>ANEXOS</summary><div class="corpo"><details class="sec anexo n3" id="anexo1"><summary>ANEXO I</summary><div class="corpo"><p><strong>Minerais da Classe II</strong></p><details class="disp" id="anexo1_tab1"><summary title="Anexo I, Tabela 1 (sem título no original)">Tabela 1 (sem título no original)</summary><div class="corpo"><div class="tabela"><table><tbody><tr class="cab"><th>Tipo de licença</th><th>Documentos necessários</th></tr><tr id="anexo1_tab1_lin1" title="Anexo I, Tabela 1, linha 1"><td rowspan="3">Licença Prévia (LP)</td><td>Requerimento de Licença Prévia - LP</td></tr><tr id="anexo1_tab1_lin2" title="Anexo I, Tabela 1, linha 2"><td>Cópia da publicação de pedido de LP</td></tr><tr id="anexo1_tab1_lin3" title="Anexo I, Tabela 1, linha 3"><td>Apresentação do Estudo de Impacto Ambiental-EIA e seu respectivo Relatório de Impacto Ambiental RIMA ou Relatório de Controle Ambiental</td></tr></tbody></table></div></div></details></div></details><details class="sec anexo n3" id="anexo2"><summary>ANEXO II</summary><div class="corpo"><p><strong>Minerais da Classe II</strong></p><details class="disp" id="anexo2_tab1"><summary title="Anexo II, Tabela 1 (sem título no original)">Tabela 1 (sem título no original)</summary><div class="corpo"><div class="tabela"><table><tbody><tr class="cab"><th>Tipo de licença</th><th>Documentos necessários</th></tr><tr id="anexo2_tab1_lin1" title="Anexo II, Tabela 1, linha 1"><td rowspan="6">Licença de Instalação (LI)</td><td>Requerimento de Licença de Instalação - LI</td></tr><tr id="anexo2_tab1_lin2" title="Anexo II, Tabela 1, linha 2"><td>Cópia da publicação da LP</td></tr><tr id="anexo2_tab1_lin3" title="Anexo II, Tabela 1, linha 3"><td>Cópia da autorização de desmatamento expedida pelo IBAMA</td></tr><tr id="anexo2_tab1_lin4" title="Anexo II, Tabela 1, linha 4"><td>Licença da Prefeitura Municipal</td></tr><tr id="anexo2_tab1_lin5" title="Anexo II, Tabela 1, linha 5"><td>Plano de Controle Ambiental – PCA</td></tr><tr id="anexo2_tab1_lin6" title="Anexo II, Tabela 1, linha 6"><td>Cópia da publicação do pedido da LI</td></tr></tbody></table></div></div></details></div></details><details class="sec anexo n3" id="anexo3"><summary>ANEXO III</summary><div class="corpo"><p><strong>Minerais da Classe II</strong></p><details class="disp" id="anexo3_tab1"><summary title="Anexo III, Tabela 1 (sem título no original)">Tabela 1 (sem título no original)</summary><div class="corpo"><div class="tabela"><table><tbody><tr class="cab"><th>Tipo de licença</th><th>Documentos necessários</th></tr><tr id="anexo3_tab1_lin1" title="Anexo III, Tabela 1, linha 1"><td rowspan="4">Licença de Operação (LO)</td><td>Requerimento de Licença de Operação - LO</td></tr><tr id="anexo3_tab1_lin2" title="Anexo III, Tabela 1, linha 2"><td>Cópia da publicação da LI</td></tr><tr id="anexo3_tab1_lin3" title="Anexo III, Tabela 1, linha 3"><td>Cópia da publicação do pedido de LO</td></tr><tr id="anexo3_tab1_lin4" title="Anexo III, Tabela 1, linha 4"><td>Cópia do registro de licenciamento</td></tr></tbody></table></div></div></details></div></details></div></details><details class="sec extra n2" id="relacao-outras-normas"><summary>Relação com outras normas</summary><div class="corpo"><p>Observações do conversor, sem efeito sobre o texto:</p><p class="item r0"><strong>Classe II extinta.</strong> A classificação dos bens minerais por classes (Decreto-Lei 227/1967, art. 5º) foi revogada pela <a href="lei-federal-9314-1996.html">Lei 9.314/1996</a>, como registra a nota da compilação do CONAMA. Possível perda de objeto da Resolução; não há revogação expressa. Mantive como vigente.</p><p class="item r0"><strong>Norma irmã.</strong> A <a href="resolucao-conama-9-1990.html">Resolução CONAMA 9/1990</a> trata do licenciamento da extração mineral das classes I, III a IX (a classe II é regulada por esta).</p><p class="item r0"><strong>Superveniente.</strong> A <a href="resolucao-conama-237-1997.html">Resolução CONAMA 237/1997</a> reorganizou o licenciamento ambiental em geral.</p></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p class="item r0">Fonte: PDF da compilação "Resoluções do CONAMA" no portal do CONAMA (<code>conama.mma.gov.br</code>), com a nota "Este texto não substitui o publicado no DOU, de 28 de dezembro de 1990". O cabeçalho de página, o número de página e a assinatura foram removidos.</p><p class="item r0"><strong>Nota de rodapé da compilação.</strong> O PDF traz a nota 177, <strong>do MMA e não do ato</strong>: "A Classificação mineral que consta na Resolução não mais existe visto que o art. 5º do Decreto-Lei nº 227, de 28 de fevereiro de 1967, foi revogado pela Lei nº 9.314, de 14 de novembro de 1996." Registrada na Relação, não no texto.</p><p class="item r0"><strong>Anexos.</strong> Cada anexo é uma lista de documentos com o tipo de licença no cabeçalho; foram transcritos como tabela com o tipo de licença repetido em cada linha. O título "Minerais da Classe II" aparece uma vez antes do Anexo I no PDF e foi repetido em cada anexo.</p><p class="item r0"><strong>Erros do original mantidos.</strong> Art. 7º, parágrafo único: "decidirá sobre a concessão de LO, decidirá sobre a concessão de LO." (repetição); "Considerando ... da Classe II" com o número 177 da nota fundido ao texto na extração (removido).</p></div></details>
+</main>
+<script>
+(function(){
+  // O estado fica no próprio botão (data-estado): a página salva pelo navegador
+  // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
+  // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var situacao=document.getElementById('situacao');
+  if(situacao){
+    var painel=document.getElementById('detalhes-revogacao');
+    situacao.addEventListener('click',function(){
+      var aberto=situacao.getAttribute('aria-expanded')!=='true';
+      situacao.setAttribute('aria-expanded',String(aberto));
+      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
+    });
+  }
+  var btn=document.getElementById('alternar');
+  var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
+  function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
+  btn.textContent=rotulos[estado()];
+  btn.addEventListener('click',function(){
+    var e=estado(), todos=document.querySelectorAll('main details');
+    if(e===0){todos.forEach(function(d){d.open=true;});}
+    else if(e===1){todos.forEach(function(d){d.open=d.classList.contains('estrutura');});}
+    else{todos.forEach(function(d){d.open=false;});}
+    e=(e+1)%3; btn.setAttribute('data-estado',e); btn.textContent=rotulos[e];
+  });
+  // abrir um artigo abre todos os dispositivos dele, com os textos
+  function nivel(art,n){
+    art.querySelectorAll('details.disp[data-p]').forEach(function(d){d.open=n<0||(+d.dataset.p)<=n;});
+    art.querySelectorAll('.niveis button').forEach(function(b){
+      var bn=+b.dataset.nivel, max=art.querySelectorAll('.niveis button').length-1;
+      b.classList.toggle('ativo', n<0 ? bn===max : bn===n);
+    });
+  }
+  // Refaz o layout de cada bloco recém-aberto no quadro seguinte. Alguns navegadores
+  // calculavam o espaço dos subitens antes de abri-los (sobravam vãos vazios até o
+  // usuário fechar e reabrir); display:none e de volta recria as caixas, como esse
+  // fechar/abrir, sem mudar o que está aberto.
+  var pendentes=[];
+  function reajustar(){
+    var lista=pendentes, x=window.scrollX, y=window.scrollY; pendentes=[];
+    lista.forEach(function(d){
+      for(var p=d.parentElement; p; p=p.parentElement){ if(lista.indexOf(p)>=0) return; }
+      d.style.display='none'; void d.offsetHeight; d.style.display=''; if(!d.getAttribute('style')) d.removeAttribute('style');
+    });
+    window.scrollTo(x,y);
+  }
+  document.addEventListener('toggle',function(e){
+    var d=e.target; if(!d.tagName||d.tagName!=='DETAILS'||!d.open) return;
+    if(d.classList.contains('art')&&!document.documentElement.dataset.localizarOcorrencias) nivel(d,-1);
+    if(!pendentes.length) requestAnimationFrame(reajustar);
+    pendentes.push(d);
+  },true);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.niveis button'); if(!b) return;
+    nivel(b.closest('details.art'),+b.dataset.nivel);
+  });
+  function irPara(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    for(var p=el; p; p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    document.querySelectorAll('.alvo').forEach(function(e){e.classList.remove('alvo');});
+    el.classList.add('alvo'); el.scrollIntoView({block:'center'});
+    // abrir o artigo também abre os incisos dele (evento toggle, depois desta função),
+    // o que empurra o alvo para baixo: rola de novo quando tudo já abriu
+    setTimeout(function(){ requestAnimationFrame(function(){ el.scrollIntoView({block:'center'}); }); },0);
+  }
+  window.addEventListener('hashchange',irPara); irPara();
+})();
+</script>
+</body>
+</html>
