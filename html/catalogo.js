@@ -29746,7 +29746,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
-"redacao-alterada": "anexo1_tab1"
+"redacao-alterada": "art11_par1"
 }
 },
 {
@@ -30068,6 +30068,18 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "revogado": "art1_cpt"
 }
+},
+{
+"arquivo": "resolucao-conama-493-2019",
+"norma": "Resolução CONAMA nº 493/2019",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2019,
+"ementa": "Estabelece a Fase PROMOT M5 de exigências do Programa de Controle da Poluição do Ar por Motociclos e Veículos similares – PROMOT para controle de emissões de gases poluentes e de ruído por ciclomotores, motociclos e veículos similares novos, altera as Resoluções CONAMA nºs 297/2002 e 432/2011, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-497-2020",

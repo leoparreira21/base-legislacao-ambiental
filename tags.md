@@ -75,7 +75,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#audiencia-publica` | 10 |
 | `#auditoria` | 25 |
 | `#auto-infracao` | 16 |
-| `#autodiagnose` | 3 |
+| `#autodiagnose` | 4 |
 | `#automonitoramento` | 30 |
 | `#autorizacao-ambiental` | 96 |
 | `#autorizacao-florestal` | 66 |
@@ -147,7 +147,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#coleta-seletiva` | 13 |
 | `#coliforme` | 5 |
 | `#combustivel` | 9 |
-| `#combustivel-referencia` | 1 |
+| `#combustivel-referencia` | 2 |
 | `#comercializacao` | 1 |
 | `#comercializacao-de-residuo` | 1 |
 | `#comercio` | 3 |
@@ -255,8 +255,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#embalagem` | 15 |
 | `#embalagem-agrotoxico` | 1 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 80 |
-| `#emissao-evaporativa` | 3 |
+| `#emissao-atmosferica` | 81 |
+| `#emissao-evaporativa` | 4 |
 | `#emissario-submarino` | 1 |
 | `#emolumento` | 1 |
 | `#empreendimento-imobiliario` | 11 |
@@ -309,7 +309,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#florestas-publicas` | 1 |
 | `#fonte-existente` | 1 |
 | `#fonte-fixa` | 6 |
-| `#fonte-movel` | 17 |
+| `#fonte-movel` | 18 |
 | `#fonte-radioativa` | 1 |
 | `#formas-jovens` | 3 |
 | `#forno` | 1 |
@@ -517,7 +517,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#monitoramento-participativo` | 1 |
 | `#monitoramento-preventivo` | 2 |
 | `#motivacao` | 1 |
-| `#motociclo` | 3 |
+| `#motociclo` | 4 |
 | `#motor-diesel` | 4 |
 | `#motor-estacionario` | 1 |
 | `#motosserra` | 1 |
@@ -563,7 +563,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pacuera` | 7 |
 | `#padrao-condicionamento` | 1 |
 | `#padrao-de-emissao` | 2 |
-| `#padrao-emissao` | 20 |
+| `#padrao-emissao` | 21 |
 | `#padrao-intermediario` | 1 |
 | `#padrao-lancamento` | 13 |
 | `#padrao-qualidade` | 14 |
@@ -701,7 +701,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#projeto-executivo` | 5 |
 | `#projeto-instalacao` | 3 |
 | `#projeto-tecnico` | 1 |
-| `#promot` | 1 |
+| `#promot` | 2 |
 | `#pronar` | 4 |
 | `#prorrogacao` | 13 |
 | `#prorrogacao-automatica` | 4 |
@@ -790,6 +790,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#rotulagem` | 1 |
 | `#rppn` | 5 |
 | `#ruido` | 14 |
+| `#ruido-veicular` | 1 |
 | `#sancao` | 94 |
 | `#saneamento` | 36 |
 | `#saneante-desinfestante` | 1 |
