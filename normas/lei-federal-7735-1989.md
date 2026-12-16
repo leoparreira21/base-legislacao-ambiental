@@ -12,7 +12,7 @@ texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []
 altera: []
-alterado_por: []
+alterado_por: ["[[lei-federal-7804-1989]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-73030-1973]]", "[[lei-federal-7732-1989]]", "[[medida-provisoria-34-1989]]"]

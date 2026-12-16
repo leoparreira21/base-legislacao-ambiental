@@ -409,7 +409,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 50 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 266 |
+| `#licenciamento-ambiental` | 267 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
@@ -599,6 +599,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#poco` | 12 |
 | `#poder-calorifico` | 1 |
 | `#poder-publico` | 7 |
+| `#politica-nacional-do-meio-ambiente` | 1 |
 | `#poluente-organico-persistente` | 1 |
 | `#poluicao` | 2 |
 | `#poluicao-sonora` | 18 |
@@ -748,7 +749,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sinima` | 2 |
 | `#sinir` | 12 |
 | `#sinisa` | 2 |
-| `#sisnama` | 16 |
+| `#sisnama` | 17 |
 | `#sistema-drenagem` | 70 |
 | `#sistema-gerenciamento-riscos` | 1 |
 | `#sistema-informacao-ambiental` | 2 |

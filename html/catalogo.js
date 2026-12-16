@@ -15364,6 +15364,19 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "lei-federal-7804-1989",
+"norma": "Lei Federal nº 7.804/1989",
+"tipo": "lei",
+"esfera": "federal",
+"orgao": "",
+"ano": 1989,
+"ementa": "Altera a Lei nº 6.938, de 31 de agosto de 1981, que dispõe sobre a Política Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação, a Lei nº 7.735, de 22 de fevereiro de 1989, a Lei nº 6.803, de 2 de julho de 1980, a Lei 6902, de 21 de abril de 1981, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "lei-federal-7844-1989",
 "norma": "Lei Federal nº 7.844/1989",
 "tipo": "lei",
