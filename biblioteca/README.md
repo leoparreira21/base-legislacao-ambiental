@@ -42,7 +42,20 @@ A faixa "Consulta no texto" (`src/ConsultaSQL.tsx`) chama `/api/buscar` do Worke
 
 No modo Avançado, uma fileira de botões (`OR`, `AND`, `NOT`, `NEAR( , 10)`, aspas e `*`) abaixo do campo
 insere o operador no cursor; aspas e `NEAR` envolvem o trecho selecionado. No modo Simples ela não aparece.
-Na lista de normas, esfera e situação são duas listas de seleção numa linha; os tipos continuam como botões.
+Na lista de normas, esfera e situação são duas listas de seleção numa linha; as categorias são botões.
+Os botões ficam em dois grupos (`AMBIENTAIS` em `src/App.tsx`): o quadro verde "Legislação ambiental"
+(Leis e Decretos ambientais; Resoluções CONAMA, CEMA, CERH, SEDEST, SEMA e conjuntas; Portarias e INs do IBAMA,
+do MMA e do IAT/IAP) e "Outras normas", recolhido de início, que mostra as demais por tipo (Leis, Decretos...).
+Resoluções, portarias e INs ambientais vêm do início do nome do arquivo (`resolucao-conama-`, `portaria-iap-`...);
+órgão ambiental novo exige acrescentar o prefixo em `AMBIENTAIS` e recompilar. Leis (com leis complementares e
+decretos-leis) e decretos ambientais vêm do campo `ambiental` do catálogo, gravado por `gerar_html.py` pela regra de
+`consultas/normas-ambientais.json` (termos na ementa, herança de `altera`/`regulamenta`, listas `incluir`/`excluir`).
+As contagens seguem a esfera e a situação escolhidas: botão sem norma some (no filtro Estadual, CONAMA, IBAMA e MMA
+desaparecem), e uma categoria marcada cujo botão sumiu deixa de filtrar. Ao recolher "Outras normas", a seleção
+feita ali é desfeita. Os botões entram e saem com animação do Motion (`motion/react`, por `LazyMotion` +
+`domMax`: o `motion` padrão buscaria o recurso de layout num arquivo à parte, que a página de arquivo único não tem);
+`AlturaAnimada` anima a altura real do bloco para a lista abaixo acompanhar. Com "reduzir movimento" ligado no
+sistema, só há esmaecimento. A lista agrupa pelas mesmas categorias.
 
 Os cartões mostram o nome, a contagem de dispositivos e a súmula do catálogo (com a
 ementa da API como alternativa). Os trechos ficam apenas em "Ver os N dispositivos",

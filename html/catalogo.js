@@ -48,7 +48,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "biodiversidade": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-10266-2014",
@@ -63,7 +64,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "area-umida": "",
 "app": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-10285-2014",
@@ -138,7 +140,8 @@ window.CATALOGO_NORMAS = [
 "zonas especiais de interesse social": "art2_cpt_inc17",
 "manancial superficial": "art2_cpt_inc18",
 "sistema integrado de produção (sip) de água": "art2_cpt_inc19"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-10855-2014",
@@ -154,7 +157,8 @@ window.CATALOGO_NORMAS = [
 "zoneamento": "",
 "uso-solo": "",
 "parcelamento-solo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-10856-2014",
@@ -170,7 +174,8 @@ window.CATALOGO_NORMAS = [
 "zoneamento": "",
 "uso-solo": "",
 "parcelamento-solo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-11515-2018",
@@ -204,7 +209,8 @@ window.CATALOGO_NORMAS = [
 "realocação de reserva legal": "art2_cpt_inc12",
 "imóvel cedente": "art2_cpt_inc13",
 "imóvel receptor": "art2_cpt_inc14"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-11660-2014",
@@ -221,7 +227,8 @@ window.CATALOGO_NORMAS = [
 "apa": "",
 "manancial": "",
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-11684-2014",
@@ -237,7 +244,8 @@ window.CATALOGO_NORMAS = [
 "zoneamento": "",
 "manancial": "",
 "parcelamento-solo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1228-1992",
@@ -255,7 +263,8 @@ window.CATALOGO_NORMAS = [
 "mata-atlantica": "",
 "unidade-conservacao": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1230-1992",
@@ -270,7 +279,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "unidade-conservacao": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1231-1992",
@@ -286,7 +296,8 @@ window.CATALOGO_NORMAS = [
 "apa": "",
 "unidade-conservacao": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1234-1992",
@@ -304,7 +315,8 @@ window.CATALOGO_NORMAS = [
 "mata-atlantica": "",
 "unidade-conservacao": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-12799-2026",
@@ -327,7 +339,8 @@ window.CATALOGO_NORMAS = [
 "esgotamento-sanitario": "",
 "publicacao-dioe": "",
 "tratamento-efluente": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-140-2015",
@@ -361,7 +374,8 @@ window.CATALOGO_NORMAS = [
 "zoneamento": "",
 "redacao-alterada": "art7_cpt",
 "incluido": "art7_par1u"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1502-1992",
@@ -379,7 +393,8 @@ window.CATALOGO_NORMAS = [
 "unidade-conservacao": "",
 "redacao-alterada": "anexo1_art4_cpt_inc3",
 "revogado": "anexo1_art9_par1u"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1562-2011",
@@ -395,7 +410,8 @@ window.CATALOGO_NORMAS = [
 "utilidade-publica": "",
 "porto": "",
 "app": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1589-2015",
@@ -412,7 +428,8 @@ window.CATALOGO_NORMAS = [
 "recursos-hidricos": "",
 "revogado": "art2_cpt_inc1",
 "redacao-alterada": "art2_par1u"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1591-2015",
@@ -431,7 +448,8 @@ window.CATALOGO_NORMAS = [
 "redacao-alterada": "art3_cpt_inc2",
 "revogado": "art5_par3",
 "incluido": "art13_par3"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1611-1999",
@@ -449,7 +467,8 @@ window.CATALOGO_NORMAS = [
 "manancial": "",
 "unidade-conservacao": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1612-1999",
@@ -467,7 +486,8 @@ window.CATALOGO_NORMAS = [
 "turismo": "",
 "unidade-conservacao": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1654-1992",
@@ -481,7 +501,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "fiscalizacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1752-1996",
@@ -501,7 +522,8 @@ window.CATALOGO_NORMAS = [
 "saneamento": "",
 "unidade-conservacao": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1753-1996",
@@ -521,7 +543,8 @@ window.CATALOGO_NORMAS = [
 "saneamento": "",
 "unidade-conservacao": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1754-1996",
@@ -541,7 +564,8 @@ window.CATALOGO_NORMAS = [
 "saneamento": "",
 "unidade-conservacao": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-1940-1996",
@@ -561,7 +585,8 @@ window.CATALOGO_NORMAS = [
 "reposicao-florestal": "",
 "serflor": "",
 "vistoria": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-2076-2003",
@@ -575,7 +600,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "auditoria": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-2124-1993",
@@ -591,7 +617,8 @@ window.CATALOGO_NORMAS = [
 "icms-ecologico": "",
 "unidade-conservacao": "",
 "terra-indigena": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-2139-1996",
@@ -606,7 +633,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "desapropriacao": "",
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-2200-2000",
@@ -627,7 +655,8 @@ window.CATALOGO_NORMAS = [
 "unidade-conservacao": "",
 "zoneamento": "",
 "incluido": "art3_cpt_inc2_alih"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-2320-1993",
@@ -646,7 +675,8 @@ window.CATALOGO_NORMAS = [
 "fiscalizacao": "",
 "infracao-ambiental": "",
 "multa": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-2322-2000",
@@ -660,7 +690,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-2375-2000",
@@ -679,7 +710,8 @@ window.CATALOGO_NORMAS = [
 "saneamento": "",
 "unidade-conservacao": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-2377-2000",
@@ -695,7 +727,8 @@ window.CATALOGO_NORMAS = [
 "fundo-ambiental": "",
 "manancial": "",
 "regiao-metropolitana": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-2458-2000",
@@ -729,7 +762,8 @@ window.CATALOGO_NORMAS = [
 "abastecimento": "",
 "redacao-alterada": "art1_par2_inc1",
 "incluido": "art1_par3-a"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-2924-2004",
@@ -744,7 +778,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "bacia-hidrografica": "",
 "recursos-hidricos": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-3240-2000",
@@ -758,7 +793,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "fundo-ambiental": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-3256-1997",
@@ -772,7 +808,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-3320-2004",
@@ -795,7 +832,8 @@ window.CATALOGO_NORMAS = [
 "restauracao": "",
 "termo-compromisso": "",
 "vegetacao-nativa": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-3446-1997",
@@ -811,7 +849,8 @@ window.CATALOGO_NORMAS = [
 "comunidade-tradicional": "",
 "faxinal": "",
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-3502-1997",
@@ -826,7 +865,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "concessao-uso": "",
 "ilha-do-mel": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-3641-1977",
@@ -874,7 +914,8 @@ window.CATALOGO_NORMAS = [
 "mata-atlantica": "",
 "reserva-legal": "",
 "incluido": "art4_cpt_alig"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-4056-1998",
@@ -888,7 +929,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-4154-2004",
@@ -920,7 +962,8 @@ window.CATALOGO_NORMAS = [
 "residuo-solido": "",
 "coleta seletiva solidária": "art2_cpt_inc1",
 "resíduos sólidos recicláveis": "art2_cpt_inc2"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-4229-2001",
@@ -934,7 +977,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-4230-2001",
@@ -948,7 +992,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-4333-1988",
@@ -992,7 +1037,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-4435-2016",
@@ -1008,7 +1054,8 @@ window.CATALOGO_NORMAS = [
 "manancial": "",
 "regiao-metropolitana": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-4466-2001",
@@ -1026,7 +1073,8 @@ window.CATALOGO_NORMAS = [
 "regiao-metropolitana": "",
 "uso-solo": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-4475-2005",
@@ -1055,7 +1103,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-457-1991",
@@ -1069,7 +1118,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-458-1991",
@@ -1087,7 +1137,8 @@ window.CATALOGO_NORMAS = [
 "regiao-metropolitana": "",
 "unidade-conservacao": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-4800-1998",
@@ -1101,7 +1152,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-4889-2005",
@@ -1120,7 +1172,8 @@ window.CATALOGO_NORMAS = [
 "produto de madeira de origem nativa": "art2_cpt_inc1",
 "subproduto de madeira de origem nativa": "art2_cpt_inc2",
 "procedência legal": "art2_cpt_inc3"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-4996-2016",
@@ -1135,7 +1188,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "zoneamento": "",
 "uso-solo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-5040-1989",
@@ -1151,7 +1205,8 @@ window.CATALOGO_NORMAS = [
 "zoneamento": "",
 "uso-solo": "",
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-5063-2001",
@@ -1171,7 +1226,8 @@ window.CATALOGO_NORMAS = [
 "unidade-conservacao": "",
 "uso-solo": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-5150-1989",
@@ -1185,7 +1241,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-5304-2002",
@@ -1200,7 +1257,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "bacia-hidrografica": "",
 "recursos-hidricos": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-5506-2002",
@@ -1214,7 +1272,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-5765-2002",
@@ -1228,7 +1287,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-5767-2002",
@@ -1242,7 +1302,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-5768-2002",
@@ -1256,7 +1317,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-5769-2002",
@@ -1270,7 +1332,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-5793-2016",
@@ -1285,7 +1348,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "zoneamento": "",
 "uso-solo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-5894-1989",
@@ -1329,7 +1393,8 @@ window.CATALOGO_NORMAS = [
 "zoneamento": "",
 "uso-solo": "",
 "parcelamento-solo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-6040-2024",
@@ -1345,7 +1410,8 @@ window.CATALOGO_NORMAS = [
 "fauna": "",
 "especie-ameacada": "",
 "redacao-alterada": "art1_par1u"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-6252-2006",
@@ -1361,7 +1427,8 @@ window.CATALOGO_NORMAS = [
 "licitacao": "",
 "contrato-administrativo": "",
 "poder-publico": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-6314-2006",
@@ -1379,7 +1446,8 @@ window.CATALOGO_NORMAS = [
 "regiao-metropolitana": "",
 "uso-solo": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-6390-2006",
@@ -1398,7 +1466,8 @@ window.CATALOGO_NORMAS = [
 "karst": "",
 "manancial": "",
 "regiao-metropolitana": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-6537-2006",
@@ -1412,7 +1481,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-6538-2006",
@@ -1426,7 +1496,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-6594-1990",
@@ -1440,7 +1511,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-6595-1990",
@@ -1454,7 +1526,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-6674-2002",
@@ -1506,7 +1579,8 @@ window.CATALOGO_NORMAS = [
 "suderhsa": "",
 "transporte": "",
 "tratamento-residuo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-669-2003",
@@ -1539,7 +1613,8 @@ window.CATALOGO_NORMAS = [
 "unidade-conservacao": "",
 "uso-solo": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-7117-2013",
@@ -1554,7 +1629,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "produto-perigoso": "",
 "plano-atendimento-emergencia": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-7300-1990",
@@ -1568,7 +1644,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-7301-1990",
@@ -1582,7 +1659,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-7302-1990",
@@ -1596,7 +1674,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-7456-1990",
@@ -1611,7 +1690,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "arie": "",
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-7969-2013",
@@ -1647,7 +1727,8 @@ window.CATALOGO_NORMAS = [
 "uso-solo": "",
 "zoneamento": "",
 "redacao-alterada": "art7_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-809-1999",
@@ -1667,7 +1748,8 @@ window.CATALOGO_NORMAS = [
 "zoneamento": "",
 "redacao-alterada": "art1",
 "revogado": "art12_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-857-1979",
@@ -1692,7 +1774,8 @@ window.CATALOGO_NORMAS = [
 "recursos-hidricos": "",
 "incluido": "anexo1_art6_par1u_inc19",
 "redacao-alterada": "anexo1_art10_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-8680-2013",
@@ -1709,7 +1792,8 @@ window.CATALOGO_NORMAS = [
 "imovel-rural": "",
 "reserva-legal": "",
 "app": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-884-1995",
@@ -1721,7 +1805,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera denominação Diretorias do Instituto Ambiental do Paraná",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-952-1999",
@@ -1735,7 +1820,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "biodiversidade": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-9541-2025",
@@ -1912,7 +1998,8 @@ window.CATALOGO_NORMAS = [
 "termo de ajustamento de conduta - tac": "art6_cpt_inc20",
 "termo de referência - tr": "art6_cpt_inc21",
 "uso de recursos hídricos": "art6_cpt_inc22"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-974-1991",
@@ -1929,7 +2016,8 @@ window.CATALOGO_NORMAS = [
 "manancial": "",
 "unidade-conservacao": "",
 "incluido": "art3_par1_inc2_alig"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-estadual-9886-2014",
@@ -1983,7 +2071,8 @@ window.CATALOGO_NORMAS = [
 "suspensao-outorga": "",
 "transferencia-titularidade": "",
 "uso-insignificante": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-10139-2019",
@@ -2019,7 +2108,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração dessas infrações.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-10240-2020",
@@ -2031,7 +2121,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o inciso VI do caput do art. 33 e o art. 56 da Lei nº 12.305, de 2 de agosto de 2010, e complementa o Decreto nº 9.177, de 23 de outubro de 2017, quanto à implementação de sistema de logística reversa de produtos eletroeletrônicos e seus componentes de uso doméstico.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-10388-2020",
@@ -2056,7 +2147,8 @@ window.CATALOGO_NORMAS = [
 "armazenamento-residuo": "",
 "residuo-nao-perigoso": "",
 "acondicionamento": "art3_cpt_inc1"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-1054-1994",
@@ -2080,7 +2172,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a cessão de uso de espaços físicos em corpos d'água de domínio da União para a prática da aquicultura.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-10586-2020",
@@ -2116,7 +2209,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a proteção das cavidades naturais subterrâneas existentes no território nacional.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-10936-2022",
@@ -2177,7 +2271,8 @@ window.CATALOGO_NORMAS = [
 "snvs": "",
 "termo-compromisso": "",
 "transicao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-11080-2022",
@@ -2189,7 +2284,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, para dispor sobre as infrações e sanções administrativas por condutas e atividades lesivas ao meio ambiente.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-11373-2023",
@@ -2201,7 +2297,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-11413-2023",
@@ -2213,7 +2310,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Certificado de Crédito de Reciclagem de Logística Reversa, o Certificado de Estruturação e Reciclagem de Embalagens em Geral e o Certificado de Crédito de Massa Futura, no âmbito dos sistemas de logística reversa de que trata o art. 33 da Lei nº 12.305, de 2 de agosto de 2010.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-11414-2023",
@@ -2225,7 +2323,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Programa Diogo de Sant'Ana Pró-Catadoras e Pró-Catadores para a Reciclagem Popular e o Comitê Interministerial para Inclusão Socioeconômica de Catadoras e Catadores de Materiais Reutilizáveis e Recicláveis.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-11430-2023",
@@ -2249,7 +2348,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis, e remaneja e transforma cargos em comissão e funções de confiança.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-12174-2024",
@@ -2273,7 +2373,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-12343-2024",
@@ -2335,7 +2436,8 @@ window.CATALOGO_NORMAS = [
 "sisnama": "",
 "transporte": "",
 "triagem": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-12807-2025",
@@ -2359,7 +2461,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-1922-1996",
@@ -2371,7 +2474,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE O RECONHECIMENTO DAS RESERVAS PARTICULARES DO PATRIMONIO NATURAL, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-2519-1998",
@@ -2383,7 +2487,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "PROMULGA A CONVENÇÃO SOBRE DIVERSIDADE BIOLOGICA, ASSINADA NO RIO DE JANEIRO, EM 05 DE JUNHO DE 1992.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-2652-1998",
@@ -2395,7 +2500,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "PROMULGA A CONVENÇÃO-QUADRO DAS NAÇÕES UNIDAS SOBRE MUDANÇA DO CLIMA, ASSINADA EM NOVA YORK, EM 9 DE MAIO DE 1992.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-2657-1998",
@@ -2431,7 +2537,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-3358-2000",
@@ -2443,7 +2550,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA O DISPOSTO NA LEI 9.827, DE 27 DE AGOSTO DE 1999, QUE \\\"ACRESCENTA PARAGRAFO UNICO AO ARTIGO 2 DO DECRETO-LEI 227, DE 28 DE FEVEREIRO DE 1967, COM A REDAÇÃO DADA PELA LEI 9.314, DE 14 DE NOVEMBRO DE 1996\\\".",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-3551-2000",
@@ -2467,7 +2575,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE A IMPLEMENTAÇÃO DA CONVENÇÃO SOBRE COMERCIO INTERNACIONAL DAS ESPECIES DA FLORA E FAUNA SELVAGENS EM PERIGO DE EXTINÇÃO - CITES, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-3919-2001",
@@ -2479,7 +2588,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "ACRESCENTA ARTIGO AO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-4074-2002",
@@ -2491,7 +2601,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Lei nº 7802, de 11 de julho de 1989, que dispõe sobre a pesquisa, a experimentação, a produção, a embalagem e rotulagem, o transporte, o armazenamento, a comercialização, a propaganda comercial, a utilização, a importação, a exportação, o destino final dos resíduos e embalagens, o registro, a classificação, o controle, a inspeção e a fiscalização de agrotóxicos, seus componentes e afins, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-4281-2002",
@@ -2503,7 +2614,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A LEI 9.795, DE 27 DE ABRIL DE 1999, QUE INSTITUI A POLITICA NACIONAL DE EDUCAÇÃO AMBIENTAL, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-4339-2002",
@@ -2515,7 +2627,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "INSTITUI PRINCIPIOS E DIRETRIZES PARA A IMPLEMENTAÇÃO DA POLITICA NACIONAL DA BIODIVERSIDADE.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-4340-2002",
@@ -2527,7 +2640,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA ARTIGOS DA LEI 9.985, DE 18 DE JULHO DE 2000, QUE DISPÕE SOBRE O SISTEMA NACIONAL DE UNIDADES DE CONSERVAÇÃO DA NATUREZA- SNUC, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-4558-2002",
@@ -2551,7 +2665,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "ACRESCE PARAGRAFO AO ARTIGO 47-A DO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-4895-2003",
@@ -2563,7 +2678,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE A AUTORIZAÇÃO DE USO DE ESPAÇOS FISICOS DE CORPOS D'AGUA DE DOMINIO DA UNIÃO PARA FINS DE AQUICULTURA, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-4954-2004",
@@ -2603,7 +2719,8 @@ window.CATALOGO_NORMAS = [
 "trecho da orla marítima": "art2_cpt_inc13",
 "trecho da orla marítima de interesse especial": "art2_cpt_inc14",
 "unidade geoambiental": "art2_cpt_inc15"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-5523-2005",
@@ -2615,7 +2732,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "ALTERA E ACRESCE DISPOSITIVOS AO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-5940-2006",
@@ -2630,7 +2748,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "coleta seletiva solidária": "art2_cpt_inc1",
 "resíduos recicláveis descartados": "art2_cpt_inc2"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-5975-2006",
@@ -2642,7 +2761,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA OS ARTIGOS 12, PARTE FINAL, 15, 16, 19, 20 E 21 DA LEI 4.771, DE 15 DE SETEMBRO DE 1965, O ARTIGO 4, INCISO III, DA LEI 6.938, DE 31 DE AGOSTO DE 1981, O ARTIGO 2 DA LEI 10.650, DE 16 DE ABRIL DE 2003, ALTERA E ACRESCENTA DISPOSITIVOS AOS DECRETOS 3.179, DE 21 DE SETEMBRO DE 1999, E 3.420, DE 20 DE ABRIL DE 2000, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-6003-2006",
@@ -2697,7 +2817,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "INSTITUI A POLITICA NACIONAL DE DESENVOLVIMENTO SUSTENTAVEL DOS POVOS E COMUNIDADES TRADICIONAIS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-6099-2007",
@@ -2709,7 +2830,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "APROVA A ESTRUTURA REGIMENTAL E O QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-6321-2007",
@@ -2721,7 +2843,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE AÇÕES RELATIVAS A PREVENÇÃO, MONITORAMENTO E CONTROLE DE DESMATAMENTO NO BIOMA AMAZONIA, BEM COMO ALTERA E ACRESCE DISPOSITIVOS AO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-6514-2008",
@@ -2757,7 +2880,8 @@ window.CATALOGO_NORMAS = [
 "revogado": "art11_par3_inc1",
 "termo-compromisso": "",
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-6541-2008",
@@ -2781,7 +2905,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "DA NOVA REDAÇÃO AOS ARTIGOS 1, 2, 3, 4 E 5 E ACRESCENTA OS ARTIGOS 5-A E 5-B AO DECRETO 99.556, DE 1 DE OUTUBRO DE 1990, QUE DISPÕE SOBRE A PROTEÇÃO DAS CAVIDADES NATURAIS SUBTERRANEAS EXISTENTES NO TERRITORIO NACIONAL.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-6660-2008",
@@ -2793,7 +2918,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA DISPOSITIVOS DA LEI 11.428, DE 22 DE DEZEMBRO DE 2006, QUE DISPÕE SOBRE A UTILIZAÇÃO E PROTEÇÃO DA VEGETAÇÃO NATIVA DO BIOMA MATA ATLANTICA.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-6686-2008",
@@ -2805,7 +2931,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "ALTERA E ACRESCE DISPOSITIVOS AO DECRETO 6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO AMBIENTE E ESTABELECE O PROCESSO ADMINISTRATIVO FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-6695-2008",
@@ -2817,7 +2944,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "DA NOVA REDAÇÃO AO ARTIGO 152-A DO DECRETO 6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO AMBIENTE, ESTABELECE O PROCESSO ADMINISTRATIVO FEDERAL PARA APURAÇÃO DESTA INFRAÇÕES.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-6780-2009",
@@ -2841,7 +2969,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "ALTERA E ACRESCENTA DISPOSITIVOS AO DECRETO 4.340, DE 22 DE AGOSTO DE 2002, PARA REGULAMENTAR A COMPENSAÇÃO AMBIENTAL.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-7029-2009",
@@ -2858,7 +2987,8 @@ window.CATALOGO_NORMAS = [
 "adesão": "art2_cpt_inc2",
 "beneficiário": "art2_cpt_inc3",
 "beneficiário especial": "art2_cpt_inc4"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-7174-2010",
@@ -2912,7 +3042,8 @@ window.CATALOGO_NORMAS = [
 "ligação predial": "art2_cpt_inc27",
 "etapas de eficiência": "art2_cpt_inc28",
 "metas progressivas de corpos hídricos": "art2_cpt_inc29"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-7405-2010",
@@ -2924,7 +3055,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "INSTITUI O PROGRAMA PRO-CATADOR, DENOMINA COMITE INTERMINISTERIAL PARA INCLUSÃO SOCIAL  E ECONOMICA DOS CATADORES DE MATERIAIS  REUTILIZAVEIS E RECICLAVEIS O COMITE  INTERMINISTERIAL DA INCLUSÃO SOCIAL DE CATADORES  DE LIXO CRIADO PELO DECRETO DE 11  DE SETEMBRO DE 2003, DISPÕE SOBRE SUA ORGANIZAÇÃO E FUNCIONAMENTO, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-7497-2011",
@@ -2936,7 +3068,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "DA NOVA REDAÇÃO AO ARTIGO 152 DO DECRETO  6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO AMBIENTE E  ESTABELECE O PROCESSO ADMINISTRATIVO FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-7546-2011",
@@ -2960,7 +3093,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE AS MEDIDAS DE PREVENÇÃO E CONTROLE DA POLUIÇÃO INDUSTRIAL, DE QUE TRATA O DECRETO LEI 1.413, DE 14 DE AGOSTO DE 1975, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-7640-2011",
@@ -2972,7 +3106,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "ALTERA O ARTIGO 152 DO DECRETO  6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO  AMBIENTE E ESTABELECE O PROCESSO ADMINISTRATIVO  FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-7709-2012",
@@ -3008,7 +3143,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "ALTERA O ARTIGO 152 DO DECRETO  6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO AMBIENTE E ESTABELECE O PROCESSO ADMINISTRATIVO  FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-7746-2012",
@@ -3020,7 +3156,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA O ARTIGO 3 DA LEI  8.666, DE 21 DE JUNHO DE 1993, PARA ESTABELECER CRITERIOS, PRATICAS E DIRETRIZES PARA A PROMOÇÃO  DO DESENVOLVIMENTO NACIONAL SUSTENTAVEL  NAS CONTRATAÇÕES REALIZADAS PELA ADMINISTRAÇÃO  PUBLICA FEDERAL, E INSTITUI A COMISSÃO INTERMINISTERIAL DE SUSTENTABILIDADE NA ADMINISTRAÇÃO  PUBLICA - CISAP.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-7756-2012",
@@ -3044,7 +3181,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Sistema de Cadastro Ambiental Rural, o Cadastro Ambiental Rural, estabelece normas de caráter geral aos Programas de Regularização Ambiental, de que trata a Lei nº 12.651, de 25 de maio de 2012, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-7845-2012",
@@ -3068,7 +3206,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "ESTABELECE NORMAS GERAIS COMPLEMENTARES AOS PROGRAMAS DE REGULARIZAÇÃO AMBIENTAL DOS ESTADOS E DO DISTRITO FEDERAL, DE QUE TRATA O DECRETO  7.830, DE 17 DE OUTUBRO DE 2012, INSTITUI O PROGRAMA MAIS AMBIENTE BRASIL, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-8437-2015",
@@ -3080,7 +3219,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA O DISPOSTO NO ART. 7º, CAPUT, INCISO XIV, ALÍNEA \\\"H\\\", E PARÁGRAFO ÚNICO, DA LEI COMPLEMENTAR Nº 140, DE 8 DE DEZEMBRO DE 2011, PARA ESTABELECER AS TIPOLOGIAS DE EMPREENDIMENTOS E ATIVIDADES CUJO LICENCIAMENTO AMBIENTAL SERÁ DE COMPETÊNCIA DA UNIÃO.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-88147-1983",
@@ -3104,7 +3244,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A LEI 6.938, DE 31 DE AGOSTO DE 1981, E A LEI 6.902, DE 27 DE ABRIL DE 1981, QUE DISPÕEM, RESPECTIVAMENTE, SOBRE A POLITICA NACIONAL DO MEIO AMBIENTE E SOBRE A CRIAÇÃO DE ESTAÇÕES ECOLOGICAS E AREAS DE PROTEÇÃO AMBIENTAL, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-88821-1983",
@@ -3116,7 +3257,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "APROVA O REGULAMENTO PARA A EXECUÇÃO DO SERVIÇO DE TRANSPORTE RODOVIARIO DE CARGAS OU PRODUTOS PERIGOSOS, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-8973-2017",
@@ -3128,7 +3270,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "APROVA A ESTRUTURA REGIMENTAL E O QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - IBAMA, REMANEJA CARGOS EM COMISSÃO E SUBSTITUI CARGOS EM COMISSÃO DO GRUPO-DIREÇÃO E ASSESSORAMENTO SUPERIORES - DAS POR FUNÇÕES COMISSIONADAS DO PODER EXECUTIVO - FCPE.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-9073-2017",
@@ -3140,7 +3283,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Promulga o Acordo de Paris sob a Convenção-Quadro das Nações Unidas sobre Mudança do Clima, celebrado em Paris, em 12 de dezembro de 2015, e firmado em Nova Iorque, em 22 de abril de 2016.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-9094-2017",
@@ -3176,7 +3320,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "ALTERA DISPOSITIVOS DO REGULAMENTO DO CONSELHO NACIONAL DO MEIO AMBIENTE (CONAMA).",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-9177-2017",
@@ -3188,7 +3333,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o art. 33 da Lei nº 12.305, de 2 de agosto de 2010, que institui a Política Nacional de Resíduos Sólidos, e complementa os art. 16 e art. 17 do Decreto nº 7.404, de 23 de dezembro de 2010 e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-9179-2017",
@@ -3200,7 +3346,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações, para dispor sobre conversão de multas.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-9283-2018",
@@ -3224,7 +3371,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o Decreto-Lei nº 227, de 28 de fevereiro de 1967, a Lei nº 6.567, de 24 de setembro de 1978, a Lei nº 7.805, de 18 de julho de 1989, e a Lei nº 13.575, de 26 de dezembro de 2017.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-9412-2018",
@@ -3248,7 +3396,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Promulga a Convenção de Minamata sobre Mercúrio, firmada pela República Federativa do Brasil, em Kumamoto, em 10 de outubro de 2013.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-96044-1988",
@@ -3270,7 +3419,8 @@ window.CATALOGO_NORMAS = [
 "redacao-alterada": "anexo1_art7_cpt",
 "revogado": "anexo1_art7_cpt_inc1",
 "incluido": "anexo1_art7_par1"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-9672-2019",
@@ -3282,7 +3432,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério do Meio Ambiente, remaneja cargos em comissão e funções de confiança e substitui cargos em comissão do Grupo-Direção e Assessoramento Superiores - DAS por Funções Comissionadas do Poder Executivo - FCPE.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-9760-2019",
@@ -3294,7 +3445,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-97632-1989",
@@ -3306,7 +3458,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE A REGULAMENTAÇÃO DO ARTIGO 2, INCISO VIII, DA LEI 6.938, DE 31 DE AGOSTO DE 1981, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-98812-1990",
@@ -3318,7 +3471,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A LEI 7.805, DE 18 DE JULHO DE 1989, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-99274-1990",
@@ -3330,7 +3484,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A LEI 6.902, DE 27 DE ABRIL DE 1981, E A LEI 6.938, DE 31 DE AGOSTO DE 1981, QUE DISPÕEM, RESPECTIVAMENTE, SOBRE A CRIAÇÃO DE ESTAÇÕES ECOLOGICAS E AREAS DE PROTEÇÃO AMBIENTAL E SOBRE A POLITICA NACIONAL DO MEIO AMBIENTE, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-99556-1990",
@@ -3346,7 +3501,8 @@ window.CATALOGO_NORMAS = [
 "patrimônio espeleológico": "art5_cpt_inc1",
 "áreas de potencial espeleológico": "art5_cpt_inc2",
 "atividades espeleológicas": "art5_cpt_inc3"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-99658-1990",
@@ -3420,7 +3576,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o controle da poluição do meio ambiente provocada por   atividades industriais.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-lei-federal-147-1967",
@@ -3522,7 +3679,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art5_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "decreto-lei-federal-25-1937",
@@ -9120,7 +9278,8 @@ window.CATALOGO_NORMAS = [
 "manancial": "",
 "unidade-conservacao": "",
 "abastecimento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-complementar-estadual-59-1991",
@@ -9137,7 +9296,8 @@ window.CATALOGO_NORMAS = [
 "manancial": "",
 "unidade-conservacao": "",
 "redacao-alterada": "art2_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-complementar-estadual-67-1993",
@@ -9153,7 +9313,8 @@ window.CATALOGO_NORMAS = [
 "icms-ecologico": "",
 "unidade-conservacao": "",
 "terra-indigena": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-complementar-federal-101-2000",
@@ -9267,7 +9428,8 @@ window.CATALOGO_NORMAS = [
 "licenciamento ambiental": "art2_cpt_inc1",
 "atuação supletiva": "art2_cpt_inc2",
 "atuação subsidiária": "art2_cpt_inc3"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-complementar-federal-146-2014",
@@ -9489,7 +9651,8 @@ window.CATALOGO_NORMAS = [
 "revogado": "art1_cpt",
 "redacao-alterada": "art2_cpt",
 "incluido": "art7_par1u"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-10155-1992",
@@ -9505,7 +9668,8 @@ window.CATALOGO_NORMAS = [
 "reposicao-florestal": "",
 "materia-prima-florestal": "",
 "floresta-plantada": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-10233-1992",
@@ -9533,7 +9697,8 @@ window.CATALOGO_NORMAS = [
 "certidao-negativa-debito": "",
 "redacao-alterada": "art4_cpt",
 "revogado": "art4_cpt_inc1"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-10247-1993",
@@ -9549,7 +9714,8 @@ window.CATALOGO_NORMAS = [
 "fauna": "",
 "fiscalizacao": "",
 "flora": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-10671-1993",
@@ -9565,7 +9731,8 @@ window.CATALOGO_NORMAS = [
 "taxa-ambiental": "",
 "isencao": "",
 "imovel-rural": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-11054-1995",
@@ -9592,7 +9759,8 @@ window.CATALOGO_NORMAS = [
 "revogado": "art7_cpt",
 "redacao-alterada": "art35_cpt",
 "incluido": "art57_par3"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-11067-1995",
@@ -9607,7 +9775,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "fauna": "",
 "especie-ameacada": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-11352-1996",
@@ -9630,7 +9799,8 @@ window.CATALOGO_NORMAS = [
 "arborizacao-urbana": "",
 "educacao-ambiental": "",
 "floresta-plantada": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-1211-1953",
@@ -9646,7 +9816,8 @@ window.CATALOGO_NORMAS = [
 "patrimonio-cultural": "",
 "bem-cultural": "",
 "multa": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-12248-1998",
@@ -9669,7 +9840,8 @@ window.CATALOGO_NORMAS = [
 "multa": "",
 "redacao-alterada": "art4_cpt",
 "incluido": "art4_cpt_inc1"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-12493-1999",
@@ -9720,7 +9892,8 @@ window.CATALOGO_NORMAS = [
 "sancao": "",
 "transporte": "",
 "tratamento-residuo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-12684-1999",
@@ -9734,7 +9907,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-12726-1999",
@@ -9784,7 +9958,8 @@ window.CATALOGO_NORMAS = [
 "sisnama": "",
 "sistema-informacao-recursos-hidricos": "",
 "vazao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-12945-2000",
@@ -9804,7 +9979,8 @@ window.CATALOGO_NORMAS = [
 "redacao-alterada": "art2_cpt_inc3",
 "incluido": "art2_cpt_inc8",
 "revogado": "art2_par3_inc8"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-13039-2001",
@@ -9820,7 +9996,8 @@ window.CATALOGO_NORMAS = [
 "medicamento": "",
 "residuo-servico-saude": "",
 "logistica-reversa": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-13331-2001",
@@ -9860,7 +10037,8 @@ window.CATALOGO_NORMAS = [
 "laboratorio": "",
 "orgao-gestor": "",
 "redacao-alterada": "art2_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-13448-2002",
@@ -9876,7 +10054,8 @@ window.CATALOGO_NORMAS = [
 "auditoria": "",
 "potencial-poluidor": "",
 "relatorio": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-13806-2002",
@@ -9900,7 +10079,8 @@ window.CATALOGO_NORMAS = [
 "licenciamento-ambiental": "",
 "redacao-alterada": "art27_cpt",
 "incluido": "art27_par2"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-13979-2002",
@@ -9915,7 +10095,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "unidade-conservacao": "",
 "desapropriacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-14703-2005",
@@ -9946,7 +10127,8 @@ window.CATALOGO_NORMAS = [
 "reserva-legal": "",
 "vegetacao-nativa": "",
 "condominio": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-15431-2007",
@@ -9963,7 +10145,8 @@ window.CATALOGO_NORMAS = [
 "isencao": "",
 "imovel-rural": "",
 "baixo-impacto-ambiental": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-15616-2007",
@@ -9997,7 +10180,8 @@ window.CATALOGO_NORMAS = [
 "redacao-alterada": "art1_cpt",
 "revogado": "art1_cpt",
 "incluido": "art4_cpt_inc14"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-16346-2009",
@@ -10025,7 +10209,8 @@ window.CATALOGO_NORMAS = [
 "sancao": "",
 "sistema-gerenciamento-riscos": "",
 "tac": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-16939-2011",
@@ -10041,7 +10226,8 @@ window.CATALOGO_NORMAS = [
 "vegetacao-nativa": "",
 "manejo-florestal": "",
 "producao-florestal": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-17445-2012",
@@ -10075,7 +10261,8 @@ window.CATALOGO_NORMAS = [
 "asfalto": "",
 "reciclagem": "",
 "pneu": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-18189-2014",
@@ -10090,7 +10277,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "auditoria": "",
 "reserva-legal": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-18295-2014",
@@ -10116,7 +10304,8 @@ window.CATALOGO_NORMAS = [
 "interesse-social": "",
 "supressao-vegetacao": "",
 "modulo-fiscal": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-18730-2016",
@@ -10128,7 +10317,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a obrigatoriedade de instalação de cisternas em todos os estabelecimentos que especifica.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-19219-2017",
@@ -10185,7 +10375,8 @@ window.CATALOGO_NORMAS = [
 "redacao-alterada": "art1_cpt",
 "revogado": "art9_cpt_inc9",
 "incluido": "art9_cpt_inc13-a"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-20223-2020",
@@ -10208,7 +10399,8 @@ window.CATALOGO_NORMAS = [
 "mata de araucárias": "art2_cpt_inc3",
 "exploração direta": "art2_cpt_inc4",
 "exploração indireta": "art2_cpt_inc5"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-20448-2020",
@@ -10225,7 +10417,8 @@ window.CATALOGO_NORMAS = [
 "captacao": "",
 "educacao-ambiental": "",
 "recurso-hidrico": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-20607-2021",
@@ -10264,7 +10457,8 @@ window.CATALOGO_NORMAS = [
 "renovacao": "",
 "residuo-perigoso": "",
 "residuo-solido": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-20929-2021",
@@ -10282,7 +10476,8 @@ window.CATALOGO_NORMAS = [
 "licenciamento-ambiental": "",
 "unidade-conservacao": "",
 "medida-compensatoria": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-21023-2022",
@@ -10299,7 +10494,8 @@ window.CATALOGO_NORMAS = [
 "residuo-industrial": "",
 "gerador": "",
 "licenciamento-ambiental": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-22252-2024",
@@ -10428,7 +10624,8 @@ window.CATALOGO_NORMAS = [
 "declaração de adesão e compromisso": "art3_cpt_inc11",
 "áreas contíguas": "art3_cpt_inc12",
 "áreas interdependentes": "art3_cpt_inc13"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-22830-2025",
@@ -10443,7 +10640,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "poluicao-sonora": "",
 "educacao-ambiental": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-7109-1979",
@@ -10460,7 +10658,8 @@ window.CATALOGO_NORMAS = [
 "licenciamento-ambiental": "",
 "multa": "",
 "fiscalizacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-8014-1984",
@@ -10477,7 +10676,8 @@ window.CATALOGO_NORMAS = [
 "erosao": "",
 "uso-solo": "",
 "area-prioritaria": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-8935-1989",
@@ -10521,7 +10721,8 @@ window.CATALOGO_NORMAS = [
 "classificacao-corpo-agua": "",
 "reassentamento": "",
 "incluido": "art3_par3"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-9491-1990",
@@ -10551,7 +10752,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "apa": "",
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-10176-2001",
@@ -10625,7 +10827,8 @@ window.CATALOGO_NORMAS = [
 "saneamento": "",
 "transferencia-direito-construir": "",
 "usucapiao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-10267-2001",
@@ -10793,7 +10996,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os contratos de gestão entre a Agência Nacional de Águas e entidades delegatárias das funções de Agências de Águas relativas à gestão de recursos hídricos de domínio da União e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-10932-2004",
@@ -10805,7 +11009,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 4º da Lei nº 6.766, de 19 de dezembro de 1979, que \\\"dispõe sobre o parcelamento do solo urbano e dá outras providências\\\".",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-10973-2004",
@@ -10881,7 +11086,8 @@ window.CATALOGO_NORMAS = [
 "clonagem para fins reprodutivos": "art3_cpt_inc9",
 "clonagem terapêutica": "art3_cpt_inc10",
 "células-tronco embrionárias": "art3_cpt_inc11"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-11107-2005",
@@ -10929,7 +11135,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta artigo à Lei nº 9.985, de 18 de julho de 2000, que regulamenta o art. 225, § 1º, incisos I, II, III e VII da Constituição Federal e institui o Sistema Nacional de Unidades de Conservação da Natureza.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-11182-2005",
@@ -10981,7 +11188,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 504, 506, 515 e 518 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, relativamente à forma de interposição de recursos, ao saneamento de nulidades processuais, ao recebimento de recurso de apelação e a outras questões.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-11277-2006",
@@ -11034,7 +11242,8 @@ window.CATALOGO_NORMAS = [
 "órgão consultivo": "art3_cpt_inc14",
 "poder concedente": "art3_cpt_inc15",
 "revogado": "art16_par1_inc2"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-11326-2006",
@@ -11151,7 +11360,8 @@ window.CATALOGO_NORMAS = [
 "unidade-conservacao": "",
 "utilidade-publica": "",
 "vegetacao-nativa": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-11441-2007",
@@ -11264,7 +11474,8 @@ window.CATALOGO_NORMAS = [
 "sistema individual alternativo de saneamento": "art3_cpt_inc17",
 "sistema separador absoluto": "art3_cpt_inc18",
 "sistema unitário": "art3_cpt_inc19"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-11460-2007",
@@ -11276,7 +11487,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o plantio de organismos geneticamente modificados em unidades de conservação; acrescenta dispositivos à Lei nº 9.985, de 18 de julho de 2000, e à Lei nº 11.105, de 24 de março de 2005; revoga dispositivo da Lei nº 10.814, de 15 de dezembro de 2003; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-11481-2007",
@@ -11330,7 +11542,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a criação do Instituto Chico Mendes de Conservação da Biodiversidade - Instituto Chico Mendes; altera as Leis nºs 7.735, de 22 de fevereiro de 1989, 11.284, de 2 de março de 2006, 9.985, de 18 de julho de 2000, 10.410, de 11 de janeiro de 2002, 11.156, de 29 de julho de 2005, 11.357, de 19 de outubro de 2006, e 7.957, de 20 de dezembro de 1989; revoga dispositivos da Lei nº 8.028, de 12 de abril de 1990, e da Medida Provisória nº 2.216-37, de 31 de agosto de 2001; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-11598-2007",
@@ -11368,7 +11581,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 - Estatuto da Cidade, para prorrogar o prazo para a elaboração dos planos diretores municipais.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-11694-2008",
@@ -11432,7 +11646,8 @@ window.CATALOGO_NORMAS = [
 "terminal de usuário": "art3_cpt_inc14",
 "torre": "art3_cpt_inc15",
 "revogado": "art10_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-11941-2009",
@@ -11446,7 +11661,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art74_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-11943-2009",
@@ -11602,7 +11818,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art9_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12195-2010",
@@ -11729,7 +11946,8 @@ window.CATALOGO_NORMAS = [
 "snvs": "",
 "termo-compromisso": "",
 "tratamento-residuo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12322-2010",
@@ -11769,7 +11987,8 @@ window.CATALOGO_NORMAS = [
 "incidente": "art2_cpt_inc13",
 "desastre": "art2_cpt_inc14",
 "barragem descaracterizada": "art2_cpt_inc15"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12340-2010",
@@ -11870,7 +12089,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 65 da Lei nº 9.605, de 12 de fevereiro de 1998, para descriminalizar o ato de grafitar, e dispõe sobre a proibição de comercialização de tintas em embalagens do tipo aerossol a menores de 18 (dezoito) anos.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12424-2011",
@@ -11934,7 +12154,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art4_cpt_inc1"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12527-2011",
@@ -12075,7 +12296,8 @@ window.CATALOGO_NORMAS = [
 "utilidade-publica": "",
 "zona-costeira": "",
 "zoneamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12690-2012",
@@ -12162,7 +12384,8 @@ window.CATALOGO_NORMAS = [
 "restrições especiais": "art2_cpt_inc20",
 "segurança operacional": "art2_cpt_inc21",
 "translocação": "art2_cpt_inc22"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12727-2012",
@@ -12174,7 +12397,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; e revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, a Medida Provisória nº 2.166- 67, de 24 de agosto de 2001, o item 22 do inciso II do art. 167 da Lei nº 6.015, de 31 de dezembro de 1973, e o § 2º do art. 4º da Lei nº 12.651, de 25 de maio de 2012.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12787-2013",
@@ -12186,7 +12410,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a Política Nacional de Irrigação; altera o art. 25 da Lei nº 10.438, de 26 de abril de 2002; revoga as Leis nºs 6.662, de 25 de junho de 1979, 8.657, de 21 de maio de 1993, e os Decretos-Lei nºs 2.032, de 9 de junho de 1983, e 2.369, de 11 de novembro de 1987; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12810-2013",
@@ -12238,7 +12463,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 2º, 32 e 33 da Lei nº 10.257, de 10 de julho de 2001 - Estatuto da Cidade.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12846-2013",
@@ -12276,7 +12502,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art2_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12858-2013",
@@ -12300,7 +12527,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, com o objetivo de incentivar a economia no consumo de água.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-12873-2013",
@@ -12362,7 +12590,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 25 da Lei nº 9.605, de 12 de fevereiro de 1998, que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente e dá outras providências, para determinar que animais apreendidos sejam libertados prioritariamente em seu habitat e estabelecer condições necessárias ao bem-estar desses animais.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13089-2015",
@@ -12577,7 +12806,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 12.096, de 24 de novembro de 2009, a Lei nº 12.844, de 19 de julho de 2013, a Lei nº 12.651, de 25 de maio de 2012, e a Lei nº 10.177, de 12 de janeiro de 2001.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13303-2016",
@@ -12621,7 +12851,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, determinando a manutenção preventiva das redes de drenagem pluvial.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13311-2016",
@@ -12645,7 +12876,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, para tornar obrigatória a medição individualizada do consumo hídrico nas novas edificações condominiais.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13329-2016",
@@ -12657,7 +12889,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, para criar o Regime Especial de Incentivos para o Desenvolvimento do Saneamento Básico - REISB, com o objetivo de estimular a pessoa jurídica prestadora de serviços públicos de saneamento básico a aumentar seu volume de investimentos, por meio da concessão de créditos relativos à contribuição para o Programa de Integração Social - PIS e para o Programa de Formação do Patrimônio do Servidor Público - PASEP e à Contribuição para Financiamento da Seguridade Social - COFINS.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13342-2016",
@@ -12727,7 +12960,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 2º da Lei nº 9.433, de 8 de janeiro de 1997, que institui a Política Nacional de Recursos Hídricos, para incluir o aproveitamento de águas pluviais como um de seus objetivos.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13575-2017",
@@ -12739,7 +12973,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria a Agência Nacional de Mineração (ANM); extingue o Departamento Nacional de Produção Mineral (DNPM); altera as Leis nºs 11.046, de 27 de dezembro de 2004, e 10.826, de 22 de dezembro de 2003; e revoga a Lei nº 8.876, de 2 de maio de 1994, e dispositivos do Decreto-Lei nº 227, de 28 de fevereiro de 1967 (Código de Mineração).",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13590-2018",
@@ -12763,7 +12998,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera as Leis nºs 11.516, de 28 de agosto de 2007, 7.957, de 20 de dezembro de 1989, e 9.985, de 18 de julho de 2000, para dispor sobre a destinação e a aplicação dos recursos de compensação ambiental e sobre a contratação de pessoal por tempo determinado pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) e pelo Instituto Chico Mendes de Conservação da Biodiversidade (Instituto Chico Mendes).",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13675-2018",
@@ -12787,7 +13023,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para instituir diretriz de política urbana que visa a garantir condições condignas de acessibilidade, utilização e conforto nas dependências internas das edificações urbanas, inclusive nas destinadas à moradia e ao serviço dos trabalhadores domésticos.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13709-2018",
@@ -12914,7 +13151,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art3_cpt_inc1_alib"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13874-2019",
@@ -12940,7 +13178,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13894-2019",
@@ -12964,7 +13203,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Atualiza o marco legal do saneamento básico e altera a Lei nº 9.984, de 17 de julho de 2000, para atribuir à Agência Nacional de Águas e Saneamento Básico (ANA) competência para editar normas de referência sobre o serviço de saneamento, a Lei nº 10.768, de 19 de novembro de 2003, para alterar o nome e as atribuições do cargo de Especialista em Recursos Hídricos, a Lei nº 11.107, de 6 de abril de 2005, para vedar a prestação por contrato de programa dos serviços públicos de que trata o art. 175 da Constituição Federal, a Lei nº 11.445, de 5 de janeiro de 2007, para aprimorar as condições estruturais do saneamento básico no País, a Lei nº 12.305, de 2 de agosto de 2010, para tratar dos prazos para a disposição final ambientalmente adequada dos rejeitos, a Lei nº 13.089, de 12 de janeiro de 2015 (Estatuto da Metrópole), para estender seu âmbito de aplicação às microrregiões, e a Lei nº 13.529, de 4 de dezembro de 2017, para autorizar a União a participar de fundo com a finalidade exclusiva de financiar serviços técnicos especializados.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14063-2020",
@@ -12993,7 +13233,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para aumentar as penas cominadas ao crime de maus-tratos aos animais quando se tratar de cão ou gato.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14066-2020",
@@ -13005,7 +13246,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 12.334, de 20 de setembro de 2010, que estabelece a Política Nacional de Segurança de Barragens (PNSB), a Lei nº 7.797, de 10 de julho de 1989, que cria o Fundo Nacional do Meio Ambiente (FNMA), a Lei nº 9.433, de 8 de janeiro de 1997, que institui a Política Nacional de Recursos Hídricos, e o Decreto-Lei nº 227, de 28 de fevereiro de 1967 (Código de Mineração).",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14118-2021",
@@ -13177,7 +13419,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera as Leis nºs 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa, 11.952, de 25 de junho de 2009, que dispõe sobre regularização fundiária em terras da União, e 6.766, de 19 de dezembro de 1979, que dispõe sobre o parcelamento do solo urbano, para dispor sobre as áreas de preservação permanente no entorno de cursos d'água em áreas urbanas consolidadas.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14341-2022",
@@ -13225,7 +13468,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 9.795, de 27 de abril de 1999, que dispõe sobre a Política Nacional de Educação Ambiental, para instituir a Campanha Junho Verde.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14406-2022",
@@ -13237,7 +13481,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa, e o Decreto-Lei nº 917, de 8 de outubro de 1969, que dispõe sobre o emprego da aviação agrícola no País, para incluir o uso da aviação agrícola nas diretrizes e políticas governamentais de combate a incêndios florestais.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14462-2022",
@@ -13261,7 +13506,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para estabelecer medidas de prevenção a desperdícios, de aproveitamento das águas de chuva e de reúso não potável das águas cinzas.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14595-2023",
@@ -13273,7 +13519,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, de forma a regulamentar prazos e condições para a adesão ao Programa de Regularização Ambiental (PRA), e a Lei nº 11.428, de 22 de dezembro de 2006.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14601-2023",
@@ -13326,7 +13573,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera as Leis nºs 12.651, de 25 de maio de 2012, e 14.119, de 13 de janeiro de 2021, para disciplinar a intervenção e a implantação de instalações necessárias à recuperação e à proteção de nascentes.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14662-2023",
@@ -13434,7 +13682,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para exigir análise de mobilidade urbana nos estudos prévios de impacto de vizinhança.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14850-2024",
@@ -13465,7 +13714,8 @@ window.CATALOGO_NORMAS = [
 "modelagem atmosférica": "art2_cpt_inc16",
 "monitoramento da qualidade do ar": "art2_cpt_inc17",
 "controle social": "art2_cpt_inc18"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14876-2024",
@@ -13477,7 +13727,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a descrição do Código 20 do Anexo VIII da Lei nº 6.938, de 31 de agosto de 1981, acrescido pela Lei nº 10.165, de 27 de dezembro de 2000, para excluir a silvicultura do rol de atividades potencialmente poluidoras e utilizadoras de recursos ambientais.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14879-2024",
@@ -13501,7 +13752,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece diretrizes para a elaboração de planos de adaptação aÌ mudança do clima; altera a Lei nº 12.114, de 9 de dezembro de 2009; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14926-2024",
@@ -13513,7 +13765,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 9.795, de 27 de abril de 1999, para assegurar atenção às mudanças do clima, à proteção da biodiversidade e aos riscos e vulnerabilidades a desastres socioambientais no âmbito da Política Nacional de Educação Ambiental.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14932-2024",
@@ -13525,7 +13778,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta § 5º ao art. 29 da Lei nº 12.651, de 25 de maio de 2012 (Código Florestal), para autorizar a apresentação do Cadastro Ambiental Rural (CAR) para fins de apuração da área tributável de imóvel rural; e revoga o § 1º do art. 17-O da Lei nº 6.938, de 31 de agosto de 1981, para retirar o caráter obrigatório da utilização do Ato Declaratório Ambiental (ADA) para efeito de redução do valor a pagar do Imposto sobre a Propriedade Territorial Rural (ITR).",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14939-2024",
@@ -13562,7 +13816,8 @@ window.CATALOGO_NORMAS = [
 "plano operativo de prevenção e combate aos incêndios florestais": "art2_cpt_inc10",
 "manejo integrado do fogo": "art2_cpt_inc11",
 "autorização por adesão e compromisso": "art2_cpt_inc12"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14976-2024",
@@ -13586,7 +13841,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, para conferir publicidade a documentos referentes à regulação e à fiscalização dos serviços públicos de saneamento básico, bem como aos direitos e deveres dos usuários e prestadores, e para instituir como direito da população o acesso a relatórios periódicos sobre o nível dos reservatórios de água para abastecimento público e a outros dados relativos à segurança hídrica.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15022-2024",
@@ -13617,7 +13873,8 @@ window.CATALOGO_NORMAS = [
 "substância química em desenvolvimento ou destinada à pesquisa": "art2_cpt_inc17",
 "uso recomendado da substância química": "art2_cpt_inc18",
 "utilizador a jusante": "art2_cpt_inc19"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15042-2024",
@@ -13663,7 +13920,8 @@ window.CATALOGO_NORMAS = [
 "reversão de remoções": "art2_cpt_inc32",
 "tonelada de dióxido de carbono equivalente (tco2e)": "art2_cpt_inc33",
 "vazamento de emissões": "art2_cpt_inc35"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15070-2024",
@@ -13692,7 +13950,8 @@ window.CATALOGO_NORMAS = [
 "revalidação": "art2_cpt_inc14",
 "titular do registro": "art2_cpt_inc15",
 "unidade de produção de bioinsumos para uso próprio": "art2_cpt_inc16"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15081-2024",
@@ -13716,7 +13975,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 12.305, de 2 de agosto de 2010 (Lei de Resíduos Sólidos), para proibir a importação de resíduos sólidos e de rejeitos, ressalvados os casos que especifica.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15109-2025",
@@ -13740,7 +14000,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para prever a possibilidade de emprego de recursos públicos em serviços de drenagem e manejo de águas urbanas em condições emergenciais.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15150-2025",
@@ -13752,7 +14013,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, que \\\"dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente\\\", para proibir a realização de tatuagens e a colocação de piercings em cães e gatos, com fins estéticos.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15164-2025",
@@ -13881,7 +14143,8 @@ window.CATALOGO_NORMAS = [
 "utilidade-publica": "",
 "validade": "",
 "zona-amortecimento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15210-2025",
@@ -13917,7 +14180,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Moderniza o marco regulatório do setor elétrico para promover a modicidade tarifária e a segurança energética, estabelece as diretrizes para a regulamentação da atividade de armazenamento de energia elétrica, prevê medidas para facilitar a comercialização do gás natural da União, cria incentivo para sistemas de armazenamento de energia em baterias, altera a Lei nº 8.429, de 2 de junho de 1992, a Lei nº 9.074, de 7 de julho de 1995, a Lei nº 9.427, de 26 de dezembro de 1996, a Lei nº 9.433, de 8 de janeiro de 1997, a Lei nº 9.478, de 6 de agosto de 1997, a Lei nº 9.648, de 27 de maio de 1998, a Lei nº 9.991, de 24 de julho de 2000, a Lei nº 10.438, de 26 de abril de 2002, a Lei nº 10.847, de 15 de março de 2004, a Lei nº 10.848, de 15 de março de 2004, a Lei nº 11.488, de 15 de junho de 2007, a Lei nº 12.111, de 9 de dezembro de 2009, a Lei nº 12.304, de 2 de agosto de 2010, a Lei nº 12.351, de 22 de dezembro de 2010, a Lei nº 12.783, de 11 de janeiro de 2013, a Lei nº 13.203, de 8 de dezembro de 2015, a Lei nº 14.182, de 12 de julho de 2021, a Lei nº 14.300, de 6 de janeiro de 2022, a Lei nº 14.990, de 27 de setembro de 2024, a Lei nº 15.190, de 8 de agosto de 2025, e a Lei nº 15.235, de 8 de outubro de 2025, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15300-2025",
@@ -13942,7 +14206,8 @@ window.CATALOGO_NORMAS = [
 "prazo": "",
 "prioridade": "",
 "via-urbana": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15333-2026",
@@ -13954,7 +14219,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para incluir diretriz de política urbana relativa à construção, instalação, sinalização, higienização e conservação de equipamentos de uso coletivo.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15355-2026",
@@ -13966,7 +14232,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Política de Acolhimento e Manejo de Animais Resgatados (Amar); e altera as Leis nºs 9.605, de 12 de fevereiro de 1998, 12.334, de 20 de setembro de 2010, e 12.340, de 1º de dezembro de 2010.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15432-2026",
@@ -14000,7 +14267,8 @@ window.CATALOGO_NORMAS = [
 "transição energética do transporte público coletivo": "art6_cpt_inc19",
 "retorno social do transporte público coletivo": "art6_cpt_inc20",
 "transporte de média e alta capacidade": "art6_cpt_inc21"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15471-2026",
@@ -14064,7 +14332,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre princípios e diretrizes para a formulação e a implementação de políticas públicas para a efetivação, com absoluta prioridade, do direito da criança e do adolescente à natureza; e altera a Lei nº 6.938, de 31 de agosto de 1981, a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 12.187, de 29 de dezembro de 2009.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-2004-1953",
@@ -14186,7 +14455,8 @@ window.CATALOGO_NORMAS = [
 "incluido": "art1_par2",
 "redacao-alterada": "art1_par2_inc4_alib",
 "revogado": "art5_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-4947-1966",
@@ -14240,7 +14510,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art5_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-5315-1967",
@@ -14264,7 +14535,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece penalidades para embarcações e terminais marítimos ou fluviais que lançarem detritos ou óleo em águas brasileiras, e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-5478-1968",
@@ -14302,7 +14574,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Sistema Nacional de Cadastro Rural e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-5869-1973",
@@ -14330,7 +14603,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta alínea ao artigo 26, da Lei nº ;4.771, de 15 de setembro de 1965, que institui o novo Código Florestal.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-5925-1973",
@@ -14370,7 +14644,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art2_cpt_inc4_alid"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-6246-1975",
@@ -14490,7 +14765,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre as tarifas dos serviços públicos de saneamento básico, e dá   outras providências.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-6535-1978",
@@ -14502,7 +14778,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta dispositivo ao art. 2º da Lei nº 4771, de 15 de setembro de 1965, que institui o novo Código Florestal.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-6567-1978",
@@ -14516,7 +14793,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art12_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-6745-1979",
@@ -14566,7 +14844,8 @@ window.CATALOGO_NORMAS = [
 "sistema-drenagem": "",
 "incluido": "art2_par3",
 "redacao-alterada": "art2_par5"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-6771-1980",
@@ -14602,7 +14881,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre as diretrizes básicas para o zoneamento industrial nas áreas críticas de poluição, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-6820-1980",
@@ -14722,7 +15002,8 @@ window.CATALOGO_NORMAS = [
 "tratamento-residuo": "",
 "unidade-conservacao": "",
 "vistoria": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-6994-1982",
@@ -14794,7 +15075,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a ação civil pública de responsabilidade por danos causados ao meio ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico (VETADO) e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-7359-1985",
@@ -14856,7 +15138,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Plano Nacional de Gerenciamento Costeiro e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-7689-1988",
@@ -14894,7 +15177,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a extinção de órgão e de entidade autárquica, cria o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-7754-1989",
@@ -14906,7 +15190,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece medidas para proteção das florestas existentes nas nascentes dos rios e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-7797-1989",
@@ -14920,7 +15205,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art2_par1u"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-7802-1989",
@@ -14934,7 +15220,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "componentes": "art2_cpt_inc2"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-7803-1989",
@@ -14946,7 +15233,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a redação da Lei nº 4.771, de 15 de setembro de 1965, e revoga as Leis nºs 6.535, de 15 de junho de 1978, e 7.511, de 7 de julho de 1986.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-7844-1989",
@@ -14972,7 +15260,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art2_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-8001-1990",
@@ -14986,7 +15275,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art2_par1"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-8005-1990",
@@ -15004,7 +15294,8 @@ window.CATALOGO_NORMAS = [
 "multa": "",
 "parcelamento-solo": "",
 "taxa-licenciamento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-8022-1990",
@@ -15030,7 +15321,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art14_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-8036-1990",
@@ -15631,7 +15923,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera dispositivos do Decreto-lei n° 227, de 28 de fevereiro de 1967, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-9393-1996",
@@ -15708,7 +16001,8 @@ window.CATALOGO_NORMAS = [
 "uso-solo": "",
 "validade": "",
 "zona-costeira": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-9462-1997",
@@ -15868,7 +16162,8 @@ window.CATALOGO_NORMAS = [
 "termo-compromisso": "",
 "unidade-conservacao": "",
 "uso-solo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-9648-1998",
@@ -15975,7 +16270,8 @@ window.CATALOGO_NORMAS = [
 "sisnama": "",
 "turismo": "",
 "unidade-conservacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-9827-1999",
@@ -15987,7 +16283,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta parágrafo único ao art. 2º do Decreto-Lei nº 227, de 28 de fevereiro de 1967, com a redação dada pela Lei nº 9.314, de 14 de novembro de 1996.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-9841-1999",
@@ -16049,7 +16346,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Taxa de Serviços Administrativos - TSA, em favor da Superintendência da Zona Franca de Manaus - Suframa, estabelece preços a serem cobrados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama, cria a Taxa de Fiscalização Ambiental - TFA, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-9966-2000",
@@ -16086,7 +16384,8 @@ window.CATALOGO_NORMAS = [
 "autoridade marítima": "art2_cpt_inc22",
 "autoridade portuária": "art2_cpt_inc23",
 "órgão regulador da indústria do petróleo": "art2_cpt_inc24"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-9972-2000",
@@ -16100,7 +16399,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art9_cpt"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-9974-2000",
@@ -16112,7 +16412,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 7.802, de 11 de julho de 1989, que dispõe sobre a pesquisa, a experimentação, a produção, a embalagem e rotulagem, o transporte, o armazenamento, a comercialização, a propaganda comercial, a utilização, a importação, a exportação, o destino final dos resíduos e embalagens, o registro, a classificação, o controle, a inspeção e a fiscalização de agrotóxicos, seus componentes e afins, e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-9984-2000",
@@ -16126,7 +16427,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "revogado": "art4_par2"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-9985-2000",
@@ -16165,7 +16467,8 @@ window.CATALOGO_NORMAS = [
 "turismo": "",
 "unidade-conservacao": "",
 "zona-amortecimento": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "medida-provisoria-1070-2021",

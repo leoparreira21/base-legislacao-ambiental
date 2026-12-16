@@ -929,6 +929,39 @@ def item_catalogo(arquivo, fm):
             'situacao': fm.get('situacao', ''), 'apelidos': apelidos}
 
 
+def leis_decretos_ambientais(fms):
+    """Leis e decretos ambientais (botões "Leis ambientais" e "Decretos ambientais" da biblioteca).
+    Regra em consultas/normas-ambientais.json: termos na norma/ementa/apelidos, ou herança quando
+    todas as normas da base que ela altera ou regulamenta são ambientais; mais incluir/excluir."""
+    import unicodedata
+    cfg = json.loads((RAIZ / 'consultas' / 'normas-ambientais.json').read_text(encoding='utf-8'))
+    tipos = set(cfg['tipos'])
+    sem_acento = lambda t: re.sub(r'\s+', ' ', unicodedata.normalize('NFD', t).encode('ascii', 'ignore').decode().lower())
+    termos = [re.compile(t) for t in cfg['termos']]
+    alvo = {a: fm for a, fm in fms.items() if fm.get('tipo', '').strip() in tipos}
+    # outras categorias ambientais (resoluções, portarias, INs de órgão ambiental): pelo nome do arquivo
+    pref = ('resolucao-conama-', 'resolucao-cema-', 'resolucao-cerh-', 'resolucao-sedest-', 'resolucao-sema-',
+            'resolucao-conjunta-', 'portaria-iat-', 'portaria-iap-', 'portaria-ibama-', 'portaria-mma-',
+            'instrucao-normativa-iat-', 'instrucao-normativa-iap-', 'instrucao-normativa-ibama-')
+    amb = set()
+    for a, fm in alvo.items():
+        txt = sem_acento(' '.join([fm.get('norma', ''), fm.get('ementa', ''), fm.get('nomes_alternativos', '')]))
+        if any(t.search(txt) for t in termos):
+            amb.add(a)
+    refs = lambda v: [r for r in re.findall(r'\[\[([^\]|#]+)', v or '') if r in fms]
+    mudou = True
+    while mudou:
+        mudou = False
+        for a, fm in alvo.items():
+            if a in amb:
+                continue
+            rs = refs(fm.get('altera')) + refs(fm.get('regulamenta'))
+            if rs and all(r in amb or r.startswith(pref) for r in rs):
+                amb.add(a)
+                mudou = True
+    return (amb | set(cfg['incluir'])) - set(cfg['excluir'])
+
+
 def arquivos():
     lista = []
     for pasta in PASTAS:
@@ -1000,7 +1033,7 @@ def main():
         por_mae.setdefault(mae, []).append((f, corpo))
 
     nomes = {f.stem: ler_frontmatter(f.read_text(encoding='utf-8'))[0].get('norma', f.stem) for f in paginas}
-    itens, catalogo = [], []
+    itens, catalogo, fms = [], [], {}
     for f in paginas:
         fm, corpo = ler_frontmatter(f.read_text(encoding='utf-8'))
         conv = Conversor(existentes, f.stem, f.parent, saida, anexos)
@@ -1017,6 +1050,7 @@ def main():
             itens.append((f.stem, fm.get('norma') or f.stem, fm.get('ementa', '')))
         if f.parent.name != 'comentarios':
             catalogo.append({**item_catalogo(f.stem, fm), 'temas': temas_norma(fm, corpo)})
+            fms[f.stem] = fm
     # apaga páginas que não existem mais (normas que saíram da base, anexos agora dentro da norma)
     for velho in saida.glob('*.html'):
         if velho.stem not in existentes and velho.name != 'index.html':
@@ -1024,6 +1058,10 @@ def main():
     (saida / 'index.html').write_text(indice(itens), encoding='utf-8')
     # catálogo da biblioteca (site/biblioteca.html): uma entrada por página de norma.
     # Em .js (não .json) para a biblioteca abrir também direto do disco (file://), onde fetch falha.
+    ambientais = leis_decretos_ambientais(fms)
+    for c in catalogo:
+        if c['arquivo'] in ambientais:
+            c['ambiental'] = True
     dados = json.dumps(sorted(catalogo, key=lambda c: c['arquivo']), ensure_ascii=False, indent=0)
     (saida / 'catalogo.js').write_text(f'window.CATALOGO_NORMAS = {dados};\n', encoding='utf-8')
     (saida / 'catalogo.json').unlink(missing_ok=True)

@@ -1,13 +1,16 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { type ReactNode, useEffect, useMemo, useRef, useState } from 'react'
 import { Input } from '@/components/ui/input'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import { ArrowLeft, ArrowUp, ExternalLink, Search, TextSearch, X } from 'lucide-react'
+import { ArrowLeft, ArrowUp, ChevronDown, ExternalLink, Leaf, Search, TextSearch, X } from 'lucide-react'
 import MapaTemas from './MapaTemas'
 import ConsultaSQL, { apiDisponivel } from './ConsultaSQL'
 import LocalizadorOcorrencias from './LocalizadorOcorrencias'
 import type { ConsultaPublicada } from './consulta'
 import logo from 'data-url:./assets/amblegis-logo-512.png'
+// LazyMotion + domMax carrega tudo junto: o `motion` padrão buscaria o recurso de layout
+// num arquivo à parte, que não existe na biblioteca de arquivo único.
+import { AnimatePresence, LayoutGroup, LazyMotion, MotionConfig, domMax, m as motion } from 'motion/react'
 
 type Norma = {
   arquivo: string
@@ -20,6 +23,7 @@ type Norma = {
   situacao: string
   temas?: Record<string, string>
   apelidos: string[]
+  ambiental?: boolean
 }
 
 declare global {
@@ -33,8 +37,13 @@ let PASTA = PASTAS[0]
 
 const TIPOS: [string, string][] = [
   ['constituicao', 'Constituição'],
+  ['emenda-constitucional', 'Emendas constitucionais'],
+  ['emenda-constitucional-revisao', 'Emendas constitucionais de revisão'],
   ['lei-complementar', 'Leis complementares'],
   ['lei', 'Leis'],
+  ['decreto-lei', 'Decretos-leis'],
+  ['medida-provisoria', 'Medidas provisórias'],
+  ['decreto-legislativo', 'Decretos legislativos'],
   ['decreto', 'Decretos'],
   ['resolucao', 'Resoluções'],
   ['rdc', 'RDCs (Anvisa)'],
@@ -45,9 +54,47 @@ const TIPOS: [string, string][] = [
   ['resolucao-conjunta', 'Resoluções conjuntas'],
 ]
 const nomeTipo = (t: string) => TIPOS.find(([k]) => k === t)?.[1] ?? t
-const ordemTipo = (t: string) => {
-  const i = TIPOS.findIndex(([k]) => k === t)
-  return i < 0 ? 99 : i
+
+// Categorias ambientais: reconhecidas pelo início do nome do arquivo (órgão no padrão de nomes
+// do README), não pelo campo "orgao", que varia de grafia. Ordem = ordem dos botões e da lista.
+const AMBIENTAIS: [string, string, string[]][] = [
+  // leis e decretos: pelo campo "ambiental" do catálogo (regra em consultas/normas-ambientais.json)
+  ['amb:leis', 'Leis ambientais', []],
+  ['amb:decretos', 'Decretos ambientais', []],
+  ['amb:conama', 'Resoluções CONAMA', ['resolucao-conama-']],
+  ['amb:portaria-ibama', 'Portarias IBAMA', ['portaria-ibama-']],
+  ['amb:in-ibama', 'Instruções normativas IBAMA', ['instrucao-normativa-ibama-']],
+  ['amb:portaria-mma', 'Portarias MMA', ['portaria-mma-']],
+  ['amb:cema', 'Resoluções CEMA', ['resolucao-cema-']],
+  ['amb:cerh', 'Resoluções CERH', ['resolucao-cerh-']],
+  ['amb:sedest', 'Resoluções SEDEST', ['resolucao-sedest-']],
+  ['amb:sema', 'Resoluções SEMA', ['resolucao-sema-']],
+  ['amb:portaria-iat', 'Portarias IAT/IAP', ['portaria-iat-', 'portaria-iap-', 'portaria-aguasparana-']],
+  ['amb:in-iat', 'Instruções normativas IAT/IAP', ['instrucao-normativa-iat-', 'instrucao-normativa-iap-']],
+  ['amb:conjunta', 'Resoluções conjuntas', ['resolucao-conjunta-']],
+]
+const DICA_CATEGORIA: Record<string, string> = {
+  'amb:leis': 'Leis, leis complementares e decretos-leis de matéria ambiental',
+  'amb:decretos': 'Decretos de matéria ambiental',
+  'amb:portaria-iat': 'Inclui as portarias do IAP e do AguasParaná, sucedidos pelo IAT',
+  'amb:in-iat': 'Inclui as instruções normativas do IAP, antecessor do IAT',
+  'amb:sema': 'Secretaria de Estado do Meio Ambiente, antecessora da SEDEST',
+  'amb:cerh': 'Conselho Estadual de Recursos Hídricos',
+}
+const ehAmbiental = (c: string) => c.startsWith('amb:')
+// categoria da norma: a ambiental, se houver; senão o tipo (vai para "Outras normas")
+const LEIS = ['lei', 'lei-complementar', 'decreto-lei']
+const categoria = (n: { arquivo: string; tipo: string; ambiental?: boolean }) => {
+  if (n.ambiental && LEIS.includes(n.tipo)) return 'amb:leis'
+  if (n.ambiental && n.tipo === 'decreto') return 'amb:decretos'
+  return AMBIENTAIS.find(([, , ps]) => ps.some((p) => n.arquivo.startsWith(p)))?.[0] ?? n.tipo
+}
+const nomeCategoria = (c: string) => AMBIENTAIS.find(([k]) => k === c)?.[1] ?? nomeTipo(c)
+const ordemCategoria = (c: string) => {
+  const a = AMBIENTAIS.findIndex(([k]) => k === c)
+  if (a >= 0) return a
+  const i = TIPOS.findIndex(([k]) => k === c)
+  return 100 + (i < 0 ? 99 : i)
 }
 
 // sem acento, minúsculas, "6.938" = "6938"
@@ -88,6 +135,72 @@ async function carregarCatalogo(): Promise<Norma[]> {
 
 const seletor = 'h-8 w-full rounded-md border bg-card px-2 text-xs text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring'
 
+// Movimento dos botões de categoria (Motion): surgem crescendo, somem encolhendo,
+// e os vizinhos deslizam para o lugar (layout). Com "reduzir movimento" no sistema, só esmaecem.
+const MOLA = { type: 'spring', stiffness: 520, damping: 38, mass: 0.7 } as const
+const SURGIR = {
+  layout: true,
+  initial: { opacity: 0, scale: 0.6, filter: 'blur(4px)' },
+  animate: { opacity: 1, scale: 1, filter: 'blur(0px)' },
+  exit: { opacity: 0, scale: 0.6, filter: 'blur(4px)', transition: { duration: 0.16, ease: 'easeIn' } },
+  transition: MOLA,
+} as const
+
+// número que rola quando muda (troca de esfera ou situação)
+// Anima a altura real do bloco dos filtros (não só a aparência), para a lista de normas
+// abaixo deslizar junto quando botões somem ou aparecem.
+function AlturaAnimada({ children }: { children: ReactNode }) {
+  const dentro = useRef<HTMLDivElement>(null)
+  const [altura, setAltura] = useState<number | 'auto'>('auto')
+  useEffect(() => {
+    const el = dentro.current
+    if (!el) return
+    const ro = new ResizeObserver(() => setAltura(el.offsetHeight))
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [])
+  return (
+    <motion.div initial={false} animate={{ height: altura }} transition={{ type: 'spring', stiffness: 380, damping: 40 }} className="-mx-1 overflow-hidden">
+      <div ref={dentro} className="px-1 py-px">{children}</div>
+    </motion.div>
+  )
+}
+
+function Contagem({ valor }: { valor: number }) {
+  return (
+    <span className="relative inline-flex overflow-hidden align-bottom tabular-nums opacity-70">
+      <AnimatePresence mode="popLayout" initial={false}>
+        <motion.span key={valor} initial={{ y: '-100%', opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: '100%', opacity: 0 }} transition={{ duration: 0.22 }}>
+          {valor}
+        </motion.span>
+      </AnimatePresence>
+    </span>
+  )
+}
+
+function BotaoCategoria({ rotulo, dica, contagem, ativo, destaque, alternar, indice = 0 }: {
+  rotulo: string; dica?: string; contagem: number; ativo: boolean; destaque?: boolean; alternar: () => void; indice?: number
+}) {
+  const base = destaque ? 'bg-card' : ''
+  return (
+    <motion.button
+      {...SURGIR}
+      transition={{ ...MOLA, delay: Math.min(indice, 12) * 0.018 }}
+      whileTap={{ scale: 0.94 }}
+      aria-pressed={ativo}
+      title={dica}
+      onClick={alternar}
+      className={`rounded-full border px-2.5 py-0.5 text-xs transition-colors ${
+        ativo
+          ? destaque ? 'border-primary bg-primary font-semibold text-primary-foreground' : 'border-primary bg-accent font-semibold text-accent-foreground'
+          : `${base} text-muted-foreground hover:border-primary hover:text-foreground`
+      }`}
+    >
+      {rotulo} <Contagem valor={contagem} />
+    </motion.button>
+  )
+}
+
 export default function App() {
   const [normas, setNormas] = useState<Norma[] | null>(null)
   const [erro, setErro] = useState('')
@@ -95,6 +208,7 @@ export default function App() {
   const [esfera, setEsfera] = useState<'todas' | 'federal' | 'estadual'>('todas')
   const [situacao, setSituacao] = useState<'todas' | 'vigente' | 'revogada'>('todas')
   const [tipos, setTipos] = useState<string[]>([])
+  const [outrasAbertas, setOutrasAbertas] = useState(false)
   const [sel, setSel] = useState(lerHash)
   // endereço pedido ao leitor; muda só por escolha na lista ou no endereço da página,
   // não quando o leitor segue um link interno (senão recarregaria o documento)
@@ -179,9 +293,23 @@ export default function App() {
 
   const presentesTipos = useMemo(() => {
     const c = new Map<string, number>()
-    normas?.forEach((n) => c.set(n.tipo, (c.get(n.tipo) ?? 0) + 1))
-    return [...c.entries()].sort((a, b) => ordemTipo(a[0]) - ordemTipo(b[0]))
-  }, [normas])
+    // conta só as normas da esfera e da situação escolhidas: categoria sem norma não vira botão
+    normas?.forEach((n) => {
+      if (esfera !== 'todas' && n.esfera !== esfera) return
+      if (situacao !== 'todas' && n.situacao !== situacao) return
+      const k = categoria(n)
+      c.set(k, (c.get(k) ?? 0) + 1)
+    })
+    return [...c.entries()].sort((a, b) => ordemCategoria(a[0]) - ordemCategoria(b[0]))
+  }, [normas, esfera, situacao])
+  // categoria marcada cujo botão sumiu (troca de esfera ou situação) deixa de filtrar
+  useEffect(() => {
+    if (!normas) return
+    const visiveis = new Set(presentesTipos.map(([t]) => t))
+    if (tipos.some((t) => !visiveis.has(t))) setTipos(tipos.filter((t) => visiveis.has(t)))
+  }, [presentesTipos]) // eslint-disable-line react-hooks/exhaustive-deps
+  const outrasTotal = presentesTipos.filter(([t]) => !ehAmbiental(t)).reduce((s, [, c]) => s + c, 0)
+  useEffect(() => { if (normas && !outrasTotal) setOutrasAbertas(false) }, [normas, outrasTotal])
 
   const filtradas = useMemo(() => {
     if (!normas) return []
@@ -189,7 +317,7 @@ export default function App() {
     return normas.filter((n) => {
       if (esfera !== 'todas' && n.esfera !== esfera) return false
       if (situacao !== 'todas' && n.situacao !== situacao) return false
-      if (tipos.length && !tipos.includes(n.tipo)) return false
+      if (tipos.length && !tipos.includes(categoria(n))) return false
       if (!termos.length) return true
       const alvo = normalizar([n.norma, n.arquivo, n.ementa, n.orgao, ...n.apelidos].join(' '))
       return termos.every((t) => alvo.includes(t))
@@ -198,9 +326,9 @@ export default function App() {
 
   const grupos = useMemo(() => {
     const g = new Map<string, Norma[]>()
-    filtradas.forEach((n) => g.set(n.tipo, [...(g.get(n.tipo) ?? []), n]))
+    filtradas.forEach((n) => { const k = categoria(n); g.set(k, [...(g.get(k) ?? []), n]) })
     return [...g.entries()]
-      .sort((a, b) => ordemTipo(a[0]) - ordemTipo(b[0]))
+      .sort((a, b) => ordemCategoria(a[0]) - ordemCategoria(b[0]))
       .map(([t, ns]) => [t, ns.sort((a, b) => (b.ano ?? 0) - (a.ano ?? 0) || numero(b) - numero(a))] as const)
   }, [filtradas])
 
@@ -348,31 +476,84 @@ export default function App() {
               <option value="revogada">Revogadas</option>
             </select>
           </div>
-          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Tipo de norma">
-            {presentesTipos.map(([t, c]) => {
-              const on = tipos.includes(t)
-              return (
-                <button
-                  key={t}
-                  aria-pressed={on}
-                  onClick={() => setTipos(on ? tipos.filter((x) => x !== t) : [...tipos, t])}
-                  className={`rounded-full border px-2.5 py-0.5 text-xs transition-colors ${
-                    on ? 'border-primary bg-accent font-semibold text-accent-foreground' : 'text-muted-foreground hover:border-primary hover:text-foreground'
-                  }`}
+          <LazyMotion features={domMax} strict>
+          <MotionConfig reducedMotion="user">
+          <LayoutGroup>
+          <AlturaAnimada>
+          <div className="space-y-1.5">
+            <motion.div layout role="group" aria-labelledby="rotulo-ambiental" className="rounded-lg border border-primary/20 bg-accent/80 p-2" transition={MOLA}>
+              <motion.p layout="position" id="rotulo-ambiental" className="mb-1.5 flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:text-accent-foreground">
+                <Leaf className="h-3.5 w-3.5" aria-hidden /> Legislação ambiental
+              </motion.p>
+              <div className="relative flex flex-wrap gap-1.5">
+                <AnimatePresence initial={false}>
+                  {presentesTipos.filter(([t]) => ehAmbiental(t)).map(([t, c]) => (
+                    <BotaoCategoria key={t} rotulo={nomeCategoria(t)} dica={DICA_CATEGORIA[t]} contagem={c} ativo={tipos.includes(t)} destaque
+                      alternar={() => setTipos(tipos.includes(t) ? tipos.filter((x) => x !== t) : [...tipos, t])} />
+                  ))}
+                </AnimatePresence>
+              </div>
+            </motion.div>
+            <motion.div layout="position" className="relative flex flex-wrap items-center gap-1.5" transition={MOLA}>
+              <AnimatePresence mode="popLayout" initial={false}>
+                {outrasTotal > 0 && (
+                  <motion.button
+                    key="outras"
+                    {...SURGIR}
+                    aria-expanded={outrasAbertas}
+                    aria-controls="outras-normas"
+                    onClick={() => {
+                      // ao recolher, desfaz a seleção que ficaria escondida
+                      if (outrasAbertas) setTipos(tipos.filter(ehAmbiental))
+                      setOutrasAbertas(!outrasAbertas)
+                    }}
+                    className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs transition-colors ${
+                      outrasAbertas ? 'border-foreground/40 bg-secondary font-semibold text-foreground' : 'text-muted-foreground hover:border-primary hover:text-foreground'
+                    }`}
+                  >
+                    Outras normas{' '}
+                    <Contagem valor={outrasTotal} />
+                    <ChevronDown className={`h-3 w-3 transition-transform ${outrasAbertas ? 'rotate-180' : ''}`} aria-hidden />
+                  </motion.button>
+                )}
+                {filtrosAtivos ? (
+                  <motion.button
+                    key="limpar"
+                    {...SURGIR}
+                    onClick={() => { setQ(''); setEsfera('todas'); setSituacao('todas'); setTipos([]); setOutrasAbertas(false) }}
+                    className="px-1 text-xs text-primary underline-offset-2 hover:underline"
+                  >
+                    Limpar filtros
+                  </motion.button>
+                ) : null}
+              </AnimatePresence>
+            </motion.div>
+            <AnimatePresence initial={false}>
+              {outrasAbertas && (
+                <motion.div
+                  key="painel-outras"
+                  initial={{ height: 0, opacity: 0 }}
+                  animate={{ height: 'auto', opacity: 1 }}
+                  exit={{ height: 0, opacity: 0 }}
+                  transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+                  className="overflow-hidden"
                 >
-                  {nomeTipo(t)} <span className="tabular-nums opacity-70">{c}</span>
-                </button>
-              )
-            })}
-            {filtrosAtivos ? (
-              <button
-                onClick={() => { setQ(''); setEsfera('todas'); setSituacao('todas'); setTipos([]) }}
-                className="px-1 text-xs text-primary underline-offset-2 hover:underline"
-              >
-                Limpar filtros
-              </button>
-            ) : null}
+                  <motion.div layout id="outras-normas" role="group" aria-label="Outras normas" className="relative flex flex-wrap gap-1.5 rounded-lg border bg-secondary/50 p-2" transition={MOLA}>
+                    <AnimatePresence initial={false}>
+                      {presentesTipos.filter(([t]) => !ehAmbiental(t)).map(([t, c], k) => (
+                        <BotaoCategoria key={t} indice={k} rotulo={nomeCategoria(t)} contagem={c} ativo={tipos.includes(t)}
+                          alternar={() => setTipos(tipos.includes(t) ? tipos.filter((x) => x !== t) : [...tipos, t])} />
+                      ))}
+                    </AnimatePresence>
+                  </motion.div>
+                </motion.div>
+              )}
+            </AnimatePresence>
           </div>
+          </AlturaAnimada>
+          </LayoutGroup>
+          </MotionConfig>
+          </LazyMotion>
         </header>
 
         <nav className="md:min-h-0 md:flex-1 md:overflow-y-auto" aria-label="Normas">
@@ -388,7 +569,7 @@ export default function App() {
           {grupos.map(([t, ns]) => (
             <section key={t}>
               <h2 className="sticky top-0 z-10 border-b bg-background/95 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground backdrop-blur">
-                {nomeTipo(t)} · {ns.length}
+                {nomeCategoria(t)} · {ns.length}
               </h2>
               <ul>
                 {ns.map((n) => {
