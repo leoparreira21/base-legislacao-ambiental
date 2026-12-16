@@ -12,10 +12,10 @@ ementa: "Proíbe a pesca nas diferentes modalidades em águas continentais públ
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: ["[[portaria-iat-189-2020]]"]
+alterado_por: ["[[portaria-iat-189-2020]]", "[[portaria-iat-200-2020]]"]
 revoga: ["[[portaria-iat-157-2020]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-11959-2009]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-135-2018]]", "[[portaria-iat-157-2020]]", "[[portaria-iat-189-2020]]"]
+cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-11959-2009]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-135-2018]]", "[[portaria-iat-157-2020]]", "[[portaria-iat-189-2020]]", "[[portaria-iat-200-2020]]"]
 tags: [pesca, recursos-hidricos]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4469); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -75,6 +75,7 @@ Observação do conversor (não é texto normativo):
 | Norma | Dispositivo | Alteração |
 |---|---|---|
 | [[portaria-iat-189-2020#art1]] | Rio Ivaí e Rio Piquiri | Restabelecimento da pesca nesses dois rios |
+| [[portaria-iat-200-2020#art1]] | Nove rios do Paraná | Restabelecimento da pesca nos rios listados |
 
 ## Notas de transcrição {#notas-transcricao}
 

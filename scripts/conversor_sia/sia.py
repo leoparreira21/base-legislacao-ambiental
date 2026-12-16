@@ -775,7 +775,8 @@ def converter(item, forcar=False):
             if sl and sl != arquivo:
                 relacao.add(sl)
     for l in corpo_relacoes:
-        m = re.search(r'\balterar\s+(?:o|a)\s+(?:art(?:igo)?\.?|item|inciso|alínea|parágrafo)\s+.+?\s+da\s+', l, re.I)
+        m = re.search(r'\b(?:alterar|incluir|inserir|acrescentar)\s+(?:(?:o|a)\s+)?'
+                      r'(?:art(?:igo)?\.?|item|inciso|alínea|parágrafo)\s+.+?\s+da\s+', l, re.I)
         if m and (cit := RE_CIT.match(l, m.end())):
             sl = alvo_citacao(cit, pref)
             if sl and sl != arquivo:

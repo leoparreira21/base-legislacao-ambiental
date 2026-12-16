@@ -861,3 +861,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Editais anexos podem mencionar a revogação de autorizações individuais e citar as portarias de referência. A detecção de efeitos agora termina antes do primeiro título de anexo que segue uma assinatura identificada. Os editais das Portarias IAT 194/2022 e 196/2022 haviam gerado falsas revogações das Portarias 29/2022 e 51/2022.
 - A Portaria IAT 186/2022 alterou os arts. 7º e 14 da IAP 263/1998 e revogou dois parágrafos do art. 15 e o art. 26. Os dois incisos III da nova redação do art. 7º foram mantidos com âncoras distintas.
 - Os Anexos I e II da Portaria IAT 177/2025 foram conferidos nas tabelas do Diário Oficial. Nos Anexos III e IV, a transcrição conserva nomes e ordem, com a coluna de CPF disponível na publicação indicada nas notas.
+
+## Lote cx-028 do SIA
+
+- A extração das relações de alteração passou a reconhecer “incluir”, “inserir” e “acrescentar” antes de um dispositivo de outro ato. As Portarias IAT 204/2022 e 217/2022 incluem parágrafos únicos em portarias anteriores.
+- A Portaria IAT 203/2020 reproduz trechos do articulado da IAP 71/2018 dentro dos seus arts. 2º a 6º. A revisão local separa essas citações e conserva o articulado próprio sem duplicar numeração.
+- A Portaria IAT 225/2020 dá nova redação ao art. 3º da 221/2020 e também declara sua revogação. As duas fórmulas constam no Diário Oficial. A compilação conserva a redação dada e sinaliza a divergência.
+- A Portaria IAT 223/2025 substituiu a 177/2025 sobre pesca e apresentou, no Diário Oficial, os nomes abreviados e os CPFs mascarados dos Anexos III e IV. As máscaras e a grafia foram preservadas.

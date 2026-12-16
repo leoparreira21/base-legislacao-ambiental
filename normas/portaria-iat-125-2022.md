@@ -9,14 +9,14 @@ ano: 2022
 data_assinatura: 2022-05-06
 ementa: "Atualiza os prazos máximos do Manual Técnico de Outorgas (ementa descritiva do conversor)."
 situacao: vigente
-texto: "transcrição do PDF fornecido; relações conferidas no acervo em 2026-11-10"
 regulamenta: []
 regulamentado_por: []
 altera: ["[[portaria-aguasparana-46-2010]]"]
-alterado_por: []
+texto: compilado (atualizado até portaria-iat-226-2022)
+alterado_por: ["[[portaria-iat-226-2022]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-10700-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-estadual-9957-2014]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-20070-2019]]", "[[portaria-aguasparana-46-2010]]"]
+cita: ["[[decreto-estadual-10700-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-estadual-9957-2014]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-20070-2019]]", "[[portaria-aguasparana-46-2010]]", "[[portaria-iat-226-2022]]"]
 tags: [efluente, licenciamento-ambiental, outorga, prazo, prazo, recurso-hidrico, renovacao]
 fonte: "PDF fornecido: portaria IAT 125 2022.pdf; Sistema de Informações Ambientais / portal de legislação do Paraná (não substitui o Diário Oficial)."
 ---
@@ -95,8 +95,10 @@ RESOLVE
 
 ###### Art. 3º {#art3}
 
+Alterações: [[portaria-iat-226-2022#art1]].
 
-**Art. 3º, caput** {#art3_cpt} A vigência da outorga de direito de uso de recursos hídricos para concessionárias de serviços públicos, bem como suas renovações, não poderá ultrapassar o prazo do correspondente contrato de concessão, programa ou ato administrativo de autorização.
+
+**Art. 3º, caput** {#art3_cpt} A vigência da outorga de direito de uso de recursos hídricos para concessionárias de serviços públicos, bem como suas renovações, não poderá ultrapassar o prazo do correspondente ao contrato de concessão. #redacao-alterada
 
 ###### Art. 4º {#art4}
 
@@ -110,6 +112,12 @@ RESOLVE
 
 JOSÉ VOLNEI BISOGNIN Diretor-Presidente do Instituto Água e Terra
 
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iat-226-2022#art1]] | Art. 3º | Prazo máximo da outorga vinculado ao contrato de concessão |
+
 ## Notas de transcrição
 
 - Transcrição a partir do texto extraído do PDF fornecido. Cabeçalhos, rodapés e marcadores de página foram removidos; palavras partidas por mudança de linha/página foram reunidas. Grafia e redação originais preservadas.
@@ -117,3 +125,4 @@ JOSÉ VOLNEI BISOGNIN Diretor-Presidente do Instituto Água e Terra
 - A atualização refere-se ao capítulo de prazos do Manual Técnico de Outorgas aprovado pela Portaria 46/2010 do Instituto das Águas do Paraná, ausente da base.
 
 - Mantidas as expressões ‘quando à demanda/disponibilidade hídrica’ e ‘Tratar-se se captação emergencial’ no art. 2º.
+- A Portaria 226/2022 foi posteriormente revogada segundo o cadastro do SIA. Conferir a Portaria 560/2025 para determinar os efeitos sobre o manual.

@@ -11,13 +11,13 @@ data_publicacao: 2025-04-09
 publicacao: "Diário Oficial nº 11881, p. 77"
 orgao: Instituto Água e Terra – IAT
 ementa: "Estabelece normas e delimita locais, formas e quantidade para captura e estoque de peixes oriundos da pesca amadora e profissional nas Bacias Hidrográficas interiores do Estado do Paraná."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: ["[[portaria-iat-219-2022]]"]
-revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-federal-6514-2008]]", "[[instrucao-normativa-ibama-26-2009]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-19789-2018]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-9605-1998]]", "[[portaria-iat-219-2022]]", "[[portaria-iat-467-2022]]", "[[resolucao-sedest-12-2022]]"]
+revogado_por: ["[[portaria-iat-223-2025]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-federal-6514-2008]]", "[[instrucao-normativa-ibama-26-2009]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-19789-2018]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-9605-1998]]", "[[portaria-iat-219-2022]]", "[[portaria-iat-223-2025]]", "[[portaria-iat-467-2022]]", "[[resolucao-sedest-12-2022]]"]
 tags: [pesca]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=7011); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=7011); texto digitado n
 # Portaria IAT nº 177, de 8 de abril de 2025 {#portaria-iat-177-2025}
 
 > **Ementa (cadastro do SIA):** Estabelece normas e delimita locais, formas e quantidade para captura e estoque de peixes oriundos da pesca amadora e profissional nas Bacias Hidrográficas interiores do Estado do Paraná.
+
+> **Situação:** Revogada por [[portaria-iat-223-2025#art20]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra-IAT, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 2 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 

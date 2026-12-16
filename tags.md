@@ -68,7 +68,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#atividade-vinculada` | 7 |
 | `#atuacao-supletiva` | 2 |
 | `#audiencia-publica` | 10 |
-| `#auditoria` | 24 |
+| `#auditoria` | 25 |
 | `#auto-infracao` | 15 |
 | `#automonitoramento` | 30 |
 | `#autorizacao-ambiental` | 92 |
@@ -262,12 +262,12 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#evento-hidrologico-critico` | 3 |
 | `#expansao-urbana` | 3 |
 | `#fabricante` | 9 |
-| `#fauna` | 86 |
+| `#fauna` | 87 |
 | `#faxinal` | 2 |
 | `#fca` | 1 |
 | `#fds` | 1 |
 | `#fertilizante` | 10 |
-| `#fiscalizacao` | 84 |
+| `#fiscalizacao` | 85 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
 | `#flora` | 49 |
@@ -307,7 +307,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#hidraulica` | 2 |
 | `#hidrogeologia` | 2 |
 | `#hospital` | 2 |
-| `#icms-ecologico` | 11 |
+| `#icms-ecologico` | 12 |
 | `#identificacao` | 1 |
 | `#ilha-do-mel` | 1 |
 | `#imovel` | 2 |
@@ -400,7 +400,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 50 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 292 |
+| `#licenciamento-ambiental` | 294 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 1 |
 | `#licenciamento-monofasico` | 49 |
@@ -424,7 +424,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#lqa` | 1 |
 | `#lqp` | 1 |
 | `#maltearia` | 1 |
-| `#manancial` | 46 |
+| `#manancial` | 47 |
 | `#mandioca` | 3 |
 | `#manejo-fauna` | 1 |
 | `#manejo-florestal` | 17 |
@@ -492,7 +492,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#oleo` | 1 |
 | `#oleo-combustivel` | 1 |
 | `#oleo-comestivel` | 1 |
-| `#oleo-lubrificante` | 7 |
+| `#oleo-lubrificante` | 8 |
 | `#oleo-soja` | 1 |
 | `#oleos-graxas` | 6 |
 | `#olfatometria` | 1 |
@@ -501,12 +501,12 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#orgao-ambiental-capacitado` | 2 |
 | `#orgao-gestor` | 5 |
 | `#orgao-interveniente` | 1 |
-| `#outorga` | 97 |
+| `#outorga` | 100 |
 | `#outorga-direito` | 11 |
 | `#outorga-onerosa` | 1 |
 | `#outorga-previa` | 16 |
 | `#oxigenio-referencia` | 4 |
-| `#pacuera` | 1 |
+| `#pacuera` | 2 |
 | `#padrao-condicionamento` | 1 |
 | `#padrao-de-emissao` | 2 |
 | `#padrao-emissao` | 12 |
@@ -542,7 +542,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#periculosidade-ambiental` | 1 |
 | `#periculosidade-ocupacional` | 1 |
 | `#perimetro-urbano` | 1 |
-| `#pesca` | 53 |
+| `#pesca` | 55 |
 | `#pesquisa` | 2 |
 | `#pesquisa-cientifica` | 2 |
 | `#pesquisa-mineral` | 4 |
@@ -607,7 +607,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#prevencao-incendio` | 1 |
 | `#prioridade` | 7 |
 | `#prioridade-tramitacao` | 1 |
-| `#processo-administrativo` | 20 |
+| `#processo-administrativo` | 22 |
 | `#processo-industrial` | 2 |
 | `#processo-produtivo` | 1 |
 | `#processo-termico` | 1 |
@@ -640,6 +640,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#qualidade-solo` | 2 |
 | `#qualificacao` | 1 |
 | `#queima-ceu-aberto` | 7 |
+| `#queima-controlada` | 3 |
 | `#queimada` | 1 |
 | `#radiografia-industrial` | 1 |
 | `#radioisotopo` | 2 |
@@ -656,7 +657,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#recomposicao-vegetacao` | 2 |
 | `#recuperacao-energetica` | 2 |
 | `#recurso-hidrico` | 61 |
-| `#recursos-hidricos` | 26 |
+| `#recursos-hidricos` | 29 |
 | `#redacao-alterada` | 35 |
 | `#rede-eletrica` | 2 |
 | `#rede-esgoto` | 4 |
@@ -679,7 +680,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#renovacao-licenca-ambiental` | 13 |
 | `#reposicao-florestal` | 24 |
 | `#reserva-legal` | 105 |
-| `#reservatorio` | 30 |
+| `#reservatorio` | 31 |
 | `#resgate-flora` | 3 |
 | `#residuo-agrossilvopastoril` | 3 |
 | `#residuo-construcao-civil` | 23 |
@@ -689,7 +690,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-mineracao` | 4 |
 | `#residuo-nao-perigoso` | 6 |
 | `#residuo-outro-estado` | 3 |
-| `#residuo-perigoso` | 28 |
+| `#residuo-perigoso` | 29 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 27 |
 | `#residuo-solido` | 122 |
@@ -718,7 +719,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#seguranca-instalacao` | 8 |
 | `#seguranca-maquina` | 1 |
 | `#seguranca-trabalho` | 34 |
-| `#semente` | 7 |
+| `#semente` | 9 |
 | `#serflor` | 25 |
 | `#serraria` | 1 |
 | `#servico-limpeza-urbana` | 7 |
@@ -811,7 +812,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#turbina-gas` | 1 |
 | `#turismo` | 8 |
 | `#ugl` | 6 |
-| `#unidade-conservacao` | 203 |
+| `#unidade-conservacao` | 204 |
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 8 |
 | `#uso-agricola-efluente` | 5 |
@@ -838,7 +839,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#vidro` | 2 |
 | `#vinhaca` | 1 |
 | `#vistoria` | 18 |
-| `#viveiro` | 9 |
+| `#viveiro` | 10 |
 | `#vmp` | 1 |
 | `#voc` | 2 |
 | `#volumetria` | 1 |
@@ -847,4 +848,4 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#xisto` | 1 |
 | `#zona-amortecimento` | 16 |
 | `#zona-costeira` | 7 |
-| `#zoneamento` | 61 |
+| `#zoneamento` | 62 |

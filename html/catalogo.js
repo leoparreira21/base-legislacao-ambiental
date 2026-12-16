@@ -23742,7 +23742,8 @@ window.CATALOGO_NORMAS = [
 "outorga": "",
 "prazo": "",
 "recurso-hidrico": "",
-"renovacao": ""
+"renovacao": "",
+"redacao-alterada": "art3_cpt"
 }
 },
 {
@@ -24251,7 +24252,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra – IAT",
 "ano": 2025,
 "ementa": "Estabelece normas e delimita locais, formas e quantidade para captura e estoque de peixes oriundos da pesca amadora e profissional nas Bacias Hidrográficas interiores do Estado do Paraná.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "pesca": ""
@@ -24296,7 +24297,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra – IAT",
 "ano": 2020,
 "ementa": "Autorizar a pesca no Rio Ivaí e no Rio Piquiri.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "pesca": ""
@@ -24416,6 +24417,69 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-200-2020",
+"norma": "Portaria IAT nº 200/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Autorizar a pesca nos Rios Ivaí, Piquiri, Cinzas, Tibagi, Pirapó, São Francisco Falso, São Francisco Verdadeiro, Laranjinha e Jordão.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-200-2023",
+"norma": "Portaria IAT nº 200/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Disciplina exigências ambientais para atividades do programa Asfalto Novo, Vida Nova.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-203-2020",
+"norma": "Portaria IAT nº 203/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Alterar dispositivos da Portaria IAP 071/2018, publicada em 04 de fevereiro de 2018.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-203-2022",
+"norma": "Portaria IAT nº 203/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Instituir a Frente de Especialistas em Reconhecimento de Animais Silvestres.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"animal silvestre": "art2_cpt_inc1",
+"canais de comunicação": "art2_cpt_inc2",
+"colaborador voluntário": "art2_cpt_inc3",
+"especialista": "art2_cpt_inc4",
+"espécie": "art2_cpt_inc5"
+}
+},
+{
 "arquivo": "portaria-iat-204-2020",
 "norma": "Portaria IAT nº 204/2020",
 "tipo": "portaria",
@@ -24456,6 +24520,167 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-204-2022",
+"norma": "Portaria IAT nº 204/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Inclui critérios de uso e cobertura da terra no cálculo do índice de qualidade ambiental de mananciais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"manancial": ""
+}
+},
+{
+"arquivo": "portaria-iat-204-2024",
+"norma": "Portaria IAT nº 204/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa servidora do IAT para exercer atividades na Secretaria de Estado do Turismo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-205-2021",
+"norma": "Portaria IAT nº 205/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Fica criado, com base no disposto na Lei Federal nº 9.608, de 18 de fevereiro de 1998, o Programa Voluntariado nos Viveiros e Laboratórios de Sementes do Instituto Água e Terra.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"semente": "",
+"viveiro": ""
+}
+},
+{
+"arquivo": "portaria-iat-205-2025",
+"norma": "Portaria IAT nº 205/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Institui verificação preliminar de indícios de irregularidades em processo de licenciamento ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iat-207-2025",
+"norma": "Portaria IAT nº 207/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Determina a instauração de Comissão de Auditoria, com a finalidade de apuração de indícios de irregularidades ante ao contido no protocolo nº 18.328.797-4.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": "",
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iat-208-2021",
+"norma": "Portaria IAT nº 208/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer um prazo de 90 dias para apresentação de documentos pelos estabelecimentos e atividades que operem com o óleo lubrificante usado ou contaminado.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"oleo-lubrificante": "",
+"residuo-perigoso": "",
+"gerador": "art2_cpt_inc1",
+"gerenciamento de resíduos sólidos": "art2_cpt_inc2",
+"armazenamento de resíduos sólidos": "art2_cpt_inc3",
+"destinação final": "art2_cpt_inc4"
+}
+},
+{
+"arquivo": "portaria-iat-213-2020",
+"norma": "Portaria IAT nº 213/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos e estabelece critérios temporários de outorga.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-217-2022",
+"norma": "Portaria IAT nº 217/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Inclui regra decorrente de decisão judicial no licenciamento de queimadas controladas de cana-de-açúcar.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"queima-controlada": ""
+}
+},
+{
+"arquivo": "portaria-iat-221-2020",
+"norma": "Portaria IAT nº 221/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Suspender, pelo período mínimo de 30 (trinta) dias, a prática da queima controlada como método para a despalha de cana de açúcar no Estado do Paraná;",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"queima-controlada": "",
+"redacao-alterada": "art3_cpt"
+}
+},
+{
+"arquivo": "portaria-iat-222-2023",
+"norma": "Portaria IAT nº 222/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Disciplina a constituição do Centro Interativo de Informação e Memória do IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-223-2025",
+"norma": "Portaria IAT nº 223/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Estabelece normas e delimita locais, formas e quantidade para captura e estoque de peixes oriundos da pesca amadora e profissional nas Bacias Hidrográficas interiores do Estado do Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
 "arquivo": "portaria-iat-224-2020",
 "norma": "Portaria IAT nº 224/2020",
 "tipo": "portaria",
@@ -24466,6 +24691,83 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iat-225-2020",
+"norma": "Portaria IAT nº 225/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Altera a vigência da suspensão da queima controlada da cana-de-açúcar e disciplina o cancelamento de autos de infração.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"queima-controlada": ""
+}
+},
+{
+"arquivo": "portaria-iat-225-2022",
+"norma": "Portaria IAT nº 225/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Afastamento para concorrer ao pleito eleitoral.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-226-2022",
+"norma": "Portaria IAT nº 226/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Altera o prazo máximo de outorga de direito de uso de recursos hídricos para concessionárias de serviços públicos.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-229-2021",
+"norma": "Portaria IAT nº 229/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Fica declarada Área crítica quanto ao uso de recursos hídricos porção do Rio Pioneiro.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-23-2020",
+"norma": "Portaria IAT nº 23/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Estabelecer critérios e procedimentos para a coleta de sementes florestais nativas oriundas de Unidades de Conservação no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"semente": "art2_cpt_inc1",
+"unidade-conservacao": "",
+"árvore matriz": "art2_cpt_inc2",
+"área de coleta de sementes - acs": "art2_cpt_inc3",
+"responsável técnico": "art2_cpt_inc4",
+"utilização das sementes": "art2_cpt_inc5",
+"órgão gestor": "art2_cpt_inc6"
+}
 },
 {
 "arquivo": "portaria-iat-250-2020",

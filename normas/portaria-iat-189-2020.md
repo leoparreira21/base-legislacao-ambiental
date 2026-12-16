@@ -9,13 +9,13 @@ ano: 2020
 data_assinatura: 2020-06-25
 orgao: Instituto Água e Terra – IAT
 ementa: "Autorizar a pesca no Rio Ivaí e no Rio Piquiri."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: ["[[portaria-iat-177-2020]]"]
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4230-2020]]", "[[decreto-estadual-4482-2020]]", "[[decreto-estadual-4626-2020]]", "[[decreto-estadual-4696-2016]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-11959-2009]]", "[[lei-federal-7679-1988]]", "[[portaria-iap-135-2018]]", "[[portaria-iat-177-2020]]"]
+revogado_por: ["[[portaria-iat-200-2020]]"]
+cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4230-2020]]", "[[decreto-estadual-4482-2020]]", "[[decreto-estadual-4626-2020]]", "[[decreto-estadual-4696-2016]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-11959-2009]]", "[[lei-federal-7679-1988]]", "[[portaria-iap-135-2018]]", "[[portaria-iat-177-2020]]", "[[portaria-iat-200-2020]]"]
 tags: [pesca]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4474); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -23,6 +23,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4474); texto digitado n
 # Portaria IAT nº 189, de 25 de junho de 2020 {#portaria-iat-189-2020}
 
 > **Ementa (cadastro do SIA):** Autorizar a pesca no Rio Ivaí e no Rio Piquiri.
+
+> **Situação:** Revogada por [[portaria-iat-200-2020#art3]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-3820-2020|Decreto nº 3.820, de 10 de janeiro de 2020]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]] e alterações posteriores, [[lei-estadual-20070-2019|Lei Estadual 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual n.º 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-4696-2016|Decreto Estadual nº 4.696, de 27 de julho de 2016]].
 
