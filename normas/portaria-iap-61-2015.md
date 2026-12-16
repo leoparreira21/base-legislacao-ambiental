@@ -11,13 +11,13 @@ data_publicacao: 2015-04-20
 publicacao: "Diário Oficial nº 9435, p. 50"
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Disciplina a divulgação dos termos de compromisso firmados e cumpridos perante o IAP."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-85-2015]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]"]
+revogado_por: ["[[portaria-iap-64-2015]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-85-2015]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-64-2015]]"]
 tags: [termo-compromisso]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2909); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2909); texto digitado n
 # Portaria IAP nº 61, de 16 de abril de 2015 {#portaria-iap-61-2015}
 
 > **Ementa (síntese editorial):** Disciplina a divulgação dos termos de compromisso firmados e cumpridos perante o IAP.
+
+> **Situação:** Revogada por [[portaria-iap-64-2015#art3]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP nomeado pelo [[decreto-estadual-85-2015|Decreto n° 85 de 08 de janeiro de 2015]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066 de 27 de julho de 1992]] com as alterações trazidas pelas Leis n° 11.352 de 13 de fevereiro de 1996 e n° 13.425 de 07 de janeiro de 2002 e de acordo com o seu Regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502 de 04 de agosto de 1992]],
 

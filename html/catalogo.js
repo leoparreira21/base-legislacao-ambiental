@@ -22577,7 +22577,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2015,
 "ementa": "Disciplina a divulgação dos termos de compromisso firmados e cumpridos perante o IAP.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "termo-compromisso": ""
@@ -22672,6 +22672,211 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-64-2007",
+"norma": "Portaria IAP nº 64/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Fixar o período de 05 de abril a 20 de maio de 2007, como defeso á migração realizada por peixes jovens nos Rios de Domínio Existentes no Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-64-2015",
+"norma": "Portaria IAP nº 64/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Disciplina a publicação dos termos de compromisso firmados e cumpridos com o IAP e revoga a Portaria IAP nº 61/2015.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"termo-compromisso": ""
+}
+},
+{
+"arquivo": "portaria-iap-64-2016",
+"norma": "Portaria IAP nº 64/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Disciplina o consumo de bebidas alcoólicas, os horários e o comércio de alimentos em unidades de conservação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-65-2011",
+"norma": "Portaria IAP nº 65/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Estabelece prazos para o cadastro e a apresentação de proposta de readequação dos revendedores de combustíveis.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"posto-combustivel": ""
+}
+},
+{
+"arquivo": "portaria-iap-66-2015",
+"norma": "Portaria IAP nº 66/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Suspende a Dispensa de Licenciamento Ambiental Estadual nº 002719.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-67-1994",
+"norma": "Portaria IAP nº 67/1994",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1994,
+"ementa": "Definição de Conceitos, Parâmetros e Procedimentos para o Calculo do Coeficiente de Restrição Territorial e dos Índices de Compensação Fiscal por Conservação Ambiental, Originadas pela Existência de Unidades de Conservação, em Território Municipal, bem assim, fixa Procedimentos de Publicação, Comunicação, Avaliação, Planejamento e Capacitação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-67-2003",
+"norma": "Portaria IAP nº 67/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Suspende o licenciamento e as licenças de centrais hidrelétricas, com ressalva para renovação de licenças de operação, e revoga as Portarias 28/2003 e 52/2003.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-67-2005",
+"norma": "Portaria IAP nº 67/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Identifica a lotação e o local de exercício das funções profissionais, dos advogados abaixos identificados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-67-2014",
+"norma": "Portaria IAP nº 67/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Altera zonas do entorno do reservatório de Capivara em Sertaneja, Rancho Alegre e Leópolis.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-68-2011",
+"norma": "Portaria IAP nº 68/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Institui os procedimentos para aproveitamento de material lenhoso proveniente das enxurradas e inundações do litoral paranaense.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"lenha": ""
+}
+},
+{
+"arquivo": "portaria-iap-69-2015",
+"norma": "Portaria IAP nº 69/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Adota a metodologia de Dias para a delimitação de APP de reservatórios de geração hidrelétrica no licenciamento ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"licenciamento-ambiental": "",
+"reservatorio": ""
+}
+},
+{
+"arquivo": "portaria-iap-70-2016",
+"norma": "Portaria IAP nº 70/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Fixa taxas de alteração ou atualização do Cadastro Ambiental de Agrotóxicos e outros Biocidas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"taxa-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-71-2010",
+"norma": "Portaria IAP nº 71/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Aprova o perímetro da zona de amortecimento do Parque Florestal de Ibiporã.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": "",
+"zona-amortecimento": ""
+}
+},
+{
+"arquivo": "portaria-iap-72-2003",
+"norma": "Portaria IAP nº 72/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Dispõe sobre a concessão de Licenciamento Ambiental de Loteamentos e Condomínios nas áreas de entorno de Reservatórios de Hidrelétricas, e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": ""
+}
+},
+{
 "arquivo": "portaria-iap-73-2017",
 "norma": "Portaria IAP nº 73/2017",
 "tipo": "portaria",
@@ -22683,6 +22888,89 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-74-2004",
+"norma": "Portaria IAP nº 74/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Proíbe por 90 dias, qualquer atividade de pesca, coleta de organismos aquáticos, uso de água ou práticas desportivas que impliquem em banho ou contato com a água, desde o local do acidente (Km 5 da ferrovia Morretes – Curitiba) até a cidade de Morretes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-75-2001",
+"norma": "Portaria IAP nº 75/2001",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2001,
+"ementa": "Restringe a pesca, as queimadas, o lazer aquático e a captação de água na área atingida pelo derramamento de óleo em Morretes.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-75-2005",
+"norma": "Portaria IAP nº 75/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Súmula: Normatiza a doação de material lenhoso apreendido pela Fiscalização Ambiental e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"lenha": ""
+}
+},
+{
+"arquivo": "portaria-iap-75-2019",
+"norma": "Portaria IAP nº 75/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Concede licença especial a servidores do Instituto Ambiental do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-78-2004",
+"norma": "Portaria IAP nº 78/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Suspende a emissão de Autorizações Florestais, pelo ERPAB, por um prazo de 120 (cento e vinte) dias e determina que os processos deverão ser encaminhados ao DLR/DIRAM.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-78-2013",
+"norma": "Portaria IAP nº 78/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
 }
 },
 {

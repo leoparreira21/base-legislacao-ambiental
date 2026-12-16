@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: ["[[portaria-iap-28-2003]]"]
 revogado_por: ["[[portaria-iap-67-2003]]"]
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-28-2003]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-28-2003]]", "[[portaria-iap-67-2003]]"]
 tags: [licenciamento-ambiental]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=663); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=663); texto digitado no
 # Portaria IAP nº 52, de 16 de abril de 2003 {#portaria-iap-52-2003}
 
 > **Ementa (cadastro do SIA):** Suspende a emissão de Licença Ambiental Prévia (LP), de Instalação (LI) e de Operação (LO) pelo IAP, inclusive Escritórios Regionais, por prazo indeterminado, e, revoga [[portaria-iap-28-2003|Portaria IAP nº 028/2003]].
+
+> **Situação:** Revogada por [[portaria-iap-67-2003#disposicao3]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná - IAP, no uso das atribuições legais que lhe são conferidas pela [[lei-estadual-10066-1992|Lei nº 10.066, de 27 de julho de 1992]] e seu regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], [[lei-estadual-11352-1996|Lei nº 11.352, de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425, de 07 de janeiro de 2002]], combinado com o [[decreto-estadual-48-2003|Decreto nº 048, de 02 de janeiro de 2003]],
 

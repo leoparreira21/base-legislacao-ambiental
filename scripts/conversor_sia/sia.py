@@ -722,7 +722,8 @@ def converter(item, forcar=False):
                      r'(?:[^.;]|\.(?=\s*\d)|(?<=\bn)\.(?=[º°])){0,400}')
     data_lista = re.sub(r'\(\?P<[^>]+>', '(?:', DATA)
     item_lista = r'(?:n\.?[º°o]s?\.?\s*)?\d+' + data_lista
-    for m in re.finditer(trecho_revoga, '\n'.join(corpo), re.I):
+    revogacoes = list(re.finditer(trecho_revoga, '\n'.join(corpo), re.I))
+    for m in revogacoes:
         for mm in RE_CIT.finditer(m.group(0)):
             sl = alvo_citacao(mm, pref)
             if sl and sl != arquivo:
@@ -739,15 +740,21 @@ def converter(item, forcar=False):
                     altera.add(sl)
                 else:
                     revoga.add(sl)
-        # Listas de portarias com ou sem abreviação de número em cada referência.
-        lista = re.search(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(' + item_lista +
-                          r'(?:(?:,\s*e\s+|,\s*|\s+e\s+)' + item_lista + r')*)', m[0], re.I)
-        if lista:
-            for ref in re.findall(item_lista, lista[2], re.I):
-                cit = RE_CIT.fullmatch(f'Portaria {lista[1] or ""} {ref}')
-                sl = alvo_citacao(cit, pref) if cit else None
-                if sl and sl != arquivo:
-                    revoga.add(sl)
+    # Listas de portarias com ou sem abreviação de número em cada referência.
+    lista_portarias = re.compile(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(' + item_lista +
+                                 r'(?:(?:,\s*e\s+|,\s*|\s+e\s+)' + item_lista + r')*)', re.I)
+    trechos = [(m[0], revoga) for m in revogacoes]
+    trechos.extend((m[0], altera) for l in corpo
+                   if (m := re.search(r'\balterar\s+as\s+portarias\b.{1,280}', l, re.I)))
+    for trecho, relacao in trechos:
+        lista = lista_portarias.search(trecho)
+        if not lista:
+            continue
+        for ref in re.findall(item_lista, lista[2], re.I):
+            cit = RE_CIT.fullmatch(f'Portaria {lista[1] or ""} {ref}')
+            sl = alvo_citacao(cit, pref) if cit else None
+            if sl and sl != arquivo:
+                relacao.add(sl)
     def _alts(n):
         if getattr(n, 'alts', None):
             alvo = re.findall(r'\[\[([a-z0-9-]+)[|#]', rd.links(n.text, 'corpo'))

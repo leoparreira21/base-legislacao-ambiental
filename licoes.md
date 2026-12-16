@@ -823,3 +823,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Na Portaria IAP 59/2009, a nova redação termina com ponto na fórmula introdutória e contém artigos de numeração coincidente com a cláusula de vigência. A revisão local deixa as reticências no bloco de alteração e compila apenas os dispositivos identificados na 166/2008. A subsistência do parágrafo único do art. 4º ficou sinalizada.
 - A Portaria IAP 63/2012 revoga a alteração intermediária da 30/2012 e fornece o novo texto do Anexo I da 21/2012. O histórico conserva as duas substituições.
 - O prazo de defeso da Portaria IAP 157/2003 foi prorrogado pela 55/2004. O considerando da prorrogação diverge da portaria original quanto à data inicial.
+
+## Lote cx-023 do SIA
+
+- O conversor passou a extrair listas de portarias após o comando “alterar as portarias”. O art. 1º da Portaria IAP 67/2014 identifica as Portarias 5/2002 e 215/2011. A compilação registra as mudanças de zona mencionadas no ato, com os limites geográficos ainda pendentes.
+- O texto da Portaria IAP 69/2015 incorpora trecho da Resolução CONAMA 302/2002 no fundamento legal do anexo. A revisão local separou esse trecho do articulado da portaria. A fórmula da etapa 5 e o diagrama não são reproduzidos pelo SIA.
+- No Anexo I da Portaria IAP 67/1994, o texto linearizado do quadro mistura colunas e repete o código AUCE. A revisão conserva o conteúdo disponível e indica a necessidade de conferir o quadro publicado.
+- A Portaria IAP 154/2003 derroga a 72/2003 sem enumerar dispositivos. O alcance ficou em conferência. A Portaria 60/2009 revogou a 154/2003 sem prever repristinação.

@@ -14,11 +14,11 @@ ementa: "Institui zoneamento ambiental e define diretrizes normas e critérios d
 situacao: vigente
 regulamenta: []
 altera: []
-texto: compilado (atualizado até portaria-iap-215-2011)
-alterado_por: ["[[portaria-iap-215-2011]]"]
+texto: compilado (atualizado até portaria-iap-67-2014)
+alterado_por: ["[[portaria-iap-215-2011]]", "[[portaria-iap-67-2014]]"]
 revoga: ["[[portaria-iap-201-2001]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3494-2001]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[portaria-iap-201-2001]]", "[[portaria-iap-215-2011]]", "[[portaria-iap-67-2001]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3494-2001]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[portaria-iap-201-2001]]", "[[portaria-iap-215-2011]]", "[[portaria-iap-67-2001]]", "[[portaria-iap-67-2014]]"]
 tags: [licenciamento-ambiental, reservatorio, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=723); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -271,6 +271,12 @@ RESOLVE:
 
 **Texto pendente de conferência** #anexo-pendente
 
+**Alteração do zoneamento pela [[portaria-iap-67-2014#art1]]** #redacao-alterada
+
+- Sertaneja: de Z2 para Z5 ([[portaria-iap-67-2014#art2]]).
+- Rancho Alegre: de Z4 para Z5 ([[portaria-iap-67-2014#art3]]).
+- Leópolis: de Z2 para Z5 ([[portaria-iap-67-2014#art4]]).
+
 *(Substituído pelo art. 1º da [[portaria-iap-215-2011#art1]].)*
 
 ## Relação com outras normas {#relacao-outras-normas}
@@ -284,6 +290,7 @@ Observação do conversor (não é texto normativo):
 | Norma | Dispositivo | Alteração |
 |---|---|---|
 | [[portaria-iap-215-2011#art1]] | Anexo III | Substituição do mapa de zoneamento, pendente de transcrição |
+| [[portaria-iap-67-2014#art1]] | Zoneamento | Mudanças de zona em Sertaneja, Rancho Alegre e Leópolis |
 
 ## Notas de transcrição {#notas-transcricao}
 
