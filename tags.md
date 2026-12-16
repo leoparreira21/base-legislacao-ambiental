@@ -146,6 +146,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#compostagem` | 20 |
 | `#comprovante-destinacao` | 1 |
 | `#comunidade-tradicional` | 17 |
+| `#concessao-florestal` | 1 |
 | `#concessao-uso` | 1 |
 | `#condicao-hiperbarica` | 1 |
 | `#condicionante` | 68 |
@@ -273,6 +274,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fitossociologia` | 2 |
 | `#flora` | 50 |
 | `#floresta-plantada` | 10 |
+| `#florestas-publicas` | 1 |
 | `#fonte-existente` | 1 |
 | `#fonte-fixa` | 5 |
 | `#fonte-movel` | 8 |
@@ -289,6 +291,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fundicao-chumbo` | 5 |
 | `#fundo-ambiental` | 3 |
 | `#galvanoplastia` | 4 |
+| `#garantia-contratual` | 1 |
 | `#gas-natural` | 3 |
 | `#gee` | 2 |
 | `#geologia` | 12 |

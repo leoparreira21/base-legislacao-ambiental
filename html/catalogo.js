@@ -28134,5 +28134,17 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "resolucao-sfb-16-2012",
+"norma": "Resolução SFB nº 16/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Serviço Florestal Brasileiro – SFB",
+"ano": 2012,
+"ementa": "Estabelece os parâmetros para a fixação do valor da garantia dos contratos de concessão florestal federais, as hipóteses e formas de sua atualização, execução e recomposição, revoga as Resoluções nº 06, de 06 de dezembro de 2011, e nº 09, de 31 de janeiro de 2012, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 }
 ];
