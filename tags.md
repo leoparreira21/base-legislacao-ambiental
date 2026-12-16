@@ -155,6 +155,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#condicionante` | 68 |
 | `#condominio` | 5 |
 | `#conselho-consultivo` | 4 |
+| `#conservacao-do-solo` | 2 |
 | `#conservacao-solo` | 15 |
 | `#consorcio-intermunicipal` | 5 |
 | `#consorcio-publico` | 6 |
@@ -195,6 +196,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#dejeto-animal` | 9 |
 | `#delegacao-atribuicao` | 1 |
 | `#delegacao-competencia` | 3 |
+| `#demarcacao` | 1 |
 | `#demolicao` | 4 |
 | `#deposito-rejeito-radioativo` | 2 |
 | `#desapropriacao` | 5 |
@@ -459,6 +461,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#mercurio` | 5 |
 | `#metal-pesado` | 12 |
 | `#metodo-analise` | 3 |
+| `#microbacias-hidrograficas` | 1 |
 | `#microempresa` | 5 |
 | `#microrregiao` | 3 |
 | `#mineracao` | 34 |
@@ -620,6 +623,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#prevencao-incendio` | 1 |
 | `#prioridade` | 7 |
 | `#prioridade-tramitacao` | 1 |
+| `#procedimento-administrativo` | 1 |
 | `#processo-administrativo` | 16 |
 | `#processo-industrial` | 2 |
 | `#processo-produtivo` | 1 |
@@ -631,6 +635,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#produtos-perigosos` | 1 |
 | `#programa-ambiental` | 8 |
 | `#programa-de-regularizacao-ambiental` | 1 |
+| `#programa-nacional` | 2 |
 | `#programa-regularizacao-ambiental` | 1 |
 | `#projeto-agronomico` | 7 |
 | `#projeto-basico` | 2 |
@@ -795,6 +800,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#terra-indigena` | 19 |
 | `#terra-quilombola` | 1 |
 | `#terraplanagem` | 28 |
+| `#terras-indigenas` | 1 |
 | `#teste-queima` | 1 |
 | `#textura-solo` | 4 |
 | `#tinta` | 1 |

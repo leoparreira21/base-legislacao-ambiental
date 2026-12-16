@@ -2465,6 +2465,18 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "decreto-federal-1775-1996",
+"norma": "Decreto Federal nº 1.775/1996",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "",
+"ano": 1996,
+"ementa": "Dispõe sobre o procedimento administrativo de demarcação das terras indígenas e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "decreto-federal-1922-1996",
 "norma": "Decreto Federal nº 1.922/1996",
 "tipo": "decreto",
@@ -3110,6 +3122,19 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "decreto-federal-76470-1975",
+"norma": "Decreto Federal nº 76.470/1975",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "",
+"ano": 1975,
+"ementa": "Cria o Programa Nacional de Conservação dos Solos - P.N.C.S., e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "decreto-federal-7709-2012",
 "norma": "Decreto Federal nº 7.709/2012",
 "tipo": "decreto",
@@ -3369,6 +3394,19 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2018,
 "ementa": "Regulamenta o Decreto-Lei nº 227, de 28 de fevereiro de 1967, a Lei nº 6.567, de 24 de setembro de 1978, a Lei nº 7.805, de 18 de julho de 1989, e a Lei nº 13.575, de 26 de dezembro de 2017.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-94076-1987",
+"norma": "Decreto Federal nº 94.076/1987",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "",
+"ano": 1987,
+"ementa": "Institui o Programa Nacional de Microbacias Hidrográficas e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {},
