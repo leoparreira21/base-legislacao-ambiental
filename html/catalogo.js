@@ -20799,7 +20799,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "app": "",
-"reserva-legal": ""
+"reserva-legal": "",
+"redacao-alterada": "art14_cpt"
 }
 },
 {
@@ -21041,7 +21042,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 1998,
 "ementa": "Cria o Lacre de Controle de Qualidade Ambiental para controle da origem do palmito comercializado in natura.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "autorizacao-florestal": "",
@@ -21665,6 +21666,64 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-iap-308-2018",
+"norma": "Portaria IAP nº 308/2018",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2018,
+"ementa": "Regulamenta os horários e as condições de emissão sonora na Ilha do Mel.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"poluicao-sonora": ""
+}
+},
+{
+"arquivo": "portaria-iap-31-2002",
+"norma": "Portaria IAP nº 31/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Dispõe sobre concessão de Licenciamento Ambiental de Loteamentos e Condomínios nas áreas de entorno de Reservatórios de Hidrelétricas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": ""
+}
+},
+{
+"arquivo": "portaria-iap-31-2008",
+"norma": "Portaria IAP nº 31/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Empreendimentos de Avicultura.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"avicultura": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-31-2009",
+"norma": "Portaria IAP nº 31/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Cria o Selo Amigo da Fauna, e estabelece seus critérios de recebimento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": ""
+}
+},
+{
 "arquivo": "portaria-iap-311-2018",
 "norma": "Portaria IAP nº 311/2018",
 "tipo": "portaria",
@@ -21681,6 +21740,94 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-318-2013",
+"norma": "Portaria IAP nº 318/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Plano de Manejo do Parque Estadual da Ilha do Mel e o Plano de Manejo da Estação Ecológica da Ilha do Mel",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-33-2006",
+"norma": "Portaria IAP nº 33/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Aprovar o Plano de Manejo do Parque Estadual Lago Azul.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-33-2011",
+"norma": "Portaria IAP nº 33/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Súmula: Suspende Portarias n0s: 210/08; 211/08 e 212/08 e da outras Providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"multa": "",
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iap-34-2005",
+"norma": "Portaria IAP nº 34/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Altera a Portaria 233/2004.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-34-2011",
+"norma": "Portaria IAP nº 34/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Também são considerados faxinalenses aqueles que vivem em criadouros comunitários, segundo as mesmas características do sistema Faxinal.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"faxinal": ""
+}
+},
+{
+"arquivo": "portaria-iap-34-2016",
+"norma": "Portaria IAP nº 34/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Disciplina a autorização de consumo de bebidas alcoólicas e os horários de funcionamento em unidades de conservação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
 "arquivo": "portaria-iap-35-2010",
 "norma": "Portaria IAP nº 35/2010",
 "tipo": "portaria",
@@ -21693,6 +21840,37 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "estudo-ambiental": "",
 "responsavel-tecnico": ""
+}
+},
+{
+"arquivo": "portaria-iap-35-2012",
+"norma": "Portaria IAP nº 35/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Permitir à partir da data de publicação desta Portaria, a emissão de Licença de Operação e renovação de Licença de Operação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"armazenamento-temporario": "",
+"licenciamento-ambiental": "",
+"transbordo-residuos": ""
+}
+},
+{
+"arquivo": "portaria-iap-37-2000",
+"norma": "Portaria IAP nº 37/2000",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2000,
+"ementa": "Cria o LCQA IN NATURA Lacre de Controle de Qualidade Ambiental destinado a garantir a origem legal do Palmito e revoga Portaria IAP nº 245/98.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reposicao-florestal": "",
+"serflor": ""
 }
 },
 {
@@ -21712,6 +21890,60 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-39-2008",
+"norma": "Portaria IAP nº 39/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Para a emissão de declaração/informação deverá ser protocolado requerimento junto aos setores de protocolo do IAP",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-4-2003",
+"norma": "Portaria IAP nº 4/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Revoga a Portaria IAP nº 183/1999, que extinguiu o Escritório Regional de Curitiba.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-4-2006",
+"norma": "Portaria IAP nº 4/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Atualiza o cadastramento de turistas, visitantes e usuários da Ilha do Mel e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-40-2008",
+"norma": "Portaria IAP nº 40/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Regulamenta a manifestação técnica, jurídica e/ou administrativa do IAP nos casos de ligações de energia elétrica, água e esgotos domiciliares em áreas urbanas municipais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
 "arquivo": "portaria-iap-40-2010",
 "norma": "Portaria IAP nº 40/2010",
 "tipo": "portaria",
@@ -21728,6 +21960,60 @@ window.CATALOGO_NORMAS = [
 "plano-recuperacao-area-degradada": "",
 "recurso-hidrico": "",
 "vegetacao-nativa": ""
+}
+},
+{
+"arquivo": "portaria-iap-42-2003",
+"norma": "Portaria IAP nº 42/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Corredor Ferroviário Oeste de Curitiba, projeto do Ministério dos Transportes e IPPUC, Processo de Licenciamento, designa grupo de análise, avaliação, monitoramento e fiscalização dos procedimentos...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-42-2004",
+"norma": "Portaria IAP nº 42/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Revoga Portaria IAP n° 076/2003, seus efeitos cessados a partir de 06/02/2004.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-43-2003",
+"norma": "Portaria IAP nº 43/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Manual de Fiscalização Ambiental e dos procedimentos de fiscalização ambiental, designa grupo de revisão.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-43-2010",
+"norma": "Portaria IAP nº 43/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
 }
 },
 {

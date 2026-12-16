@@ -803,3 +803,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - O conversor reconhece “revogar no anexo” como revogação de dispositivo. A Portaria IAP 27/2017 revogou apenas a alínea da Assessoria Técnica no Anexo Único da 171/2016. A compilação conserva o ID da linha revogada. A 30/2012 substituiu a lista de locais do Anexo I da 21/2012.
 - Na Portaria 299/2013, o SIA incorporou os anexos ao último artigo. As oito diretrizes foram separadas em arquivos próprios, os formulários foram identificados pelos nomes e as listas foram mantidas no ato. O Anexo 9 aparece só como rótulo. As tabelas da 263/1998 e da 30/2012 foram preservadas na ordem da ficha para conferência das colunas.
 - A publicação da 263/1998 precisa de confirmação: epígrafe, cadastro e fecho trazem datas diferentes. A 279/2013 cita SEMA no lugar de CEMA para a Resolução 65/2008. A grafia da ficha foi preservada e o link aponta para o ato de licenciamento.
+
+## Lote cx-020 do SIA
+
+- A edição nº 8421 do Diário Oficial, p. 32, confirma os arts. 1º a 3º da Portaria IAP 33/2011 e a publicação em 10/03/2011. Os ordinais da ficha aparecem como zero. O art. 1º suspende a vigência, efeito registrado no histórico das Portarias 210/2008 e 211/2008.
+- A 34/2005 altera os arts. 14 e 27 da Portaria IAP 233/2004. A ficha coloca as duas redações na mesma citação. Os textos foram compilados com seus respectivos identificadores, incluindo o § 2º do art. 27.
+- As diretrizes de avicultura da 31/2008 e de transbordo da 35/2012 foram separadas em arquivos próprios. Os planos da Ilha do Mel da 318/2013 e o cadastro de visitantes da 4/2006 requerem conferência nos originais.

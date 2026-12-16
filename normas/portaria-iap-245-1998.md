@@ -11,13 +11,13 @@ data_publicacao: 1998-12-04
 publicacao: "D.O.E.PR. Nº 0000 DE 04/12/1998"
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Cria o Lacre de Controle de Qualidade Ambiental para controle da origem do palmito comercializado in natura."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1940-1996]]", "[[decreto-estadual-885-1995]]", "[[lei-estadual-10066-1992]]"]
+revogado_por: ["[[portaria-iap-37-2000]]"]
+cita: ["[[decreto-estadual-1940-1996]]", "[[decreto-estadual-885-1995]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-37-2000]]"]
 tags: [autorizacao-florestal, serflor]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1400); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1400); texto digitado n
 # Portaria IAP nº 245, de 27 de novembro de 1998 {#portaria-iap-245-1998}
 
 > **Ementa (síntese editorial):** Cria o Lacre de Controle de Qualidade Ambiental para controle da origem do palmito comercializado in natura.
+
+> **Situação:** Revogada por [[portaria-iap-37-2000#art7]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O DIRETOR PRESIDENTE DO INSTITUTO AMBIENTAL DO PARANÁ – IAP, no uso das atribuições legais que lhe são conferidas pela [[lei-estadual-10066-1992|Lei nº 10.066/92]], e seu Decreto Regulamentador nº 1.502, de 04 de agosto de 1992, combinado com o [[decreto-estadual-885-1995|Decreto nº 885, de 21 de junho de 1995]], tendo em vista o disposto no [[decreto-estadual-1940-1996|Decreto Estadual nº 1.940/96]] nos seus artigos 42 e 56,
 
