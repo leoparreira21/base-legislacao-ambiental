@@ -1551,6 +1551,7 @@
   "resolucao-conama-397-2008": ["padrao de lancamento de efluentes", "lancamento de efluentes"],
   "resolucao-conama-6-1987": ["usina hidreletrica", "usina termeletrica", "linha de transmissao", "subestacao", "setor eletrico", "geracao de energia eletrica", "licenciamento de empreendimento eletrico"],
   "resolucao-conama-7-1987": ["amianto", "asbesto", "produto que contem amianto"],
-  "resolucao-conama-8-1990": ["combustao externa", "fonte fixa de poluicao do ar", "caldeira", "limite de emissao atmosferica", "incinerador", "padrao de emissao de poluentes do ar"]
+  "resolucao-conama-8-1990": ["combustao externa", "fonte fixa de poluicao do ar", "caldeira", "limite de emissao atmosferica", "incinerador", "padrao de emissao de poluentes do ar"],
+  "resolucao-conama-452-2012": ["importacao de residuos", "convencao da basileia", "residuo perigoso", "movimento transfronteirico de residuos", "pneu usado"]
  }
 }

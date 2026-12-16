@@ -166,6 +166,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#conteiner` | 2 |
 | `#contratacao-terceiro` | 6 |
 | `#contrato-administrativo` | 4 |
+| `#convencao-basileia` | 1 |
 | `#convenio` | 4 |
 | `#conversao-multa` | 4 |
 | `#cooperacao-institucional` | 15 |
@@ -334,6 +335,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#impacto-regional` | 1 |
 | `#impedimento-suspeicao` | 2 |
 | `#impermeabilizacao` | 22 |
+| `#importacao-residuos` | 1 |
 | `#improbidade-administrativa` | 1 |
 | `#incendio-florestal` | 5 |
 | `#incentivo` | 8 |
@@ -716,10 +718,10 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-mineracao` | 4 |
 | `#residuo-nao-perigoso` | 6 |
 | `#residuo-outro-estado` | 3 |
-| `#residuo-perigoso` | 28 |
+| `#residuo-perigoso` | 29 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 27 |
-| `#residuo-solido` | 122 |
+| `#residuo-solido` | 123 |
 | `#residuo-solido-urbano` | 29 |
 | `#residuo-terceiro` | 1 |
 | `#responsavel-legal` | 10 |

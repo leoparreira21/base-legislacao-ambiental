@@ -24251,7 +24251,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1998,
 "ementa": "Exclui item do anexo 10 da Resolução CONAMA nº 23, de 12 de dezembro de 1996",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
@@ -25507,6 +25507,28 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-452-2012",
+"norma": "Resolução CONAMA nº 452/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2012,
+"ementa": "Dispõe sobre os procedimentos de controle da importação de resíduos, conforme as normas adotadas pela Convenção da Basiléia sobre o Controle de Movimentos Transfronteiriços de Resíduos Perigosos e seu Depósito.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"resíduos perigosos - classe i": "art2_cpt_inc1",
+"resíduos não inertes - classe iia": "art2_cpt_inc2",
+"resíduos inertes - classe iib": "art2_cpt_inc3",
+"outros resíduos": "art2_cpt_inc4",
+"rejeitos": "art2_cpt_inc5",
+"resíduos controlados": "art2_cpt_inc6",
+"destinador de resíduos": "art2_cpt_inc7",
+"reciclagem": "art2_cpt_inc8",
+"importadores de resíduos": "art2_cpt_inc9"
+}
+},
+{
 "arquivo": "resolucao-conama-458-2013",
 "norma": "Resolução CONAMA nº 458/2013",
 "tipo": "resolucao",
@@ -25979,7 +26001,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1991,
 "ementa": "Dispõe sobre a vedação da entrada no país de materiais residuais destinados à disposição final e incineração no Brasil.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
