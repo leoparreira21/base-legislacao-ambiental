@@ -33,7 +33,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#apicultura` | 1 |
 | `#app` | 121 |
 | `#apreensao` | 6 |
-| `#aquicultura` | 15 |
+| `#aquicultura` | 16 |
 | `#arborizacao-urbana` | 4 |
 | `#area-construida` | 7 |
 | `#area-contaminada` | 27 |
@@ -112,6 +112,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#car` | 70 |
 | `#caracterizacao-agronomica` | 2 |
 | `#caracterizacao-empreendimento` | 3 |
+| `#carcinicultura` | 3 |
 | `#carga-poluidora` | 4 |
 | `#carvao-vegetal` | 7 |
 | `#casos-omissos` | 20 |
@@ -233,7 +234,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
 | `#educacao-ambiental` | 21 |
-| `#efluente` | 109 |
+| `#efluente` | 110 |
 | `#efluentes` | 1 |
 | `#eia-rima` | 2 |
 | `#eletroeletronico` | 3 |
@@ -421,7 +422,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 51 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 311 |
+| `#licenciamento-ambiental` | 314 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
@@ -449,6 +450,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#mandioca` | 3 |
 | `#manejo-fauna` | 2 |
 | `#manejo-florestal` | 18 |
+| `#manguezal` | 2 |
 | `#manifestacao-juridica` | 3 |
 | `#manual-tecnico` | 2 |
 | `#manutencao-reparacao` | 6 |
@@ -482,7 +484,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#modalidade` | 13 |
 | `#modalidade-licenciamento` | 1 |
 | `#modulo-fiscal` | 3 |
-| `#monitoramento` | 109 |
+| `#monitoramento` | 110 |
 | `#monitoramento-ambiental` | 6 |
 | `#monitoramento-continuo` | 6 |
 | `#monitoramento-descontinuo` | 2 |
@@ -673,6 +675,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#publicacao-licenca` | 2 |
 | `#publicidade` | 4 |
 | `#qualidade-ar` | 9 |
+| `#qualidade-da-agua` | 1 |
 | `#qualidade-do-ar` | 1 |
 | `#qualidade-solo` | 3 |
 | `#qualificacao` | 1 |
@@ -892,5 +895,5 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#vrq` | 1 |
 | `#xisto` | 1 |
 | `#zona-amortecimento` | 17 |
-| `#zona-costeira` | 7 |
+| `#zona-costeira` | 10 |
 | `#zoneamento` | 69 |

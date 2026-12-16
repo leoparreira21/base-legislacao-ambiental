@@ -28601,6 +28601,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-312-2002",
+"norma": "Resolução CONAMA nº 312/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Dispõe sobre o licenciamento ambiental dos empreendimentos de carcinicultura na zona costeira.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-313-2002",
 "norma": "Resolução CONAMA nº 313/2002",
 "tipo": "resolucao",
