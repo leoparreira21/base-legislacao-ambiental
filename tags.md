@@ -244,7 +244,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 69 |
+| `#emissao-atmosferica` | 71 |
 | `#emissao-evaporativa` | 2 |
 | `#emissario-submarino` | 1 |
 | `#emolumento` | 1 |
@@ -381,6 +381,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#injecao` | 1 |
 | `#insalubridade` | 1 |
 | `#inspecao-seguranca` | 2 |
+| `#inspecao-veicular` | 2 |
 | `#instalacao-eletrica` | 3 |
 | `#instalacao-nuclear` | 3 |
 | `#instalacao-radiativa` | 5 |
@@ -500,6 +501,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#monitoramento-participativo` | 1 |
 | `#monitoramento-preventivo` | 2 |
 | `#motivacao` | 1 |
+| `#motociclo` | 1 |
 | `#motor-estacionario` | 1 |
 | `#motosserra` | 1 |
 | `#movimentacao-solo` | 15 |
@@ -568,6 +570,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pcb` | 2 |
 | `#pcmso` | 1 |
 | `#pcpa` | 18 |
+| `#pcpv` | 1 |
 | `#peat` | 1 |
 | `#pedido-informacao` | 1 |
 | `#pei` | 1 |
@@ -634,6 +637,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#poluente-organico-persistente` | 2 |
 | `#poluicao` | 2 |
 | `#poluicao-sonora` | 19 |
+| `#poluicao-veicular` | 2 |
 | `#ponto-abastecimento` | 1 |
 | `#pop` | 2 |
 | `#porte` | 48 |
@@ -657,6 +661,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#processo-industrial` | 2 |
 | `#processo-produtivo` | 1 |
 | `#processo-termico` | 1 |
+| `#proconve` | 1 |
 | `#procuracao` | 16 |
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 2 |
@@ -665,6 +670,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#produtos-perigosos` | 2 |
 | `#programa-ambiental` | 8 |
 | `#programa-de-regularizacao-ambiental` | 1 |
+| `#programa-inspecao-manutencao` | 1 |
 | `#programa-nacional` | 2 |
 | `#programa-regularizacao-ambiental` | 1 |
 | `#projeto-agronomico` | 7 |
@@ -761,7 +767,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#risco-ambiental` | 14 |
 | `#rotulagem` | 1 |
 | `#rppn` | 5 |
-| `#ruido` | 12 |
+| `#ruido` | 13 |
 | `#sancao` | 94 |
 | `#saneamento` | 36 |
 | `#saneante-desinfestante` | 1 |

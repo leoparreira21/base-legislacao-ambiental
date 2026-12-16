@@ -29396,6 +29396,26 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-418-2009",
+"norma": "Resolução CONAMA nº 418/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Dispõe sobre critérios para a elaboração de Planos de Controle de Poluição Veicular - PCPV e para a implantação de Programas de Inspeção e Manutenção de Veículos em Uso - I/M pelos órgãos estaduais e municipais de meio ambiente e determina novos limites de emissão e procedimentos para a avaliação do estado de manutenção de veículos em uso",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"motociclo": "art2_cpt_inc1",
+"órgão responsável": "art2_cpt_inc2",
+"sistema obd": "art2_cpt_inc3",
+"veículos de uso intenso": "art2_cpt_inc4",
+"revogado": "art12_par1",
+"redacao-alterada": "art20_par1",
+"incluido": "art20_par3"
+}
+},
+{
 "arquivo": "resolucao-conama-420-2009",
 "norma": "Resolução CONAMA nº 420/2009",
 "tipo": "resolucao",
@@ -29585,6 +29605,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 2011,
 "ementa": "Estabelece novas fases de controle de emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-435-2011",
+"norma": "Resolução CONAMA nº 435/2011",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2011,
+"ementa": "Altera a redação do art. 20 e do art. 33 da Resolução nº 418, de 25 de novembro de 2009, alterada pela Resolução nº 426, de 14 de dezembro de 2010, e regulamenta a entrada em vigor nos estados e nos municípios dos programas de inspeção e manutenção dos motociclos e veículos similares com motor do ciclo Otto de 4 tempos.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
