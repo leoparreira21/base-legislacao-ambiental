@@ -130,8 +130,9 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#cites` | 1 |
 | `#classe-risco-solo` | 3 |
 | `#classificacao-corpo-agua` | 11 |
+| `#classificacao-corpos-dagua` | 1 |
 | `#classificacao-instalacao-radiativa` | 1 |
-| `#classificacao-residuo` | 31 |
+| `#classificacao-residuo` | 32 |
 | `#cnae` | 6 |
 | `#cnpj` | 27 |
 | `#cobertura-residuo` | 8 |
@@ -231,6 +232,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#edificacao-rural` | 2 |
 | `#educacao-ambiental` | 20 |
 | `#efluente` | 105 |
+| `#efluentes` | 1 |
 | `#eia-rima` | 1 |
 | `#eletroeletronico` | 3 |
 | `#eletromagnetico` | 4 |
@@ -308,6 +310,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#gerador` | 10 |
 | `#gerenciamento` | 1 |
 | `#germoplasma` | 2 |
+| `#gestao-integrada-de-residuos` | 1 |
 | `#glossario-produto-madeira` | 2 |
 | `#governanca-corporativa` | 1 |
 | `#grande-gerador` | 4 |
@@ -428,7 +431,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#localizacao` | 1 |
 | `#lodo` | 9 |
 | `#lodo-esgoto` | 17 |
-| `#logistica-reversa` | 23 |
+| `#logistica-reversa` | 24 |
 | `#londrina` | 1 |
 | `#lor` | 26 |
 | `#loteamento` | 10 |
@@ -524,6 +527,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#padrao-intermediario` | 1 |
 | `#padrao-lancamento` | 13 |
 | `#padrao-qualidade` | 13 |
+| `#padroes-de-lancamento` | 1 |
 | `#papel-celulose` | 8 |
 | `#parcelamento-solo` | 23 |
 | `#parecer-tecnico` | 11 |
@@ -583,6 +587,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#plano-gerenciamento-residuos-solidos` | 57 |
 | `#plano-intervencao` | 1 |
 | `#plano-manejo` | 16 |
+| `#plano-municipal-de-gestao` | 1 |
 | `#plano-nacional-residuos` | 2 |
 | `#plano-recuperacao-area-degradada` | 26 |
 | `#plano-recursos-hidricos` | 6 |
@@ -701,7 +706,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#reservatorio` | 19 |
 | `#resgate-flora` | 3 |
 | `#residuo-agrossilvopastoril` | 3 |
-| `#residuo-construcao-civil` | 23 |
+| `#residuo-construcao-civil` | 25 |
 | `#residuo-domiciliar` | 4 |
 | `#residuo-industrial` | 12 |
 | `#residuo-liquido` | 9 |

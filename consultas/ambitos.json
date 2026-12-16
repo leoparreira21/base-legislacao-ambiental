@@ -1545,6 +1545,9 @@
   "lei-federal-6902-1981": ["estacao ecologica", "area de protecao ambiental", "apa", "unidade de conservacao", "zoneamento de area de protecao ambiental"],
   "decreto-federal-1775-1996": ["terra indigena", "demarcacao de terra indigena", "funai"],
   "decreto-federal-94076-1987": ["microbacia hidrografica", "conservacao do solo", "manejo de recursos naturais renovaveis"],
-  "decreto-federal-76470-1975": ["conservacao do solo", "programa nacional de conservacao dos solos"]
+  "decreto-federal-76470-1975": ["conservacao do solo", "programa nacional de conservacao dos solos"],
+  "resolucao-conama-448-2012": ["residuo da construcao civil", "plano municipal de gestao de residuos da construcao civil", "area de transbordo e triagem"],
+  "resolucao-conama-469-2015": ["residuo da construcao civil", "embalagem de tinta imobiliaria", "logistica reversa de embalagem de tinta"],
+  "resolucao-conama-397-2008": ["padrao de lancamento de efluentes", "lancamento de efluentes"]
  }
 }

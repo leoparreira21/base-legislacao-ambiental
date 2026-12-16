@@ -25064,6 +25064,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-397-2008",
+"norma": "Resolução CONAMA nº 397/2008",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2008,
+"ementa": "Altera o inciso II do § 4º e a Tabela X do § 5º, ambos do art. 34 da Resolução do Conselho Nacional do Meio Ambiente- CONAMA nº 357, de 2005, que dispõe sobre a classificação dos corpos de água e diretrizes ambientais para o seu enquadramento, bem como estabelece as condições e padrões de lançamento de efluentes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-4-1993",
 "norma": "Resolução CONAMA nº 4/1993",
 "tipo": "resolucao",
@@ -25471,6 +25483,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-448-2012",
+"norma": "Resolução CONAMA nº 448/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2012,
+"ementa": "Altera os arts. 2º, 4º, 5º, 6º, 8º, 9º, 10 e 11 da Resolução nº 307, de 5 de julho de 2002, do Conselho Nacional do Meio Ambiente- CONAMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-450-2012",
 "norma": "Resolução CONAMA nº 450/2012",
 "tipo": "resolucao",
@@ -25507,6 +25531,18 @@ window.CATALOGO_NORMAS = [
 "uso alternativo do solo": "art2_cpt_inc6",
 "empreendimentos de infraestrutura": "art2_cpt_inc7"
 }
+},
+{
+"arquivo": "resolucao-conama-469-2015",
+"norma": "Resolução CONAMA nº 469/2015",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2015,
+"ementa": "Altera a Resolução CONAMA nº 307, de 05 de julho de 2002, que estabelece diretrizes, critérios e procedimentos para a gestão dos resíduos da construção civil.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-470-2015",

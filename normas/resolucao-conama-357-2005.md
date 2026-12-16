@@ -15,10 +15,10 @@ situacao: vigente
 texto: compilado (atualizado até a Resolução CONAMA 430/2011)
 regulamenta: []
 altera: []
-alterado_por: ["[[resolucao-conama-370-2006]]", "[[resolucao-conama-410-2009]]", "[[resolucao-conama-430-2011]]"]
+alterado_por: ["[[resolucao-conama-370-2006]]", "[[resolucao-conama-397-2008]]", "[[resolucao-conama-410-2009]]", "[[resolucao-conama-430-2011]]"]
 revoga: ["[[resolucao-conama-20-1986]]"]
 revogado_por: []
-cita: ["[[lei-federal-6938-1981]]", "[[decreto-federal-99274-1990]]", "[[resolucao-conama-274-2000]]", "[[lei-federal-9433-1997]]", "[[decreto-legislativo-204-2004]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-20-1986]]"]
+cita: ["[[lei-federal-6938-1981]]", "[[decreto-federal-99274-1990]]", "[[resolucao-conama-274-2000]]", "[[lei-federal-9433-1997]]", "[[decreto-legislativo-204-2004]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-20-1986]]", "[[resolucao-conama-397-2008]]"]
 tags: [abastecimento, agua-doce, agua-salina, agua-salobra, aquicultura, carga-poluidora, cianobacteria, classificacao-corpo-agua, coliforme, dcp, dessedentacao-animal, diluicao, disposicao-solo, efluente, estudo-impacto-ambiental, fiscalizacao, fosforo, infracao-ambiental, irrigacao, laboratorio-acreditado, licenciamento-ambiental, ministerio-publico, monitoramento, nitrogenio, od, oleos-graxas, outorga, padrao-lancamento, padrao-qualidade, pesca, plataforma-petroleo, pop, potabilidade, prazo, responsavel-tecnico, restricao-temporaria, revogado, sancao, servico-saude, tac, terra-indigena, tratamento-efluente, turbidez, unidade-conservacao]
 fonte: "Portal do CONAMA, texto compilado (27 páginas; 'Este texto não substitui o publicado no DOU de 18/03/2005'), enviado por Leo"
 ---
@@ -27,7 +27,7 @@ fonte: "Portal do CONAMA, texto compilado (27 páginas; 'Este texto não substit
 
 > **Ementa:** Dispõe sobre a classificação dos corpos de água e diretrizes ambientais para o seu enquadramento, bem como estabelece as condições e padrões de lançamento de efluentes, e dá outras providências.
 
-> Nota do portal: Publicada no DOU nº 053, de 18/03/2005, págs. 58-63. • Alterada pela [[resolucao-conama-410-2009|Resolução 410/2009]] e pela [[resolucao-conama-430-2011|430/2011]].
+> Nota do portal: Publicada no DOU nº 053, de 18/03/2005, págs. 58-63. • Alterada pela [[resolucao-conama-397-2008|Resolução 397/2008]], pela [[resolucao-conama-410-2009|Resolução 410/2009]] e pela [[resolucao-conama-430-2011|430/2011]].
 
 **Preâmbulo** {#preambulo} O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pelos [[lei-federal-6938-1981#art6_cpt_inc2|arts. 6º, inciso II e 8º, inciso VII, da Lei nº 6.938, de 31 de agosto de 1981]], regulamentada pelo [[decreto-federal-99274-1990|Decreto nº 99.274, de 6 de junho de 1990]] e suas alterações, tendo em vista o disposto em seu Regimento Interno, e
 
@@ -869,7 +869,7 @@ Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo r
 **Art. 33, parágrafo único** {#art33_par1u} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
 
 ###### Art. 34 {#art34}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-397-2008#art1|Resolução 397/2008]] (inciso II do § 4º, Tabela X do § 5º e §§ 6º e 7º, estes acrescentados); [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
 
 **Art. 34, caput** {#art34_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
 
@@ -919,6 +919,10 @@ Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo r
 - **Art. 34, Tabela X, linha 24** {#art34_tab10_lin24} #revogado 
 
 *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+
+**Art. 34, § 6º** {#art34_par6} #revogado *(Incluído pela [[resolucao-conama-397-2008#art1|Resolução 397/2008]]; revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+
+**Art. 34, § 7º** {#art34_par7} #revogado *(Incluído pela [[resolucao-conama-397-2008#art1|Resolução 397/2008]]; revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
 
 ###### Art. 35 {#art35}
 Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
@@ -1059,6 +1063,7 @@ Este texto não substitui o publicado no DOU de 18/03/2005
 | [[resolucao-conama-430-2011#art32|Resolução 430/2011]] | [[#art39|Art. 39]] | Revogado |
 | [[resolucao-conama-430-2011#art32|Resolução 430/2011]] | [[#art43|Art. 43]] | Revogado |
 | [[resolucao-conama-370-2006#art1|Resolução 370/2006]] | [[#art44|Art. 44]] | Prorrogação histórica do prazo até 18/03/2007; dispositivo atualmente revogado |
+| [[resolucao-conama-397-2008#art1|Resolução 397/2008]] | [[#art34|Art. 34]] | Nova redação do § 4º, II e da Tabela X do § 5º e acréscimo dos §§ 6º e 7º; dispositivo atualmente revogado (todo o art. 34) |
 | [[resolucao-conama-410-2009#art1|Resolução 410/2009]] | [[#art44|Art. 44]] | Prorrogação histórica por seis meses a partir da publicação em 05/05/2009; dispositivo atualmente revogado |
 | [[resolucao-conama-430-2011#art32|Resolução 430/2011]] | [[#art44|Art. 44]] | Revogado |
 | [[resolucao-conama-430-2011#art32|Resolução 430/2011]] | [[#art46|Art. 46]] | Revogado |
