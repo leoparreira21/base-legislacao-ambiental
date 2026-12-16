@@ -18810,7 +18810,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2003,
 "ementa": "Loteamentos e Condomínios nas Áreas de Entorno de Reservatórios de Hidrelétricas, Concessão de Licenciamento Ambiental em consonância com os Planos de Uso e Ocupação Aprovados e derroga a Portaria IAP nº 072/2003.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "condominio": "",
@@ -18896,7 +18896,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "defeso": "",
-"pesca": ""
+"pesca": "",
+"redacao-alterada": "art1_cpt"
 }
 },
 {
@@ -19083,7 +19084,8 @@ window.CATALOGO_NORMAS = [
 "autorizacao-florestal": "",
 "licenca-previa": "",
 "licenciamento-ambiental": "",
-"taxa-ambiental": ""
+"taxa-ambiental": "",
+"redacao-alterada": "art2_cpt_inc8"
 }
 },
 {
@@ -21615,7 +21617,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2012,
 "ementa": "Substitui o Anexo I da Portaria IAP nº 21/2012, sobre locais de armazenamento temporário de agrotóxicos proibidos.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "agrotoxico": "",
@@ -21702,7 +21704,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2008,
 "ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Empreendimentos de Avicultura.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "avicultura": "",
@@ -22331,6 +22333,78 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-54-2009",
+"norma": "Portaria IAP nº 54/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Aprovar o Plano de Manejo da APA Estadual da Serra da Esperança.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-54-2010",
+"norma": "Portaria IAP nº 54/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Aprova o Zoneamento Ambiental Minerário.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"mineracao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-55-2002",
+"norma": "Portaria IAP nº 55/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Revoga Portaria IAP nº 048, de 21 de março de 2002 e Portaria IAP nº 052, de 27 de março de 2002.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-55-2004",
+"norma": "Portaria IAP nº 55/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Estabelece o período de Piracema até 31 de março de 2004, nos rios de domínio Estadual e mantém demais condicionantes da Portaria IAP n° 157/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-55-2009",
+"norma": "Portaria IAP nº 55/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Estabelece e define o mapeamento das Áreas Prioritárias para a Conservação e para a Recuperação da Biodiversidade no Estado do Paraná e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"biodiversidade": ""
+}
+},
+{
 "arquivo": "portaria-iap-55-2014",
 "norma": "Portaria IAP nº 55/2014",
 "tipo": "portaria",
@@ -22344,6 +22418,61 @@ window.CATALOGO_NORMAS = [
 "area-verde-urbana": "",
 "reserva-legal": "",
 "restauracao-ecologica": ""
+}
+},
+{
+"arquivo": "portaria-iap-56-2008",
+"norma": "Portaria IAP nº 56/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Empreendimentos de Avicultura.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"avicultura": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-57-2006",
+"norma": "Portaria IAP nº 57/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Acrescenta um membro à comissão de sindicância instituída pela Portaria IAP nº 53/2006.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-57-2010",
+"norma": "Portaria IAP nº 57/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Suspende a interdição da POUSADA PLANCTON, situada na Ilha do Mel, no município de Paranaguá.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-59-2009",
+"norma": "Portaria IAP nº 59/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Altera e acresce dispositivos à Portaria IAP nº 166, de 26 de setembro de 2008, que dispõe sobre conceitos e a documentação necessária para instrução dos procedimentos administrativos das diversas modalidades de licenciamentos ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
 }
 },
 {
@@ -22372,6 +22501,145 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-6-2019",
+"norma": "Portaria IAP nº 6/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Regulamenta a criação, o manejo, o cadastro, a fiscalização e o transporte de abelhas sociais nativas no Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"meliponicultura": ""
+}
+},
+{
+"arquivo": "portaria-iap-60-2007",
+"norma": "Portaria IAP nº 60/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Exclui da tabela ANEXO II da Portaria IAP nº 096/96 - Categorias para Cadastramento junto ao SERFLOR .",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"serflor": ""
+}
+},
+{
+"arquivo": "portaria-iap-60-2008",
+"norma": "Portaria IAP nº 60/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Regulamenta o artigo 6º da Resolução Conjunta IBAMA/SEMA/IAP nº 05 de 28 de março de 2008, que define critérios para avaliação das áreas úmidas e seus entornos protetivos, normatiza sua conservação e estabelece condicionantes para o licenciamento das atividades neles permissíveis no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-umida": ""
+}
+},
+{
+"arquivo": "portaria-iap-60-2009",
+"norma": "Portaria IAP nº 60/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Revoga os dispositivos e efeitos da Portaria IAP nº 154/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-60-2019",
+"norma": "Portaria IAP nº 60/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Prazo de 15 dias para protocolar licenciamentos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-61-2015",
+"norma": "Portaria IAP nº 61/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Disciplina a divulgação dos termos de compromisso firmados e cumpridos perante o IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"termo-compromisso": ""
+}
+},
+{
+"arquivo": "portaria-iap-62-2003",
+"norma": "Portaria IAP nº 62/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Submete a emissão de licenças e autorizações de obras de significativo impacto à Diretoria competente e à assinatura da Presidência.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"impacto-ambiental": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-62-2005",
+"norma": "Portaria IAP nº 62/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Proibir o abate de pinheiros adultos nativos (Araucária angustifólia), portadores de pinhas nos meses de abril, maio, junho e julho.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
+}
+},
+{
+"arquivo": "portaria-iap-62-2006",
+"norma": "Portaria IAP nº 62/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Amplia o objeto da sindicância instituída pela Portaria IAP nº 53/2006 e prorroga o prazo para o relatório final.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-63-2003",
+"norma": "Portaria IAP nº 63/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Determina a identificação e vistoria técnica das maiores indústrias da área de cada Escritório Regional.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
 "arquivo": "portaria-iap-63-2006",
 "norma": "Portaria IAP nº 63/2006",
 "tipo": "portaria",
@@ -22385,6 +22653,22 @@ window.CATALOGO_NORMAS = [
 "autorizacao-florestal": "",
 "especie-ameacada": "",
 "supressao-vegetacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-63-2012",
+"norma": "Portaria IAP nº 63/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Substitui o Anexo I da Portaria IAP nº 21/2012 e revoga a Portaria IAP nº 30/2012.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"armazenamento-temporario": "",
+"licenciamento-ambiental": ""
 }
 },
 {

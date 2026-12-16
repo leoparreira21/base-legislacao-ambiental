@@ -12,10 +12,11 @@ ementa: "Fixa período de 15/11/2003 a 29/02/2004 como defeso da piracema nos ri
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+texto: compilado (atualizado até portaria-iap-55-2004)
+alterado_por: ["[[portaria-iap-55-2004]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3179-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-lei-federal-221-1967]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-estadual-9605-1988]]", "[[lei-federal-9059-1995]]", "[[resolucao-sema-31-1998]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3179-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-lei-federal-221-1967]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-estadual-9605-1988]]", "[[lei-federal-9059-1995]]", "[[portaria-iap-55-2004]]", "[[resolucao-sema-31-1998]]"]
 tags: [defeso, pesca]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=558); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -30,7 +31,9 @@ RESOLVE:
 
 ###### Art. 1º {#art1}
 
-**Art. 1º, caput** {#art1_cpt} Fixar o período de 15 de novembro de 2003 a 29 de fevereiro de 2004 como defeso da piracema nos rios de Domínio do Estado existentes no Estado do Paraná.
+**Art. 1º, caput** {#art1_cpt} Fixar o período de 15 de novembro de 2003 a 31 de março de 2004 como defeso da piracema nos rios de Domínio do Estado existentes no Estado do Paraná. #redacao-alterada
+
+*(Prazo prorrogado pela [[portaria-iap-55-2004#disposicao1]].)*
 
 **Art. 1º, parágrafo único** {#art1_par1u} Define-se por rios de Domínio do Estado aqueles que possuem sua nascente e foz no território do próprio Estado, e não sirvam de limites com outras Unidades da Federação ou outros Países ou deles provenham ou se estendam.
 
@@ -97,6 +100,12 @@ Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
 
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-55-2004#disposicao1]] | Art. 1º | Prorrogação do defeso até 31 de março de 2004 |
+
 ## Notas de transcrição {#notas-transcricao}
 
 Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consulta de atos normativos (https://celepar7.pr.gov.br/sia/atosnormativos/form_cons_ato1.asp?Codigo=558). O texto do SIA é digitado no sistema e não é a publicação oficial.
@@ -109,4 +118,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Indicação de publicação no SIA, antes do preâmbulo: "(D.O.E.PR. Nº 0000 DE 00/11/2003)".
 - A ficha traz número e dia zerados no cabeçalho de publicação. Conferir a data e a edição do Diário Oficial.
 - Cláusula genérica de revogação. Conferir incompatibilidades com atos anteriores.
-- O defeso do art. 1º teve período determinado de 15/11/2003 a 29/02/2004. O art. 5º cita a Lei nº 9.059/1995, a conferir na publicação.
+- O art. 5º cita a Lei nº 9.059/1995, a conferir na publicação.

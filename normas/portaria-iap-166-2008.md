@@ -13,10 +13,11 @@ ementa: "Dispõe sobre conceitos e a documentação necessária para instrução
 situacao: vigente
 regulamenta: []
 altera: []
+texto: compilado (atualizado até portaria-iap-59-2009)
 alterado_por: ["[[portaria-iap-59-2009]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-77-2007]]", "[[decreto-federal-3179-1999]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-11428-2006]]", "[[portaria-iap-233-2004]]", "[[resolucao-cema-65-2008]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-77-2007]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-11428-2006]]", "[[portaria-iap-233-2004]]", "[[portaria-iap-59-2009]]", "[[resolucao-cema-65-2008]]"]
 tags: [autorizacao-ambiental, autorizacao-florestal, licenca-previa, licenciamento-ambiental, taxa-ambiental]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2111); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -38,6 +39,8 @@ RESOLVE:
 
 ###### Art. 2º {#art2}
 
+Alterações: [[portaria-iap-59-2009#art1]].
+
 **Art. 2º, caput** {#art2_cpt} Para efeito desta Portaria entende-se por:
 - **Art. 2º, caput, inciso I** {#art2_cpt_inc1} DECLARAÇÃO DE DISPENSA DE LICENCIAMENTO AMBIENTAL ESTADUAL – DLAE - esta declaração deverá ser concedida para os empreendimentos cujo licenciamento ambiental não compete ao órgão ambiental estadual, conforme os critérios estabelecidos em resoluções específicas. A Declaração de Dispensa é válida por 6 (seis) anos, renovável. A aplicação desta modalidade dependerá da regulamentação de acordo com as Resoluções específicas para os diversos tipos de empreendimentos;
 - **Art. 2º, caput, inciso II** {#art2_cpt_inc2} LICENÇA AMBIENTAL SIMPLIFICADA - LAS - aprova a localização e a concepção do empreendimento, atividade ou obra de pequeno porte e/ou que possua baixo potencial poluidor/degradador. Atesta a viabilidade ambiental e estabelecendo os requisitos básicos e condicionantes a serem atendidos. Aprovam os planos, programas e/ou projetos, define as medidas de controle ambiental e demais condicionantes determinadas pelo IAP. Autoriza sua instalação e operação com validade de 6 (seis) anos, renovável. A aplicação desta modalidade dependerá da regulamentação de acordo com as Resoluções específicas para os diversos tipos de empreendimentos;
@@ -46,10 +49,12 @@ RESOLVE:
 - **Art. 2º, caput, inciso V** {#art2_cpt_inc5} LICENÇA DE OPERAÇÃO – LO - autoriza a operação da atividade ou empreendimento, após a verificação do efetivo cumprimento do que consta das licenças anteriores, com as medidas de controle ambientais e condicionantes determinados para a operação. A validade da Licença de Operação é de 2 (dois) a 6 (seis) anos variando em função do tipo de empreendimento.
 - **Art. 2º, caput, inciso VI** {#art2_cpt_inc6} AUTORIZAÇÃO AMBIENTAL – AA - aprova a localização e autoriza a instalação, operação e/ou implementação de atividade que possa acarretar alterações ao meio ambiente, por curto e certo espaço de tempo, de caráter temporário ou a execução de obras que não caracterizem instalações permanentes, de acordo com as especificações constantes dos requerimentos, cadastros, planos, programas e/ou projetos aprovados, incluindo as medidas de controle ambientais e demais condicionantes determinadas pelo IAP. A validade da Autorização Ambiental é de 1 (um) ano. Alguns exemplos da aplicação desta modalidade: terraplanagem, transporte e disposição final de resíduos (importação/exportação) testes de queima, testes de co-processamento, tudo o que for teste de unidade piloto, modificação de sistema de tratamento (sem ampliação do processo produtivo);
 - **Art. 2º, caput, inciso VII** {#art2_cpt_inc7} AUTORIZAÇÃO FLORESTAL - aprova o corte de vegetação florestal nativa, árvores isoladas em ambiente florestal ou agropecuário e aproveitamento material lenhoso seco. A validade da Autorização Florestal é variável de 1 (um) mês a 1 (um) ano em função do tipo da autorização e tamanho da área a ser autorizada.
-- **Art. 2º, caput, inciso VIII** {#art2_cpt_inc8} CERTIDÃO DE DÉBITOS AMBIENTAIS - é o documento que demonstra a situação do momento, da pessoa física ou jurídica perante o órgão ambiental, quanto aos débitos pendentes relativos aos autos de infrações ambientais lavrados por infringência no [[decreto-federal-3179-1999|Decreto Federal 3.179/99]] e 6.514/08, já julgados em todas as instâncias.
+- **Art. 2º, caput, inciso VIII** {#art2_cpt_inc8} CERTIDÃO DE DÉBITOS AMBIENTAIS - é o documento que demonstra a situação do momento, da pessoa física ou jurídica perante o órgão ambiental, quanto aos débitos pendentes relativos aos autos de infrações ambientais lavrados por infringência no Decreto Federal 3.179/99, 6.514/08 e alterações do 6.686/08, já julgados em todas as instâncias. #redacao-alterada
 - **Art. 2º, caput, inciso IX** {#art2_cpt_inc9} CERTIDÃO DE PASSIVO AMBIENTAL - é o documento que demonstra a situação do momento, da pessoa física ou jurídica perante o órgão ambiental, quanto a pendência relativa a compromissos assumidos, tais como: passivos já identificados e formalmente comunicados ao empreendedor, TC – Termo de Compromisso e TAC – Termo de Ajustamento de Conduta não cumpridos e outros compromissos pendentes.
 
 ###### Art. 3º {#art3}
+
+Alterações: [[portaria-iap-59-2009#art1]].
 
 **Art. 3º, caput** {#art3_cpt} Para obtenção dos licenciamentos o requerente deverá apresentar a seguinte documentação:
 - **Art. 3º, caput, inciso I** {#art3_cpt_inc1} DECLARAÇÃO DE DISPENSA DE LICENCIAMENTO AMBIENTAL ESTADUAL (DLAE):
@@ -60,7 +65,7 @@ RESOLVE:
   - **Art. 3º, caput, inciso II, alínea "a"** {#art3_cpt_inc2_alia} Cadastro de Usuário Ambiental – caso o requerente ainda não seja cadastrado no IAP apresentar fotocópia da Carteira de Identidade (RG) e do Cadastro de Pessoa Física (CPF), se pessoa física; ou Contrato Social ou Ato Constitutivo, se pessoa jurídica e demais documentos exigidos para o cadastro;
   - **Art. 3º, caput, inciso II, alínea "b"** {#art3_cpt_inc2_alib} Requerimento de Licenciamento Ambiental – RLA devidamente preenchido;
   - **Art. 3º, caput, inciso II, alínea "c"** {#art3_cpt_inc2_alic} Cadastro do empreendimento - modelo conforme atividade a ser requerida;
-  - **Art. 3º, caput, inciso II, alínea "d"** {#art3_cpt_inc2_alid} Transcrição ou matricula do cartório de registro de imóveis atualizada, no máximo 90 dias; ou prova de justa posse, com anuência dos confrontantes, no caso do requerente não possuir documentação legal do imóvel;
+  - **Art. 3º, caput, inciso II, alínea "d"** {#art3_cpt_inc2_alid} Certidão do município quanto ao uso e ocupação do solo (anexo I da [[resolucao-cema-65-2008|Resolução CEMA 065/2008]]), declarando expressamente que o local e o tipo de empreendimento ou atividades está em conformidade com a legislação municipal aplicável ao uso e ocupação do solo; #redacao-alterada
   - **Art. 3º, caput, inciso II, alínea "e"** {#art3_cpt_inc2_alie} No caso de imóvel rural. Mapa de uso atual do solo georeferenciado, assinalando os remanescentes florestais, áreas de preservação permanente, reserva legal, reflorestamentos, hidrografia, estradas, e o local objeto da solicitação (também georeferenciado) devidamente identificado no mapa para a composição do SISLEG. Pequeno Produtor Rural apresentar o croqui;
   - **Art. 3º, caput, inciso II, alínea "f"** {#art3_cpt_inc2_alif} Anotação de Responsabilidade Técnica – ART de profissional habilitado, pela elaboração do mapa de uso atual do solo georeferenciado, quando for o caso e /ou da elaboração e execução do projeto técnico;
   - **Art. 3º, caput, inciso II, alínea "g"** {#art3_cpt_inc2_alig} Comprovante de pagamento da taxa ambiental, de acordo com as tabelas e normas estabelecidas;
@@ -69,7 +74,7 @@ RESOLVE:
   - **Art. 3º, caput, inciso III, alínea "a"** {#art3_cpt_inc3_alia} Cadastro de Usuário Ambiental – caso o requerente ainda não seja cadastrado no IAP apresentar fotocópia da Carteira de Identidade (RG) e do Cadastro de Pessoa Física (CPF), se pessoa física; ou Contrato Social ou Ato Constitutivo, se pessoa jurídica e demais documentos exigidos para o cadastro;
   - **Art. 3º, caput, inciso III, alínea "b"** {#art3_cpt_inc3_alib} Requerimento de Licenciamento Ambiental – RLA devidamente preenchido;
   - **Art. 3º, caput, inciso III, alínea "c"** {#art3_cpt_inc3_alic} Cadastro do empreendimento - modelo conforme atividade a ser requerida;
-  - **Art. 3º, caput, inciso III, alínea "d"** {#art3_cpt_inc3_alid} Outorga ou Requerimento de Dispensa de Outorga de Água – RDO, conforme Resolução 039/2004 da SEMA, quando for o caso, a ser obtida junto à SUDERHSA;
+  - **Art. 3º, caput, inciso III, alínea "d"** {#art3_cpt_inc3_alid} Certidão do município quanto ao uso e ocupação do solo (anexo I da [[resolucao-cema-65-2008|Resolução CEMA 065/2008]]), declarando expressamente que o local e o tipo de empreendimento ou atividades está em conformidade com a legislação municipal aplicável ao uso e ocupação do solo; #redacao-alterada
   - **Art. 3º, caput, inciso III, alínea "e"** {#art3_cpt_inc3_alie} Transcrição ou matricula do cartório de registro de imóveis atualizada, no máximo 90 dias; ou prova de justa posse, com anuência dos confrontantes, no caso do requerente não possuir documentação legal do imóvel;
   - **Art. 3º, caput, inciso III, alínea "f"** {#art3_cpt_inc3_alif} Projeto detalhado do empreendimento com os devidos dimensionamentos e tratamentos ambientais a serem implementados visando resguardar a qualidade das águas e os aspectos ambientais da propriedade;
   - **Art. 3º, caput, inciso III, alínea "g"** {#art3_cpt_inc3_alig} No caso de imóvel rural. Mapa de uso atual do solo georeferenciado, assinalando os remanescentes florestais, áreas de preservação permanente, reserva legal, reflorestamentos, hidrografia, estradas, e o local objeto da solicitação (também georeferenciado) devidamente identificado no mapa para a composição do SISLEG;
@@ -82,7 +87,7 @@ RESOLVE:
   - **Art. 3º, caput, inciso IV, alínea "a"** {#art3_cpt_inc4_alia} Cadastro de Usuário Ambiental – caso o requerente ainda não seja cadastrado no IAP apresentar fotocópia da Carteira de Identidade (RG) e do Cadastro de Pessoa Física (CPF), se pessoa física; ou Contrato Social ou Ato Constitutivo, se pessoa jurídica e demais documentos exigidos para o cadastro;
   - **Art. 3º, caput, inciso IV, alínea "b"** {#art3_cpt_inc4_alib} Requerimento de Licenciamento Ambiental – RLA devidamente preenchido;
   - **Art. 3º, caput, inciso IV, alínea "c"** {#art3_cpt_inc4_alic} Cadastro do empreendimento - modelo conforme atividade a ser requerida;
-  - **Art. 3º, caput, inciso IV, alínea "d"** {#art3_cpt_inc4_alid} Apresentação de um croqui do polígono onde se pretende instalar o empreendimento com no mínimo 4 (quatro) pontos de coordenadas geográficas (UTM);
+  - **Art. 3º, caput, inciso IV, alínea "d"** {#art3_cpt_inc4_alid} Certidão do município quanto ao uso e ocupação do solo (anexo I da [[resolucao-cema-65-2008|Resolução CEMA 065/2008]]), declarando expressamente que o local e o tipo de empreendimento ou atividades está em conformidade com a legislação municipal aplicável ao uso e ocupação do solo; #redacao-alterada
   - **Art. 3º, caput, inciso IV, alínea "e"** {#art3_cpt_inc4_alie} Comprovante de pagamento da taxa ambiental, de acordo com as tabelas e normas estabelecidas;
   - **Art. 3º, caput, inciso IV, alínea "f"** {#art3_cpt_inc4_alif} Apresentação de cópia original da súmula de publicação no Diário Oficial e Jornal Local da solicitação da LP, conforme modelo aprovado pelo CONAMA 06/86;
   - **Art. 3º, caput, inciso IV, alínea "g"** {#art3_cpt_inc4_alig} Poderá o órgão ambiental competente solicitar complementação de documentos, após análise do conjunto do processo apresentado, conforme estabelecido em normativas específicas.
@@ -129,7 +134,9 @@ RESOLVE:
 
 ###### Art. 4º {#art4}
 
-**Art. 4º, caput** {#art4_cpt} Por ocasião do protocolo de qualquer uma das modalidades de requerimento de licenciamentos ou autorizações, o IAP deverá entregar ao requerente uma via do requerimento protocolado juntado de uma Certidão de Débitos Ambientais, quando for o caso.
+Alterações: [[portaria-iap-59-2009#art1]].
+
+**Art. 4º, caput** {#art4_cpt} Por ocasião do protocolo de qualquer uma das modalidades de licenciamentos o requerente deverá apresentar a certidão negativa de passivos ambientais perante o IAP. #redacao-alterada
 
 **Art. 4º, parágrafo único** {#art4_par1u} A partir do momento em que o novo sistema de informatização ambiental for definitivamente implantado, deverá ser juntado por ocasião do protocolo, a Certidão de Passivos Ambientais, orientando o requerente que a licença ou autorização solicitada só será expedida caso sejam cumpridos os compromissos anteriormente assumidos, quando for o caso.
 
@@ -153,7 +160,12 @@ RESOLVE:
 
 Observação do conversor (não é texto normativo):
 
-- A fila indica alterações pela [[portaria-iap-59-2009|Portaria IAP 59/2009]], ainda pendente de inclusão. Este texto é o original de 2008.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-59-2009#art1]] | Art. 2º, VIII, art. 3º, II a IV, alínea d, e art. 4º | Revisão da certidão de débitos, da certidão municipal e da exigência de certidão negativa |
 
 ## Notas de transcrição {#notas-transcricao}
 
@@ -165,3 +177,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - O marcador "§ Único" do SIA foi padronizado como "Parágrafo único".
 - Alíneas grafadas "a." no SIA (62): o rótulo usa "alínea \"a\"".
 - A cláusula sobre disposições em contrário exige análise de incompatibilidade. Nenhuma revogação tácita foi presumida.
+- A Portaria 59/2009 apresenta nova redação para o art. 4º sem mencionar expressamente o parágrafo único. Conferir a subsistência desse parágrafo diante da nova exigência no caput.

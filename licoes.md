@@ -816,3 +816,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - O relatório pode indicar anexo ausente quando os anexos de tabelas ou formulários foram unidos às assinaturas. Na Portaria IAP 49/2005, foram separados os onze anexos de auditoria. Na Portaria 5/2002, foram reconstituídos os quadros I e II e marcado o mapa III como pendente.
 - A Portaria IAP 51/2014 identifica o mapa do Anexo III da Portaria 170/2006, mas remete ao art. 2º. O art. 3º, § 1º, é o que remete ao mapa nessa portaria. A compilação registra a substituição e preserva a pendência cartográfica.
 - A Portaria IAP 46/2015 fixa 1º de abril para o pinhão e revoga expressamente a Portaria 59/2014. Foram sinalizadas para conferência as portarias que adotavam 15 de abril.
+
+## Lote cx-022 do SIA
+
+- O reconhecedor de citações passou a aceitar data numérica com “datado de” e a sigla do órgão depois do número e antes da data. Na Portaria IAP 63/2012 isso recupera as remissões às Portarias 21/2012 e 30/2012. Na 60/2008 recupera a revogação da 9/2008.
+- Na Portaria IAP 59/2009, a nova redação termina com ponto na fórmula introdutória e contém artigos de numeração coincidente com a cláusula de vigência. A revisão local deixa as reticências no bloco de alteração e compila apenas os dispositivos identificados na 166/2008. A subsistência do parágrafo único do art. 4º ficou sinalizada.
+- A Portaria IAP 63/2012 revoga a alteração intermediária da 30/2012 e fornece o novo texto do Anexo I da 21/2012. O histórico conserva as duas substituições.
+- O prazo de defeso da Portaria IAP 157/2003 foi prorrogado pela 55/2004. O considerando da prorrogação diverge da portaria original quanto à data inicial.

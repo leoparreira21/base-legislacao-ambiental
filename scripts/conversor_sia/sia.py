@@ -148,7 +148,7 @@ def esfera_lei(num, ano):
 
 
 DATA = (r'(?:\s*,?\s*(?:datad[ao]\s+)?(?:de\s+)?\d{1,2}\s*[º°o]?\s*(?:de\s+)?,?\s*(?:' + RE_MES + r')\s*(?:de\s+)?(?P<ano>\d{4}|\d\.\d{3})(?!\d)'
-        r'|\s*,?\s*(?:de\s+)?\d{1,2}[./]\d{1,2}[./]\s*(?P<ano3>\d{4}|\d{2})(?!\d)'
+        r'|\s*,?\s*(?:datad[ao]\s+)?(?:de\s+)?\d{1,2}[./]\d{1,2}[./]\s*(?P<ano3>\d{4}|\d{2})(?!\d)'
         r'|\s*/\s*(?P<ano2>\d{4}|\d{2})(?!\d)'
         r'|\s*,?\s*de\s+(?P<ano4>\d{4})(?!\d))')
 RE_CIT = re.compile(
@@ -156,7 +156,7 @@ RE_CIT = re.compile(
     r'(?P<qual>(?:\s+Conjunta)?(?:\s+(?:Estadual|Federal|CONAMA|SEMA|CEMA/PR|CEMA|CERH|SEDEST|IAP/GP|IAP|IAT|SUDERHSA|SUREHMA|IBAMA|ICMBio|MMA|'
     r'SEMA/IAP|IAP/SEMA|SEMA/IAP/IBAMA))*)'
     r'\s*(?:n[º°o]s?\.?\s*|N[º°o]\.?\s*|n\.[º°o]\.?\s*|nº\s*)?(?P<num>\d{1,3}(?:\.\s?\d{3})+|\d{1,5})(?![\d.]\d)'
-    r'(?P<data>' + DATA + r')?', re.I)
+    r'(?P<data>(?:\s*/(?:IAP|IAT)\b)?' + DATA + r')?', re.I)
 
 QUAL_PREF = {'conama': 'resolucao-conama', 'sema': 'resolucao-sema', 'cema': 'resolucao-cema', 'cerh': 'resolucao-cerh',
              'sedest': 'resolucao-sedest'}
