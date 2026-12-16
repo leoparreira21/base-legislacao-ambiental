@@ -335,14 +335,14 @@ Modelo de cadastro do empreendimento
 
 Observação do conversor (não é texto normativo):
 
-- O [[#art20|art. 20]] revoga a Resolução CONAMA 413/2009, que não está na base; a relação foi registrada só no frontmatter desta norma (`revoga`). Quando a 413 entrar, deve receber `situacao: revogada` e `revogado_por`.
+- O [[#art20|art. 20]] revoga a [[resolucao-conama-413-2009|Resolução CONAMA 413/2009]], que já está na base (lote conama-011) com `revogado_por` desta norma e `situacao: vigente` até a vigência da 517. A [[resolucao-conama-459-2013|Resolução CONAMA 459/2013]], que alterou a 413, perde o objeto com a revogação.
 - **Vigência diferida:** o [[#art21_cpt|art. 21]] faz a Resolução entrar em vigor 180 dias depois da publicação (16/10/2026), isto é, em 14/04/2027 pela contagem do conversor (LC 95/1998, art. 8º, § 1º; confirmar). O art. 20 não traz data própria. Leitura do conversor, a decidir por Leo: a 413/2009 segue em vigor até a vigência desta Resolução. O arquivo fica com `situacao: vigente`, como nas demais normas com vacatio da base, e a data está no campo `vigencia`.
 - **Processos em curso:** o [[#art19|art. 19]] manda respeitar as obrigações e cronogramas da etapa atual e aplicar a nova regra às etapas seguintes; o [[#art21_cpt|art. 21]] estende os efeitos aos processos em tramitação, inclusive renovações em que ainda não tenha sido expedida alguma das licenças exigíveis. O [[#art21_par1u|parágrafo único do art. 21]] manda os empreendimentos em operação sem licença pedirem a Licença de Operação Corretiva (LOC).
 - **Remissão a conferir:** o [[#art5_par1|art. 5º, § 1º]] manda aplicar o trifásico "nos casos das alíneas a e b do inciso VI", mas as alíneas são as condições para o procedimento bifásico do inciso VI; a leitura provável é a de que o trifásico vale quando elas não forem atendidas. O link aponta para o [[#art5_cpt_inc6|inciso VI]].
 - **Divergência interna:** o [[#art5_cpt_inc7|art. 5º, VII]] classifica a malacocultura e a algicultura em sistemas abertos de médio e grande porte como "baixo potencial poluidor", e a legenda da [[#anexo1_tab4|Tabela 4 do Anexo I]] diz "médio potencial poluidor" ([[#anexo1_lin8|legenda]]). Além disso, o [[#art5_cpt_inc6|art. 5º, VI]] fala em licenças "prévia e de instalação e operação", o [[#anexo3_tab1|Anexo III]] em "LP + LIO" e o [[#anexo4_tab1|Anexo IV]] em "LP+LI / LO".
 - **Anexo II:** é um formulário de cadastro com instruções de preenchimento; foi tratado como modelo (tipo 1), só com o nome. Leo pode preferir transcrevê-lo como tabela (tipo 3).
 - O art. 5º, I a III, remete a "requisitos previstos em lei" para a LAC, sem dizer qual lei. O [[#art3_cpt_inc1|art. 3º, I]] define "adensamento", conceito usado no [[#anexo4|Anexo IV]] (monitoramento ambiental conjunto).
-- O Decreto nº 99.274/1990 está citado com data errada no preâmbulo (ver "Notas de transcrição"); o link vai para o decreto correto. O Decreto nº 10.576/2020 (Anexo IV) e a Resolução CONAMA 413/2009 não estão na base; os links ficam pendentes.
+- O Decreto nº 99.274/1990 está citado com data errada no preâmbulo (ver "Notas de transcrição"); o link vai para o decreto correto. O Decreto nº 10.576/2020 (Anexo IV) não está na base; o link fica pendente.
 
 ## Notas de transcrição {#notas-transcricao}
 

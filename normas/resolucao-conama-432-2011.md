@@ -9,9 +9,10 @@ ano: 2011
 data_assinatura: 2011-07-13
 ementa: "Estabelece novas fases de controle de emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos, e dá outras providências."
 situacao: vigente
+texto: compilado (atualizado até a Resolução CONAMA nº 456/2013)
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[resolucao-conama-456-2013]]"]
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]", "[[lei-federal-8723-1993]]", "[[resolucao-conama-297-2002]]"]
@@ -130,12 +131,12 @@ Considerando a necessidade do contínuo desenvolvimento e atualização do PROMO
 
 ### ANEXO {#anexo1}
 
-**Tabela I** {#anexo1_tab1}
+**Tabela I** {#anexo1_tab1} #redacao-alterada *(Redação dada pela [[resolucao-conama-456-2013#art1_cpt_alt1|Resolução CONAMA nº 456/2013]])*
 
-- **Anexo, Tabela I, linha 1** {#anexo1_tab1_lin1} Categoria: Motociclos e Similares | Data de Vigência: 01/01/2014 | Velocidade Máxima: < 130 Km/h | Limites — CO (g/Km): 2 | Limites — HC (g/km): 0,8 | Limites — NOx (g/Km): 0,15
-- **Anexo, Tabela I, linha 2** {#anexo1_tab1_lin2} Categoria: Motociclos e Similares | Data de Vigência: 01/01/2014 | Velocidade Máxima: ≥ 130 Km/h | Limites — CO (g/Km): 2 | Limites — HC (g/km): 0,3 | Limites — NOx (g/Km): 0,15
-- **Anexo, Tabela I, linha 3** {#anexo1_tab1_lin3} Categoria: Motociclos e Similares | Data de Vigência: 01/01/2016 | Velocidade Máxima: < 130 Km/h | Limites — CO (g/Km): 2 | Limites — HC (g/km): 0,56 | Limites — NOx (g/Km): 0,13 | Limites — CO₂: Informar
-- **Anexo, Tabela I, linha 4** {#anexo1_tab1_lin4} Categoria: Motociclos e Similares | Data de Vigência: 01/01/2016 | Velocidade Máxima: ≤ 130 Km/h | Limites — CO (g/Km): 2 | Limites — HC (g/km): 0,25 | Limites — NOx (g/Km): 0,17 | Limites — CO₂: Informar
+- **Anexo, Tabela I, linha 1** {#anexo1_tab1_lin1} #redacao-alterada Categoria: Motociclos e Similares | Data de Vigência: 01/01/2014 | Velocidade Máxima: < 130 Km/h | Limites — CO (g/Km): 2 | Limites — HC (g/km): 0,8 | Limites — NOx (g/Km): 0,15 | Limites — CO₂ (g/Km): -
+- **Anexo, Tabela I, linha 2** {#anexo1_tab1_lin2} #redacao-alterada Categoria: Motociclos e Similares | Data de Vigência: 01/01/2014 | Velocidade Máxima: ≥ 130 Km/h | Limites — CO (g/Km): 2 | Limites — HC (g/km): 0,3 | Limites — NOx (g/Km): 0,15 | Limites — CO₂ (g/Km): -
+- **Anexo, Tabela I, linha 3** {#anexo1_tab1_lin3} #redacao-alterada Categoria: Motociclos e Similares | Data de Vigência: 01/01/2016 | Velocidade Máxima: < 130 Km/h | Limites — CO (g/Km): 2 | Limites — HC (g/km): 0,56 | Limites — NOx (g/Km): 0,13 | Limites — CO₂ (g/Km): Informar
+- **Anexo, Tabela I, linha 4** {#anexo1_tab1_lin4} #redacao-alterada Categoria: Motociclos e Similares | Data de Vigência: 01/01/2016 | Velocidade Máxima: ≥ 130 Km/h | Limites — CO (g/Km): 2 | Limites — HC (g/km): 0,25 | Limites — NOx (g/Km): 0,17 | Limites — CO₂ (g/Km): Informar
 
 **Tabela II** {#anexo1_tab2}
 
@@ -149,10 +150,16 @@ Observações do conversor, sem efeito sobre o texto:
 - **Remissão ao IBAMA.** Os arts. 15 e 16 atribuem ao IBAMA a coordenação de estudos de revisão dos limites e a regulamentação, por instrução normativa, dos procedimentos de ensaio do PROMOT; nenhuma dessas instruções está na base.
 - **Cláusula de revogação.** Não há.
 
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[resolucao-conama-456-2013|Resolução CONAMA nº 456/2013]] | [[#anexo1_tab1|Anexo, Tabela I]] | Nova redação da tabela, por erro material (art. 1º da 456/2013). Texto anterior: a velocidade máxima da última linha (vigência 01/01/2016) vinha como "≤ 130 Km/h" (hoje "≥ 130 Km/h") e a coluna de CO₂ das duas linhas de 2014 vinha em branco (hoje "-"); os demais valores são os mesmos. |
+
 ## Notas de transcrição {#notas-transcricao}
 
 - Fonte: PDF do portal do CONAMA (4 páginas), com o quadro "Correlações" no alto. Foram removidos o brasão e o cabeçalho, a assinatura (Izabella Teixeira, Presidente do Conselho) e a linha "Esse texto não substitui o publicado no DOU de 14/07/2011".
 - Tabelas do Anexo: transcritas da imagem da página (o texto extraído as embaralhava) e conferidas célula a célula. A Tabela I tem a coluna de CO₂ vazia nas duas linhas de 2014 (célula vazia no original) e "Informar" nas de 2016 (célula mesclada, repetida em cada linha); o cabeçalho "Limites" foi unido a cada coluna ("Limites — CO (g/Km)"). Na Tabela I, o título da coluna de CO₂ não traz a unidade (na Tabela II, sim).
-- Erro aparente do original mantido: na última linha da Tabela I (vigência 01/01/2016), a velocidade máxima aparece como "≤ 130 Km/h", e a linha anterior traz "< 130 Km/h"; o texto segue o original, sem corrigir para "≥ 130 Km/h".
+- Erro do original corrigido: na última linha da Tabela I (vigência 01/01/2016), a velocidade máxima aparecia como "≤ 130 Km/h" no texto de 2011; a [[resolucao-conama-456-2013|Resolução CONAMA 456/2013]] corrigiu para "≥ 130 Km/h" e acrescentou o "-" na coluna de CO₂ das duas linhas de 2014. A tabela do arquivo tem a redação da 456/2013 (conferida na imagem do PDF dela); o texto de 2011 está no Histórico.
 - Rótulos: o Anexo e as Tabelas I e II não têm título descritivo no original.
 - Ordinais: o original imprime "o" sobrescrito; foram transcritos como "º".

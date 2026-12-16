@@ -27976,6 +27976,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-10-1990",
+"norma": "Resolução CONAMA nº 10/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre normas específicas para o licenciamento ambiental de extração mineral, classe II.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-10-1993",
 "norma": "Resolução CONAMA nº 10/1993",
 "tipo": "resolucao",
@@ -27983,6 +27995,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1993,
 "ementa": "Estabelece os parâmetros básicos para análise dos estágios de sucessão de Mata Atlântica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-10-1996",
+"norma": "Resolução CONAMA nº 10/1996",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1996,
+"ementa": "Regulamenta o licenciamento ambiental em praias onde ocorre a desova de tartarugas marinhas.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -28072,6 +28096,34 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-14-1995",
+"norma": "Resolução CONAMA nº 14/1995",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1995,
+"ementa": "Estabelece prazo para os fabricantes de veículos automotores leves de passageiros equipados com motor de ciclo Otto apresentarem ao IBAMA um programa trienal para a execução de ensaios de durabilidade por agrupamento de motores.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incluido": "art2_par1"
+}
+},
+{
+"arquivo": "resolucao-conama-15-1995",
+"norma": "Resolução CONAMA nº 15/1995",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1995,
+"ementa": "Dispõe sobre a nova classificação dos veículos automotores para o controle da emissão veicular de gases, material particulado e evaporativo, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art5_par2"
+}
+},
+{
 "arquivo": "resolucao-conama-16-1993",
 "norma": "Resolução CONAMA nº 16/1993",
 "tipo": "resolucao",
@@ -28079,6 +28131,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1993,
 "ementa": "Dispõe sobre a obrigatoriedade de licenciamento ambiental para as especificações, fabricação, comercialização, e distribuição de novos combustíveis, e da outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-16-1995",
+"norma": "Resolução CONAMA nº 16/1995",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1995,
+"ementa": "Dispõe sobre os limites máximos de emissão de poluentes para os motores destinados a veículos pesados novos, nacionais e importados, e determina a homologação e certificação de veículos novos do ciclo Diesel quanto ao índice de fumaça em aceleração livre.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -28103,6 +28167,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1989,
 "ementa": "Dispõe sobre a destinação de produtos e subprodutos não comestíveis de animais silvestres apreendidos pelo IBAMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-17-1995",
+"norma": "Resolução CONAMA nº 17/1995",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1995,
+"ementa": "Dispõe sobre os limites máximos de ruído para veículos de passageiros ou modificados.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -28154,6 +28230,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1994,
 "ementa": "Define formações vegetais primárias e estágios sucessionais de vegetação secundária, com finalidade de orientar os procedimentos de licenciamento de exploração da vegetação nativa no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-23-1994",
+"norma": "Resolução CONAMA nº 23/1994",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1994,
+"ementa": "Institui procedimentos específicos para o licenciamento de atividades relacionadas à exploração e lavra de jazidas de combustíveis líquidos e gás natural.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -28374,6 +28462,8 @@ window.CATALOGO_NORMAS = [
 "prazo": "",
 "recurso-hidrico": "",
 "risco-ambiental": "",
+"redacao-alterada": "art1_cpt_inc4",
+"incluido": "art1_par2",
 "relatório ambiental simplificado ras": "art2_cpt_inc1",
 "relatório de detalhamento dos programas ambientais": "art2_cpt_inc2",
 "reunião técnica informativa": "art2_cpt_inc3",
@@ -28498,6 +28588,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-305-2002",
+"norma": "Resolução CONAMA nº 305/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Dispõe sobre Licenciamento Ambiental, Estudo de Impacto Ambiental e Relatório de Impacto no Meio Ambiente de atividades e empreendimentos com Organismos Geneticamente Modificados e seus derivados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-306-2002",
 "norma": "Resolução CONAMA nº 306/2002",
 "tipo": "resolucao",
@@ -28565,6 +28667,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-312-2002",
+"norma": "Resolução CONAMA nº 312/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Dispõe sobre o licenciamento ambiental dos empreendimentos de carcinicultura na zona costeira.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-313-2002",
 "norma": "Resolução CONAMA nº 313/2002",
 "tipo": "resolucao",
@@ -28587,6 +28701,34 @@ window.CATALOGO_NORMAS = [
 "prazo": "",
 "residuo-industrial": "",
 "sancao": ""
+}
+},
+{
+"arquivo": "resolucao-conama-315-2002",
+"norma": "Resolução CONAMA nº 315/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Dispõe sobre a nova etapa do Programa de Controle de Emissões Veiculares – PROCONVE.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"revogado": "art23_cpt"
+}
+},
+{
+"arquivo": "resolucao-conama-316-2002",
+"norma": "Resolução CONAMA nº 316/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Dispõe sobre procedimentos e critérios para o funcionamento de sistemas de tratamento térmico de resíduos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art18_cpt"
 }
 },
 {
@@ -29046,6 +29188,28 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-393-2007",
+"norma": "Resolução CONAMA nº 393/2007",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2007,
+"ementa": "Dispõe sobre o descarte contínuo de água de processo ou de produção em plataformas marítimas de petróleo e gás natural, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"água de processo ou de produção ou água produzida": "art2_cpt_inc1",
+"área ecologicamente sensível": "art2_cpt_inc2",
+"condições de descarte": "art2_cpt_inc3",
+"descarte contínuo": "art2_cpt_inc4",
+"ensaios ecotoxicológicos": "art2_cpt_inc5",
+"monitoramento": "art2_cpt_inc6",
+"padrão de emissão": "art2_cpt_inc7",
+"plataforma": "art2_cpt_inc8",
+"zona de mistura": "art2_cpt_inc9"
+}
+},
+{
 "arquivo": "resolucao-conama-396-2008",
 "norma": "Resolução CONAMA nº 396/2008",
 "tipo": "resolucao",
@@ -29188,6 +29352,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-403-2008",
+"norma": "Resolução CONAMA nº 403/2008",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2008,
+"ementa": "Dispõe sobre a nova fase de exigência do Programa de Controle da Poluição do Ar por Veículos Automotores-PROCONVE para veículos pesados novos (Fase P-7) e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-404-2008",
 "norma": "Resolução CONAMA nº 404/2008",
 "tipo": "resolucao",
@@ -29269,6 +29445,45 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-413-2009",
+"norma": "Resolução CONAMA nº 413/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Dispõe sobre o licenciamento ambiental da aquicultura, e dá outras providências",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incluido": "art6_par5",
+"redacao-alterada": "art10_cpt_inc2"
+}
+},
+{
+"arquivo": "resolucao-conama-414-2009",
+"norma": "Resolução CONAMA nº 414/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Altera a Resolução Conama nº 18, de 06 de maio de 1986, e reestrutura a Comissão de Acompanhamento e Avaliação do PROCONVE – CAP, em seus objetivos, competência, composição e funcionamento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-415-2009",
+"norma": "Resolução CONAMA nº 415/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Dispõe sobre nova fase (PROCONVE L6) de exigências do Programa de Controle da Poluição do Ar por Veículos Automotores-PROCONVE para veículos automotores leves novos de uso rodoviário e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-416-2009",
 "norma": "Resolução CONAMA nº 416/2009",
 "tipo": "resolucao",
@@ -29317,6 +29532,26 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "resolucao-conama-418-2009",
+"norma": "Resolução CONAMA nº 418/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Dispõe sobre critérios para a elaboração de Planos de Controle de Poluição Veicular - PCPV e para a implantação de Programas de Inspeção e Manutenção de Veículos em Uso - I/M pelos órgãos estaduais e municipais de meio ambiente e determina novos limites de emissão e procedimentos para a avaliação do estado de manutenção de veículos em uso",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"motociclo": "art2_cpt_inc1",
+"órgão responsável": "art2_cpt_inc2",
+"sistema obd": "art2_cpt_inc3",
+"veículos de uso intenso": "art2_cpt_inc4",
+"revogado": "art12_par1",
+"redacao-alterada": "art20_par1",
+"incluido": "art20_par3"
+}
 },
 {
 "arquivo": "resolucao-conama-420-2009",
@@ -29369,7 +29604,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 2010,
 "ementa": "Dispõe sobre revisão e atualização da Resolução CONA- MA nº 344, de 25 de março de 2004.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
@@ -29510,6 +29745,20 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece novas fases de controle de emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"temas": {
+"redacao-alterada": "anexo1_tab1"
+}
+},
+{
+"arquivo": "resolucao-conama-435-2011",
+"norma": "Resolução CONAMA nº 435/2011",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2011,
+"ementa": "Altera a redação do art. 20 e do art. 33 da Resolução nº 418, de 25 de novembro de 2009, alterada pela Resolução nº 426, de 14 de dezembro de 2010, e regulamenta a entrada em vigor nos estados e nos municípios dos programas de inspeção e manutenção dos motociclos e veículos similares com motor do ciclo Otto de 4 tempos.",
+"situacao": "vigente",
+"apelidos": [],
 "temas": {}
 },
 {
@@ -29549,6 +29798,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-451-2012",
+"norma": "Resolução CONAMA nº 451/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2012,
+"ementa": "Altera os limites de emissão da tabela 3 do Anexo I da Resolução nº 418, de 25 de novembro de 2009, que dispõe sobre critérios para a elaboração de Planos de Controle de Poluição Veicular-PCPV e para a implantação de Programas de Inspeção e Manutenção de Veículos em Uso-I/M pelos órgãos estaduais e municipais de meio ambiente.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-452-2012",
 "norma": "Resolução CONAMA nº 452/2012",
 "tipo": "resolucao",
@@ -29569,6 +29830,47 @@ window.CATALOGO_NORMAS = [
 "reciclagem": "art2_cpt_inc8",
 "importadores de resíduos": "art2_cpt_inc9"
 }
+},
+{
+"arquivo": "resolucao-conama-454-2012",
+"norma": "Resolução CONAMA nº 454/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2012,
+"ementa": "Estabelece as diretrizes gerais e os procedimentos referenciais para o gerenciamento do material a ser dragado em águas sob jurisdição nacional.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"águas sob jurisdição nacional": "art2_cpt_inc1",
+"área de disposição do material dragado": "art2_cpt_inc2",
+"avaliação de bioacumulação": "art2_cpt_inc3",
+"dragagem de manutenção": "art2_cpt_inc4",
+"efeito tóxico medido": "art2_cpt_inc5",
+"eutrofização": "art2_cpt_inc6",
+"fontes de poluição": "art2_cpt_inc7",
+"fração total": "art2_cpt_inc8",
+"gerenciamento do material a ser dragado": "art2_cpt_inc9",
+"material a ser dragado": "art2_cpt_inc10",
+"terras caídas": "art2_cpt_inc12",
+"valores basais": "art2_cpt_inc13",
+"valores orientadores": "art2_cpt_inc14",
+"unidade de caracterização de dragagem (ucd)": "art2_cpt_inc15",
+"uso benéfico do material dragado": "art2_cpt_inc16",
+"valor alerta": "art2_cpt_inc17"
+}
+},
+{
+"arquivo": "resolucao-conama-456-2013",
+"norma": "Resolução CONAMA nº 456/2013",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2013,
+"ementa": "Corrige a Tabela I do Anexo da Resolução Conama n. 432, de 13 de julho de 2011.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-458-2013",
@@ -29597,6 +29899,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-459-2013",
+"norma": "Resolução CONAMA nº 459/2013",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2013,
+"ementa": "Altera a Resolução nº 413, de 26 de junho de 2009, do Conselho Nacional do Meio Ambiente-CONAMA, que dispõe sobre o licenciamento ambiental da aquicultura, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-460-2013",
 "norma": "Resolução CONAMA nº 460/2013",
 "tipo": "resolucao",
@@ -29607,6 +29921,39 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "resolucao-conama-462-2014",
+"norma": "Resolução CONAMA nº 462/2014",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2014,
+"ementa": "Estabelece procedimentos para o licenciamento ambiental de empreendimentos de geração de energia elétrica a partir de fonte eólica em superfície terrestre, altera o art. 1º da Resolução CONAMA n.º 279, de 27 de julho de 2001, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento eólico": "art2_cpt_inc1",
+"microgerador eólico": "art2_cpt_inc2",
+"sistemas associados": "art2_cpt_inc3"
+}
+},
+{
+"arquivo": "resolucao-conama-465-2014",
+"norma": "Resolução CONAMA nº 465/2014",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2014,
+"ementa": "Dispõe sobre os requisitos e critérios técnicos mínimos necessários para o licenciamento ambiental de estabelecimentos destinados ao recebimento de embalagens de agrotóxicos e afins, vazias ou contendo resíduos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"posto": "art2_cpt_inc1",
+"central": "art2_cpt_inc2",
+"unidade volante": "art2_cpt_inc3",
+"estabelecimento comercial": "art2_cpt_inc4"
+}
 },
 {
 "arquivo": "resolucao-conama-469-2015",
@@ -29709,6 +30056,20 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-491-2018",
+"norma": "Resolução CONAMA nº 491/2018",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2018,
+"ementa": "Dispõe sobre padrões de qualidade do ar.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"revogado": "art1_cpt"
+}
+},
+{
 "arquivo": "resolucao-conama-497-2020",
 "norma": "Resolução CONAMA nº 497/2020",
 "tipo": "resolucao",
@@ -29767,6 +30128,43 @@ window.CATALOGO_NORMAS = [
 "transportador": "art2_cpt_inc25",
 "uso em solos": "art2_cpt_inc26",
 "unidade de gerenciamento de lodo (ugl)": "art2_cpt_inc27"
+}
+},
+{
+"arquivo": "resolucao-conama-499-2020",
+"norma": "Resolução CONAMA nº 499/2020",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2020,
+"ementa": "Dispõe sobre o licenciamento da atividade de coprocessamento de resíduos em fornos rotativos de produção de clínquer.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"clínquer": "art4_cpt_inc1",
+"combustível alternativo": "art4_cpt_inc2",
+"coprocessamento de resíduos em fornos de produção de clínquer": "art4_cpt_inc3",
+"equipamento de controle de poluição - ecp": "art4_cpt_inc4",
+"estudo de viabilidade de queima - evq": "art4_cpt_inc5",
+"farinha": "art4_cpt_inc6",
+"forno rotativo de produção de clínquer": "art4_cpt_inc7",
+"monitoramento ambiental": "art4_cpt_inc8",
+"plano do teste de queima - ptq": "art4_cpt_inc9",
+"pré-aquecedor": "art4_cpt_inc10",
+"pré-calcinador": "art4_cpt_inc11",
+"resíduos sólidos": "art4_cpt_inc12",
+"resíduos sólidos urbanos": "art4_cpt_inc13",
+"resíduos explosivos": "art4_cpt_inc14",
+"resíduos radioativos": "art4_cpt_inc15",
+"resíduos de serviços de saúde": "art4_cpt_inc16",
+"sistema forno": "art4_cpt_inc17",
+"teste de queima": "art4_cpt_inc18",
+"teste em branco": "art4_cpt_inc19",
+"zona de combustão primária": "art4_cpt_inc20",
+"zona de combustão secundária": "art4_cpt_inc21",
+"zona de queima": "art4_cpt_inc22",
+"resíduos equivalentes": "art4_cpt_inc23",
+"principais compostos orgânicos perigosos - pcops": "art4_cpt_inc24"
 }
 },
 {
