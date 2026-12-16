@@ -11,13 +11,13 @@ data_publicacao: 2016-06-20
 publicacao: "Diário Oficial nº 9722, p. 90"
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Instituir o modelo de REQUERIMENTO DE CANCELAMENTO DO CAR."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-85-2015]]", "[[decreto-estadual-8680-2013]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-12651-2012]]"]
+revogado_por: ["[[portaria-iat-23-2023]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-85-2015]]", "[[decreto-estadual-8680-2013]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-12651-2012]]", "[[portaria-iat-23-2023]]"]
 tags: [sicar]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=3139); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=3139); texto digitado n
 # Portaria IAP nº 119, de 17 de junho de 2016 {#portaria-iap-119-2016}
 
 > **Ementa (cadastro do SIA):** Instituir o modelo de REQUERIMENTO DE CANCELAMENTO DO CAR.
+
+> **Situação:** Revogada por [[portaria-iat-23-2023#art10]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-85-2015|Decreto nº 85, de 08 de janeiro de 2015]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis nº 11.352, de 13 de fevereiro de 1996 e nº 13.425, de 07 de janeiro de 2002 e de acordo com seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1502, de 04 de agosto de 1992]],
 

@@ -868,3 +868,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A Portaria IAT 203/2020 reproduz trechos do articulado da IAP 71/2018 dentro dos seus arts. 2º a 6º. A revisão local separa essas citações e conserva o articulado próprio sem duplicar numeração.
 - A Portaria IAT 225/2020 dá nova redação ao art. 3º da 221/2020 e também declara sua revogação. As duas fórmulas constam no Diário Oficial. A compilação conserva a redação dada e sinaliza a divergência.
 - A Portaria IAT 223/2025 substituiu a 177/2025 sobre pesca e apresentou, no Diário Oficial, os nomes abreviados e os CPFs mascarados dos Anexos III e IV. As máscaras e a grafia foram preservadas.
+
+## Lote cx-029 do SIA
+
+- Os defeitos deste lote ficaram na revisão local. O SIA havia unido formulários e anexos às assinaturas nas Portarias IAT 232/2024, 239/2021, 241/2021 e 244/2023.
+- O termo de referência da Portaria IAT 241/2021 é anexo de estudo e foi separado em arquivo próprio. A página 43 da edição nº 10987 confirma os 22 itens e a remissão do item 14 ao “§4º deste artigo”, embora o anexo seja numerado em itens.
+- A Portaria IAT 232/2024 traz na ficha o endereço do PDF sem a extensão, em um caminho anterior do site do IAT. Os modelos de recibo e declaração foram confirmados no PDF oficial do caminho atual.
+- O art. 18 da Portaria IAT 244/2023 registra “180 (cento e vinte) dias”. O número e a redação por extenso divergem e foram preservados.

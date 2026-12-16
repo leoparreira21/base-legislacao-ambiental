@@ -18063,7 +18063,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2016,
 "ementa": "Instituir o modelo de REQUERIMENTO DE CANCELAMENTO DO CAR.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "sicar": ""
@@ -24770,6 +24770,281 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-23-2023",
+"norma": "Portaria IAT nº 23/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece procedimentos para o cancelamento administrativo do CAR visando correções junto ao Sistema SICAR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"sicar": ""
+}
+},
+{
+"arquivo": "portaria-iat-23-2025",
+"norma": "Portaria IAT nº 23/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Designa responsáveis pela fiscalização do contrato de gestão do Projeto VRS — Parques Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-230-2022",
+"norma": "Portaria IAT nº 230/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Rio Isolina.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-231-2024",
+"norma": "Portaria IAT nº 231/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Altera a composição da Câmara Técnica de Cavernas e revoga a Portaria IAT nº 22/2023.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cavidade-natural": ""
+}
+},
+{
+"arquivo": "portaria-iat-232-2022",
+"norma": "Portaria IAT nº 232/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Aprovar o Plano de Trabalho Anual elaborado pelo Agente de Compliance.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-232-2024",
+"norma": "Portaria IAT nº 232/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Disciplina a devolução, a vistoria e o registro das embalagens de agrotóxicos e afins.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"logistica-reversa": ""
+}
+},
+{
+"arquivo": "portaria-iat-234-2022",
+"norma": "Portaria IAT nº 234/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Revogar as Portarias IAT n. 099 e 356 de 2020.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-236-2022",
+"norma": "Portaria IAT nº 236/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Revoga a Portaria IAT nº 229/2022.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-238-2024",
+"norma": "Portaria IAT nº 238/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Afastamento para concorrer ás eleições 2024.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-239-2021",
+"norma": "Portaria IAT nº 239/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer procedimentos administrativos para autorização de atividades condicionadas ao controle do poder público e não sujeitas ao licenciamento ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-239-2023",
+"norma": "Portaria IAT nº 239/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Institui a composição e as atribuições da Câmara Técnica de Combustíveis.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"posto-combustivel": ""
+}
+},
+{
+"arquivo": "portaria-iat-241-2021",
+"norma": "Portaria IAT nº 241/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Regulamentar o manejo sustentável dos Produtos Florestais Não Madeireiros (PFNM) no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": "",
+"agricultor familiar e empreendedor familiar": "art2_cpt_inc1",
+"coleta": "art2_cpt_inc3",
+"exploração": "art2_cpt_inc4",
+"interesse social": "art2_cpt_inc5",
+"licença ambiental por adesão e compromisso – lac": "art2_cpt_inc6",
+"manejo sustentável": "art2_cpt_inc7",
+"povos e comunidades tradicionais": "art2_cpt_inc8",
+"produto florestal não madeireiro (pfnm)": "art2_cpt_inc9"
+}
+},
+{
+"arquivo": "portaria-iat-242-2020",
+"norma": "Portaria IAT nº 242/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Córrego Três Angicos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-242-2021",
+"norma": "Portaria IAT nº 242/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Proibir a pesca em todas as suas modalidades na Bacia Hidrográfica do Rio das Cinzas e de seus afluentes, assim como a posse e o transporte de pescados, sem devida comprovação de origem.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-243-2020",
+"norma": "Portaria IAT nº 243/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Rio Vinte e Três.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-244-2020",
+"norma": "Portaria IAT nº 244/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Rio Passa Dois.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-244-2021",
+"norma": "Portaria IAT nº 244/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer critérios para adesão ao Programa de Conversão de Multas Ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conversao-multa": "",
+"multa": ""
+}
+},
+{
+"arquivo": "portaria-iat-244-2023",
+"norma": "Portaria IAT nº 244/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Regulamenta a observação de aves em unidades de conservação estaduais no âmbito do Projeto Passarinhar Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-248-2021",
+"norma": "Portaria IAT nº 248/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Fica declarada Área crítica quanto ao uso de recursos hídricos no Rio da Divisa em Laranjeiras.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
 "arquivo": "portaria-iat-250-2020",
 "norma": "Portaria IAT nº 250/2020",
 "tipo": "portaria",
@@ -24782,6 +25057,21 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "compensacao": "",
 "unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-250-2023",
+"norma": "Portaria IAT nº 250/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece especificações para sacos de resgate fornecidos por lojas e/ou comercio de agrotóxicos",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"logistica-reversa": ""
 }
 },
 {
