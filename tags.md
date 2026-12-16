@@ -36,7 +36,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#aquicultura` | 15 |
 | `#arborizacao-urbana` | 4 |
 | `#area-construida` | 7 |
-| `#area-contaminada` | 19 |
+| `#area-contaminada` | 20 |
 | `#area-contigua` | 3 |
 | `#area-critica` | 1 |
 | `#area-de-preservacao-permanente` | 1 |
@@ -113,7 +113,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#caracterizacao-agronomica` | 2 |
 | `#caracterizacao-empreendimento` | 3 |
 | `#carga-poluidora` | 4 |
-| `#carvao-vegetal` | 6 |
+| `#carvao-vegetal` | 7 |
 | `#casos-omissos` | 20 |
 | `#catador` | 6 |
 | `#cavidade-natural` | 5 |
@@ -225,7 +225,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#divida-ativa` | 12 |
 | `#doacao` | 1 |
 | `#doacao-area` | 1 |
-| `#dof` | 9 |
+| `#dof` | 10 |
 | `#dominialidade` | 19 |
 | `#dominio-uniao` | 3 |
 | `#dragagem` | 3 |
@@ -280,7 +280,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fca` | 1 |
 | `#fds` | 1 |
 | `#fertilizante` | 10 |
-| `#fiscalizacao` | 76 |
+| `#fiscalizacao` | 77 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
 | `#flora` | 50 |
@@ -314,7 +314,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#gerenciamento` | 1 |
 | `#germoplasma` | 2 |
 | `#gestao-integrada-de-residuos` | 1 |
-| `#glossario-produto-madeira` | 2 |
+| `#glossario-produto-madeira` | 3 |
 | `#governanca-corporativa` | 1 |
 | `#grande-gerador` | 4 |
 | `#guia-tecnico` | 2 |
@@ -354,7 +354,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#industria-farmaceutica` | 2 |
 | `#industria-fumo` | 5 |
 | `#industria-grafica` | 2 |
-| `#industria-madeira` | 15 |
+| `#industria-madeira` | 16 |
 | `#industria-material-transporte` | 5 |
 | `#industria-mecanica` | 5 |
 | `#industria-metalurgica` | 9 |
@@ -413,12 +413,12 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ldm` | 1 |
 | `#lenha` | 6 |
 | `#licenca-ampliacao` | 39 |
-| `#licenca-instalacao` | 54 |
-| `#licenca-operacao` | 58 |
-| `#licenca-previa` | 50 |
+| `#licenca-instalacao` | 55 |
+| `#licenca-operacao` | 59 |
+| `#licenca-previa` | 51 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 268 |
+| `#licenciamento-ambiental` | 269 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
@@ -471,7 +471,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#microbacias-hidrograficas` | 1 |
 | `#microempresa` | 5 |
 | `#microrregiao` | 3 |
-| `#mineracao` | 34 |
+| `#mineracao` | 35 |
 | `#minerais-nao-metalicos` | 7 |
 | `#ministerio-publico` | 8 |
 | `#mobilidade-urbana` | 1 |
@@ -565,7 +565,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pesca` | 40 |
 | `#pesquisa` | 2 |
 | `#pesquisa-cientifica` | 1 |
-| `#pesquisa-mineral` | 4 |
+| `#pesquisa-mineral` | 5 |
 | `#pesquisa-sismica` | 1 |
 | `#petroleo` | 7 |
 | `#petroleo-gas` | 1 |
@@ -626,7 +626,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pousio` | 3 |
 | `#pra` | 7 |
 | `#prad` | 1 |
-| `#prazo` | 107 |
+| `#prazo` | 108 |
 | `#prescricao` | 1 |
 | `#prevencao` | 1 |
 | `#prevencao-incendio` | 1 |
@@ -666,7 +666,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#publicidade` | 4 |
 | `#qualidade-ar` | 9 |
 | `#qualidade-do-ar` | 1 |
-| `#qualidade-solo` | 2 |
+| `#qualidade-solo` | 3 |
 | `#qualificacao` | 1 |
 | `#queima-ceu-aberto` | 7 |
 | `#queimada` | 1 |
@@ -860,7 +860,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#usucapiao` | 1 |
 | `#utilidade-publica` | 12 |
 | `#validade` | 71 |
-| `#valor-orientador` | 4 |
+| `#valor-orientador` | 5 |
 | `#vaso-pressao` | 1 |
 | `#vazao` | 15 |
 | `#vegetacao-nativa` | 44 |

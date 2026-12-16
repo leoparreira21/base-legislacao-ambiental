@@ -1552,6 +1552,9 @@
   "resolucao-conama-6-1987": ["usina hidreletrica", "usina termeletrica", "linha de transmissao", "subestacao", "setor eletrico", "geracao de energia eletrica", "licenciamento de empreendimento eletrico"],
   "resolucao-conama-7-1987": ["amianto", "asbesto", "produto que contem amianto"],
   "resolucao-conama-8-1990": ["combustao externa", "fonte fixa de poluicao do ar", "caldeira", "limite de emissao atmosferica", "incinerador", "padrao de emissao de poluentes do ar"],
-  "resolucao-conama-452-2012": ["importacao de residuos", "convencao da basileia", "residuo perigoso", "movimento transfronteirico de residuos", "pneu usado"]
+  "resolucao-conama-452-2012": ["importacao de residuos", "convencao da basileia", "residuo perigoso", "movimento transfronteirico de residuos", "pneu usado"],
+  "resolucao-conama-460-2013": ["valor de referencia de qualidade do solo", "vrq", "area contaminada", "solo contaminado"],
+  "resolucao-conama-497-2020": ["coeficiente de rendimento volumetrico", "crv", "inspecao de industria madeireira", "glossario de produto de madeira", "madeira beneficiada", "documento de transporte"],
+  "resolucao-conama-9-1990": ["mineracao", "extracao mineral", "lavra", "pesquisa mineral", "portaria de lavra", "guia de utilizacao"]
  }
 }

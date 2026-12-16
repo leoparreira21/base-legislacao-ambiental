@@ -842,3 +842,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - **Lista de resíduos do Anexo IV:** uma linha por código (A1010 a A4160), os títulos de grupo como linhas próprias e os marcadores ". X" reunidos na linha do código.
 - **Pool "atos pequenos do gov.br" esgotado nesta sessão:** os que restam são fora do núcleo ambiental (IPHAN 375/2018, política de patrimônio cultural), revogados e sem citação (Portaria Interministerial 288/2013, descartada) ou listas enormes de espécies (Portarias MMA 148/2022 e 443 a 445/2014, aguardam decisão).
 
+## Lote conama-006 (CONAMA 460/2013, 497/2020 e 9/1990)
+- **Anexo substituído por inteiro apaga o que o anexo antigo tinha dentro.** O Anexo VII da 497/2020 trocou o glossário da 474/2016 e não repete a tabela de classificação da madeira serrada que estava no glossário anterior. Conferir na imagem da página antes de retirar a tabela e registrar a retirada no Histórico.
+- **Renumeração de anexo quebra remissões silenciosas.** Os anexos 4 e 6 da 411 (tipo 2) citavam itens do Anexo VII pelo número (`anexo7_lin9`, `lin10`, `lin14`, `lin24`). O validador só acusou o ID que deixou de existir (`lin24`); os outros três passaram a apontar para termos errados. Ao renumerar, rodar `grep -rn "<norma>#anexoN_lin" normas` e remapear todas as ocorrências.
+- **Duas fontes de `texto:` na mesma norma.** A 411 tinha `texto: compilado ...` e `texto: "original de 2009 ..."` no frontmatter. Ao compilar, conferir `grep -c '^texto:'` = 1.
+- **`gerar_html.py` reescreve sempre as páginas `instrucao-normativa-iat-21/28/33/41-2025`** sem mudança de conteúdo (nenhuma cita as normas do lote). Descartar com `git checkout --` junto com as demais páginas não afetadas.
+- **A ementa de uma norma alterada pela alteradora também muda em `consultas/uso-normas.csv`.** O CSV tem BOM: reescrever em binário ou com `newline=''` e `utf-8` preservando o primeiro byte.
+

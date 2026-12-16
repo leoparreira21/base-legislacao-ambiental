@@ -10,6 +10,7 @@ data_publicacao: 2009-12-30
 publicacao: "Diário Oficial da União nº 249, de 30 de dezembro de 2009, páginas 81-84"
 ementa: "Dispõe sobre critérios e valores orientadores de qualidade do solo quanto à presença de substâncias químicas e estabelece diretrizes para o gerenciamento ambiental de áreas contaminadas por essas substâncias em decorrência de atividades antrópicas."
 situacao: vigente
+texto: compilado (atualizado até a Resolução CONAMA nº 460/2013)
 aplicacao: "Critérios e valores orientadores de qualidade do solo (referência, prevenção e investigação) e águas subterrâneas, e diretrizes para o gerenciamento de áreas contaminadas: classes de qualidade do solo, avaliação preliminar, investigação confirmatória e detalhada, avaliação de risco, intervenção, monitoramento para reabilitação e banco de dados."
 anexos: "tipo 3: I, II (valores) e III (fluxograma, pendente)"
 regulamenta: []
@@ -115,12 +116,15 @@ RESOLVE:
 **Art. 7º, caput** {#art7_cpt} A avaliação da qualidade de solo, quanto à presença de substâncias químicas, deve ser efetuada com base em Valores Orientadores de Referência de Qualidade, de Prevenção e de Investigação.
 
 ###### Art. 8º {#art8}
+Alterações: a [[resolucao-conama-460-2013|Resolução CONAMA nº 460/2013]] deu nova redação ao caput e acrescentou o § 3º (ver [[#historico-alteracoes|Histórico de alterações]])
 
-**Art. 8º, caput** {#art8_cpt} Os VRQs do solo para substâncias químicas naturalmente presentes serão estabelecidos pelos órgãos ambientais competentes dos Estados e do Distrito Federal, em até 04 anos após a publicação desta Resolução, de acordo com o procedimento estabelecido no [[#anexo1|Anexo I]].
+**Art. 8º, caput** {#art8_cpt} #redacao-alterada Os VRQs do solo para substâncias químicas naturalmente presentes serão estabelecidos pelos órgãos ambientais competentes dos Estados e do Distrito Federal até dezembro de 2014, de acordo com o procedimento estabelecido no [[#anexo1|Anexo I]]. *(Redação dada pela [[resolucao-conama-460-2013#art1_cpt_alt1|Resolução CONAMA nº 460/2013, art. 1º]])*
 
 **Art. 8º, § 1º** {#art8_par1} Nas regiões limítrofes entre unidades federativas, cujos solos tenham características semelhantes, os respectivos órgãos ambientais deverão estabelecer VRQs comuns.
 
 **Art. 8º, § 2º** {#art8_par2} Os órgãos ambientais, a seu critério e quando tecnicamente justificado, poderão estabelecer VRQs para substâncias orgânicas naturalmente presentes, listadas ou não no [[#anexo2|Anexo II]].
+
+**Art. 8º, § 3º** {#art8_par3} #incluido Os Estados e o Distrito Federal informarão trimestralmente ao Ministério do Meio Ambiente e ao Conselho Nacional do Meio Ambiente-CONAMA os resultados das ações adotadas para o cumprimento do disposto no [[#art8_cpt|caput]] deste artigo. *(Parágrafo acrescentado pela [[resolucao-conama-460-2013#art1_cpt_alt1|Resolução CONAMA nº 460/2013, art. 1º]])*
 
 ###### Art. 9º {#art9}
 
@@ -562,11 +566,18 @@ Tags: #anexo-pendente
 Fluxograma das etapas de gerenciamento de áreas contaminadas, conforme preconizado no art. 21. *(Tipo 3: figura. Imagem não transcrita; pendente de transcrição ou de descrição textual. Citado em: [[#art23_cpt|Art. 23]].)*
 
 
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[resolucao-conama-460-2013|Resolução CONAMA nº 460/2013]] | [[#art8_cpt|Art. 8º, caput]] | Nova redação: o prazo para os Estados e o Distrito Federal estabelecerem os VRQs passa a ser "até dezembro de 2014". Redação de 2009: "em até 04 anos após a publicação desta Resolução". |
+| [[resolucao-conama-460-2013|Resolução CONAMA nº 460/2013]] | [[#art8_par3|Art. 8º, § 3º]] | Acrescentado (informação trimestral dos resultados ao MMA e ao CONAMA). |
+
 ## Relação com normas superiores {#relacao-normas-superiores}
 
 *Observações do conversor, não fazem parte do texto da norma.*
 
-- **Alteração por norma fora da base.** A Resolução CONAMA nº 460/2013 altera o prazo do art. 8º e acrescenta novo parágrafo (anotação "Correlações" de outras versões). O PDF recebido traz o texto original, sem essa alteração; o art. 8º e seus parágrafos estão como na publicação de 2009. Conferir com o texto compilado.
+- **Alteração compilada.** A [[resolucao-conama-460-2013|Resolução CONAMA nº 460/2013]] (na base) deu nova redação ao caput do art. 8º e acrescentou o § 3º; as duas mudanças estão aplicadas neste texto. O PDF recebido para esta transcrição trazia o texto original de 2009, e a redação de 2009 do caput está no Histórico de alterações.
 - **Ligação com normas estaduais.** No Paraná o tema foi regulamentado pela Resolução CEMA nº 129/2023 (fora da base); conferir se prevalece sobre a CONAMA 420 nos pontos em que se sobrepõem.
 
 ## Notas de transcrição {#notas-transcricao}

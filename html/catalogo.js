@@ -25182,7 +25182,7 @@ window.CATALOGO_NORMAS = [
 "esfera": "federal",
 "orgao": "Conselho Nacional do Meio Ambiente - CONAMA",
 "ano": 2009,
-"ementa": "Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.",
+"ementa": "Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos florestais madeireiros brutos e processados de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
@@ -25200,7 +25200,7 @@ window.CATALOGO_NORMAS = [
 "prazo": "",
 "sancao": "",
 "sisnama": "",
-"redacao-alterada": "art6_cpt",
+"redacao-alterada": "art1_cpt",
 "revogado": "art6_par3",
 "incluido": "art9_par7"
 }
@@ -25316,7 +25316,9 @@ window.CATALOGO_NORMAS = [
 "valores orientadores": "art6_cpt_inc21",
 "valor de referência de qualidade-vrq": "art6_cpt_inc22",
 "valor de prevenção-vp": "art6_cpt_inc23",
-"valor de investigação-vi": "art6_cpt_inc24"
+"valor de investigação-vi": "art6_cpt_inc24",
+"redacao-alterada": "art8_cpt",
+"incluido": "art8_par3"
 }
 },
 {
@@ -25555,6 +25557,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-460-2013",
+"norma": "Resolução CONAMA nº 460/2013",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2013,
+"ementa": "Altera a Resolução CONAMA nº 420, de 28 de dezembro de 2009, que dispõe sobre critérios e valores orientadores de qualidade do solo quanto à presença de substâncias químicas e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-469-2015",
 "norma": "Resolução CONAMA nº 469/2015",
 "tipo": "resolucao",
@@ -25650,6 +25664,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 2018,
 "ementa": "Altera a Resolução nº 474, de 6 de abril de 2016, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de coeficientes de rendimento volumétricos de madeira serrada.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-497-2020",
+"norma": "Resolução CONAMA nº 497/2020",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2020,
+"ementa": "Altera a Resolução nº 411, de 6 de maio de 2009, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -26025,6 +26051,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1988,
 "ementa": "Dispõe sobre a alteração da Resolução nº 7/87.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-9-1990",
+"norma": "Resolução CONAMA nº 9/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre normas específicas para o licenciamento ambiental de extração mineral, classes I, III a IX.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
