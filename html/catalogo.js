@@ -30057,6 +30057,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-490-2018",
+"norma": "Resolução CONAMA nº 490/2018",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2018,
+"ementa": "Estabelece a Fase PROCONVE P8 de exigências do Programa de Controle da Poluição do Ar por Veículos Automotores – PROCONVE para o controle das emissões de gases poluentes e de ruído para veículos automotores pesados novos de uso rodoviário e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-491-2018",
 "norma": "Resolução CONAMA nº 491/2018",
 "tipo": "resolucao",

@@ -1853,6 +1853,7 @@
   "resolucao-conama-465-2014": ["agrotoxico", "embalagem de agrotoxico", "posto de recebimento", "central de recebimento", "afins"],
   "resolucao-conama-454-2012": ["dragagem", "material dragado", "sedimento", "disposicao de material dragado", "porto", "canal hidroviario"],
   "resolucao-conama-493-2019": ["poluicao veicular", "promot", "motociclo", "ciclomotor", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"],
-  "resolucao-conama-492-2018": ["poluicao veicular", "proconve", "veiculo leve", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"]
+  "resolucao-conama-492-2018": ["poluicao veicular", "proconve", "veiculo leve", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"],
+  "resolucao-conama-490-2018": ["poluicao veicular", "proconve", "veiculo pesado", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"]
  }
 }
