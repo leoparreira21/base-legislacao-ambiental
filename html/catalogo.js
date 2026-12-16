@@ -28120,6 +28120,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
+"incluido": "art1-a_cpt",
 "redacao-alterada": "art5_par2"
 }
 },
@@ -29746,7 +29747,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
-"redacao-alterada": "anexo1_tab1"
+"redacao-alterada": "art11_par1"
 }
 },
 {
@@ -30056,6 +30057,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-490-2018",
+"norma": "Resolução CONAMA nº 490/2018",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2018,
+"ementa": "Estabelece a Fase PROCONVE P8 de exigências do Programa de Controle da Poluição do Ar por Veículos Automotores – PROCONVE para o controle das emissões de gases poluentes e de ruído para veículos automotores pesados novos de uso rodoviário e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-491-2018",
 "norma": "Resolução CONAMA nº 491/2018",
 "tipo": "resolucao",
@@ -30068,6 +30081,30 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "revogado": "art1_cpt"
 }
+},
+{
+"arquivo": "resolucao-conama-492-2018",
+"norma": "Resolução CONAMA nº 492/2018",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2018,
+"ementa": "Estabelece as Fases PROCONVE L7 e PROCONVE L8 de exigências do Programa de Controle da Poluição do Ar por Veículos Automotores – PROCONVE para veículos automotores leves novos de uso rodoviário, altera a Resolução CONAMA nº 15/1995 e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-493-2019",
+"norma": "Resolução CONAMA nº 493/2019",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2019,
+"ementa": "Estabelece a Fase PROMOT M5 de exigências do Programa de Controle da Poluição do Ar por Motociclos e Veículos similares – PROMOT para controle de emissões de gases poluentes e de ruído por ciclomotores, motociclos e veículos similares novos, altera as Resoluções CONAMA nºs 297/2002 e 432/2011, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-497-2020",

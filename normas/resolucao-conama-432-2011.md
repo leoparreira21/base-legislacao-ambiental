@@ -9,10 +9,10 @@ ano: 2011
 data_assinatura: 2011-07-13
 ementa: "Estabelece novas fases de controle de emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos, e dá outras providências."
 situacao: vigente
-texto: compilado (atualizado até a Resolução CONAMA nº 456/2013)
+texto: compilado (atualizado até a Resolução CONAMA nº 493/2019)
 regulamenta: []
 altera: []
-alterado_por: ["[[resolucao-conama-456-2013]]"]
+alterado_por: ["[[resolucao-conama-456-2013]]", "[[resolucao-conama-493-2019]]"]
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]", "[[lei-federal-8723-1993]]", "[[resolucao-conama-297-2002]]"]
@@ -93,7 +93,7 @@ Considerando a necessidade do contínuo desenvolvimento e atualização do PROMO
 
 **Art. 11, caput** {#art11_cpt} É instituído, a partir de 1º de julho de 2011, com periodicidade semestral, o Relatório de Valores de Emissão da Produção-RVEP, para as configurações de ciclomotores, motociclos, triciclos e quadriciclos novos, com produção ou importação para comercialização no território nacional superiores a 1.000 unidades por semestre, incluindo-se suas extensões.
 
-**Art. 11, § 1º** {#art11_par1} A cada início de semestre, o fabricante ou importador representante deverá fornecer ao IBAMA, num prazo de trinta dias, o RVEP relativo ao semestre imediatamente anterior.
+**Art. 11, § 1º** {#art11_par1} #redacao-alterada A cada início de semestre, o fabricante e/ou importador deverão fornecer ao Ibama, em um prazo de trinta dias, o RVEP relativo ao semestre imediatamente anterior, com os valores de emissão obtidos de CO, CO2, NOx, MP (por veículos com sistema de injeção direta total ou parcial de combustível) e NMHC ou THC (se abastecido com GNV). *(Redação dada pela [[resolucao-conama-493-2019#art22_cpt_alt1|Resolução CONAMA nº 493/2019, art. 22]], a partir de 1º/1/2023)*
 
 **Art. 11, § 2º** {#art11_par2} Os relatórios deverão conter a identificação do laboratório e unidade executante e, por configuração de veículo ensaiado, data e número dos respectivos ensaios, com os seus valores de emissão obtidos, assim como a média e desvio padrão, sendo que, para cada configuração de veículo ou motor, deverá ser fornecido o respectivo valor de referência, conforme definido no Anexo desta Resolução.
 
@@ -155,6 +155,7 @@ Observações do conversor, sem efeito sobre o texto:
 | Norma | Dispositivo | Alteração |
 |---|---|---|
 | [[resolucao-conama-456-2013|Resolução CONAMA nº 456/2013]] | [[#anexo1_tab1|Anexo, Tabela I]] | Nova redação da tabela, por erro material (art. 1º da 456/2013). Texto anterior: a velocidade máxima da última linha (vigência 01/01/2016) vinha como "≤ 130 Km/h" (hoje "≥ 130 Km/h") e a coluna de CO₂ das duas linhas de 2014 vinha em branco (hoje "-"); os demais valores são os mesmos. |
+| [[resolucao-conama-493-2019|Resolução CONAMA nº 493/2019]] | [[#art11_par1|Art. 11, § 1º]] | Nova redação, a partir de 1º/1/2023 (art. 22 da 493/2019). Texto anterior: "A cada início de semestre, o fabricante ou importador representante deverá fornecer ao IBAMA, num prazo de trinta dias, o RVEP relativo ao semestre imediatamente anterior." |
 
 ## Notas de transcrição {#notas-transcricao}
 
@@ -163,3 +164,4 @@ Observações do conversor, sem efeito sobre o texto:
 - Erro do original corrigido: na última linha da Tabela I (vigência 01/01/2016), a velocidade máxima aparecia como "≤ 130 Km/h" no texto de 2011; a [[resolucao-conama-456-2013|Resolução CONAMA 456/2013]] corrigiu para "≥ 130 Km/h" e acrescentou o "-" na coluna de CO₂ das duas linhas de 2014. A tabela do arquivo tem a redação da 456/2013 (conferida na imagem do PDF dela); o texto de 2011 está no Histórico.
 - Rótulos: o Anexo e as Tabelas I e II não têm título descritivo no original.
 - Ordinais: o original imprime "o" sobrescrito; foram transcritos como "º".
+- Compilação: o § 1º do art. 11 foi atualizado com a redação da Resolução CONAMA 493/2019 (art. 22), em vigor desde 1/1/2023. O PDF-fonte desta resolução (2011) traz a redação anterior, sem a nota de alteração.

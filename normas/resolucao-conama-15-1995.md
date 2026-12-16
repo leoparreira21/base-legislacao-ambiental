@@ -9,10 +9,10 @@ ano: 1995
 data_assinatura: 1995-12-13
 ementa: "Dispõe sobre a nova classificação dos veículos automotores para o controle da emissão veicular de gases, material particulado e evaporativo, e dá outras providências."
 situacao: vigente
-texto: compilado (atualizado até a Resolução CONAMA nº 242/1998)
+texto: compilado (atualizado até a Resolução CONAMA nº 492/2018)
 regulamenta: []
 altera: ["[[resolucao-conama-18-1986]]", "[[resolucao-conama-3-1989]]", "[[resolucao-conama-8-1993]]"]
-alterado_por: ["[[resolucao-conama-242-1998]]"]
+alterado_por: ["[[resolucao-conama-242-1998]]", "[[resolucao-conama-492-2018]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[resolucao-conama-18-1986]]", "[[resolucao-conama-3-1989]]", "[[resolucao-conama-8-1993]]"]
@@ -50,6 +50,18 @@ Considerando a produção nacional e as importações de veículos automotores, 
 - • altura livre do solo sob os eixos dianteiro e traseiro, mínimo de 180 mm.
 
 **Art. 1º, § 4º** {#art1_par4} Veículo pesado: veículo automotor para o transporte de passageiros e/ou carga, com massa total máxima autorizada maior que 3856 kg ou massa do veículo em ordem de marcha maior que 2720 kg, projetado para o transporte de passageiros e/ou carga.
+
+###### Art. 1-A {#art1-a}
+
+**Art. 1-A, caput** {#art1-a_cpt} #incluido Estabelecer nova classificação dos veículos automotores, a partir da entrada da Fase PROCONVE L7. *(Artigo acrescido pela [[resolucao-conama-492-2018#art35|Resolução CONAMA nº 492, de 20 de dezembro de 2018]], a partir da Fase PROCONVE L7)*
+
+**Art. 1-A, § 1º** {#art1-a_par1} #incluido Veículo leve de passageiros: veículo automotor com massa total máxima de até 3.856 kg e massa em ordem de marcha de até 2.720 kg, projetado para o transporte de passageiros e que não tenha mais de 8 (oito) assentos, além do assento do motorista, e veículos de carga não abrangidos pelo § 2º deste artigo. *(Parágrafo acrescido pela [[resolucao-conama-492-2018#art35|Resolução CONAMA nº 492/2018]])*
+
+**Art. 1-A, § 2º** {#art1-a_par2} #incluido Veículo leve comercial: veículo automotor, não derivado de veículo leve de passageiros, com massa total máxima autorizada de até 3.856 kg, massa em ordem de marcha até 2.720 kg, projetado para: *(Parágrafo acrescido pela [[resolucao-conama-492-2018#art35|Resolução CONAMA nº 492/2018]])*
+- **Art. 1-A, § 2º, inciso I** {#art1-a_par2_inc1} #incluido o transporte de carga útil maior que 1000kg; ou
+- **Art. 1-A, § 2º, inciso II** {#art1-a_par2_inc2} #incluido o transporte de passageiros que tenha mais que 8 assentos, além do assento do motorista;
+
+**Art. 1-A, § 3º** {#art1-a_par3} #incluido Veículo com características especiais para uso fora de estrada; veículo que atenda as especificações da Diretiva 2007/46/EC do parlamento Europeu e do Conselho ou norma técnica equivalente referenciada pelo Ibama. *(Parágrafo acrescido pela [[resolucao-conama-492-2018#art35|Resolução CONAMA nº 492/2018]])*
 
 ###### Art. 2º {#art2}
 
@@ -185,6 +197,7 @@ O número da nota fica fora do texto; o original o imprime colado à palavra ant
 Observações do conversor, sem efeito sobre o texto:
 
 - **Alterada pela [[resolucao-conama-242-1998|Resolução CONAMA 242/1998]].** O [[resolucao-conama-242-1998#art1_cpt|art. 1º da 242]] fixa em 0,124 g/km o limite de material particulado do art. 5º, § 2º, para "veículo leve comercial com massa de referência para ensaio até 1700 kg". O PDF do MMA aplica o novo valor ao trecho inteiro do § 2º (que trata de veículos leves de passageiros **e** leves comerciais até 1700 kg); o texto abaixo segue o PDF. A diferença de redação entre a 242 e o PDF está nas notas.
+- **Alterada pela [[resolucao-conama-492-2018|Resolução CONAMA 492/2018]].** O [[resolucao-conama-492-2018#art35|art. 35 da 492]] acrescentou o art. 1-A, com nova classificação de veículo leve de passageiros, leve comercial e fora de estrada a partir da Fase PROCONVE L7 (1/1/2022). A 492 não revoga o art. 1º e seus §§ 1º a 3º, que trazem as definições de 1995; as duas classificações convivem aqui, e o art. 1-A se aplica a partir da L7. Possível revogação tácita parcial do art. 1º para os veículos L7, a decidir.
 - **Limites que esta resolução substitui.** O art. 3º substitui os limites das Resoluções CONAMA 18/1986 e 3/1989 (ciclo Otto) e o art. 5º substitui os da Resolução CONAMA 8/1993 (ciclo Diesel, veículos leves). Nenhuma das três está na base; as relações `altera` ficam pendentes até entrarem.
 - **Vigência.** Os limites e cronogramas são de 1996 a 1998. O portal não anota revogação expressa; fases posteriores do PROCONVE podem tê-los superado em parte, o que não foi verificado. Mantida como vigente.
 
@@ -193,6 +206,7 @@ Observações do conversor, sem efeito sobre o texto:
 | Norma | Dispositivo | Alteração |
 |---|---|---|
 | [[resolucao-conama-242-1998|Resolução CONAMA nº 242/1998]] | [[#art5_par2|Art. 5º, § 2º]] | Nova redação do limite de material particulado (veículos até 1700 kg de massa para ensaio). Texto de 1995: "0,05g/km". |
+| [[resolucao-conama-492-2018|Resolução CONAMA nº 492/2018]] | [[#art1-a|Art. 1-A]] | Acréscimo do artigo, com a nova classificação dos veículos automotores a partir da Fase PROCONVE L7 (1/1/2022). |
 
 ## Notas de transcrição {#notas-transcricao}
 
@@ -204,3 +218,4 @@ Observações do conversor, sem efeito sobre o texto:
 - **Marcadores.** Os itens sem letra ou número (art. 1º, § 3º, e art. 2º, § 2º) vêm com o marcador "·" no PDF e foram transcritos com "•".
 - **Retificações.** As três retificações do DOU de 03/04/1996 já estão incorporadas ao PDF; as notas 101 a 103 estão na seção "Notas de rodapé do original".
 - **Numeração.** O art. 5º, § 3º, lista as alíneas a) a c), como no original.
+- **Compilação da Resolução 492/2018.** O art. 1-A foi acrescentado conforme o art. 35 da 492/2018, na redação do portal do CONAMA (conversão e conferência em 16/12/2026). A Fase L7 já está em vigor.
