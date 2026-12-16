@@ -1855,6 +1855,7 @@
   "resolucao-conama-493-2019": ["poluicao veicular", "promot", "motociclo", "ciclomotor", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"],
   "resolucao-conama-492-2018": ["poluicao veicular", "proconve", "veiculo leve", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"],
   "resolucao-conama-490-2018": ["poluicao veicular", "proconve", "veiculo pesado", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"],
-  "resolucao-conama-433-2011": ["poluicao veicular", "proconve", "maquina agricola", "maquina rodoviaria", "emissao veicular", "ruido"]
+  "resolucao-conama-433-2011": ["poluicao veicular", "proconve", "maquina agricola", "maquina rodoviaria", "emissao veicular", "ruido"],
+  "resolucao-conama-398-2008": ["poluicao por oleo", "derramamento de oleo", "plano de emergencia individual", "porto", "terminal", "duto", "plataforma", "refinaria", "estaleiro", "marina"]
  }
 }
