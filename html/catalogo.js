@@ -9297,6 +9297,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-5-2012",
+"norma": "Instrução Normativa IBAMA nº 5/2012",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2012,
+"ementa": "Dispõe sobre o procedimento transitório de autorização ambiental para o exercício da atividade de transporte marítimo e interestadual, terrestre e fluvial, de produtos perigosos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-5-2026",
 "norma": "Instrução Normativa IBAMA nº 5/2026",
 "tipo": "instrucao-normativa",

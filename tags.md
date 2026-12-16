@@ -71,7 +71,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#auditoria` | 23 |
 | `#auto-infracao` | 15 |
 | `#automonitoramento` | 30 |
-| `#autorizacao-ambiental` | 90 |
+| `#autorizacao-ambiental` | 91 |
 | `#autorizacao-florestal` | 60 |
 | `#autorizacao-supressao` | 1 |
 | `#avaliacao-ambiental-estrategica` | 2 |
@@ -96,7 +96,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#biosseguridade` | 2 |
 | `#bovinocultura` | 7 |
 | `#cadastro-ambiental-rural` | 1 |
-| `#cadastro-tecnico-federal` | 2 |
+| `#cadastro-tecnico-federal` | 3 |
 | `#cadmio` | 1 |
 | `#cafe` | 1 |
 | `#cal-calcario` | 1 |
@@ -619,6 +619,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 2 |
 | `#produto-perigoso` | 18 |
+| `#produtos-perigosos` | 1 |
 | `#programa-ambiental` | 8 |
 | `#programa-regularizacao-ambiental` | 1 |
 | `#projeto-agronomico` | 7 |
@@ -801,6 +802,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#transparencia` | 1 |
 | `#transporte` | 31 |
 | `#transporte-florestal` | 3 |
+| `#transporte-produtos-perigosos` | 1 |
 | `#transporte-residuos` | 22 |
 | `#tratamento-efluente` | 36 |
 | `#tratamento-residuo` | 14 |
