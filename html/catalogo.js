@@ -15049,6 +15049,19 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-federal-6902-1981",
+"norma": "Lei Federal nº 6.902/1981",
+"tipo": "lei",
+"esfera": "federal",
+"orgao": "",
+"ano": 1981,
+"ementa": "Dispõe sobre a criação de Estações Ecológicas, Áreas de Proteção Ambiental e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "lei-federal-6938-1981",
 "norma": "Lei Federal nº 6.938/1981",
 "tipo": "lei",

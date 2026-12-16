@@ -39,6 +39,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#area-contigua` | 3 |
 | `#area-critica` | 1 |
 | `#area-de-preservacao-permanente` | 1 |
+| `#area-de-protecao-ambiental` | 1 |
 | `#area-degradada` | 11 |
 | `#area-fragil` | 7 |
 | `#area-influencia` | 17 |
@@ -256,6 +257,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#especie-exotica` | 29 |
 | `#estabilidade-solo` | 1 |
 | `#estacao-de-tratamento` | 1 |
+| `#estacao-ecologica` | 1 |
 | `#estagio-sucessional` | 10 |
 | `#estrutura-nautica` | 6 |
 | `#estudo-ambiental` | 48 |
@@ -825,6 +827,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#turismo` | 6 |
 | `#ugl` | 6 |
 | `#unidade-conservacao` | 181 |
+| `#unidade-de-conservacao` | 1 |
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 8 |
 | `#uso-agricola-efluente` | 5 |
