@@ -875,3 +875,11 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - O termo de referência da Portaria IAT 241/2021 é anexo de estudo e foi separado em arquivo próprio. A página 43 da edição nº 10987 confirma os 22 itens e a remissão do item 14 ao “§4º deste artigo”, embora o anexo seja numerado em itens.
 - A Portaria IAT 232/2024 traz na ficha o endereço do PDF sem a extensão, em um caminho anterior do site do IAT. Os modelos de recibo e declaração foram confirmados no PDF oficial do caminho atual.
 - O art. 18 da Portaria IAT 244/2023 registra “180 (cento e vinte) dias”. O número e a redação por extenso divergem e foram preservados.
+
+## Lote cx-030 do SIA
+
+- A revisão registra a suspensão da Portaria IAT 257/2023 dada pela 266/2026, condicionada à finalização da revisão da norma sobre Pinus.
+- A Portaria IAT 262/2025, recuperada neste lote, revoga expressamente as Portarias 270/2024, 271/2024 e 290/2024. As duas primeiras saíram da seleção de inclusão. A fila registra o revogador nos itens que constavam pendentes.
+- Os anexos dos PACUERAs da PCH Bela Vista e da UHE Santa Clara traziam endereços da pasta antiga. Os nove caminhos públicos atuais foram conferidos. O art. 16 da Portaria 263/2026 enumera três anexos, embora a publicação ofereça também o arquivo vetorial de autossalvamento como Anexo IV.
+- Os anexos da Portaria IAT 273/2025 foram separados em duas diretrizes de estudo. A extração do SIA coincide com o PDF oficial depois de reunir as linhas partidas e retirar o rodapé repetido.
+- As tabelas de espécies das Portarias IAT 258/2023 e 259/2023 e o cronograma da Portaria 27/2025 foram conferidos nas páginas renderizadas das publicações oficiais.

@@ -25075,6 +25075,282 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-253-2022",
+"norma": "Portaria IAT nº 253/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Arroio Jaguarandi.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-254-2021",
+"norma": "Portaria IAT nº 254/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Fica declarada Área crítica quanto ao uso de recursos hídricos no Rio Açu em Palotina.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-255-2023",
+"norma": "Portaria IAT nº 255/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Institui critérios para Conselhos Consultivos e Deliberativos de Unidades de Conservação Estaduais",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conselho-consultivo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-255-2024",
+"norma": "Portaria IAT nº 255/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Disciplina as autorizações para pesquisas científicas e aulas práticas nas unidades de conservação do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesquisa-cientifica": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-257-2023",
+"norma": "Portaria IAT nº 257/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece procedimentos para o cultivo e o controle de dispersão de Pinus no Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica-invasora": "",
+"silvicultura": ""
+}
+},
+{
+"arquivo": "portaria-iat-258-2023",
+"norma": "Portaria IAT nº 258/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece condições de uso e controle de gramíneas exóticas invasoras da categoria II.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica-invasora": ""
+}
+},
+{
+"arquivo": "portaria-iat-259-2021",
+"norma": "Portaria IAT nº 259/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Revoga a Portaria IAT n 21 de 2021.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-259-2023",
+"norma": "Portaria IAT nº 259/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece procedimentos para o plantio de árvores frutíferas, plantas ornamentais e para sombreamento e de Acacia mearnsii",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica-invasora": ""
+}
+},
+{
+"arquivo": "portaria-iat-260-2021",
+"norma": "Portaria IAT nº 260/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Revoga a Portaria IAT n 22 de 2021.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-261-2023",
+"norma": "Portaria IAT nº 261/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Aprova o Plano Ambiental de Conservação e Uso do Entorno do Reservatório Artificial - PACUERA da PCH Bela Vista",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-262-2025",
+"norma": "Portaria IAT nº 262/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Revoga as Portarias IAT nº 270/2024, 271/2024 e 290/2024.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-263-2026",
+"norma": "Portaria IAT nº 263/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Aprova o Plano Ambiental de Conservação e Uso do Entorno do Reservatório Artificial - PACUERA da UHE Santa Clara.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-265-2023",
+"norma": "Portaria IAT nº 265/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Autoriza as ligações de energia elétrica nas áreas urbanas do Município de Jaguariaíva",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"area-urbana": ""
+}
+},
+{
+"arquivo": "portaria-iat-266-2024",
+"norma": "Portaria IAT nº 266/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Estabelece procedimentos para instalações necessárias à drenagem de água pluvial em APP",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"app": "",
+"drenagem": "",
+"drenagem de água pluvial": "art2_cpt_inc1",
+"área de preservação permanente - app": "art2_cpt_inc2",
+"dissipadores de energia": "art2_cpt_inc3",
+"estruturas de fomentação de dissipação de energia": "art2_cpt_inc4",
+"emissários": "art2_cpt_inc5"
+}
+},
+{
+"arquivo": "portaria-iat-266-2026",
+"norma": "Portaria IAT nº 266/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Suspende a Portaria IAT nº 257/2023 até finalização do processo de revisão definido na Portaria nº 265/2026",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica-invasora": "",
+"silvicultura": ""
+}
+},
+{
+"arquivo": "portaria-iat-27-2025",
+"norma": "Portaria IAT nº 27/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Alterar os dispositivos da Portaria nº 324, de 26 de setembro de 2022, que institui a Central Gerenciadora de Receitas e a integra à estrutura organizacional do Instituto Água e Terra-IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"divida-ativa": ""
+}
+},
+{
+"arquivo": "portaria-iat-272-2022",
+"norma": "Portaria IAT nº 272/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Aprova critérios de seleção de municípios para convênios com recursos do Fundo Estadual do Meio Ambiente.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"recursos-hidricos": "",
+"saneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-273-2025",
+"norma": "Portaria IAT nº 273/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Disciplina o monitoramento preventivo de águas subterrâneas em áreas com atividades potencialmente geradoras de contaminação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agua-subterranea": "",
+"area-contaminada": "",
+"monitoramento": "",
+"água subterrânea": "art2_cpt_inc1",
+"área com potencial de contaminação - ap": "art2_cpt_inc2",
+"área fonte": "art2_cpt_inc3",
+"contaminação": "art2_cpt_inc4",
+"fonte potencial de contaminação": "art2_cpt_inc5",
+"solo": "art2_cpt_inc6",
+"unidade hidroestratigráfica": "art2_cpt_inc7",
+"valor de investigação - vi": "art2_cpt_inc8"
+}
+},
+{
 "arquivo": "portaria-iat-28-2023",
 "norma": "Portaria IAT nº 28/2023",
 "tipo": "portaria",
