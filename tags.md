@@ -5,6 +5,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | Tag | Normas que usam |
 |---|---|
 | `#abastecimento` | 27 |
+| `#acidente-ambiental` | 1 |
 | `#advertencia` | 5 |
 | `#aecr` | 1 |
 | `#aeroporto` | 11 |
@@ -180,6 +181,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#cra` | 2 |
 | `#cral` | 2 |
 | `#credito-rural` | 2 |
+| `#crematorio` | 1 |
 | `#crime-ambiental` | 10 |
 | `#ctf` | 31 |
 | `#cubagem` | 4 |
@@ -204,6 +206,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#demolicao` | 4 |
 | `#deposito-rejeito-radioativo` | 2 |
 | `#desapropriacao` | 5 |
+| `#descomissionamento` | 1 |
 | `#desmembramento` | 6 |
 | `#despesca` | 2 |
 | `#dessedentacao-animal` | 4 |
@@ -241,7 +244,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 67 |
+| `#emissao-atmosferica` | 69 |
 | `#emissao-evaporativa` | 2 |
 | `#emissario-submarino` | 1 |
 | `#emolumento` | 1 |
@@ -343,7 +346,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#improbidade-administrativa` | 1 |
 | `#incendio-florestal` | 6 |
 | `#incentivo` | 8 |
-| `#incineracao` | 12 |
+| `#incineracao` | 17 |
 | `#incluido` | 32 |
 | `#inconstitucional` | 1 |
 | `#incra` | 1 |
@@ -386,6 +389,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#integridade` | 1 |
 | `#interdicao` | 2 |
 | `#interesse-social` | 9 |
+| `#intertravamento` | 1 |
 | `#intimacao` | 1 |
 | `#invalidacao-ato` | 1 |
 | `#inventario-emissoes` | 3 |
@@ -422,7 +426,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 51 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 314 |
+| `#licenciamento-ambiental` | 315 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
@@ -590,6 +594,9 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#plano-correcao` | 1 |
 | `#plano-corte` | 1 |
 | `#plano-de-acao` | 1 |
+| `#plano-de-contingencia` | 1 |
+| `#plano-de-desativacao` | 1 |
+| `#plano-de-emergencia` | 1 |
 | `#plano-diretor` | 11 |
 | `#plano-encerramento` | 3 |
 | `#plano-estadual-residuos-solidos` | 3 |
@@ -732,7 +739,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-outro-estado` | 3 |
 | `#residuo-perigoso` | 31 |
 | `#residuo-proibido` | 3 |
-| `#residuo-servico-saude` | 27 |
+| `#residuo-servico-saude` | 28 |
 | `#residuo-solido` | 124 |
 | `#residuo-solido-urbano` | 30 |
 | `#residuo-terceiro` | 1 |
@@ -827,6 +834,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#terra-quilombola` | 1 |
 | `#terraplanagem` | 28 |
 | `#terras-indigenas` | 1 |
+| `#teste-de-queima` | 1 |
 | `#teste-queima` | 1 |
 | `#textura-solo` | 4 |
 | `#tinta` | 1 |
@@ -851,6 +859,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tratamento-residuo` | 14 |
 | `#tratamento-semente` | 2 |
 | `#tratamento-superficie` | 2 |
+| `#tratamento-termico` | 5 |
 | `#treinamento` | 12 |
 | `#triagem` | 11 |
 | `#tubulacao` | 1 |

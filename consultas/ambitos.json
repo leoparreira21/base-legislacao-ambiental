@@ -1830,6 +1830,7 @@
   "resolucao-conama-10-1990": ["mineracao", "extracao mineral", "lavra", "classe ii", "registro de licenciamento", "dnpm"],
   "resolucao-conama-10-1996": ["tartaruga marinha", "desova", "praia", "projeto tamar", "licenciamento em praia"],
   "resolucao-conama-23-1994": ["petroleo", "gas natural", "exploracao de petroleo", "perfuracao de pocos", "exproper", "lpper", "lppro"],
-  "resolucao-conama-312-2002": ["carcinicultura", "cultivo de camarao", "viveiro de camarao", "manguezal", "zona costeira", "despesca", "pos-larva"]
+  "resolucao-conama-312-2002": ["carcinicultura", "cultivo de camarao", "viveiro de camarao", "manguezal", "zona costeira", "despesca", "pos-larva"],
+  "resolucao-conama-316-2002": ["tratamento termico", "incineracao", "incinerador", "crematorio", "cremacao", "teste de queima", "residuo de servico de saude", "dioxinas e furanos"]
  }
 }

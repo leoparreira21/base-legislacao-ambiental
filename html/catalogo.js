@@ -28638,6 +28638,20 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-316-2002",
+"norma": "Resolução CONAMA nº 316/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Dispõe sobre procedimentos e critérios para o funcionamento de sistemas de tratamento térmico de resíduos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art18_cpt"
+}
+},
+{
 "arquivo": "resolucao-conama-319-2002",
 "norma": "Resolução CONAMA nº 319/2002",
 "tipo": "resolucao",
