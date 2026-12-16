@@ -9316,6 +9316,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-6-2009",
+"norma": "Instrução Normativa IBAMA nº 6/2009",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2009,
+"ementa": "Disciplina os procedimentos relativos às autorizações de supressão de vegetação (ASV) e de utilização de matéria-prima florestal (AUMPF) nos empreendimentos licenciados pela Diretoria de Licenciamento Ambiental do Ibama.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-8-2011",
 "norma": "Instrução Normativa IBAMA nº 8/2011",
 "tipo": "instrucao-normativa",
@@ -17575,6 +17587,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-conjunta-mma-ibama-icmbio-225-2011",
+"norma": "Portaria Conjunta MMA/IBAMA/ICMBio nº 225/2011",
+"tipo": "portaria-conjunta",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente; Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA; Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio",
+"ano": 2011,
+"ementa": "Cria, no âmbito do IBAMA, o Comitê de Compensação Ambiental Federal - CCAF (composição, presidência, atribuições e apoio técnico-administrativo).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-der-62-2016",
 "norma": "Portaria DER nº 62/2016",
 "tipo": "portaria",
@@ -22583,6 +22607,18 @@ window.CATALOGO_NORMAS = [
 "resíduos perigosos": "art3_cpt_inc26",
 "resíduos sólidos urbanos": "art3_cpt_inc27"
 }
+},
+{
+"arquivo": "portaria-mma-422-2011",
+"norma": "Portaria MMA nº 422/2011",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – MMA",
+"ano": 2011,
+"ementa": "Dispõe sobre procedimentos para o licenciamento ambiental federal de atividades e empreendimentos de exploração e produção de petróleo e gás natural no ambiente marinho e em zona de transição terra-mar.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-ms-2914-2011",

@@ -73,6 +73,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#automonitoramento` | 30 |
 | `#autorizacao-ambiental` | 90 |
 | `#autorizacao-florestal` | 60 |
+| `#autorizacao-supressao` | 1 |
 | `#avaliacao-ambiental-estrategica` | 2 |
 | `#avaliacao-risco` | 7 |
 | `#averbacao` | 8 |
@@ -140,7 +141,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#comercio` | 3 |
 | `#compactacao-solo` | 3 |
 | `#compensacao` | 32 |
-| `#compensacao-ambiental` | 4 |
+| `#compensacao-ambiental` | 5 |
 | `#compensacao-reserva-legal` | 8 |
 | `#compostagem` | 20 |
 | `#comprovante-destinacao` | 1 |
@@ -254,7 +255,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#estacao-de-tratamento` | 1 |
 | `#estagio-sucessional` | 10 |
 | `#estrutura-nautica` | 6 |
-| `#estudo-ambiental` | 47 |
+| `#estudo-ambiental` | 48 |
 | `#estudo-impacto-ambiental` | 54 |
 | `#estudo-impacto-vizinhanca` | 4 |
 | `#estudo-tecnico-preliminar` | 1 |
@@ -401,9 +402,9 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 50 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 263 |
+| `#licenciamento-ambiental` | 265 |
 | `#licenciamento-bifasico` | 11 |
-| `#licenciamento-federal` | 3 |
+| `#licenciamento-federal` | 6 |
 | `#licenciamento-monofasico` | 49 |
 | `#licenciamento-municipal` | 12 |
 | `#licenciamento-previo` | 1 |
@@ -435,7 +436,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#maricultura` | 6 |
 | `#massa-referencia` | 1 |
 | `#mata-atlantica` | 26 |
-| `#materia-prima-florestal` | 5 |
+| `#materia-prima-florestal` | 6 |
 | `#materiais-sedimentaveis` | 5 |
 | `#material-particulado` | 7 |
 | `#material-radioativo` | 1 |
@@ -546,7 +547,9 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pesquisa` | 2 |
 | `#pesquisa-cientifica` | 1 |
 | `#pesquisa-mineral` | 4 |
+| `#pesquisa-sismica` | 1 |
 | `#petroleo` | 7 |
+| `#petroleo-gas` | 1 |
 | `#pev` | 4 |
 | `#pfnm` | 1 |
 | `#pgr` | 17 |
@@ -756,7 +759,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sucroalcooleira` | 4 |
 | `#suderhsa` | 2 |
 | `#suinocultura` | 7 |
-| `#supressao-vegetacao` | 118 |
+| `#supressao-vegetacao` | 119 |
 | `#suspensao-atividade` | 4 |
 | `#suspensao-licenca` | 5 |
 | `#suspensao-outorga` | 3 |
@@ -811,7 +814,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#turbina-gas` | 1 |
 | `#turismo` | 6 |
 | `#ugl` | 6 |
-| `#unidade-conservacao` | 180 |
+| `#unidade-conservacao` | 181 |
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 8 |
 | `#uso-agricola-efluente` | 5 |

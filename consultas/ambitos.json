@@ -1533,6 +1533,9 @@
   "instrucao-normativa-ibama-21-2014": ["sinaflor", "documento de origem florestal", "dof", "controle de origem de produto florestal", "coeficiente de rendimento volumetrico", "glossario de produto florestal", "transporte de produto florestal", "patio de produto florestal"],
   "resolucao-conama-484-2018": ["coeficiente de rendimento volumetrico", "crv", "inspecao de industria madeireira", "estudo de crv por grupo de especies"],
   "instrucao-normativa-ibama-8-2011": ["compensacao ambiental", "grau de impacto", "valor de referencia", "plano de compensacao ambiental", "camara federal de compensacao ambiental", "comite de compensacao ambiental federal", "compensacao ambiental federal", "unidade de conservacao beneficiada"],
-  "instrucao-normativa-ibama-11-2013": ["compensacao ambiental", "correcao do valor da compensacao ambiental", "selic", "compensacao ambiental federal"]
+  "instrucao-normativa-ibama-11-2013": ["compensacao ambiental", "correcao do valor da compensacao ambiental", "selic", "compensacao ambiental federal"],
+  "portaria-conjunta-mma-ibama-icmbio-225-2011": ["compensacao ambiental", "compensacao ambiental federal", "comite de compensacao ambiental federal", "ccaf", "camara federal de compensacao ambiental"],
+  "portaria-mma-422-2011": ["exploracao e producao de petroleo e gas natural", "petroleo e gas natural no ambiente marinho", "pesquisa sismica", "perfuracao de pocos marinhos", "teste de longa duracao", "avaliacao ambiental de area sedimentar", "estudo ambiental de sismica", "estudo ambiental de perfuracao"],
+  "instrucao-normativa-ibama-6-2009": ["autorizacao de supressao de vegetacao", "asv", "aumpf", "autorizacao de utilizacao de materia-prima florestal", "romaneio de materia-prima florestal", "caracterizacao qualitativa da vegetacao", "programa de salvamento de germoplasma vegetal"]
  }
 }

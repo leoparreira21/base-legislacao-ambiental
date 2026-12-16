@@ -148,7 +148,7 @@ Considerando o disposto no art. 36 da [[lei-federal-9985-2000|Lei nº 9.985, de 
 > **Nova redação do [[instrucao-normativa-ibama-184-2008#art30|art. 30 da Instrução Normativa IBAMA nº 184/2008]]** {#art16_cpt_alt6}
 > Art. 30 A DILIC emitirá Parecer Técnico Conclusivo sobre a instalação do empreendimento e sobre a supressão de vegetação, quando couber, e o encaminhará à Presidência do IBAMA.
 
-> **Nova redação do [[instrucao-normativa-ibama-184-2008#art30_par_unico|parágrafo único do art. 30 da Instrução Normativa IBAMA nº 184/2008]]** {#art16_cpt_alt7}
+> **Nova redação do [[instrucao-normativa-ibama-184-2008#art30_par1u|parágrafo único do art. 30 da Instrução Normativa IBAMA nº 184/2008]]** {#art16_cpt_alt7}
 > Parágrafo único. (suprimido)"
 
 ###### Art. 17 (numerado "16" no original) {#art17}
