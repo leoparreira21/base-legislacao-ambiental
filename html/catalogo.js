@@ -29751,6 +29751,25 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-433-2011",
+"norma": "Resolução CONAMA nº 433/2011",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2011,
+"ementa": "Dispõe sobre a inclusão no Programa de Controle da Poluição do Ar por Veículos Automotores-PROCONVE e estabelece limites máximos de emissão de ruídos para máquinas agrícolas e rodoviárias novas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"configuração de motor": "art2_cpt_inc1",
+"família de motores": "art2_cpt_inc2",
+"máquina rodoviária": "art2_cpt_inc3",
+"máquina agrícola": "art2_cpt_inc4",
+"modelo de máquina agrícola ou rodoviária": "art2_cpt_inc5",
+"novo lançamento": "art2_cpt_inc6"
+}
+},
+{
 "arquivo": "resolucao-conama-435-2011",
 "norma": "Resolução CONAMA nº 435/2011",
 "tipo": "resolucao",

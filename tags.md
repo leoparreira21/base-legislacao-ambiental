@@ -255,7 +255,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#embalagem` | 15 |
 | `#embalagem-agrotoxico` | 1 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 83 |
+| `#emissao-atmosferica` | 84 |
 | `#emissao-evaporativa` | 5 |
 | `#emissario-submarino` | 1 |
 | `#emolumento` | 1 |
@@ -309,7 +309,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#florestas-publicas` | 1 |
 | `#fonte-existente` | 1 |
 | `#fonte-fixa` | 6 |
-| `#fonte-movel` | 20 |
+| `#fonte-movel` | 21 |
 | `#fonte-radioativa` | 1 |
 | `#formas-jovens` | 3 |
 | `#forno` | 1 |
@@ -477,6 +477,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#manifestacao-juridica` | 3 |
 | `#manual-tecnico` | 2 |
 | `#manutencao-reparacao` | 6 |
+| `#maquina-agricola` | 1 |
+| `#maquina-rodoviaria` | 1 |
 | `#maricultura` | 6 |
 | `#massa-referencia` | 1 |
 | `#mata-atlantica` | 26 |
@@ -518,7 +520,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#monitoramento-preventivo` | 2 |
 | `#motivacao` | 1 |
 | `#motociclo` | 4 |
-| `#motor-diesel` | 6 |
+| `#motor-diesel` | 7 |
 | `#motor-estacionario` | 1 |
 | `#motosserra` | 1 |
 | `#movimentacao-solo` | 15 |
@@ -563,7 +565,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pacuera` | 7 |
 | `#padrao-condicionamento` | 1 |
 | `#padrao-de-emissao` | 2 |
-| `#padrao-emissao` | 23 |
+| `#padrao-emissao` | 24 |
 | `#padrao-intermediario` | 1 |
 | `#padrao-lancamento` | 13 |
 | `#padrao-qualidade` | 14 |
@@ -682,7 +684,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#processo-industrial` | 2 |
 | `#processo-produtivo` | 1 |
 | `#processo-termico` | 1 |
-| `#proconve` | 12 |
+| `#proconve` | 13 |
 | `#procuracao` | 16 |
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 2 |
@@ -789,7 +791,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#risco-ambiental` | 14 |
 | `#rotulagem` | 1 |
 | `#rppn` | 5 |
-| `#ruido` | 14 |
+| `#ruido` | 15 |
 | `#ruido-veicular` | 3 |
 | `#sancao` | 94 |
 | `#saneamento` | 36 |
