@@ -9366,6 +9366,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "instrucao-normativa-mma-3-2014",
+"norma": "Instrução Normativa MMA nº 3/2014",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – MMA",
+"ano": 2014,
+"ementa": "Institui a Política de Integração e Segurança da Informação do Sistema de Cadastro Ambiental Rural e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "lei-complementar-estadual-170-2014",
 "norma": "Lei Complementar Estadual nº 170/2014",
 "tipo": "lei-complementar",

@@ -97,7 +97,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#biomassa` | 3 |
 | `#biosseguridade` | 2 |
 | `#bovinocultura` | 7 |
-| `#cadastro-ambiental-rural` | 2 |
+| `#cadastro-ambiental-rural` | 3 |
 | `#cadastro-tecnico-federal` | 3 |
 | `#cadmio` | 1 |
 | `#cafe` | 1 |
@@ -356,7 +356,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#inexigibilidade` | 6 |
 | `#infiltracao` | 4 |
 | `#informacao-falsa` | 6 |
-| `#informacao-pessoal` | 3 |
+| `#informacao-pessoal` | 4 |
 | `#infracao` | 1 |
 | `#infracao-ambiental` | 55 |
 | `#infracao-sanitaria` | 4 |
@@ -738,7 +738,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#servidao-ambiental` | 3 |
 | `#sesmt` | 1 |
 | `#siacr` | 1 |
-| `#sicar` | 7 |
+| `#sicar` | 8 |
 | `#siderurgia` | 1 |
 | `#sinaflor` | 23 |
 | `#sinalizacao-seguranca` | 3 |
@@ -749,7 +749,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sisnama` | 16 |
 | `#sistema-drenagem` | 70 |
 | `#sistema-gerenciamento-riscos` | 1 |
-| `#sistema-informacao-ambiental` | 1 |
+| `#sistema-informacao-ambiental` | 2 |
 | `#sistema-informacao-recursos-hidricos` | 3 |
 | `#sistema-isolamento` | 11 |
 | `#situacao-emergencia` | 12 |
@@ -807,7 +807,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#transferencia-titularidade` | 4 |
 | `#transicao` | 13 |
 | `#translocacao` | 2 |
-| `#transparencia` | 1 |
+| `#transparencia` | 2 |
 | `#transporte` | 31 |
 | `#transporte-florestal` | 3 |
 | `#transporte-produtos-perigosos` | 1 |

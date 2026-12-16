@@ -479,7 +479,7 @@ Observações do conversor, sem efeito sobre o texto:
 
 - **Norma superior.** Edição com fundamento no art. 87, parágrafo único, II, da Constituição Federal, nas Leis nº 6.938/1981 e nº 12.651/2012 e no [[decreto-federal-7830-2012|Decreto nº 7.830/2012]], que ela detalha (SICAR e CAR).
 - **Texto original.** O PDF reproduz o texto assinado, sem as alterações posteriores que existirem; o portal do CAR lista outros atos sobre o demonstrativo da situação do CAR (por exemplo a Resolução nº 3/2018 do CAR, que inclui a situação "suspenso"), cujo efeito sobre esta instrução não foi verificado. Conferir antes de citar como texto vigente.
-- **Atos do mesmo tema.** A Instrução Normativa MMA nº 3/2014 (Política de Integração e Segurança da Informação do SICAR) é outra norma e não altera esta.
+- **Atos do mesmo tema.** A [[instrucao-normativa-mma-3-2014|Instrução Normativa MMA nº 3/2014]] (Política de Integração e Segurança da Informação do SICAR) é outra norma e não altera esta.
 
 ## Notas de transcrição {#notas-transcricao}
 
