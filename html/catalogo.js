@@ -25696,6 +25696,78 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-312-2021",
+"norma": "Portaria IAT nº 312/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Declarar Área crítica quanto ao uso de recursos hídricos a porção hidrográfica localizada no Córrego Gavião, nos municípios de Toledo-PR e Nova Santa Rosa -PR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"efluente": "",
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-319-2024",
+"norma": "Portaria IAT nº 319/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Aprova o Relatório de Cálculo de Área dos Municípios do Estado do Paraná",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-321-2023",
+"norma": "Portaria IAT nº 321/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece o enquadramento transitório para fins de outorga de trechos do Rio Ligeiro e do Lajeado Passo das Pedras.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-323-2026",
+"norma": "Portaria IAT nº 323/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Dispõe sobre a proibição temporária da pesca, do consumo de pescado e do uso da água na Represa do Capivari, no município de Campina Grande do Sul – PR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-328-2022",
+"norma": "Portaria IAT nº 328/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Aprovar o Manual de Procedimentos Administrativos do IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licitacao": ""
+}
+},
+{
 "arquivo": "portaria-iat-33-2022",
 "norma": "Portaria IAT nº 33/2022",
 "tipo": "portaria",
@@ -25725,6 +25797,138 @@ window.CATALOGO_NORMAS = [
 "autorizacao-florestal": "",
 "lenha": "",
 "sinaflor": ""
+}
+},
+{
+"arquivo": "portaria-iat-332-2021",
+"norma": "Portaria IAT nº 332/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Dispor acerca dos critérios para conversão de multas para autuados considerados como economicamente carentes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conversao-multa": "",
+"fiscalizacao": "",
+"multa": ""
+}
+},
+{
+"arquivo": "portaria-iat-338-2024",
+"norma": "Portaria IAT nº 338/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Suspende a prática da queima controlada como método para a despalha de cana de açúcar",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cana-de-acucar": "",
+"queima-controlada": ""
+}
+},
+{
+"arquivo": "portaria-iat-339-2025",
+"norma": "Portaria IAT nº 339/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Disciplina o uso de drones nas unidades de conservação de proteção integral administradas pelo IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-344-2023",
+"norma": "Portaria IAT nº 344/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece a Plataforma AECR como ferramenta de Conservação e Restauração da Biodiversidade no Paraná",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"biodiversidade": "",
+"restauracao-ecologica": "",
+"vegetacao-nativa": ""
+}
+},
+{
+"arquivo": "portaria-iat-345-2021",
+"norma": "Portaria IAT nº 345/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelece normas de pesca para o defeso de 2021–2022 nas bacias dos rios Paraná e Iguaçu no Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-347-2024",
+"norma": "Portaria IAT nº 347/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Estabelece a metodologia da matriz para a valoração dos impactos negativos e não mitigáveis sobre o meio ambiente",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"compensacao-ambiental": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-348-2024",
+"norma": "Portaria IAT nº 348/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Estabelece proibição temporária de pesca nas bacias dos rios das Cinzas, Ivaí, Piquiri e Tibagi.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-349-2022",
+"norma": "Portaria IAT nº 349/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Anular o PAD instaurado pela Portaria IAT nº 359/2021.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-350-2022",
+"norma": "Portaria IAT nº 350/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Suspende a Autorização Ambiental nº 57952, na área de atuação do Escritório Regional de Paranaguá.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"suspensao-licenca": ""
 }
 },
 {
@@ -25764,6 +25968,78 @@ window.CATALOGO_NORMAS = [
 "validade": "",
 "vegetacao-nativa": "",
 "vistoria": ""
+}
+},
+{
+"arquivo": "portaria-iat-354-2021",
+"norma": "Portaria IAT nº 354/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer critérios para a análise técnica de requerimentos de Outorga para empreendimentos localizados na subbacia hidrográfica do rio Azul.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": "",
+"coeficiente c": "art2_cpt_inc1"
+}
+},
+{
+"arquivo": "portaria-iat-354-2025",
+"norma": "Portaria IAT nº 354/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Revoga a Portaria IAT nº 130/2024.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-360-2024",
+"norma": "Portaria IAT nº 360/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Orientação aos proprietários ou possuidores de imóveis rurais atingidos por incêndios florestais",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"dano-ambiental": "",
+"incendio-florestal": "",
+"restauracao-ecologica": ""
+}
+},
+{
+"arquivo": "portaria-iat-363-2024",
+"norma": "Portaria IAT nº 363/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Instaura processo de verificação preliminar",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-367-2023",
+"norma": "Portaria IAT nº 367/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Altera o Plano de Manejo da APA da Serra da Esperança - utilização de Organismos Geneticamente Modificados",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"plano-manejo": "",
+"unidade-conservacao": ""
 }
 },
 {

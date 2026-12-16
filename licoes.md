@@ -890,3 +890,9 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A sequência de alíneas maiúsculas “A., B., C.” passa a ser interpretada como lista alfabética quando começa com A. e B. consecutivos. Isso evita que C. seja interpretado como inciso cem, como ocorria na Portaria IAT 291/2025.
 - Formulários que contêm artigos internos podem interferir na leitura do corpo da portaria. Neste lote a revisão separou os modelos das regras do Manual Técnico de Outorgas e do credenciamento para turismo. A Portaria IAT 284/2023 anuncia uma inclusão sem seção correspondente no Anexo I da ficha, registrada para cotejo.
 - As planilhas anexas e os termos de referência do uso alternativo do solo foram tratados a partir dos arquivos oficiais. Em caso de endereço legado do IAT, conferir se a página intermediária realmente contém o arquivo. Na Portaria IAT 286/2023 o site lista o shapefile do Anexo VI sem link de download e o art. 17 cita um Anexo VII ausente da relação.
+
+## Lote cx-032 (portarias IAT)
+
+- A matriz da Portaria IAT 347/2024 expôs dois problemas gerais do conversor. A limpeza de HTML agora preserva comparadores sem escape quando o sinal < é seguido por espaço, igualdade ou dígito. Indicadores compactos como “III.1” permanecem como rótulos de quadro, sem virar incisos. O teste cobre os dois casos.
+- Foram mantidos os dois arts. 6º da Portaria IAT 347/2024 conforme a ficha, com IDs distintos, e as linhas dos quadros ganharam âncoras próprias. Foram conferidas as 399 linhas do relatório oficial de áreas municipais de 2024 da Portaria IAT 319/2024.
+- A Portaria IAT 339/2025 já havia revogado a Portaria IAT 86/2023 quando a Portaria IAT 169/2026 repetiu essa revogação. As duas referências ficam registradas na norma afetada, com a ordem dos atos indicada na nota.

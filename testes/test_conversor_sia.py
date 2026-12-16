@@ -61,3 +61,11 @@ class TestSia(unittest.TestCase):
         linhas = ['a. Um;b. Dois;', 'l. Doze;', '§ Único. Texto.']
         self.assertEqual(sia.preparar_corpo(linhas, []),
                          ['a) Um;', 'b) Dois;', 'l) Doze;', 'Parágrafo único - Texto.'])
+
+
+    def test_indicadores_da_matriz(self):
+        html = ('<td>Documento:</td><td>Art. 6º Indicadores:<br>'
+                'III.1 Área suprimida<br>0 < As <= 50<br>As > 50</td>')
+        corpo = sia.campos(html)['linhas']
+        self.assertEqual(sia.preparar_corpo(corpo, []),
+                         ['Art. 6º Indicadores:', 'III.1 Área suprimida', '0 < As <= 50', 'As > 50'])

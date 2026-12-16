@@ -89,7 +89,7 @@ def _limpa(cel):
     cel = re.sub(r'(?i)<br\s*/?>', '\n', cel)
     cel = re.sub(r'(?is)</p\s*>', '\n', cel)
     # O SIA deixa comparadores de tabelas sem escape, como "< 8".
-    cel = re.sub(r'<(?=\s*\d)', '&lt;', cel)
+    cel = re.sub(r'<(?=[\s=\d])', '&lt;', cel)
     cel = re.sub(r'<[^>]+>', '', cel)
     cel = html.unescape(cel).replace('\xa0', ' ').replace('\r', '')
     return cel
@@ -515,7 +515,7 @@ def preparar_corpo(corpo, notas):
             l = 'Art. ' + l[m.start(1):]
             sem_art += 1
         l = re.sub(r'^(§\s*\d+\s*[º°o]?)\s*[-–—](?![A-Z]{1,2}\s)\s*', r'\1 ', l)   # "§ 3º-A" fica
-        mi = re.match(r'^([IVXLCl]+)(?:\.\s*(?=[A-Za-zÀ-ú0-9])|\s+(?=[A-Za-zÀ-ú][a-zà-ú]|a\b))', l)
+        mi = re.match(r'^([IVXLCl]+)(?:\.(?!\d)\s*(?=[A-Za-zÀ-ú0-9])|\s+(?=[A-Za-zÀ-ú][a-zà-ú]|a\b))', l)
         if mi and mi.group(1) != 'l' and re.fullmatch(r'M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})', mi.group(1).replace('l', 'I')):
             l = mi.group(1).replace('l', 'I') + ' - ' + l[mi.end():]
             inc_ponto += 1
