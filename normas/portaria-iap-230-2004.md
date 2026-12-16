@@ -14,10 +14,11 @@ ementa: "Institui o Zoneamento Ambiental e define normas e critérios de licenci
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+texto: compilado (atualizado até portaria-iap-91-2005)
+alterado_por: ["[[portaria-iap-91-2005]]"]
 revoga: ["[[portaria-iap-194-2004]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-9785-1999]]", "[[portaria-iap-188-2004]]", "[[portaria-iap-194-2004]]", "[[resolucao-conama-302-2002]]", "[[resolucao-sema-31-1998]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-9785-1999]]", "[[portaria-iap-188-2004]]", "[[portaria-iap-194-2004]]", "[[portaria-iap-91-2005]]", "[[resolucao-conama-302-2002]]", "[[resolucao-sema-31-1998]]"]
 tags: [licenciamento-ambiental, reservatorio, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=342); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -114,18 +115,23 @@ RESOLVE:
 
 ###### Art. 6º {#art6}
 
+Alterações: [[portaria-iap-91-2005#art2]].
+
 **Art. 6º, caput** {#art6_cpt} Para a Zona de Chácaras e Lazer (Z4), ficam estabelecidos os seguintes usos:
 - **Art. 6º, caput, inciso I** {#art6_cpt_inc1} Permitidos
   - **Art. 6º, caput, inciso I, item 1** {#art6_cpt_inc1_ite1} Reflorestamento (nativas) para fins conservacionistas, recuperação ambiental (RF);
   - **Art. 6º, caput, inciso I, item 2** {#art6_cpt_inc1_ite2} Atividades ligadas ao turismo de lazer (TL);
   - **Art. 6º, caput, inciso I, item 3** {#art6_cpt_inc1_ite3} Estabelecimento de ensino e cultura;
   - **Art. 6º, caput, inciso I, item 4** {#art6_cpt_inc1_ite4} Parcelamento do solo para fins de formação de chácaras de lazer, com área mínima de 1000m², em conformidade com a legislação disciplinadora específica, e mediante formação de reservas, recuperação ambiental (PS).
+  - **Art. 6º, caput, inciso I, item 5** {#art6_cpt_inc1_ite5} Hotéis e Pousadas #incluido
 - **Art. 6º, caput, inciso II** {#art6_cpt_inc2} Permissíveis
   - **Art. 6º, caput, inciso II, item 1** {#art6_cpt_inc2_ite1} Acesso água - coletivo;
 - **Art. 6º, caput, inciso III** {#art6_cpt_inc3} Proibidos
   - **Art. 6º, caput, inciso III, item 1** {#art6_cpt_inc3_ite1} Todos os demais usos.
 
 ###### Art. 7º {#art7}
+
+Alterações: [[portaria-iap-91-2005#art2]].
 
 **Art. 7º, caput** {#art7_cpt} Para a Zona de Expansão Urbana (Z5), ficam estabelecidos os seguintes usos:
 - **Art. 7º, caput, inciso I** {#art7_cpt_inc1} Permitidos
@@ -135,6 +141,7 @@ RESOLVE:
   - **Art. 7º, caput, inciso I, item 4** {#art7_cpt_inc1_ite4} Equipamentos sociais e comunitários (EI);
   - **Art. 7º, caput, inciso I, item 5** {#art7_cpt_inc1_ite5} Estabelecimento de ensino e cultura;
   - **Art. 7º, caput, inciso I, item 6** {#art7_cpt_inc1_ite6} Hotéis e pousadas.
+  - **Art. 7º, caput, inciso I, item 7** {#art7_cpt_inc1_ite7} Parcelamento do solo para fins de formação de chácaras de lazer com área mínima igual a 600 m², em conformidade com a legislação disciplinadora específica. #incluido
 - **Art. 7º, caput, inciso II** {#art7_cpt_inc2} Permissíveis
   - **Art. 7º, caput, inciso II, item 1** {#art7_cpt_inc2_ite1} Acesso à água (AA) coletivo;
   - **Art. 7º, caput, inciso II, item 2** {#art7_cpt_inc2_ite2} Estabelecimento de saúde;
@@ -219,6 +226,12 @@ RESOLVE:
 Observação do conversor (não é texto normativo):
 
 - Revoga, segundo o próprio texto: [[portaria-iap-194-2004]].
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-91-2005#art2]] | Arts. 6º e 7º | Inclusão dos itens 5 e 7, respectivamente, nos usos permitidos |
 
 ## Notas de transcrição {#notas-transcricao}
 

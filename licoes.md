@@ -830,3 +830,11 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - O texto da Portaria IAP 69/2015 incorpora trecho da Resolução CONAMA 302/2002 no fundamento legal do anexo. A revisão local separou esse trecho do articulado da portaria. A fórmula da etapa 5 e o diagrama não são reproduzidos pelo SIA.
 - No Anexo I da Portaria IAP 67/1994, o texto linearizado do quadro mistura colunas e repete o código AUCE. A revisão conserva o conteúdo disponível e indica a necessidade de conferir o quadro publicado.
 - A Portaria IAP 154/2003 derroga a 72/2003 sem enumerar dispositivos. O alcance ficou em conferência. A Portaria 60/2009 revogou a 154/2003 sem prever repristinação.
+
+## Lote cx-024 do SIA
+
+- O conversor passou a reconhecer o comando “alterar o art./item ... da [norma]” quando a remissão identifica o ato. As Portarias IAP 79/2015 e 94/2015 tinham a nova redação na mesma linha da fórmula de alteração.
+- A grafia “œ” após números de artigos de um dígito passou a ser tratada como ordinal. O Diário Oficial confirmou a numeração da Portaria IAP 90/2017.
+- Na Portaria IAP 90/2013, as diretrizes anexas estavam misturadas ao art. 6º, produzindo alertas de alíneas duplicadas. O roteiro foi separado em documento próprio. As revogações das Portarias 35/2012 e 136/2011 constam da cláusula de vigência.
+- A ficha do SERFLOR para a Portaria IAP 96/1996 identifica “Artefatos de xaxim” pelo código 03.03, enquanto o ato de exclusão 60/2007 identifica a categoria como 03.04. A exclusão incontroversa de 02.07 foi compilada. A outra ficou em conferência.
+- A Portaria IAP 90/2004 complementa um texto que, na ficha original da 18/2003, termina no meio do art. 8º. Foram incorporados o restante dos usos permissíveis e proibidos desse artigo e os arts. 9º a 19.

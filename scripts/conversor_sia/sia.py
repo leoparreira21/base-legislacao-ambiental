@@ -400,6 +400,11 @@ def preparar_corpo(corpo, notas):
         if re.match(r'^Art\.[º°]\s*(?=\d)', l, re.I):
             l = re.sub(r'^Art\.[º°]\s*', 'Art. ', l, flags=re.I)
             notas.append('O ordinal deslocado para depois de “Art.” foi retirado do rótulo.')
+        l, ajustou_ordinal = re.subn(r'^(Art(?:igo)?\.?\s*[1-9])œ\.?(?:\s*[-–])?\s*', r'\1º ', l, flags=re.I)
+        if ajustou_ordinal:
+            nota_ordinal = 'O caractere “œ” depois do número de artigo foi tratado como ordinal.'
+            if nota_ordinal not in notas:
+                notas.append(nota_ordinal)
         m = re.search(r'(?<=[:])\s*(?=[“"]\s*(Art\.|§|CAP[IÍ]TULO|T[IÍ]TULO|SE[ÇC][ÃA]O|Se[çc][ãa]o|[IVXLC]+\s*[-–]))', l)
         if m and m.start() > 10:
             quebrado += [l[:m.start()].rstrip(), l[m.end():]]
@@ -755,6 +760,12 @@ def converter(item, forcar=False):
             sl = alvo_citacao(cit, pref) if cit else None
             if sl and sl != arquivo:
                 relacao.add(sl)
+    for l in corpo:
+        m = re.search(r'\balterar\s+(?:o|a)\s+(?:art(?:igo)?\.?|item|inciso|alínea|parágrafo)\s+.+?\s+da\s+', l, re.I)
+        if m and (cit := RE_CIT.match(l, m.end())):
+            sl = alvo_citacao(cit, pref)
+            if sl and sl != arquivo:
+                altera.add(sl)
     def _alts(n):
         if getattr(n, 'alts', None):
             alvo = re.findall(r'\[\[([a-z0-9-]+)[|#]', rd.links(n.text, 'corpo'))

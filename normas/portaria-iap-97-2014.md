@@ -12,10 +12,11 @@ ementa: "Define procedimentos do IAP para o Cadastro Ambiental Rural, a Reserva 
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+texto: compilado (atualizado até portaria-iap-79-2015)
+alterado_por: ["[[portaria-iap-79-2015]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[decreto-estadual-7830-2012]]", "[[decreto-estadual-8680-2013]]", "[[decreto-federal-6660-2008]]", "[[decreto-federal-8235-2014]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[portaria-iap-55-2014]]"]
+cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[decreto-estadual-7830-2012]]", "[[decreto-estadual-8680-2013]]", "[[decreto-federal-6660-2008]]", "[[decreto-federal-8235-2014]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[portaria-iap-55-2014]]", "[[portaria-iap-79-2015]]"]
 tags: [licenciamento-ambiental, reserva-legal, sicar]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2834); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -116,9 +117,11 @@ RESOLVE:
 
 ###### Art. 12 {#art12}
 
-**Art. 12, caput** {#art12_cpt} Para emissão dos licenciamentos ambientais em imóveis rurais, deverá ser estabelecida a seguinte condicionante: “O imóvel objeto deste licenciamento deverá ser registrado no Sistema de Cadastro Ambiental Rural - SICAR-PR, até o prazo de 05 de maio de 2015, de acordo com o .artigo 29 da Lei Federal nº 12.651-12 e a Instrução Normativa MMA nº 02, de 06 de maio de 2014.
+Alterações: [[portaria-iap-79-2015#art1]].
 
-**Art. 12, parágrafo único** {#art12_par1u} A partir de 06 de maio de 2015, não serão emitidos Licenciamentos Ambientais sem o demonstrativo de efetivação do CAR Ativo.
+**Art. 12, caput** {#art12_cpt} Nos licenciamento ambientais emitidos deverá ser estabelecida a seguinte condicionante: “O imóvel objeto deste licenciamento deverá ser registrado no Sistema de Cadastro Ambiental Rural – SICAR-PR até 05 de maio de 2016”. #redacao-alterada
+
+**Art. 12, parágrafo único** {#art12_par1u} A partir de 05 de maio de 2016 a solicitação do licenciamento ambiental deverá ser acompanhada do demonstrativo de efetivação do CAR Ativo. #redacao-alterada
 
 ###### Art. 13 {#art13}
 
@@ -149,6 +152,12 @@ RESOLVE:
 Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-79-2015#art1]] | Art. 12 | Nova redação do caput e do parágrafo único sobre registro no SICAR-PR e CAR Ativo |
 
 ## Notas de transcrição {#notas-transcricao}
 

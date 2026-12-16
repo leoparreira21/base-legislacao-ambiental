@@ -18412,7 +18412,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2011,
 "ementa": "Suspende a emissão de Licenças Ambientais para as atividades de Armazenamento Temporário e de Transbordo de Resíduos e da outras Providências.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "armazenamento-temporario": "",
@@ -19340,7 +19340,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
-"zoneamento": ""
+"zoneamento": "",
+"incluido": "art8_cpt_inc2_ite3"
 }
 },
 {
@@ -20758,7 +20759,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
-"zoneamento": ""
+"zoneamento": "",
+"incluido": "art6_cpt_inc1_ite5"
 }
 },
 {
@@ -21852,7 +21854,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2012,
 "ementa": "Permitir à partir da data de publicação desta Portaria, a emissão de Licença de Operação e renovação de Licença de Operação.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "armazenamento-temporario": "",
@@ -22974,6 +22976,36 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-79-2011",
+"norma": "Portaria IAP nº 79/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Disciplina a averbação da Reserva Legal nos procedimentos de licenciamento ambiental de competência do IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-79-2015",
+"norma": "Portaria IAP nº 79/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Altera a exigência do Cadastro Ambiental Rural no licenciamento ambiental disciplinado pela Portaria IAP nº 97/2014.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"sicar": ""
+}
+},
+{
 "arquivo": "portaria-iap-79-2018",
 "norma": "Portaria IAP nº 79/2018",
 "tipo": "portaria",
@@ -23006,6 +23038,91 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-80-2014",
+"norma": "Portaria IAP nº 80/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Cessa os efeitos da interdição aplicada à Fabril Indústria e Comércio de Farinha Ltda. em Toledo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-81-2015",
+"norma": "Portaria IAP nº 81/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Define critérios para o agravamento de penalidades por reincidência em infrações ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"multa": "",
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iap-83-2010",
+"norma": "Portaria IAP nº 83/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Define critérios administrativos para Renovações de Licenciamentos Ambientais",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-83-2018",
+"norma": "Portaria IAP nº 83/2018",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2018,
+"ementa": "Dispõe sobre a normatização e padronização de procedimentos para desenvolvimento, divulgação e utilização de resultados das pesquisas científicas em Unidades de Conservação Estaduais e promoção e apoio às pesquisas científicas que contribuam de forma efetiva para o manejo da unidade.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesquisa-cientifica": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-85-2006",
+"norma": "Portaria IAP nº 85/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Torna sem efeito a Portaria IAP nº 80/2006.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-85-2009",
+"norma": "Portaria IAP nº 85/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Proibir a colocação de redes de espera partindo da praia que seja no sentido longitudinal ou perpendicular a esta.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
 "arquivo": "portaria-iap-86-2012",
 "norma": "Portaria IAP nº 86/2012",
 "tipo": "portaria",
@@ -23022,6 +23139,140 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-87-2004",
+"norma": "Portaria IAP nº 87/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Dispõe sobre uso e ocupação das águas e do entorno do Reservatório Salto Caxias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-87-2007",
+"norma": "Portaria IAP nº 87/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Aprovar o Plano de Manejo do Horto Florestal de Jacarezinho.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-88-2003",
+"norma": "Portaria IAP nº 88/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Determina que nenhuma Licença ou Autorização Ambiental, atinentes as obras de licenciamento estratégico (EIA - RIMA - RAP), sejam emitidas sem análise e apreciação da Procuradora Jurídica (Sede Curitiba) e revoga Portaria IAP n° 062/2003.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"impacto-ambiental": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-88-2004",
+"norma": "Portaria IAP nº 88/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Estabelece Conselho Consultivo do Parque Estadual do Monge, contribuir para o planejamento e implementação de ações do Plano de Manejo da Unidade de Conservação e desenvolvimento sustentável no seu entorno.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-89-2005",
+"norma": "Portaria IAP nº 89/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Revoga a Portaria n° 202, de 01 de outubro de 2004 que proíbe por tempo indeterminado uso da água do Rio São João.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iap-90-2004",
+"norma": "Portaria IAP nº 90/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Altera Portaria IAP n° 018/2003, com as complementações abaixo, que institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para uso e ocupação do solo da área de entorno do reservatório da UHE Taquaruçu.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-90-2013",
+"norma": "Portaria IAP nº 90/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Disciplina o licenciamento de empreendimentos de armazenamento temporário e transbordo de resíduos sólidos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"armazenamento-temporario": "",
+"licenciamento-ambiental": "",
+"transbordo-residuos": ""
+}
+},
+{
+"arquivo": "portaria-iap-90-2017",
+"norma": "Portaria IAP nº 90/2017",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2017,
+"ementa": "Institui o Comitê Técnico de Gestão do SiCAR - Sistema de Cadastramento Ambiental Rural do Paraná – SICAR/PR, instituído pelo Decreto Estadual 8680/2013 de 06 de agosto de 2013.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"sicar": ""
+}
+},
+{
+"arquivo": "portaria-iap-91-2005",
+"norma": "Portaria IAP nº 91/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Acrescenta usos permitidos ao zoneamento do entorno do reservatório da UHE Chavantes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
 "arquivo": "portaria-iap-91-2018",
 "norma": "Portaria IAP nº 91/2018",
 "tipo": "portaria",
@@ -23035,6 +23286,47 @@ window.CATALOGO_NORMAS = [
 "autorizacao-florestal": "",
 "licenciamento-ambiental": "",
 "responsavel-tecnico": ""
+}
+},
+{
+"arquivo": "portaria-iap-92-2016",
+"norma": "Portaria IAP nº 92/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Estabelece normas e define os locais, formas e quantidades de captura de peixes oriundos da pesca amadora e profissional na bacia hidrográfica do rio Ivaí e outras providências para as águas interiores ao Estado do Paraná, componentes da bacia hidrográfica do Rio Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-94-2015",
+"norma": "Portaria IAP nº 94/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Altera a representação do IAP prevista no art. 2º, inciso I, da Portaria IAP nº 63/2015.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-96-1996",
+"norma": "Portaria IAP nº 96/1996",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1996,
+"ementa": "Institui formulário \\\"A\\\" - FORMULARIO DE CADASTRAMENTO DE CONSUMIDORES DE MATERIA PRIMA DE ORIGEM FLORESTAL.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"serflor": "",
+"revogado": "anexo2_lin19"
 }
 },
 {
@@ -23091,7 +23383,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "licenciamento-ambiental": "",
 "reserva-legal": "",
-"sicar": ""
+"sicar": "",
+"redacao-alterada": "art12_cpt"
 }
 },
 {

@@ -10,13 +10,13 @@ data_assinatura: 2012-03-14
 data_publicacao: 2012-03-16
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Permitir à partir da data de publicação desta Portaria, a emissão de Licença de Operação e renovação de Licença de Operação."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-224-2007]]", "[[portaria-iap-35-2012-anexo1]]"]
+revogado_por: ["[[portaria-iap-90-2013]]"]
+cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-224-2007]]", "[[portaria-iap-35-2012-anexo1]]", "[[portaria-iap-90-2013]]"]
 tags: [armazenamento-temporario, licenciamento-ambiental, transbordo-residuos]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2608); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2608); texto digitado n
 # Portaria IAP nº 35, de 14 de março de 2012 {#portaria-iap-35-2012}
 
 > **Ementa (cadastro do SIA):** Permitir à partir da data de publicação desta Portaria, a emissão de Licença de Operação e renovação de Licença de Operação.
+
+> **Situação:** Revogada por [[portaria-iap-90-2013#art6]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-114-2011|Decreto n° 114 de 06 de janeiro de 2011]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis n° 11.352, de 13 de fevereiro de 1996 e n° 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502, de 04 de agosto de 1992]],
 
