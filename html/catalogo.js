@@ -29910,6 +29910,23 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-465-2014",
+"norma": "Resolução CONAMA nº 465/2014",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2014,
+"ementa": "Dispõe sobre os requisitos e critérios técnicos mínimos necessários para o licenciamento ambiental de estabelecimentos destinados ao recebimento de embalagens de agrotóxicos e afins, vazias ou contendo resíduos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"posto": "art2_cpt_inc1",
+"central": "art2_cpt_inc2",
+"unidade volante": "art2_cpt_inc3",
+"estabelecimento comercial": "art2_cpt_inc4"
+}
+},
+{
 "arquivo": "resolucao-conama-469-2015",
 "norma": "Resolução CONAMA nº 469/2015",
 "tipo": "resolucao",

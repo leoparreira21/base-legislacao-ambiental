@@ -12,7 +12,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#agricultura-familiar` | 10 |
 | `#agroindustria` | 1 |
 | `#agropecuaria` | 14 |
-| `#agrotoxico` | 33 |
+| `#agrotoxico` | 34 |
 | `#agua` | 1 |
 | `#agua-doce` | 3 |
 | `#agua-produzida` | 1 |
@@ -123,6 +123,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#catador` | 6 |
 | `#cavidade-natural` | 6 |
 | `#cemiterio` | 4 |
+| `#central-recebimento` | 1 |
 | `#centro-distribuicao` | 1 |
 | `#cepct` | 1 |
 | `#certidao` | 8 |
@@ -250,6 +251,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#eletroeletronico` | 3 |
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
+| `#embalagem-agrotoxico` | 1 |
 | `#embargo` | 25 |
 | `#emissao-atmosferica` | 80 |
 | `#emissao-evaporativa` | 3 |
@@ -439,7 +441,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 51 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 322 |
+| `#licenciamento-ambiental` | 323 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
@@ -458,7 +460,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#localizacao` | 1 |
 | `#lodo` | 9 |
 | `#lodo-esgoto` | 17 |
-| `#logistica-reversa` | 26 |
+| `#logistica-reversa` | 27 |
 | `#londrina` | 1 |
 | `#lor` | 26 |
 | `#loteamento` | 10 |
@@ -659,6 +661,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#porte-excepcional` | 10 |
 | `#porto` | 9 |
 | `#posto-combustivel` | 15 |
+| `#posto-recebimento` | 1 |
 | `#potabilidade` | 9 |
 | `#potencial-poluidor` | 20 |
 | `#pousio` | 3 |
@@ -765,7 +768,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-mineracao` | 4 |
 | `#residuo-nao-perigoso` | 6 |
 | `#residuo-outro-estado` | 3 |
-| `#residuo-perigoso` | 31 |
+| `#residuo-perigoso` | 32 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 28 |
 | `#residuo-solido` | 124 |
