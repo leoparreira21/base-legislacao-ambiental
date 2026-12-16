@@ -1861,6 +1861,7 @@
   "resolucao-conama-482-2017": ["poluicao por oleo", "derramamento de oleo", "queima controlada", "incidente de poluicao por oleo no mar", "zona costeira"],
   "resolucao-conama-467-2015": ["controle de organismos", "corpo hidrico", "cianobacteria", "recursos hidricos", "produto quimico em corpo hidrico"],
   "resolucao-conama-463-2014": ["remediador", "remediacao", "biorremediacao", "area contaminada", "produto remediador"],
-  "resolucao-conama-488-2018": ["zona costeira", "duna", "turismo"]
+  "resolucao-conama-488-2018": ["zona costeira", "duna", "turismo"],
+  "resolucao-conama-297-2002": ["emissao de motocicleta", "promot", "emissao de ciclomotor", "limite de emissao de motociclo"]
  }
 }

@@ -134,6 +134,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#chamine` | 5 |
 | `#chumbo` | 6 |
 | `#cianobacteria` | 6 |
+| `#ciclomotor` | 1 |
 | `#cimento` | 4 |
 | `#cipa` | 1 |
 | `#cites` | 1 |
@@ -263,7 +264,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#embalagem` | 15 |
 | `#embalagem-agrotoxico` | 1 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 84 |
+| `#emissao-atmosferica` | 85 |
 | `#emissao-evaporativa` | 5 |
 | `#emissario-submarino` | 1 |
 | `#emolumento` | 1 |
@@ -274,7 +275,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#encerramento-parcial` | 2 |
 | `#energia-eletrica` | 1 |
 | `#energia-eolica` | 3 |
-| `#ensaio` | 1 |
+| `#ensaio` | 2 |
 | `#ensaio-percolacao` | 1 |
 | `#episodio-critico` | 5 |
 | `#eprotocolo` | 2 |
@@ -301,7 +302,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#eta` | 1 |
 | `#evento-hidrologico-critico` | 3 |
 | `#expansao-urbana` | 3 |
-| `#fabricante` | 9 |
+| `#fabricante` | 10 |
 | `#fator-deterioracao` | 1 |
 | `#fauna` | 89 |
 | `#fauna-marinha` | 1 |
@@ -317,7 +318,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#florestas-publicas` | 1 |
 | `#fonte-existente` | 1 |
 | `#fonte-fixa` | 6 |
-| `#fonte-movel` | 21 |
+| `#fonte-movel` | 22 |
 | `#fonte-radioativa` | 1 |
 | `#formas-jovens` | 3 |
 | `#forno` | 1 |
@@ -448,6 +449,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-ampliacao` | 39 |
 | `#licenca-instalacao` | 56 |
 | `#licenca-operacao` | 59 |
+| `#licenca-para-uso-da-configuracao` | 1 |
 | `#licenca-previa` | 51 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
@@ -527,7 +529,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#monitoramento-participativo` | 1 |
 | `#monitoramento-preventivo` | 2 |
 | `#motivacao` | 1 |
-| `#motociclo` | 4 |
+| `#motociclo` | 5 |
 | `#motor-diesel` | 7 |
 | `#motor-estacionario` | 1 |
 | `#motosserra` | 1 |
@@ -715,7 +717,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#projeto-executivo` | 5 |
 | `#projeto-instalacao` | 3 |
 | `#projeto-tecnico` | 1 |
-| `#promot` | 2 |
+| `#promot` | 3 |
 | `#pronar` | 4 |
 | `#prorrogacao` | 13 |
 | `#prorrogacao-automatica` | 4 |

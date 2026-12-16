@@ -28496,6 +28496,20 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-297-2002",
+"norma": "Resolução CONAMA nº 297/2002",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2002,
+"ementa": "Estabelece os limites para emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"revogado": "art10_cpt"
+}
+},
+{
 "arquivo": "resolucao-conama-3-1988",
 "norma": "Resolução CONAMA nº 3/1988",
 "tipo": "resolucao",
