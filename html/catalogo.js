@@ -9354,6 +9354,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-mma-2-2014",
+"norma": "Instrução Normativa MMA nº 2/2014",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – MMA",
+"ano": 2014,
+"ementa": "Dispõe sobre os procedimentos para a integração, execução e compatibilização do Sistema de Cadastro Ambiental Rural-SICAR e define os procedimentos gerais do Cadastro Ambiental Rural-CAR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "lei-complementar-estadual-170-2014",
 "norma": "Lei Complementar Estadual nº 170/2014",
 "tipo": "lei-complementar",

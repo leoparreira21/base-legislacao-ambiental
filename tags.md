@@ -38,6 +38,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#area-contaminada` | 19 |
 | `#area-contigua` | 3 |
 | `#area-critica` | 1 |
+| `#area-de-preservacao-permanente` | 1 |
 | `#area-degradada` | 11 |
 | `#area-fragil` | 7 |
 | `#area-influencia` | 17 |
@@ -96,7 +97,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#biomassa` | 3 |
 | `#biosseguridade` | 2 |
 | `#bovinocultura` | 7 |
-| `#cadastro-ambiental-rural` | 1 |
+| `#cadastro-ambiental-rural` | 2 |
 | `#cadastro-tecnico-federal` | 3 |
 | `#cadmio` | 1 |
 | `#cafe` | 1 |
@@ -626,6 +627,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#produto-perigoso` | 18 |
 | `#produtos-perigosos` | 1 |
 | `#programa-ambiental` | 8 |
+| `#programa-de-regularizacao-ambiental` | 1 |
 | `#programa-regularizacao-ambiental` | 1 |
 | `#projeto-agronomico` | 7 |
 | `#projeto-basico` | 2 |
@@ -687,7 +689,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#renovacao-extemporanea` | 2 |
 | `#renovacao-licenca-ambiental` | 13 |
 | `#reposicao-florestal` | 24 |
-| `#reserva-legal` | 102 |
+| `#reserva-legal` | 103 |
 | `#reservatorio` | 19 |
 | `#resgate-flora` | 3 |
 | `#residuo-agrossilvopastoril` | 3 |
@@ -736,7 +738,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#servidao-ambiental` | 3 |
 | `#sesmt` | 1 |
 | `#siacr` | 1 |
-| `#sicar` | 6 |
+| `#sicar` | 7 |
 | `#siderurgia` | 1 |
 | `#sinaflor` | 23 |
 | `#sinalizacao-seguranca` | 3 |
