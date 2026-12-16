@@ -28120,6 +28120,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
+"incluido": "art1-a_cpt",
 "redacao-alterada": "art5_par2"
 }
 },
@@ -30068,6 +30069,18 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "revogado": "art1_cpt"
 }
+},
+{
+"arquivo": "resolucao-conama-492-2018",
+"norma": "Resolução CONAMA nº 492/2018",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2018,
+"ementa": "Estabelece as Fases PROCONVE L7 e PROCONVE L8 de exigências do Programa de Controle da Poluição do Ar por Veículos Automotores – PROCONVE para veículos automotores leves novos de uso rodoviário, altera a Resolução CONAMA nº 15/1995 e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-493-2019",
