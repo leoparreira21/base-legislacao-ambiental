@@ -29999,6 +29999,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-463-2014",
+"norma": "Resolução CONAMA nº 463/2014",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2014,
+"ementa": "Dispõe sobre o controle ambiental de produtos destinados à remediação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-465-2014",
 "norma": "Resolução CONAMA nº 465/2014",
 "tipo": "resolucao",

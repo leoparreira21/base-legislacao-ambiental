@@ -5,7 +5,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | Tag | Normas que usam |
 |---|---|
 | `#abastecimento` | 27 |
-| `#acidente-ambiental` | 4 |
+| `#acidente-ambiental` | 5 |
 | `#advertencia` | 5 |
 | `#aecr` | 1 |
 | `#aeroporto` | 11 |
@@ -39,7 +39,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#aquicultura` | 23 |
 | `#arborizacao-urbana` | 4 |
 | `#area-construida` | 7 |
-| `#area-contaminada` | 27 |
+| `#area-contaminada` | 28 |
 | `#area-contigua` | 3 |
 | `#area-critica` | 1 |
 | `#area-de-preservacao-permanente` | 1 |
@@ -694,6 +694,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#produto-florestal` | 2 |
 | `#produto-florestal-nao-madeireiro` | 9 |
 | `#produto-perigoso` | 18 |
+| `#produto-remediador` | 1 |
 | `#produtos-perigosos` | 2 |
 | `#programa-ambiental` | 8 |
 | `#programa-de-regularizacao-ambiental` | 1 |
@@ -762,6 +763,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#relatorio-caracterizacao-flora` | 9 |
 | `#relatorio-encerramento` | 1 |
 | `#relatorio-semestral` | 1 |
+| `#remediacao` | 1 |
 | `#renovacao` | 87 |
 | `#renovacao-extemporanea` | 2 |
 | `#renovacao-licenca-ambiental` | 13 |

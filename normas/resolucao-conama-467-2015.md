@@ -144,7 +144,7 @@ Observações do conversor, sem efeito sobre o texto:
 
 - **Sem revogação nem alteração.** O [[#art13|art. 13]] só trata da entrada em vigor, e o portal não anota revogação nem alteração da resolução. O PDF do portal já traz o texto retificado conforme a publicação no DOU de 26/08/2015.
 - **Relação com a Resolução CONAMA 472/2015.** O [[#art2_cpt_inc4|art. 2º, IV]] exclui da resolução os casos específicos de uso de dispersantes químicos no mar, "regulamentados em legislação específica"; na base, é a [[resolucao-conama-472-2015]].
-- **Normas fora da base:** Resolução CONAMA 463/2014 (considerandos; está na fila de conversão). As Leis 6.938/1981, 7.802/1989, 9.433/1997 e 9.605/1998 estão na base.
+- **Normas citadas nos considerandos:** [[resolucao-conama-463-2014]] (controle ambiental de produtos destinados à remediação; seu [[resolucao-conama-463-2014#art3_par2|art. 3º, § 2º]] exclui do conceito de remediador os produtos e agentes de controle de organismo indesejado) e as Leis 6.938/1981, 7.802/1989, 9.433/1997 e 9.605/1998, todas na base.
 - **Vigência diferida.** Não há. O prazo do [[#art11|art. 11]] para o relatório de eficácia é fixado pelo órgão ambiental em cada autorização.
 - **Revogação tácita:** não identifiquei.
 
