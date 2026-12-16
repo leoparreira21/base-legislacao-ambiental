@@ -1848,6 +1848,7 @@
   "resolucao-conama-305-2002": ["organismo geneticamente modificado", "ogm", "transgenico", "biosseguranca", "liberacao comercial de ogm", "pesquisa com ogm", "ctnbio"],
   "resolucao-conama-403-2008": ["poluicao veicular", "proconve", "veiculo automotor", "veiculo pesado", "motor diesel", "emissao veicular", "autodiagnose", "oleo diesel"],
   "resolucao-conama-451-2012": ["poluicao veicular", "inspecao veicular", "motociclo", "veiculo automotor", "emissao veicular"],
-  "resolucao-conama-456-2013": ["poluicao veicular", "promot", "motociclo", "veiculo automotor", "emissao veicular"]
+  "resolucao-conama-456-2013": ["poluicao veicular", "promot", "motociclo", "veiculo automotor", "emissao veicular"],
+  "resolucao-conama-415-2009": ["poluicao veicular", "proconve", "veiculo automotor", "veiculo leve", "motor diesel", "emissao veicular", "autodiagnose", "combustivel de referencia"]
  }
 }

@@ -9,10 +9,11 @@ ano: 2002
 data_assinatura: 2002-10-29
 ementa: "Dispõe sobre a nova etapa do Programa de Controle de Emissões Veiculares – PROCONVE."
 situacao: vigente
+texto: compilado (atualizado até a Resolução CONAMA nº 415/2009)
 anexos: "tipo 3: 1"
 regulamenta: []
 altera: ["[[resolucao-conama-14-1995]]", "[[resolucao-conama-18-1986]]"]
-alterado_por: []
+alterado_por: ["[[resolucao-conama-415-2009]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-3179-1999]]", "[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[lei-federal-8723-1993]]", "[[lei-federal-9503-1997]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-14-1995]]", "[[resolucao-conama-18-1986]]"]
@@ -240,7 +241,7 @@ Considerando a necessidade de estabelecer novos padrões de emissão para os mot
 
 ###### Art. 23 {#art23}
 
-**Art. 23, caput** {#art23_cpt} Os veículos leves comerciais do ciclo diesel com massa total máxima autorizada maior que dois mil kg, podem atender, opcionalmente, às exigências estabelecidas para veículos pesados, desde que as características do motor permitam o ensaio, devendo ser atendidos os requisitos de complementação da documentação a serem estabelecidos por Instrução Normativa do IBAMA.
+**Art. 23, caput** {#art23_cpt} #revogado *(Revogado pela [[resolucao-conama-415-2009#art30|Resolução CONAMA 415/2009]], a partir de 1º/01/2013)*
 
 ###### Art. 24 {#art24}
 
@@ -375,6 +376,12 @@ Observações do conversor, sem efeito sobre o texto:
 - **Regulamentada pela Resolução CONAMA 354/2004** (art. 10, autodiagnose OBD), segundo as correlações do portal; a 354/2004 não está na base.
 - **Vigência.** Os limites das fases L-4, L-5, P-5 e P-6 têm datas de 2006 a 2009, já vencidas. O portal não anota revogação; fases posteriores do PROCONVE podem ter superado partes dela, o que não foi verificado. Mantida como vigente.
 
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[resolucao-conama-415-2009|Resolução CONAMA nº 415/2009]] | [[#art23_cpt|Art. 23, caput]] | Revogado a partir de 1/1/2013 (art. 30 da 415/2009; vigência diferida, já cumprida). Texto anterior: "Os veículos leves comerciais do ciclo diesel com massa total máxima autorizada maior que dois mil kg, podem atender, opcionalmente, às exigências estabelecidas para veículos pesados, desde que as características do motor permitam o ensaio, devendo ser atendidos os requisitos de complementação da documentação a serem estabelecidos por Instrução Normativa do IBAMA." |
+
 ## Notas de transcrição {#notas-transcricao}
 
 - Fonte: PDF do portal do CONAMA ("Este texto não substitui o publicado no DOU, de 20 de novembro de 2002"). O quadro "Correlações", os cabeçalhos e rodapés da coletânea e a assinatura (Secretária-Executiva do Conselho) não fazem parte do texto transcrito.
@@ -384,3 +391,4 @@ Observações do conversor, sem efeito sobre o texto:
 - **Anexo I.** Os itens vêm numerados "1 -" a "11 -" no PDF e foram mantidos assim, uma linha por item.
 - **Erros do original mantidos.** O art. 18 cita a Lei nº 8.723 como "de 29 de outubro de 1993" (a data da lei é 28 de outubro); o art. 16 diz "por cento e sessenta mil quilômetros" (cento e sessenta mil); o art. 12, § 1º, termina com ponto e vírgula e o art. 12 usa "§§ 1o, 2o e 3o, a seguir". As alíneas dos arts. 3º a 8º vêm coladas ao parêntese ("a)monóxido") no PDF.
 - **Notas de alteração.** Os arts. 29 a 32 trazem em citação os parágrafos acrescentados à 14/1995; o texto compilado está nessa resolução.
+- **Art. 23 (revogado).** A Resolução CONAMA 415/2009 revogou o art. 23 a partir de 1º de janeiro de 2013 (art. 30). O arquivo mantém só o rótulo e a nota de revogação; o texto anterior consta do Histórico. O PDF do portal que serviu de fonte desta transcrição traz a redação de 2002, sem a nota de revogação.

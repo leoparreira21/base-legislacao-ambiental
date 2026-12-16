@@ -28713,7 +28713,9 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a nova etapa do Programa de Controle de Emissões Veiculares – PROCONVE.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {
+"revogado": "art23_cpt"
+}
 },
 {
 "arquivo": "resolucao-conama-316-2002",
@@ -29465,6 +29467,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 2009,
 "ementa": "Altera a Resolução Conama nº 18, de 06 de maio de 1986, e reestrutura a Comissão de Acompanhamento e Avaliação do PROCONVE – CAP, em seus objetivos, competência, composição e funcionamento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-415-2009",
+"norma": "Resolução CONAMA nº 415/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Dispõe sobre nova fase (PROCONVE L6) de exigências do Programa de Controle da Poluição do Ar por Veículos Automotores-PROCONVE para veículos automotores leves novos de uso rodoviário e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}

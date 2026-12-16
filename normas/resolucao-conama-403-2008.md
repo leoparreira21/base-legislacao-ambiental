@@ -196,7 +196,7 @@ Considerando a necessidade de aprimorar o conhecimento sobre a emissão de dióx
 
 Observações do conversor, sem efeito sobre o texto:
 
-- **Complementada pela Resolução CONAMA 415/2009**, segundo o quadro de correlações do portal; a 415/2009 não está na base.
+- **Complementada pela [[resolucao-conama-415-2009|Resolução CONAMA 415/2009]]**, segundo o quadro de correlações do portal. O art. 10 da 403/2008 mandou propor limites para veículos leves com motor Diesel; a 415/2009 (PROCONVE L6) cumpriu essa determinação.
 - **Origem de outra resolução.** O art. 8º mandou propor a revisão da [[resolucao-conama-18-1986|Resolução CONAMA 18/1986]] quanto à Comissão de Acompanhamento e Avaliação do PROCONVE (CAP); a proposta virou a [[resolucao-conama-414-2009|Resolução CONAMA 414/2009]], que está na base.
 - **Relação com a Resolução CONAMA 315/2002.** O art. 1º, § 2º, manda aplicar a garantia de atendimento aos limites do art. 16 da [[resolucao-conama-315-2002|Resolução 315/2002]]; o art. 2º (autodiagnose, OBD) segue a linha do art. 10 da 315.
 - **Vigência.** Os limites valem a partir de 1/1/2012 (fase P-7). O portal não anota revogação; fases posteriores do PROCONVE podem ter superado partes dela, o que não foi verificado. Mantida como vigente.
