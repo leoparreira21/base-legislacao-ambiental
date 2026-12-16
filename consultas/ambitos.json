@@ -1850,6 +1850,7 @@
   "resolucao-conama-451-2012": ["poluicao veicular", "inspecao veicular", "motociclo", "veiculo automotor", "emissao veicular"],
   "resolucao-conama-456-2013": ["poluicao veicular", "promot", "motociclo", "veiculo automotor", "emissao veicular"],
   "resolucao-conama-415-2009": ["poluicao veicular", "proconve", "veiculo automotor", "veiculo leve", "motor diesel", "emissao veicular", "autodiagnose", "combustivel de referencia"],
-  "resolucao-conama-465-2014": ["agrotoxico", "embalagem de agrotoxico", "posto de recebimento", "central de recebimento", "afins"]
+  "resolucao-conama-465-2014": ["agrotoxico", "embalagem de agrotoxico", "posto de recebimento", "central de recebimento", "afins"],
+  "resolucao-conama-454-2012": ["dragagem", "material dragado", "sedimento", "disposicao de material dragado", "porto", "canal hidroviario"]
  }
 }

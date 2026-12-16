@@ -231,6 +231,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#dispensa-licenciamento` | 1 |
 | `#dispensa-licitacao` | 6 |
 | `#disposicao-final` | 19 |
+| `#disposicao-material-dragado` | 1 |
 | `#disposicao-solo` | 16 |
 | `#distancia-minima` | 21 |
 | `#divida-ativa` | 14 |
@@ -239,9 +240,10 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#dof` | 10 |
 | `#dominialidade` | 19 |
 | `#dominio-uniao` | 3 |
-| `#dragagem` | 3 |
+| `#dragagem` | 4 |
 | `#drenagem` | 2 |
 | `#durabilidade` | 1 |
+| `#ecotoxicidade` | 1 |
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
 | `#educacao-ambiental` | 21 |
@@ -441,7 +443,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 51 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 323 |
+| `#licenciamento-ambiental` | 324 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
@@ -480,6 +482,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#mata-atlantica` | 26 |
 | `#materia-prima-florestal` | 6 |
 | `#materiais-sedimentaveis` | 5 |
+| `#material-dragado` | 1 |
 | `#material-particulado` | 8 |
 | `#material-radioativo` | 1 |
 | `#material-radioativo-natural` | 1 |
@@ -659,7 +662,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pop` | 2 |
 | `#porte` | 48 |
 | `#porte-excepcional` | 10 |
-| `#porto` | 9 |
+| `#porto` | 10 |
 | `#posto-combustivel` | 15 |
 | `#posto-recebimento` | 1 |
 | `#potabilidade` | 9 |
@@ -791,6 +794,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#saneamento` | 36 |
 | `#saneante-desinfestante` | 1 |
 | `#saude-ocupacional` | 19 |
+| `#sedimento` | 1 |
 | `#segregacao` | 14 |
 | `#segregacao-residuo` | 2 |
 | `#segrh` | 4 |
@@ -914,7 +918,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#usucapiao` | 1 |
 | `#utilidade-publica` | 12 |
 | `#validade` | 71 |
-| `#valor-orientador` | 5 |
+| `#valor-orientador` | 6 |
 | `#vaso-pressao` | 1 |
 | `#vazao` | 15 |
 | `#vegetacao-nativa` | 46 |

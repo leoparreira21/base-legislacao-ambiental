@@ -29604,7 +29604,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 2010,
 "ementa": "Dispõe sobre revisão e atualização da Resolução CONA- MA nº 344, de 25 de março de 2004.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
@@ -29829,6 +29829,35 @@ window.CATALOGO_NORMAS = [
 "destinador de resíduos": "art2_cpt_inc7",
 "reciclagem": "art2_cpt_inc8",
 "importadores de resíduos": "art2_cpt_inc9"
+}
+},
+{
+"arquivo": "resolucao-conama-454-2012",
+"norma": "Resolução CONAMA nº 454/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2012,
+"ementa": "Estabelece as diretrizes gerais e os procedimentos referenciais para o gerenciamento do material a ser dragado em águas sob jurisdição nacional.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"águas sob jurisdição nacional": "art2_cpt_inc1",
+"área de disposição do material dragado": "art2_cpt_inc2",
+"avaliação de bioacumulação": "art2_cpt_inc3",
+"dragagem de manutenção": "art2_cpt_inc4",
+"efeito tóxico medido": "art2_cpt_inc5",
+"eutrofização": "art2_cpt_inc6",
+"fontes de poluição": "art2_cpt_inc7",
+"fração total": "art2_cpt_inc8",
+"gerenciamento do material a ser dragado": "art2_cpt_inc9",
+"material a ser dragado": "art2_cpt_inc10",
+"terras caídas": "art2_cpt_inc12",
+"valores basais": "art2_cpt_inc13",
+"valores orientadores": "art2_cpt_inc14",
+"unidade de caracterização de dragagem (ucd)": "art2_cpt_inc15",
+"uso benéfico do material dragado": "art2_cpt_inc16",
+"valor alerta": "art2_cpt_inc17"
 }
 },
 {

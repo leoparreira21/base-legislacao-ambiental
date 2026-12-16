@@ -8,13 +8,13 @@ numero: 421
 ano: 2010
 data_assinatura: "2010-02-03"
 ementa: "Dispõe sobre revisão e atualização da Resolução CONA- MA nº 344, de 25 de março de 2004."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 regulamentado_por: []
 altera: ["[[resolucao-conama-344-2004]]"]
 alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[resolucao-conama-454-2012]]"]
 cita: ["[[lei-federal-6938-1981]]", "[[resolucao-conama-344-2004]]"]
 tags: ["dragagem", "valor-orientador", "prazo"]
 fonte: "LivroConama.pdf, edição especial 1984–2012; páginas 918–918 do PDF; extração por glifos e conferência contra as imagens das páginas"
@@ -59,6 +59,8 @@ Considerando que, após intenso e cuidadoso trabalho do GT, foi apresentada à C
 ## Relação com outras normas {#relacao-outras-normas}
 
 Observações do conversor (não são texto normativo):
+
+- **Revogação expressa.** Revogada pelo art. 33 da [[resolucao-conama-454-2012|Resolução CONAMA nº 454/2012]] (gerenciamento do material a ser dragado), que também revogou a Resolução CONAMA 344/2004, objeto desta revisão.
 
 A transcrição conserva o texto do livro. Cláusulas genéricas de revogação não foram convertidas em revogação de norma identificada.
 
