@@ -22557,6 +22557,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iphan-271-2025",
+"norma": "Portaria IPHAN nº 271/2025",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto do Patrimônio Histórico e Artístico Nacional – IPHAN",
+"ano": 2025,
+"ementa": "Estabelece os requisitos para aptidão e cadastro de Instituições de Guarda e Pesquisa de Bens Arqueológicos, seus deveres e as normas para emissão de Declaração de Endosso Institucional.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-mma-280-2020",
 "norma": "Portaria MMA nº 280/2020",
 "tipo": "portaria",

@@ -86,6 +86,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#balanco-massa` | 1 |
 | `#balneabilidade` | 8 |
 | `#barracao` | 1 |
+| `#bem-arqueologico` | 1 |
 | `#bem-cultural` | 13 |
 | `#beneficiamento` | 3 |
 | `#biodigestor` | 7 |
@@ -528,7 +529,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#patio-caminhao` | 6 |
 | `#patio-container` | 6 |
 | `#patogeno` | 10 |
-| `#patrimonio-cultural` | 3 |
+| `#patrimonio-arqueologico` | 1 |
+| `#patrimonio-cultural` | 4 |
 | `#pavimentacao` | 1 |
 | `#pba` | 6 |
 | `#pbca` | 8 |
