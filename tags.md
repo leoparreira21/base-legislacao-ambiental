@@ -87,7 +87,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#balneabilidade` | 8 |
 | `#barracao` | 1 |
 | `#bem-arqueologico` | 1 |
-| `#bem-cultural` | 13 |
+| `#bem-cultural` | 14 |
 | `#beneficiamento` | 3 |
 | `#biodigestor` | 7 |
 | `#biodiversidade` | 11 |
@@ -406,9 +406,9 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 50 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 265 |
+| `#licenciamento-ambiental` | 266 |
 | `#licenciamento-bifasico` | 11 |
-| `#licenciamento-federal` | 6 |
+| `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
 | `#licenciamento-municipal` | 12 |
 | `#licenciamento-previo` | 1 |
@@ -787,7 +787,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#termo-compromisso` | 19 |
 | `#termo-encerramento` | 2 |
 | `#termo-responsabilidade-solidaria` | 2 |
-| `#terra-indigena` | 18 |
+| `#terra-indigena` | 19 |
+| `#terra-quilombola` | 1 |
 | `#terraplanagem` | 28 |
 | `#teste-queima` | 1 |
 | `#textura-solo` | 4 |

@@ -22557,6 +22557,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-interministerial-60-2015",
+"norma": "Portaria Interministerial MMA/MJ/MinC/MS nº 60/2015",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente; Ministério da Justiça; Ministério da Cultura; Ministério da Saúde",
+"ano": 2015,
+"ementa": "Estabelece procedimentos administrativos que disciplinam a atuação dos órgãos e entidades da administração pública federal em processos de licenciamento ambiental de competência do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-iphan-271-2025",
 "norma": "Portaria IPHAN nº 271/2025",
 "tipo": "portaria",
