@@ -15,6 +15,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#agrotoxico` | 33 |
 | `#agua` | 1 |
 | `#agua-doce` | 3 |
+| `#agua-produzida` | 1 |
 | `#agua-reuso` | 8 |
 | `#agua-salina` | 2 |
 | `#agua-salobra` | 3 |
@@ -240,7 +241,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
 | `#educacao-ambiental` | 21 |
-| `#efluente` | 111 |
+| `#efluente` | 112 |
 | `#efluentes` | 1 |
 | `#eia-rima` | 4 |
 | `#eletroeletronico` | 3 |
@@ -498,7 +499,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#modalidade` | 13 |
 | `#modalidade-licenciamento` | 1 |
 | `#modulo-fiscal` | 3 |
-| `#monitoramento` | 111 |
+| `#monitoramento` | 112 |
 | `#monitoramento-ambiental` | 7 |
 | `#monitoramento-continuo` | 6 |
 | `#monitoramento-descontinuo` | 2 |
@@ -535,6 +536,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#oleo-comestivel` | 1 |
 | `#oleo-lubrificante` | 8 |
 | `#oleo-soja` | 1 |
+| `#oleos-e-graxas` | 1 |
 | `#oleos-graxas` | 6 |
 | `#olfatometria` | 1 |
 | `#opacidade` | 1 |
@@ -594,7 +596,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pesquisa-mineral` | 5 |
 | `#pesquisa-sismica` | 1 |
 | `#petroleo` | 8 |
-| `#petroleo-gas` | 2 |
+| `#petroleo-gas` | 3 |
 | `#pev` | 4 |
 | `#pfnm` | 1 |
 | `#pgr` | 17 |
@@ -631,7 +633,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#plano-suprimento-sustentavel` | 1 |
 | `#planta-medicinal` | 1 |
 | `#plantio-florestal` | 3 |
-| `#plataforma-petroleo` | 2 |
+| `#plataforma-petroleo` | 3 |
 | `#pma` | 3 |
 | `#pmgirs` | 7 |
 | `#pncp` | 1 |
@@ -927,4 +929,5 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#xisto` | 1 |
 | `#zona-amortecimento` | 17 |
 | `#zona-costeira` | 10 |
+| `#zona-de-mistura` | 1 |
 | `#zoneamento` | 69 |

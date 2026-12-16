@@ -29174,6 +29174,28 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-393-2007",
+"norma": "Resolução CONAMA nº 393/2007",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2007,
+"ementa": "Dispõe sobre o descarte contínuo de água de processo ou de produção em plataformas marítimas de petróleo e gás natural, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"água de processo ou de produção ou água produzida": "art2_cpt_inc1",
+"área ecologicamente sensível": "art2_cpt_inc2",
+"condições de descarte": "art2_cpt_inc3",
+"descarte contínuo": "art2_cpt_inc4",
+"ensaios ecotoxicológicos": "art2_cpt_inc5",
+"monitoramento": "art2_cpt_inc6",
+"padrão de emissão": "art2_cpt_inc7",
+"plataforma": "art2_cpt_inc8",
+"zona de mistura": "art2_cpt_inc9"
+}
+},
+{
 "arquivo": "resolucao-conama-396-2008",
 "norma": "Resolução CONAMA nº 396/2008",
 "tipo": "resolucao",

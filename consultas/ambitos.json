@@ -1843,6 +1843,7 @@
   "resolucao-conama-16-1995": ["poluicao veicular", "proconve", "veiculo automotor", "motor diesel", "opacidade", "fumaca preta", "emissao veicular"],
   "resolucao-conama-17-1995": ["ruido de veiculo", "poluicao sonora de veiculo", "veiculo automotor", "encarrocamento", "proconve"],
   "resolucao-conama-315-2002": ["poluicao veicular", "proconve", "veiculo automotor", "veiculo leve", "veiculo pesado", "motor diesel", "emissao veicular", "autodiagnose", "fator de deterioracao"],
-  "resolucao-conama-414-2009": ["poluicao veicular", "proconve", "veiculo automotor", "emissao veicular"]
+  "resolucao-conama-414-2009": ["poluicao veicular", "proconve", "veiculo automotor", "emissao veicular"],
+  "resolucao-conama-393-2007": ["petroleo e gas", "plataforma maritima", "agua produzida", "efluente de plataforma", "descarte no mar", "poluicao marinha"]
  }
 }
