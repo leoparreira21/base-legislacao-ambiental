@@ -37,10 +37,6 @@ sha256_md_historico: "c200aa779efce92e36ed466dcfe9f245e730b03ae7b4700b97287c15f3
 
 > **Ementa:** Dá nova redação ao inciso XXIX do art. 7º e revoga o art. 233 da Constituição Federal.
 
-**EMENDA CONSTITUCIONAL Nº 28.**
-
-***Dá nova redação ao inciso XXIX do art. 7º e revoga o art. 233 da Constituição Federal.***
-
 **AS MESAS DA CÂMARA DOS DEPUTADOS E DO SENADO FEDERAL**, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

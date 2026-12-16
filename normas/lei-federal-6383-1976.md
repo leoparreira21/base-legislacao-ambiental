@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre o processo discriminatório de terras devolutas da União, e dá outras providências.
 
-**LEI Nº 6.383, DE 7 DE DEZEMBRO DE 1976**
-
-Dispõe sobre o processo discriminatório de terras devolutas da União, e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA:**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

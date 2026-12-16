@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 7.019, de 31 de agosto de 1982 {#lei-federal-7019-1982}
 
-> **Ementa:** Altera o Código de Processo Civil, para simplificar o   processo de homologação judicial da partilha amigável e da partilha de bens de   pequeno valor.
-
-LEI Nº 7.019, de 31 de agosto de 1982.
-
-Altera o Código de Processo Civil, para simplificar o processo de homologação judicial da partilha amigável e da partilha de bens de pequeno valor.
+> **Ementa:** Altera o Código de Processo Civil, para simplificar o processo de homologação judicial da partilha amigável e da partilha de bens de pequeno valor.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 10.586, de 18 de dezembro de 2020 {#decreto-federal-10586-2020}
 
-> **Ementa:** Regulamenta a Lei nº 10.711, de 5 de agosto de 2003, que dispõe sobre o Sistema Nacional de Sementes e Mudas.
-
-DECRETO Nº 10.586, DE 18 DE DEZEMBRO DE 2020
-
-Regulamenta a [[lei-federal-10711-2003|Lei nº 10.711, de 5 de agosto de 2003]], que dispõe sobre o Sistema Nacional de Sementes e Mudas.
+> **Ementa:** Regulamenta a [[lei-federal-10711-2003|Lei nº 10.711, de 5 de agosto de 2003]], que dispõe sobre o Sistema Nacional de Sementes e Mudas.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, **caput**, inciso IV, da Constituição, e tendo em vista o disposto no art. 50 da [[lei-federal-10711-2003|Lei nº 10.711, de 5 de agosto de 2003]],
 

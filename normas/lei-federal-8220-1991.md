@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.220, de 4 de setembro de 1991 {#lei-federal-8220-1991}
 
-> **Ementa:** Dispõe sobre a obrigatoriedade de abertura de concurso   de projetos arquitetônicos para edifícios públicos do governo federal e dá   outras providências.
+> **Ementa:** Dispõe sobre a obrigatoriedade de abertura de concurso de projetos arquitetônicos para edifícios públicos do governo federal e dá outras providências.
 
 1
-
-LEI Nº. 8.220, DE 4 DE SETEMBRO DE 1991
-
-Dispõe sobre a obrigatoriedade de abertura de concurso de projetos arquitetônicos para edifícios públicos do governo federal e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 2.004, de 3 de outubro de 1953 {#lei-federal-2004-1953}
 
-> **Ementa:** Dispõe sôbre a Política Nacional do Petróleo e define as atribuições do Conselho Nacional do Petróleo, institui a Sociedade por ações Petróleo Brasileiro Sociedade Anônima, e dá outras providências.
-
-LEI N. 2.004 – DE 3 DE OUTUBRO DE 1953
-
-DISPÕE SÔBRE A POLÍTICA NACIONAL DO PETRÓLEO E DEFINE AS ATRIBUIÇÕES DO CONSELHO NACIONAL DO PETRÓLEO, INSTITUI A SOCIEDADE ANÔNIMA, E DÁ OUTRAS PROVIDÊNCIAS.
+> **Ementa:** DISPÕE SÔBRE A POLÍTICA NACIONAL DO PETRÓLEO E DEFINE AS ATRIBUIÇÕES DO CONSELHO NACIONAL DO PETRÓLEO, INSTITUI A SOCIEDADE ANÔNIMA, E DÁ OUTRAS PROVIDÊNCIAS.
 
 O Presidente da República:
 

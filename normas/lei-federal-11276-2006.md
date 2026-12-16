@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.276, de 7 de fevereiro de 2006 {#lei-federal-11276-2006}
 
-> **Ementa:** Altera os arts. 504, 506, 515 e 518 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, relativamente à forma de interposição de recursos, ao saneamento de nulidades processuais, ao recebimento de recurso de apelação e a outras questões.
-
-**LEI Nº 11.276, DE 7 DE FEVEREIRO DE 2006.**
-
-***Altera* os *arts. 504, 506, 515 e 518 da Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, relativamente à forma de interposição de recursos, ao saneamento de nulidades processuais, ao recebimento de recurso de apelação e a outras questões.***
+> **Ementa:** ***Altera* os *arts. 504, 506, 515 e 518 da Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, relativamente à forma de interposição de recursos, ao saneamento de nulidades processuais, ao recebimento de recurso de apelação e a outras questões.***
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

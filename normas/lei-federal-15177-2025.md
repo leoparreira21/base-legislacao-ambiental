@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.177, de 23 de julho de 2025 {#lei-federal-15177-2025}
 
-> **Ementa:** Estabelece a obrigatoriedade de reserva mínima de participação de mulheres em conselhos de administração das sociedades empresárias que especifica; e altera a Lei nº 6.404, de 15 de dezembro de 1976 (Lei das Sociedades Anônimas), e a Lei nº 13.303, de 30 de junho de 2016 (Lei de Responsabilidade das Estatais).
-
-LEI Nº 15.177, DE 23 DE JULHO DE 2025
-
-Estabelece a obrigatoriedade de reserva mínima de participação de mulheres em conselhos de administração das sociedades empresárias que especifica; e altera a [[lei-federal-6404-1976|Lei nº 6.404, de 15 de dezembro de 1976]] (Lei das Sociedades Anônimas), e a [[lei-federal-13303-2016|Lei nº 13.303, de 30 de junho de 2016]] (Lei de Responsabilidade das Estatais).
+> **Ementa:** Estabelece a obrigatoriedade de reserva mínima de participação de mulheres em conselhos de administração das sociedades empresárias que especifica; e altera a [[lei-federal-6404-1976|Lei nº 6.404, de 15 de dezembro de 1976]] (Lei das Sociedades Anônimas), e a [[lei-federal-13303-2016|Lei nº 13.303, de 30 de junho de 2016]] (Lei de Responsabilidade das Estatais).
 
 **O PRESIDENTE DA REPÚBLICA**
 

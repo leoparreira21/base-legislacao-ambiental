@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 11.430, de 8 de março de 2023 {#decreto-federal-11430-2023}
 
-> **Ementa:** Regulamenta a Lei nº 14.133, de 1º de abril de 2021, para dispor sobre a exigência, em contratações públicas, de percentual mínimo de mão de obra constituída por mulheres vítimas de violência doméstica e sobre a utilização do desenvolvimento, pelo licitante, de ações de equidade entre mulheres e homens no ambiente de trabalho como critério de desempate em licitações, no âmbito da administração pública federal direta, autárquica e fundacional.
-
-DECRETO Nº 11.430, DE 8 DE MARÇO DE 2023
-
-Regulamenta a [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]], para dispor sobre a exigência, em contratações públicas, de percentual mínimo de mão de obra constituída por mulheres vítimas de violência doméstica e sobre a utilização do desenvolvimento, pelo licitante, de ações de equidade entre mulheres e homens no ambiente de trabalho como critério de desempate em licitações, no âmbito da administração pública federal direta, autárquica e fundacional.
+> **Ementa:** Regulamenta a [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]], para dispor sobre a exigência, em contratações públicas, de percentual mínimo de mão de obra constituída por mulheres vítimas de violência doméstica e sobre a utilização do desenvolvimento, pelo licitante, de ações de equidade entre mulheres e homens no ambiente de trabalho como critério de desempate em licitações, no âmbito da administração pública federal direta, autárquica e fundacional.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, **caput**, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto no art. 25, § 9º, inciso I, e no art. 60, **caput**, inciso III, da [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]], e no art. 4º da [[lei-federal-12288-2010|Lei nº 12.288, de 20 de julho de 2010]],
 

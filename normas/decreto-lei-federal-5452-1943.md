@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Aprova a Consolidação das Leis do Trabalho.
 
-**DECRETO-LEI Nº 5.452, DE 1º DE MAIO DE 1943**
-
-Aprova a Consolidação das Leis do Trabalho.
-
 **O PRESIDENTE DA REPÚBLICA**, usando da atribuição que lhe confere o art. 180 da Constituição,
 
 DECRETA:

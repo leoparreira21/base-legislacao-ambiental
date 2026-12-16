@@ -32,10 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Dispõe sobre a cessão de uso de espaços físicos em corpos d'água de domínio da União para a prática da aquicultura.
 
-DECRETO Nº 10.576, DE 14 DE DEZEMBRO DE 2020
-
-Dispõe sobre a cessão de uso de espaços físicos em corpos d'água de domínio da União para a prática da aquicultura.
-
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, **caput**, inciso IV, da Constituição, e tendo em vista o disposto na [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], na [[lei-federal-9433-1997|Lei nº 9.433, de 8 de janeiro de 1997]], na [[lei-federal-9636-1998|Lei nº 9.636, de 15 de maio de 1998]], na [[lei-federal-9984-2000|Lei nº 9.984, de 17 de julho de 2000]], e na [[lei-federal-11959-2009|Lei nº 11.959, de 29 de junho de 2009]],
 
 **DECRETA:**

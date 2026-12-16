@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 5.870, de 26 de março de 1973 {#lei-federal-5870-1973}
 
-> **Ementa:** Acrescenta alínea ao artigo 26, da Lei nº ;4.771, de 15 de setembro de 1965, que institui o novo Código Florestal.
-
-LEI N. 5.870 – DE 26 DE MARÇO DE 1973
-
-Acrescenta alínea ao artigo 26 da Lei nº 4.771, de 15 de setembro 1965, que institui o novo Código Florestal
+> **Ementa:** Acrescenta alínea ao artigo 26 da Lei nº 4.771, de 15 de setembro 1965, que institui o novo Código Florestal
 
 O Presidente da Republica
 

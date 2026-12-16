@@ -36,11 +36,7 @@ sha256_md_historico: "9ffb1d152038ad44101fbcd04963b374b971bf84c966dce683d3b6ddc4
 
 # Medida Provisória nº 571, de 25 de maio de 2012 {#medida-provisoria-571-2012}
 
-> **Ementa:** Altera a Lei nº 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, e a Medida Provisória nº 2.166-67, de 24 de agosto de 2001.
-
-**MEDIDA PROVISÓRIA No- 571, DE 25 DE MAIO DE 2012**
-
-***Altera a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], que dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, e a [[medida-provisoria-2166-67-2001|Medida Provisória nº 2.166-67, de 24 de agosto de 2001]].***
+> **Ementa:** Altera a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], que dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, e a [[medida-provisoria-2166-67-2001|Medida Provisória nº 2.166-67, de 24 de agosto de 2001]].
 
 **A PRESIDENTA DA REPÚBLICA,** no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

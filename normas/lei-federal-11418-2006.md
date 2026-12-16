@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.418, de 19 de dezembro de 2006 {#lei-federal-11418-2006}
 
-> **Ementa:** Acrescenta à Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, dispositivos que regulamentam o § 3º do art. 102 da Constituição Federal.
-
-**LEI Nº 11.418, DE 19 DE DEZEMBRO DE 2006.**
-
-***Acrescenta à Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, dispositivos que regulamentam o § 3o do art. 102 da Constituição Federal.***
+> **Ementa:** Acrescenta à Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, dispositivos que regulamentam o § 3o do art. 102 da Constituição Federal.
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

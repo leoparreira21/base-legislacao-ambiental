@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.088, de 6 de janeiro de 2025 {#lei-federal-15088-2025}
 
-> **Ementa:** Altera a Lei nº 12.305, de 2 de agosto de 2010 (Lei de Resíduos Sólidos), para proibir a importação de resíduos sólidos e de rejeitos, ressalvados os casos que especifica.
-
-LEI Nº 15.088, DE 6 DE JANEIRO DE 2025
-
-Altera a [[lei-federal-12305-2010|Lei nº 12.305, de 2 de agosto de 2010]] (Lei de Resíduos Sólidos), para proibir a importação de resíduos sólidos e de rejeitos, ressalvados os casos que especifica.
+> **Ementa:** Altera a [[lei-federal-12305-2010|Lei nº 12.305, de 2 de agosto de 2010]] (Lei de Resíduos Sólidos), para proibir a importação de resíduos sólidos e de rejeitos, ressalvados os casos que especifica.
 
 **O PRESIDENTE DA REPÚBLICA**
 

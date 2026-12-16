@@ -33,11 +33,7 @@ baixado_em: 2026-10-20
 
 # Decreto Federal nº 88.821, de 6 de outubro de 1983 {#decreto-federal-88821-1983}
 
-> **Ementa:** APROVA O REGULAMENTO PARA A EXECUÇÃO DO SERVIÇO DE TRANSPORTE RODOVIARIO DE CARGAS OU PRODUTOS PERIGOSOS, E DA OUTRAS PROVIDENCIAS.
-
-**Decreto nº 88.821, de 06 de outubro de 1983**
-
-***Aprova o Regulamento para a execução do serviço de transporte rodoviário de cargas ou produtos perigosos, e dá outras providências***
+> **Ementa:** Aprova o Regulamento para a execução do serviço de transporte rodoviário de cargas ou produtos perigosos, e dá outras providências
 
 **O Presidente da República**, no uso das atribuições que lhe confere o art. 81, item III, da Constituição, e o disposto na [[lei-federal-7092-1983|Lei nº 7.092, de 19 de abril de 1983]], e no Decreto-lei nº 2.063, de 06 de outubro de 1983,
 

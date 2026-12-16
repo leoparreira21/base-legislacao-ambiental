@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 3.179, de 21 de setembro de 1999 {#decreto-federal-3179-1999}
 
-> **Ementa:** DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE, E DA OUTRAS PROVIDENCIAS.
-
-DECRETO Nº 3.179, DE 21 DE SETEMBRO DE 1999.
-
-Dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente, e dá outras providências.
+> **Ementa:** Dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto no Capítulo VI da [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], nos §§ 2º e 3º do art. 16, nos arts. 19 e 27 e nos §§ 1º e 2º do art. 44 da [[lei-federal-4771-1965|Lei nº 4.771, de 15 de setembro de 1965]], nos arts.2º, 3º, 14 e 17 da [[lei-federal-5197-1967|Lei nº 5.197, de 3 de janeiro de 1967]], no inciso IV do art. 14 e no inciso II do art. 17 da [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], no art. 1º da Lei Nº 7.643, de 18 de dezembro de 1987, no art. 1º da [[lei-federal-7679-1988|Lei nº 7.679, de 23 de novembro de 1988]], no § 2º do art. 3º e no art. 8º da [[lei-federal-7802-1989|Lei nº 7.802, de 11 de julho de 1989]], nos arts. 4º, 5º, 6º e 13 da [[lei-federal-8723-1993|Lei nº 8.723, de 28 de outubro de 1993]], e nos arts. 11, 34 e 46 do [[decreto-lei-federal-221-1967|Decreto-Lei nº 221, de 28 de fevereiro de 1967]],
 

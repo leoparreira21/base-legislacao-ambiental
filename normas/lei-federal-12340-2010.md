@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.340, de 1º de dezembro de 2010 {#lei-federal-12340-2010}
 
-> **Ementa:** Dispõe sobre as transferências de recursos da União aos órgãos e entidades dos Estados, Distrito Federal e Municípios para a execução de ações de prevenção em áreas de risco de desastres e de resposta e de recuperação em áreas atingidas por desastres e sobre o Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil; e dá outras providências.
-
-**LEI Nº 12.340, DE 1º DE DEZEMBRO DE 2010**
-
-Dispõe sobre as transferências de recursos da União aos órgãos e entidades dos Estados, Distrito Federal e Municípios para a execução de ações de prevenção em áreas de risco de desastres e de resposta e de recuperação em áreas atingidas por desastres e sobre o Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil; e dá outras providências *(Ementa com redação dada pela Medida provisória nº 631, de 24/12/2013, convertida na Lei nº 12.983, de 2/6/2014*
+> **Ementa:** Dispõe sobre as transferências de recursos da União aos órgãos e entidades dos Estados, Distrito Federal e Municípios para a execução de ações de prevenção em áreas de risco de desastres e de resposta e de recuperação em áreas atingidas por desastres e sobre o Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil; e dá outras providências *(Ementa com redação dada pela Medida provisória nº 631, de 24/12/2013, convertida na Lei nº 12.983, de 2/6/2014*
 
 **O PRESIDENTE DA REPÚBLICA**
 

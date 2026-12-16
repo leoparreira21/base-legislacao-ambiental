@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre o regime de concessão e permissão da prestação de serviços públicos previsto no art. 175 da Constituição Federal, e dá outras providências.
 
-LEI Nº 8.987, DE 13 DE FEVEREIRO DE 1995
-
-Dispõe sobre o regime de concessão e permissão da prestação de serviços públicos previsto no art. 175 da Constituição Federal, e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

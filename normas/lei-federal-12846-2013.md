@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a responsabilização administrativa e civil de pessoas jurídicas pela prática de atos contra a administração pública, nacional ou estrangeira, e dá outras providências.
 
-**LEI Nº 12.846, DE 1º DE AGOSTO DE 2013**
-
-Dispõe sobre a responsabilização administrativa e civil de pessoas jurídicas pela prática de atos contra a administração pública, nacional ou estrangeira, e dá outras providências.
-
 **A PRESIDENTA DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

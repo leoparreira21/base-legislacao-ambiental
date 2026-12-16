@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.038, de 28 de maio de 1990 {#lei-federal-8038-1990}
 
-> **Ementa:** Institui normas procedimentais para processos que especifica, perante o Superior Tribunal de Justiça e o Supremo Tribunal Federal.
-
-**LEI Nº 8.038, DE 28 DE MAIO DE 1990**
-
-Institui normas procedimentais para os processos que especifica, perante o Superior Tribunal de Justiça e o Supremo Tribunal Federal.
+> **Ementa:** Institui normas procedimentais para os processos que especifica, perante o Superior Tribunal de Justiça e o Supremo Tribunal Federal.
 
 **O PRESIDENTE DA REPÚBLICA**
 

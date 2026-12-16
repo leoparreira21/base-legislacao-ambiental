@@ -37,10 +37,6 @@ sha256_md_historico: "0d9510ce9c32ea1dad6a5f1552355ec4bb97e68875e450848c3fd430bc
 
 > **Ementa:** Dispõe sobre o regime constitucional dos militares.
 
-**EMENDA CONSTITUCIONAL Nº 18**
-
-*Dispõe sobre o regime constitucional dos militares.*
-
 As Mesas da **CÂMARA DOS DEPUTADOS** e do SENADO FEDERAL, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

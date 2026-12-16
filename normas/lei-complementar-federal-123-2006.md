@@ -30,15 +30,11 @@ baixado_em: 2026-10-13
 
 # Lei Complementar Federal nº 123, de 14 de dezembro de 2006 {#lei-complementar-federal-123-2006}
 
-> **Ementa:** Institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte; altera dispositivos das Leis nºs 8.212 e 8.213, ambas de 24 de julho de 1991, da Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, da Lei nº 10.189, de 14 de fevereiro de 2001, da Lei Complementar nº 63, de 11 de janeiro de 1990; e revoga as Leis nºs 9.317, de 5 de dezembro de 1996, e 9.841, de 5 de outubro de 1999.
-
-**LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006**
+> **Ementa:** Institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte; altera dispositivos das Leis nº 8.212 e 8.213, ambas de 24 de julho de 1991, da Consolidação das Leis do Trabalho - CLT, aprovada pelo [[decreto-lei-federal-5452-1943|Decreto-Lei nº 5.452, de 1º de maio de 1943]], da [[lei-federal-10189-2001|Lei nº 10.189, de 14 de fevereiro de 2001]], da [[lei-complementar-federal-63-1990|Lei Complementar nº 63, de 11 de janeiro de 1990]]; e revoga as Leis nº 9.317, de 5 de dezembro de 1996, e 9.841, de 5 de outubro de 1999.
 
 *(Republicada no DOU de 6/3/2012 em atendimento ao disposto no art. 5º da*
 
 *[[lei-complementar-federal-139-2011|Lei Complementar nº 139, de 10 de novembro de 2011]])*
-
-Institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte; altera dispositivos das Leis nº 8.212 e 8.213, ambas de 24 de julho de 1991, da Consolidação das Leis do Trabalho - CLT, aprovada pelo [[decreto-lei-federal-5452-1943|Decreto-Lei nº 5.452, de 1º de maio de 1943]], da [[lei-federal-10189-2001|Lei nº 10.189, de 14 de fevereiro de 2001]], da [[lei-complementar-federal-63-1990|Lei Complementar nº 63, de 11 de janeiro de 1990]]; e revoga as Leis nº 9.317, de 5 de dezembro de 1996, e 9.841, de 5 de outubro de 1999.
 
 **O PRESIDENTE DA REPÚBLICA**,
 

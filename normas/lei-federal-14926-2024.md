@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.926, de 17 de julho de 2024 {#lei-federal-14926-2024}
 
-> **Ementa:** Altera a Lei nº 9.795, de 27 de abril de 1999, para assegurar atenção às mudanças do clima, à proteção da biodiversidade e aos riscos e vulnerabilidades a desastres socioambientais no âmbito da Política Nacional de Educação Ambiental.
-
-LEI Nº 14.926, DE 17 DE JULHO DE 2024
-
-Altera a [[lei-federal-9795-1999|Lei nº 9.795, de 27 de abril de 1999]], para assegurar atenção às mudanças do clima, à proteção da biodiversidade e aos riscos e vulnerabilidades a desastres socioambientais no âmbito da Política Nacional de Educação Ambiental.
+> **Ementa:** Altera a [[lei-federal-9795-1999|Lei nº 9.795, de 27 de abril de 1999]], para assegurar atenção às mudanças do clima, à proteção da biodiversidade e aos riscos e vulnerabilidades a desastres socioambientais no âmbito da Política Nacional de Educação Ambiental.
 
 **O PRESIDENTE DA REPÚBLICA**
 

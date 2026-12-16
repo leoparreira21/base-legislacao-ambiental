@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Complementar Federal nº 198, de 28 de junho de 2023 {#lei-complementar-federal-198-2023}
 
-> **Ementa:** Altera a Lei Complementar nº 91, de 22 de dezembro de 1997, para manter os coeficientes do Fundo de Participação dos Municípios (FPM) de Municípios com redução populacional aferida em censo demográfico, aplicando redutor financeiro sobre eventuais ganhos, na forma e no prazo que especifica; e altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos).
-
-LEI COMPLEMENTAR Nº 198, DE 28 DE JUNHO DE 2023
-
-Altera a [[lei-complementar-federal-91-1997|Lei Complementar nº 91, de 22 de dezembro de 1997]], para manter os coeficientes do Fundo de Participação dos Municípios (FPM) de Municípios com redução populacional aferida em censo demográfico, aplicando redutor financeiro sobre eventuais ganhos, na forma e no prazo que especifica; e altera a [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]] (Lei de Licitações e Contratos Administrativos).
+> **Ementa:** Altera a [[lei-complementar-federal-91-1997|Lei Complementar nº 91, de 22 de dezembro de 1997]], para manter os coeficientes do Fundo de Participação dos Municípios (FPM) de Municípios com redução populacional aferida em censo demográfico, aplicando redutor financeiro sobre eventuais ganhos, na forma e no prazo que especifica; e altera a [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]] (Lei de Licitações e Contratos Administrativos).
 
 **O PRESIDENTE DA REPÚBLICA**
 

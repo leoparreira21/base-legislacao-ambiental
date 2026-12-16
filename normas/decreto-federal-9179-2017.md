@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 9.179, de 23 de outubro de 2017 {#decreto-federal-9179-2017}
 
-> **Ementa:** Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações, para dispor sobre conversão de multas.
-
-DECRETO Nº 9.179, DE 23 DE OUTUBRO DE 2017
-
-Altera o [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações, para dispor sobre conversão de multas.
+> **Ementa:** Altera o [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações, para dispor sobre conversão de multas.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, **caput**, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto no art. 72, § 4º, da [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]],
 

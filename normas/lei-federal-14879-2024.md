@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.879, de 4 de junho de 2024 {#lei-federal-14879-2024}
 
-> **Ementa:** Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para estabelecer que a eleição de foro deve guardar pertinência com o domicílio das partes ou com o local da obrigação e que o ajuizamento de ação em juízo aleatório constitui prática abusiva, passível de declinação de competência de ofício.
-
-LEI Nº 14.879, DE 4 DE JUNHO DE 2024
-
-Altera a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), para estabelecer que a eleição de foro deve guardar pertinência com o domicílio das partes ou com o local da obrigação e que o ajuizamento de ação em juízo aleatório constitui prática abusiva, passível de declinação de competência de ofício.
+> **Ementa:** Altera a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), para estabelecer que a eleição de foro deve guardar pertinência com o domicílio das partes ou com o local da obrigação e que o ajuizamento de ação em juízo aleatório constitui prática abusiva, passível de declinação de competência de ofício.
 
 **O PRESIDENTE DA REPÚBLICA**
 

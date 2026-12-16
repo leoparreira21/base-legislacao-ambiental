@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 1.060, de 5 de fevereiro de 1950 {#lei-federal-1060-1950}
 
-> **Ementa:** Estabelece normas para a concessão de assistência judiciária aos necessitados.
-
-**LEI Nº 1.060, DE 5 DE FEVEREIRO DE 1950**
-
-Estabelece normas para a concessão de assistência judiciária aos Necessitados.
+> **Ementa:** Estabelece normas para a concessão de assistência judiciária aos Necessitados.
 
 **O PRESIDENTE DA REPÚBLICA,**
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.256, de 4 de fevereiro de 2016 {#lei-federal-13256-2016}
 
-> **Ementa:** Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para disciplinar o processo e o julgamento do recurso extraordinário e do recurso especial, e dá outras providências.
-
-LEI Nº 13.256, DE 4 DE FEVEREIRO DE 2016
-
-Altera a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), para disciplinar o processo e o julgamento do recurso extraordinário e do recurso especial, e dá outras providências.
+> **Ementa:** Altera a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), para disciplinar o processo e o julgamento do recurso extraordinário e do recurso especial, e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**
 

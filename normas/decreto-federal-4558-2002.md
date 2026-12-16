@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 4.558, de 30 de dezembro de 2002 {#decreto-federal-4558-2002}
 
-> **Ementa:** DISPÕE SOBRE A DELIMITAÇÃO DAS AREAS DOS PORTOS ORGANIZADOS DE PARANAGUA E ANTONINA, NO ESTADO DO PARANA.
-
-**DECRETO N. 4.558 – DE 30 DE DEZEMBRO DE 2002**
-
-***Dispõe sobre a delimitação das áreas dos Portos Organizados de Paranaguá e Antonina, no Estado do Paraná.***
+> **Ementa:** Dispõe sobre a delimitação das áreas dos Portos Organizados de Paranaguá e Antonina, no Estado do Paraná.
 
 **O PRESIDENTE DA REPÚBLICA,** no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto no art. 5º da [[medida-provisoria-2217-3-2001|Medida Provisória nº 2.217-3, de 4 de setembro de 2001]],
 

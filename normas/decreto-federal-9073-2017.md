@@ -32,10 +32,6 @@ baixado_em: 2026-10-16
 
 > **Ementa:** Promulga o Acordo de Paris sob a Convenção-Quadro das Nações Unidas sobre Mudança do Clima, celebrado em Paris, em 12 de dezembro de 2015, e firmado em Nova Iorque, em 22 de abril de 2016.
 
-DECRETO Nº 9.073, DE 5 DE JUNHO DE 2017
-
-Promulga o Acordo de Paris sob a Convenção-Quadro das Nações Unidas sobre Mudança do Clima, celebrado em Paris, em 12 de dezembro de 2015, e firmado em Nova Iorque, em 22 de abril de 2016.
-
 **O PRESIDENTE DA REPÚBLICA,** no uso da atribuição que lhe confere o art. 84, **caput**, inciso IV, da Constituição, e
 
 Considerando que a República Federativa do Brasil celebrou o Acordo de Paris sob a Convenção-Quadro das Nações Unidas sobre Mudança do Clima, em Paris, em 12 de dezembro de 2015, e o firmou em Nova Iorque, em 22 de abril de 2016;

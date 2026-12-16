@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.341, de 18 de maio de 2022 {#lei-federal-14341-2022}
 
-> **Ementa:** Dispõe sobre a Associação de Representação de Municípios; e altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
-
-LEI Nº 14.341, DE 18 DE MAIO DE 2022
-
-Dispõe sobre a Associação de Representação de Municípios; e altera a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil).
+> **Ementa:** Dispõe sobre a Associação de Representação de Municípios; e altera a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil).
 
 **O PRESIDENTE DA REPÚBLICA**
 

@@ -34,10 +34,6 @@ sha256_md_historico: "fb81386dee884fd07f408eef9dffc7b45b5e4b5dadbf126181ad50530c
 
 > **Ementa:** Outorga competência à União, para instituir contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira.
 
-EMENDA CONSTITUCIONAL N° 12
-
-Outorga competência à União, para instituir contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, promulgam, nos termos do § 3° do art. 60 da Constituição Federal, a seguinte Emenda ao texto constitucional:
 
 ###### Artigo único {#art1u}

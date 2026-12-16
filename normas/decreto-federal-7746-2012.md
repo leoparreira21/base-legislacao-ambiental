@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.746, de 5 de junho de 2012 {#decreto-federal-7746-2012}
 
-> **Ementa:** REGULAMENTA O ARTIGO 3 DA LEI  8.666, DE 21 DE JUNHO DE 1993, PARA ESTABELECER CRITERIOS, PRATICAS E DIRETRIZES PARA A PROMOÇÃO  DO DESENVOLVIMENTO NACIONAL SUSTENTAVEL  NAS CONTRATAÇÕES REALIZADAS PELA ADMINISTRAÇÃO  PUBLICA FEDERAL, E INSTITUI A COMISSÃO INTERMINISTERIAL DE SUSTENTABILIDADE NA ADMINISTRAÇÃO  PUBLICA - CISAP.
-
-**DECRETO Nº 7.746, DE 5 DE JUNHO DE 2012**
-
-***Regulamenta o art. 3o da Lei no 8.666, de 21 de junho de 1993, para estabelecer critérios, práticas e diretrizes para a promoção do desenvolvimento nacional sustentável nas contratações realizadas pela administração pública federal, e institui a Comissão Interministerial de Sustentabilidade na Administração Pública - CISAP.***
+> **Ementa:** Regulamenta o art. 3o da Lei no 8.666, de 21 de junho de 1993, para estabelecer critérios, práticas e diretrizes para a promoção do desenvolvimento nacional sustentável nas contratações realizadas pela administração pública federal, e institui a Comissão Interministerial de Sustentabilidade na Administração Pública - CISAP.
 
 **A PRESIDENTA DA REPÚBLICA,** no uso das atribuições que lhe confere o art. 84, caput, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto no art. 3o da Lei no 8.666, de 21 de junho de 1993,
 

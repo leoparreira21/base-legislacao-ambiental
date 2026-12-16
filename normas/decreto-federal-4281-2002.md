@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 4.281, de 25 de junho de 2002 {#decreto-federal-4281-2002}
 
-> **Ementa:** REGULAMENTA A LEI 9.795, DE 27 DE ABRIL DE 1999, QUE INSTITUI A POLITICA NACIONAL DE EDUCAÇÃO AMBIENTAL, E DA OUTRAS PROVIDENCIAS.
-
-DECRETO Nº 4.281, DE 25 DE JUNHO DE 2002
-
-Regulamenta a [[lei-federal-9795-1999|Lei nº 9.795, de 27 de abril de 1999]], que institui a Política Nacional de Educação Ambiental, e dá outras providências.
+> **Ementa:** Regulamenta a [[lei-federal-9795-1999|Lei nº 9.795, de 27 de abril de 1999]], que institui a Política Nacional de Educação Ambiental, e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto na [[lei-federal-9795-1999|Lei nº 9.795, de 27 de abril de 1999]],
 

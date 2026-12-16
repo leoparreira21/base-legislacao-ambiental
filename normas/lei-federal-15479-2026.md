@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.479, de 29 de julho de 2026 {#lei-federal-15479-2026}
 
-> **Ementa:** Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para dispor sobre a transferência automática do montante da prestação alimentícia.
-
-LEI Nº 15.479, DE 29 DE JULHO DE 2026
-
-Altera a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), para dispor sobre a transferência automática do montante da prestação alimentícia.
+> **Ementa:** Altera a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), para dispor sobre a transferência automática do montante da prestação alimentícia.
 
 **O PRESIDENTE DA REPÚBLICA**
 

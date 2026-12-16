@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 4.954, de 14 de janeiro de 2004 {#decreto-federal-4954-2004}
 
-> **Ementa:** APROVA O REGULAMENTO DA LEI 6.894, DE 16 DE DEZEMBRO DE 1980, QUE DISPÕE SOBRE A INSPEÇÃO E FISCALIZAÇÃO DA PRODUÇÃO E DO COMERCIO DE FERTILIZANTES, CORRETIVOS, INOCULANTES OU BIOFERTILIZANTES DESTINADOS A AGRICULTURA, E DA OUTRAS PROVIDENCIAS.
-
-DECRETO Nº 4.954, DE 14 DE JANEIRO DE 2004.
-
-Aprova o Regulamento da [[lei-federal-6894-1980|Lei nº 6.894, de 16 de dezembro de 1980]], que dispõe sobre a inspeção e fiscalização da produção e do comércio de fertilizantes, corretivos, inoculantes ou biofertilizantes destinados à agricultura, e dá outras providências.
+> **Ementa:** Aprova o Regulamento da [[lei-federal-6894-1980|Lei nº 6.894, de 16 de dezembro de 1980]], que dispõe sobre a inspeção e fiscalização da produção e do comércio de fertilizantes, corretivos, inoculantes ou biofertilizantes destinados à agricultura, e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o Art. 84, inciso IV, da Constituição, e tendo em vista o disposto na [[lei-federal-6894-1980|Lei nº 6.894, de 16 de dezembro de 1980]],
 

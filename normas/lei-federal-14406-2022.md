@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.406, de 12 de julho de 2022 {#lei-federal-14406-2022}
 
-> **Ementa:** Altera a Lei nº 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa, e o Decreto-Lei nº 917, de 8 de outubro de 1969, que dispõe sobre o emprego da aviação agrícola no País, para incluir o uso da aviação agrícola nas diretrizes e políticas governamentais de combate a incêndios florestais.
-
-LEI Nº 14.406, DE 12 DE JULHO DE 2022
-
-Altera a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], que dispõe sobre a proteção da vegetação nativa, e o [[decreto-lei-federal-917-1969|Decreto-Lei nº 917, de 8 de outubro de 1969]], que dispõe sobre o emprego da aviação agrícola no País, para incluir o uso da aviação agrícola nas diretrizes e políticas governamentais de combate a incêndios florestais.
+> **Ementa:** Altera a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], que dispõe sobre a proteção da vegetação nativa, e o [[decreto-lei-federal-917-1969|Decreto-Lei nº 917, de 8 de outubro de 1969]], que dispõe sobre o emprego da aviação agrícola no País, para incluir o uso da aviação agrícola nas diretrizes e políticas governamentais de combate a incêndios florestais.
 
 **O PRESIDENTE DA REPÚBLICA**
 

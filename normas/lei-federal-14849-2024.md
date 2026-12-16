@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.849, de 2 de maio de 2024 {#lei-federal-14849-2024}
 
-> **Ementa:** Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para exigir análise de mobilidade urbana nos estudos prévios de impacto de vizinhança.
-
-LEI Nº 14.849, DE 2 DE MAIO DE 2024
-
-Altera a [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]] (Estatuto da Cidade), para exigir análise de mobilidade urbana nos estudos prévios de impacto de vizinhança.
+> **Ementa:** Altera a [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]] (Estatuto da Cidade), para exigir análise de mobilidade urbana nos estudos prévios de impacto de vizinhança.
 
 **O PRESIDENTE DA REPÚBLICA**
 

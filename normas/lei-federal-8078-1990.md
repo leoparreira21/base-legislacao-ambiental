@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a proteção do consumidor e dá outras providências.
 
-LEI Nº 8.078, DE 11 DE SETEMBRO DE 1990
-
-Dispõe sobre a proteção do consumidor e dá outras providências.
-
 O PRESIDENTE DA REPÚBLICA
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:

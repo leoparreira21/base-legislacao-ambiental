@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 4.339, de 22 de agosto de 2002 {#decreto-federal-4339-2002}
 
-> **Ementa:** INSTITUI PRINCIPIOS E DIRETRIZES PARA A IMPLEMENTAÇÃO DA POLITICA NACIONAL DA BIODIVERSIDADE.
-
-**DECRETO N. 4.339 – DE 22 DE AGOSTO DE 2002**
-
-***Institui princípios e diretrizes para implementação da Política Nacional da Biodiversidade.***
+> **Ementa:** Institui princípios e diretrizes para implementação da Política Nacional da Biodiversidade.
 
 O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o art. 84, inciso IV, da Constituição, e
 

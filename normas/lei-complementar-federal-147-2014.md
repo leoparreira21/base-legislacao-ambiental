@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Complementar Federal nº 147, de 7 de agosto de 2014 {#lei-complementar-federal-147-2014}
 
-> **Ementa:** Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, e as Leis nºs 5.889, de 8 de junho de 1973, 11.101, de 9 de fevereiro de 2005, 9.099, de 26 de setembro de 1995, 11.598, de 3 de dezembro de 2007, 8.934, de 18 de novembro de 1994, 10.406, de 10 de janeiro de 2002, e 8.666, de 21 de junho de 1993; e dá outras providências.
-
-**LEI COMPLEMENTAR Nº 147, DE 7 DE AGOSTO DE 2014**
-
-***Altera a [[lei-complementar-federal-123-2006|Lei Complementar nº 123, de 14 de dezembro de 2006]], e as Leis nº 5.889, de 8 de junho de 1973, 11.101, de 9 de fevereiro de 2005, 9.099, de 26 de setembro de 1995, 11.598, de 3 de dezembro de 2007, 8.934, de 18 de novembro de 1994, 10.406, de 10 de janeiro de 2002, e 8.666, de 21 de junho de 1993; e dá outras providências.***
+> **Ementa:** Altera a [[lei-complementar-federal-123-2006|Lei Complementar nº 123, de 14 de dezembro de 2006]], e as Leis nº 5.889, de 8 de junho de 1973, 11.101, de 9 de fevereiro de 2005, 9.099, de 26 de setembro de 1995, 11.598, de 3 de dezembro de 2007, 8.934, de 18 de novembro de 1994, 10.406, de 10 de janeiro de 2002, e 8.666, de 21 de junho de 1993; e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**
 

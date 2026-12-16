@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dá nova redação ao Decreto-Lei nº 1.985 (Código de Minas) de 29 de janeiro de 1940.
 
-DECRETO-LEI Nº 227, DE 28 DE FEVEREIRO DE 1967
-
-Dá nova redação ao Decreto-Lei nº 1.985 (Código de Minas) de 29 de janeiro de 1940.
-
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o artigo 9º, § 2º, do Ato Institucional nº 4, de 7 de dezembro de 1966 e
 
 CONSIDERANDO, que da experiência de vinte e sete anos de aplicação do atual Código de Minas foram colhidos ensinamentos qual impende aproveitar;

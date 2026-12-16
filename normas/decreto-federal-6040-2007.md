@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 6.040, de 7 de fevereiro de 2007 {#decreto-federal-6040-2007}
 
-> **Ementa:** INSTITUI A POLITICA NACIONAL DE DESENVOLVIMENTO SUSTENTAVEL DOS POVOS E COMUNIDADES TRADICIONAIS.
-
-**DECRETO Nº 6.040, DE 7 DE FEVEREIRO DE 2007.**
-
-***Institui a Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais.***
+> **Ementa:** Institui a Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso VI, alínea “a”, da Constituição,
 

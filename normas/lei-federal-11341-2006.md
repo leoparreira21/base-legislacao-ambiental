@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.341, de 7 de agosto de 2006 {#lei-federal-11341-2006}
 
-> **Ementa:** Altera o parágrafo único do art. 541 do Código de Processo Civil - Lei nº 5.869, de 11 de janeiro de 1973, para admitir as decisões disponíveis em mídia eletrônica, inclusive na Internet, entre as suscetíveis de prova de divergência jurisprudencial.
-
-**LEI Nº 11.341, DE 7 DE AGOSTO DE 2006.**
-
-***Altera o parágrafo único do art. 541 do Código de Processo Civil - Lei no 5.869, de 11 de janeiro de 1973, para admitir as decisões disponíveis em mídia eletrônica, inclusive na Internet, entre as suscetíveis de prova de divergência jurisprudencial.***
+> **Ementa:** Altera o parágrafo único do art. 541 do Código de Processo Civil - Lei no 5.869, de 11 de janeiro de 1973, para admitir as decisões disponíveis em mídia eletrônica, inclusive na Internet, entre as suscetíveis de prova de divergência jurisprudencial.
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

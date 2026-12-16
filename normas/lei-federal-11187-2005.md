@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.187, de 19 de outubro de 2005 {#lei-federal-11187-2005}
 
-> **Ementa:** Altera a Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, para conferir nova disciplina ao cabimento dos agravos retido e de instrumento, e dá outras providências.
-
-**LEI Nº 11.187, DE 19 DE OUTUBRO DE 2005.**
-
-***Altera a Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, para conferir nova disciplina ao cabimento dos agravos retido e de instrumento, e dá outras providências.***
+> **Ementa:** Altera a Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, para conferir nova disciplina ao cabimento dos agravos retido e de instrumento, e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre o condomínio em edificações e as incorporações imobiliárias.
 
-**LEI Nº 4.591, DE 16 DE DEZEMBRO DE 1964**
-
-Dispõe sobre o condomínio em edificações e as incorporações imobiliárias.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

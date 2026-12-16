@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.429, de 2 de junho de 1992 {#lei-federal-8429-1992}
 
-> **Ementa:** Dispõe sobre as sanções aplicáveis em virtude da prática de atos de improbidade administrativa, de que trata o § 4º do art. 37 da Constituição Federal; e dá outras providências.
-
-LEI Nº 8.429, DE 2 DE JUNHO DE 1992
-
-Dispõe sobre as sanções aplicáveis em virtude da prática de atos de improbidade administrativa, de que trata o § 4º do art. 37 da Constituição Federal; e dá outras providências *(Ementa com redação dada pela Lei nº 14.230, de 25/10/2021)*
+> **Ementa:** Dispõe sobre as sanções aplicáveis em virtude da prática de atos de improbidade administrativa, de que trata o § 4º do art. 37 da Constituição Federal; e dá outras providências *(Ementa com redação dada pela Lei nº 14.230, de 25/10/2021)*
 
 **O PRESIDENTE DA REPÚBLICA**
 

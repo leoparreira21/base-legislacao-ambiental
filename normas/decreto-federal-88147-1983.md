@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 88.147, de 8 de março de 1983 {#decreto-federal-88147-1983}
 
-> **Ementa:** REGULAMENTA A LEI 6.994, DE 26 DE MAIO DE 1982, QUE DISPÕE SOBRE A FIXAÇÃO DO VALOR DAS ANUIDADES E TAXAS DEVIDAS AOS ORGÃOS FISCALIZADORES DO EXERCICIO PROFISSIONAL E DA OUTRAS PROVIDENCIAS.
-
-**Decreto nº 88.147, de 08 de março de 1983**
-
-***Regulamenta a [[lei-federal-6994-1982|Lei nº 6.994, de 26 de maio de 1982]], que dispõe sobre a fixação do valor das anuidades e taxas devidas aos órgãos fiscalizadores do exercício profissional e dá outras providências.***
+> **Ementa:** Regulamenta a [[lei-federal-6994-1982|Lei nº 6.994, de 26 de maio de 1982]], que dispõe sobre a fixação do valor das anuidades e taxas devidas aos órgãos fiscalizadores do exercício profissional e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, usando das atribuições que lhe confere o artigo 81, item III, da Constituição da República Federativa do Brasil,
 

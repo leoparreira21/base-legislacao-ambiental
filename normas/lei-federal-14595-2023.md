@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.595, de 5 de junho de 2023 {#lei-federal-14595-2023}
 
-> **Ementa:** Altera a Lei nº 12.651, de 25 de maio de 2012, de forma a regulamentar prazos e condições para a adesão ao Programa de Regularização Ambiental (PRA), e a Lei nº 11.428, de 22 de dezembro de 2006.
-
-LEI Nº 14.595, DE 5 DE JUNHO DE 2023
-
-Altera a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], de forma a regulamentar prazos e condições para a adesão ao Programa de Regularização Ambiental (PRA), e a [[lei-federal-11428-2006|Lei nº 11.428, de 22 de dezembro de 2006]].
+> **Ementa:** Altera a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], de forma a regulamentar prazos e condições para a adesão ao Programa de Regularização Ambiental (PRA), e a [[lei-federal-11428-2006|Lei nº 11.428, de 22 de dezembro de 2006]].
 
 **O PRESIDENTE DA REPÚBLICA**
 

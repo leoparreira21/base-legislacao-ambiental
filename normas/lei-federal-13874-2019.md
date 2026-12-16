@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.874, de 20 de setembro de 2019 {#lei-federal-13874-2019}
 
-> **Ementa:** Institui a Declaração de Direitos de Liberdade Econômica; estabelece garantias de livre mercado; altera as Leis nos 10.406, de 10 de janeiro de 2002 (Código Civil), 6.404, de 15 de dezembro de 1976, 11.598, de 3 de dezembro de 2007, 12.682, de 9 de julho de 2012, 6.015, de 31 de dezembro de 1973, 10.522, de 19 de julho de 2002, 8.934, de 18 de novembro 1994, o Decreto-Lei nº 9.760, de 5 de setembro de 1946 e a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943; revoga a Lei Delegada nº 4, de 26 de setembro de 1962, a Lei nº 11.887, de 24 de dezembro de 2008, e dispositivos do Decreto-Lei nº 73, de 21 de novembro de 1966; e dá outras providências.
-
-**LEI Nº 13.874, DE 20 DE SETEMBRO DE 2019**
-
-Institui a Declaração de Direitos de Liberdade Econômica; estabelece garantias de livre mercado; altera as Leis nºs 10.406, de 10 de janeiro de 2002 (Código Civil), 6.404, de 15 de dezembro de 1976, 11.598, de 3 de dezembro de 2007, 12.682, de 9 de julho de 2012, 6.015, de 31 de dezembro de 1973, 10.522, de 19 de julho de 2002, 8.934, de 18 de novembro 1994, o [[decreto-lei-federal-9760-1946|Decreto-Lei nº 9.760, de 5 de setembro de 1946]] e a Consolidação das Leis do Trabalho, aprovada pelo [[decreto-lei-federal-5452-1943|Decreto-Lei nº 5.452, de 1º de maio de 1943]]; revoga a Lei Delegada nº 4, de 26 de setembro de 1962, a [[lei-federal-11887-2008|Lei nº 11.887, de 24 de dezembro de 2008]], e dispositivos do [[decreto-lei-federal-73-1966|Decreto-Lei nº 73, de 21 de novembro de 1966]]; e dá outras providências.
+> **Ementa:** Institui a Declaração de Direitos de Liberdade Econômica; estabelece garantias de livre mercado; altera as Leis nºs 10.406, de 10 de janeiro de 2002 (Código Civil), 6.404, de 15 de dezembro de 1976, 11.598, de 3 de dezembro de 2007, 12.682, de 9 de julho de 2012, 6.015, de 31 de dezembro de 1973, 10.522, de 19 de julho de 2002, 8.934, de 18 de novembro 1994, o [[decreto-lei-federal-9760-1946|Decreto-Lei nº 9.760, de 5 de setembro de 1946]] e a Consolidação das Leis do Trabalho, aprovada pelo [[decreto-lei-federal-5452-1943|Decreto-Lei nº 5.452, de 1º de maio de 1943]]; revoga a Lei Delegada nº 4, de 26 de setembro de 1962, a [[lei-federal-11887-2008|Lei nº 11.887, de 24 de dezembro de 2008]], e dispositivos do [[decreto-lei-federal-73-1966|Decreto-Lei nº 73, de 21 de novembro de 1966]]; e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

@@ -34,10 +34,6 @@ sha256_md_historico: "d5b47b799ec56f1c9dc738089fb01ecf2def53a0be35b3500f61fcf007
 
 > **Ementa:** Altera o art. 159 da Constituição Federal para aumentar a entrega de recursos pela União para o Fundo de Participação dos Municípios.
 
-EMENDA CONSTITUCIONAL Nº 84
-
-***Altera o art. 159 da Constituição Federal para aumentar a entrega de recursos pela União para o Fundo de Participação dos Municípios.***
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

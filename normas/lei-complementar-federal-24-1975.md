@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre os convênios para a concessão de isenções do imposto sobre operações relativas à circulação de mercadorias, e dá outras providências.
 
-**LEI COMPLEMENTAR Nº 24, DE 7 DE JANEIRO DE 1975**
-
-Dispõe sobre os convênios para a concessão de isenções do imposto sobre operações relativas à circulação de mercadorias, e dá outras providências.
-
 O PRESIDENTE DA REPÚBLICA:
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei Complementar:

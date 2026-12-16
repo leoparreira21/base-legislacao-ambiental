@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 9.469, de 10 de julho de 1997 {#lei-federal-9469-1997}
 
-> **Ementa:** Regulamenta o disposto no inciso VI do art. 4º da Lei Complementar nº 73, de 10 de fevereiro de 1993; dispõe sobre a intervenção da União nas causas em que figurarem, como autores ou réus, entes da administração indireta; regula os pagamentos devidos pela Fazenda Pública em virtude de sentença judiciária; revoga a Lei nº 8.197, de 27 de junho de 1991, e a Lei nº 9.081, de 19 de julho de 1995, e dá outras providências.
-
-**LEI Nº 9.469, DE 10 DE JULHO DE 1997**
-
-Regulamenta o disposto no inciso VI do art. 4º da [[lei-complementar-federal-73-1993|Lei Complementar nº 73, de 10 de fevereiro de 1993]]; dispõe sobre a intervenção da União nas causas em que figurarem, como autores ou réus, entes da administração indireta; regula os pagamentos devidos pela Fazenda Pública em virtude de sentença judiciária; revoga a [[lei-federal-8197-1991|Lei nº 8.197, de 27 de junho de 1991]], e a [[lei-federal-9081-1995|Lei nº 9.081, de 19 de julho de 1995]], e dá outras providências.
+> **Ementa:** Regulamenta o disposto no inciso VI do art. 4º da [[lei-complementar-federal-73-1993|Lei Complementar nº 73, de 10 de fevereiro de 1993]]; dispõe sobre a intervenção da União nas causas em que figurarem, como autores ou réus, entes da administração indireta; regula os pagamentos devidos pela Fazenda Pública em virtude de sentença judiciária; revoga a [[lei-federal-8197-1991|Lei nº 8.197, de 27 de junho de 1991]], e a [[lei-federal-9081-1995|Lei nº 9.081, de 19 de julho de 1995]], e dá outras providências.
 
 Faço saber que o **PRESIDENTE DA REPÚBLICA** adotou a [[medida-provisoria-1561-6-1997|Medida Provisória nº 1.561-6, de 1997]], que o Congresso Nacional aprovou, e eu, Antonio Carlos Magalhães, Presidente, para os efeitos do disposto no parágrafo único do art. 62 da Constituição Federal, promulgo a seguinte Lei:
 

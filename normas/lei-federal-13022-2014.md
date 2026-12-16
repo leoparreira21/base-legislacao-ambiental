@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre o Estatuto Geral das Guardas Municipais.
 
-LEI Nº 13.022, DE 8 DE AGOSTO DE 2014
-
-***Dispõe sobre o Estatuto Geral das Guardas Municipais.***
-
 **A PRESIDENTA DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

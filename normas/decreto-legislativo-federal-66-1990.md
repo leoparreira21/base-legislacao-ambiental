@@ -30,15 +30,11 @@ baixado_em: 2026-10-15
 
 # Decreto Legislativo nº 66, de 18 de dezembro de 1990 {#decreto-legislativo-federal-66-1990}
 
-> **Ementa:** RATIFICA, NOS TERMOS DO ARTIGO 36 DO ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITORIAS, OS FUNDOS QUE MENCIONA.
+> **Ementa:** Ratifica, nos termos do art. 36 do Ato das Disposições Constitucionais Transitórias, os fundos que menciona.
 
 1
 
 Faço saber que o CONGRESSO NACIONAL aprovou, e eu, NELSON CARNEIRO, Presidente do Senado Federal, nos termos do art. 48, item 28 do Regimento Interno, promulgo o seguinte
-
-DECRETO LEGISLATIVO Nº 66, DE 1990
-
-Ratifica, nos termos do art. 36 do Ato das Disposições Constitucionais Transitórias, os fundos que menciona.
 
 ###### Art. 1º {#art1}
 

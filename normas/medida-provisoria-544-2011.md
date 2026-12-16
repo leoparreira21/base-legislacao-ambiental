@@ -37,10 +37,6 @@ sha256_md_historico: "8e9c52ba70f9e762e9f2ff293391b540d3556f51803e45cf94ca21acd8
 
 > **Ementa:** Estabelece normas especiais para as compras, as contratações de produtos, de sistemas de defesa, e de desenvolvimento de produtos e de sistemas de defesa, e dispõe sobre regras de incentivo à área estratégica de defesa e dá outras providências.
 
-**MEDIDA PROVISÓRIA Nº 544, DE 29 DE SETEMBRO DE 2011.**
-
-***Estabelece normas especiais para as compras, as contratações de produtos, de sistemas de defesa, e de desenvolvimento de produtos e de sistemas de defesa, e dispõe sobre regras de incentivo à área estratégica de defesa e dá outras providências.***
-
 **A PRESIDENTA DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 
 #### CAPÍTULO I — DISPOSIÇÕES PRELIMINARES

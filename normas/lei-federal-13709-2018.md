@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.709, de 14 de agosto de 2018 {#lei-federal-13709-2018}
 
-> **Ementa:** Lei Geral de Proteção de Dados Pessoais (LGPD).
-
-**LEI Nº 13.709, DE 14 DE AGOSTO DE 2018**
-
-Lei Geral de Proteção de Dados Pessoais (LGPD) *(Ementa com redação dada pela Lei nº 13.853, de 8/7/2019)*
+> **Ementa:** Lei Geral de Proteção de Dados Pessoais (LGPD) *(Ementa com redação dada pela Lei nº 13.853, de 8/7/2019)*
 
 **O PRESIDENTE DA REPÚBLICA**
 

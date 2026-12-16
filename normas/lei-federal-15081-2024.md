@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.081, de 30 de dezembro de 2024 {#lei-federal-15081-2024}
 
-> **Ementa:** Altera a Lei nº 11.977, de 7 de julho de 2009, que dispõe sobre o Programa Minha Casa, Minha Vida (PMCMV), para assegurar o apoio técnico e financeiro às iniciativas de regularização fundiária de assentamentos urbanos.
-
-LEI Nº 15.081, DE 30 DE DEZEMBRO DE 2024
-
-Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], que dispõe sobre o Programa Minha Casa, Minha Vida (PMCMV), para assegurar o apoio técnico e financeiro às iniciativas de regularização fundiária de assentamentos urbanos.
+> **Ementa:** Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], que dispõe sobre o Programa Minha Casa, Minha Vida (PMCMV), para assegurar o apoio técnico e financeiro às iniciativas de regularização fundiária de assentamentos urbanos.
 
 **O PRESIDENTE DA REPÚBLICA**
 

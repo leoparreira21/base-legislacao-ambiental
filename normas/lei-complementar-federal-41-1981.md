@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Complementar Federal nº 41, de 22 de dezembro de 1981 {#lei-complementar-federal-41-1981}
 
-> **Ementa:** Cria o Estado de Rondônia e dá outras providências.
-
-LEI COMPLEMENTAR Nº 41, DE 22 DE DEZEMBRO DE 1981
-
-Cria o Estado de Rondônia, e dá outras providências.
+> **Ementa:** Cria o Estado de Rondônia, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**:
 

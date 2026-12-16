@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre ação de alimentos e dá outras providências.
 
-**LEI Nº 5.478, DE 25 DE JULHO DE 1968**
-
-Dispõe sobre ação de alimentos e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA,**
 
 Faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:

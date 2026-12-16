@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Institui normas gerais para licitação e contratação de parceria público-privada no âmbito da administração pública.
 
-**LEI Nº 11.079, DE 30 DE DEZEMBRO DE 2004**
-
-Institui normas gerais para licitação e contratação de parceria público-privada no âmbito da administração pública.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

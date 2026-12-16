@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 7.005, de 28 de junho de 1982 {#lei-federal-7005-1982}
 
-> **Ementa:** Altera a redação do § 2º, do art. 416 do Código de   Processo Civil.
-
-LEI Nº 7.005, de 28 de junho de 1982.
-
-Altera a redação do § 2º do art. 416 do Código de Processo Civil.
+> **Ementa:** Altera a redação do § 2º do art. 416 do Código de Processo Civil.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:
 

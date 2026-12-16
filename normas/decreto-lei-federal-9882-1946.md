@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Decreto-Lei nº 9.882, de 16 de setembro de 1946 {#decreto-lei-federal-9882-1946}
 
-> **Ementa:** Autoriza a elaboração de um plano para a assistência aos trabalhadores da   borracha.
-
-DECRETO-LEI N. 9.882 – DE 16 DE SETEMBRO DE 1946
-
-Autoriza a elaboração de um plano a assistência aos trabalhadores da borracha.
+> **Ementa:** Autoriza a elaboração de um plano a assistência aos trabalhadores da borracha.
 
 O Presidente da República usando da atribuição que lhe confere o artigo 180 da Constituição,
 

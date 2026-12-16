@@ -35,10 +35,6 @@ baixado_em: 2026-10-16
 
 > **Ementa:** Aprova Regimento Interno do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama e seu respectivo Quadro Demonstrativo Detalhado dos Cargos Comissionados Executivos - CCE e das Funções Comissionadas Executivas - FCE
 
-Portaria IBAMA Nº 73, DE 26 DE MAIO DE 2025
-
-Aprova Regimento Interno do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama e seu respectivo Quadro Demonstrativo Detalhado dos Cargos Comissionados Executivos - CCE e das Funções Comissionadas Executivas - FCE
-
 O PRESIDENTE DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - Ibama, no uso das atribuições que lhe conferem o art. 15 do Anexo I do [[decreto-federal-12130-2024|Decreto nº 12.130, de 07 de agosto de 2024]], que aprovou a Estrutura Regimental do Ibama, publicado no Diário Oficial da União de 08 de agosto de 2024, e tendo em vista o que consta do processo administrativo nº 02001.025085/2024-30, resolve:
 
 ###### Art. 1º {#art1}

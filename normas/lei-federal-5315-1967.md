@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 5.315, de 12 de setembro de 1967 {#lei-federal-5315-1967}
 
-> **Ementa:** Regulamenta o art. 178 da Constituição do Brasil, que dispõe sobre os ex-combatentes da 2ª Guerra Mundial.
-
-LEI Nº 5.315, DE 12 DE SETEMBRO DE 1967
-
-Regulamenta o art. 178 da Constituição do Brasil, que dispõe sôbre os ex-combatentes da 2ª Guerra Mundial.
+> **Ementa:** Regulamenta o art. 178 da Constituição do Brasil, que dispõe sôbre os ex-combatentes da 2ª Guerra Mundial.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:
 

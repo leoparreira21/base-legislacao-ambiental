@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.398, de 28 de março de 2011 {#lei-federal-12398-2011}
 
-> **Ementa:** Acrescenta parágrafo único ao art. 1.589 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, e dá nova redação ao inciso VII do art. 888 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, para estender aos avós o direito de visita aos netos.
-
-LEI Nº 12.398, DE 28 DE MARÇO DE 2011
-
-Acrescenta parágrafo único ao art. 1.589 da [[lei-federal-10406-2002|Lei nº 10.406, de 10 de janeiro de 2002]] - Código Civil, e dá nova redação ao inciso VII do art. 888 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil, para estender aos avós o direito de visita aos netos.
+> **Ementa:** Acrescenta parágrafo único ao art. 1.589 da [[lei-federal-10406-2002|Lei nº 10.406, de 10 de janeiro de 2002]] - Código Civil, e dá nova redação ao inciso VII do art. 888 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil, para estender aos avós o direito de visita aos netos.
 
 A PRESIDENTA DA REPÚBLICA
 

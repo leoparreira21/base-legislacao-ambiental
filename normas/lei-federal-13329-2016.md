@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.329, de 1º de agosto de 2016 {#lei-federal-13329-2016}
 
-> **Ementa:** Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, para criar o Regime Especial de Incentivos para o Desenvolvimento do Saneamento Básico - REISB, com o objetivo de estimular a pessoa jurídica prestadora de serviços públicos de saneamento básico a aumentar seu volume de investimentos, por meio da concessão de créditos relativos à contribuição para o Programa de Integração Social - PIS e para o Programa de Formação do Patrimônio do Servidor Público - PASEP e à Contribuição para Financiamento da Seguridade Social - COFINS.
-
-LEI Nº 13.329, DE 1 DE AGOSTO DE 2016
-
-Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]], que estabelece diretrizes nacionais para o saneamento básico, para criar o Regime Especial de Incentivos para o Desenvolvimento do Saneamento Básico - REISB, com o objetivo de estimular a pessoa jurídica prestadora de serviços públicos de saneamento básico a aumentar seu volume de investimentos, por meio da concessão de créditos relativos à contribuição para o Programa de Integração Social – PIS e para o Programa de Formação do Patrimônio do Servidor Público - PASEP e à Contribuição para Financiamento da Seguridade Social - COFINS.
+> **Ementa:** Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]], que estabelece diretrizes nacionais para o saneamento básico, para criar o Regime Especial de Incentivos para o Desenvolvimento do Saneamento Básico - REISB, com o objetivo de estimular a pessoa jurídica prestadora de serviços públicos de saneamento básico a aumentar seu volume de investimentos, por meio da concessão de créditos relativos à contribuição para o Programa de Integração Social – PIS e para o Programa de Formação do Patrimônio do Servidor Público - PASEP e à Contribuição para Financiamento da Seguridade Social - COFINS.
 
 **O VICE-PRESIDENTE DA REPÚBLICA**, no exercício do cargo de **PRESIDENTE DA REPÚBLICA**
 

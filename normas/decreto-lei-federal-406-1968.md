@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Decreto-Lei nº 406, de 31 de dezembro de 1968 {#decreto-lei-federal-406-1968}
 
-> **Ementa:** Estabelece normas gerais de direito financeiro, aplicáveis aos impostos sobre operações relativas à circulação de mercadorias e sobre serviços de qualquer natureza, e dá outras providências.
-
-**DECRETO-LEI Nº 406, DE 31 DE DEZEMBRO DE 1968**
-
-Estabelece normas gerais de direito financeiro, aplicáveis aos impostos sôbre operações relativas à circulação de mercadorias e sôbre serviços de qualquer natureza, e dá outras providências.
+> **Ementa:** Estabelece normas gerais de direito financeiro, aplicáveis aos impostos sôbre operações relativas à circulação de mercadorias e sôbre serviços de qualquer natureza, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, usando das atribuições que lhe confere o § 1º do artigo 2º do Ato Institucional nº 5, de 13 de dezembro de 1968, resolve baixar o seguinte Decreto-lei:
 

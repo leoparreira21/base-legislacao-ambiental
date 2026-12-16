@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.280, de 16 de fevereiro de 2006 {#lei-federal-11280-2006}
 
-> **Ementa:** Altera os arts. 112, 114, 154, 219, 253, 305, 322, 338, 489 e 555 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, relativos à incompetência relativa, meios eletrônicos, prescrição, distribuição por dependência, exceção de incompetência, revelia, carta precatória e rogatória, ação rescisória e vista dos autos; e revoga o art. 194 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil.
-
-LEI Nº 11.280, DE 16 DE FEVEREIRO DE 2006
-
-Altera os arts. 112, 114, 154, 219, 253, 305, 322, 338, 489 e 555 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil, relativos à incompetência relativa, meios eletrônicos, prescrição, distribuição por dependência, exceção de incompetência, revelia, carta precatória e rogatória, ação rescisória e vista dos autos; e revoga o art. 194 da [[lei-federal-10406-2002|Lei nº 10.406, de 10 de janeiro de 2002]] - Código Civil.
+> **Ementa:** Altera os arts. 112, 114, 154, 219, 253, 305, 322, 338, 489 e 555 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil, relativos à incompetência relativa, meios eletrônicos, prescrição, distribuição por dependência, exceção de incompetência, revelia, carta precatória e rogatória, ação rescisória e vista dos autos; e revoga o art. 194 da [[lei-federal-10406-2002|Lei nº 10.406, de 10 de janeiro de 2002]] - Código Civil.
 
 **O PRESIDENTE DA REPÚBLICA**
 

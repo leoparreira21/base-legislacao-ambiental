@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Estabelece penalidades para embarcações e terminais marítimos ou fluviais que lançarem detritos ou óleo em águas brasileiras, e dá outras providências.
 
-LEI Nº 5.357, DE 17 DE NOVEMBRO DE 1967
-
-Estabelece penalidades para embarcações e terminais marítimos ou fluviais que lançarem detritos ou óleo em águas brasileiras, e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:
 
 ###### Art. 1º {#art1}

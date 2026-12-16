@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 9.289, de 4 de julho de 1996 {#lei-federal-9289-1996}
 
-> **Ementa:** Dispõe sobre as custas devidas a União, na Justiça Federal de primeiro e segundo graus e dá outras providências.
-
-**LEI Nº 9.289, DE 4 DE JULHO DE 1996**
+> **Ementa:** Dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus e dá outras providências.
 
 *(Republicada no DOU de 8/7/1996)*
-
-Dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

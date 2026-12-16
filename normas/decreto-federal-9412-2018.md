@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 9.412, de 18 de junho de 2018 {#decreto-federal-9412-2018}
 
-> **Ementa:** Atualiza os valores das modalidades de licitação de que trata o art. 23 da Lei nº 8.666, de 21 de junho de 1993.
-
-DECRETO Nº 9.412, DE 18 DE JUNHO DE 2018
-
-Atualiza os valores das modalidades de licitação de que trata o art. 23 da [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]].
+> **Ementa:** Atualiza os valores das modalidades de licitação de que trata o art. 23 da [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]].
 
 **O PRESIDENTE DA REPÚBLICA,** no uso da atribuição que lhe confere o art. 84, **caput**, inciso IV, da Constituição, e tendo em vista o disposto no art. 120 da [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]],
 

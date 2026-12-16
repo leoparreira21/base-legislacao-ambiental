@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.969, de 6 de julho de 2009 {#lei-federal-11969-2009}
 
-> **Ementa:** Altera a redação do § 2º do art. 40 da Lei nº 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.
-
-**LEI Nº 11.969, DE 6 DE JULHO DE 2009.**
-
-***Altera a redação do § 2o do art. 40 da Lei no 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.***
+> **Ementa:** Altera a redação do § 2o do art. 40 da Lei no 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.
 
 O VICE-PRESIDENTE DA REPÚBLICA, no exercício do cargo de PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

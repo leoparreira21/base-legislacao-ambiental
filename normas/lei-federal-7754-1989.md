@@ -34,10 +34,6 @@ baixado_em: 2026-10-13
 
 1
 
-LEI Nº 7.754, DE 14 DE ABRIL DE 1989
-
-Estabelece medidas para proteção das florestas existentes nas nascentes dos rios e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 
 ###### Art. 1º {#art1}

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a política agrícola.
 
-**LEI Nº 8.171, DE 17 DE JANEIRO DE 1991**
-
-Dispõe sobre a política agrícola.
-
 **O PRESIDENTE DA REPÚBLICA,**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

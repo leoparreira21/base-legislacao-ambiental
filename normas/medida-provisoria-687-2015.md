@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Medida Provisória nº 687, de 17 de agosto de 2015 {#medida-provisoria-687-2015}
 
-> **Ementa:** Altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, para dispor sobre a Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional - Condecine, e a Lei nº 12.529, de 30 de novembro de 2011, para dispor sobre as taxas processuais sobre os processos de competência do Conselho Administrativo de Defesa Econômica - Cade, e autoriza o Poder Executivo federal a atualizar monetariamente o valor das taxas e dos preços estabelecidos pela Lei nº 6.938, de 31 de agosto de 1981.
-
-MEDIDA PROVISÓRIA Nº 687, DE 17 DE AGOSTO DE 2015
-
-Altera a [[medida-provisoria-2228-1-2001|Medida Provisória nº 2.228-1, de 6 de setembro de 2001]], para dispor sobre a Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional - Condecine, e a [[lei-federal-12529-2011|Lei nº 12.529, de 30 de novembro de 2011]], para dispor sobre as taxas processuais sobre os processos de competência do Conselho Administrativo de Defesa Econômica - Cade, e autoriza o Poder Executivo federal a atualizar monetariamente o valor das taxas e dos preços estabelecidos pela [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]].
+> **Ementa:** Altera a [[medida-provisoria-2228-1-2001|Medida Provisória nº 2.228-1, de 6 de setembro de 2001]], para dispor sobre a Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional - Condecine, e a [[lei-federal-12529-2011|Lei nº 12.529, de 30 de novembro de 2011]], para dispor sobre as taxas processuais sobre os processos de competência do Conselho Administrativo de Defesa Econômica - Cade, e autoriza o Poder Executivo federal a atualizar monetariamente o valor das taxas e dos preços estabelecidos pela [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]].
 
 **A PRESIDENTA DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

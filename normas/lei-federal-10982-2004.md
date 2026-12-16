@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Abre ao Orçamento Fiscal da União, em favor da Presidência da República, crédito suplementar no valor de R$ 30.701.152,00, para reforço de dotações constantes da Lei Orçamentária vigente.
 
-LEI Nº 10.982, DE 13 DE DEZEMBRO DE 2004
-
-Abre ao Orçamento Fiscal da União, em favor da Presidência da República, crédito suplementar no valor de R$ 30.701.152,00, para reforço de dotações constantes da Lei Orçamentária vigente.
-
 O **PRESIDENTE DA REPÚBLICA** Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 
 ###### Art. 1º {#art1}

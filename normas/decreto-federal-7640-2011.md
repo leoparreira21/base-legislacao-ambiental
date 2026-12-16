@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.640, de 9 de dezembro de 2011 {#decreto-federal-7640-2011}
 
-> **Ementa:** ALTERA O ARTIGO 152 DO DECRETO  6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO  AMBIENTE E ESTABELECE O PROCESSO ADMINISTRATIVO  FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.
-
-**DECRETO Nº 7.640, DE 9 DE DEZEMBRO DE 2011**
-
-***Altera o art. 152 do [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.***
+> **Ementa:** Altera o art. 152 do [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.
 
 A PRESIDENTA DA REPÚBLICA, no uso das atribuições que lhe confere o art. 84, incisos IV e VI, alínea "a", da Constituição,
 

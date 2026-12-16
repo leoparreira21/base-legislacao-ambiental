@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.828, de 20 de março de 2024 {#lei-federal-14828-2024}
 
-> **Ementa:** Altera a Lei nº 11.326, de 24 de julho de 2006 (Lei da Agricultura Familiar), para ampliar o âmbito do planejamento e da execução das ações da Política Nacional da Agricultura Familiar e Empreendimentos Familiares Rurais.
-
-LEI Nº 14.828, DE 20 DE MARÇO DE 2024
-
-Altera a [[lei-federal-11326-2006|Lei nº 11.326, de 24 de julho de 2006]] (Lei da Agricultura Familiar), para ampliar o âmbito do planejamento e da execução das ações da Política Nacional da Agricultura Familiar e Empreendimentos Familiares Rurais.
+> **Ementa:** Altera a [[lei-federal-11326-2006|Lei nº 11.326, de 24 de julho de 2006]] (Lei da Agricultura Familiar), para ampliar o âmbito do planejamento e da execução das ações da Política Nacional da Agricultura Familiar e Empreendimentos Familiares Rurais.
 
 **O PRESIDENTE DA REPÚBLICA**
 

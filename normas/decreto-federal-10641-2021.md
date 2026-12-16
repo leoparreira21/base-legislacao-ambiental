@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 10.641, de 2 de março de 2021 {#decreto-federal-10641-2021}
 
-> **Ementa:** Altera o Decreto nº 9.637, de 26 de dezembro de 2018, que institui a Política Nacional de Segurança da Informação, dispõe sobre a governança da segurança da informação, e altera o Decreto nº 2.295, de 4 de agosto de 1997, que regulamenta o disposto no art. 24, caput, inciso IX, da Lei nº 8.666, de 21 de junho de 1993, e dispõe sobre a dispensa de licitação nos casos que possam comprometer a segurança nacional.
-
-DECRETO Nº 10.641, DE 2 DE MARÇO DE 2021
-
-Altera o [[decreto-federal-9637-2018|Decreto nº 9.637, de 26 de dezembro de 2018]], que institui a Política Nacional de Segurança da Informação, dispõe sobre a governança da segurança da informação, e altera o [[decreto-federal-2295-1997|Decreto nº 2.295, de 4 de agosto de 1997]], que regulamenta o disposto no art. 24, caput, inciso IX, da [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]], e dispõe sobre a dispensa de licitação nos casos que possam comprometer a segurança nacional.
+> **Ementa:** Altera o [[decreto-federal-9637-2018|Decreto nº 9.637, de 26 de dezembro de 2018]], que institui a Política Nacional de Segurança da Informação, dispõe sobre a governança da segurança da informação, e altera o [[decreto-federal-2295-1997|Decreto nº 2.295, de 4 de agosto de 1997]], que regulamenta o disposto no art. 24, caput, inciso IX, da [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]], e dispõe sobre a dispensa de licitação nos casos que possam comprometer a segurança nacional.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, **caput**, inciso VI, alínea "a", da Constituição,
 

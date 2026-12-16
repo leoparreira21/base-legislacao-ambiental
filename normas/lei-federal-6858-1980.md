@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre o pagamento, aos dependentes ou sucessores, de valores não recebidos em vida pelos respectivos titulares.
 
-LEI Nº 6.858, DE 24 DE NOVEMBRO DE 1980
-
-Dispõe sobre o pagamento, aos dependentes ou sucessores, de valores não recebidos em vida pelos respectivos titulares.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:

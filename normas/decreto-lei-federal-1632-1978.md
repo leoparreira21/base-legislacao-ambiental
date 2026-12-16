@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Decreto-Lei nº 1.632, de 4 de agosto de 1978 {#decreto-lei-federal-1632-1978}
 
-> **Ementa:** Dispõe sobre a proibição de greve nos serviços públicos e em atividades   essenciais de interesse da segurança nacional.
-
-Decreto-lei nº 1.632, de 4 de agosto de 1978.
-
-Dispõe sobre a proibição de greve nos serviços públicos e em atividades essenciais de interesse da segurança nacional.
+> **Ementa:** Dispõe sobre a proibição de greve nos serviços públicos e em atividades essenciais de interesse da segurança nacional.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o artigo 55, item I, da Constituição,
 

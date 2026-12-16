@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Autoriza a administração pública a firmar instrumentos de parceria e termos de execução de programas, projetos e demais finalidades de interesse público com organizações gestoras de fundos patrimoniais; altera as Leis nºs 9.249 e 9.250, de 26 de dezembro de 1995, 9.532, de 10 de dezembro de 1997, e 12.114 de 9 de dezembro de 2009; e dá outras providências.
 
-**LEI Nº 13.800, DE 4 DE JANEIRO DE 2019**
-
-Autoriza a administração pública a firmar instrumentos de parceria e termos de execução de programas, projetos e demais finalidades de interesse público com organizações gestoras de fundos patrimoniais; altera as Leis nºs 9.249 e 9.250, de 26 de dezembro de 1995, 9.532, de 10 de dezembro de 1997, e 12.114 de 9 de dezembro de 2009; e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

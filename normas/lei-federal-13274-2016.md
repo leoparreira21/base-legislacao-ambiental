@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.274, de 26 de abril de 2016 {#lei-federal-13274-2016}
 
-> **Ementa:** Altera a Lei nº 11.977, de 7 de julho de 2009, para dispor sobre operações de financiamento habitacional com desconto ao beneficiário concedido pelo Fundo de Garantia do Tempo de Serviço - FGTS para aquisição de imóveis no âmbito do Programa Minha Casa, Minha Vida - PMCMV construídos com recursos do Fundo de Arrendamento Residencial - FAR.
-
-LEI Nº 13.274, DE 26 DE ABRIL DE 2016
-
-Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], para dispor sobre operações de financiamento habitacional com desconto ao beneficiário concedido pelo Fundo de Garantia do Tempo de Serviço - FGTS para aquisição de imóveis no âmbito do Programa Minha Casa, Minha Vida - PMCMV construídos com recursos do Fundo de Arrendamento Residencial - FAR.
+> **Ementa:** Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], para dispor sobre operações de financiamento habitacional com desconto ao beneficiário concedido pelo Fundo de Garantia do Tempo de Serviço - FGTS para aquisição de imóveis no âmbito do Programa Minha Casa, Minha Vida - PMCMV construídos com recursos do Fundo de Arrendamento Residencial - FAR.
 
 **A PRESIDENTA DA REPÚBLICA**
 

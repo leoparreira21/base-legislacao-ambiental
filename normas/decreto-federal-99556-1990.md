@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 99.556, de 1º de outubro de 1990 {#decreto-federal-99556-1990}
 
-> **Ementa:** DISPÕE SOBRE A PROTEÇÃO DAS CAVIDADES NATURAIS SUBTERRANEAS EXISTENTES NO TERRITORIO NACIONAL, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO N° 99.556, DE 1° DE OUTUBRO DE 1990**
-
-*Dispõe sobre a proteção das cavidades naturais subterrâneas existentes no território nacional, e dá outras providências.*
+> **Ementa:** Dispõe sobre a proteção das cavidades naturais subterrâneas existentes no território nacional, e dá outras providências.
 
 **O VICE-PRESIDENTE DA REPÚBLICA,** no exercício do cargo de **PRESIDENTE DA REPÚBLICA,** no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto nesta, arts. 20, X, e 216, como na [[lei-federal-6938-1981|Lei n° 6.938, de 31 de agosto de 1981]], e no [[decreto-federal-99274-1990|Decreto n° 99.274, de 7 de junho de 1990]],
 

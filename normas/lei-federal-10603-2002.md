@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a proteção de informação não divulgada submetida para aprovação da comercialização de produtos e dá outras providências.
 
-**LEI Nº 10.603, DE 17 DE DEZEMBRO DE 2002**
-
-Dispõe sobre a proteção de informação não divulgada submetida para aprovação da comercialização de produtos e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre os registros públicos e dá outras providências.
 
-**LEI Nº 6.015, DE 31 DE DEZEMBRO DE 1973[\*]**
-
-Dispõe sobre os registros públicos e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA:**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

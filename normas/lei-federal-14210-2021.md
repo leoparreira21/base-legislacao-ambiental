@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.210, de 30 de setembro de 2021 {#lei-federal-14210-2021}
 
-> **Ementa:** Acrescenta o Capítulo XI-A à Lei nº 9.784, de 29 de janeiro de 1999, para dispor sobre a decisão coordenada no âmbito da administração pública federal.
-
-LEI Nº 14.210, DE 30 DE SETEMBRO DE 2021
-
-Acrescenta o Capítulo XI-A à [[lei-federal-9784-1999|Lei nº 9.784, de 29 de janeiro de 1999]], para dispor sobre a decisão coordenada no âmbito da administração pública federal.
+> **Ementa:** Acrescenta o Capítulo XI-A à [[lei-federal-9784-1999|Lei nº 9.784, de 29 de janeiro de 1999]], para dispor sobre a decisão coordenada no âmbito da administração pública federal.
 
 **O PRESIDENTE DA REPÚBLICA**
 

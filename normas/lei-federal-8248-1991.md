@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a capacitação e competitividade do setor de informática e automação, e dá outras providências.
 
-LEI Nº 8.248, DE 23 DE OUTUBRO DE 1991
-
-Dispõe sobre a capacitação e competitividade do setor de informática e automação, e dá outras providências.
-
 O PRESIDENTE DA REPÚBLICA
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:

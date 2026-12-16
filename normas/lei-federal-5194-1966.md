@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Regula o exercício das profissões de Engenharia, Arquiteto e Engenheiro-Agrônomo, e dá outras providências.
 
-**LEI Nº 5.194, DE 24 DE DEZEMBRO DE 1966**
-
-Regula o exercício das profissões de Engenharia, Arquiteto e Engenheiro-Agrônomo, e dá outras providências.
-
 O PRESIDENTE DA REPÚBLICA:
 
 Faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:

@@ -32,10 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Dispõe sobre a proteção das cavidades naturais subterrâneas existentes no território nacional.
 
-DECRETO Nº 10.935, DE 12 DE JANEIRO DE 2022
-
-Dispõe sobre a proteção das cavidades naturais subterrâneas existentes no território nacional.
-
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, **caput**, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto na [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]],
 
 **DECRETA:**

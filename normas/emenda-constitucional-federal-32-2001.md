@@ -34,10 +34,6 @@ sha256_md_historico: "7bba1e510e3e1b6940c82f473a5869a5ba1757f911f5da1a2321dd3183
 
 > **Ementa:** Altera dispositivos dos arts. 48, 57, 61, 62, 64, 66, 84, 88 e 246 da Constituição Federal, e dá outras providências.
 
-EMENDA CONSTITUCIONAL Nº 32, DE 11 DE SETEMBRO DE 2001.
-
-Altera dispositivos dos arts. 48, 57, 61, 62, 64, 66, 84, 88 e 246 da Constituição Federal, e dá outras providências.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

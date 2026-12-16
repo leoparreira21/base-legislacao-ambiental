@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.125, de 16 de dezembro de 2009 {#lei-federal-12125-2009}
 
-> **Ementa:** Acrescenta parágrafo ao art. 1.050 da Lei nº 5.869, de 11 de janeiro de 1973 (Código de Processo Civil), para dispensar, nos embargos de terceiro, a citação pessoal.
-
-**LEI Nº 12.125, DE 16 DE DEZEMBRO DE 2009.**
-
-***Acrescenta parágrafo ao art. 1.050 da Lei no 5.869, de 11 de janeiro de 1973 (Código de Processo Civil), para dispensar, nos embargos de terceiro, a citação pessoal.***
+> **Ementa:** Acrescenta parágrafo ao art. 1.050 da Lei no 5.869, de 11 de janeiro de 1973 (Código de Processo Civil), para dispensar, nos embargos de terceiro, a citação pessoal.
 
 **O VICE - PRESIDENTE DA REPÚBLICA**, no exercício do cargo de **PRESIDENTE DA REPÚBLICA** Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

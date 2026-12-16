@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 5.940, de 25 de outubro de 2006 {#decreto-federal-5940-2006}
 
-> **Ementa:** INSTITUI A SEPARAÇÃO DOS RESIDUOS RECICLAVEIS DESCARTADOS PELOS ORGÃOS E ENTIDADES DA ADMINISTRAÇÃO PUBLICA FEDERAL DIRETA E INDIRETA, NA FONTE GERADORA, E A SUA DESTINÇÃO AS ASSOCIAÇÕES E COOPERATIVAS DOS CATADORES DE MATERIAIS RECICLAVEIS, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 5.940, DE 25 DE OUTUBRO DE 2006.**
-
-***Institui a separação dos resíduos recicláveis descartados pelos órgãos e entidades da administração pública federal direta e indireta, na fonte geradora, e a sua destinação às associações e cooperativas dos catadores de materiais recicláveis, e dá outras providências.***
+> **Ementa:** Institui a separação dos resíduos recicláveis descartados pelos órgãos e entidades da administração pública federal direta e indireta, na fonte geradora, e a sua destinação às associações e cooperativas dos catadores de materiais recicláveis, e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso VI, alínea “a”, da Constituição,
 

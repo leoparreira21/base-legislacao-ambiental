@@ -34,10 +34,6 @@ sha256_md_historico: "0af4940a8af4e22e489fa330cdcfac681c28a3ef97ff0d76c67edfc140
 
 > **Ementa:** Altera o sistema de previdência social e estabelece regras de transição e disposições transitórias.
 
-EMENDA CONSTITUCIONAL Nº 103
-
-Altera o sistema de previdência social e estabelece regras de transição e disposições transitórias.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

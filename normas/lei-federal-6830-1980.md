@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a cobrança judicial da Dívida Ativa da Fazenda Pública e dá outras providências.
 
-**LEI Nº 6.830, DE 22 DE SETEMBRO DE 1980**
-
-Dispõe sobre a cobrança judicial da Dívida Ativa da Fazenda Pública e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Introduz alterações no art. 17 do Código de Processo Civil.
 
-Lei nº 6.771, de 27 de março de 1980
-
-Introduz alterações no art. 17 do Código de Processo Civil.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:

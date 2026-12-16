@@ -34,10 +34,6 @@ sha256_md_historico: "cb5216a24b0a67a712bc17eaf8f0a92b1ffffc5a054f0117e1308604d2
 
 > **Ementa:** Acrescenta o art. 123 ao Ato das Disposições Constitucionais Transitórias, para assegurar prazo de vigência adicional aos instrumentos de permissão lotérica.
 
-EMENDA CONSTITUCIONAL Nº 129
-
-Acrescenta o art. 123 ao Ato das Disposições Constitucionais Transitórias, para assegurar prazo de vigência adicional aos instrumentos de permissão lotérica.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

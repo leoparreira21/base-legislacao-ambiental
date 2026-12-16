@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 4.320, de 17 de março de 1964 {#lei-federal-4320-1964}
 
-> **Ementa:** Estatui Normas Gerais de Direito Financeiro para elaboração e contrôle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal.
-
-LEI Nº 4.320, DE 17 DE MARÇO DE 1964
-
-Estatui Normas Gerais de Direito Financeiro para elaboração e controle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal.
+> **Ementa:** Estatui Normas Gerais de Direito Financeiro para elaboração e controle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal.
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

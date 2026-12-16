@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 6.780, de 12 de maio de 1980 {#lei-federal-6780-1980}
 
-> **Ementa:** Acrescenta dispositivo ao art. 1218 da Lei n. 5869, de 11 de janeiro de   1973 (Código de Processo Civil).
-
-LEI Nº 6.780, DE 12 DE MAIO DE 1980.
-
-Acrescenta dispositivo ao art. 1.218 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] (Código de Processo Civil).
+> **Ementa:** Acrescenta dispositivo ao art. 1.218 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] (Código de Processo Civil).
 
 **O PRESIDENTE DA REPÚBLICA**
 

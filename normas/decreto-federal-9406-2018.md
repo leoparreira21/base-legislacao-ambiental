@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 9.406, de 12 de junho de 2018 {#decreto-federal-9406-2018}
 
-> **Ementa:** Regulamenta o Decreto-Lei nº 227, de 28 de fevereiro de 1967, a Lei nº 6.567, de 24 de setembro de 1978, a Lei nº 7.805, de 18 de julho de 1989, e a Lei nº 13.575, de 26 de dezembro de 2017.
-
-DECRETO Nº 9.406, DE 12 DE JUNHO DE 2018
-
-Regulamenta o [[decreto-lei-federal-227-1967|Decreto-Lei nº 227, de 28 de fevereiro de 1967]], a [[lei-federal-6567-1978|Lei nº 6.567, de 24 de setembro de 1978]], a [[lei-federal-7805-1989|Lei nº 7.805, de 18 de julho de 1989]], e a [[lei-federal-13575-2017|Lei nº 13.575, de 26 de dezembro de 2017]].
+> **Ementa:** Regulamenta o [[decreto-lei-federal-227-1967|Decreto-Lei nº 227, de 28 de fevereiro de 1967]], a [[lei-federal-6567-1978|Lei nº 6.567, de 24 de setembro de 1978]], a [[lei-federal-7805-1989|Lei nº 7.805, de 18 de julho de 1989]], e a [[lei-federal-13575-2017|Lei nº 13.575, de 26 de dezembro de 2017]].
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, **caput**, inciso IV, da Constituição, e tendo em vista o disposto no [[decreto-lei-federal-227-1967|Decreto-Lei nº 227, de 28 de fevereiro de 1967]],
 

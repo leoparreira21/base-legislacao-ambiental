@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.001, de 13 de março de 1990 {#lei-federal-8001-1990}
 
-> **Ementa:** Define os percentuais da distribuição da compensação financeira de que trata a Lei nº 7.990, de 28 de dezembro de 1989, e dá outras providências.
-
-LEI Nº 8.001, DE 13 DE MARÇO DE 1990
-
-Define os percentuais da distribuição da compensação financeira de que trata a [[lei-federal-7990-1989|Lei nº 7.990, de 28 de dezembro de 1989]], e dá outras providências.
+> **Ementa:** Define os percentuais da distribuição da compensação financeira de que trata a [[lei-federal-7990-1989|Lei nº 7.990, de 28 de dezembro de 1989]], e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA,**
 

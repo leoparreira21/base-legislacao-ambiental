@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Medida Provisória nº 1.162, de 14 de fevereiro de 2023 {#medida-provisoria-1162-2023}
 
-> **Ementa:** Dispõe sobre o Programa Minha Casa, Minha Vida, altera a Lei nº 6.015, de 31 de dezembro de 1973, a Lei nº 8.677, de 13 de julho de 1993, a Lei nº 9.514, de 20 de novembro de 1997, a Lei nº 10.188, de 12 de fevereiro de 2001, a Lei nº 11.977, de 7 de julho de 2009, a Lei nº 14.063, de 23 de setembro de 2020, e a Lei nº 14.382, de 27 de junho de 2022.
-
-MEDIDA PROVISÓRIA Nº 1.162, DE 14 DE FEVEREIRO DE 2023
-
-Dispõe sobre o Programa Minha Casa, Minha Vida, altera a [[lei-federal-6015-1973|Lei nº 6.015, de 31 de dezembro de 1973]], a [[lei-federal-8677-1993|Lei nº 8.677, de 13 de julho de 1993]], a [[lei-federal-9514-1997|Lei nº 9.514, de 20 de novembro de 1997]], a [[lei-federal-10188-2001|Lei nº 10.188, de 12 de fevereiro de 2001]], a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], a [[lei-federal-14063-2020|Lei nº 14.063, de 23 de setembro de 2020]], e a [[lei-federal-14382-2022|Lei nº 14.382, de 27 de junho de 2022]].
+> **Ementa:** Dispõe sobre o Programa Minha Casa, Minha Vida, altera a [[lei-federal-6015-1973|Lei nº 6.015, de 31 de dezembro de 1973]], a [[lei-federal-8677-1993|Lei nº 8.677, de 13 de julho de 1993]], a [[lei-federal-9514-1997|Lei nº 9.514, de 20 de novembro de 1997]], a [[lei-federal-10188-2001|Lei nº 10.188, de 12 de fevereiro de 2001]], a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], a [[lei-federal-14063-2020|Lei nº 14.063, de 23 de setembro de 2020]], e a [[lei-federal-14382-2022|Lei nº 14.382, de 27 de junho de 2022]].
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

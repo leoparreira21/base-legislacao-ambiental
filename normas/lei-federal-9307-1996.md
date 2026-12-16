@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a arbitragem.
 
-**LEI Nº 9.307, DE 23 DE SETEMBRO DE 1996**
-
-Dispõe sobre a arbitragem.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

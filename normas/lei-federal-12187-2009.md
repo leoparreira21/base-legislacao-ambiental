@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Institui a Política Nacional sobre Mudança do Clima - PNMC e dá outras providências.
 
-**LEI Nº 12.187, DE 29 DE DEZEMBRO DE 2009**
-
-Institui a Política Nacional sobre Mudança do Clima - PNMC e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

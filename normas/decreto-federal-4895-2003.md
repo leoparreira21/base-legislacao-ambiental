@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 4.895, de 25 de novembro de 2003 {#decreto-federal-4895-2003}
 
-> **Ementa:** DISPÕE SOBRE A AUTORIZAÇÃO DE USO DE ESPAÇOS FISICOS DE CORPOS D'AGUA DE DOMINIO DA UNIÃO PARA FINS DE AQUICULTURA, E DA OUTRAS PROVIDENCIAS.
-
-DECRETO Nº 4.895, DE 25 DE NOVEMBRO DE 2003.
-
-Dispõe sobre a autorização de uso de espaços físicos de corpos d’água de domínio da União para fins de aqüicultura, e dá outras providências.
+> **Ementa:** Dispõe sobre a autorização de uso de espaços físicos de corpos d’água de domínio da União para fins de aqüicultura, e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista as disposições da [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], da [[lei-federal-9433-1997|Lei nº 9.433, de 8 de janeiro de 1997]], da [[lei-federal-9636-1998|Lei nº 9.636, de 15 de maio de 1998]], da [[lei-federal-9984-2000|Lei nº 9.984, de 17 de julho de 2000]], do [[decreto-federal-3725-2001|Decreto nº 3.725, de 10 de janeiro de 2001]], e do [[decreto-federal-4670-2003|Decreto nº 4.670, de 10 de abril de 2003]],
 

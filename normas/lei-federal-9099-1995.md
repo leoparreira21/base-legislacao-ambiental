@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre os Juizados Especiais Cíveis e Criminais e dá outras providências.
 
-LEI Nº 9.099, DE 26 DE SETEMBRO DE 1995
-
-Dispõe sobre os Juizados Especiais Cíveis e Criminais e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

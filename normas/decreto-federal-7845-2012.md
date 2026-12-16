@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.845, de 14 de novembro de 2012 {#decreto-federal-7845-2012}
 
-> **Ementa:** REGULAMENTA PROCEDIMENTOS PARA CREDENCIAMENTO DE SEGURANÇA E TRATAMENTO DE INFORMAÇÃO  CLASSIFICADA EM QUALQUER GRAU DE  SIGILO, E DISPÕE SOBRE O NUCLEO DE SEGURANÇA E CREDENCIAMENTO.
-
-DECRETO Nº- 7.845, DE 14 DE NOVEMBRO DE 2012
-
-Regulamenta procedimentos para redenciamento de segurança e tratamento de informação classificada em qualquer grau de sigilo, e dispõe sobre o Núcleo de Segurança e Credenciamento.
+> **Ementa:** Regulamenta procedimentos para redenciamento de segurança e tratamento de informação classificada em qualquer grau de sigilo, e dispõe sobre o Núcleo de Segurança e Credenciamento.
 
 **A PRESIDENTA DA REPÚBLICA,** no uso das atribuições que lhe confere o art. 84, caput, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto nos arts. 25, 27, 29, 35, § 5º, e 37 da [[lei-federal-12527-2011|Lei nº 12.527, de 18 de novembro de 2011]],
 

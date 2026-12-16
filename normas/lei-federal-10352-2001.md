@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 10.352, de 26 de dezembro de 2001 {#lei-federal-10352-2001}
 
-> **Ementa:** Altera dispositivos da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, referentes a recursos e reexame necessário.
-
-**LEI Nº 10.352, DE 26 DE DEZEMBRO DE 2001**
-
-***Altera dispositivos da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] – Código de Processo Civil, referentes a recursos e ao reexame necessário.***
+> **Ementa:** Altera dispositivos da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] – Código de Processo Civil, referentes a recursos e ao reexame necessário.
 
 **O PRESIDENTE DA REPÚBLICA** Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

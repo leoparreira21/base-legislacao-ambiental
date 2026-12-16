@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 2.657, de 3 de julho de 1998 {#decreto-federal-2657-1998}
 
-> **Ementa:** PROMULGA A CONVENÇÃO 170 DA OIT, RELATIVA A SEGURANÇA NA UTILIZAÇÃO DE PRODUTOS QUIMICOS NO TRABALHO, ASSINADA EM GENEBRA, EM 25 DE JUNHO DE 1990.
-
-**DECRETO Nº 2.657, DE 3 DE JULHO DE 1998**
-
-***Promulga a Convenção nº 170 da OIT, relativa à Segurança na Utilização de Produtos Químicos no Trabalho, assinada em Genebra, em 25 de junho de 1990.***
+> **Ementa:** Promulga a Convenção nº 170 da OIT, relativa à Segurança na Utilização de Produtos Químicos no Trabalho, assinada em Genebra, em 25 de junho de 1990.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, inciso VIII, da Constituição Federal,
 

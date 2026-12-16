@@ -35,11 +35,7 @@ sha256_md_historico: "77aeafa6ddaaffff8b7678aa936e1a6cf4325d13b2c34ff43b1eda652d
 
 # Medida Provisória nº 399, de 29 de dezembro de 1993 {#medida-provisoria-399-1993}
 
-> **Ementa:** Dispõe sobre o Imposto sobre a Propriedade Territorial Rural - ITR e dá   outras providências.
-
-**MEDIDA PROVISÓRIA N° 399, DE 29 DE DEZEMBRO DE 1993**
-
-*Dispõe sobre o Imposto sobre a Propriedade Territorial Rural (ITR), e dá outras providências.*
+> **Ementa:** Dispõe sobre o Imposto sobre a Propriedade Territorial Rural (ITR), e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte medida provisória, com força de lei.
 

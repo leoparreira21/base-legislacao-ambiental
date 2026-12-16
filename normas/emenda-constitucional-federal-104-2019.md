@@ -34,10 +34,6 @@ sha256_md_historico: "c0f2b44b19dfcae62e1f6ab2fa9d53ecfedf67fc05696da205429c9b39
 
 > **Ementa:** Altera o inciso XIV do caput do art. 21, o § 4º do art. 32 e o art. 144 da Constituição Federal, para criar as polícias penais federal, estaduais e distrital.
 
-EMENDA CONSTITUCIONAL Nº 104
-
-Altera o inciso XIV do caput do art. 21, o § 4º do art. 32 e o art. 144 da Constituição Federal, para criar as polícias penais federal, estaduais e distrital.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

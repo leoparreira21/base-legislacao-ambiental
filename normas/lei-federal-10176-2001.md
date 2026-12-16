@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 10.176, de 11 de janeiro de 2001 {#lei-federal-10176-2001}
 
-> **Ementa:** Altera a Lei nº 8.248, de 23 de outubro de 1991, a Lei nº 8.387, de 30 de dezembro de 1991, e o Decreto-Lei nº 288, de 28 de fevereiro de 1967, dispondo sobre a capacitação e competitividade do setor de tecnologia da informação.
-
-**LEI Nº 10.176, DE 11 DE JANEIRO DE 2001**
-
-Altera a [[lei-federal-8248-1991|Lei nº 8.248, de 23 de outubro de 1991]], a [[lei-federal-8387-1991|Lei nº 8.387, de 30 de dezembro de 1991]], e o [[decreto-lei-federal-288-1967|Decreto-Lei nº 288, de 28 de fevereiro de 1967]], dispondo sobre a capacitação e competitividade do setor de tecnologia da informação.
+> **Ementa:** Altera a [[lei-federal-8248-1991|Lei nº 8.248, de 23 de outubro de 1991]], a [[lei-federal-8387-1991|Lei nº 8.387, de 30 de dezembro de 1991]], e o [[decreto-lei-federal-288-1967|Decreto-Lei nº 288, de 28 de fevereiro de 1967]], dispondo sobre a capacitação e competitividade do setor de tecnologia da informação.
 
 **O PRESIDENTE DA REPÚBLICA**,
 

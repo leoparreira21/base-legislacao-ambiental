@@ -30,13 +30,9 @@ baixado_em: 2026-10-15
 
 # Medida Provisória nº 136, de 20 de fevereiro de 1990 {#medida-provisoria-136-1990}
 
-> **Ementa:** Dispõe sobre a cobrança e a atualização dos créditos do Instituto   Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis IBAMA e dá outras   providências.
+> **Ementa:** Dispõe sobre a cobrança e a atualização dos créditos do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama). e dá outras providências.
 
 1
-
-MEDIDA PROVISÓRIA Nº 136, DE 20 DE FEVEREIRO DE 1990
-
-Dispõe sobre a cobrança e a atualização dos créditos do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama). e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força da lei:
 

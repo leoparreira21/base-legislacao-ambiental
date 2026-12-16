@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Define o Sistema Nacional de Vigilância Sanitária, cria a Agência Nacional de Vigilância Sanitária, e dá outras providências.
 
-LEI Nº 9.782, DE 26 DE JANEIRO DE 1999
-
-Define o Sistema Nacional de Vigilância Sanitária, cria a Agência Nacional de Vigilância Sanitária, e dá outras providências.
-
 Faço saber que o **PRESIDENTE DA REPÚBLICA** adotou a [[medida-provisoria-1791-1998|Medida Provisória nº 1.791, de 1998]], que o CONGRESSO NACIONAL aprovou, e eu, ANTONIO CARLOS MAGALHÃES, PRESIDENTE, para os efeitos do disposto no parágrafo único do art. 62 da Constituição Federal, promulgo a seguinte Lei:
 
 #### CAPÍTULO I — DO SISTEMA NACIONAL DE VIGILÂNCIA SANITÁRIA

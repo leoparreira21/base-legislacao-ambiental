@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.850, de 2 de agosto de 2013 {#lei-federal-12850-2013}
 
-> **Ementa:** Define organização criminosa e dispõe sobre a investigação criminal, os meios de obtenção da prova, infrações penais correlatas e o procedimento criminal; altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal); revoga a Lei nº 9.034, de 3 de maio de 1995; e dá outras providências.
-
-**LEI Nº 12.850, DE 2 DE AGOSTO DE 2013**
-
-Define organização criminosa e dispõe sobre a investigação criminal, os meios de obtenção da prova, infrações penais correlatas e o procedimento criminal; altera o [[decreto-lei-federal-2848-1940|Decreto-Lei nº 2.848, de 7 de dezembro de 1940]] (Código Penal); revoga a [[lei-federal-9034-1995|Lei nº 9.034, de 3 de maio de 1995]]; e dá outras providências.
+> **Ementa:** Define organização criminosa e dispõe sobre a investigação criminal, os meios de obtenção da prova, infrações penais correlatas e o procedimento criminal; altera o [[decreto-lei-federal-2848-1940|Decreto-Lei nº 2.848, de 7 de dezembro de 1940]] (Código Penal); revoga a [[lei-federal-9034-1995|Lei nº 9.034, de 3 de maio de 1995]]; e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**
 

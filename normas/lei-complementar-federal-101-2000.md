@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal e dá outras providências.
 
-**LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000**
-
-Estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei Complementar:

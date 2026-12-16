@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Estabelece, de acordo com o art. 14, § 9º, da Constituição Federal, casos de inelegibilidade, prazos de cessação e determina outras providências.
 
-**LEI COMPLEMENTAR Nº 64, DE 18 DE MAIO DE 1990**
-
-Estabelece, de acordo com o art. 14, § 9º, da Constituição Federal, casos de inelegibilidade, prazos de cessação e determina outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

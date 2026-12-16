@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.273, de 23 de dezembro de 2021 {#lei-federal-14273-2021}
 
-> **Ementa:** Estabelece a Lei das Ferrovias; altera o Decreto-Lei nº 3.365, de 21 de junho de 1941, e as Leis nºs 6.015, de 31 de dezembro de 1973, 9.074, de 7 de julho de 1995, 9.636, de 15 de maio de 1998, 10.233, de 5 de junho de 2001, 10.257, de 10 de julho de 2001, 10.636, de 30 de dezembro de 2002, 12.815, de 5 de junho de 2013, 12.379, de 6 de janeiro de 2011, e 13.448, de 5 de junho de 2017; e revoga a Lei nº 5.917, de 10 de setembro de 1973.
-
-LEI Nº 14.273, DE 23 DE DEZEMBRO DE 2021
-
-Estabelece a Lei das Ferrovias; altera o [[decreto-lei-federal-3365-1941|Decreto-Lei nº 3.365, de 21 de junho de 1941]], e as Leis nºs 6.015, de 31 de dezembro de 1973, 9.074, de 7 de julho de 1995, 9.636, de 15 de maio de 1998, 10.233, de 5 de junho de 2001, 10.257, de 10 de julho de 2001, 10.636, de 30 de dezembro de 2002, 12.815, de 5 de junho de 2013, 12.379, de 6 de janeiro de 2011, e 13.448, de 5 de junho de 2017; e revoga a [[lei-federal-5917-1973|Lei nº 5.917, de 10 de setembro de 1973]].
+> **Ementa:** Estabelece a Lei das Ferrovias; altera o [[decreto-lei-federal-3365-1941|Decreto-Lei nº 3.365, de 21 de junho de 1941]], e as Leis nºs 6.015, de 31 de dezembro de 1973, 9.074, de 7 de julho de 1995, 9.636, de 15 de maio de 1998, 10.233, de 5 de junho de 2001, 10.257, de 10 de julho de 2001, 10.636, de 30 de dezembro de 2002, 12.815, de 5 de junho de 2013, 12.379, de 6 de janeiro de 2011, e 13.448, de 5 de junho de 2017; e revoga a [[lei-federal-5917-1973|Lei nº 5.917, de 10 de setembro de 1973]].
 
 **O PRESIDENTE DA REPÚBLICA**
 

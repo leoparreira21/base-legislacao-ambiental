@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 7.803, de 18 de julho de 1989 {#lei-federal-7803-1989}
 
-> **Ementa:** Altera a redação da Lei nº 4.771, de 15 de setembro de 1965, e revoga as Leis nºs 6.535, de 15 de junho de 1978, e 7.511, de 7 de julho de 1986.
+> **Ementa:** Altera a redação da [[lei-federal-4771-1965|Lei nº 4.771, de 15 de setembro de 1965]], e revoga as Leis nºs 6.535, de 15 de junho de 1978, e 7.511, de 7 de julho de 1986.
 
 1
-
-LEI Nº 7.803, DE 18 DE JULHO DE 1989
-
-Altera a redação da [[lei-federal-4771-1965|Lei nº 4.771, de 15 de setembro de 1965]], e revoga as Leis nºs 6.535, de 15 de junho de 1978, e 7.511, de 7 de julho de 1986.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

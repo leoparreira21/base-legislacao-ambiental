@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.174, de 12 de maio de 2010 {#decreto-federal-7174-2010}
 
-> **Ementa:** REGULAMENTA A CONTRATAÇÃO DE BENS E SERVIÇOS DE INFORMATICA E AUTOMAÇÃO PELA ADMINISTRAÇÃO PUBLICA FEDERAL, DIRETA OU INDIRETA, PELAS FUNDAÇÕES INSTITUIDAS OU MANTIDAS PELO PODER PUBLICO E PELAS DEMAIS ORGANIZAÇÕES SOB O CONTROLE DIRETO OU INDIRETO DA UNIÃO.
-
-**DECRETO Nº 7.174, DE 12 DE MAIO DE 2010.**
-
-***Regulamenta a contratação de bens e serviços de informática e automação pela administração pública federal, direta ou indireta, pelas fundações instituídas ou mantidas pelo Poder Público e pelas demais organizações sob o controle direto ou indireto da União.***
+> **Ementa:** Regulamenta a contratação de bens e serviços de informática e automação pela administração pública federal, direta ou indireta, pelas fundações instituídas ou mantidas pelo Poder Público e pelas demais organizações sob o controle direto ou indireto da União.
 
 O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o art. 84, incisos IV e VI, alínea “a”, da Constituição, e tendo em vista o disposto no § 4o do art. 45 da Lei no 8.666, de 21 de junho de 1993, no art. 3o da Lei no 8.248, de 23 de outubro de 1991, na Lei no 10.520, de 17 de julho de 2002, e na Lei Complementar no 123, de 14 de dezembro de 2006,
 

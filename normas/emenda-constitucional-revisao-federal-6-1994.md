@@ -32,8 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** "ACRESCENTA O PARAGRAFO 4 AO ARTIGO 55 DA CONSTITUIÇÃO FEDERAL, QUE DISPÕE SOBRE PERDA DE MANDATO DO DEPUTADO OU SENADOR." (EMENTA ELABORADA PELA SUBSECRETARIA DE ANALISE PARA A COMPOSIÇÃO DA ESTRUTURA DOCUMENTAL DA BASE DE DADOS).
 
-EMENDA CONSTITUCIONAL DE REVISÃO N° 6, DE 1994
-
 **A MESA DO CONGRESSO NACIONAL**, nos termos do art. 60 da Constituição Federal, combinado com o art. 3° do Ato das Disposições Constitucionais Transitórias, promulga a seguinte emenda constitucional:
 
 ###### Art. 1º {#art1}

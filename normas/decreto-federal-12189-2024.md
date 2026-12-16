@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 12.189, de 20 de setembro de 2024 {#decreto-federal-12189-2024}
 
-> **Ementa:** Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.
-
-DECRETO Nº 12.189, DE 20 DE SETEMBRO DE 2024
-
-Altera o [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.
+> **Ementa:** Altera o [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, ***caput***, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto no Capítulo VI da [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], decreta:
 

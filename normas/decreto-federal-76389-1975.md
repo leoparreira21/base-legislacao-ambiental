@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 76.389, de 3 de outubro de 1975 {#decreto-federal-76389-1975}
 
-> **Ementa:** DISPÕE SOBRE AS MEDIDAS DE PREVENÇÃO E CONTROLE DA POLUIÇÃO INDUSTRIAL, DE QUE TRATA O DECRETO LEI 1.413, DE 14 DE AGOSTO DE 1975, E DA OUTRAS PROVIDENCIAS.
-
-**Decreto Nº 76.389, DE 3 DE OUTUBRO DE 1975.**
-
-***Dispõe sobre as medidas de prevenção e controle da poluição industrial, de que trata o Decreto-lei nº 1.413, de 14 de agosto de 1975, e dá outras providências.***
+> **Ementa:** Dispõe sobre as medidas de prevenção e controle da poluição industrial, de que trata o Decreto-lei nº 1.413, de 14 de agosto de 1975, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, usando da atribuição que lhe o artigo 81, item III, da Constituição, e tendo em vista o disposto no Decreto-lei nº 1.413, de 14 de agosto de 1975.
 

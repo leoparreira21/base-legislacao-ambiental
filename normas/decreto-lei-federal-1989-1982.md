@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Decreto-Lei nº 1.989, de 28 de dezembro de 1982 {#decreto-lei-federal-1989-1982}
 
-> **Ementa:** Dispõe sobre contribuição devida ao Instituto   Nacional de Colonização e Reforma Agrária - INCRA e cálculo referente à taxa   prevista no Decreto-lei n. 57, de 18 de novembro de 1966, e dá outras   providências.
-
-Decreto-lei nº 1.989, de 28 de dezembro de 1982
-
-Dispõe sobre contribuição devida ao Instituto Nacional de Colonização e Reforma Agrária - INCRA e cálculo referente à taxa prevista no Decreto-lei nº 57, de 18 de novembro de 1966 e dá outras providências.
+> **Ementa:** Dispõe sobre contribuição devida ao Instituto Nacional de Colonização e Reforma Agrária - INCRA e cálculo referente à taxa prevista no Decreto-lei nº 57, de 18 de novembro de 1966 e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o Art 55, item II, da Constituição,
 

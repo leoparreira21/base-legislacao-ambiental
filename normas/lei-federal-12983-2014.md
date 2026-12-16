@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.983, de 2 de junho de 2014 {#lei-federal-12983-2014}
 
-> **Ementa:** Altera a Lei nº 12.340, de 1º de dezembro de 2010, para dispor sobre as transferências de recursos da União aos órgãos e entidades dos Estados, Distrito Federal e Municípios para a execução de ações de prevenção em áreas de risco e de resposta e recuperação em áreas atingidas por desastres e sobre o Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil, e as Leis nºs 10.257, de 10 de julho de 2001, e 12.409, de 25 de maio de 2011, e revoga dispositivos da Lei nº 12.340, de 1º de dezembro de 2010.
-
-LEI Nº 12.983, DE 2 DE JUNHO DE 2014
-
-***Altera a [[lei-federal-12340-2010|Lei nº 12.340, de 1º de dezembro de 2010]], para dispor sobre as transferências de recursos da União aos órgãos e entidades dos Estados, Distrito Federal e Municípios para a execução de ações de prevenção em áreas de risco e de resposta e recuperação em áreas atingidas por desastres e sobre o Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil, e as Leis nº 10.257, de 10 de julho de 2001, e 12.409, de 25 de maio de 2011, e revoga dispositivos da [[lei-federal-12340-2010|Lei nº 12.340, de 1º de dezembro de 2010]].***
+> **Ementa:** Altera a [[lei-federal-12340-2010|Lei nº 12.340, de 1º de dezembro de 2010]], para dispor sobre as transferências de recursos da União aos órgãos e entidades dos Estados, Distrito Federal e Municípios para a execução de ações de prevenção em áreas de risco e de resposta e recuperação em áreas atingidas por desastres e sobre o Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil, e as Leis nº 10.257, de 10 de julho de 2001, e 12.409, de 25 de maio de 2011, e revoga dispositivos da [[lei-federal-12340-2010|Lei nº 12.340, de 1º de dezembro de 2010]].
 
 **A PRESIDENTA DA REPÚBLICA**
 

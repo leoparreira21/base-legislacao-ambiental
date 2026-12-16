@@ -34,10 +34,6 @@ sha256_md_historico: "0cb582cad30c8f93c41e990e6d3b533411c1b74bbac8b1986ac1507a2e
 
 > **Ementa:** Adia, em razão da pandemia da Covid-19, as eleições municipais de outubro de 2020 e os prazos eleitorais respectivos
 
-EMENDA CONSTITUCIONAL Nº 107
-
-***Adia, em razão da pandemia da Covid-19, as eleições municipais de outubro de 2020 e os prazos eleitorais respectivos***
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

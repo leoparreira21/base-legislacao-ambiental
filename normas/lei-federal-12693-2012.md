@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.693, de 24 de julho de 2012 {#lei-federal-12693-2012}
 
-> **Ementa:** Altera as Leis nºs 12.409, de 25 de maio de 2011, 11.578, de 26 de novembro de 2007, 11.977, de 7 de julho de 2009, 10.188, de 12 de fevereiro de 2001, 10.150, de 21 de dezembro de 2000, 10.637, de 30 de dezembro de 2002, 9.636, de 15 de maio de 1998, 6.015, de 31 de dezembro de 1973, e 11.941, de 27 de maio de 2009.
-
-**LEI Nº 12.693, DE 24 DE JULHO DE 2012**
-
-***Altera as Leis nos 12.409, de 25 de maio de 2011, 11.578, de 26 de novembro de 2007, 11.977, de 7 de julho de 2009, 10.188, de 12 de fevereiro de 2001, 10.150, de 21 de dezembro de 2000, 10.637, de 30 de dezembro de 2002, 9.636, de 15 de maio de 1998, 6.015, de 31 de dezembro de 1973, e 11.941, de 27 de maio de 2009.***
+> **Ementa:** Altera as Leis nos 12.409, de 25 de maio de 2011, 11.578, de 26 de novembro de 2007, 11.977, de 7 de julho de 2009, 10.188, de 12 de fevereiro de 2001, 10.150, de 21 de dezembro de 2000, 10.637, de 30 de dezembro de 2002, 9.636, de 15 de maio de 1998, 6.015, de 31 de dezembro de 1973, e 11.941, de 27 de maio de 2009.
 
 A P R E S I D E N T A D A R E P Ú B L I C A
 

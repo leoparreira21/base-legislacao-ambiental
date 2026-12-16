@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 10.711, de 5 de agosto de 2003 {#lei-federal-10711-2003}
 
-> **Ementa:** Dispõe sobre o Sistema Nacional de Sementes e Mudas e dá outras   providências.
-
-**LEI Nº 10.711, DE 5 DE AGOSTO DE 2003**
-
-Dispõe sobre o Sistema Nacional de Sementes e Mudas e dá outras providências.
+> **Ementa:** Dispõe sobre o Sistema Nacional de Sementes e Mudas e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

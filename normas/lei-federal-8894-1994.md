@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre o Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos e Valores Mobiliários, e dá outras providências.
 
-**LEI Nº 8.894, DE 21 DE JUNHO DE 1994**
-
-Dispõe sobre o Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos e Valores Mobiliários, e dá outras providências.
-
 Faço saber que o **PRESIDENTE DA REPÚBLICA** adotou a [[medida-provisoria-513-1994|Medida Provisória nº 513, de 1994]], que o Congresso Nacional aprovou, e eu, HUMBERTO LUCENA, Presidente do Senado Federal, para os efeitos do disposto no parágrafo único do art. 62 da Constituição Federal, promulgo a seguinte Lei:
 
 ###### Art. 1º {#art1}

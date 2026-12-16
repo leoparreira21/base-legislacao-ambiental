@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.546, de 2 de agosto de 2011 {#decreto-federal-7546-2011}
 
-> **Ementa:** REGULAMENTA O DISPOSTO NOS PARAGRAFOS 5 A 12 DO ARTIGO 3 DA LEI  8.666, DE 21 DE JUNHO DE 1993, E INSTITUI A COMISSÃO INTERMINISTERIAL DE COMPRAS PUBLICAS.
-
-**DECRETO Nº 7.546, DE 2 DE AGOSTO DE 2011**
-
-***Regulamenta o disposto nos §§ 5º a 12 do art. 3º da [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]], e institui a Comissão Interministerial de Compras Públicas.***
+> **Ementa:** Regulamenta o disposto nos §§ 5º a 12 do art. 3º da [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]], e institui a Comissão Interministerial de Compras Públicas.
 
 A PRESIDENTA DA REPÚBLICA, no uso das atribuições que lhe confere o art. 84, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto na [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]],
 

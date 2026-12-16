@@ -34,10 +34,6 @@ sha256_md_historico: "17bf01495ab4cbf87457b9ba2c0e1b1f60613e9fbeed08ec21888cd5b4
 
 > **Ementa:** Dá nova redação ao art. 243 da Constituição Federal.
 
-EMENDA CONSTITUCIONAL Nº 81
-
-***Dá nova redação ao art. 243 da Constituição Federal.***
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a participação de empregados nos conselhos de administração das empresas públicas e sociedades de economia mista, suas subsidiárias e controladas e demais empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto e dá outras providências.
 
-**LEI Nº- 12.353, DE 28 DE DEZEMBRO DE 2010**
-
-***Dispõe sobre a participação de empregados nos conselhos de administração das empresas públicas e sociedades de economia mista, suas subsidiárias e controladas e demais empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto e dá outras providências.***
-
 O P R E S I D E N T E D A R E P Ú B L I C A
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

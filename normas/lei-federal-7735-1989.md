@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a extinção de órgão e de entidade autárquica, cria o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis e dá outras providências.
 
-LEI Nº 7.735, DE 22 DE FEVEREIRO DE 1989
-
-Dispõe sobre a extinção de órgão e de entidade autárquica, cria o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis e dá outras providências.
-
 Faço saber que o Presidente da República adotou a [[medida-provisoria-34-1989|Medida Provisória nº 34, de 1989]], que o Congresso Nacional aprovou, e eu, Nelson Carneiro, Presidente do Senado Federal, para os efeitos do disposto no parágrafo único do art. 62 da Constituição Federal, promulgo a seguinte Lei:
 
 ###### Art. 1º {#art1}

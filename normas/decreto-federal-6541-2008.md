@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 6.541, de 21 de agosto de 2008 {#decreto-federal-6541-2008}
 
-> **Ementa:** DISPÕE SOBRE A EXECUÇÃO DO SEXAGESIMO QUARTO PROTOCOLO ADICIONAL AO ACORDO DE COMPLEMENTAÇÃO ECONOMICA 18, ASSINADO ENTRE OS GOVERNOS DA REPUBLICA ARGENTINA, DA REPUBLICA FEDERATIVA DO BRASIL, DA REPUBLICA DO PARAGUAI E DA REPUBLICA ORIENTAL DO URUGUAI, ESTADOS PARTES DO MERCOSUL, DE 21 DE MAIO DE 2008.
-
-**DECRETO Nº 6.541, DE 21 DE AGOSTO DE 2008.**
-
-***Dispõe sobre a execução do Sexagésimo Quarto Protocolo Adicional ao Acordo de Complementação Econômica no 18, assinado entre os Governos da República Argentina, da República Federativa do Brasil, da República do Paraguai e da República Oriental do Uruguai, Estados Partes do MERCOSUL, de 21 de maio de 2008.***
+> **Ementa:** Dispõe sobre a execução do Sexagésimo Quarto Protocolo Adicional ao Acordo de Complementação Econômica no 18, assinado entre os Governos da República Argentina, da República Federativa do Brasil, da República do Paraguai e da República Oriental do Uruguai, Estados Partes do MERCOSUL, de 21 de maio de 2008.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e
 

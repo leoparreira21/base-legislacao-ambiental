@@ -32,10 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Estabelece a organização básica dos órgãos da Presidência da República e dos Ministérios.
 
-MEDIDA PROVISÓRIA Nº 1.154, DE 1 DE JANEIRO DE 2023
-
-Estabelece a organização básica dos órgãos da Presidência da República e dos Ministérios.
-
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 
 ###### Art. 1º {#art1}

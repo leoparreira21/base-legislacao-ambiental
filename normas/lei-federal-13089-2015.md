@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.089, de 12 de janeiro de 2015 {#lei-federal-13089-2015}
 
-> **Ementa:** Institui o Estatuto da Metrópole, altera a Lei nº 10.257, de 10 de julho de 2001, e dá outras providências.
-
-**LEI Nº 13.089, DE 12 DE JANEIRO DE 2015**
-
-Institui o Estatuto da Metrópole, altera a [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]], e dá outras providências.
+> **Ementa:** Institui o Estatuto da Metrópole, altera a [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]], e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**
 

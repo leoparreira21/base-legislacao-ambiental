@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Estabelece normas sobre o cálculo, a entrega e o controle das liberações dos recursos dos Fundos de Participação e dá outras providências.
 
-LEI COMPLEMENTAR Nº 62, DE 28 DE DEZEMBRO DE 1989
-
-Estabelece normas sobre o cálculo, a entrega e o controle das liberações dos recursos dos Fundos de Participação e dá outras providências.
-
 O PRESIDENTE DA REPÚBLICA,
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei Complementar:

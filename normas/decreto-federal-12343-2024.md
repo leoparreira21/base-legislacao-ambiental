@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 12.343, de 30 de dezembro de 2024 {#decreto-federal-12343-2024}
 
-> **Ementa:** Atualiza os valores estabelecidos na Lei nº 14.133, de 1º de abril de 2021.
-
-DECRETO Nº 12.343, DE 30 DE DEZEMBRO DE 2024
-
-Atualiza os valores estabelecidos na [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]].
+> **Ementa:** Atualiza os valores estabelecidos na [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]].
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, ***caput***, inciso IV, da Constituição, e tendo em vista o disposto no art. 182 da [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]],
 

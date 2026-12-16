@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.709, de 3 de abril de 2012 {#decreto-federal-7709-2012}
 
-> **Ementa:** ESTABELECE A APLICAÇÃO DE MARGEM DE PREFERENCIA NAS LICITAÇÕES REALIZADAS NO AMBITO  DA ADMINISTRAÇÃO PUBLICA FEDERAL PARA  AQUISIÇÃO DE RETROESCAVADEIRAS E MOTONIVELADORAS  DESCRITAS  ANEXO I, PARA FINS DO DISPOSTO NO ARTIGO 3 DA LEI  8.666, DE 21 DE JUNHO DE 1993.
-
-**DECRETO N°- 7.709, DE 3 DE ABRIL DE 2012**
-
-***Estabelece a aplicação de margem de preferência nas licitações realizadas no âmbito da Administração Pública Federal para aquisição de retroescavadeiras e motoniveladoras descritas no Anexo I, para fins do disposto no art. 3° da [[lei-federal-8666-1993|Lei n° 8.666, de 21 de junho de 1993]].***
+> **Ementa:** Estabelece a aplicação de margem de preferência nas licitações realizadas no âmbito da Administração Pública Federal para aquisição de retroescavadeiras e motoniveladoras descritas no Anexo I, para fins do disposto no art. 3° da [[lei-federal-8666-1993|Lei n° 8.666, de 21 de junho de 1993]].
 
 A PRESIDENTA DA REPÚBLICA, no uso das atribuições que lhe confere o art. 84, caput, inciso IV, da Constituição, e tendo em vista o disposto no art. 3°, §§ 5°, 6°, 8° e 9°, da [[lei-federal-8666-1993|Lei n° 8.666, de 21 de junho de 1993]],
 

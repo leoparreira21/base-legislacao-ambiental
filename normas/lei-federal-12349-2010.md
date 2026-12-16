@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.349, de 15 de dezembro de 2010 {#lei-federal-12349-2010}
 
-> **Ementa:** Altera as Leis nºs 8.666, de 21 de junho de 1993, 8.958, de 20 de dezembro de 1994, e 10.973, de 2 de dezembro de 2004; e revoga o § 1º do art. 2º da Lei nº 11.273, de 6 de fevereiro de 2006.
-
-**LEI Nº 12.349, DE 15 DE DEZEMBRO DE 2010**
-
-***Altera as Leis nº 8.666, de 21 de junho de 1993, 8.958, de 20 de dezembro de 1994, e 10.973, de 2 de dezembro de 2004; e revoga o § 1º do art. 2º da [[lei-federal-11273-2006|Lei nº 11.273, de 6 de fevereiro de 2006]].***
+> **Ementa:** Altera as Leis nº 8.666, de 21 de junho de 1993, 8.958, de 20 de dezembro de 1994, e 10.973, de 2 de dezembro de 2004; e revoga o § 1º do art. 2º da [[lei-federal-11273-2006|Lei nº 11.273, de 6 de fevereiro de 2006]].
 
 O P R E S I D E N T E D A R E P Ú B L I C A
 

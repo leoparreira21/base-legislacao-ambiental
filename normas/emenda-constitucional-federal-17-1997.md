@@ -32,11 +32,7 @@ sha256_md_historico: "6004f6644609c3819a2dd12cc7ec7f9a89f4171fcfe643d74a237f2409
 
 # Emenda Constitucional nº 17, de 22 de novembro de 1997 {#emenda-constitucional-federal-17-1997}
 
-> **Ementa:** Altera dispositivos dos arts. 71 e 72 do Ato das Disposições Constitucionais Transitórias, introduzidos pela Emenda Constitucional de Revisão n. 1, de 1994.
-
-EMENDA CONSTITUCIONAL Nº 17
-
-Altera dispositivos dos arts. 71 e 72 do Ato das Disposições Constitucionais Transitórias, introduzidos pela Emenda Constitucional de Revisão nº 1, de 1994.
+> **Ementa:** Altera dispositivos dos arts. 71 e 72 do Ato das Disposições Constitucionais Transitórias, introduzidos pela Emenda Constitucional de Revisão nº 1, de 1994.
 
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 

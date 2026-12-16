@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 10.178, de 18 de dezembro de 2019 {#decreto-federal-10178-2019}
 
-> **Ementa:** Regulamenta dispositivos da Lei nº 13.874, de 20 de setembro de 2019, para dispor sobre os critérios e os procedimentos para a classificação de risco de atividade econômica e para fixar o prazo para aprovação tácita e altera o Decreto nº 9.094, de 17 de julho de 2017, para incluir elementos na Carta de Serviços ao Usuário.
-
-DECRETO Nº 10.178, DE 18 DE DEZEMBRO DE 2019
-
-Regulamenta dispositivos da [[lei-federal-13874-2019|Lei nº 13.874, de 20 de setembro de 2019]], para dispor sobre os critérios e os procedimentos para a classificação de risco de atividade econômica e para fixar o prazo para aprovação tácita e altera o [[decreto-federal-9094-2017|Decreto nº 9.094, de 17 de julho de 2017]], para incluir elementos na Carta de Serviços ao Usuário.
+> **Ementa:** Regulamenta dispositivos da [[lei-federal-13874-2019|Lei nº 13.874, de 20 de setembro de 2019]], para dispor sobre os critérios e os procedimentos para a classificação de risco de atividade econômica e para fixar o prazo para aprovação tácita e altera o [[decreto-federal-9094-2017|Decreto nº 9.094, de 17 de julho de 2017]], para incluir elementos na Carta de Serviços ao Usuário.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, **caput**, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto no art. 3º, **caput**, incisos I e IX, § 1º, inciso I, e § 8º, da [[lei-federal-13874-2019|Lei nº 13.874, de 20 de setembro de 2019]], e no art. 7º da [[lei-federal-13460-2017|Lei nº 13.460, de 26 de junho de 2017]],
 

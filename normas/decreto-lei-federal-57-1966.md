@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Decreto-Lei nº 57, de 18 de novembro de 1966 {#decreto-lei-federal-57-1966}
 
-> **Ementa:** Altera dispositivos sobre lançamento e cobrança do Imposto sobre a   Propriedade Territorial Rural, institui normas sobre arrecadação da Dívida Ativa   correspondente, e dá outras providências.
-
-DECRETO-LEI Nº 57, DE 18 DE NOVEMBRO DE 1966
-
-Altera dispositivos sôbre lançamento e cobrança do Impôsto sôbre a Propriedade Territorial Rural, institui normas sôbre arrecadação da Dívida Ativa correspondente, e dá outras providências.
+> **Ementa:** Altera dispositivos sôbre lançamento e cobrança do Impôsto sôbre a Propriedade Territorial Rural, institui normas sôbre arrecadação da Dívida Ativa correspondente, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe são conferidas pelo artigo 31, Parágrafo Único, do Ato Institucional nº 2, de 27 de outubro de 1965, e pelo artigo 2º do Ato Complementar nº 23, de 20 de outubro 1996,
 

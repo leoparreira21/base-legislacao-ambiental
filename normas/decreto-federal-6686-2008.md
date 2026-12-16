@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 6.686, de 10 de dezembro de 2008 {#decreto-federal-6686-2008}
 
-> **Ementa:** ALTERA E ACRESCE DISPOSITIVOS AO DECRETO 6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO AMBIENTE E ESTABELECE O PROCESSO ADMINISTRATIVO FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.
-
-**DECRETO Nº 6.686, DE 10 DE DEZEMBRO DE 2008.**
-
-***Altera e acresce dispositivos ao Decreto no 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.***
+> **Ementa:** Altera e acresce dispositivos ao Decreto no 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.
 
 O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o art. 84, incisos IV e VI, alínea “a”, da Constituição, e tendo em vista o disposto no Capítulo VI da Lei no 9.605, de 12 de fevereiro de 1998, e nas Leis nos 9.784, de 29 de janeiro de 1999, 8.005, de 22 de março de 1990, 9.873, de 23 de novembro de 1999, e 6.938, de 31 de agosto de 1981,
 

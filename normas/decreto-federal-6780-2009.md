@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 6.780, de 18 de fevereiro de 2009 {#decreto-federal-6780-2009}
 
-> **Ementa:** APROVA A POLITICA NACIONAL DE AVIAÇÃO CIVIL (PNAC) E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 6.780, DE 18 DE FEVEREIRO DE 2009.**
-
-***Aprova a Política Nacional de Aviação Civil (PNAC) e dá outras providências.***
+> **Ementa:** Aprova a Política Nacional de Aviação Civil (PNAC) e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso VI, alínea “a”, da Constituição,
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 9.984, de 17 de julho de 2000 {#lei-federal-9984-2000}
 
-> **Ementa:** Dispõe sobre a criação da Agência Nacional de Águas e Saneamento Básico (ANA), entidade federal de implementação da Política Nacional de Recursos Hídricos, integrante do Sistema Nacional de Gerenciamento de Recursos Hídricos (Singreh) e responsável pela instituição de normas de referência para a regulação dos serviços públicos de saneamento básico.
-
-**LEI Nº 9.984, DE 17 DE JULHO DE 2000**
-
-Dispõe sobre a criação da Agência Nacional de Águas e Saneamento Básico (ANA), entidade federal de implementação da Política Nacional de Recursos Hídricos, integrante do Sistema Nacional de Gerenciamento de Recursos Hídricos (Singreh) e responsável pela instituição de normas de referência para a regulação dos serviços públicos de saneamento básico. *(Ementa com redação dada pela Lei nº 14.026, de 15/7/2020)*
+> **Ementa:** Dispõe sobre a criação da Agência Nacional de Águas e Saneamento Básico (ANA), entidade federal de implementação da Política Nacional de Recursos Hídricos, integrante do Sistema Nacional de Gerenciamento de Recursos Hídricos (Singreh) e responsável pela instituição de normas de referência para a regulação dos serviços públicos de saneamento básico. *(Ementa com redação dada pela Lei nº 14.026, de 15/7/2020)*
 
 **O VICE-PRESIDENTE DA REPÚBLICA** no exercício do cargo de **PRESIDENTE DA REPÚBLICA**
 

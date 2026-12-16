@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Estabelece diretrizes para a valorização dos profissionais da educação escolar básica pública.
 
-LEI Nº 14.817, DE 16 DE JANEIRO DE 2024
-
-Estabelece diretrizes para a valorização dos profissionais da educação escolar básica pública.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

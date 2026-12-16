@@ -34,10 +34,6 @@ baixado_em: 2026-10-13
 
 1
 
-LEI Nº 9.051, DE 18 DE MAIO DE 1995
-
-Dispõe sobre a expedição de certidões para a defesa de direitos e esclarecimentos de situações.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:

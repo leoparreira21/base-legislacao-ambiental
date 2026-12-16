@@ -34,10 +34,6 @@ sha256_md_historico: "1fd18d0a3a12d15985b1d9e17c43b9cd3210705b64589afdca7f0545cd
 
 > **Ementa:** Altera o § 5º do art. 198 da Constituição Federal para dispor sobre piso salarial profissional nacional e diretrizes para os Planos de Carreira de agentes comunitários de saúde e de agentes de combate às endemias.
 
-**EMENDA CONSTITUCIONAL Nº 63**
-
-***Altera o § 5º do art. 198 da Constituição Federal para dispor sobre piso salarial profissional nacional e diretrizes para os Planos de Carreira de agentes comunitários de saúde e de agentes de combate às endemias.***
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

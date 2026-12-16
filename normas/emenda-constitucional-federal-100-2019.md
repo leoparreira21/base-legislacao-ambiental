@@ -34,10 +34,6 @@ sha256_md_historico: "2120f2beb062c72e34d97640fca002e5cb4287c4498f6f1881ed2e5239
 
 > **Ementa:** Altera os arts. 165 e 166 da Constituição Federal para tornar obrigatória a execução da programação orçamentária proveniente de emendas de bancada de parlamentares de Estado ou do Distrito Federal.
 
-EMENDA CONSTITUCIONAL Nº 100
-
-Altera os arts. 165 e 166 da Constituição Federal para tornar obrigatória a execução da programação orçamentária proveniente de emendas de bancada de parlamentares de Estado ou do Distrito Federal.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

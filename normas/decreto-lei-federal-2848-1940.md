@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Código Penal.
 
-DECRETO-LEI Nº 2.848, DE 7 DE DEZEMBRO DE 1940
-
-Código Penal.
-
 **O PRESIDENTE DA REPÚBLICA**, usando da atribuição que lhe confere o art. 180 da Constituição, decreta a seguinte Lei:
 
 CÓDIGO PENAL

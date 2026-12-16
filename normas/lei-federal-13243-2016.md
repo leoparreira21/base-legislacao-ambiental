@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.243, de 11 de janeiro de 2016 {#lei-federal-13243-2016}
 
-> **Ementa:** Dispõe sobre estímulos ao desenvolvimento científico, à pesquisa, à capacitação científica e tecnológica e à inovação e altera a Lei nº 10.973, de 2 de dezembro de 2004, a Lei nº 6.815, de 19 de agosto de 1980, a Lei nº 8.666, de 21 de junho de 1993, a Lei nº 12.462, de 4 de agosto de 2011, a Lei nº 8.745, de 9 de dezembro de 1993, a Lei nº 8.958, de 20 de dezembro de 1994, a Lei nº 8.010, de 29 de março de 1990, a Lei nº 8.032, de 12 de abril de 1990, e a Lei nº 12.772, de 28 de dezembro de 2012, nos termos da Emenda Constitucional nº 85, de 26 de fevereiro de 2015.
-
-LEI Nº 13.243, DE 11 DE JANEIRO DE 2016
-
-Dispõe sobre estímulos ao desenvolvimento científico, à pesquisa, à capacitação científica e tecnológica e à inovação e altera a [[lei-federal-10973-2004|Lei nº 10.973, de 2 de dezembro de 2004]], a [[lei-federal-6815-1980|Lei nº 6.815, de 19 de agosto de 1980]], a [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]], a [[lei-federal-12462-2011|Lei nº 12.462, de 4 de agosto de 2011]], a [[lei-federal-8745-1993|Lei nº 8.745, de 9 de dezembro de 1993]], a [[lei-federal-8958-1994|Lei nº 8.958, de 20 de dezembro de 1994]], a [[lei-federal-8010-1990|Lei nº 8.010, de 29 de março de 1990]], a [[lei-federal-8032-1990|Lei nº 8.032, de 12 de abril de 1990]], e a [[lei-federal-12772-2012|Lei nº 12.772, de 28 de dezembro de 2012]], nos termos da [[emenda-constitucional-federal-85-2015|Emenda Constitucional nº 85, de 26 de fevereiro de 2015]].
+> **Ementa:** Dispõe sobre estímulos ao desenvolvimento científico, à pesquisa, à capacitação científica e tecnológica e à inovação e altera a [[lei-federal-10973-2004|Lei nº 10.973, de 2 de dezembro de 2004]], a [[lei-federal-6815-1980|Lei nº 6.815, de 19 de agosto de 1980]], a [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]], a [[lei-federal-12462-2011|Lei nº 12.462, de 4 de agosto de 2011]], a [[lei-federal-8745-1993|Lei nº 8.745, de 9 de dezembro de 1993]], a [[lei-federal-8958-1994|Lei nº 8.958, de 20 de dezembro de 1994]], a [[lei-federal-8010-1990|Lei nº 8.010, de 29 de março de 1990]], a [[lei-federal-8032-1990|Lei nº 8.032, de 12 de abril de 1990]], e a [[lei-federal-12772-2012|Lei nº 12.772, de 28 de dezembro de 2012]], nos termos da [[emenda-constitucional-federal-85-2015|Emenda Constitucional nº 85, de 26 de fevereiro de 2015]].
 
 A PRESIDENTA DA REPÚBLICA
 

@@ -17,13 +17,15 @@ Verificações (erro = código de saída 1):
   - comentários oficiais (normas/comentarios/): cada ID "X_coment" corresponde a um dispositivo X da norma_mae
   - nome do arquivo igual ao campo 'arquivo'
   - IDs {#...} únicos no arquivo
+  - cabeçalho sem repetição: o título (# ...) e a ementa (> **Ementa:** ou **Súmula:**) aparecem uma vez só; epígrafe
+    ("LEI Nº 15.022, DE ...") e parágrafo de ementa copiados do original, depois do título, são erro
   - rótulo "**Art. N..." coerente com o ID "artN..."
   - links internos [[#id]] e links entre normas [[norma#id]] apontando para IDs existentes
   - relações recíprocas: se A 'altera'/'revoga' B e B está na base, B precisa ter A em 'alterado_por'/'revogado_por'
 Avisos (não bloqueiam):
   - normas citadas que ainda não estão na base (links pendentes)
 """
-import re, sys, glob, os, collections
+import re, sys, glob, os, collections, unicodedata
 try:
     import yaml  # PyYAML, opcional: confere se o frontmatter é YAML válido (o GitHub recusa o arquivo se não for)
 except ImportError:
@@ -108,6 +110,42 @@ def validar_consultas(normas):
             avisos.append(f"consultas/uso-normas.csv: {len(faltam)} norma(s) sem linha (contam como 'ambos' na busca por sentido): {', '.join(faltam[:10])}")
     return erros, avisos
 
+EPIGRAFE = re.compile(r"^[\s*_]*(LEI|DECRETO|RESOLU|PORTARIA|INSTRU|MEDIDA|EMENDA|DELIBERA|NORMA|CONSTITUI|ATO|ORDEM|CIRCULAR|DESPACHO|PROVIMENTO)", re.I)
+FIM_CABECALHO = re.compile(r"(#{2,6} |\*\*Art|- \*\*|\|)")
+
+
+def _simples(t):
+    t = re.sub(r"\[\[[^|\]]*\|([^\]]*)\]\]", r"\1", t)
+    t = re.sub(r"\[\[([^\]]*)\]\]", r"\1", t)
+    t = unicodedata.normalize("NFKD", re.sub(r"[*_`]", "", t).casefold())
+    return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in t if not unicodedata.combining(c))).strip()
+
+
+def cabecalho_repetido(fm, corpo):
+    """Epígrafe e ementa copiadas do original, repetindo o título e a ementa do cabeçalho (padrão: um só de cada)."""
+    linhas = corpo.split("\n")
+    h1 = next((i for i, l in enumerate(linhas) if l.startswith("# ")), None)
+    if h1 is None:
+        return []
+    digitos = re.sub(r"\D", "", str(fm.get("numero", "")))
+    ementa, achados = "", []
+    for l in linhas[h1 + 1:]:
+        if FIM_CABECALHO.match(l) or re.match(r"[\s*_]*(RESOLVE|RESOLVEM|DECRETA|DETERMINA)\b[\s:*_]*$", l, re.I):
+            break          # fim do cabeçalho: artigo, título ou fecho do preâmbulo
+        m = re.match(r"> \*\*(Súmula|Ementa)[^*]*\*\*\s*(.*)", l)
+        if m and not ementa:
+            ementa = _simples(m.group(2)); continue
+        if not l.strip() or l.startswith(">") or l.startswith("**Preâmbulo"):
+            continue
+        p = _simples(l)
+        if EPIGRAFE.match(l) and len(p) < 170 and digitos and digitos in re.sub(r"\D", "", l.replace(".", "").replace(",", " ")) \
+                and not re.search(r"\b(considerando|resolve|decreta)\b", p):
+            achados.append("epígrafe repetida (o título já a traz)")
+        elif ementa and len(p) >= 25 and (p == ementa or p.startswith(ementa) or ementa.startswith(p)) \
+                and not re.match(r"[\s*_-]*considerando", l, re.I):
+            achados.append("ementa repetida (a ementa do cabeçalho já a traz)")
+    return achados
+
 
 def validar(normas):
     erros, avisos = validar_consultas(normas)
@@ -144,6 +182,9 @@ def validar(normas):
         tematicas = sorted(set(TAG_CORPO.findall(re.sub(r"\{#[^}]+\}|\[\[[^\]]*\]\]|`[^`]*`|\]\([^)]*\)", "", corpo))) - TAGS_CONTROLE)
         if tematicas:
             erros.append(f"{n}: tags no corpo {tematicas[:5]}; tags temáticas ficam só no frontmatter")
+        if not e_anexo and not e_coment:
+            for a in cabecalho_repetido(fm, corpo):
+                erros.append(f"{n}: cabeçalho duplicado: {a}")
         dup = [i for i, c in collections.Counter(ids[n]).items() if c > 1]
         if dup:
             erros.append(f"{n}: IDs duplicados {dup}")

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 4.595, de 31 de dezembro de 1964 {#lei-federal-4595-1964}
 
-> **Ementa:** Dispõe sôbre a Política e as Instituições Monetárias, Bancárias e Creditícias, cria o Conselho Monetário Nacional e dá outras providências.
-
-LEI Nº 4.595, DE 31 DE DEZEMBRO DE 1964
-
-Dispõe sobre a Política e as Instituições Monetárias, Bancárias e Creditícias, cria o Conselho Monetário Nacional e dá outras providências.
+> **Ementa:** Dispõe sobre a Política e as Instituições Monetárias, Bancárias e Creditícias, cria o Conselho Monetário Nacional e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA,**
 

@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.424, de 16 de junho de 2011 {#lei-federal-12424-2011}
 
-> **Ementa:** Altera a Lei nº 11.977, de 7 de julho de 2009, que dispõe sobre o Programa Minha Casa, Minha Vida - PMCMV e a regularização fundiária de assentamentos localizados em áreas urbanas, as Leis nºs 10.188, de 12 de fevereiro de 2001, 6.015, de 31 de dezembro de 1973, 6.766, de 19 de dezembro de 1979, 4.591, de 16 de dezembro de 1964, 8.212, de 24 de julho de 1991, e 10.406, de 10 de janeiro de 2002 - Código Civil; revoga dispositivos da Medida Provisória nº 2.197-43, de 24 de agosto de 2001; e dá outras providências.
-
-**LEI Nº 12.424, DE 16 DE JUNHO DE 2011**
+> **Ementa:** Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], que dispõe sobre o Programa Minha Casa, Minha Vida - PMCMV e a regularização fundiária de assentamentos localizados em áreas urbanas, as Leis nºs 10.188, de 12 de fevereiro de 2001, 6.015, de 31 de dezembro de 1973, 6.766, de 19 de dezembro de 1979, 4.591, de 16 de dezembro de 1964, 8.212, de 24 de julho de 1991, e 10.406, de 10 de janeiro de 2002 - Código Civil; revoga dispositivos da [[medida-provisoria-2197-43-2001|Medida Provisória nº 2.197-43, de 24 de agosto de 2001]]; e dá outras providências.
 
 *(Republicada no DOU de 20/6/2011)*
-
-Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], que dispõe sobre o Programa Minha Casa, Minha Vida - PMCMV e a regularização fundiária de assentamentos localizados em áreas urbanas, as Leis nºs 10.188, de 12 de fevereiro de 2001, 6.015, de 31 de dezembro de 1973, 6.766, de 19 de dezembro de 1979, 4.591, de 16 de dezembro de 1964, 8.212, de 24 de julho de 1991, e 10.406, de 10 de janeiro de 2002 - Código Civil; revoga dispositivos da [[medida-provisoria-2197-43-2001|Medida Provisória nº 2.197-43, de 24 de agosto de 2001]]; e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**
 

@@ -32,8 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** ALTERA DISPOSITIVOS DA CONSTITUIÇÃO FEDERAL, ACRESCENTANDO EXPRESSÕES AO SEU ARTIGO 50. (EMENTA ELABORADA PELA SUBSECRETARIA DE ANALISE PARA A COMPOSIÇÃO DA ESTRUTURA DOCUMENTAL DA BASE DE DADOS).
 
-EMENDA CONSTITUCIONAL DE REVISÃO N° 2, DE 1994
-
 **A MESA DO CONGRESSO NACIONAL**, nos termos do art. 60 da Constituição Federal, combinado com o art. 3° do Ato das Disposições Constitucionais Transitórias, promulga a seguinte emenda constitucional:
 
 ###### Art. 1º {#art1}

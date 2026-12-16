@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.497, de 9 de junho de 2011 {#decreto-federal-7497-2011}
 
-> **Ementa:** DA NOVA REDAÇÃO AO ARTIGO 152 DO DECRETO  6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO AMBIENTE E  ESTABELECE O PROCESSO ADMINISTRATIVO FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.
-
-**DECRETO Nº 7.497, DE 9 DE JUNHO DE 2011.**
-
-***Dá nova redação ao artigo 152 do Decreto no 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.***
+> **Ementa:** Dá nova redação ao artigo 152 do Decreto no 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.
 
 A PRESIDENTA DA REPÚBLICA, no uso das atribuições que lhe confere o art. 84, incisos IV e VI, alínea "a", da Constituição,
 

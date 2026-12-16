@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.934, de 5 de maio de 2009 {#lei-federal-11934-2009}
 
-> **Ementa:** Dispõe sobre limites à exposição humana a campos elétricos, magnéticos e eletromagnéticos; altera a Lei nº 4.771, de 15 de setembro de 1965; e dá outras providências.
-
-**LEI Nº 11.934, DE 5 DE MAIO DE 2009**
-
-Dispõe sobre limites à exposição humana a campos elétricos, magnéticos e eletromagnéticos; altera a [[lei-federal-4771-1965|Lei nº 4.771, de 15 de setembro de 1965]]; e dá outras providências.
+> **Ementa:** Dispõe sobre limites à exposição humana a campos elétricos, magnéticos e eletromagnéticos; altera a [[lei-federal-4771-1965|Lei nº 4.771, de 15 de setembro de 1965]]; e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

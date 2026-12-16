@@ -34,10 +34,6 @@ baixado_em: 2026-10-13
 
 1
 
-LEI Nº 9.280, DE 30 MAIO DE 1996
-
-Acrescenta um § 2º ao art. 1.031 do Código de Processo Civil, transformando o atual parágrafo único em § 1º.
-
 **O VICE-PRESIDENTE DA REPÚBLICA**, no exercício do cargo de PRESIDENTE DA REPÚBLICA, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 
 ###### Art. 1º {#art1}

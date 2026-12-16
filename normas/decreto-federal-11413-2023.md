@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 11.413, de 13 de fevereiro de 2023 {#decreto-federal-11413-2023}
 
-> **Ementa:** Institui o Certificado de Crédito de Reciclagem de Logística Reversa, o Certificado de Estruturação e Reciclagem de Embalagens em Geral e o Certificado de Crédito de Massa Futura, no âmbito dos sistemas de logística reversa de que trata o art. 33 da Lei nº 12.305, de 2 de agosto de 2010.
-
-DECRETO Nº 11.413, DE 13 DE FEVEREIRO DE 2023
-
-Institui o Certificado de Crédito de Reciclagem de Logística Reversa, o Certificado de Estruturação e Reciclagem de Embalagens em Geral e o Certificado de Crédito de Massa Futura, no âmbito dos sistemas de logística reversa de que trata o art. 33 da [[lei-federal-12305-2010|Lei nº 12.305, de 2 de agosto de 2010]].
+> **Ementa:** Institui o Certificado de Crédito de Reciclagem de Logística Reversa, o Certificado de Estruturação e Reciclagem de Embalagens em Geral e o Certificado de Crédito de Massa Futura, no âmbito dos sistemas de logística reversa de que trata o art. 33 da [[lei-federal-12305-2010|Lei nº 12.305, de 2 de agosto de 2010]].
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, **caput**, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto no art. 33 da [[lei-federal-12305-2010|Lei nº 12.305, de 2 de agosto de 2010]],
 

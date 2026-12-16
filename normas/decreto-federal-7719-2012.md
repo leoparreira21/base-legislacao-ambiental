@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.719, de 11 de abril de 2012 {#decreto-federal-7719-2012}
 
-> **Ementa:** ALTERA O ARTIGO 152 DO DECRETO  6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO AMBIENTE E ESTABELECE O PROCESSO ADMINISTRATIVO  FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.
-
-**DECRETO N° 7.719, DE 11 DE ABRIL DE 2012**
-
-***Altera o art. 152 do [[decreto-federal-6514-2008|Decreto n° 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.***
+> **Ementa:** Altera o art. 152 do [[decreto-federal-6514-2008|Decreto n° 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.
 
 A PRESIDENTA DA REPÚBLICA, no uso das atribuições que lhe confere o art. 84, caput, incisos IV e VI, alínea "a", da Constituição,
 

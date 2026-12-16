@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.471, de 20 de julho de 2026 {#lei-federal-15471-2026}
 
-> **Ementa:** Institui a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde (Ensceis); e altera a Lei nº 6.360, de 23 de setembro de 1976, a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), e a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde).
-
-LEI Nº 15.471, DE 20 DE JULHO DE 2026
-
-Institui a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde (Ensceis); e altera a [[lei-federal-6360-1976|Lei nº 6.360, de 23 de setembro de 1976]], a [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]] (Lei de Licitações e Contratos Administrativos), e a [[lei-federal-8080-1990|Lei nº 8.080, de 19 de setembro de 1990]] (Lei Orgânica da Saúde).
+> **Ementa:** Institui a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde (Ensceis); e altera a [[lei-federal-6360-1976|Lei nº 6.360, de 23 de setembro de 1976]], a [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]] (Lei de Licitações e Contratos Administrativos), e a [[lei-federal-8080-1990|Lei nº 8.080, de 19 de setembro de 1990]] (Lei Orgânica da Saúde).
 
 **O PRESIDENTE DA REPÚBLICA**
 

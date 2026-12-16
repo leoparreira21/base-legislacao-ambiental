@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.333, de 7 de janeiro de 2026 {#lei-federal-15333-2026}
 
-> **Ementa:** Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para incluir diretriz de política urbana relativa à construção, instalação, sinalização, higienização e conservação de equipamentos de uso coletivo.
-
-LEI Nº 15.333, DE 7 DE JANEIRO DE 2026
-
-Altera a [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]] (Estatuto da Cidade), para incluir diretriz de política urbana relativa à construção, instalação, sinalização, higienização e conservação de equipamentos de uso coletivo.
+> **Ementa:** Altera a [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]] (Estatuto da Cidade), para incluir diretriz de política urbana relativa à construção, instalação, sinalização, higienização e conservação de equipamentos de uso coletivo.
 
 **O PRESIDENTE DA REPÚBLICA**
 

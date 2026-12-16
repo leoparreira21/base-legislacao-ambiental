@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 6.003, de 28 de dezembro de 2006 {#decreto-federal-6003-2006}
 
-> **Ementa:** REGULAMENTA A ARRECADAÇÃO, A FISCALIZAÇÃO E A COBRANÇA DA CONTRIBUIÇÃO SOCIAL DO SALARIO-EDUCAÇÃO, A QUE SE REFEREM O ARTIGO 212, PARAGRAFO 5, DA CONSTITUIÇÃO, E AS LEIS 9.424, DE 24 DE DEZEMBRO DE 1996, E 9.766, DE 18 DE DEZEMBRO DE 1998, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 6.003 DE 28 DE DEZEMBRO DE 2006.**
-
-***Regulamenta a arrecadação, a fiscalização e a cobrança da contribuição social do salário-educação, a que se referem o art. 212, § 5o, da Constituição, e as Leis nos 9.424, de 24 de dezembro de 1996, e 9.766, de 18 de dezembro de 1998, e dá outras providências.***
+> **Ementa:** Regulamenta a arrecadação, a fiscalização e a cobrança da contribuição social do salário-educação, a que se referem o art. 212, § 5o, da Constituição, e as Leis nos 9.424, de 24 de dezembro de 1996, e 9.766, de 18 de dezembro de 1998, e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto no art. 9o da Lei no 9.766, de 18 de dezembro de 1998,
 

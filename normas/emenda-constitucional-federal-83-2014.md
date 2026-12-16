@@ -34,10 +34,6 @@ sha256_md_historico: "7d00087c36ad47e7bb595ed0adb1f10612ae31eaaff8cdeeb10dc3bbcd
 
 > **Ementa:** Acrescenta o art. 92-A ao Ato das Disposições Constitucionais Transitórias - ADCT.
 
-EMENDA CONSTITUCIONAL N° 83
-
-***Acrescenta o art. 92-A ao Ato das Disposições Constitucionais Transitórias - ADCT.***
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

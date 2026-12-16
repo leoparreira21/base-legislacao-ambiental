@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.312, de 12 de julho de 2016 {#lei-federal-13312-2016}
 
-> **Ementa:** Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, para tornar obrigatória a medição individualizada do consumo hídrico nas novas edificações condominiais.
-
-LEI Nº 13.312, DE 12 DE JULHO DE 2016
-
-Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]], que estabelece diretrizes nacionais para o saneamento básico, para tornar obrigatória a medição individualizada do consumo hídrico nas novas edificações condominiais.
+> **Ementa:** Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]], que estabelece diretrizes nacionais para o saneamento básico, para tornar obrigatória a medição individualizada do consumo hídrico nas novas edificações condominiais.
 
 **O VICE-PRESIDENTE DA REPÚBLICA**, no exercício do cargo de **PRESIDENTE DA REPÚBLICA**,
 

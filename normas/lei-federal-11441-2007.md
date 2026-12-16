@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.441, de 4 de janeiro de 2007 {#lei-federal-11441-2007}
 
-> **Ementa:** Altera dispositivos da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, possibilitando a realização de inventário, partilha, separação consensual e divórcio consensual por via administrativa.
-
-**LEI No- 11.441, DE 4 DE JANEIRO DE 2007**
-
-***Altera dispositivos da Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, possibilitando a realização de inventário, partilha, separação consensual e divórcio consensual por via administrativa.***
+> **Ementa:** Altera dispositivos da Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, possibilitando a realização de inventário, partilha, separação consensual e divórcio consensual por via administrativa.
 
 O P R E S I D E N T E D A R E P Ú B L I C A Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

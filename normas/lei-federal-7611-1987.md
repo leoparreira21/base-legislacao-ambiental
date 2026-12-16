@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 7.611, de 8 de julho de 1987 {#lei-federal-7611-1987}
 
-> **Ementa:** Altera os arts. 1º, 3º (Vetado) do Decreto-Lei nº 1.940, de 25 de maio de   1982, que institui contribuição social, cria o Fundo de Investimento Social -   FINSOCIAL e dá outras providências.
+> **Ementa:** Altera os arts. 1º, 3º (VETADO) do Decreto-lei nº 1.940, de 25 de maio de 1982, que institui contribuição social, cria o Fundo de Investimento Social - Finsocial, e dá outras providências.
 
 1
-
-LEI Nº 7.611, DE 8 DE JULHO DE 1987
-
-Altera os arts. 1º, 3º (VETADO) do Decreto-lei nº 1.940, de 25 de maio de 1982, que institui contribuição social, cria o Fundo de Investimento Social - Finsocial, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA** Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:
 

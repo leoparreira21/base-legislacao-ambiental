@@ -34,10 +34,6 @@ sha256_md_historico: "cea541b8bcb5b7f2e8fbb7c9308683b16996b13f824cbab5edbf4a4fa6
 
 > **Ementa:** Altera os incisos II, III e VIII do § 3º do art. 142 da Constituição Federal, para estender aos profissionais de saúde das Forças Armadas a possibilidade de cumulação de cargo a que se refere o art. 37, inciso XVI, alínea "c".
 
-EMENDA CONSTITUCIONAL Nº 77
-
-***Altera os incisos II, III e VIII do § 3º do art. 142 da Constituição Federal, para estender aos profissionais de saúde das Forças Armadas a possibilidade de cumulação de cargo a que se refere o art. 37, inciso XVI, alínea "c".***
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Artigo único {#art1u}

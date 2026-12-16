@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.132, de 4 de julho de 2005 {#lei-federal-11132-2005}
 
-> **Ementa:** Acrescenta artigo à Lei nº 9.985, de 18 de julho de 2000, que regulamenta o art. 225, § 1º, incisos I, II, III e VII da Constituição Federal e institui o Sistema Nacional de Unidades de Conservação da Natureza.
-
-**LEI Nº 11.132, DE 4 DE JULHO DE 2005**
-
-***Acrescenta artigo à Lei n o 9.985, de 18 de julho de 2000, que regulamenta o art. 225, § 1 o , incisos I, II, III e VII da Constituição Federal e institui o Sistema Nacional de Unidades de Conservação da Natureza.***
+> **Ementa:** Acrescenta artigo à Lei n o 9.985, de 18 de julho de 2000, que regulamenta o art. 225, § 1 o , incisos I, II, III e VII da Constituição Federal e institui o Sistema Nacional de Unidades de Conservação da Natureza.
 
 O P R E S I D E N T E D A R E P Ú B L I C A
 

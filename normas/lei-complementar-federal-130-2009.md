@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Complementar Federal nº 130, de 17 de abril de 2009 {#lei-complementar-federal-130-2009}
 
-> **Ementa:** Dispõe sobre o Sistema Nacional de Crédito Cooperativo e revoga dispositivos das Leis nºs 4.595, de 31 de dezembro de 1964, e 5.764, de 16 de dezembro de 1971. ;
-
-**LEI COMPLEMENTAR Nº 130, DE 17 DE ABRIL DE 2009**
-
-Dispõe sobre o Sistema Nacional de Crédito Cooperativo e revoga dispositivos das Leis nºs 4.595, de 31 de dezembro de 1964, e 5.764, de 16 de dezembro de 1971.
+> **Ementa:** Dispõe sobre o Sistema Nacional de Crédito Cooperativo e revoga dispositivos das Leis nºs 4.595, de 31 de dezembro de 1964, e 5.764, de 16 de dezembro de 1971.
 
 **O PRESIDENTE DA REPÚBLICA**
 

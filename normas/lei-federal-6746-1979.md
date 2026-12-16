@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 6.746, de 10 de dezembro de 1979 {#lei-federal-6746-1979}
 
-> **Ementa:** Altera o disposto nos arts. 49 e 50 da Lei n. 4504, de 30 de novembro de 1964 (Estatuto da Terra), e dá outras providências.
-
-**LEI Nº 6.746, DE 10 DE DEZEMBRO DE 1979**
-
-***Altera o disposto nos arts. 49 e 50 da [[lei-federal-4504-1964|Lei nº 4.504, de 30 de novembro de 1964]] (Estatuto da Terra), e dá outras providências.***
+> **Ementa:** Altera o disposto nos arts. 49 e 50 da [[lei-federal-4504-1964|Lei nº 4.504, de 30 de novembro de 1964]] (Estatuto da Terra), e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:
 

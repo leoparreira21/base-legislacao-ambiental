@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.598, de 21 de março de 2012 {#lei-federal-12598-2012}
 
-> **Ementa:** Estabelece normas especiais para as compras, as contratações e o desenvolvimento de produtos e de sistemas de defesa; dispõe sobre regras de incentivo à área estratégica de defesa; altera a Lei nº 12.249, de 11 de junho de 2010; e dá outras providências.
-
-**LEI Nº 12.598, DE 21 DE MARÇO DE 2012**
-
-Estabelece normas especiais para as compras, as contratações e o desenvolvimento de produtos e de sistemas de defesa; dispõe sobre regras de incentivo à área estratégica de defesa; altera a [[lei-federal-12249-2010|Lei nº 12.249, de 11 de junho de 2010]]; e dá outras providências.
+> **Ementa:** Estabelece normas especiais para as compras, as contratações e o desenvolvimento de produtos e de sistemas de defesa; dispõe sobre regras de incentivo à área estratégica de defesa; altera a [[lei-federal-12249-2010|Lei nº 12.249, de 11 de junho de 2010]]; e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 6.660, de 21 de novembro de 2008 {#decreto-federal-6660-2008}
 
-> **Ementa:** REGULAMENTA DISPOSITIVOS DA LEI 11.428, DE 22 DE DEZEMBRO DE 2006, QUE DISPÕE SOBRE A UTILIZAÇÃO E PROTEÇÃO DA VEGETAÇÃO NATIVA DO BIOMA MATA ATLANTICA.
-
-**DECRETO Nº 6.660, DE 21 DE NOVEMBRO DE 2008.**
-
-***Regulamenta dispositivos da Lei no 11.428, de 22 de dezembro de 2006, que dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica.***
+> **Ementa:** Regulamenta dispositivos da Lei no 11.428, de 22 de dezembro de 2006, que dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto na Lei no 11.428, de 22 de dezembro de 2006,
 

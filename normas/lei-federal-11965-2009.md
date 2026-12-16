@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.965, de 3 de julho de 2009 {#lei-federal-11965-2009}
 
-> **Ementa:** Dá nova redação aos arts. 982 e 1.124-A da Lei nº 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.
-
-**LEI Nº 11.965, DE 3 DE JULHO DE 2009.**
-
-***Dá nova redação aos arts. 982 e 1.124-A da Lei no 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.***
+> **Ementa:** Dá nova redação aos arts. 982 e 1.124-A da Lei no 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

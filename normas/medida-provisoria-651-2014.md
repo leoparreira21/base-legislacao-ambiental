@@ -30,13 +30,9 @@ baixado_em: 2026-10-15
 
 # Medida Provisória nº 651, de 9 de julho de 2014 {#medida-provisoria-651-2014}
 
-> **Ementa:** Dispõe sobre os fundos de índice de renda fixa, sob a responsabilidade tributária na integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros; sobre a tributação das operações de empréstimos de ativos financeiros; sobre a isenção de imposto sobre a renda na alienação de ações de empresas pequenas e médias; prorroga o prazo de que trata a Lei nº 12.431, de 24 de junho de 2011; e dá outras providências.
-
-**MEDIDA PROVISÓRIA Nº 651, DE 9 DE JULHO DE 2014**
+> **Ementa:** Dispõe sobre os fundos de índice de renda fixa, sob a responsabilidade tributária na integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros; sobre a tributação das operações de empréstimos de ativos financeiros; sobre a isenção de imposto sobre a renda na alienação de ações de empresas pequenas e médias; prorroga o prazo de que trata a [[lei-federal-12431-2011|Lei nº 12.431, de 24 de junho de 2011]]; e dá outras providências.
 
 *(Convertida com alterações na Lei nº 13.043, de 13/11/2014)*
-
-Dispõe sobre os fundos de índice de renda fixa, sob a responsabilidade tributária na integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros; sobre a tributação das operações de empréstimos de ativos financeiros; sobre a isenção de imposto sobre a renda na alienação de ações de empresas pequenas e médias; prorroga o prazo de que trata a [[lei-federal-12431-2011|Lei nº 12.431, de 24 de junho de 2011]]; e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

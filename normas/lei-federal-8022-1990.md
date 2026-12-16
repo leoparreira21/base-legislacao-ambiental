@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.022, de 12 de abril de 1990 {#lei-federal-8022-1990}
 
-> **Ementa:** Altera o sistema de administração das receitas federais, e dá outras   providências.
+> **Ementa:** Altera o sistema de administração das receitas federais, e dá outras providências.
 
 1
-
-LEI N° 8.022, DE 12 DE ABRIL DE 1990
-
-Altera o sistema de administração das receitas federais, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:
 

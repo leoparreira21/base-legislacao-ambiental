@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 10.444, de 7 de maio de 2002 {#lei-federal-10444-2002}
 
-> **Ementa:** Altera a Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.
-
-LEI Nº 10.444, DE 7 DE MAIO DE 2002
-
-Altera a [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
+> **Ementa:** Altera a [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 O PRESIDENTE DA REPÚBLICA, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:
 

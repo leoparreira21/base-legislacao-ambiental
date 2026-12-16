@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Institui o Estatuto da Microempresa e da Empresa de Pequeno Porte, dispondo sobre o tratamento jurídico diferenciado, simplificado e favorecido previsto nos arts. 170 e 179 da Constituição Federal.
 
-LEI N° 9.841, DE 5 DE OUTUBRO DE 1999.
-
-Institui o Estatuto da Microempresa e da Empresa de Pequeno Porte, dispondo sobre o tratamento jurídico diferenciado, simplificado e favorecido previsto nos arts. 170 e 179 da Constituição Federal.
-
 **O PRESIDENTE DA REPÚBLICA**, Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 
 #### CAPÍTULO I — DO TRATAMENTO JURÍDICO DIFERENCIADO

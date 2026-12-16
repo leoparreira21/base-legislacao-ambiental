@@ -32,11 +32,7 @@ sha256_md_historico: "64dc7a11bd011b7e5582d992e5f2858d21c5fd75d31671aed1a8c61e0e
 
 # Emenda Constitucional nº 136, de 9 de setembro de 2025 {#emenda-constitucional-federal-136-2025}
 
-> **Ementa:** Altera a Constituição Federal, o Ato das Disposições Constitucionais Transitórias e a Emenda Constitucional nº 113, de 8 de dezembro de 2021, a fim de instituir limite para o pagamento de precatórios pelos Estados, pelo Distrito Federal e pelos Municípios e de estipular novo prazo de parcelamento especial de débitos dos Estados, dos Municípios e do Distrito Federal com seus regimes próprios de previdência social e dos Municípios com o Regime Geral de Previdência Social; e dá outras providências.
-
-EMENDA CONSTITUCIONAL Nº 136
-
-Altera a Constituição Federal, o Ato das Disposições Constitucionais Transitórias e a [[emenda-constitucional-federal-113-2021|Emenda Constitucional nº 113, de 8 de dezembro de 2021]], a fim de instituir limite para o pagamento de precatórios pelos Estados, pelo Distrito Federal e pelos Municípios e de estipular novo prazo de parcelamento especial de débitos dos Estados, dos Municípios e do Distrito Federal com seus regimes próprios de previdência social e dos Municípios com o Regime Geral de Previdência Social; e dá outras providências.
+> **Ementa:** Altera a Constituição Federal, o Ato das Disposições Constitucionais Transitórias e a [[emenda-constitucional-federal-113-2021|Emenda Constitucional nº 113, de 8 de dezembro de 2021]], a fim de instituir limite para o pagamento de precatórios pelos Estados, pelo Distrito Federal e pelos Municípios e de estipular novo prazo de parcelamento especial de débitos dos Estados, dos Municípios e do Distrito Federal com seus regimes próprios de previdência social e dos Municípios com o Regime Geral de Previdência Social; e dá outras providências.
 
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 

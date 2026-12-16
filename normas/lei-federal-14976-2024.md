@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.976, de 18 de setembro de 2024 {#lei-federal-14976-2024}
 
-> **Ementa:** Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), a fim de dispor sobre a competência dos juizados especiais cíveis para o processamento e o julgamento das causas previstas no inciso II do art. 275 da Lei nº 5.869, de 11 de janeiro de 1973.
-
-LEI Nº 14.976, DE 18 DE SETEMBRO DE 2024
-
-Altera a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), a fim de dispor sobre a competência dos juizados especiais cíveis para o processamento e o julgamento das causas previstas no inciso II do art. 275 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]].
+> **Ementa:** Altera a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), a fim de dispor sobre a competência dos juizados especiais cíveis para o processamento e o julgamento das causas previstas no inciso II do art. 275 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]].
 
 **O PRESIDENTE DA REPÚBLICA**
 

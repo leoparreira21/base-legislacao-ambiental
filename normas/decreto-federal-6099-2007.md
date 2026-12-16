@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 6.099, de 26 de abril de 2007 {#decreto-federal-6099-2007}
 
-> **Ementa:** APROVA A ESTRUTURA REGIMENTAL E O QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 6.099, DE 26 DE ABRIL DE 2007.**
-
-***Aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA, e dá outras providências.***
+> **Ementa:** Aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA, e dá outras providências.
 
 O VICE-PRESIDENTE DA REPÚBLICA, no exercício do cargo de Presidente da República, usando das atribuições que lhe confere o art. 84, incisos IV e VI, alínea “a”, da Constituição, e tendo em vista o disposto na Lei no 7.735, de 22 de fevereiro de 1989,
 

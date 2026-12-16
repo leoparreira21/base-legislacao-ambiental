@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.887, de 17 de outubro de 2019 {#lei-federal-13887-2019}
 
-> **Ementa:** Altera a Lei nº 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa e dá outras providências.
-
-LEI Nº 13.887, DE 17 DE OUTUBRO DE 2019
-
-Altera a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], que dispõe sobre a proteção da vegetação nativa e dá outras providências.
+> **Ementa:** Altera a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], que dispõe sobre a proteção da vegetação nativa e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

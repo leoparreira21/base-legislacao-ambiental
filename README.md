@@ -52,6 +52,15 @@ fonte: ...
 ```
 As relações são **recíprocas**: se A `altera` B, B tem A em `alterado_por`. O mesmo vale para `revoga`/`revogado_por` e `regulamenta`/`regulamentado_por`.
 
+### Cabeçalho: um só título e uma só ementa
+Decisão de Leo (16/12/2026). Todo arquivo de norma abre com **um** título e **um** cabeçalho, nesta ordem:
+1. `# Título {#arquivo}`: o nome e a data do ato, como no campo `norma` ("Lei Federal nº 15.022, de 13 de novembro de 2024").
+2. `> **Ementa:** ...` (ou `> **Súmula:** ...`): a ementa **uma vez só**, com os links para as normas citadas nela (a redação do original, e não a do cadastro em maiúsculas).
+3. Notas de cabeçalho que o original traz (`> **Publicação:**`, "(Vide ...)", "Mensagem de veto"), o preâmbulo ("O PRESIDENTE DA REPÚBLICA...", "Considerando...", "RESOLVE:") e então o primeiro artigo.
+
+A epígrafe do original ("LEI Nº 15.022, DE 13 DE NOVEMBRO DE 2024") **não é transcrita**, porque repete o título, e o parágrafo de ementa copiado do original também não, porque repete a ementa. Se o original traz a ementa com links e o cadastro a traz sem, vale a do original, na linha `> **Ementa:**`. Se a ementa do original difere da do cadastro (ementa com redação dada por outra norma), vale a do original e a nota "(Ementa com redação dada pela ...)" fica junto dela.
+`python scripts/validar.py` aponta como erro o cabeçalho que repete a epígrafe ou a ementa, e `python scripts/uniformizar_cabecalho.py --aplicar` corrige o arquivo. O `importar_ctresb.py` já chama essa correção.
+
 ### Hierarquia e IDs (padrão LexML)
 | Dispositivo | ID | Exemplo de rótulo |
 |---|---|---|

@@ -36,10 +36,6 @@ sha256_md_historico: "437c637cac5a7dac8f34bb731af6c6d1b8d9b1b8bc4472c7e9284314b3
 
 1
 
-EMENDA CONSTITUCIONAL Nº 42
-
-Altera o Sistema Tributário Nacional e dá outras providências.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

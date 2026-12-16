@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Regulamenta o art. 236 da Constituição Federal, dispondo sobre serviços notariais e de registro.
 
-**LEI Nº 8.935, DE 18 DE NOVEMBRO DE 1994**
-
-Regulamenta o art. 236 da Constituição Federal, dispondo sobre serviços notariais e de registro.
-
 O PRESIDENTE DA REPÚBLICA
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:

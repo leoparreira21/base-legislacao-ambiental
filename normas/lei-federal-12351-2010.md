@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.351, de 22 de dezembro de 2010 {#lei-federal-12351-2010}
 
-> **Ementa:** Dispõe sobre a exploração e a produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos, sob o regime de partilha de produção, em áreas do pré-sal e em áreas estratégicas; cria o Fundo Social - FS e dispõe sobre sua estrutura e fontes de recursos; altera dispositivos da Lei nº 9.478, de 6 de agosto de 1997; e dá outras providências.
-
-**LEI Nº 12.351, DE 22 DE DEZEMBRO DE 2010**
-
-Dispõe sobre a exploração e a produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos, sob o regime de partilha de produção, em áreas do pré-sal e em áreas estratégicas; cria o Fundo Social - FS e dispõe sobre sua estrutura e fontes de recursos; altera dispositivos da [[lei-federal-9478-1997|Lei nº 9.478, de 6 de agosto de 1997]]; e dá outras providências.
+> **Ementa:** Dispõe sobre a exploração e a produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos, sob o regime de partilha de produção, em áreas do pré-sal e em áreas estratégicas; cria o Fundo Social - FS e dispõe sobre sua estrutura e fontes de recursos; altera dispositivos da [[lei-federal-9478-1997|Lei nº 9.478, de 6 de agosto de 1997]]; e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

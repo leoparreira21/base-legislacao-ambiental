@@ -36,10 +36,6 @@ baixado_em: 2026-10-20
 
 > **Ementa:** Dispõe sobre o funcionamento de empresas especializadas na prestação de serviço de controle de vetores e pragas urbanas e dá outras providências.
 
-RESOLUÇÃO RDC Nº 622, DE 9 DE Março DE 2022
-
-Dispõe sobre o funcionamento de empresas especializadas na prestação de serviço de controle de vetores e pragas urbanas e dá outras providências.
-
 A Diretoria Colegiada da Agência Nacional de Vigilância Sanitária, no uso das atribuições que lhe confere o art. 15, III e IV, aliado ao art. 7º, III e IV da [[lei-federal-9782-1999|Lei nº 9.782, de 26 de janeiro de 1999]], e ao art. 187, VI, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve adotar a seguinte Resolução, conforme deliberado em reunião realizada em 9 de março de 2022, e eu, Diretor-Presidente, determino a sua publicação.
 
 #### CAPÍTULO I — DISPOSIÇÕES INICIAIS

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 6.189, de 16 de dezembro de 1974 {#lei-federal-6189-1974}
 
-> **Ementa:** Altera a Lei nº 4.118, de 27 de agosto de 1962, e a Lei n. 5740, de 1º de dezembro de 1971, que criaram, respectivamente, a comissão Nacional de Energia Nuclear - CNEN e a Companhia Brasileira de Tecnologia Nuclear - CBTN, que passa a denominar-se Empresas Nucleares Brasileiras Sociedade Anônima - NUCLEBRÁS, e dá outras providências.
-
-LEI Nº 6.189, DE 16 DE DEZEMBRO DE 1974
-
-Altera a [[lei-federal-4118-1962|Lei nº 4.118, de 27 de agosto de 1962]], e a Lei n. 5740, de 1º de dezembro de 1971, que criaram, respectivamente, a comissão Nacional de Energia Nuclear - CNEN e a Companhia Brasileira de Tecnologia Nuclear - CBTN, que passa a denominar-se Empresas Nucleares Brasileiras Sociedade Anônima - NUCLEBRÁS, e dá outras providências.
+> **Ementa:** Altera a [[lei-federal-4118-1962|Lei nº 4.118, de 27 de agosto de 1962]], e a Lei n. 5740, de 1º de dezembro de 1971, que criaram, respectivamente, a comissão Nacional de Energia Nuclear - CNEN e a Companhia Brasileira de Tecnologia Nuclear - CBTN, que passa a denominar-se Empresas Nucleares Brasileiras Sociedade Anônima - NUCLEBRÁS, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA,**
 

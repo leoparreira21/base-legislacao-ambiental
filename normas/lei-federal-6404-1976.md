@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre as sociedades por ações.
 
-LEI Nº 6.404, DE 15 DE DEZEMBRO DE 1976
-
-Dispõe sobre as sociedades por ações.
-
 **O PRESIDENTE DA REPÚBLICA,**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

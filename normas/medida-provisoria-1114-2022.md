@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Medida Provisória nº 1.114, de 20 de abril de 2022 {#medida-provisoria-1114-2022}
 
-> **Ementa:** Altera a Lei nº 11.977, de 7 de julho de 2009, a Lei nº 14.118, de 12 de janeiro de 2021, a Lei nº 12.087, de 11 de novembro de 2009, e a Lei nº 14.042, de 19 de agosto de 2020, que dispõem sobre o Fundo Garantidor de Habitação Popular, a participação da União em fundos garantidores de risco de crédito para micro, pequenas e médias empresas, e o Programa Emergencial de Acesso a Crédito.
-
-MEDIDA PROVISÓRIA Nº 1.114, DE 20 DE ABRIL DE 2022
-
-Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], a [[lei-federal-14118-2021|Lei nº 14.118, de 12 de janeiro de 2021]], a [[lei-federal-12087-2009|Lei nº 12.087, de 11 de novembro de 2009]], e a [[lei-federal-14042-2020|Lei nº 14.042, de 19 de agosto de 2020]], que dispõem sobre o Fundo Garantidor de Habitação Popular, a participação da União em fundos garantidores de risco de crédito para micro, pequenas e médias empresas, e o Programa Emergencial de Acesso a Crédito.
+> **Ementa:** Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], a [[lei-federal-14118-2021|Lei nº 14.118, de 12 de janeiro de 2021]], a [[lei-federal-12087-2009|Lei nº 12.087, de 11 de novembro de 2009]], e a [[lei-federal-14042-2020|Lei nº 14.042, de 19 de agosto de 2020]], que dispõem sobre o Fundo Garantidor de Habitação Popular, a participação da União em fundos garantidores de risco de crédito para micro, pequenas e médias empresas, e o Programa Emergencial de Acesso a Crédito.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

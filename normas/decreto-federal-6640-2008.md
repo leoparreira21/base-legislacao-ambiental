@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 6.640, de 7 de novembro de 2008 {#decreto-federal-6640-2008}
 
-> **Ementa:** DA NOVA REDAÇÃO AOS ARTIGOS 1, 2, 3, 4 E 5 E ACRESCENTA OS ARTIGOS 5-A E 5-B AO DECRETO 99.556, DE 1 DE OUTUBRO DE 1990, QUE DISPÕE SOBRE A PROTEÇÃO DAS CAVIDADES NATURAIS SUBTERRANEAS EXISTENTES NO TERRITORIO NACIONAL.
-
-**DECRETO Nº 6.640, DE 7 DE NOVEMBRO DE 2008.**
-
-***Dá nova redação aos arts. 1o, 2o, 3o, 4o e 5o e acrescenta os arts. 5-A e 5-B ao Decreto no 99.556, de 1o de outubro de 1990, que dispõe sobre a proteção das cavidades naturais subterrâneas existentes no território nacional.***
+> **Ementa:** Dá nova redação aos arts. 1o, 2o, 3o, 4o e 5o e acrescenta os arts. 5-A e 5-B ao Decreto no 99.556, de 1o de outubro de 1990, que dispõe sobre a proteção das cavidades naturais subterrâneas existentes no território nacional.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, e tendo em vista o disposto nos arts. 20, inciso X, e 216, inciso V, da Constituição, e na Lei no 6.938, de 31 de agosto de 1981,
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.673, de 8 de maio de 2008 {#lei-federal-11673-2008}
 
-> **Ementa:** Altera a Lei nº 10.257, de 10 de julho de 2001 - Estatuto da Cidade, para prorrogar o prazo para a elaboração dos planos diretores municipais.
-
-**LEI Nº 11.673, DE 8 MAIO DE 2008.**
-
-***Altera a Lei no 10.257, de 10 de julho de 2001 - Estatuto da Cidade, para prorrogar o prazo para a elaboração dos planos diretores municipais.***
+> **Ementa:** Altera a Lei no 10.257, de 10 de julho de 2001 - Estatuto da Cidade, para prorrogar o prazo para a elaboração dos planos diretores municipais.
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

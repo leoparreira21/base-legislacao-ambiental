@@ -34,10 +34,6 @@ sha256_md_historico: "0a192f9c9c8f64db70a3f47771f0c7ef446faaa46e51c3d2e467913316
 
 > **Ementa:** Altera o art. 105 da Constituição Federal para instituir no recurso especial o requisito da relevância das questões de direito federal infraconstitucional.
 
-EMENDA CONSTITUCIONAL Nº 125
-
-Altera o art. 105 da Constituição Federal para instituir no recurso especial o requisito da relevância das questões de direito federal infraconstitucional.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

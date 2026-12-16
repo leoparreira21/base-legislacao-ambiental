@@ -32,13 +32,9 @@ sha256_md_historico: "29b8c2c92893162be7c19f68d73f7e5b11eeba4a2361637fb5b1234f97
 
 # Emenda Constitucional nº 41, de 19 de dezembro de 2003 {#emenda-constitucional-federal-41-2003}
 
-> **Ementa:** Modifica os arts. 37, 40, 42, 48, 96, 149 e 201 da Constituição Federal, revoga o inciso IX do § 3º do art. 142 da Constituição Federal e dispositivos da Emenda Constitucional nº 20, de 15 de dezembro de 1998, e dá outras providências.
+> **Ementa:** Modifica os arts. 37, 40, 42, 48, 96, 149 e 201 da Constituição Federal, revoga o inciso IX do § 3º do art. 142 da Constituição Federal e dispositivos da [[emenda-constitucional-federal-20-1998|Emenda Constitucional nº 20, de 15 de dezembro de 1998]], e dá outras providências.
 
 1
-
-EMENDA CONSTITUCIONAL Nº 41
-
-Modifica os arts. 37, 40, 42, 48, 96, 149 e 201 da Constituição Federal, revoga o inciso IX do § 3º do art. 142 da Constituição Federal e dispositivos da [[emenda-constitucional-federal-20-1998|Emenda Constitucional nº 20, de 15 de dezembro de 1998]], e dá outras providências.
 
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 

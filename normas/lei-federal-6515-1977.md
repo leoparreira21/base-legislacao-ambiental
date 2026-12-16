@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Regula os casos de dissolução da sociedade conjugal e do casamento, seus efeitos e respectivos processos, e dá outras providências.
 
-LEI Nº 6.515, DE 26 DE DEZEMBRO DE 1977
-
-Regula os casos de dissolução da sociedade conjugal e do casamento, seus efeitos e respectivos processos, e dá outras providências.
-
 O PRESIDENTE DA REPÚBLICA,
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

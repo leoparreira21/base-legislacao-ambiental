@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.598, de 3 de dezembro de 2007 {#lei-federal-11598-2007}
 
-> **Ementa:** Estabelece diretrizes e procedimentos para a simplificação e integração do processo de registro e legalização de empresários e de pessoas jurídicas, cria a Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - REDESIM; altera a Lei nº 8.934, de 18 de novembro de 1994; revoga dispositivos do Decreto-Lei nº 1.715, de 22 de novembro de 1979, e das Leis nºs 7.711, de 22 de dezembro de 1988, 8.036, de 11 de maio de 1990, 8.212, de 24 de julho de 1991, e 8.906, de 4 de julho de 1994; e dá outras providências.
-
-**LEI Nº 11.598, DE 3 DE DEZEMBRO DE 2007**
-
-Estabelece diretrizes e procedimentos para a simplificação e integração do processo de registro e legalização de empresários e de pessoas jurídicas, cria a Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - REDESIM; altera a [[lei-federal-8934-1994|Lei nº 8.934, de 18 de novembro de 1994]]; revoga dispositivos do [[decreto-lei-federal-1715-1979|Decreto-Lei nº 1.715, de 22 de novembro de 1979]], e das Leis nºs 7.711, de 22 de dezembro de 1988, 8.036, de 11 de maio de 1990, 8.212, de 24 de julho de 1991, e 8.906, de 4 de julho de 1994; e dá outras providências.
+> **Ementa:** Estabelece diretrizes e procedimentos para a simplificação e integração do processo de registro e legalização de empresários e de pessoas jurídicas, cria a Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - REDESIM; altera a [[lei-federal-8934-1994|Lei nº 8.934, de 18 de novembro de 1994]]; revoga dispositivos do [[decreto-lei-federal-1715-1979|Decreto-Lei nº 1.715, de 22 de novembro de 1979]], e das Leis nºs 7.711, de 22 de dezembro de 1988, 8.036, de 11 de maio de 1990, 8.212, de 24 de julho de 1991, e 8.906, de 4 de julho de 1994; e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 
