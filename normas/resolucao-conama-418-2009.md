@@ -9,11 +9,11 @@ ano: 2009
 data_assinatura: 2009-11-25
 ementa: "Dispõe sobre critérios para a elaboração de Planos de Controle de Poluição Veicular - PCPV e para a implantação de Programas de Inspeção e Manutenção de Veículos em Uso - I/M pelos órgãos estaduais e municipais de meio ambiente e determina novos limites de emissão e procedimentos para a avaliação do estado de manutenção de veículos em uso"
 situacao: vigente
-texto: compilado (atualizado até a Resolução CONAMA nº 435/2011)
+texto: compilado (atualizado até a Resolução CONAMA nº 451/2012)
 anexos: "tipo 3: 1"
 regulamenta: []
 altera: []
-alterado_por: ["[[resolucao-conama-426-2010]]", "[[resolucao-conama-435-2011]]"]
+alterado_por: ["[[resolucao-conama-426-2010]]", "[[resolucao-conama-435-2011]]", "[[resolucao-conama-451-2012]]"]
 revoga: ["[[resolucao-conama-15-1994]]", "[[resolucao-conama-18-1995]]", "[[resolucao-conama-227-1997]]", "[[resolucao-conama-251-1999]]", "[[resolucao-conama-252-1999]]", "[[resolucao-conama-256-1999]]", "[[resolucao-conama-7-1993]]"]
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]", "[[lei-federal-8723-1993]]", "[[lei-federal-9503-1997]]", "[[resolucao-conama-15-1995]]", "[[resolucao-conama-16-1995]]", "[[resolucao-conama-18-1986]]", "[[resolucao-conama-5-1989]]"]
@@ -341,16 +341,16 @@ Considerando a necessidade de rever, atualizar e sistematizar a legislação ref
 - **Anexo I, linha 6** {#anexo1_lin6} 2.1. O fator de diluição dos gases de escapamento deve ser igual ou inferior a 2,5. No caso do fator de diluição ser inferior a 1,0, este deverá ser considerado como igual a 1,0, para o cálculo dos valores corrigidos de CO e HC.
 - **Anexo I, linha 7** {#anexo1_lin7} 2.2. A velocidade angular de marcha lenta deverá ser estável dentro de uma faixa de 300 rpm e não exceder os limites mínimo de 700rpm e máximo de 1400 rpm.
 
-**Tabela 3 - Limites máximos de emissão de COcorrigido, HCcorrigido em marcha lenta e de fator de diluição(1) para motociclos e veículos similares com motor do ciclo Otto de 4 tempos(2):** {#anexo1_tab3}
+**Tabela 3 - Limites máximos de emissão de COcorrigido (%) e de HCcorrigido (ppm) em marcha lenta e de fator de diluição para motociclos e veículos similares com motor do ciclo Otto de 4 tempos.** {#anexo1_tab3} #redacao-alterada *(Redação dada pela [[resolucao-conama-451-2012#anexo1_tab3|Resolução CONAMA nº 451/2012]])*
 
-- **Anexo I, Tabela 3, linha 1** {#anexo1_tab3_lin1} Ano de fabricação: Até 2002 | Cilindrada: Todas | 1a Fase (2010) — COcorr (%): 7,0 | 1a Fase (2010) — HCcorr (ppm): 3500 | 2a Fase (a partir de 2011) — COcorr (%): 5,0 | 2a Fase (a partir de 2011) — HCcorr (ppm): 3500
-- **Anexo I, Tabela 3, linha 2** {#anexo1_tab3_lin2} Ano de fabricação: 2003 a 2008 | Cilindrada: <250cc | 1a Fase (2010) — COcorr (%): 6,0 | 1a Fase (2010) — HCcorr (ppm): 2000 | 2a Fase (a partir de 2011) — COcorr (%): 4,5 | 2a Fase (a partir de 2011) — HCcorr (ppm): 2000
-- **Anexo I, Tabela 3, linha 3** {#anexo1_tab3_lin3} Ano de fabricação: 2003 a 2008 | Cilindrada: ≥250cc | 1a Fase (2010) — COcorr (%): 4,5 | 1a Fase (2010) — HCcorr (ppm): 2000 | 2a Fase (a partir de 2011) — COcorr (%): 4,5 | 2a Fase (a partir de 2011) — HCcorr (ppm): 2000
-- **Anexo I, Tabela 3, linha 4** {#anexo1_tab3_lin4} Ano de fabricação: A partir de 2009 | Cilindrada: Todas | 1a Fase (2010) — COcorr (%): 1,0 | 1a Fase (2010) — HCcorr (ppm): 200 | 2a Fase (a partir de 2011) — COcorr (%): 1,0 | 2a Fase (a partir de 2011) — HCcorr (ppm): 200
+- **Anexo I, Tabela 3, linha 1** {#anexo1_tab3_lin1} #redacao-alterada Ano de fabricação: Até 2002 | Cilindrada(*): Todas | CO (%): 7,0 | HC (ppm): 3.500
+- **Anexo I, Tabela 3, linha 2** {#anexo1_tab3_lin2} #redacao-alterada Ano de fabricação: 2003 a 2009 | Cilindrada(*): <250 cc | CO (%): 6,0 | HC (ppm): 2.000
+- **Anexo I, Tabela 3, linha 3** {#anexo1_tab3_lin3} #redacao-alterada Ano de fabricação: 2003 a 2009 | Cilindrada(*): ≥250 cc | CO (%): 4,5 | HC (ppm): 2.000
+- **Anexo I, Tabela 3, linha 4** {#anexo1_tab3_lin4} #redacao-alterada Ano de fabricação: 2010 em diante | Cilindrada(*): <250cc | CO (%): 2,5 | HC (ppm): 600
+- **Anexo I, Tabela 3, linha 5** {#anexo1_tab3_lin5} #redacao-alterada Ano de fabricação: 2010 em diante | Cilindrada(*): ≥250 cc | CO (%): 2 | HC (ppm): 400
 
-> (1) O fator de diluição deve ser no máximo de 2,5.
-> (2) Os limites de emissão de gases se aplicam somente aos motociclos e veículos similares equipados com motor do ciclo Otto de quatro tempos.
-> cc: Capacidade volumétrica do motor em cilindrada ou cm3.
+> (1) O Fator de Diluição deve ser no máximo de 2,5.
+> (2) cc: Capacidade volumétrica do motor em cilindrada em cm3.
 - **Anexo I, linha 8** {#anexo1_lin8} 3. Para os veículos automotores do ciclo Diesel, os limites máximos de opacidade em aceleração livre são os valores certificados e divulgados pelo fabricante. Para veículos automotores do ciclo Diesel, que não tiverem seus limites máximos de opacidade em aceleração livre divulgados pelo fabricante, são os estabelecidos nas tabelas 4 e 5.
 
 **Tabela 4 - Limites máximos de opacidade em aceleração livre de veículos não abrangidos pela [[resolucao-conama-16-1995|Resolução CONAMA 16/95]] (anteriores a ano-modelo 1996)** {#anexo1_tab4}
@@ -418,6 +418,7 @@ Observações do conversor, sem efeito sobre o texto:
 | [[resolucao-conama-435-2011|Resolução CONAMA nº 435/2011]] | [[#art20_par1|Art. 20, § 1º]] | Nova redação (antecedência máxima de até cento e cinquenta dias). Texto de 2009: "Os veículos pertencentes à frota alvo deverão ser inspecionados com antecedência máxima de noventa dias da data limite para o seu licenciamento anual." |
 | [[resolucao-conama-435-2011|Resolução CONAMA nº 435/2011]] | [[#art20_par3|Art. 20, § 3º]] | Acrescentado (a 435/2011 o apresenta como nova redação; o PDF não mostra § 3º anterior). |
 | [[resolucao-conama-435-2011|Resolução CONAMA nº 435/2011]] | [[#art33_par1u|Art. 33, parágrafo único]] | Nova redação (motociclos e similares de 4 tempos: adequação em até 40 meses da publicação). O PDF do portal não traz a redação anterior. |
+| [[resolucao-conama-451-2012|Resolução CONAMA nº 451/2012]] | [[#anexo1_tab3|Anexo I, Tabela 3]] | Nova redação da tabela (art. 1º da 451/2012): limites de CO e HC em marcha lenta de motociclos de 4 tempos, sem as fases de 2010 e 2011; passam a valer 7,0% e 3.500 ppm até 2002; 6,0% e 2.000 ppm (2003 a 2009, <250 cc); 4,5% e 2.000 ppm (2003 a 2009, ≥250 cc); 2,5% e 600 ppm (2010 em diante, <250 cc); 2% e 400 ppm (2010 em diante, ≥250 cc). Texto anterior: colunas "1a Fase (2010)" e "2a Fase (a partir de 2011)"; até 2002, todas: CO 7,0 e 5,0, HC 3500; 2003 a 2008, <250cc: 6,0 e 4,5, HC 2000; 2003 a 2008, ≥250cc: 4,5 e 4,5, HC 2000; a partir de 2009, todas: 1,0 e 1,0, HC 200; notas (1) fator de diluição máximo de 2,5 e (2) "Os limites de emissão de gases se aplicam somente aos motociclos e veículos similares equipados com motor do ciclo Otto de quatro tempos" e "cc: Capacidade volumétrica do motor em cilindrada ou cm3". Os arts. 2º e 3º da 451/2012 (regras para homologações de motociclos de 2009 em diante) não alteram o texto da 418 e ficam só na 451. |
 
 ## Notas de transcrição {#notas-transcricao}
 
@@ -429,3 +430,4 @@ Observações do conversor, sem efeito sobre o texto:
 - **Remissão antiga.** Os arts. 20 e 21 ainda citam o "parágrafo 1º do art. 12", revogado.
 - **Anexo I.** Seis tabelas conferidas no PDF e nas imagens das páginas 5 e 10; os cabeçalhos de dois níveis foram desdobrados em colunas planas. As fórmulas do item 5 (COcorrigido, HCcorrigido e fator de diluição) são imagens no original e foram transcritas como texto, com a mesma estrutura. A tabela 5 traz "2.8" com ponto (altitude acima de 350 m, 1996-1999), como no original, e a unidade "m-1" é m elevado a menos um. A primeira linha das tabelas 1 e 2 traz ponto e vírgula depois de "1979", como no PDF.
 - **Redação do original mantida.** O inciso V do art. 18 começa com "ao intercâmbio" (sem verbo, ao contrário dos incisos I a IV); o art. 5º, § 1º, e o art. 12 usam "§1º" sem espaço no PDF, que foi regularizado na formatação. No Anexo I, as unidades "m-1" são m elevado a menos um.
+- **Tabela 3 do Anexo I (Resolução 451/2012).** A tabela foi substituída pela da 451/2012 (conferida na imagem do PDF dessa resolução); o PDF compilado do portal, de onde veio o resto do texto, traz a tabela antiga com as fases de 2010 e 2011, descrita no Histórico. A linha 5 do Anexo I ("tabela 3 abaixo") continua valendo.

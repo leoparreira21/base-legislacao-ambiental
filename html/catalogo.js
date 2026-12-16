@@ -29731,7 +29731,9 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece novas fases de controle de emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
-"temas": {}
+"temas": {
+"redacao-alterada": "anexo1_tab1"
+}
 },
 {
 "arquivo": "resolucao-conama-435-2011",
@@ -29782,6 +29784,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-451-2012",
+"norma": "Resolução CONAMA nº 451/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2012,
+"ementa": "Altera os limites de emissão da tabela 3 do Anexo I da Resolução nº 418, de 25 de novembro de 2009, que dispõe sobre critérios para a elaboração de Planos de Controle de Poluição Veicular-PCPV e para a implantação de Programas de Inspeção e Manutenção de Veículos em Uso-I/M pelos órgãos estaduais e municipais de meio ambiente.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-452-2012",
 "norma": "Resolução CONAMA nº 452/2012",
 "tipo": "resolucao",
@@ -29802,6 +29816,18 @@ window.CATALOGO_NORMAS = [
 "reciclagem": "art2_cpt_inc8",
 "importadores de resíduos": "art2_cpt_inc9"
 }
+},
+{
+"arquivo": "resolucao-conama-456-2013",
+"norma": "Resolução CONAMA nº 456/2013",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2013,
+"ementa": "Corrige a Tabela I do Anexo da Resolução Conama n. 432, de 13 de julho de 2011.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-458-2013",

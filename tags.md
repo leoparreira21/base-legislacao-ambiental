@@ -250,7 +250,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 77 |
+| `#emissao-atmosferica` | 79 |
 | `#emissao-evaporativa` | 2 |
 | `#emissario-submarino` | 1 |
 | `#emolumento` | 1 |
@@ -304,7 +304,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#florestas-publicas` | 1 |
 | `#fonte-existente` | 1 |
 | `#fonte-fixa` | 6 |
-| `#fonte-movel` | 15 |
+| `#fonte-movel` | 16 |
 | `#fonte-radioativa` | 1 |
 | `#formas-jovens` | 3 |
 | `#forno` | 1 |
@@ -390,7 +390,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#injecao` | 1 |
 | `#insalubridade` | 1 |
 | `#inspecao-seguranca` | 2 |
-| `#inspecao-veicular` | 2 |
+| `#inspecao-veicular` | 3 |
 | `#instalacao-eletrica` | 3 |
 | `#instalacao-nuclear` | 3 |
 | `#instalacao-radiativa` | 5 |
@@ -511,7 +511,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#monitoramento-participativo` | 1 |
 | `#monitoramento-preventivo` | 2 |
 | `#motivacao` | 1 |
-| `#motociclo` | 1 |
+| `#motociclo` | 3 |
 | `#motor-diesel` | 3 |
 | `#motor-estacionario` | 1 |
 | `#motosserra` | 1 |
@@ -557,7 +557,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pacuera` | 7 |
 | `#padrao-condicionamento` | 1 |
 | `#padrao-de-emissao` | 2 |
-| `#padrao-emissao` | 17 |
+| `#padrao-emissao` | 19 |
 | `#padrao-intermediario` | 1 |
 | `#padrao-lancamento` | 13 |
 | `#padrao-qualidade` | 14 |
@@ -651,7 +651,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#poluente-organico-persistente` | 2 |
 | `#poluicao` | 2 |
 | `#poluicao-sonora` | 20 |
-| `#poluicao-veicular` | 2 |
+| `#poluicao-veicular` | 3 |
 | `#ponto-abastecimento` | 1 |
 | `#pop` | 2 |
 | `#porte` | 48 |
@@ -675,7 +675,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#processo-industrial` | 2 |
 | `#processo-produtivo` | 1 |
 | `#processo-termico` | 1 |
-| `#proconve` | 8 |
+| `#proconve` | 9 |
 | `#procuracao` | 16 |
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 2 |
@@ -684,7 +684,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#produtos-perigosos` | 2 |
 | `#programa-ambiental` | 8 |
 | `#programa-de-regularizacao-ambiental` | 1 |
-| `#programa-inspecao-manutencao` | 1 |
+| `#programa-inspecao-manutencao` | 2 |
 | `#programa-nacional` | 2 |
 | `#programa-regularizacao-ambiental` | 1 |
 | `#projeto-agronomico` | 7 |
@@ -694,6 +694,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#projeto-executivo` | 5 |
 | `#projeto-instalacao` | 3 |
 | `#projeto-tecnico` | 1 |
+| `#promot` | 1 |
 | `#pronar` | 4 |
 | `#prorrogacao` | 13 |
 | `#prorrogacao-automatica` | 4 |
