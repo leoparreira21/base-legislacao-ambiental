@@ -8,14 +8,14 @@ numero: 86
 ano: 2023
 data_assinatura: 2023-03-01
 ementa: "Regulamenta o uso de drones e similares em unidades de conservação estaduais (ementa descritiva do conversor)."
-situacao: vigente
+situacao: revogada
 texto: "transcrição do PDF fornecido; relações conferidas no acervo em 2026-11-10"
 regulamenta: []
 regulamentado_por: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[portaria-iat-169-2026]]"]
 cita: ["[[constituicao-federal-1988]]", "[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-4340-2002]]", "[[decreto-estadual-54-2023]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-9985-2000]]", "[[resolucao-anac-419-2017]]"]
 tags: ["fiscalizacao", "unidade-conservacao", "vegetacao-nativa"]
 fonte: "PDF fornecido: portaria IAT 86 2023.pdf; Sistema de Informações Ambientais / portal de legislação do Paraná (não substitui o Diário Oficial)."

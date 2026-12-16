@@ -21415,7 +21415,10 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "icms-ecologico": "",
-"unidade-conservacao": ""
+"unidade-conservacao": "",
+"redacao-alterada": "art7_cpt",
+"incluido": "art14_par1",
+"revogado": "art15_par3"
 }
 },
 {
@@ -24048,7 +24051,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra – IAT",
 "ano": 2020,
 "ementa": "Proibir a pesca nas diferentes modalidades em águas continentais sob competência do Estado do Paraná até que os rios tenham seus níveis, suas cotas hídricas e volumes normalizados.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "pesca": "",
@@ -24097,6 +24100,88 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-iat-164-2025",
+"norma": "Portaria IAT nº 164/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Regulamenta a autorização de eventos comerciais nas unidades de conservação estaduais administradas pelo IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-166-2024",
+"norma": "Portaria IAT nº 166/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa servidor do IAT para exercer atividades na Secretaria de Estado do Turismo em Umuarama.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-167-2020",
+"norma": "Portaria IAT nº 167/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Deverão ser fornecidas todas e quaisquer informações solicitadas por particulares para a defesa de direitos e esclarecimentos de situações, devidamente registradas por meio de certidões.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-168-2020",
+"norma": "Portaria IAT nº 168/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso dos recursos hídricos na porção hidrográfica do Córrego Acero.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-169-2020",
+"norma": "Portaria IAT nº 169/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso dos recursos hídricos em trecho do Rio Ligeiro.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-169-2026",
+"norma": "Portaria IAT nº 169/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Disciplina o uso de aeronaves não tripuladas em unidades de conservação estaduais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
 "arquivo": "portaria-iat-17-2025",
 "norma": "Portaria IAT nº 17/2025",
 "tipo": "portaria",
@@ -24104,6 +24189,197 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra – IAT",
 "ano": 2025,
 "ementa": "Estabelecer procedimentos para elaboração, análise, aprovação, execução e monitoramento de Projetos de Recuperação de Áreas Degradadas ou Alteradas - PRADs em ecossistemas terrestres.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-176-2020",
+"norma": "Portaria IAT nº 176/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declarar Situação Crítica de Escassez Hídrica Superficial na porção hidrográfica, abrangendo a região à montante da Captação Miringuava SANEPAR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-176-2025",
+"norma": "Portaria IAT nº 176/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Estabelece requisitos, critérios, diretrizes e procedimentos para impermeabilização de lagoas de tratamento, em empreendimentos novos ou em operação localizados no Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"efluente": "",
+"impermeabilizacao": "",
+"lagoa-tratamento": "",
+"lagoa de tratamento": "art2_cpt_inc1",
+"impermeabilização": "art2_cpt_inc2",
+"resíduos sólidos": "art2_cpt_inc3",
+"efluente líquido": "art2_cpt_inc4"
+}
+},
+{
+"arquivo": "portaria-iat-177-2020",
+"norma": "Portaria IAT nº 177/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Proíbe a pesca nas diferentes modalidades em águas continentais públicas sob competência do Estado do Paraná, até que os rios tenham seus níveis, suas cotas hídricas e volumes normalizados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-177-2025",
+"norma": "Portaria IAT nº 177/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Estabelece normas e delimita locais, formas e quantidade para captura e estoque de peixes oriundos da pesca amadora e profissional nas Bacias Hidrográficas interiores do Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-18-2024",
+"norma": "Portaria IAT nº 18/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Dispensa autorização para supressão de exemplares exóticos nas condições de controle do greening em APP e Reserva Legal.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"especie-exotica-invasora": "",
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iat-186-2022",
+"norma": "Portaria IAT nº 186/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Altera dispositivos do Cadastro Estadual de Unidades de Conservação e revoga disposições da Portaria IAP nº 263/1998.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-189-2020",
+"norma": "Portaria IAT nº 189/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Autorizar a pesca no Rio Ivaí e no Rio Piquiri.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-189-2024",
+"norma": "Portaria IAT nº 189/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Exclui servidor da Portaria IAT nº 340/2023 e revoga a Portaria IAT nº 184/2024.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-194-2022",
+"norma": "Portaria IAT nº 194/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Edital de Cadastramento para empresas de turismo de aventura atuarem e UCs.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"turismo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-195-2023",
+"norma": "Portaria IAT nº 195/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Aprova a atualização do Plano de Trabalho da Ouvidoria e de Transparência do IAT",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-196-2022",
+"norma": "Portaria IAT nº 196/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Publicar Edital de Cadastramento tendo como objeto determinar especificações básicas a serem seguidas pelos profissionais condutores de visitantes nas Unidades de Conservação Estaduais.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"turismo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-196-2023",
+"norma": "Portaria IAT nº 196/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Revoga Portarias referentes a mineração na APA da Escarpa Devoniana",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"mineracao": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-198-2022",
+"norma": "Portaria IAT nº 198/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Aprovar o Plano de Trabalho da Unidade de Transparência, na forma do Anexo Único da presente Portaria, cuja execução ficará a cargo do Agente de Ouvidoria e de Transparência no âmbito desta autarquia.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -24122,6 +24398,21 @@ window.CATALOGO_NORMAS = [
 "compensacao": "",
 "impacto-ambiental": "",
 "unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-20-2022",
+"norma": "Portaria IAT nº 20/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Revoga a Portaria IAT nº 61/2021 e restabelece os usos permissíveis nos trechos paranaenses do Rio São João.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
 }
 },
 {
@@ -24422,7 +24713,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2023,
 "ementa": "Regulamenta o uso de drones e similares em unidades de conservação estaduais (ementa descritiva do conversor).",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },

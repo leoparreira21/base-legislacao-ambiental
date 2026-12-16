@@ -727,12 +727,18 @@ def converter(item, forcar=False):
     # relações
     revoga = set()
     altera = set()
-    trecho_revoga = (r'\b(?:revoga(?:-se|m-se|das?|dos?|r|ndo)?|tornar?\s+sem\s+efeito)\b'
+    trecho_revoga = (r'\b(?:revoga(?:-se|m-se|das?|dos?|ra|r|ndo)?|torn(?:a|ar|ando)\s+sem\s+efeito)\b'
                      r'(?:[^.;]|\.(?=\s*\d)|(?<=\bn)\.(?=[º°])){0,400}')
     data_lista = re.sub(r'\(\?P<[^>]+>', '(?:', DATA)
     item_lista = r'(?:n\.?[º°o]s?\.?\s*)?\d+' + data_lista
     data_complementar = r'(?:\s*,?\s*datad[ao]\s+de\s+\d{1,2}/\d{1,2}/\d{4})?'
-    revogacoes = list(re.finditer(trecho_revoga, '\n'.join(corpo), re.I))
+    corpo_relacoes = corpo
+    for i, linha in enumerate(corpo):
+        if i > 1 and re.fullmatch(r'ANEXO (?:[ÚU]NICO|[IVXLCDM]+|\d+)', linha, re.I) and any(
+                re.search(r'Diretor[- ]Presidente do Instituto', l, re.I) for l in corpo[max(0, i - 5):i]):
+            corpo_relacoes = corpo[:i]
+            break
+    revogacoes = list(re.finditer(trecho_revoga, '\n'.join(corpo_relacoes), re.I))
     for m in revogacoes:
         for mm in RE_CIT.finditer(m.group(0)):
             sl = alvo_citacao(mm, pref)
@@ -755,9 +761,9 @@ def converter(item, forcar=False):
     lista_portarias = re.compile(r'\bPortarias\s+(?:(IAP|IAT)\s+)?(' + item_lista + data_complementar +
                                  r'(?:(?:[,;]\s*(?:e\s+)?|\s+e\s+)' + item_lista + data_complementar + r')*)', re.I)
     trechos = [(m[0], revoga) for m in revogacoes]
-    trechos.extend((m[0], revoga) for l in corpo
+    trechos.extend((m[0], revoga) for l in corpo_relacoes
                    if (m := re.search(r'\brevogar\s+as\s+portarias\b.{1,500}', l, re.I)))
-    trechos.extend((m[0], altera) for l in corpo
+    trechos.extend((m[0], altera) for l in corpo_relacoes
                    if (m := re.search(r'\balterar\s+as\s+portarias\b.{1,280}', l, re.I)))
     for trecho, relacao in trechos:
         lista = lista_portarias.search(trecho)
@@ -768,7 +774,7 @@ def converter(item, forcar=False):
             sl = alvo_citacao(cit, pref) if cit else None
             if sl and sl != arquivo:
                 relacao.add(sl)
-    for l in corpo:
+    for l in corpo_relacoes:
         m = re.search(r'\balterar\s+(?:o|a)\s+(?:art(?:igo)?\.?|item|inciso|alínea|parágrafo)\s+.+?\s+da\s+', l, re.I)
         if m and (cit := RE_CIT.match(l, m.end())):
             sl = alvo_citacao(cit, pref)

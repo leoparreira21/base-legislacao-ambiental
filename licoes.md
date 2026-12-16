@@ -854,3 +854,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A Portaria IAT 145/2024 remete a dois anexos em caminhos antigos do site. O ranking foi conferido nas nove páginas, com 399 posições, e o destaque original das 60 últimas posições foi registrado em texto. O mapa tem link oficial próprio.
 - As Portarias IAT 138/2024 e 1273/2026 remetem a modelos de avaliação de estágio probatório em PDFs separados. Os dois conjuntos foram indexados com os respectivos endereços oficiais.
 - A Portaria IAT 16/2020 suspende a vigência da IAP 303/2019 até a conclusão da análise da proposta de Termo de Ajuste de Gestão pelo TCE-PR. A base registra essa condição.
+
+## Lote cx-027 do SIA
+
+- O conversor passou a reconhecer “tornando sem efeito” e “Revogara Portaria” como fórmulas de revogação. As Portarias IAT 195/2023 e 20/2022 exemplificam as duas grafias.
+- Editais anexos podem mencionar a revogação de autorizações individuais e citar as portarias de referência. A detecção de efeitos agora termina antes do primeiro título de anexo que segue uma assinatura identificada. Os editais das Portarias IAT 194/2022 e 196/2022 haviam gerado falsas revogações das Portarias 29/2022 e 51/2022.
+- A Portaria IAT 186/2022 alterou os arts. 7º e 14 da IAP 263/1998 e revogou dois parágrafos do art. 15 e o art. 26. Os dois incisos III da nova redação do art. 7º foram mantidos com âncoras distintas.
+- Os Anexos I e II da Portaria IAT 177/2025 foram conferidos nas tabelas do Diário Oficial. Nos Anexos III e IV, a transcrição conserva nomes e ordem, com a coluna de CPF disponível na publicação indicada nas notas.
