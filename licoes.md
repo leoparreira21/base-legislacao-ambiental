@@ -804,6 +804,104 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Na Portaria 299/2013, o SIA incorporou os anexos ao último artigo. As oito diretrizes foram separadas em arquivos próprios, os formulários foram identificados pelos nomes e as listas foram mantidas no ato. O Anexo 9 aparece só como rótulo. As tabelas da 263/1998 e da 30/2012 foram preservadas na ordem da ficha para conferência das colunas.
 - A publicação da 263/1998 precisa de confirmação: epígrafe, cadastro e fecho trazem datas diferentes. A 279/2013 cita SEMA no lugar de CEMA para a Resolução 65/2008. A grafia da ficha foi preservada e o link aponta para o ato de licenciamento.
 
+## Lote cx-020 do SIA
+
+- A edição nº 8421 do Diário Oficial, p. 32, confirma os arts. 1º a 3º da Portaria IAP 33/2011 e a publicação em 10/03/2011. Os ordinais da ficha aparecem como zero. O art. 1º suspende a vigência, efeito registrado no histórico das Portarias 210/2008 e 211/2008.
+- A 34/2005 altera os arts. 14 e 27 da Portaria IAP 233/2004. A ficha coloca as duas redações na mesma citação. Os textos foram compilados com seus respectivos identificadores, incluindo o § 2º do art. 27.
+- As diretrizes de avicultura da 31/2008 e de transbordo da 35/2012 foram separadas em arquivos próprios. Os planos da Ilha do Mel da 318/2013 e o cadastro de visitantes da 4/2006 requerem conferência nos originais.
+
+## Lote cx-021 do SIA
+
+- O conversor passou a detectar a fórmula “tornar sem efeito” quando o comando identifica a norma atingida. Na Portaria IAP 46/2019, o art. 1º torna sem efeito a Portaria 305/2018.
+- O relatório pode indicar anexo ausente quando os anexos de tabelas ou formulários foram unidos às assinaturas. Na Portaria IAP 49/2005, foram separados os onze anexos de auditoria. Na Portaria 5/2002, foram reconstituídos os quadros I e II e marcado o mapa III como pendente.
+- A Portaria IAP 51/2014 identifica o mapa do Anexo III da Portaria 170/2006, mas remete ao art. 2º. O art. 3º, § 1º, é o que remete ao mapa nessa portaria. A compilação registra a substituição e preserva a pendência cartográfica.
+- A Portaria IAP 46/2015 fixa 1º de abril para o pinhão e revoga expressamente a Portaria 59/2014. Foram sinalizadas para conferência as portarias que adotavam 15 de abril.
+
+## Lote cx-022 do SIA
+
+- O reconhecedor de citações passou a aceitar data numérica com “datado de” e a sigla do órgão depois do número e antes da data. Na Portaria IAP 63/2012 isso recupera as remissões às Portarias 21/2012 e 30/2012. Na 60/2008 recupera a revogação da 9/2008.
+- Na Portaria IAP 59/2009, a nova redação termina com ponto na fórmula introdutória e contém artigos de numeração coincidente com a cláusula de vigência. A revisão local deixa as reticências no bloco de alteração e compila apenas os dispositivos identificados na 166/2008. A subsistência do parágrafo único do art. 4º ficou sinalizada.
+- A Portaria IAP 63/2012 revoga a alteração intermediária da 30/2012 e fornece o novo texto do Anexo I da 21/2012. O histórico conserva as duas substituições.
+- O prazo de defeso da Portaria IAP 157/2003 foi prorrogado pela 55/2004. O considerando da prorrogação diverge da portaria original quanto à data inicial.
+
+## Lote cx-023 do SIA
+
+- O conversor passou a extrair listas de portarias após o comando “alterar as portarias”. O art. 1º da Portaria IAP 67/2014 identifica as Portarias 5/2002 e 215/2011. A compilação registra as mudanças de zona mencionadas no ato, com os limites geográficos ainda pendentes.
+- O texto da Portaria IAP 69/2015 incorpora trecho da Resolução CONAMA 302/2002 no fundamento legal do anexo. A revisão local separou esse trecho do articulado da portaria. A fórmula da etapa 5 e o diagrama não são reproduzidos pelo SIA.
+- No Anexo I da Portaria IAP 67/1994, o texto linearizado do quadro mistura colunas e repete o código AUCE. A revisão conserva o conteúdo disponível e indica a necessidade de conferir o quadro publicado.
+- A Portaria IAP 154/2003 derroga a 72/2003 sem enumerar dispositivos. O alcance ficou em conferência. A Portaria 60/2009 revogou a 154/2003 sem prever repristinação.
+
+## Lote cx-024 do SIA
+
+- O conversor passou a reconhecer o comando “alterar o art./item ... da [norma]” quando a remissão identifica o ato. As Portarias IAP 79/2015 e 94/2015 tinham a nova redação na mesma linha da fórmula de alteração.
+- A grafia “œ” após números de artigos de um dígito passou a ser tratada como ordinal. O Diário Oficial confirmou a numeração da Portaria IAP 90/2017.
+- Na Portaria IAP 90/2013, as diretrizes anexas estavam misturadas ao art. 6º, produzindo alertas de alíneas duplicadas. O roteiro foi separado em documento próprio. As revogações das Portarias 35/2012 e 136/2011 constam da cláusula de vigência.
+- A ficha do SERFLOR para a Portaria IAP 96/1996 identifica “Artefatos de xaxim” pelo código 03.03, enquanto o ato de exclusão 60/2007 identifica a categoria como 03.04. A exclusão incontroversa de 02.07 foi compilada. A outra ficou em conferência.
+- A Portaria IAP 90/2004 complementa um texto que, na ficha original da 18/2003, termina no meio do art. 8º. Foram incorporados o restante dos usos permissíveis e proibidos desse artigo e os arts. 9º a 19.
+
+## Lote cx-025 do SIA
+
+- O conversor passou a reconhecer listas de portarias separadas por ponto e vírgula com datas complementares. O art. 1º da Portaria IAP 97/2016 revoga seis atos e a ficha lineariza o número e a data de cada um na mesma linha.
+- A grafia “Revoigada” na observação da ficha passou a ser reconhecida. Na Portaria IAT 11/2022, ela precede a remissão à Portaria 581/2024.
+- O link de anexos da Portaria IAT 12/2024 apontava para a pasta antiga de arquivos restritos do IAT. O PDF no novo caminho contém oito quadros normativos, com 60 linhas conferidas e células em branco preservadas.
+- A Portaria IAT 1056/2026 remete a um PDF separado para os pontos focais. A tabela verificada tem 85 linhas. As siglas regionais foram repetidas nas linhas de tabelas mescladas.
+- O Diário Oficial repete a numeração do art. 2º na Portaria IAP 98/2016. A base preserva a numeração com duas âncoras. A alteração de zona em Itambaracá foi compilada na Portaria 170/2006 e o mapa segue pendente.
+
+## Lote cx-026 do SIA
+
+- Na fórmula “Revogar, da Portaria [...], os artigos abaixo relacionados”, o conversor agora identifica revogação parcial. A Portaria IAT 160/2026 revoga três itens da IAP 230/2004 e a compilação preserva suas âncoras.
+- Uma referência que continua a frase de revogação na última linha antes da assinatura permanece no dispositivo. Na Portaria IAT 128/2021, a linha “a Portaria IAP n.º 59, de 16 de março de 2018” era deslocada para as assinaturas.
+- A Portaria IAT 145/2024 remete a dois anexos em caminhos antigos do site. O ranking foi conferido nas nove páginas, com 399 posições, e o destaque original das 60 últimas posições foi registrado em texto. O mapa tem link oficial próprio.
+- As Portarias IAT 138/2024 e 1273/2026 remetem a modelos de avaliação de estágio probatório em PDFs separados. Os dois conjuntos foram indexados com os respectivos endereços oficiais.
+- A Portaria IAT 16/2020 suspende a vigência da IAP 303/2019 até a conclusão da análise da proposta de Termo de Ajuste de Gestão pelo TCE-PR. A base registra essa condição.
+
+## Lote cx-027 do SIA
+
+- O conversor passou a reconhecer “tornando sem efeito” e “Revogara Portaria” como fórmulas de revogação. As Portarias IAT 195/2023 e 20/2022 exemplificam as duas grafias.
+- Editais anexos podem mencionar a revogação de autorizações individuais e citar as portarias de referência. A detecção de efeitos agora termina antes do primeiro título de anexo que segue uma assinatura identificada. Os editais das Portarias IAT 194/2022 e 196/2022 haviam gerado falsas revogações das Portarias 29/2022 e 51/2022.
+- A Portaria IAT 186/2022 alterou os arts. 7º e 14 da IAP 263/1998 e revogou dois parágrafos do art. 15 e o art. 26. Os dois incisos III da nova redação do art. 7º foram mantidos com âncoras distintas.
+- Os Anexos I e II da Portaria IAT 177/2025 foram conferidos nas tabelas do Diário Oficial. Nos Anexos III e IV, a transcrição conserva nomes e ordem, com a coluna de CPF disponível na publicação indicada nas notas.
+
+## Lote cx-028 do SIA
+
+- A extração das relações de alteração passou a reconhecer “incluir”, “inserir” e “acrescentar” antes de um dispositivo de outro ato. As Portarias IAT 204/2022 e 217/2022 incluem parágrafos únicos em portarias anteriores.
+- A Portaria IAT 203/2020 reproduz trechos do articulado da IAP 71/2018 dentro dos seus arts. 2º a 6º. A revisão local separa essas citações e conserva o articulado próprio sem duplicar numeração.
+- A Portaria IAT 225/2020 dá nova redação ao art. 3º da 221/2020 e também declara sua revogação. As duas fórmulas constam no Diário Oficial. A compilação conserva a redação dada e sinaliza a divergência.
+- A Portaria IAT 223/2025 substituiu a 177/2025 sobre pesca e apresentou, no Diário Oficial, os nomes abreviados e os CPFs mascarados dos Anexos III e IV. As máscaras e a grafia foram preservadas.
+
+## Lote cx-029 do SIA
+
+- Os defeitos deste lote ficaram na revisão local. O SIA havia unido formulários e anexos às assinaturas nas Portarias IAT 232/2024, 239/2021, 241/2021 e 244/2023.
+- O termo de referência da Portaria IAT 241/2021 é anexo de estudo e foi separado em arquivo próprio. A página 43 da edição nº 10987 confirma os 22 itens e a remissão do item 14 ao “§4º deste artigo”, embora o anexo seja numerado em itens.
+- A Portaria IAT 232/2024 traz na ficha o endereço do PDF sem a extensão, em um caminho anterior do site do IAT. Os modelos de recibo e declaração foram confirmados no PDF oficial do caminho atual.
+- O art. 18 da Portaria IAT 244/2023 registra “180 (cento e vinte) dias”. O número e a redação por extenso divergem e foram preservados.
+
+## Lote cx-030 do SIA
+
+- A revisão registra a suspensão da Portaria IAT 257/2023 dada pela 266/2026, condicionada à finalização da revisão da norma sobre Pinus.
+- A Portaria IAT 262/2025, recuperada neste lote, revoga expressamente as Portarias 270/2024, 271/2024 e 290/2024. As duas primeiras saíram da seleção de inclusão. A fila registra o revogador nos itens que constavam pendentes.
+- Os anexos dos PACUERAs da PCH Bela Vista e da UHE Santa Clara traziam endereços da pasta antiga. Os nove caminhos públicos atuais foram conferidos. O art. 16 da Portaria 263/2026 enumera três anexos, embora a publicação ofereça também o arquivo vetorial de autossalvamento como Anexo IV.
+- Os anexos da Portaria IAT 273/2025 foram separados em duas diretrizes de estudo. A extração do SIA coincide com o PDF oficial depois de reunir as linhas partidas e retirar o rodapé repetido.
+- As tabelas de espécies das Portarias IAT 258/2023 e 259/2023 e o cronograma da Portaria 27/2025 foram conferidos nas páginas renderizadas das publicações oficiais.
+
+## Lote cx-031 (portarias IAT)
+
+- O SIA publicou parágrafos como “§º 1” na Portaria IAT 273/2026. O conversor agora normaliza essa grafia antes de estruturar os dispositivos, preservando a numeração e os IDs dos §§ 1º a 3º.
+- A sequência de alíneas maiúsculas “A., B., C.” passa a ser interpretada como lista alfabética quando começa com A. e B. consecutivos. Isso evita que C. seja interpretado como inciso cem, como ocorria na Portaria IAT 291/2025.
+- Formulários que contêm artigos internos podem interferir na leitura do corpo da portaria. Neste lote a revisão separou os modelos das regras do Manual Técnico de Outorgas e do credenciamento para turismo. A Portaria IAT 284/2023 anuncia uma inclusão sem seção correspondente no Anexo I da ficha, registrada para cotejo.
+- As planilhas anexas e os termos de referência do uso alternativo do solo foram tratados a partir dos arquivos oficiais. Em caso de endereço legado do IAT, conferir se a página intermediária realmente contém o arquivo. Na Portaria IAT 286/2023 o site lista o shapefile do Anexo VI sem link de download e o art. 17 cita um Anexo VII ausente da relação.
+
+## Lote cx-032 (portarias IAT)
+
+- A matriz da Portaria IAT 347/2024 expôs dois problemas gerais do conversor. A limpeza de HTML agora preserva comparadores sem escape quando o sinal < é seguido por espaço, igualdade ou dígito. Indicadores compactos como “III.1” permanecem como rótulos de quadro, sem virar incisos. O teste cobre os dois casos.
+- Foram mantidos os dois arts. 6º da Portaria IAT 347/2024 conforme a ficha, com IDs distintos, e as linhas dos quadros ganharam âncoras próprias. Foram conferidas as 399 linhas do relatório oficial de áreas municipais de 2024 da Portaria IAT 319/2024.
+- A Portaria IAT 339/2025 já havia revogado a Portaria IAT 86/2023 quando a Portaria IAT 169/2026 repetiu essa revogação. As duas referências ficam registradas na norma afetada, com a ordem dos atos indicada na nota.
+
+## Lote cx-033 (portarias IAT)
+
+- O conversor geral permaneceu estável. A revisão reaplicável estruturou os quadros do CEUC e o relatório de áreas municipais de 2026, cruzado com as 399 linhas da planilha oficial. A nova redação do zoneamento do Guartelá veio do PDF oficial com o anexo, ausente da ficha do SIA.
+- O formulário de reforma na Ilha do Mel contém condicionantes materiais em um campo do próprio modelo. O lote identifica o modelo, vincula o PDF e transcreve as 15 condicionantes. O fluxograma de impermeabilização de lagoas veio de uma imagem no PDF oficial e foi revisado por ramos.
+- Quando o SIA informa revogação e o ato apontado designa nova composição sem cláusula expressa, registrar a possível substituição em nota de vigência e deixar a classificação jurídica para revisão. Exemplo: Portaria IAT 378/2022 e Portaria IAT 295/2024.
 - **Atos federais do gov.br (lote gov-001).** O `www.gov.br/...` e o `ibama.gov.br` respondem, mas muitas linhas da fila apontam para páginas de listagem, não para o PDF do ato: abra a página e procure o link direto antes de desistir. PDFs do DOU baixados do portal do Ibama podem ser seções inteiras do Diário (centenas de páginas); localize a epígrafe da norma no texto e recorte só dela. O PDF do DNIT atribuído à Portaria MMA 365/2014 era outra portaria (289/2013): confira a epígrafe antes de converter. IN do Ibama compilada no portal traz "Alterada pelas IN..." no cabeçalho; nesse caso a situação é vigente e as alterações vão no histórico, mesmo que a fila aponte revogador (confira o texto: a revogação pode ser só de dispositivos).
 
 - **IN do Ibama compilada com tabelas e glossário (IN 21/2014).** O texto do PDF compilado do Ibama mistura notas "(Incluído pela…)" cujo "o" de "nº" vem deslocado ("pela o Instrução Normativa n 19"): normalize antes de ligar, senão a nota perde o link e o conversor não marca `#incluido`/`#redacao-alterada`. `pdftotext -layout` lê bem tabela com coluna mesclada: separe as colunas por 2+ espaços e atribua o rótulo do grupo pela ordem e pela contagem de linhas (confira uma página na imagem). Sinais sublinhados (≥, ≤) se perdem na extração: leia da imagem. "SUBCAPÍTULO" não é reconhecido pelo `estruturar.py`: reescreva temporariamente como "SEÇÃO" e devolva o rótulo depois. Quebra de página (`\f`) antes do rótulo impede a regex de achá-lo no início da linha.

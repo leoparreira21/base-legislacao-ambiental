@@ -10,13 +10,13 @@ data_assinatura: 2012-03-01
 data_publicacao: 2012-03-09
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Substitui o Anexo I da Portaria IAP nº 21/2012, sobre locais de armazenamento temporário de agrotóxicos proibidos."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: ["[[portaria-iap-21-2012]]"]
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]"]
+revogado_por: ["[[portaria-iap-63-2012]]"]
+cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-63-2012]]"]
 tags: [agrotoxico, armazenamento-temporario]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2603); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2603); texto digitado n
 # Portaria IAP nº 30, de 1º de março de 2012 {#portaria-iap-30-2012}
 
 > **Ementa (síntese editorial):** Substitui o Anexo I da Portaria IAP nº 21/2012, sobre locais de armazenamento temporário de agrotóxicos proibidos.
+
+> **Situação:** Revogada por [[portaria-iap-63-2012#art2]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-114-2011|Decreto nº 114, de 06 de janeiro de 2011]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis nº 11.352, de 13 de fevereiro de 1996 e nº 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], com alterações posteriores,
 

@@ -13,10 +13,11 @@ ementa: "Institui o zoneamento ambiental e define critérios de licenciamento no
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
-revoga: []
+texto: compilado (atualizado até portaria-iap-90-2004)
+alterado_por: ["[[portaria-iap-90-2004]]"]
+revoga: ["[[portaria-iap-201-2001]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-67-2001]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-201-2001]]", "[[portaria-iap-67-2001]]", "[[portaria-iap-90-2004]]"]
 tags: [licenciamento-ambiental, reservatorio, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=70); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -135,6 +136,8 @@ RESOLVE
 
 ###### Art. 8º {#art8}
 
+Alterações: [[portaria-iap-90-2004#art8]].
+
 **Art. 8º, caput** {#art8_cpt} Para a Zona Urbana (Z6), ficam estabelecidos os seguintes usos:
 - **Art. 8º, caput, inciso I** {#art8_cpt_inc1} PERMITIDOS
   - **Art. 8º, caput, inciso I, item 1** {#art8_cpt_inc1_ite1} Habitação Unifamiliar – H1.
@@ -148,6 +151,77 @@ RESOLVE
 - **Art. 8º, caput, inciso II** {#art8_cpt_inc2} PERMISSÍVEIS
   - **Art. 8º, caput, inciso II, item 1** {#art8_cpt_inc2_ite1} Indústria Caseira – I1.
   - **Art. 8º, caput, inciso II, item 2** {#art8_cpt_inc2_ite2} Indústria de baixo potencial poluidor – I2
+  - **Art. 8º, caput, inciso II, item 3** {#art8_cpt_inc2_ite3} Atividades de Extração Mineral (EM) #incluido
+  - **Art. 8º, caput, inciso II, item 4** {#art8_cpt_inc2_ite4} Reflorestamento com Espécies Nativas e Exóticas (RF) #incluido
+  - **Art. 8º, caput, inciso II, item 5** {#art8_cpt_inc2_ite5} Atividades agrícolas e Pecuárias (AP) #incluido
+  - **Art. 8º, caput, inciso II, item 6** {#art8_cpt_inc2_ite6} Estruturas de Acesso à Água (AA) #incluido
+- **Art. 8º, caput, inciso III** {#art8_cpt_inc3} Proibidos: Todos os demais usos. #incluido
+
+###### Art. 9º {#art9}
+
+Alterações: [[portaria-iap-90-2004#art9]].
+
+**Art. 9º, caput** {#art9_cpt} As áreas localizadas nas Zonas Z1 e Z2 deverão ser utilizadas, prioritariamente, para a implantação de Reservas Legais de prioridades rurais. #incluido
+
+###### Art. 10 {#art10}
+
+Alterações: [[portaria-iap-90-2004#art10]].
+
+**Art. 10, caput** {#art10_cpt} Os casos omissos ao disposto na presente Portaria, serão deliberados pelo Instituto Ambiental do Paraná, após a emissão de parecer elaborado por Grupo Técnico, especialmente instituído para tal fim, com a participação de um técnico indicado pelo município envolvido. #incluido
+
+###### Art. 11 {#art11}
+
+Alterações: [[portaria-iap-90-2004#art11]].
+
+**Art. 11, caput** {#art11_cpt} As situações já instaladas e que estejam em desacordo com o disposto na presente Portaria deverão ser objeto de readequação, firmado através de Termo de Ajustamento de Conduta. #incluido
+
+###### Art. 12 {#art12}
+
+Alterações: [[portaria-iap-90-2004#art12]].
+
+**Art. 12, caput** {#art12_cpt} A utilização de áreas de preservação permanente (APP), em todas as zonas, deverá obedecer, respectivamente, suas faixas em áreas rurais e urbanas, sendo tolerada a instalação de equipamentos que proporcionem acesso ao lago apenas para uso coletivo, obedecendo a legislação vigente. #incluido
+
+###### Art. 13 {#art13}
+
+Alterações: [[portaria-iap-90-2004#art13]].
+
+**Art. 13, caput** {#art13_cpt} Os projetos de parcelamento do solo, para fins de loteamento na área de entorno do reservatório, objeto desta Portaria, deverão prever áreas coletivas e/ou públicas mínimas, entre a Área de Preservação Permanente (APP) e os respectivos lotes. #incluido
+
+###### Art. 14 {#art14}
+
+Alterações: [[portaria-iap-90-2004#art14]].
+
+**Art. 14, caput** {#art14_cpt} A empresa concessionária de energia somente implantará ou autorizará a implantação, nas áreas de sua propriedade ou sob sua administração, usos e instalações que estiverem em conformidade com a presente Portaria, devendo as aprovações regulamentares atender concomitantemente o seguinte: - Ser o uso ou instalação compatível com os previstos para a zona onde é requerido. - Quando o uso ou instalação for complementar a uma atividade, esta deverá estar em conformidade com os previstos para a zona onde está instalado ou onde pretenda se instalar. #incluido
+
+###### Art. 15 {#art15}
+
+Alterações: [[portaria-iap-90-2004#art15]].
+
+**Art. 15, caput** {#art15_cpt} De forma a garantir o direito do uso das águas, assegurado pelo [[decreto-federal-24643-1934|Decreto Federal n° 24.643/34]], as atividades que vierem a se instalar na área regulamentada por esta Portaria, em especial os parcelamentos do solo para fins urbanos e de lazer, deverão prever áreas públicas de acesso à água. #incluido
+
+###### Art. 16 {#art16}
+
+Alterações: [[portaria-iap-90-2004#art16]].
+
+**Art. 16, caput** {#art16_cpt} Para qualquer parcelamento do solo, para fins urbanos ou para constituição de chácaras de lazer, deverão ser executados pelos empreendedores sistemas de captação e distribuição de água, coleta, tratamento e destinação final de efluentes domésticos e de resíduos sólidos. #incluido
+
+###### Art. 17 {#art17}
+
+Alterações: [[portaria-iap-90-2004#art17]].
+
+**Art. 17, caput** {#art17_cpt} Fica proibido o lançamento in natura de resíduos no reservatório e em qualquer curso d`água contribuinte, em todas as zonas definidas na presente Portaria. #incluido
+
+###### Art. 18 {#art18}
+
+Alterações: [[portaria-iap-90-2004#art18]].
+
+**Art. 18, caput** {#art18_cpt} O Licenciamento Ambiental de obras e atividades inseridas nas zonas instituídas pelo art. 2°, deverá observar os critérios e normas de uso estabelecidos na presente Portaria. #incluido
+
+###### Art. 19 {#art19}
+
+Alterações: [[portaria-iap-90-2004#art19]].
+
+**Art. 19, caput** {#art19_cpt} Esta Portaria entra em vigor na data de sua publicação, ficando revogada a [[portaria-iap-201-2001|Portaria IAP n° 201/01]] e demais disposições contrárias. #incluido
 
 ---
 
@@ -174,6 +248,12 @@ RESOLVE
 Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-90-2004#art1]] | Arts. 8º a 19 | Complementação do art. 8º e inclusão dos arts. 9º a 19 |
 
 ## Notas de transcrição {#notas-transcricao}
 

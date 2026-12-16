@@ -11,13 +11,13 @@ data_publicacao: 2004-11-05
 publicacao: "D.O.E.PR. Nº 0000 DE 00/11/2004"
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Baixa normas para exercício da pesca profissional em águas do território paranaense"
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3179-1999]]", "[[decreto-estadual-3494-2001]]", "[[decreto-estadual-48-2003]]", "[[decreto-estadual-6103-1989]]", "[[decreto-lei-federal-221-1967]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-7679-1988]]", "[[lei-federal-9605-1998]]"]
+revogado_por: ["[[portaria-iap-97-2016]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3179-1999]]", "[[decreto-estadual-3494-2001]]", "[[decreto-estadual-48-2003]]", "[[decreto-estadual-6103-1989]]", "[[decreto-lei-federal-221-1967]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-7679-1988]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-97-2016]]"]
 tags: [pesca]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=332); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=332); texto digitado no
 # Portaria IAP nº 220, de 5 de novembro de 2004 {#portaria-iap-220-2004}
 
 > **Ementa (cadastro do SIA):** Baixa normas para exercício da pesca profissional em águas do território paranaense
+
+> **Situação:** Revogada por [[portaria-iap-97-2016#art1]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O DIRETOR PRESIDENTE DO INSTITUTO AMBIENTAL DO PARANÁ – IAP, nomeado pelo [[decreto-estadual-48-2003|Decreto n° 48, de 02 de janeiro de 2003]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei n° 10.066, de 27 de julho de 1992]] e alterações posteriores e pelo seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502, de 04 de agosto de 1992]], e [[lei-estadual-11352-1996|Lei nº 11.352, de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425, de 07 de janeiro de 2002]] e combinado com o [[decreto-estadual-48-2003|Decreto nº 48, de 02 de janeiro de 2003]], combinado com o [[decreto-estadual-3494-2001|Decreto nº 3.494, de 06 de fevereiro de 2001]], e o disposto na [[lei-federal-7679-1988|Lei Federal nº 7.679, de 23 de novembro de 1988]] e no [[decreto-estadual-6103-1989|Decreto Estadual nº 6.103, de 22 de novembro de 1989]], e
 

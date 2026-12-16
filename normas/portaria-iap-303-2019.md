@@ -14,10 +14,10 @@ ementa: "Disciplina as atribuições das diretorias e chefias regionais nos proc
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[portaria-iat-16-2020]]"]
 revoga: ["[[portaria-iap-91-2018]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-4696-2016]]", "[[decreto-estadual-472-2019]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-6174-1970]]", "[[portaria-iap-91-2018]]"]
+cita: ["[[decreto-estadual-4696-2016]]", "[[decreto-estadual-472-2019]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-6174-1970]]", "[[portaria-iap-91-2018]]", "[[portaria-iat-16-2020]]"]
 tags: [licenciamento-ambiental]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4332); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -25,6 +25,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4332); texto digitado n
 # Portaria IAP nº 303, de 11 de dezembro de 2019 {#portaria-iap-303-2019}
 
 > **Ementa (síntese editorial):** Disciplina as atribuições das diretorias e chefias regionais nos processos de licenciamento ambiental.
+
+> **Vigência:** Suspensa pelo art. 1º da [[portaria-iat-16-2020#art1]] até a conclusão da análise da proposta de TAG pelo TCE-PR.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná-IAP, nomeado pelo [[decreto-estadual-472-2019|Decreto nº 472, de 12 de fevereiro de 2019]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho de 1992]], e alterações posteriores e [[decreto-estadual-4696-2016|Decreto nº 4.696, de 27 de julho de 2016]], e;
 
@@ -95,6 +97,12 @@ RESOLVE:
 Observação do conversor (não é texto normativo):
 
 - Revoga, segundo o próprio texto: [[portaria-iap-91-2018]].
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iat-16-2020#art1]] | Toda a portaria | Suspensão condicionada à conclusão da análise da proposta de TAG |
 
 ## Notas de transcrição {#notas-transcricao}
 

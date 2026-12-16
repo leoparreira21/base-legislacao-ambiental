@@ -14,10 +14,11 @@ ementa: "Aprova os mecanismos de operacionalização aplicáveis ao SISLEG, no �
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+texto: compilado (atualizado até portaria-iap-34-2005)
+alterado_por: ["[[portaria-iap-34-2005]]"]
 revoga: ["[[portaria-iap-100-1999]]", "[[portaria-iap-128-2003]]", "[[portaria-iap-135-2003]]", "[[portaria-iap-207-2002]]", "[[portaria-iap-54-2003]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3320-2004]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10233-1992]]", "[[lei-federal-4771-1965]]", "[[portaria-iap-100-1999]]", "[[portaria-iap-128-2003]]", "[[portaria-iap-135-2003]]", "[[portaria-iap-207-2002]]", "[[portaria-iap-54-2003]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3320-2004]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10233-1992]]", "[[lei-federal-4771-1965]]", "[[portaria-iap-100-1999]]", "[[portaria-iap-128-2003]]", "[[portaria-iap-135-2003]]", "[[portaria-iap-207-2002]]", "[[portaria-iap-34-2005]]", "[[portaria-iap-54-2003]]"]
 tags: [app, reserva-legal]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=344); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -161,7 +162,11 @@ RESOLVE:
 
 ###### Art. 14 {#art14}
 
-**Art. 14, caput** {#art14_cpt} É vedada a alteração, retificação ou redução da Reserva Legal averbada.
+Alterações: [[portaria-iap-34-2005#art1]].
+
+**Art. 14, caput** {#art14_cpt} É vedada a alteração, retificação ou redução da Reserva Legal averbada, ressalvados as situações previstas no Artigo 27 desta Portaria. #redacao-alterada
+
+*(Redação dada pelo art. 1º da [[portaria-iap-34-2005#art1]].)*
 
 ###### Art. 15 {#art15}
 
@@ -272,11 +277,21 @@ RESOLVE:
 
 ###### Art. 27 {#art27}
 
-**Art. 27, caput** {#art27_cpt} As averbações constantes das matrículas de imóveis com datas anteriores ao [[decreto-estadual-387-1999|Decreto nº 387, de 02 de março de 1999]], poderão ser alteradas, por decisão motivada do Chefe do Escritório Regional do IAP, ouvida a Câmara Técnica, nas seguintes condições:
-- **Art. 27, caput, inciso I** {#art27_cpt_inc1} nos casos de readequação da Reserva Legal, entendida como a correção de erro técnico ou administrativo comprovado;
-- **Art. 27, caput, inciso II** {#art27_cpt_inc2} nos casos de realocação da Reserva Legal, entendida como a substituição da área originalmente designada, em casos excepcionais onde ocorra comprovado ganho ambiental pela mudança, sendo proibido o desmatamento ou o uso alternativo do solo, bem como a sua redução.
+Alterações: [[portaria-iap-34-2005#art1]].
 
-**Art. 27, § 1º** {#art27_par1} Nas alterações de averbação, o percentual da Reserva Legal nunca poderá ser inferior ao mínimo legal.
+**Art. 27, caput** {#art27_cpt} As averbações constantes das matrículas de imóveis poderão ser alteradas, por decisão motivada ao Chefe do Escritório Regional do IAP, ouvida a Câmara Técnica, nas seguintes condições: #redacao-alterada
+
+- **Art. 27, caput, inciso I** {#art27_cpt_inc1} nos casos de readequação da Reserva Legal, entendida como a correção de erro técnico ou administrativo comprovado; #redacao-alterada
+
+- **Art. 27, caput, inciso II** {#art27_cpt_inc2} nos casos de realocação da Reserva Legal, entendida como a substituição da área originalmente designada, em casos excepcionais onde ocorra comprovado ganho ambiental pela mudança, sendo proibido o desmatamento ou o uso alternativo do solo, bem como a sua redução. #redacao-alterada
+
+**Art. 27, § 1º** {#art27_par1} Nas alterações de averbação, o percentual da Reserva Legal nunca poderá ser inferior ao mínimo legal. #redacao-alterada
+
+**Art. 27, § 2º** {#art27_par2} Não se enquadram neste Artigo para a realocação de RL, as seguintes situações: #redacao-alterada
+- **Art. 27, § 2º, marcador 1** {#art27_par2_mrc1} Nos casos de áreas com averbação de RL com compensação em outra propriedade.
+- **Art. 27, § 2º, marcador 2** {#art27_par2_mrc2} Nas parcelas já recompostas em decorrência de Termo de Compromisso de Recuperação de RL, os quais deverão ser descontados do percentual para realocação.
+
+*(Redação dada pelo art. 1º da [[portaria-iap-34-2005#art1]].)*
 
 ###### Art. 28 {#art28}
 
@@ -399,6 +414,12 @@ RESOLVE:
 Observação do conversor (não é texto normativo):
 
 - Revoga, segundo o próprio texto: [[portaria-iap-100-1999]], [[portaria-iap-128-2003]], [[portaria-iap-135-2003]], [[portaria-iap-207-2002]], [[portaria-iap-54-2003]].
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-34-2005#art1]] | Arts. 14 e 27 | Nova redação sobre readequação e realocação da Reserva Legal |
 
 ## Notas de transcrição {#notas-transcricao}
 

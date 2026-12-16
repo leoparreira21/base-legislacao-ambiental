@@ -9,13 +9,13 @@ ano: 2003
 data_assinatura: 2003-10-30
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Loteamentos e Condomínios nas Áreas de Entorno de Reservatórios de Hidrelétricas, Concessão de Licenciamento Ambiental em consonância com os Planos de Uso e Ocupação Aprovados e derroga a Portaria IAP nº 072/2003."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: ["[[portaria-iap-72-2003]]"]
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-72-2003]]"]
+revogado_por: ["[[portaria-iap-60-2009]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-60-2009]]", "[[portaria-iap-72-2003]]"]
 tags: [condominio, licenciamento-ambiental, parcelamento-solo, reservatorio]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=561); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -23,6 +23,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=561); texto digitado no
 # Portaria IAP nº 154, de 30 de outubro de 2003 {#portaria-iap-154-2003}
 
 > **Ementa:** Loteamentos e Condomínios nas Áreas de Entorno de Reservatórios de Hidrelétricas, Concessão de Licenciamento Ambiental em consonância com os Planos de Uso e Ocupação Aprovados e derroga a [[portaria-iap-72-2003|Portaria IAP nº 072/2003]].
+
+> **Situação:** Revogada por [[portaria-iap-60-2009#art1]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei nº 10.066, de 27 de julho de 1992]] e seu regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], [[lei-estadual-11352-1996|Lei nº 11.352, de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425, de 07 de janeiro de 2002]], combinado com o [[decreto-estadual-48-2003|Decreto nº 048, de 02 de janeiro de 2003]] e a Resolução SEMA/IAP nº 031/98 e, tendo em vista a necessidade de disciplinar procedimentos atinentes a “Concessão de Licenciamento Ambiental de Loteamentos e Condomínios nas Áreas de Entorno de Reservatórios de Hidrelétricas, em consonância com os Planos de Uso e Ocupação Aprovados”,
 

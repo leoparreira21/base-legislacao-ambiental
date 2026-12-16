@@ -10,13 +10,13 @@ data_assinatura: 2012-01-20
 data_publicacao: 2012-01-26
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Estabelece conceitos para algumas categorias de manejo de unidades de conservação conforme estipulado pela Lei Federal n 9958/2000"
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[decreto-estadual-2791-1996]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-9985-2000]]"]
+revogado_por: ["[[portaria-iat-4-2025]]"]
+cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[decreto-estadual-2791-1996]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-9985-2000]]", "[[portaria-iat-4-2025]]"]
 tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2592); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2592); texto digitado n
 # Portaria IAP nº 11, de 20 de janeiro de 2012 {#portaria-iap-11-2012}
 
 > **Ementa (cadastro do SIA):** Estabelece conceitos para algumas categorias de manejo de unidades de conservação conforme estipulado pela Lei Federal n 9958/2000
+
+> **Situação:** Revogada por [[portaria-iat-4-2025#art29]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-114-2011|Decreto nº 114, de 06 de janeiro de 2011]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis nº 11.352, de 13 de fevereiro de 1996 e nº 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], com alterações posteriores, com fulcro nas Leis Complementares Estaduais n.ºs 59/91 e 67/93, Decretos Estaduais n.ºs 2.791/96, 2142/93, 4.242/94, 3.446/97 e demais normas aplicáveis, e § Considerando os conceitos das categorias de manejo e os requisitos para unidades de conservação introduzidos pela [[lei-federal-9985-2000|Lei Federal nº 9.985 de 18 de julho de 2000]], que instituiu o Sistema Nacional de Unidades de Conservação – SNUC, bem como o [[decreto-estadual-2791-1996|Decreto Estadual nº 2.791 de 27 de Dezembro de 1996]], que instituiu o Cadastro Estadual de Unidades de Conservação e Áreas Especialmente Protegidas - CEUC; § Considerando a necessidade de definir os parâmetros de categorias de manejo, previstas na [[lei-federal-9985-2000|Lei Federal nº 9.985 de 18 de julho de 2000]] e no [[decreto-estadual-2791-1996|Decreto Estadual nº 2.791 de 27 de Dezembro de 1996]], não previstas nos Anexos I e III da Portaria do IAP nº 263, de 28 de dezembro de 1998, que regulamentou o CEUC, para fins de benefício das Leis Complementares Estaduais n.ºs 59/91 e 67/93;
 
