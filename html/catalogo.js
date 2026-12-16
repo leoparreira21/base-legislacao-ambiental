@@ -29331,6 +29331,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-413-2009",
+"norma": "Resolução CONAMA nº 413/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Dispõe sobre o licenciamento ambiental da aquicultura, e dá outras providências",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incluido": "art6_par5",
+"redacao-alterada": "art10_cpt_inc2"
+}
+},
+{
 "arquivo": "resolucao-conama-416-2009",
 "norma": "Resolução CONAMA nº 416/2009",
 "tipo": "resolucao",
@@ -29657,6 +29672,18 @@ window.CATALOGO_NORMAS = [
 "uso alternativo do solo": "art2_cpt_inc6",
 "empreendimentos de infraestrutura": "art2_cpt_inc7"
 }
+},
+{
+"arquivo": "resolucao-conama-459-2013",
+"norma": "Resolução CONAMA nº 459/2013",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2013,
+"ementa": "Altera a Resolução nº 413, de 26 de junho de 2009, do Conselho Nacional do Meio Ambiente-CONAMA, que dispõe sobre o licenciamento ambiental da aquicultura, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-460-2013",

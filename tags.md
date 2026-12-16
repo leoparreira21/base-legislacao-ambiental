@@ -34,7 +34,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#apicultura` | 1 |
 | `#app` | 121 |
 | `#apreensao` | 6 |
-| `#aquicultura` | 16 |
+| `#aquicultura` | 23 |
 | `#arborizacao-urbana` | 4 |
 | `#area-construida` | 7 |
 | `#area-contaminada` | 27 |
@@ -237,7 +237,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
 | `#educacao-ambiental` | 21 |
-| `#efluente` | 110 |
+| `#efluente` | 111 |
 | `#efluentes` | 1 |
 | `#eia-rima` | 2 |
 | `#eletroeletronico` | 3 |
@@ -265,7 +265,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#esgoto-sanitario` | 26 |
 | `#espaco-confinado` | 1 |
 | `#especie-ameacada` | 22 |
-| `#especie-exotica` | 29 |
+| `#especie-exotica` | 32 |
 | `#especie-exotica-invasora` | 6 |
 | `#estabilidade-solo` | 1 |
 | `#estacao-de-tratamento` | 1 |
@@ -273,7 +273,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#estagio-probatorio` | 2 |
 | `#estagio-sucessional` | 10 |
 | `#estrutura-nautica` | 6 |
-| `#estudo-ambiental` | 59 |
+| `#estudo-ambiental` | 60 |
 | `#estudo-impacto-ambiental` | 54 |
 | `#estudo-impacto-vizinhanca` | 4 |
 | `#estudo-tecnico-preliminar` | 1 |
@@ -297,7 +297,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fonte-fixa` | 6 |
 | `#fonte-movel` | 8 |
 | `#fonte-radioativa` | 1 |
-| `#formas-jovens` | 2 |
+| `#formas-jovens` | 3 |
 | `#forno` | 1 |
 | `#forno-carvao` | 1 |
 | `#forno-crematorio` | 3 |
@@ -406,6 +406,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#karst` | 4 |
 | `#laboratorio` | 24 |
 | `#laboratorio-acreditado` | 5 |
+| `#laboratorio-aquicultura` | 1 |
 | `#lac` | 17 |
 | `#lagoa-tratamento` | 5 |
 | `#laminacao` | 2 |
@@ -426,12 +427,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 51 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 315 |
+| `#licenciamento-ambiental` | 317 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
 | `#licenciamento-municipal` | 12 |
+| `#licenciamento-ordinario` | 1 |
 | `#licenciamento-previo` | 1 |
+| `#licenciamento-simplificado` | 2 |
 | `#licenciamento-trifasico` | 18 |
 | `#licitacao` | 7 |
 | `#limite-tolerancia` | 1 |
@@ -489,7 +492,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#modalidade-licenciamento` | 1 |
 | `#modulo-fiscal` | 3 |
 | `#monitoramento` | 110 |
-| `#monitoramento-ambiental` | 6 |
+| `#monitoramento-ambiental` | 7 |
 | `#monitoramento-continuo` | 6 |
 | `#monitoramento-descontinuo` | 2 |
 | `#monitoramento-entorno` | 2 |
@@ -546,6 +549,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#papel-celulose` | 8 |
 | `#parcelamento-solo` | 23 |
 | `#parecer-tecnico` | 11 |
+| `#parque-aquicola` | 3 |
 | `#parque-urbano` | 1 |
 | `#participacao-publica` | 5 |
 | `#pase` | 2 |
@@ -588,6 +592,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pilha-bateria` | 8 |
 | `#pintura` | 1 |
 | `#pirotecnia` | 1 |
+| `#piscicultura` | 1 |
 | `#piscina` | 1 |
 | `#plano-acao` | 3 |
 | `#plano-atendimento-emergencia` | 15 |
@@ -682,7 +687,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#publicacao-licenca` | 2 |
 | `#publicidade` | 4 |
 | `#qualidade-ar` | 9 |
-| `#qualidade-da-agua` | 1 |
+| `#qualidade-da-agua` | 2 |
 | `#qualidade-do-ar` | 1 |
 | `#qualidade-solo` | 3 |
 | `#qualificacao` | 1 |
@@ -704,7 +709,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#recomposicao-vegetacao` | 2 |
 | `#recuperacao-energetica` | 2 |
 | `#recurso-hidrico` | 61 |
-| `#recursos-hidricos` | 48 |
+| `#recursos-hidricos` | 49 |
 | `#redacao-alterada` | 35 |
 | `#rede-eletrica` | 2 |
 | `#rede-esgoto` | 4 |
@@ -716,6 +721,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#rejeito` | 14 |
 | `#rejeito-radioativo` | 14 |
 | `#relatorio` | 18 |
+| `#relatorio-ambiental` | 1 |
 | `#relatorio-ambiental-preliminar` | 37 |
 | `#relatorio-atendimento-condicionante` | 6 |
 | `#relatorio-atividade` | 1 |
