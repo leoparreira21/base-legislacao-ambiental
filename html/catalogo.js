@@ -9246,6 +9246,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-21-2014",
+"norma": "Instrução Normativa IBAMA nº 21/2014",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2014,
+"ementa": "Institui o Sistema Nacional de Controle da Origem dos Produtos Florestais – Sinaflor, em observância ao disposto no art. 35 da Lei nº 12.651, de 2012, com a finalidade de controlar a origem da madeira, do carvão e de outros produtos e subprodutos florestais e integrar os respectivos dados dos diferentes entes federativos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incluido": "art20-a_cpt",
+"redacao-alterada": "art31_cpt",
+"revogado": "art32_cpt_inc1_alig"
+}
+},
+{
 "arquivo": "instrucao-normativa-ibama-23-2025",
 "norma": "Instrução Normativa IBAMA nº 23/2025",
 "tipo": "instrucao-normativa",
