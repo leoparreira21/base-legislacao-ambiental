@@ -1845,6 +1845,7 @@
   "resolucao-conama-315-2002": ["poluicao veicular", "proconve", "veiculo automotor", "veiculo leve", "veiculo pesado", "motor diesel", "emissao veicular", "autodiagnose", "fator de deterioracao"],
   "resolucao-conama-414-2009": ["poluicao veicular", "proconve", "veiculo automotor", "emissao veicular"],
   "resolucao-conama-393-2007": ["petroleo e gas", "plataforma maritima", "agua produzida", "efluente de plataforma", "descarte no mar", "poluicao marinha"],
-  "resolucao-conama-305-2002": ["organismo geneticamente modificado", "ogm", "transgenico", "biosseguranca", "liberacao comercial de ogm", "pesquisa com ogm", "ctnbio"]
+  "resolucao-conama-305-2002": ["organismo geneticamente modificado", "ogm", "transgenico", "biosseguranca", "liberacao comercial de ogm", "pesquisa com ogm", "ctnbio"],
+  "resolucao-conama-403-2008": ["poluicao veicular", "proconve", "veiculo automotor", "veiculo pesado", "motor diesel", "emissao veicular", "autodiagnose", "oleo diesel"]
  }
 }

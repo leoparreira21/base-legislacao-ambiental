@@ -29350,6 +29350,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-403-2008",
+"norma": "Resolução CONAMA nº 403/2008",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2008,
+"ementa": "Dispõe sobre a nova fase de exigência do Programa de Controle da Poluição do Ar por Veículos Automotores-PROCONVE para veículos pesados novos (Fase P-7) e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-404-2008",
 "norma": "Resolução CONAMA nº 404/2008",
 "tipo": "resolucao",

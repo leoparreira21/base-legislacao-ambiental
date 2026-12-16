@@ -145,7 +145,7 @@ Considerando a necessidade de reestruturar a CAP em seus objetivos, composição
 Observações do conversor, sem efeito sobre o texto:
 
 - **Altera a [[resolucao-conama-18-1986|Resolução CONAMA 18/1986]].** O [[#art12|art. 12]] revoga os incisos III (criação da Comissão de Acompanhamento e Avaliação do PROCONVE – CAP) e IV (competências da CAP) da 18/1986, e os arts. 1º a 9º reestruturam a CAP. A 18/1986 não está na base (pendente na fila); quando entrar, os dois incisos devem ficar marcados como revogados por esta resolução e a relação `alterado_por` precisa ser registrada nela.
-- **Origem.** O terceiro considerando cita o art. 8º da Resolução CONAMA 403/2008, que mandava propor a revisão da 18/1986 quanto à CAP. A 403/2008 não está na base.
+- **Origem.** O terceiro considerando cita o art. 8º da Resolução CONAMA 403/2008, que mandava propor a revisão da 18/1986 quanto à CAP. A [[resolucao-conama-403-2008|403/2008]] está na base.
 - **Vigência.** O portal não anota revogação. Mantida como vigente.
 
 ## Notas de transcrição {#notas-transcricao}
