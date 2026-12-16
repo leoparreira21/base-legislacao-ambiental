@@ -362,6 +362,10 @@ def dividir(linhas):
             break
         while j < len(ln) and RE_ART_ANY.match(ln[j]):   # não engolir o último artigo inteiro
             j += 1
+        if 0 < j < len(ln) and re.search(r'\brevogad[ao]s?\s*$', ln[j - 1], re.I):
+            m = RE_CIT.search(ln[j])
+            if m and m.start() <= 4:
+                j += 1
         corpo, cauda = ln[:j], ln[j:]
         fecho, assin = '', []
         for l in cauda:
@@ -740,7 +744,8 @@ def converter(item, forcar=False):
                 dispositivo_antes_da_norma = re.search(
                     r'\b(?:art(?:igo)?\.?\s+\d+[º°o]?|§\s*\d+[º°o]?)\s+d[ao]\s*$', trecho, re.I)
                 restricao = re.match(
-                    r'\s*,?\s*(?:exclusivamente|apenas|somente)\s+no que se refere\b',
+                    r'\s*,?\s*(?:(?:exclusivamente|apenas|somente)\s+no que se refere\b'
+                    r'|(?:os|as)\s+(?:artigos|incisos|alíneas|parágrafos|itens|dispositivos)\s+(?:abaixo|a seguir)\b)',
                     m[0][mm.end():], re.I)
                 if dispositivo or dispositivo_antes_da_norma or restricao:
                     altera.add(sl)

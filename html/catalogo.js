@@ -20761,6 +20761,7 @@ window.CATALOGO_NORMAS = [
 "licenciamento-ambiental": "",
 "reservatorio": "",
 "zoneamento": "",
+"revogado": "art5_cpt_inc1_ite5",
 "incluido": "art6_cpt_inc1_ite5"
 }
 },
@@ -23756,6 +23757,49 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-1273-2026",
+"norma": "Portaria IAT nº 1273/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Regulamenta a Avaliação Especial de Desempenho de Estágio Probatório no IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"estagio-probatorio": ""
+}
+},
+{
+"arquivo": "portaria-iat-128-2021",
+"norma": "Portaria IAT nº 128/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer a metodologia de avaliação dos requerimentos para obtenção do Certificado de Cadastramento de Laboratório de Ensaios Ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"laboratorio": ""
+}
+},
+{
+"arquivo": "portaria-iat-129-2021",
+"norma": "Portaria IAT nº 129/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer que, a partir de 15 de maio de 2021 todos os requerimentos de Outorga deverão ser solicitados através do SIGARH.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
 "arquivo": "portaria-iat-130-2020",
 "norma": "Portaria IAT nº 130/2020",
 "tipo": "portaria",
@@ -23788,6 +23832,63 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-137-2021",
+"norma": "Portaria IAT nº 137/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Designa responsáveis e disciplina a realização da consulta pública sobre o PACUERA da UHE Governador Parigot de Souza.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": ""
+}
+},
+{
+"arquivo": "portaria-iat-138-2024",
+"norma": "Portaria IAT nº 138/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Instituir o regulamento do processo de Avaliação Especial de Desempenho de Estágio Probatório-AEDEP",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"estagio-probatorio": ""
+}
+},
+{
+"arquivo": "portaria-iat-139-2026",
+"norma": "Portaria IAT nº 139/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Aprova Plano de Manejo do Parque Estadual de Santa Clara",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-142-2020",
+"norma": "Portaria IAT nº 142/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Estabelecer que somente poderão adentrar na Ilha do Mel, materiais de construção com o devido Termo de Anuência emitido pela unidade administrativa do Escritório Local da Ilha do Mel.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
 "arquivo": "portaria-iat-143-2021",
 "norma": "Portaria IAT nº 143/2021",
 "tipo": "portaria",
@@ -23807,6 +23908,193 @@ window.CATALOGO_NORMAS = [
 "prazo": "",
 "relatorio": ""
 }
+},
+{
+"arquivo": "portaria-iat-145-2024",
+"norma": "Portaria IAT nº 145/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Priorização de processos de Licenciamento Ambiental originários de Municípios com IDH baixo ou muito baixo",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-146-2021",
+"norma": "Portaria IAT nº 146/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Declarar Área crítica quanto ao uso de recursos hídricos a porção hidrográfica do Ribeirão Hong Kong, no município de Nova Aurora.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-147-2021",
+"norma": "Portaria IAT nº 147/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Declarar Área crítica quanto ao uso de recursos hídricos a porção hidrográfica do Córrego Pinhalzinho Segundo, no município de Umuarama.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-15-2021",
+"norma": "Portaria IAT nº 15/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Os proprietários e possuidores de imóveis rurais que realizaram a inscrição no CAR até 31 de dezembro de 2020, poderão aderir ao PRA (Programa de Regularização Ambiental) em até 2 (dois) anos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pra": "",
+"sicar": ""
+}
+},
+{
+"arquivo": "portaria-iat-152-2024",
+"norma": "Portaria IAT nº 152/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa servidora do IAT para exercer suas atividades na Secretaria de Estado do Turismo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-152-2026",
+"norma": "Portaria IAT nº 152/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Aprova Plano de Manejo do Parque Estadual Salto São Francisco da Esperança",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-154-2026",
+"norma": "Portaria IAT nº 154/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Estabelece regras temporárias para o uso de veículos elétricos na Ilha do Mel.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-156-2020",
+"norma": "Portaria IAT nº 156/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Proibir por tempo indeterminado o uso das águas da bacia do Rio Despique.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"captacao": "",
+"pesca": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-156-2022",
+"norma": "Portaria IAT nº 156/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Determinar a análise dos Termos de Compromisso não cumpridos sob abrangência da Gerencia Regional de Bacia Hidrográfica-Escritório de Curitiba.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"recursos-hidricos": "",
+"termo-compromisso": ""
+}
+},
+{
+"arquivo": "portaria-iat-157-2020",
+"norma": "Portaria IAT nº 157/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Proibir a pesca nas diferentes modalidades em águas continentais sob competência do Estado do Paraná até que os rios tenham seus níveis, suas cotas hídricas e volumes normalizados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-16-2020",
+"norma": "Portaria IAT nº 16/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Suspender a Portaria IAP nº 303, de 11 de dezembro de 2019, publicada no DIOE 10.583 em 12 de dezembro de 2019",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-160-2026",
+"norma": "Portaria IAT nº 160/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Revoga três itens sobre usos permitidos no entorno do reservatório da UHE Chavantes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-162-2025",
+"norma": "Portaria IAT nº 162/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Designa servidores para acompanhar e fiscalizar contrato e identifica os setores receptores.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-iat-17-2025",

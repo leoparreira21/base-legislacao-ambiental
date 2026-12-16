@@ -14,11 +14,11 @@ ementa: "Institui o Zoneamento Ambiental e define normas e critérios de licenci
 situacao: vigente
 regulamenta: []
 altera: []
-texto: compilado (atualizado até portaria-iap-91-2005)
-alterado_por: ["[[portaria-iap-91-2005]]"]
+texto: compilado (atualizado até portaria-iat-160-2026)
+alterado_por: ["[[portaria-iap-91-2005]]", "[[portaria-iat-160-2026]]"]
 revoga: ["[[portaria-iap-194-2004]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-9785-1999]]", "[[portaria-iap-188-2004]]", "[[portaria-iap-194-2004]]", "[[portaria-iap-91-2005]]", "[[resolucao-conama-302-2002]]", "[[resolucao-sema-31-1998]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-9785-1999]]", "[[portaria-iap-188-2004]]", "[[portaria-iap-194-2004]]", "[[portaria-iap-91-2005]]", "[[portaria-iat-160-2026]]", "[[resolucao-conama-302-2002]]", "[[resolucao-sema-31-1998]]"]
 tags: [licenciamento-ambiental, reservatorio, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=342); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -98,13 +98,15 @@ RESOLVE:
 
 ###### Art. 5º {#art5}
 
+Alterações: [[portaria-iat-160-2026#art1]].
+
 **Art. 5º, caput** {#art5_cpt} Zona de uso Predominantemente Rural (Z3), ficam estabelecidos os seguintes usos:
 - **Art. 5º, caput, inciso I** {#art5_cpt_inc1} Permitido
   - **Art. 5º, caput, inciso I, item 1** {#art5_cpt_inc1_ite1} Atividades agrícolas/pecuárias desde que sem utilização de Agrotóxicos, com prática conservacionista de manejo do solo (AAP);
   - **Art. 5º, caput, inciso I, item 2** {#art5_cpt_inc1_ite2} Reflorestamento com espécies nativas desde que propriedade possua Reserva Legal, devidamente averbada, implantada e sem o uso de agrotóxicos (RF);
   - **Art. 5º, caput, inciso I, item 3** {#art5_cpt_inc1_ite3} Habitação unifamiliar (H1);
   - **Art. 5º, caput, inciso I, item 4** {#art5_cpt_inc1_ite4} Acesso a água (AA) uma por unidade rural;
-  - **Art. 5º, caput, inciso I, item 5** {#art5_cpt_inc1_ite5} Hotel e pousada com área construída máxima 1000m², destinadas ao ecoturismo e turismo rural.
+  - **Art. 5º, caput, inciso I, item 5** {#art5_cpt_inc1_ite5} Revogado pelo art. 1º da [[portaria-iat-160-2026#art1]]. #revogado
 - **Art. 5º, caput, inciso II** {#art5_cpt_inc2} Permissíveis
   - **Art. 5º, caput, inciso II, item 1** {#art5_cpt_inc2_ite1} Parcelamento de solo (PS) obedecido o módulo mínimo rural estabelecido pelo INCRA;
   - **Art. 5º, caput, inciso II, item 2** {#art5_cpt_inc2_ite2} Indústria caseira (I1);
@@ -115,14 +117,14 @@ RESOLVE:
 
 ###### Art. 6º {#art6}
 
-Alterações: [[portaria-iap-91-2005#art2]].
+Alterações: [[portaria-iap-91-2005#art2]], [[portaria-iat-160-2026#art1]].
 
 **Art. 6º, caput** {#art6_cpt} Para a Zona de Chácaras e Lazer (Z4), ficam estabelecidos os seguintes usos:
 - **Art. 6º, caput, inciso I** {#art6_cpt_inc1} Permitidos
   - **Art. 6º, caput, inciso I, item 1** {#art6_cpt_inc1_ite1} Reflorestamento (nativas) para fins conservacionistas, recuperação ambiental (RF);
   - **Art. 6º, caput, inciso I, item 2** {#art6_cpt_inc1_ite2} Atividades ligadas ao turismo de lazer (TL);
   - **Art. 6º, caput, inciso I, item 3** {#art6_cpt_inc1_ite3} Estabelecimento de ensino e cultura;
-  - **Art. 6º, caput, inciso I, item 4** {#art6_cpt_inc1_ite4} Parcelamento do solo para fins de formação de chácaras de lazer, com área mínima de 1000m², em conformidade com a legislação disciplinadora específica, e mediante formação de reservas, recuperação ambiental (PS).
+  - **Art. 6º, caput, inciso I, item 4** {#art6_cpt_inc1_ite4} Revogado pelo art. 1º da [[portaria-iat-160-2026#art1]]. #revogado
   - **Art. 6º, caput, inciso I, item 5** {#art6_cpt_inc1_ite5} Hotéis e Pousadas #incluido
 - **Art. 6º, caput, inciso II** {#art6_cpt_inc2} Permissíveis
   - **Art. 6º, caput, inciso II, item 1** {#art6_cpt_inc2_ite1} Acesso água - coletivo;
@@ -131,7 +133,7 @@ Alterações: [[portaria-iap-91-2005#art2]].
 
 ###### Art. 7º {#art7}
 
-Alterações: [[portaria-iap-91-2005#art2]].
+Alterações: [[portaria-iap-91-2005#art2]], [[portaria-iat-160-2026#art1]].
 
 **Art. 7º, caput** {#art7_cpt} Para a Zona de Expansão Urbana (Z5), ficam estabelecidos os seguintes usos:
 - **Art. 7º, caput, inciso I** {#art7_cpt_inc1} Permitidos
@@ -141,7 +143,7 @@ Alterações: [[portaria-iap-91-2005#art2]].
   - **Art. 7º, caput, inciso I, item 4** {#art7_cpt_inc1_ite4} Equipamentos sociais e comunitários (EI);
   - **Art. 7º, caput, inciso I, item 5** {#art7_cpt_inc1_ite5} Estabelecimento de ensino e cultura;
   - **Art. 7º, caput, inciso I, item 6** {#art7_cpt_inc1_ite6} Hotéis e pousadas.
-  - **Art. 7º, caput, inciso I, item 7** {#art7_cpt_inc1_ite7} Parcelamento do solo para fins de formação de chácaras de lazer com área mínima igual a 600 m², em conformidade com a legislação disciplinadora específica. #incluido
+  - **Art. 7º, caput, inciso I, item 7** {#art7_cpt_inc1_ite7} Revogado pelo art. 1º da [[portaria-iat-160-2026#art1]]. #revogado
 - **Art. 7º, caput, inciso II** {#art7_cpt_inc2} Permissíveis
   - **Art. 7º, caput, inciso II, item 1** {#art7_cpt_inc2_ite1} Acesso à água (AA) coletivo;
   - **Art. 7º, caput, inciso II, item 2** {#art7_cpt_inc2_ite2} Estabelecimento de saúde;
@@ -232,6 +234,7 @@ Observação do conversor (não é texto normativo):
 | Norma | Dispositivo | Alteração |
 |---|---|---|
 | [[portaria-iap-91-2005#art2]] | Arts. 6º e 7º | Inclusão dos itens 5 e 7, respectivamente, nos usos permitidos |
+| [[portaria-iat-160-2026#art1]] | Itens dos arts. 5º, 6º e 7º | Revogação parcial |
 
 ## Notas de transcrição {#notas-transcricao}
 

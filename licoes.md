@@ -846,3 +846,11 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - O link de anexos da Portaria IAT 12/2024 apontava para a pasta antiga de arquivos restritos do IAT. O PDF no novo caminho contém oito quadros normativos, com 60 linhas conferidas e células em branco preservadas.
 - A Portaria IAT 1056/2026 remete a um PDF separado para os pontos focais. A tabela verificada tem 85 linhas. As siglas regionais foram repetidas nas linhas de tabelas mescladas.
 - O Diário Oficial repete a numeração do art. 2º na Portaria IAP 98/2016. A base preserva a numeração com duas âncoras. A alteração de zona em Itambaracá foi compilada na Portaria 170/2006 e o mapa segue pendente.
+
+## Lote cx-026 do SIA
+
+- Na fórmula “Revogar, da Portaria [...], os artigos abaixo relacionados”, o conversor agora identifica revogação parcial. A Portaria IAT 160/2026 revoga três itens da IAP 230/2004 e a compilação preserva suas âncoras.
+- Uma referência que continua a frase de revogação na última linha antes da assinatura permanece no dispositivo. Na Portaria IAT 128/2021, a linha “a Portaria IAP n.º 59, de 16 de março de 2018” era deslocada para as assinaturas.
+- A Portaria IAT 145/2024 remete a dois anexos em caminhos antigos do site. O ranking foi conferido nas nove páginas, com 399 posições, e o destaque original das 60 últimas posições foi registrado em texto. O mapa tem link oficial próprio.
+- As Portarias IAT 138/2024 e 1273/2026 remetem a modelos de avaliação de estágio probatório em PDFs separados. Os dois conjuntos foram indexados com os respectivos endereços oficiais.
+- A Portaria IAT 16/2020 suspende a vigência da IAP 303/2019 até a conclusão da análise da proposta de Termo de Ajuste de Gestão pelo TCE-PR. A base registra essa condição.
