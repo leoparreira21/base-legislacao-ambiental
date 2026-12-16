@@ -25922,6 +25922,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-6-1987",
+"norma": "Resolução CONAMA nº 6/1987",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1987,
+"ementa": "Dispõe sobre o licenciamento ambiental de obras do setor de geração de energia elétrica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-6-1991",
 "norma": "Resolução CONAMA nº 6/1991",
 "tipo": "resolucao",
@@ -25929,6 +25941,32 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1991,
 "ementa": "Dispõe sobre o tratamento de resíduos sólidos provenientes de estabelecimentos de saúde, portos e aeroportos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-7-1987",
+"norma": "Resolução CONAMA nº 7/1987",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1987,
+"ementa": "Dispõe sobre a regulamentação do uso de amianto (asbestos) no Brasil.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art6_cpt"
+}
+},
+{
+"arquivo": "resolucao-conama-8-1990",
+"norma": "Resolução CONAMA nº 8/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre o estabelecimento de limites máximos de emissão de poluentes no ar para processos de combustão externa de fontes fixas de poluição.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}

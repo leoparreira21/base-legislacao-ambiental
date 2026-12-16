@@ -22,6 +22,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#alteracao` | 13 |
 | `#amazonia-legal` | 1 |
 | `#amep` | 1 |
+| `#amianto` | 1 |
 | `#ana` | 2 |
 | `#analise-solo` | 5 |
 | `#anexo-pendente` | 14 |
@@ -238,7 +239,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 65 |
+| `#emissao-atmosferica` | 66 |
 | `#emissao-evaporativa` | 2 |
 | `#emissario-submarino` | 1 |
 | `#emolumento` | 1 |
@@ -246,6 +247,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#empreendimento-rodoviario` | 15 |
 | `#encerramento` | 28 |
 | `#encerramento-parcial` | 2 |
+| `#energia-eletrica` | 1 |
 | `#ensaio` | 1 |
 | `#ensaio-percolacao` | 1 |
 | `#episodio-critico` | 4 |
@@ -284,7 +286,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#floresta-plantada` | 10 |
 | `#florestas-publicas` | 1 |
 | `#fonte-existente` | 1 |
-| `#fonte-fixa` | 5 |
+| `#fonte-fixa` | 6 |
 | `#fonte-movel` | 8 |
 | `#fonte-radioativa` | 1 |
 | `#formas-jovens` | 2 |
@@ -414,7 +416,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 50 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 267 |
+| `#licenciamento-ambiental` | 268 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
@@ -637,7 +639,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 2 |
 | `#produto-perigoso` | 18 |
-| `#produtos-perigosos` | 1 |
+| `#produtos-perigosos` | 2 |
 | `#programa-ambiental` | 8 |
 | `#programa-de-regularizacao-ambiental` | 1 |
 | `#programa-nacional` | 2 |
@@ -649,7 +651,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#projeto-executivo` | 5 |
 | `#projeto-instalacao` | 3 |
 | `#projeto-tecnico` | 1 |
-| `#pronar` | 2 |
+| `#pronar` | 3 |
 | `#prorrogacao` | 13 |
 | `#prorrogacao-automatica` | 4 |
 | `#prorrogacao-prazo` | 6 |
@@ -661,6 +663,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#publicacao-licenca` | 2 |
 | `#publicidade` | 4 |
 | `#qualidade-ar` | 9 |
+| `#qualidade-do-ar` | 1 |
 | `#qualidade-solo` | 2 |
 | `#qualificacao` | 1 |
 | `#queima-ceu-aberto` | 7 |
@@ -729,6 +732,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#reutilizacao` | 13 |
 | `#revogado` | 28 |
 | `#risco-ambiental` | 14 |
+| `#rotulagem` | 1 |
 | `#rppn` | 3 |
 | `#ruido` | 12 |
 | `#sancao` | 94 |
@@ -750,6 +754,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#servico-utilidade` | 2 |
 | `#servidao-ambiental` | 3 |
 | `#sesmt` | 1 |
+| `#setor-eletrico` | 1 |
 | `#siacr` | 1 |
 | `#sicar` | 8 |
 | `#siderurgia` | 1 |
