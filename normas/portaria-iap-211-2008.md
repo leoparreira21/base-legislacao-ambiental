@@ -13,10 +13,10 @@ ementa: "Institui procedimentos para a aplicação da conversão de multa admini
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[portaria-iap-33-2011]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-77-2007]]", "[[decreto-federal-6514-2008]]", "[[instrucao-normativa-ibama-8-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7347-1985]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-210-2008]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-77-2007]]", "[[decreto-federal-6514-2008]]", "[[instrucao-normativa-ibama-8-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7347-1985]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-210-2008]]", "[[portaria-iap-33-2011]]"]
 tags: [conversao-multa, multa]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2126); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2126); texto digitado n
 # Portaria IAP nº 211, de 20 de novembro de 2008 {#portaria-iap-211-2008}
 
 > **Ementa:** Institui procedimentos para a aplicação da conversão de multa administrativa imposta antes da entrada em vigor da [[portaria-iap-210-2008|Portaria nº 210/2008]] em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, a ser formalizada mediante celebração de Termo de Compromisso, e dá outras providências.
+
+> **Vigência:** Suspensa pelo art. 1º da [[portaria-iap-33-2011#art1]].
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-77-2007|Decreto n° 077 de 12 de fevereiro de 2007]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis n° 11.352, de 13 de fevereiro de 1996 e n° 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto n° 1.502, de 04 de agosto de 1992]], e;
 
@@ -860,6 +862,12 @@ RESOLVE:
 Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-33-2011#art1]] | Toda a portaria | Suspensão da vigência a partir de 10/03/2011 |
 
 ## Notas de transcrição {#notas-transcricao}
 

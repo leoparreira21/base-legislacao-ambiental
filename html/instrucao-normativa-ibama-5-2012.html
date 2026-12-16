@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instrução Normativa nº 5, de 9 de maio de 2012</title>
+<style>
+:root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#0D2238;--texto:#F6F7F5;--suave:#C6D5DE;--linha:#4B6A7C;--realce:#A6D36A;--realce-fundo:#1B4B3E;--revogado:#A7B9C4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
+header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
+.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
+.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
+.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
+.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
+.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
+.barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
+.barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
+.barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
+details{margin:2px 0}
+summary{cursor:pointer;list-style:none;padding:3px 6px;border-radius:4px;font-family:system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--suave);margin:0 .5em 1px .1em;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:var(--realce-fundo)}
+.corpo{margin-left:1.1em;padding-left:10px;border-left:1px solid var(--linha)}
+.sec>summary{font-weight:700;text-transform:none}
+.sec.n2>summary{font-size:1.05rem}
+.sec.extra>summary{font-weight:500;color:var(--suave)}
+.sec.anexo>summary{font-weight:700;color:var(--texto)}
+.art>summary{font-weight:600;color:var(--realce)}
+.disp>summary{display:inline-block;font-size:.92rem;color:var(--realce)}
+.disp[open]>summary{float:left;margin-right:6px;line-height:1.6;padding-top:0;padding-bottom:0}
+.disp[open]>.corpo{margin-left:0;padding-left:0;border-left:none;display:flow-root}
+.disp[open]>.corpo>.texto:first-child{margin-top:0}
+.disp[open]>.corpo>details{margin-left:1.6em}
+p{margin:4px 0}
+.texto{margin:2px 0 6px}
+.lin{margin:3px 0}
+.nota{font:.8rem/1.4 system-ui,sans-serif;color:var(--suave);margin:6px 0}
+.item{padding-left:1em}
+.item.r1{padding-left:2em}.item.r2{padding-left:3em}.item.r3{padding-left:4em}.item.r4{padding-left:5em}
+.revogado>summary,.revogado .texto{color:var(--revogado)}
+del{color:var(--revogado)}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--linha);color:var(--suave)}
+a{color:var(--realce)}
+.pendente{border-bottom:1px dotted var(--suave)}
+.extra{font-weight:400;font-size:.85rem}
+.tabela{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+th,td{border:1px solid var(--linha);padding:4px 8px;vertical-align:top;text-align:left}
+th{background:var(--realce-fundo);font-weight:600}
+tr.revogado td{color:var(--revogado);text-decoration:line-through}
+td.alvo,tr.alvo td{background:var(--marca)}
+img{max-width:100%;height:auto}
+code{font-size:.85em}
+.alvo{background:var(--marca);color:var(--marca-texto);border-radius:4px}
+.alvo summary,.alvo a,.alvo .texto,.alvo del{color:var(--marca-texto)}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-thumb{background:var(--scrollbar);border:2px solid var(--fundo);border-radius:6px}
+*::-webkit-scrollbar-thumb:hover{background:var(--suave)}
+:focus-visible{outline:2px solid var(--realce);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important}}
+@media(forced-colors:active){*{scrollbar-color:auto}.alvo{background:Highlight;color:HighlightText}.alvo summary,.alvo a,.alvo .texto,.alvo del{color:HighlightText}}
+.niveis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0 8px;font:.78rem system-ui,sans-serif;color:var(--suave)}
+.niveis span{margin-right:2px}
+.niveis button{font:inherit;padding:2px 8px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--suave);cursor:pointer}
+.niveis button:hover{border-color:var(--realce);color:var(--realce)}
+.niveis button.ativo{background:var(--realce-fundo);border-color:var(--realce);color:var(--realce);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="instrucao-normativa-ibama-5-2012">Instrução Normativa nº 5, de 9 de maio de 2012</h1><p class="ementa"><strong>Súmula:</strong> Dispõe sobre o procedimento transitório de autorização ambiental para o exercício da atividade de transporte marítimo e interestadual, terrestre e fluvial, de produtos perigosos.</p></header>
+<div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
+<details class="disp" id="preambulo"><summary title="Preâmbulo">Preâmbulo</summary><div class="corpo"><p class="texto">O PRESIDENTE SUBSTITUTO DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - IBAMA, nomeado pela Portaria nº 173, publicada no Diário Oficial da União de 25 de maio de 2011, no uso das atribuições que lhe confere o art. 22 do Anexo I do <a href="decreto-federal-6099-2007.html">Decreto nº 6.099, de 27 de abril de 2007</a>, que aprovou a estrutura regimental do Ibama, publicado no Diário Oficial do dia subsequente; e tendo em vista o disposto no artigo 7º, incisos XXIV e XXV, da <a href="lei-complementar-federal-140-2011.html">Lei Complementar nº 140, de 8 de dezembro de 2011</a>;</p><p>Considerando as disposições do art. 17, incisos I e II, da <a href="lei-federal-6938-1981.html">Lei 6.938 de 31 de agosto de 1981</a>, que instituem, respectivamente, o Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental, para registro obrigatório de pessoas físicas ou jurídicas que se dedicam à consultoria técnica sobre problemas ecológicos e ambientais e à indústria e comércio de equipamentos, aparelhos e instrumentos destinados ao controle de atividades efetiva ou potencialmente poluidoras; e o Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais, para registro obrigatório de pessoas físicas ou jurídicas que se dedicam às atividades potencialmente poluidoras ou à extração, produção, transporte e comercialização de produtos potencialmente perigosos ao meio ambiente, assim como de produtos e subprodutos da fauna e flora;</p><p>Considerando a <span class="pendente" title="Norma ainda não incluída na base: instrucao-normativa-ibama-31-2009">Instrução Normativa IBAMA nº 31 de 3 de dezembro de 2009</span>, atualizada, Art. 2º e Anexo II;</p><p>Considerando a necessidade de se estabelecer disposições transitórias enquanto o IBAMA desenvolve e implanta o Sistema Nacional de Transporte de Produtos Perigosos para o controle expresso no artigo 7º, incisos XXIV e XXV, da <a href="lei-complementar-federal-140-2011.html">Lei Complementar nº 140/2011</a>; resolve:</p></div></details><details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="cpt" id="art1_cpt"><p class="texto">Esta Instrução Normativa dispõe sobre o procedimento transitório de autorização ambiental para o exercício da atividade de transporte marítimo e interestadual, terrestre e fluvial, de produtos perigosos.</p></div></div></details><details class="art" id="art2"><summary>Art. 2º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art2_cpt"><p class="texto">O Ibama será responsável pelo desenvolvimento, implantação e operação do Sistema Nacional de Transporte de Produtos Perigosos, no prazo de 12 (doze) meses a partir da data de publicação desta Instrução Normativa, mantendo-o permanentemente atualizado.</p></div><details class="disp" id="art2_par1" data-p="1"><summary title="Art. 2º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">O Sistema Nacional de Transporte de Produtos Perigosos deverá ser um sistema automatizado, interativo e simplificado de atendimento à distância e de informação, com preenchimento de formulários eletrônicos via Internet.</p></div></details><details class="disp" id="art2_par2" data-p="1"><summary title="Art. 2º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">A Autorização Ambiental para o exercício da atividade de transporte marítimo e interestadual, terrestre e fluvial, de produtos perigosos, prevista no art. 1º, será solicitada pelo transportador por meio do Sistema Nacional de Transporte de Produtos Perigosos, conforme regulamentação a ser elaborada pelo IBAMA.</p></div></details></div></details><details class="art" id="art3"><summary>Art. 3º</summary><div class="corpo"><div class="cpt" id="art3_cpt"><p class="texto">Para implantação do Sistema Nacional de Transporte de Produtos Perigosos, o IBAMA poderá firmar convênios, termos de cooperação, contratos e ajustes, com entidades públicas ou privadas.</p></div></div></details><details class="art" id="art4"><summary>Art. 4º</summary><div class="corpo"><div class="cpt" id="art4_cpt"><p class="texto">Enquanto o Sistema Nacional de Transporte de Produtos Perigosos não estiver implantado e disponibilizado para o usuário, o documento "Autorização Ambiental de Transporte Interestadual de Produtos Perigosos" será emitido para pessoas jurídicas e físicas que preencham os requisitos para emissão do Certificado de Regularidade Ambiental, em conformidade com as regras do Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais.</p></div></div></details><details class="art" id="art5"><summary>Art. 5º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art5_cpt"><p class="texto">No momento do transporte interestadual, a empresa transportadora, seja ela Matriz ou Filial, constante no documento fiscal, deverá dispor para cada veículo, ou composição veicular, de cópia da Autorização Ambiental para Transporte de Produtos Perigosos.</p></div><details class="disp" id="art5_par1u" data-p="1"><summary title="Art. 5º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">A observância do disposto nesta Instrução Normativa não desobriga os que realizam a atividade de transporte marítimo e interestadual, terrestre e fluvial, de produtos perigosos a atenderem as demais normas vigentes, em especial as publicadas pelas Agências Nacionais de Transporte Terrestre - ANTT e de Transporte Aquaviário - ANTAQ, e da Marinha do Brasil.</p></div></details></div></details><details class="art" id="art6"><summary>Art. 6º</summary><div class="corpo"><div class="cpt" id="art6_cpt"><p class="texto">O prazo de validade da Autorização Ambiental de que trata esta Instrução Normativa é de 3 (três) meses, contado da data de sua emissão.</p></div></div></details><details class="art" id="art7"><summary>Art. 7º</summary><div class="corpo"><div class="cpt" id="art7_cpt"><p class="texto">O atendimento das demandas de esclarecimento das dúvidas do usuário serão realizadas pela Ouvidoria do IBAMA Linha Verde que receberá os esclarecimentos das Diretorias de Proteção Ambiental e de Qualidade Ambiental do IBAMA nos assuntos de sua competência.</p></div></div></details><details class="art" id="art8"><summary>Art. 8º</summary><div class="corpo"><div class="cpt" id="art8_cpt"><p class="texto">Esta Instrução Normativa entra em vigor em 30 dias da data de sua publicação.</p></div></div></details><details class="sec extra n2" id="relacao-outras-normas"><summary>Relação com outras normas</summary><div class="corpo"><p>Observações do conversor, sem efeito sobre o texto:</p><p class="item r0"><strong>Fundamento.</strong> Edição com base no art. 7º, XXIV e XXV, da <a href="lei-complementar-federal-140-2011.html#art7_cpt_inc24">Lei Complementar nº 140/2011</a> (competência da União para controlar o transporte interestadual e marítimo de produtos perigosos) e nos arts. 17, I e II, da <a href="lei-federal-6938-1981.html">Lei nº 6.938/1981</a> (Cadastro Técnico Federal). A Autorização Ambiental depende do Certificado de Regularidade do CTF (IN IBAMA 31/2009, art. 2º e Anexo II, fora da base).</p><p class="item r0"><strong>Caráter transitório.</strong> A instrução vale "enquanto o Sistema Nacional de Transporte de Produtos Perigosos não estiver implantado" (art. 4º), e o art. 2º deu ao Ibama 12 meses para implantá-lo. O prazo de 12 meses esgotou-se em 2013; não encontrei ato do Ibama que diga se o sistema foi implantado ou se a instrução foi superada. O Ibama continua a listar o ato na página de emergências ambientais. Revogação tácita possível: decidir.</p><p class="item r0"><strong>Vigência diferida.</strong> Art. 8º: vigor 30 dias após a publicação (a partir de 09/06/2012).</p></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p class="item r0">Fonte: PDF da edição de 10/05/2012 da Seção 1 do DOU (184 páginas), hospedado pelo Ministério de Minas e Energia; só a Instrução Normativa nº 5/2012 foi transcrita (a página 119, conforme o cadastro da fila; o PDF da edição completa não traz o número da página junto ao texto, e a página foi tirada do link de pesquisa do DOU da coletânea). Descartados o cabeçalho da edição, o código de autenticidade e a assinatura (Fernando da Costa Marques, Presidente Substituto do Ibama).</p><p class="item r0">A instrução não traz ementa; o campo foi redigido a partir do art. 1º (cadastro, não texto da norma).</p><p class="item r0"><strong>Erro de concordância do original mantido:</strong> art. 7º, "O atendimento das demandas ... serão realizadas". O parágrafo do art. 5º está impresso "Parágrafo Único" com inicial maiúscula.</p><p class="item r0">Ordinais: transcritos como "º".</p></div></details>
+</main>
+<script>
+(function(){
+  // O estado fica no próprio botão (data-estado): a página salva pelo navegador
+  // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
+  // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var situacao=document.getElementById('situacao');
+  if(situacao){
+    var painel=document.getElementById('detalhes-revogacao');
+    situacao.addEventListener('click',function(){
+      var aberto=situacao.getAttribute('aria-expanded')!=='true';
+      situacao.setAttribute('aria-expanded',String(aberto));
+      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
+    });
+  }
+  var btn=document.getElementById('alternar');
+  var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
+  function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
+  btn.textContent=rotulos[estado()];
+  btn.addEventListener('click',function(){
+    var e=estado(), todos=document.querySelectorAll('main details');
+    if(e===0){todos.forEach(function(d){d.open=true;});}
+    else if(e===1){todos.forEach(function(d){d.open=d.classList.contains('estrutura');});}
+    else{todos.forEach(function(d){d.open=false;});}
+    e=(e+1)%3; btn.setAttribute('data-estado',e); btn.textContent=rotulos[e];
+  });
+  // abrir um artigo abre todos os dispositivos dele, com os textos
+  function nivel(art,n){
+    art.querySelectorAll('details.disp[data-p]').forEach(function(d){d.open=n<0||(+d.dataset.p)<=n;});
+    art.querySelectorAll('.niveis button').forEach(function(b){
+      var bn=+b.dataset.nivel, max=art.querySelectorAll('.niveis button').length-1;
+      b.classList.toggle('ativo', n<0 ? bn===max : bn===n);
+    });
+  }
+  // Refaz o layout de cada bloco recém-aberto no quadro seguinte. Alguns navegadores
+  // calculavam o espaço dos subitens antes de abri-los (sobravam vãos vazios até o
+  // usuário fechar e reabrir); display:none e de volta recria as caixas, como esse
+  // fechar/abrir, sem mudar o que está aberto.
+  var pendentes=[];
+  function reajustar(){
+    var lista=pendentes, x=window.scrollX, y=window.scrollY; pendentes=[];
+    lista.forEach(function(d){
+      for(var p=d.parentElement; p; p=p.parentElement){ if(lista.indexOf(p)>=0) return; }
+      d.style.display='none'; void d.offsetHeight; d.style.display=''; if(!d.getAttribute('style')) d.removeAttribute('style');
+    });
+    window.scrollTo(x,y);
+  }
+  document.addEventListener('toggle',function(e){
+    var d=e.target; if(!d.tagName||d.tagName!=='DETAILS'||!d.open) return;
+    if(d.classList.contains('art')&&!document.documentElement.dataset.localizarOcorrencias) nivel(d,-1);
+    if(!pendentes.length) requestAnimationFrame(reajustar);
+    pendentes.push(d);
+  },true);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.niveis button'); if(!b) return;
+    nivel(b.closest('details.art'),+b.dataset.nivel);
+  });
+  function irPara(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    for(var p=el; p; p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    document.querySelectorAll('.alvo').forEach(function(e){e.classList.remove('alvo');});
+    el.classList.add('alvo'); el.scrollIntoView({block:'center'});
+    // abrir o artigo também abre os incisos dele (evento toggle, depois desta função),
+    // o que empurra o alvo para baixo: rola de novo quando tudo já abriu
+    setTimeout(function(){ requestAnimationFrame(function(){ el.scrollIntoView({block:'center'}); }); },0);
+  }
+  window.addEventListener('hashchange',irPara); irPara();
+})();
+</script>
+</body>
+</html>

@@ -10,15 +10,15 @@ data_assinatura: "1998-10-16"
 data_publicacao: "1998-10-19"
 publicacao: "DOU nº 199, de 19 de outubro de 1998, Seção 1, página 51"
 ementa: "Exclui item do anexo 10 da Resolução CONAMA nº 23, de 12 de dezembro de 1996"
-situacao: vigente
+situacao: revogada
 texto: "transcrição do texto publicado na coletânea 1984–2012; relações conferidas no acervo em 12/12/2026"
 regulamenta: []
 regulamentado_por: []
 altera: ["[[resolucao-conama-23-1996]]"]
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[resolucao-conama-23-1996]]", "[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]"]
+revogado_por: ["[[resolucao-conama-452-2012]]"]
+cita: ["[[resolucao-conama-23-1996]]", "[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[resolucao-conama-452-2012]]"]
 tags: ["residuo-perigoso", "transporte-residuos"]
 fonte: "LivroConama.pdf, edição especial 1984–2012, p. 789 do PDF (p. 787 impressa), enviado pelo usuário; transcrição e revisão integral contra a imagem"
 ---
@@ -46,6 +46,8 @@ Considerando que os lignossulfonatos são substâncias químicas estáveis, com 
 ## Relação com outras normas {#relacao-outras-normas}
 
 Observações do conversor (não são texto normativo):
+
+- **Revogação expressa.** Revogada pelo art. 15 da [[resolucao-conama-452-2012|Resolução CONAMA nº 452/2012]] (controle da importação de resíduos).
 
 - Exclui apenas o registro NCM 3804.00.20 (Lignossulfonatos) do anexo 10 da [[resolucao-conama-23-1996#anexo10|Resolução CONAMA nº 23/1996]]. Essa norma ainda está ausente; a relação de alteração foi registrada sem fabricar o restante do anexo.
 

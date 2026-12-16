@@ -9,13 +9,14 @@ ano: 1998
 data_assinatura: 1998-12-28
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Cria, organiza e atualiza o Cadastro Estadual de Unidades de Conservação e Áreas Protegidas (CEUC); define conceitos, parâmetros e procedimentos para o cálculo dos Coeficientes de Conservação da Biodiversidade e dos Índices Ambientais dos Municípios por Unidades de Conservação, bem como fixa procedimentos para publicação, democratização de informações, planejamento, gestão, avaliação e capacitação, normatizando o cumprimento das Leis Complementares Estadual nº 059/91 e nº 067/93."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
-alterado_por: []
+texto: compilado (atualizado até portaria-iat-186-2022)
+alterado_por: ["[[portaria-iat-186-2022]]"]
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-2791-1996]]", "[[decreto-estadual-3446-1997]]", "[[lei-complementar-estadual-59-1991]]", "[[lei-complementar-federal-63-1990]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-4771-1965]]"]
+revogado_por: ["[[portaria-iat-4-2025]]"]
+cita: ["[[decreto-estadual-2791-1996]]", "[[decreto-estadual-3446-1997]]", "[[lei-complementar-estadual-59-1991]]", "[[lei-complementar-federal-63-1990]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-4771-1965]]", "[[portaria-iat-186-2022]]", "[[portaria-iat-4-2025]]"]
 tags: [icms-ecologico, unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1404); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -23,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1404); texto digitado n
 # Portaria IAP nº 263, de 28 de dezembro de 1998 {#portaria-iap-263-1998}
 
 > **Ementa:** Cria, organiza e atualiza o Cadastro Estadual de Unidades de Conservação e Áreas Protegidas (CEUC); define conceitos, parâmetros e procedimentos para o cálculo dos Coeficientes de Conservação da Biodiversidade e dos Índices Ambientais dos Municípios por Unidades de Conservação, bem como fixa procedimentos para publicação, democratização de informações, planejamento, gestão, avaliação e capacitação, normatizando o cumprimento das Leis Complementares Estadual nº 059/91 e nº 067/93.
+
+> **Situação:** Revogada por [[portaria-iat-4-2025#art29]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O DIRETOR PRESIDENTE DO INSTITUTO AMBIENTAL DO PARANÁ - IAP, no uso de suas atribuições legais, contidas na [[lei-estadual-10066-1992|Lei Estadual nº 10.066/92]] e seu Decreto Regulamentador sob nº 1.502/92, com fulcro nas Leis Complementares Estaduais nº 059/91 e nº 067/93, Decretos Estaduais nº 2.791/96, nº 2.142/93, nº 4.242/94, nº 3.446/97 e demais normas aplicáveis,
 
@@ -86,18 +89,24 @@ RESOLVE:
 
 ###### Art. 7º {#art7}
 
-**Art. 7º, caput** {#art7_cpt} O registro de Unidades de Conservação Municipais, no Cadastro, será de competência do Diretor da DIBAP, devidamente homologado pelo Presidente do IAP. A decisão supra será precedida de ampla divulgação aos municípios dos benefícios propostos pela [[lei-complementar-estadual-59-1991|Lei Complementar Estadual nº 059/91]] e normas afins, e do conseqüente pedido formal do Poder Executivo Municipal, junto às unidades administrativas descentralizadas do IAP, mediante a apresentação dos seguintes documentos:
-- **Art. 7º, caput, inciso I** {#art7_cpt_inc1} Diploma legal instituidor da Unidade de Conservação, com a comprovação de sua publicação;
-- **Art. 7º, caput, inciso II** {#art7_cpt_inc2} Memorial Descritivo e mapa, que deverão informar no mínimo:
-  - **Art. 7º, caput, inciso II, alínea "a"** {#art7_cpt_inc2_alia} localização da área no Município, com definição das coordenadas;
-  - **Art. 7º, caput, inciso II, alínea "b"** {#art7_cpt_inc2_alib} caracterização física: hidrografia - (principais cursos d’água); biológica (vegetação por diferentes tipologias, estágios sucessionais e fauna); infra-estrutura existente. Estes elementos deverão ser identificados por legendas e informadas as dimensões de áreas correspondentes;
-  - **Art. 7º, caput, inciso II, alínea "c"** {#art7_cpt_inc2_alic} nominação do responsável técnico;
-- **Art. 7º, caput, inciso III** {#art7_cpt_inc3} Comprovante de dominialidade para as Unidades de Conservação de domínio público elencadas no parágrafo 1º, do artigo 4º, do [[decreto-estadual-2791-1996|Decreto nº 2.791/96]].
-- **Art. 7º, caput, inciso IV** {#art7_cpt_inc4} Justificativa técnico-científica para a criação da Unidade de Conservação, com responsável técnico e respectiva Anotação de Responsabilidade Técnica - ART e/ou similar, contemplando, no mínimo, os itens discriminados a seguir:
-  - **Art. 7º, caput, inciso IV, alínea "a"** {#art7_cpt_inc4_alia} identidade e identificação;
-  - **Art. 7º, caput, inciso IV, alínea "b"** {#art7_cpt_inc4_alib} localização;
-  - **Art. 7º, caput, inciso IV, alínea "c"** {#art7_cpt_inc4_alic} qualificação; c.1) aspectos institucionais; c.2) aspectos físicos (relevo, clima, hidrografia, etc.); c.3) aspectos biológicos (vegetação - bioma, croquis da tipologia florestal, principais espécies, etc.; faunística - espécies silvestres e exóticas); c.4) aspectos sócio-ambientais (análise da importância e legitimidade da área para população local ou regional)
-  - **Art. 7º, caput, inciso IV, alínea "d"** {#art7_cpt_inc4_alid} manifestação conclusiva sobre a criação da Unidade de Conservação.
+Alterações: [[portaria-iat-186-2022#art1]].
+
+**Art. 7º, caput** {#art7_cpt} 7º. O registro de Unidades de Conservação Municipais no Cadastro será de competência do Diretor do Patrimônio Natural-DIPAN, devidamente homologado pelo Diretor-Presidente do Instituto Água e Terra. A decisão supra será precedida de ampla divulgação aos municípios dos benefícios propostos pela Lei Complementar Estadual nº 059/91 e normas afins, e do consequente pedido formal do Poder Executivo Municipal à autarquia, mediante a apresentação dos seguintes documentos: #redacao-alterada
+- **Art. 7º, caput, inciso I** {#art7_cpt_inc1} Diploma legal instituidor da Unidade de Conservação, com a comprovação de sua publicação; #redacao-alterada
+- **Art. 7º, caput, inciso II** {#art7_cpt_inc2} Georreferenciamento da Unidade de Conservação, através dos mapas em pdf, dos shapefiles e do memorial descritivo, acompanhados da respectiva Anotação de Responsabilidade Técnica - ART. #redacao-alterada
+  - **Art. 7º, caput, alínea "a"** {#art7_cpt_inc2_alia} Para as Unidades de Conservação Municipais de domínio público e as RPPNs, o procedimento deverá seguir os níveis de precisão cartográfica definidos na seguinte legislação: Lei Federal nº 10.267 de 28 de agosto de 2001, Decreto nº 4.449 de 30 de outubro de 2002 e Manual de Norma Técnica para Georreferenciamento de Imóveis Rurais 3ª edição, porém sem a necessidade, para fins de CEUC e ICMS Ecológico, de certificação no INCRA e assinatura de confrontantes. #redacao-alterada
+  - **Art. 7º, caput, alínea "b"** {#art7_cpt_inc2_alib} No caso de Unidades de Conservação de domínio privado, com exceção das RPPN, não será necessário o emprego das normas técnicas supracitadas para a elaboração do georreferenciamento. #redacao-alterada
+- **Art. 7º, caput, inciso III** {#art7_cpt_inc3} Mapa de uso e ocupação da terra, com nominação do responsável técnico, contendo, no mínimo: as classes da vegetação por tipologia e estágio sucessional; principais cursos hídricos; e infraestruturas. As classes de uso da terra deverão ser identificadas por legendas, indicando também suas respectivas dimensões. #redacao-alterada
+- **Art. 7º, caput, inciso III** {#art7_cpt_inc3-dup2} Comprovante de dominialidade para as Unidades de Conservação de domínio público elencadas no parágrafo 1º, do artigo 4º, do Decreto nº 2.791/96. #redacao-alterada
+- **Art. 7º, caput, inciso IV** {#art7_cpt_inc4} Justificativa técnico-científica para a criação da Unidade de Conservação, com responsável técnico e respectiva Anotação de Responsabilidade Técnica - ART e/ou similar, contemplando, no mínimo, os itens discriminados a seguir: #redacao-alterada
+  - **Art. 7º, caput, alínea "a"** {#art7_cpt_inc4_alia} identidade e identificação; #redacao-alterada
+  - **Art. 7º, caput, alínea "b"** {#art7_cpt_inc4_alib} localização; #redacao-alterada
+  - **Art. 7º, caput, alínea "c"** {#art7_cpt_inc4_alic} qualificação; #redacao-alterada
+    - **Art. 7º, caput, inciso IV, alínea "c", item 1** {#art7_cpt_inc4_alic_ite1} aspectos institucionais; #redacao-alterada
+    - **Art. 7º, caput, inciso IV, alínea "c", item 2** {#art7_cpt_inc4_alic_ite2} aspectos físicos (relevo, clima, hidrografia, etc.); #redacao-alterada
+    - **Art. 7º, caput, inciso IV, alínea "c", item 3** {#art7_cpt_inc4_alic_ite3} aspectos biológicos (vegetação - bioma, croquis da tipologia florestal, principais espécies, etc.; faunística - espécies silvestres e exóticas); #redacao-alterada
+    - **Art. 7º, caput, inciso IV, alínea "c", item 4** {#art7_cpt_inc4_alic_ite4} aspectos socioambientais (análise da importância e legitimidade da área para população local ou regional) #redacao-alterada
+  - **Art. 7º, caput, alínea "d"** {#art7_cpt_inc4_alid} manifestação conclusiva sobre a criação da Unidade de Conservação. #redacao-alterada
 
 ###### Art. 8º {#art8}
 
@@ -133,11 +142,19 @@ RESOLVE:
 
 ###### Art. 14 {#art14}
 
-**Art. 14, caput** {#art14_cpt} Nenhuma Unidade de Conservação, seja de âmbito federal, estadual e municipal, poderá ser registrada junto ao Cadastro Estadual, para os fins dos benefícios previstos na Lei Complementar Estadual n º 059/91 e nº 067/93, em desconformidade com a presente Portaria.
+Alterações: [[portaria-iat-186-2022#art2]].
+
+**Art. 14, caput** {#art14_cpt} Nenhuma Unidade de Conservação, seja de âmbito federal, estadual e municipal, poderá ser registrada junto ao Cadastro Estadual, para os fins dos benefícios previstos na Lei Complementar Estadual n º 059/91 e nº 067/93, em desconformidade com a presente Portaria. #redacao-alterada
+
+**Art. 14, § 1º** {#art14_par1} Todas as Unidades de Conservação que integram o Cadastro Estadual deverão estar devidamente registradas no Sistema Eletrônico do CEUC, sem pendências documentais, do contrário serão desconsideradas para fins de ICMS Ecológico a partir do ano de apuração de 2023 (vigência em 2024). #incluido
+- **Art. 14, § 1º, alínea "a"** {#art14_par1_alia} O registro das Áreas Protegidas Estaduais e Federais, com exceção das RPPN, no Sistema Eletrônico do CEUC deverá ser procedido pelo Instituto Água e Terra. #incluido
+- **Art. 14, § 1º, alínea "b"** {#art14_par1_alib} O registro das Unidades de Conservação Municipais e das RPPN no Sistema Eletrônico do CEUC deverá ser procedido pelas respectivas administrações municipais interessadas. #incluido
 
 ### CAPÍTULO II – DOS PROCEDIMENTOS DE CÁLCULO
 
 ###### Art. 15 {#art15}
+
+Alterações: [[portaria-iat-186-2022#art3]].
 
 **Art. 15, caput** {#art15_cpt} Será calculado, por município, um Índice Ambiental, originado pela impossibilidade do uso do solo para atividades de produção de alto impacto, e outras atividades incompatíveis com a necessidade da conservação da biodiversidade, por constituir partes ou o todo dos territórios municipais, de Unidades de Conservação ou outras áreas especialmente protegidas, mensurado pelo Coeficiente da Biodiversidade - CCB.
 
@@ -145,9 +162,9 @@ RESOLVE:
 
 **Art. 15, § 2º** {#art15_par2} Os Coeficientes de Conservação da Biodiversidade - CCB, serão calculados segundo sua totalidade como: básicos, por interface, por município e para o Estado, a partir da operacionalização dos conceitos e fórmulas contidas no Anexo II desta Portaria.
 
-**Art. 15, § 3º** {#art15_par3} Nos casos de Unidades de Conservação de âmbito de gestão municipal, das categorias de manejo Reserva Biológica, Estação Ecológica e Parques, independente do total da superfície, deverá ser creditado para efeito do cumprimento da [[lei-complementar-estadual-59-1991|Lei Complementar Estadual nº 059/91]], no máximo 300 hectares por município de interface.
+**Art. 15, § 3º** {#art15_par3} Revogado pelo art. 3º da [[portaria-iat-186-2022#art3]]. #revogado
 
-**Art. 15, § 4º** {#art15_par4} Nos casos das Unidades de Conservação de âmbito municipal, da categoria de manejo de uso regulamentado (APAs e similares), deverá ser creditado no máximo 30.000 hectares por município de interface, pela representatividade proporcional e pela média dos Fatores de Conservação das zonas, no espaço de interface.
+**Art. 15, § 4º** {#art15_par4} Revogado pelo art. 3º da [[portaria-iat-186-2022#art3]]. #revogado
 
 ###### Art. 16 {#art16}
 
@@ -305,9 +322,11 @@ RESOLVE:
 
 ###### Art. 26 {#art26}
 
-**Art. 26, caput** {#art26_cpt} Nos casos das Unidades de Conservação em procedimento de aquisição, atendidas as disposições constantes nos artigos [[#art7|7º]] e [[#art8|8º]] desta Portaria, o Fator de Conservação será variável de acordo com a Categoria de Manejo, na forma do Anexo III, e o escore de avaliação da sua qualidade terá um acréscimo de 20% (vinte por cento) para o Bioma Floresta Ombrófila Densa, 25% (vinte e cinco por cento) para o Bioma Floresta Ombrófila Mista e 30% (trinta por cento) para o Bioma Floresta Estacional.
+Alterações: [[portaria-iat-186-2022#art3]].
 
-**Art. 26, parágrafo único** {#art26_par1u} O diferencial dos recursos financeiros passíveis de serem creditados aos municípios, nos casos das Unidades de Conservação em procedimento de aquisição, o serão até o final dos pagamentos devidos, de acordo com o instrumento legal de aquisição. Para tanto é recomendável que os ajustes para pagamento sejam feitos em conformidade com o ano civil.
+**Art. 26, caput** {#art26_cpt} Revogado pelo art. 3º da [[portaria-iat-186-2022#art3]]. #revogado
+
+**Art. 26, parágrafo único** {#art26_par1u} Revogado pelo art. 3º da [[portaria-iat-186-2022#art3]]. #revogado
 
 ###### Art. 27 {#art27}
 
@@ -716,6 +735,12 @@ Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
 
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iat-186-2022#art1]] | Arts. 7º, 14, 15 e 26 | Nova redação dos arts. 7º e 14. Revogação do art. 15, §§ 3º e 4º, e do art. 26 |
+
 ## Notas de transcrição {#notas-transcricao}
 
 Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consulta de atos normativos (https://celepar7.pr.gov.br/sia/atosnormativos/form_cons_ato1.asp?Codigo=1404). O texto do SIA é digitado no sistema e não é a publicação oficial.
@@ -740,3 +765,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Conferência automática do parser: ID duplicado: art16_cpt_inc2_alia; sequência de alínea: art16_cpt_inc2_alia-dup2 após art16_cpt_inc2_alic; ID duplicado: art16_cpt_inc2_alib; ID duplicado: art16_cpt_inc2_alic; ID duplicado: art15.
 - Cláusula genérica de revogação. Conferir incompatibilidades com atos anteriores.
 - A epígrafe indica 28/12/1998, o cadastro informa 18/12/1998 e o fecho traz 19/12/1997. A data da epígrafe foi usada no título. O número da edição está zerado. Os anexos foram separados, com fórmulas e células linearizadas. Conferir a publicação e a relação com a Portaria 134/1997, de texto semelhante.
+- O art. 7º alterado apresenta dois incisos III no ato modificador, conservados com âncoras distintas.

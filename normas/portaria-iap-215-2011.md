@@ -13,10 +13,11 @@ ementa: "Substituir o anexo III da Portaria IAP 005/2002, estabelece limites da 
 situacao: vigente
 regulamenta: []
 altera: ["[[portaria-iap-5-2002]]"]
-alterado_por: []
+texto: compilado (atualizado até portaria-iap-67-2014)
+alterado_por: ["[[portaria-iap-67-2014]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-16841-2011]]", "[[portaria-iap-5-2002]]"]
+cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-16841-2011]]", "[[portaria-iap-5-2002]]", "[[portaria-iap-67-2014]]"]
 tags: [reservatorio, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2577); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -49,11 +50,23 @@ RESOLVE:
 
 **Texto pendente de conferência** #anexo-pendente
 
+**Alteração do zoneamento pela [[portaria-iap-67-2014#art1]]** #redacao-alterada
+
+- Sertaneja: de Z2 para Z5 ([[portaria-iap-67-2014#art2]]).
+- Rancho Alegre: de Z4 para Z5 ([[portaria-iap-67-2014#art3]]).
+- Leópolis: de Z2 para Z5 ([[portaria-iap-67-2014#art4]]).
+
 ## Relação com outras normas {#relacao-outras-normas}
 
 Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-67-2014#art1]] | Anexo III | Alteração de zonas em Sertaneja, Rancho Alegre e Leópolis |
 
 ## Notas de transcrição {#notas-transcricao}
 

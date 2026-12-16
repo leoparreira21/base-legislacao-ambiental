@@ -10,13 +10,13 @@ data_assinatura: 2011-10-05
 data_publicacao: 2011-10-13
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Baixar as normas para exercício da pesca profissional e amoadora em águas do território paranaense."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3179-1999]]", "[[decreto-lei-federal-221-1967]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-9605-1998]]"]
+revogado_por: ["[[portaria-iap-97-2016]]"]
+cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3179-1999]]", "[[decreto-lei-federal-221-1967]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-97-2016]]"]
 tags: [pesca]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2525); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2525); texto digitado n
 # Portaria IAP nº 220, de 5 de outubro de 2011 {#portaria-iap-220-2011}
 
 > **Ementa (cadastro do SIA):** Baixar as normas para exercício da pesca profissional e amoadora em águas do território paranaense.
+
+> **Situação:** Revogada por [[portaria-iap-97-2016#art1]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-114-2011|Decreto nº 114, de 06 de janeiro de 2011]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis nº 11.352, de 13 de fevereiro de 1996 e nº 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], com alterações posteriores, e CONSIDERANDO: § A necessidade de baixar normas para exercício da pesca profissional e amadora em águas do território paranaense,
 

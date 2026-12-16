@@ -12,10 +12,10 @@ ementa: "Institui planos de manejo de unidades de conservação estaduais, entre
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[portaria-iat-40-2022]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3494-2001]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-6174-1975]]", "[[lei-federal-9985-2000]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-3494-2001]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[lei-federal-6174-1975]]", "[[lei-federal-9985-2000]]", "[[portaria-iat-40-2022]]"]
 tags: [plano-manejo, unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=956); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -23,6 +23,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=956); texto digitado no
 # Portaria IAP nº 217, de 19 de dezembro de 2002 {#portaria-iap-217-2002}
 
 > **Ementa (síntese editorial):** Institui planos de manejo de unidades de conservação estaduais, entre elas os parques do Guartelá, das Lauráceas, do Cerrado, do Monge e do Rio Guarani.
+
+> **Alteração:** O zoneamento do Parque Estadual do Guartelá foi alterado pelo art. 1º e pelo [[portaria-iat-40-2022#anexo1|anexo da Portaria IAT 40/2022]].
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná - IAP, no uso das atribuições legais que lhe são conferidas pela [[lei-estadual-10066-1992|Lei nº 10.066, de 27 de julho de 1992]] e seu regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], [[lei-estadual-11352-1996|Lei nº 11.352, de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425, de 07 de janeiro de 2002]], combinado com o [[decreto-estadual-3494-2001|Decreto nº 3.494, de 06 de fevereiro de 2001]] e [[lei-federal-6174-1975|Lei nº 6.174/75]],
 

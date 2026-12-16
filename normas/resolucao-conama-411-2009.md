@@ -9,16 +9,15 @@ ano: 2009
 data_assinatura: 2009-05-06
 data_publicacao: 2009-05-08
 publicacao: "Diário Oficial da União nº 86, de 08/05/2009, págs. 93-96"
-ementa: "Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria."
+ementa: "Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos florestais madeireiros brutos e processados de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria."
 situacao: vigente
-texto: compilado (atualizado até a Resolução CONAMA nº 474/2016)
-texto: "original de 2009 (não compilado): as alterações da Res. CONAMA 474/2016 não estão aplicadas"
+texto: compilado (atualizado até a Resolução CONAMA nº 497/2020)
 aplicacao: "Inspeção, pelo órgão ambiental, de indústrias que consomem ou transformam madeira nativa (serrarias, laminadoras, carvoarias, consumidoras de lenha); coeficientes de rendimento volumétrico (CRV) usados na conversão de produtos no DOF ou sistema estadual; glossário de produtos de madeira. Não se aplica a produtos de plantios (art. 11)."
 atividades: [industria-madeira]
 anexos: "tipo 2 (termos de referência, em normas/anexos/): III, IV, V, VI; tipo 3 (normativos, neste arquivo): I, II, VII"
 regulamenta: []
 altera: []
-alterado_por: ["[[resolucao-conama-474-2016]]"]
+alterado_por: ["[[resolucao-conama-474-2016]]", "[[resolucao-conama-497-2020]]"]
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]", "[[portaria-mma-168-2005]]", "[[resolucao-conama-379-2006]]"]
@@ -28,25 +27,27 @@ fonte: "Portal do CONAMA – PDF (Word 2013, 16 páginas, 'Este texto não subst
 
 # Resolução CONAMA nº 411, de 6 de maio de 2009 {#resolucao-conama-411-2009}
 
-> **Ementa:** Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.
+> **Ementa:** Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos florestais madeireiros brutos e processados de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.
 
 > **Correlação (quadro do portal do CONAMA):** complementa a [[resolucao-conama-379-2006|Resolução nº 379/2006]]; alterada pela [[resolucao-conama-474-2016|Resolução nº 474/2016]] nos arts. 6º e 9º e nos Anexos II, III e VII.
 
-> **Texto compilado:** atualizado até a [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] (arts. 6º e 9º e Anexos II, III, V, VI e VII), que por sua vez recebeu acréscimos da Resolução CONAMA nº 484/2018 (fora da base; não alteram os dispositivos desta resolução). Ver o [[#historico-alteracoes|Histórico de alterações]]. O CRV de 35% para tora/torete → madeira serrada (Anexo II) vale 365 dias após a publicação da 474/2016, isto é, a partir de 2 de maio de 2017.
+> **Texto compilado:** atualizado até a [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] (ementa, arts. 1º, 2º, 6º e 9º, novo art. 9º-A e Anexos II e VII; os órgãos ambientais tinham 365 dias, até 20/08/2021, para se adequar) e, antes dela, a [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] (arts. 6º e 9º e Anexos II, III, V, VI e VII), que por sua vez recebeu acréscimos da Resolução CONAMA nº 484/2018 (fora da base; não alteram os dispositivos desta resolução). Ver o [[#historico-alteracoes|Histórico de alterações]]. O CRV de 35% para tora/torete → madeira serrada (Anexo II) vale 365 dias após a publicação da 474/2016, isto é, a partir de 2 de maio de 2017.
 
 **Preâmbulo** {#preambulo} O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso de suas competências previstas no [[lei-federal-6938-1981#art8_cpt_inc7|art. 8o, inciso VII da Lei nº 6.938, de 31 de agosto de 1981]] e tendo em vista o disposto em seu Regimento Interno, anexo à [[portaria-mma-168-2005|Portaria nº 168, de 10 de junho de 2005]]; e
 
 Considerando a necessidade de estabelecer padrões de nomenclatura para os produtos e subprodutos florestais que possibilite a integração dos sistemas eletrônicos de controle, prevista na [[resolucao-conama-379-2006|Resolução do Conselho Nacional do Meio Ambiente-CONAMA nº 379, de 19 de outubro de 2006]], e ações de fiscalização em todo o território nacional, Considerando a necessidade de definir procedimentos mínimos para inspeção técnica em indústrias que utilizam insumos florestais de origem nativa, resolve:
 
 ###### Art. 1º {#art1}
+Alterações: a [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] deu nova redação ao caput (ver [[#historico-alteracoes|Histórico de alterações]])
 
-**Art. 1º, caput** {#art1_cpt} Esta Resolução tem como objeto definir procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.
+**Art. 1º, caput** {#art1_cpt} #redacao-alterada Esta Resolução tem como objeto definir procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos florestais madeireiros brutos e processados de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria. *(Redação dada pela [[resolucao-conama-497-2020#art1_cpt_alt2|Resolução CONAMA nº 497/2020, art. 1º]])*
 
 **Art. 1º, parágrafo único** {#art1_par1u} A inspeção de que trata o [[#art1_cpt|caput]] deste artigo tem como objetivo comprovar as informações declaradas ao órgão ambiental competente.
 
 ###### Art. 2º {#art2}
+Alterações: a [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] deu nova redação ao caput (ver [[#historico-alteracoes|Histórico de alterações]])
 
-**Art. 2º, caput** {#art2_cpt} O órgão ambiental deverá estabelecer rotina de inspeção a partir de critérios de malha definidos pelo órgão de meio ambiente ou por sorteio público.
+**Art. 2º, caput** {#art2_cpt} #redacao-alterada O órgão ambiental competente deverá estabelecer rotina de inspeção a partir de critérios de malha definidos pelo órgão de meio ambiente ou por sorteio público. *(Redação dada pela [[resolucao-conama-497-2020#art1_cpt_alt3|Resolução CONAMA nº 497/2020, art. 1º]])*
 
 **Art. 2º, § 1º** {#art2_par1} A realização de sorteio público poderá se dar a partir de estratificação por região e porte das empresas.
 
@@ -80,13 +81,13 @@ Considerando a necessidade de estabelecer padrões de nomenclatura para os produ
 **Art. 5º, caput** {#art5_cpt} Durante a inspeção, os técnicos do órgão ambiental deverão acompanhar todos os processos de conversão da madeira, lenha ou carvão.
 
 ###### Art. 6º {#art6}
-Alterações: a [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] deu nova redação ao caput e aos §§ 1º, 2º, 4º e 10 e revogou o § 3º (ver [[#historico-alteracoes|Histórico de alterações]])
+Alterações: a [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] deu nova redação ao caput e aos §§ 1º, 2º, 4º e 10 e revogou o § 3º; a [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] deu nova redação aos §§ 2º, 8º e 11 (ver [[#historico-alteracoes|Histórico de alterações]])
 
 **Art. 6º, caput** {#art6_cpt} #redacao-alterada A conversão de produtos florestais por meio do processamento industrial ou processo semi-mecanizado deve ser informada no Sistema Nacional de Controle da Origem dos Produtos Florestais - Sinaflor ou no sistema eletrônico estadual integrado, respeitando os limites máximos de coeficiente de rendimento volumétrico dispostos no [[#anexo2|Anexo II]] desta Resolução, salvo nos casos previstos no [[#art6_par4|§ 4º]] deste artigo. *(Redação dada pela [[resolucao-conama-474-2016#art1_cpt_alt1|Resolução CONAMA nº 474/2016, art. 1º]])*
 
 **Art. 6º, § 1º** {#art6_par1} #redacao-alterada O saldo de resíduo madeireiro gerado na conversão de produtos brutos para produtos processados terá redução de no mínimo 10% (dez por cento), referente às perdas na forma de serragem e pó de serra. *(Redação dada pela [[resolucao-conama-474-2016#art1_cpt_alt1|Resolução CONAMA nº 474/2016, art. 1º]])*
 
-**Art. 6º, § 2º** {#art6_par2} #redacao-alterada Eventuais perdas decorrentes da conversão entre produtos processados deverão ser informadas no Sistema DOF ou no sistema eletrônico estadual integrado conforme o volume obtido da operação. *(Redação dada pela [[resolucao-conama-474-2016#art1_cpt_alt1|Resolução CONAMA nº 474/2016, art. 1º]])*
+**Art. 6º, § 2º** {#art6_par2} #redacao-alterada Eventuais perdas decorrentes da conversão entre produtos processados deverão ser informadas no Sistema DOF (SINAFLOR) ou no sistema eletrônico estadual integrado conforme o volume obtido da operação. *(Redação dada pela [[resolucao-conama-474-2016#art1_cpt_alt1|Resolução CONAMA nº 474/2016, art. 1º]]; nova redação pela [[resolucao-conama-497-2020#art1_cpt_alt4|Resolução CONAMA nº 497/2020, art. 1º]])*
 
 **Art. 6º, § 3º** {#art6_par3} #revogado *(Revogado pelo [[resolucao-conama-474-2016#art8_cpt|art. 8º da Resolução CONAMA nº 474/2016]])*
 
@@ -98,13 +99,13 @@ Alterações: a [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] de
 
 **Art. 6º, § 7º** {#art6_par7} O empreendedor poderá, a qualquer tempo, apresentar novo estudo técnico para alteração do coeficiente de rendimento.
 
-**Art. 6º, § 8º** {#art6_par8} A conversão deve indicar a transformação para o produto principal no limite do coeficiente de rendimento previsto no [[#anexo2|Anexo II]], incluindo os subprodutos de madeira serrada obtidos a partir das aparas, costaneiras, cavacos e demais restos de beneficiamento e de industrialização de madeira.
+**Art. 6º, § 8º** {#art6_par8} #redacao-alterada A conversão deve indicar a transformação para o produto principal no limite do coeficiente de rendimento previsto no [[#anexo2|Anexo II]], incluindo os resíduos decorrentes do processo industrial. *(Redação dada pela [[resolucao-conama-497-2020#art1_cpt_alt4|Resolução CONAMA nº 497/2020, art. 1º]])*
 
 **Art. 6º, § 9º** {#art6_par9} Sempre que houver transformação, a conversão deve ser informada, inclusive quando ocorrer na área de exploração.
 
 **Art. 6º, § 10** {#art6_par10} #redacao-alterada A conversão prevista no [[#art6_cpt|caput]] deve ser indicada até o dia subsequente à transformação ou ao beneficiamento de produto florestal, para efeito de atualização contábil junto ao sistema, estando o usuário sujeito às sanções previstas na legislação ambiental em caso de desconformidade entre os saldos contabilizados e as quantidades de estoques físicos existentes. *(Redação dada pela [[resolucao-conama-474-2016#art1_cpt_alt1|Resolução CONAMA nº 474/2016, art. 1º]])*
 
-**Art. 6º, § 11** {#art6_par11} A conversão de produtos e subprodutos, inclusive quando se der na área de exploração, será permitida somente para empreendedores devidamente licenciados para essa atividade.
+**Art. 6º, § 11** {#art6_par11} #redacao-alterada A conversão de produtos florestais brutos e processados, inclusive quando se der na área de exploração, será permitida somente para empreendedores devidamente licenciados para essa atividade. *(Redação dada pela [[resolucao-conama-497-2020#art1_cpt_alt4|Resolução CONAMA nº 497/2020, art. 1º]])*
 
 **Art. 6º, § 12** {#art6_par12} A inspeção técnica deverá considerar o coeficiente de rendimento vigente à época da transformação, conforme indicado no sistema.
 
@@ -119,23 +120,35 @@ Alterações: a [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] de
 **Art. 8º, caput** {#art8_cpt} O órgão ambiental competente promoverá capacitação de seus técnicos para realização das inspeções técnicas.
 
 ###### Art. 9º {#art9}
-Alterações: a [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] acrescentou o § 7º (ver [[#historico-alteracoes|Histórico de alterações]])
+Alterações: a [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] acrescentou o § 7º; a [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] deu nova redação ao caput e aos §§ 1º, 3º e 6º, acrescentou os §§ 8º, 9º e 10 e o art. 9º-A (ver [[#historico-alteracoes|Histórico de alterações]])
 
-**Art. 9º, caput** {#art9_cpt} Os produtos e subprodutos florestais madeireiros cadastrados nos Sistemas eletrônicos de controle deverão observar o glossário de termos técnicos conforme [[#anexo7|anexo VII]].
+**Art. 9º, caput** {#art9_cpt} #redacao-alterada Os produtos florestais madeireiros brutos e processados cadastrados nos Sistemas eletrônicos de controle deverão observar o glossário de termos técnicos conforme [[#anexo7|anexo VII]]. *(Redação dada pela [[resolucao-conama-497-2020#art1_cpt_alt5|Resolução CONAMA nº 497/2020, art. 1º]])*
 
-**Art. 9º, § 1º** {#art9_par1} A classificação de produtos e subprodutos de madeira deverá observar o nome científico da espécie em questão, devendo os estados adotarem lista padronizada e atualizada pelo IBAMA.
+**Art. 9º, § 1º** {#art9_par1} #redacao-alterada A classificação de produtos florestais madeireiros brutos e processados deverá observar o nome científico da espécie em questão, devendo os estados adotarem lista padronizada e atualizada pelo IBAMA. *(Redação dada pela [[resolucao-conama-497-2020#art1_cpt_alt5|Resolução CONAMA nº 497/2020, art. 1º]])*
 
 **Art. 9º, § 2º** {#art9_par2} O órgão ambiental competente poderá encaminhar ao IBAMA solicitação de atualização da lista citada no [[#art9_par1|parágrafo anterior]].
 
-**Art. 9º, § 3º** {#art9_par3} O órgão ambiental, em consonância com o setor empresarial, poderá subclassificar os produtos e subprodutos de acordo com o grau de beneficiamento, sem prejuízo da classificação estabelecida nesta Resolução.
+**Art. 9º, § 3º** {#art9_par3} #redacao-alterada O órgão ambiental, em consonância com o setor empresarial, poderá subclassificar os produtos florestais madeireiros brutos e processados de acordo com o grau de beneficiamento, sem prejuízo da classificação estabelecida nesta Resolução. *(Redação dada pela [[resolucao-conama-497-2020#art1_cpt_alt5|Resolução CONAMA nº 497/2020, art. 1º]])*
 
 **Art. 9º, § 4º** {#art9_par4} No ato de fiscalização do órgão ambiental ou na inspeção técnica, os produtos classificados no sistema eletrônico de controle em desacordo com o glossário técnico estarão sujeitos às sanções previstas na legislação ambiental.
 
 **Art. 9º, § 5º** {#art9_par5} As sanções previstas no [[#art9_par4|parágrafo anterior]] não se aplicam os casos de subclassificações.
 
-**Art. 9º, § 6º** {#art9_par6} O IBAMA, em conjunto com os órgãos ambientais competentes e o setor empresarial, estabelecerá definição para produtos e subprodutos não previstos no [[#anexo7|Anexo VII]] desta Resolução
+**Art. 9º, § 6º** {#art9_par6} #redacao-alterada O IBAMA, em conjunto com os órgãos ambientais competentes e o setor empresarial, estabelecerá definição para produtos florestais madeireiros brutos e processados não previstos no [[#anexo7|Anexo VII]] desta Resolução. *(Redação dada pela [[resolucao-conama-497-2020#art1_cpt_alt5|Resolução CONAMA nº 497/2020, art. 1º]])*
 
 **Art. 9º, § 7º** {#art9_par7} #incluido Será admitida variação de até 10% (dez por cento) nas dimensões das peças de madeira serrada, incluindo subclassificações previstas no [[#art9_par3|§ 3º]] deste artigo, desde que não ultrapasse 10% do volume total em estoque ou em carga. *(Parágrafo acrescentado pela [[resolucao-conama-474-2016#art2_cpt_alt1|Resolução CONAMA nº 474/2016, art. 2º]])*
+
+**Art. 9º, § 8º** {#art9_par8} #incluido O Sinaflor e os sistemas eletrônicos estaduais integrados deverão conter mecanismos de rastreabilidade que identifique a origem dos produtos florestais madeireiros brutos e processados. *(Parágrafo acrescentado pela [[resolucao-conama-497-2020#art1_cpt_alt5|Resolução CONAMA nº 497/2020, art. 1º]])*
+
+**Art. 9º, § 9º** {#art9_par9} #incluido O IBAMA e os órgãos ambientais competentes, definirão os parâmetros mínimos de rastreabilidade a serem implementados no SINAFLOR e sistemas integrados, consultando o setor empresarial quando for necessário. *(Parágrafo acrescentado pela [[resolucao-conama-497-2020#art1_cpt_alt5|Resolução CONAMA nº 497/2020, art. 1º]])*
+
+**Art. 9º, § 10** {#art9_par10} #incluido Estão dispensados da emissão de Documento de Transporte, os produtos que se enquadram no item 17 do [[#anexo7|anexo VII]] desta resolução. *(Parágrafo acrescentado pela [[resolucao-conama-497-2020#art1_cpt_alt5|Resolução CONAMA nº 497/2020, art. 1º]])*
+
+###### Art. 9º-A {#art9-a}
+
+**Art. 9º-A, caput** {#art9-a_cpt} #incluido Os produtos enquadrados no item 4 do [[#anexo7|anexo VII]] como madeira beneficiada não estão dispensados da emissão de Documento de transporte. *(Artigo acrescentado pela [[resolucao-conama-497-2020#art1_cpt_alt6|Resolução CONAMA nº 497/2020, art. 1º]])*
+
+**Art. 9º-A, parágrafo único** {#art9-a_par1u} #incluido Os produtos enquadrados no item 4 do [[#anexo7|anexo VII]] serão identificados no Documento de transporte como Madeira Beneficiada, discriminando-os por nome científico, nome popular e volumetria correspondente. *(Artigo acrescentado pela [[resolucao-conama-497-2020#art1_cpt_alt6|Resolução CONAMA nº 497/2020, art. 1º]])*
 
 ###### Art. 10 {#art10}
 
@@ -223,16 +236,17 @@ Alterações: a [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] ac
 
 ### ANEXO II {#anexo2}
 
-> Tipo 3: tabela de coeficientes de rendimento volumétrico (CRV) adotados pelo órgão ambiental ([[#art6_cpt|art. 6º, caput]] e [[#art6_par6|§ 6º]]). *(Redação dada pela [[resolucao-conama-474-2016#art3_cpt_alt1|Resolução CONAMA nº 474/2016, art. 3º]])*. **Vigência diferida:** o CRV de 35% (tora/torete → madeira serrada, linha 3) passa a vigorar 365 dias após a publicação da 474/2016, isto é, a partir de 2 de maio de 2017 ([[resolucao-conama-474-2016#art7_cpt|art. 7º]]); até lá valia 45%. Redação de 2009 no [[#historico-alteracoes|Histórico de alterações]].
+> Tipo 3: tabela de coeficientes de rendimento volumétrico (CRV) adotados pelo órgão ambiental ([[#art6_cpt|art. 6º, caput]] e [[#art6_par6|§ 6º]]). *(Redação dada pela [[resolucao-conama-474-2016#art3_cpt_alt1|Resolução CONAMA nº 474/2016, art. 3º]])*. **Vigência diferida:** o CRV de 35% (tora/torete → madeira serrada, linha 3) passa a vigorar 365 dias após a publicação da 474/2016, isto é, a partir de 2 de maio de 2017 ([[resolucao-conama-474-2016#art7_cpt|art. 7º]]); até lá valia 45%. Redação de 2009 no [[#historico-alteracoes|Histórico de alterações]]. A [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] acrescentou a linha 4 (madeira serrada → madeira beneficiada, 82%; [[resolucao-conama-497-2020#art1_cpt_alt7|art. 1º]]).
 
 **Anexo II, Tabela 1 (título)** {#anexo2_tab1} Coeficiente de Rendimento Volumétrico (CRV)
 
 - **Anexo II, Tabela 1, linha 1** {#anexo2_tab1_lin1} #redacao-alterada Matéria-prima: Lenha | Unid.: st | Produto: Carvão Vegetal | Unid.: MDC | CRV(%): 33,33
 - **Anexo II, Tabela 1, linha 2** {#anexo2_tab1_lin2} #redacao-alterada Matéria-prima: Resíduo de Serraria | Unid.: M³ | Produto: Carvão Vegetal de Resíduos | Unid.: MDC | CRV(%): 50
 - **Anexo II, Tabela 1, linha 3** {#anexo2_tab1_lin3} #redacao-alterada Matéria-prima: Tora/Torete | Unid.: M³ | Produto: Madeira Serrada | Unid.: M³ | CRV(%): 35
-- **Anexo II, Tabela 1, linha 4** {#anexo2_tab1_lin4} #redacao-alterada Matéria-prima: Tora/Torete | Unid.: M³ | Produto: Lâmina Faqueada | Unid.: M³ | CRV(%): 45
-- **Anexo II, Tabela 1, linha 5** {#anexo2_tab1_lin5} #redacao-alterada Matéria-prima: Tora/Torete | Unid.: M³ | Produto: Lâmina Torneada | Unid.: M³ | CRV(%): 55
-- **Anexo II, Tabela 1, linha 6** {#anexo2_tab1_lin6} #redacao-alterada Matéria-prima: Madeira em geral | Unid.: M³ | Produto: Carvão Vegetal | Unid.: MDC | CRV(%): 50
+- **Anexo II, Tabela 1, linha 4** {#anexo2_tab1_lin4} #incluido Matéria-prima: Madeira Serrada | Unid.: M³ | Produto: Madeira Beneficiada | Unid.: M³ | CRV(%): 82
+- **Anexo II, Tabela 1, linha 5** {#anexo2_tab1_lin5} #redacao-alterada Matéria-prima: Tora/Torete | Unid.: M³ | Produto: Lâmina Faqueada | Unid.: M³ | CRV(%): 45
+- **Anexo II, Tabela 1, linha 6** {#anexo2_tab1_lin6} #redacao-alterada Matéria-prima: Tora/Torete | Unid.: M³ | Produto: Lâmina Torneada | Unid.: M³ | CRV(%): 55
+- **Anexo II, Tabela 1, linha 7** {#anexo2_tab1_lin7} #redacao-alterada Matéria-prima: Madeira em geral | Unid.: M³ | Produto: Carvão Vegetal | Unid.: MDC | CRV(%): 50
 
 ### ANEXO III {#anexo3}
 
@@ -258,57 +272,43 @@ ROTEIRO PARA DETERMINAÇÃO DO COEFICIENTE DE RENDIMENTO VOLUMÉTRICO DE TORA CO
 
 ### ANEXO VII {#anexo7}
 
-> Tipo 3: glossário de produtos de madeira de uso obrigatório nos sistemas eletrônicos de controle ([[#art9_cpt|art. 9º]]). Uma entrada por termo (`anexo7_linN`, N = número do termo no original). *(Redação dada pela [[resolucao-conama-474-2016#art5_cpt_alt1|Resolução CONAMA nº 474/2016, art. 5º]])*. Redação de 2009 (16 termos) no [[#historico-alteracoes|Histórico de alterações]].
+> Tipo 3: glossário de produtos de madeira de uso obrigatório nos sistemas eletrônicos de controle ([[#art9_cpt|art. 9º]]). Uma entrada por termo (`anexo7_linN`, N = número do termo no original; os subitens 4.1 a 4.10 são `anexo7_lin4-1` a `anexo7_lin4-10`). Glossário em vigor conforme a [[resolucao-conama-497-2020#art1_cpt_alt8|Resolução CONAMA nº 497/2020]]. *(Redação dada pela [[resolucao-conama-474-2016#art5_cpt_alt1|Resolução CONAMA nº 474/2016, art. 5º]])*. Redação de 2009 (16 termos) no [[#historico-alteracoes|Histórico de alterações]].
 
 **Anexo VII, título** {#anexo7_titulo} GLOSSÁRIO DE PRODUTOS DE MADEIRA
 
 - **Anexo VII, item 1** {#anexo7_lin1} #redacao-alterada Termo: Carvão vegetal | Definição: Substância combustível, sólida, negra, resultante da carbonização da madeira (troncos, galhos, nós e raízes), podendo apresentar diversas formas e densidades.
 - **Anexo VII, item 2** {#anexo7_lin2} #redacao-alterada Termo: Carvão vegetal de resíduo | Definição: Substância combustível, sólida, negra, resultante da carbonização de resíduo da industrialização da madeira, podendo apresentar diversas formas e densidades.
 - **Anexo VII, item 3** {#anexo7_lin3} #redacao-alterada Termo: Cavacos | Definição: Fragmentos de madeira na forma de flocos ou chips decorrentes da picagem de toras, lenha ou resíduos, utilizando equipamento próprio de cavaqueamento.
-- **Anexo VII, item 4** {#anexo7_lin4} #redacao-alterada Termo: Decking | Definição: Madeira serrada capaz de suportar peso, semelhante a um piso, instalado ao ar livre, elevado em relação ao solo, e geralmente usado para circundar banheiras e piscinas, podendo ser aplicado em interiores.
-- **Anexo VII, item 5** {#anexo7_lin5} #redacao-alterada Termo: Dormentes | Definição: Peças de madeira posicionadas no solo, perpendicularmente à via férrea, utilizadas para afixação de trilhos.
-- **Anexo VII, item 6** {#anexo7_lin6} #redacao-alterada Termo: Escoramento | Definição: Peça de madeira, proveniente de seção de tronco, fino e alongado, manuseável, também denominado espeque, esteio, estronca, ou vara, geralmente utilizados em obras e construções para escorar ou suster temporariamente andaimes, partes superiores, inclinadas, revestidas, obras de arrimo e apoio emergencial de edificações. | Dimensões usuais: Diâmetro da menor seção maior que 6 cm; Comprimento maior que 260 cm
-- **Anexo VII, item 7** {#anexo7_lin7} #redacao-alterada Termo: Estaca | Definição: Peça alongada de diferentes tamanhos, proveniente de seção de tronco que se crava no solo com finalidade estrutural para transmitir-lhe carga de uma construção, como parte de fundação, como marco referencial, como peça de sustentação e outros
-- **Anexo VII, item 8** {#anexo7_lin8} #redacao-alterada Termo: Forro (lambril) | Definição: Peças de madeira com encaixe tipo macho-fêmea pregadas nos caibros do telhado ou teto pelo lado de dentro do ambiente.
-- **Anexo VII, item 9** {#anexo7_lin9} #redacao-alterada Termo: Lâmina Torneada | Definição: Denominação referente à lâmina de madeira ou fragmento chato e delgado obtido pelo método de processamento rotativo ou torneamento, resultante do giro contínuo da tora sobre mecanismo de corte.
-- **Anexo VII, item 10** {#anexo7_lin10} #redacao-alterada Termo: Lâmina Faqueada | Definição: Denominação referente à lâmina de madeira ou fragmento chato e delgado, obtido pelo processamento da tora no sentido longitudinal ou rotacional por método de laminação contínua e repetitiva.
-- **Anexo VII, item 11** {#anexo7_lin11} #redacao-alterada Termo: Lasca | Definição: Denominação referente à peça de madeira ou parte de tronco, obtida por rompimento no sentido longitudinal, forçado a partir de rachaduras e fendas na madeira, geralmente de dimensões que possibilitam manuseio e com dois lados formando um vértice e geralmente destinadas à utilização como estaca e mourão de cerca de arame. | Dimensões usuais: Comprimento acima de 220 cm; Espessuras variáveis
-- **Anexo VII, item 12** {#anexo7_lin12} #redacao-alterada Termo: Lenha | Definição: Porção de galhos, raízes e troncos de árvores e nós de madeira, utilizados na queima direta ou produção de carvão vegetal.
-- **Anexo VII, item 13** {#anexo7_lin13} #redacao-alterada Termo: Madeira serrada | Definição: É a que resulta diretamente do desdobro de toras ou toretes, constituída de peças cortadas longitudinalmente por meio de serra, independentemente de suas dimensões, de seção retangular ou quadrada. A madeira serrada será classificada de acordo com as seguintes dimensões:
-
-  **Anexo VII, item 13, Tabela 1 (sem título no original): classificação da madeira serrada por dimensões** {#anexo7_tab1}
-
-  - **Anexo VII, Tabela 1, linha 1** {#anexo7_tab1_lin1} Nome: Bloco, Quadrado ou Filé * | Espessura (cm): >12,0 | Largura (cm): >12,0
-  - **Anexo VII, Tabela 1, linha 2** {#anexo7_tab1_lin2} Nome: Pranchão | Espessura (cm): >7,0 | Largura (cm): >20,0
-  - **Anexo VII, Tabela 1, linha 3** {#anexo7_tab1_lin3} Nome: Prancha | Espessura (cm): 4,0-7,0 | Largura (cm): >20,0
-  - **Anexo VII, Tabela 1, linha 4** {#anexo7_tab1_lin4} Nome: Viga | Espessura (cm): ≥4,0 | Largura (cm): 11,0-20,0
-  - **Anexo VII, Tabela 1, linha 5** {#anexo7_tab1_lin5} Nome: Vigota | Espessura (cm): 4,0-11,0 | Largura (cm): 8,0-10,9
-  - **Anexo VII, Tabela 1, linha 6** {#anexo7_tab1_lin6} Nome: Caibro | Espessura (cm): 4,0-8,0 | Largura (cm): 4,0-7,9
-  - **Anexo VII, Tabela 1, linha 7** {#anexo7_tab1_lin7} Nome: Tábua | Espessura (cm): 1,0-3,9 | Largura (cm): >10,0
-  - **Anexo VII, Tabela 1, linha 8** {#anexo7_tab1_lin8} Nome: Sarrafo | Espessura (cm): 2,0-3,9 | Largura (cm): 2,0-10,0
-  - **Anexo VII, Tabela 1, linha 9** {#anexo7_tab1_lin9} Nome: Ripa | Espessura (cm): <2,0 | Largura (cm): ≤10,0
-
-  > * O produto “Bloco, Quadrado ou Filé” possui seção quadrada; portanto, uma peça de madeira somente poderá ser classificada desta forma quando coincidirem suas medidas de espessura e largura.
-
-- **Anexo VII, item 14** {#anexo7_lin14} #redacao-alterada Termo: Mourão | Definição: Peça de madeira, obtida a partir do tronco, manuseável, resistente à degradação e forças mecânicas, utilizado como estaca tutorial agrícola, como esteio fincado firme para imobilização de animais de grande porte, como estrutura de sustentação de cerca de tábuas, de arames, de alambrados ou à beira de rios onde se prendem embarcações leves. | Dimensões usuais: Comprimentos acima de 220 cm; Diâmetros variáveis
-- **Anexo VII, item 15** {#anexo7_lin15} #redacao-alterada Termo: Óleo essencial | Definição: Compostos orgânicos voláteis das plantas, extraídos por destilação a vapor ou extração por solventes, das folhas, flores, cascas, madeiras e raízes, sendo que seu processo de extração exige o aniquilamento da planta ou de parte dela.
-- **Anexo VII, item 16** {#anexo7_lin16} #redacao-alterada Termo: Palmito | Definição: Gomo terminal, obtido da região próxima ao meristema apical, longo e macio, do caule das palmeiras, comestível em algumas espécies.
-- **Anexo VII, item 17** {#anexo7_lin17} #redacao-alterada Termo: Pisos e Assoalhos | Definição: Peças de madeira, podendo ou não ter encaixe tipo macho-fêmea, utilizada como pavimento no interior de construções.
-- **Anexo VII, item 18** {#anexo7_lin18} #redacao-alterada Termo: Porta Lisa Maciça | Definição: Produto composto por madeira sólida, com dimensões usuais do produto em referência, com os quatro lados lixados. Não inclui portas almofadadas.
-- **Anexo VII, item 19** {#anexo7_lin19} #redacao-alterada Termo: Portal | Definição: Conjunto de batentes contendo vincos bem definidos, onde serão fixadas as dobradiças e contra-testa da fechadura da porta.
-- **Anexo VII, item 20** {#anexo7_lin20} #redacao-alterada Termo: Poste | Definição: Haste de madeira, ou parte de tronco, de uso cravado verticalmente no solo para servir de suporte a estruturas, transformadores e isoladores sobre os quais se apoiam cabos de eletricidade, telefônicos, telegráficos e outros, ou como suporte para lâmpadas.
-- **Anexo VII, item 21** {#anexo7_lin21} #redacao-alterada Termo: Produto Acabado | Definição: Produto obtido após o processamento industrial da madeira que se encontra pronto para o uso final e não comporta qualquer transformação adicional.
-- **Anexo VII, item 22** {#anexo7_lin22} #redacao-alterada Termo: Resíduo da Indústria Madeireira para fins de aproveitamento industrial | Definição: Aparas, costaneiras e outras peças de madeira resultantes do beneficiamento da indústria da madeira, devidamente identificados por espécie, destinados ao aproveitamento em peças de madeira e não passíveis de utilização para produção energética.
-- **Anexo VII, item 23** {#anexo7_lin23} #redacao-alterada Termo: Resíduos da Indústria Madeireira para Fins Energéticos | Definição: Aparas, costaneiras, sobras do processo de desdobro da madeira, maravalhas, grânulos e serragem destinados para fins energéticos e passíveis de aproveitamento em peças de madeira.
-- **Anexo VII, item 24** {#anexo7_lin24} #redacao-alterada Termo: Rolo Resto ou Rolete | Definição: Peça de madeira roliça, longa, cilíndrica e manuseável, resultante de laminação por torneamento de toras. | Dimensões usuais: Comprimento de 150 a 330 cm
-- **Anexo VII, item 25** {#anexo7_lin25} #redacao-alterada Termo: Madeira Serrada Aplainada 2 faces (S2S) | Definição: Madeira serrada, com dois lados aplainados, apresentando duas faces totalmente lisas (lixadas) e duas laterais em bruto.
-- **Anexo VII, item 26** {#anexo7_lin26} #redacao-alterada Termo: Madeira Serrada Aplainada 4 faces (S4S) | Definição: Madeira serrada, com os quatro lados aplainados, apresentando as duas faces e as duas laterais totalmente lisas (lixadas).
-- **Anexo VII, item 27** {#anexo7_lin27} #redacao-alterada Termo: Tacos | Definição: Cada uma das pequenas peças de madeira que formam um piso composto (parquet).
-- **Anexo VII, item 28** {#anexo7_lin28} #redacao-alterada Termo: Tora | Definição: Parte de uma árvore, seções do seu tronco ou sua principal parte, em formato roliço destinada ao processamento industrial.
-- **Anexo VII, item 29** {#anexo7_lin29} #redacao-alterada Termo: Torete | Definição: Seções aproveitáveis da árvore originadas a partir da galhada, destinadas à cadeia produtiva da madeira serrada.
-- **Anexo VII, item 30** {#anexo7_lin30} #redacao-alterada Termo: Vara | Definição: Haste de madeira longa e fina, manuseável, roliça, pontiaguda, flexível, natural de espécies características ou de espécies arbóreas de grande porte, jovens, ou preparada neste formato. Dimensões usuais variáveis: menor diâmetro acima de 6 cm.
-- **Anexo VII, item 31** {#anexo7_lin31} #redacao-alterada Termo: Vareta | Definição: Peças de madeira serrada de formato retangular para produção de arcos de instrumentos musicais.
-- **Anexo VII, item 32** {#anexo7_lin32} #redacao-alterada Termo: Xaxim | Definição: Tronco de certas samambaias arborescentes da família das ciateáceas, muito usado em floricultura, e cuja massa fibrosa se constitui inteiramente de raízes adventícias entrelaçadas.
+- **Anexo VII, item 4** {#anexo7_lin4} #redacao-alterada Termo: Madeira Beneficiada | Definição: Produto obtido após a industrialização da madeira serrada, que passou por um processo de acabamento superficial.
+- **Anexo VII, item 4.1** {#anexo7_lin4-1} #redacao-alterada Termo: Decking | Definição: Madeira serrada capaz de suportar peso, semelhante a um piso, instalado ao ar livre, elevado em relação ao solo, e geralmente usado para circundar banheiras e piscinas, podendo ser aplicado em interiores.
+- **Anexo VII, item 4.2** {#anexo7_lin4-2} #redacao-alterada Termo: Forro (lambril) | Definição: Peças de madeira com encaixe tipo macho-fêmea pregadas nos caibros do telhado ou teto pelo lado de dentro do ambiente.
+- **Anexo VII, item 4.3** {#anexo7_lin4-3} #redacao-alterada Termo: Pisos e Assoalhos | Definição: Peças de madeira, podendo ou não ter encaixe tipo macho-fêmea, utilizada como pavimento no interior de construções.
+- **Anexo VII, item 4.4** {#anexo7_lin4-4} #redacao-alterada Termo: Porta Lisa Maciça | Definição: Produto composto por madeira sólida, com dimensões usuais do produto em referência, com os quatro lados lixados. Não inclui portas almofadadas.
+- **Anexo VII, item 4.5** {#anexo7_lin4-5} #redacao-alterada Termo: Portal | Definição: Conjunto de batentes contendo vincos bem definidos, onde serão fixadas as dobradiças e contra-testa da fechadura da porta.
+- **Anexo VII, item 4.6** {#anexo7_lin4-6} #redacao-alterada Termo: Madeira Serrada Aplainada 2 faces (S2S) | Definição: Madeira serrada, com dois lados aplainados, apresentando duas faces totalmente lisas (lixadas) e duas laterais em bruto.
+- **Anexo VII, item 4.7** {#anexo7_lin4-7} #redacao-alterada Termo: Madeira Serrada Aplainada 4 faces (S4S) | Definição: Madeira serrada, com os quatro lados aplainados, apresentando as duas faces e as duas laterais totalmente lisas (lixadas).
+- **Anexo VII, item 4.8** {#anexo7_lin4-8} #redacao-alterada Termo: Tacos | Definição: Cada uma das pequenas peças de madeira que formam um piso composto (parquet).
+- **Anexo VII, item 4.9** {#anexo7_lin4-9} #redacao-alterada Termo: Vara | Definição: Haste de madeira longa e fina, manuseável, roliça, pontiaguda, flexível, natural de espécies características ou de espécies arbóreas de grande porte, jovens, ou preparada neste formato. | Dimensões usuais: variáveis: menor diâmetro acima de 6 cm.
+- **Anexo VII, item 4.10** {#anexo7_lin4-10} #redacao-alterada Termo: Vareta | Definição: Peças de madeira serrada de formato retangular para produção de arcos de instrumentos musicais.
+- **Anexo VII, item 5** {#anexo7_lin5} #redacao-alterada Termo: Escoramento | Definição: Peça de madeira, proveniente de seção de tronco, fino e alongado, manuseável, também denominado espeque, esteio, estronca, ou vara, geralmente utilizados em obras e construções para escorar ou suster temporariamente andaimes, partes superiores, inclinadas, revestidas, obras de arrimo e apoio emergencial de edificações. | Dimensões usuais: Diâmetro da menor seção maior que 6 cm; Comprimento maior que 260 cm
+- **Anexo VII, item 6** {#anexo7_lin6} #redacao-alterada Termo: Estaca | Definição: Peça alongada de diferentes tamanhos, proveniente de seção de tronco que se crava no solo com finalidade estrutural para transmitir-lhe carga de uma construção, como parte de fundação, como marco referencial, como peça de sustentação e outros
+- **Anexo VII, item 7** {#anexo7_lin7} #redacao-alterada Termo: Lâmina Torneada | Definição: Denominação referente à lâmina de madeira ou fragmento chato e delgado obtido pelo método de processamento rotativo ou torneamento, resultante do giro contínuo da tora sobre mecanismo de corte.
+- **Anexo VII, item 8** {#anexo7_lin8} #redacao-alterada Termo: Lâmina Faqueada | Definição: Denominação referente à lâmina de madeira ou fragmento chato e delgado, obtido pelo processamento da tora no sentido longitudinal ou rotacional por método de laminação contínua e repetitiva.
+- **Anexo VII, item 9** {#anexo7_lin9} #redacao-alterada Termo: Lasca | Definição: Denominação referente à peça de madeira ou parte de tronco, obtida por rompimento no sentido longitudinal, forçado a partir de rachaduras e fendas na madeira, geralmente de dimensões que possibilitam manuseio e com dois lados formando um vértice e geralmente destinadas à utilização como estaca e mourão de cerca de arame. | Dimensões usuais: Comprimento acima de 220 cm; Espessuras variáveis
+- **Anexo VII, item 10** {#anexo7_lin10} #redacao-alterada Termo: Lenha | Definição: Porção de galhos, raízes e troncos de árvores e nós de madeira, utilizados na queima direta ou produção de carvão vegetal.
+- **Anexo VII, item 11** {#anexo7_lin11} #redacao-alterada Termo: Madeira serrada | Definição: É a que resulta diretamente do desdobro de toras ou toretes, constituída de peças cortadas longitudinalmente por meio de serra, independentemente de suas dimensões, de seção retangular ou quadrada.
+- **Anexo VII, item 12** {#anexo7_lin12} #redacao-alterada Termo: Mourão | Definição: Peça de madeira, obtida a partir do tronco, manuseável, resistente à degradação e forças mecânicas, utilizado como estaca tutorial agrícola, como esteio fincado firme para imobilização de animais de grande porte, como estrutura de sustentação de cerca de tábuas, de arames, de alambrados ou à beira de rios onde se prendem embarcações leves. | Dimensões usuais: Comprimentos acima de 220 cm; Diâmetros variáveis
+- **Anexo VII, item 13** {#anexo7_lin13} #redacao-alterada Termo: Óleo essencial | Definição: Compostos orgânicos voláteis das plantas, extraídos por destilação a vapor ou extração por solventes, das folhas, flores, cascas, madeiras e raízes, sendo que seu processo de extração exige o aniquilamento da planta ou de parte dela.
+- **Anexo VII, item 14** {#anexo7_lin14} #redacao-alterada Termo: Palmito | Definição: Gomo terminal, obtido da região próxima ao meristema apical, longo e macio, do caule das palmeiras, comestível em algumas espécies.
+- **Anexo VII, item 15** {#anexo7_lin15} #redacao-alterada Termo: Poste | Definição: Haste de madeira, ou parte de tronco, de uso cravado verticalmente no solo para servir de suporte a estruturas, transformadores e isoladores sobre os quais se apoiam cabos de eletricidade, telefônicos, telegráficos e outros, ou como suporte para lâmpadas.
+- **Anexo VII, item 16** {#anexo7_lin16} #redacao-alterada Termo: Produto Acabado | Definição: Produto obtido após o processamento industrial da madeira que se encontra pronto para o uso final e não comporta qualquer transformação adicional.
+- **Anexo VII, item 17** {#anexo7_lin17} #redacao-alterada Termo: Resíduo da Indústria Madeireira para fins de aproveitamento industrial | Definição: Aparas, costaneiras e outras peças de madeira resultantes do beneficiamento da indústria da madeira, devidamente identificados por espécie, destinados ao aproveitamento em peças de madeira e não passíveis de utilização para produção energética.
+- **Anexo VII, item 18** {#anexo7_lin18} #redacao-alterada Termo: Resíduos da Indústria Madeireira para Fins Energéticos | Definição: Aparas, costaneiras, sobras do processo de desdobro da madeira, maravalhas, grânulos e serragem destinados para fins energéticos e passíveis de aproveitamento em peças de madeira.
+- **Anexo VII, item 19** {#anexo7_lin19} #redacao-alterada Termo: Rolo Resto ou Rolete | Definição: Peça de madeira roliça, longa, cilíndrica e manuseável, resultante de laminação por torneamento de toras. | Dimensões usuais: Comprimento de 150 a 330 cm
+- **Anexo VII, item 20** {#anexo7_lin20} #redacao-alterada Termo: Tora | Definição: Parte de uma árvore, seções do seu tronco ou sua principal parte, em formato roliço destinada ao processamento industrial.
+- **Anexo VII, item 21** {#anexo7_lin21} #redacao-alterada Termo: Torete | Definição: Seções aproveitáveis da árvore originadas a partir da galhada, destinadas à cadeia produtiva da madeira serrada.
+- **Anexo VII, item 22** {#anexo7_lin22} #redacao-alterada Termo: Xaxim | Definição: Tronco de certas samambaias arborescentes da família das ciateáceas, muito usado em floricultura, e cuja massa fibrosa se constitui inteiramente de raízes adventícias entrelaçadas.
+- **Anexo VII, item 23** {#anexo7_lin23} #redacao-alterada Termo: Bolacha | Definição: Peça originada a partir do seccionamento de tora, torete, galhadas ou raízes, de formatos variados, com espessura inferior a 30 cm e menor do que a medida do diâmetro ou largura, também denominada disco ou fatia, utilizada como parte de mobiliário, caminho de jardim, painel decorativo ou outros usos.
 
 ---
 
@@ -317,6 +317,7 @@ ROTEIRO PARA DETERMINAÇÃO DO COEFICIENTE DE RENDIMENTO VOLUMÉTRICO DE TORA CO
 Observações do conversor, sem efeito sobre o texto:
 
 - **Res. CONAMA 474/2016 (alteradora, na base).** As alterações foram compiladas neste arquivo: nova redação do art. 6º (caput e §§ 1º, 2º, 4º e 10) e dos Anexos II, III (item 3.6) e VII; § 7º acrescentado ao art. 9º; revogados o § 3º do art. 6º e os Anexos V e VI (texto mantido apenas nos arquivos próprios, marcados como revogados). A 474/2016 foi alterada pela [[resolucao-conama-484-2018|Res. CONAMA 484/2018]] (fora da base), mas só nos próprios dispositivos. **Revogação do Anexo V e VI:** o texto dos anexos permanece em `normas/anexos/` como consulta histórica.
+- **Res. CONAMA 497/2020 (alteradora, na base).** As alterações foram compiladas neste arquivo (ementa; arts. 1º, 2º, 6º e 9º; art. 9º-A; Anexos II e VII). O art. 2º da 497 deu 365 dias aos órgãos ambientais, até 20/08/2021, para se adequarem.
 - **Lei 6.938/1981 na base.** O preâmbulo cita o [[lei-federal-6938-1981#art8_cpt_inc7|art. 8º, VII, da Lei 6.938/1981]] (competência do CONAMA para normas e padrões); a lei é convertida nesta mesma leva. O "Registro no IBAMA" pedido nos termos de referência corresponde ao Cadastro Técnico Federal do [[lei-federal-6938-1981#art17_cpt_inc2|art. 17, II, da Lei 6.938/1981]].
 
 ---
@@ -335,6 +336,14 @@ Observações do conversor, sem efeito sobre o texto:
 | [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] | [[resolucao-conama-411-2009-anexo3|Anexo III, item 3.6]] | Nova redação: acrescenta a opção de estudo por grupo de espécies (50% + 1). |
 | [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] | [[#anexo5|Anexos V]] e [[#anexo6|VI]] | Revogados (termos de referência simplificados). |
 | [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]] | [[#anexo7|Anexo VII]] | Novo glossário, com 32 termos (o de 2009 tinha 16). Termos novos: Cavacos, Decking, Dormentes, Forro, Óleo essencial, Palmito, Pisos e Assoalhos, Porta Lisa Maciça, Portal, Resíduos da indústria madeireira (dois termos), Madeira Serrada Aplainada 2 e 4 faces, Tacos, Vara, Vareta e Xaxim. Saíram os termos "Escoramento" (volta com outra redação), "Poste" e outros reescritos; a tabela de classificação da madeira serrada mudou de faixas. |
+| [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] | Ementa e [[#art1_cpt|Art. 1º, caput]] | Nova redação: "produtos florestais madeireiros brutos e processados" no lugar de "produtos e subprodutos florestais madeireiros". Redação de 2009: "produtos e subprodutos florestais madeireiros de origem nativa". |
+| [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] | [[#art2_cpt|Art. 2º, caput]] | Nova redação: "O órgão ambiental competente" (2009: "O órgão ambiental"). |
+| [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] | [[#art6_par2|Art. 6º, § 2º]], [[#art6_par8|§ 8º]] e [[#art6_par11|§ 11]] | Nova redação: § 2º ("Sistema DOF (SINAFLOR)"); § 8º ("incluindo os resíduos decorrentes do processo industrial", no lugar de "os subprodutos de madeira serrada obtidos a partir das aparas, costaneiras, cavacos e demais restos de beneficiamento e de industrialização de madeira"); § 11 ("produtos florestais brutos e processados", no lugar de "produtos e subprodutos"). |
+| [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] | [[#art9_cpt|Art. 9º, caput]], [[#art9_par1|§ 1º]], [[#art9_par3|§ 3º]] e [[#art9_par6|§ 6º]] | Nova redação: "produtos florestais madeireiros brutos e processados" no lugar de "produtos e subprodutos". |
+| [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] | [[#art9_par8|Art. 9º, §§ 8º]], [[#art9_par9|9º]] e [[#art9_par10|10]] | Acrescentados (rastreabilidade no Sinaflor e nos sistemas estaduais; parâmetros mínimos; dispensa de Documento de Transporte para os produtos do item 17 do Anexo VII). |
+| [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] | [[#art9-a|Art. 9º-A]] | Acrescentado (madeira beneficiada, item 4 do Anexo VII, não é dispensada de Documento de Transporte; identificação como "Madeira Beneficiada"). |
+| [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] | [[#anexo2|Anexo II]] | Linha acrescentada: madeira serrada → madeira beneficiada, CRV de 82%. As demais linhas ficam como estavam. |
+| [[resolucao-conama-497-2020|Resolução CONAMA nº 497/2020]] | [[#anexo7|Anexo VII]] | Novo glossário, com 23 itens e 10 subitens do item 4 (Madeira Beneficiada). Termos do glossário de 2016 que saíram: Dormentes. Termos novos: Madeira Beneficiada, Bolacha. A tabela de classificação da madeira serrada por dimensões (Bloco, Pranchão, Prancha, Viga, Vigota, Caibro e Tábua), que acompanhava o item de madeira serrada, não consta do novo texto e foi retirada. |
 
 ## Notas de transcrição {#notas-transcricao}
 

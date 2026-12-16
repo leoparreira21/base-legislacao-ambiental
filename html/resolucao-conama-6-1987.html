@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resolução CONAMA nº 6, de 16 de setembro de 1987</title>
+<style>
+:root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#0D2238;--texto:#F6F7F5;--suave:#C6D5DE;--linha:#4B6A7C;--realce:#A6D36A;--realce-fundo:#1B4B3E;--revogado:#A7B9C4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
+header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
+.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
+.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
+.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
+.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
+.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
+.barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
+.barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
+.barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
+details{margin:2px 0}
+summary{cursor:pointer;list-style:none;padding:3px 6px;border-radius:4px;font-family:system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--suave);margin:0 .5em 1px .1em;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:var(--realce-fundo)}
+.corpo{margin-left:1.1em;padding-left:10px;border-left:1px solid var(--linha)}
+.sec>summary{font-weight:700;text-transform:none}
+.sec.n2>summary{font-size:1.05rem}
+.sec.extra>summary{font-weight:500;color:var(--suave)}
+.sec.anexo>summary{font-weight:700;color:var(--texto)}
+.art>summary{font-weight:600;color:var(--realce)}
+.disp>summary{display:inline-block;font-size:.92rem;color:var(--realce)}
+.disp[open]>summary{float:left;margin-right:6px;line-height:1.6;padding-top:0;padding-bottom:0}
+.disp[open]>.corpo{margin-left:0;padding-left:0;border-left:none;display:flow-root}
+.disp[open]>.corpo>.texto:first-child{margin-top:0}
+.disp[open]>.corpo>details{margin-left:1.6em}
+p{margin:4px 0}
+.texto{margin:2px 0 6px}
+.lin{margin:3px 0}
+.nota{font:.8rem/1.4 system-ui,sans-serif;color:var(--suave);margin:6px 0}
+.item{padding-left:1em}
+.item.r1{padding-left:2em}.item.r2{padding-left:3em}.item.r3{padding-left:4em}.item.r4{padding-left:5em}
+.revogado>summary,.revogado .texto{color:var(--revogado)}
+del{color:var(--revogado)}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--linha);color:var(--suave)}
+a{color:var(--realce)}
+.pendente{border-bottom:1px dotted var(--suave)}
+.extra{font-weight:400;font-size:.85rem}
+.tabela{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+th,td{border:1px solid var(--linha);padding:4px 8px;vertical-align:top;text-align:left}
+th{background:var(--realce-fundo);font-weight:600}
+tr.revogado td{color:var(--revogado);text-decoration:line-through}
+td.alvo,tr.alvo td{background:var(--marca)}
+img{max-width:100%;height:auto}
+code{font-size:.85em}
+.alvo{background:var(--marca);color:var(--marca-texto);border-radius:4px}
+.alvo summary,.alvo a,.alvo .texto,.alvo del{color:var(--marca-texto)}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-thumb{background:var(--scrollbar);border:2px solid var(--fundo);border-radius:6px}
+*::-webkit-scrollbar-thumb:hover{background:var(--suave)}
+:focus-visible{outline:2px solid var(--realce);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important}}
+@media(forced-colors:active){*{scrollbar-color:auto}.alvo{background:Highlight;color:HighlightText}.alvo summary,.alvo a,.alvo .texto,.alvo del{color:HighlightText}}
+.niveis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0 8px;font:.78rem system-ui,sans-serif;color:var(--suave)}
+.niveis span{margin-right:2px}
+.niveis button{font:inherit;padding:2px 8px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--suave);cursor:pointer}
+.niveis button:hover{border-color:var(--realce);color:var(--realce)}
+.niveis button.ativo{background:var(--realce-fundo);border-color:var(--realce);color:var(--realce);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="resolucao-conama-6-1987">Resolução CONAMA nº 6, de 16 de setembro de 1987</h1><p class="ementa"><strong>Ementa:</strong> Dispõe sobre o licenciamento ambiental de obras do setor de geração de energia elétrica.</p></header>
+<div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
+<details class="disp" id="preambulo"><summary title="Preâmbulo">Preâmbulo</summary><div class="corpo"><p class="texto">O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso de suas atribuições legais, Considerando a necessidade de que sejam editadas regras gerais para o licenciamento ambiental de obras de grande porte, especialmente aquelas nas quais a União tenha interesse relevante como a geração de energia elétrica, no intuito de harmonizar conceitos e linguagem entre os diversos intervenientes no processo, resolve:</p></div></details><details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="cpt" id="art1_cpt"><p class="texto">As concessionárias de exploração, geração e distribuição de energia elétrica, ao submeterem seus empreendimentos ao licenciamento ambiental perante o órgão estadual competente, deverão prestar as informações técnicas sobre o mesmo, conforme estabelecem os termos da legislação ambiental e pelos procedimentos definidos nesta Resolução.</p></div></div></details><details class="art" id="art2"><summary>Art. 2º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art2_cpt"><p class="texto">Caso o empreendimento necessite ser licenciado por mais de um Estado, pela abrangência de sua área de influência, os órgãos estaduais deverão manter entendimento prévio no sentido de, na medida do possível, uniformizar as exigências.</p></div><details class="disp" id="art2_par1u" data-p="1"><summary title="Art. 2º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">A Secretaria Especial do Meio Ambiente - SEMA¹ supervisionará os entendimentos previstos neste artigo.</p></div></details></div></details><details class="art" id="art3"><summary>Art. 3º</summary><div class="corpo"><div class="cpt" id="art3_cpt"><p class="texto">Os órgãos estaduais competentes e os demais integrantes do SISNAMA envolvidos no processo de licenciamento, estabelecerão etapas e especificações adequadas às características dos empreendimentos objeto desta Resolução.</p></div></div></details><details class="art" id="art4"><summary>Art. 4º</summary><div class="corpo"><div class="cpt" id="art4_cpt"><p class="texto">Na hipótese dos empreendimentos de aproveitamento hidroelétrico, respeitadas as peculiaridades de cada caso, a Licença Prévia (LP) deverá ser requerida no início do estudo de viabilidade da Usina; a Licença de Instalação (LI) deverá ser obtida antes da realização da Licitação para construção do empreendimento e a Licença de Operação (LO) deverá ser obtida antes do fechamento da barragem.</p></div></div></details><details class="art" id="art5"><summary>Art. 5º</summary><div class="corpo"><div class="cpt" id="art5_cpt"><p class="texto">No caso de usinas termoelétricas, a LP deverá ser requerida no início do estudo de viabilidade; a LI antes do início da efetiva implantação do empreendimento e a LO depois dos testes realizados e antes da efetiva colocação da usina em geração comercial de energia.</p></div></div></details><details class="art" id="art6"><summary>Art. 6º</summary><div class="corpo"><div class="cpt" id="art6_cpt"><p class="texto">No licenciamento de subestações e linhas de transmissão, a LP deve ser requerida no início do planejamento do empreendimento, antes de definida sua localização, ou caminhamento definitivo, a LI, depois de concluído o projeto executivo e antes do início das obras e a LO, antes da entrada em operação comercial.</p></div></div></details><details class="art" id="art7"><summary>Art. 7º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art7_cpt"><p class="texto">Os documentos necessários para o licenciamento a que se refere os artigos 4º, 5º e 6º são aqueles discriminados no anexo.</p></div><details class="disp" id="art7_par1u" data-p="1"><summary title="Art. 7º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">Aos órgãos estaduais de meio ambiente licenciadores, caberá solicitar informações complementares, julgadas imprescindíveis ao licenciamento.</p></div></details></div></details><details class="art" id="art8"><summary>Art. 8º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art8_cpt"><p class="texto">Caso o empreendimento esteja enquadrado entre as atividades exemplificadas no artigo 2 da <a href="resolucao-conama-1-1986.html">Resolução CONAMA nº 1/86</a>, o estudo de impacto ambiental deverá ser encetado, de forma que, quando da solicitação da LP e concessionária tenha condições de apresentar ao(s) órgão(s) estadual(ais) competente(s) um relatório sobre o planejamento dos estudos a serem executados, inclusive cronograma tentativo, de maneira a possibilitar que sejam fixadas as instruções adicionais previstas no parágrafo único do artigo 6º da <a href="resolucao-conama-1-1986.html">Resolução CONAMA nº 1/86</a>.</p></div><details class="disp" id="art8_par1" data-p="1"><summary title="Art. 8º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">As informações constantes de inventário, quando houver, deverão ser transmitidas ao(s) órgão(s) estadual(ais) competente(s) responsável(eis) pelo licenciamento.</p></div></details><details class="disp" id="art8_par2" data-p="1"><summary title="Art. 8º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">A emissão da LP somente será feita após a análise e aprovação do RIMA</p></div></details></div></details><details class="art" id="art9"><summary>Art. 9º</summary><div class="corpo"><div class="cpt" id="art9_cpt"><p class="texto">O estudo de impacto ambiental, a preparação do RIMA, o detalhamento dos aspectos ambientais julgados relevantes a serem desenvolvidos nas várias fases do licenciamento, inclusive o programa de acompanhamento e monitoragem dos impactos, serão acompanhados por técnicos designados para este fim pelo(s) órgão(s) estadual(ais) competente(s).</p></div></div></details><details class="art" id="art10"><summary>Art. 10</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art10_cpt"><p class="texto">O RIMA deverá ser acessível ao público, na forma do artigo 11 da <a href="resolucao-conama-1-1986.html">Resolução CONAMA nº 1/86</a>.</p></div><details class="disp" id="art10_par1u" data-p="1"><summary title="Art. 10, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">O RIMA destinado especificamente ao esclarecimento público das vantagens e conseqüências ambientais do empreendimento deverá ser elaborado de forma a alcançar efetivamente este objetivo, atendido o disposto no parágrafo único do artigo 9º da <a href="resolucao-conama-1-1986.html">Resolução CONAMA nº 1/86</a>.</p></div></details></div></details><details class="art" id="art11"><summary>Art. 11</summary><div class="corpo"><div class="cpt" id="art11_cpt"><p class="texto">Os demais dados técnicos do estudo de impacto ambiental deverão ser transmitidos ao(s) órgão(s) estadual(ais) competente(s) com a forma e o cronograma estabelecido de acordo com o artigo 8º desta Resolução.</p></div></div></details><details class="art" id="art12"><summary>Art. 12</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art12_cpt"><p class="texto">O disposto nesta Resolução será aplicado, considerando-se as etapas de planejamento ou de execução em que se encontra o empreendimento.</p></div><details class="disp" id="art12_par1" data-p="1"><summary title="Art. 12, § 1º">§ 1º</summary><div class="corpo"><p class="texto">Caso a etapa prevista para a obtenção da LP ou LI já esteja vencida, a mesma não será expedida.</p></div></details><details class="disp" id="art12_par2" data-p="1"><summary title="Art. 12, § 2º">§ 2º</summary><div class="corpo"><p class="texto">A não expedição da LP ou LI, de acordo com o parágrafo anterior, não dispensa a transmissão aos órgãos estaduais competentes dos estudos ambientais executados por força de necessidade do planejamento e execução do empreendimento.</p></div></details><details class="disp" id="art12_par3" data-p="1"><summary title="Art. 12, § 3º">§ 3º</summary><div class="corpo"><p class="texto">Mesmo vencida a etapa da obtenção da LI, o RIMA deverá ser elaborado segundo as informações disponíveis, além das adicionais que forem requisitadas pelo(s) órgão(s) ambiental(ais) competente(s) para o licenciamento, de maneira a poder tornar públicas as características do empreendimento e suas prováveis conseqüências ambientais e sócio-econômicas.</p></div></details><details class="disp" id="art12_par4" data-p="1"><summary title="Art. 12, § 4º">§ 4º</summary><div class="corpo"><p class="texto">Para o empreendimento que entrou em operação a partir de 1º de fevereiro de 1986, sua regularização se dará pela obtenção da LO, para a qual será necessária a apresentação de RIMA contendo, no mínimo, as seguintes informações: descrição do empreendimento; impactos ambientais positivos e negativos provocados em sua área de influência; descrição das medidas de proteção ambiental e mitigadoras dos impactos ambientais negativos adotados ou em vias de adoção, além de outros estudos ambientais já realizados pela concessionária.</p></div></details><details class="disp" id="art12_par5" data-p="1"><summary title="Art. 12, § 5º">§ 5º</summary><div class="corpo"><p class="texto">Para o empreendimento que entrou em operação anteriormente a 1º de fevereiro de 1986, sua regularização se dará pela obtenção da LO sem a necessidade de apresentação de RIMA, mas com a concessionária encaminhando ao(s) órgão(s) estadual(ais) a descrição geral do empreendimento; a descrição do impacto ambiental provocado e as medidas de proteção adotadas ou em vias de adoção.</p></div></details></div></details><details class="art" id="art13"><summary>Art. 13</summary><div class="corpo"><div class="cpt" id="art13_cpt"><p class="texto">Esta Resolução entra em vigor na data de sua publicação.</p></div></div></details><details class="sec anexo n2"><summary>ANEXOS</summary><div class="corpo"><details class="sec anexo n3" id="anexo1"><summary>ANEXO</summary><div class="corpo"><p><strong>DOCUMENTOS NECESSÁRIOS AO LICENCIAMENTO</strong></p><details class="disp" id="anexo1_tab1"><summary title="Anexo, Tabela 1 (sem título no original)">Tabela 1 (sem título no original)</summary><div class="corpo"><div class="tabela"><table><tbody><tr class="cab"><th>TIPOS DE LICENÇA</th><th>USINAS HIDRELÉTRICAS</th><th>USINAS TERMELÉTRICAS</th><th>LINHAS DE TRANSMISSÃO</th></tr><tr id="anexo1_tab1_lin1" title="Anexo, Tabela 1, linha 1"><td>Licença Prévia (LP)</td><td>Requerimento de Licença Prévia; Portaria MME autorizando o Estudo da Viabilidade; Relatório de Impacto Ambiental (RIMA) sintético e integral, quando necessário; Cópia da publicação de pedido na LP</td><td>Requerimento de Licença Prévia; Cópia de Publicação do pedido de LP; Portaria MME autorizando o Estudo da Viabilidade; Alvará de pesquisa ou lavra do DNPN, quando couber; Manifestação da Prefeitura; RIMA (sintético e integral)</td><td>Requerimento de Licença Prévia; Cópia de publicação de pedido de LP; RIMA (sintético e integral)</td></tr><tr id="anexo1_tab1_lin2" title="Anexo, Tabela 1, linha 2"><td>Licença de Instalação (LI)</td><td>Relatório do Estudo de Viabilidade; Requerimento de licença de Instalação; Cópia da publicação da concessão da LP; Cópia da Publicação de pedido de LI; Cópia do Decreto de outorga de concessão do aproveitamento hidrelétrico; Projeto Básico Ambiental</td><td>Requerimento de Licença de Instalação; Cópia da publicação da concessão da LP; Cópia da publicação do pedido de LI; Relatório de Viabilidade aprovado pelo DNAEE; Projeto Básico Ambiental</td><td>Requerimento de Licença de Instalação; Cópia da publicação da concessão de LP; Cópia da publicação do pedido de LI; Projeto Básico Ambiental</td></tr><tr id="anexo1_tab1_lin3" title="Anexo, Tabela 1, linha 3"><td>Licença de Operação (LO)</td><td>Requerimento de Licença de Operação; Cópia da Publicação da Concessão da LI; Cópia da Publicação de pedido de LO</td><td>Requerimento de Licença de Operação; Cópia da publicação de concessão da LI; Cópia da publicação do pedido de LO; Portaria do DNAEE de aprovação do Projeto Básico; Portaria do MME autorizando a implantação do empreendimento</td><td>Requerimento de Licença de Operação; Cópia da publicação de concessão da LI; Cópia da publicação do pedido de LO; Cópia da Portaria DNAEE aprovando o Projeto; Cópia da Portaria MME (Servidão Administrativa)</td></tr></tbody></table></div></div></details></div></details></div></details><details class="sec extra n2" id="notas-rodape"><summary>Notas de rodapé do original</summary><div class="corpo"><blockquote>¹ A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela <a href="lei-federal-7735-1989.html">Lei nº 7.735, de 22 de fevereiro de 1989</a>, que criou o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente.</blockquote></div></details><details class="sec extra n2" id="relacao-outras-normas"><summary>Relação com outras normas</summary><div class="corpo"><p>Observações do conversor, sem efeito sobre o texto:</p><p class="item r0"><strong>Complementaridade com outras normas de licenciamento.</strong> A <a href="resolucao-conama-279-2001.html">Resolução CONAMA 279/2001</a> (licenciamento simplificado de empreendimentos elétricos de pequeno potencial) a descreve como norma complementar da <a href="resolucao-conama-1-1986.html">Resolução CONAMA 1/1986</a> e da <a href="resolucao-conama-237-1997.html">Resolução CONAMA 237/1997</a> para o setor elétrico. A <a href="instrucao-normativa-iat-34-2026.html">Instrução Normativa IAT 34/2026</a> também a cita como regra do setor.</p><p class="item r0"><strong>Possível revogação tácita parcial.</strong> A Resolução CONAMA 237/1997 regula o licenciamento em geral e pode ter superado dispositivos desta resolução (por exemplo, o procedimento do art. 12 para empreendimentos já em operação e a lista de documentos do anexo). Não há revogação expressa; mantida como vigente, para decisão de quem consulta.</p><p class="item r0"><strong>Remissões a órgãos extintos.</strong> A SEMA (art. 2º, parágrafo único) foi extinta pela Lei nº 7.735/1989 (nota 1); o DNAEE e o DNPM (anexo) também foram extintos. O texto está como publicado.</p></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p class="item r0">Fonte: PDF da resolução no portal do CONAMA (<code>conama.mma.gov.br</code>, "Livro CONAMA"), com a nota "Este texto não substitui o publicado no DOU, de 22 de outubro de 1987". Cabeçalhos de página e numeração do livro foram descartados; a nota de rodapé 174 do livro virou a nota 1.</p><p class="item r0"><strong>Anexo.</strong> O quadro "Documentos necessários ao licenciamento" foi lido na imagem da página: cada linha traz um tipo de licença (LP, LI, LO) e, em cada coluna (usinas hidrelétricas, usinas termelétricas e linhas de transmissão), os documentos separados por ponto e vírgula. A lista de itens de cada célula foi reunida numa só linha.</p><p class="item r0"><strong>Erros e irregularidades do original mantidos:</strong> "Art 10." (sem ponto) foi lido como Art. 10; no art. 8º "quando da solicitação da LP e concessionária tenha condições" (provavelmente "a concessionária"); o art. 8º, § 2º, termina sem ponto final; o art. 7º diz "artigos 4º, 5º e 6º" e "aqueles discriminados no anexo".</p><p class="item r0">Hifens de fim de linha do PDF ("atribui-ções", "in-teresse", "envol-vidos") foram desfeitos.</p><p class="item r0">O fecho (nome do presidente do Conselho) foi descartado.</p></div></details>
+</main>
+<script>
+(function(){
+  // O estado fica no próprio botão (data-estado): a página salva pelo navegador
+  // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
+  // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var situacao=document.getElementById('situacao');
+  if(situacao){
+    var painel=document.getElementById('detalhes-revogacao');
+    situacao.addEventListener('click',function(){
+      var aberto=situacao.getAttribute('aria-expanded')!=='true';
+      situacao.setAttribute('aria-expanded',String(aberto));
+      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
+    });
+  }
+  var btn=document.getElementById('alternar');
+  var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
+  function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
+  btn.textContent=rotulos[estado()];
+  btn.addEventListener('click',function(){
+    var e=estado(), todos=document.querySelectorAll('main details');
+    if(e===0){todos.forEach(function(d){d.open=true;});}
+    else if(e===1){todos.forEach(function(d){d.open=d.classList.contains('estrutura');});}
+    else{todos.forEach(function(d){d.open=false;});}
+    e=(e+1)%3; btn.setAttribute('data-estado',e); btn.textContent=rotulos[e];
+  });
+  // abrir um artigo abre todos os dispositivos dele, com os textos
+  function nivel(art,n){
+    art.querySelectorAll('details.disp[data-p]').forEach(function(d){d.open=n<0||(+d.dataset.p)<=n;});
+    art.querySelectorAll('.niveis button').forEach(function(b){
+      var bn=+b.dataset.nivel, max=art.querySelectorAll('.niveis button').length-1;
+      b.classList.toggle('ativo', n<0 ? bn===max : bn===n);
+    });
+  }
+  // Refaz o layout de cada bloco recém-aberto no quadro seguinte. Alguns navegadores
+  // calculavam o espaço dos subitens antes de abri-los (sobravam vãos vazios até o
+  // usuário fechar e reabrir); display:none e de volta recria as caixas, como esse
+  // fechar/abrir, sem mudar o que está aberto.
+  var pendentes=[];
+  function reajustar(){
+    var lista=pendentes, x=window.scrollX, y=window.scrollY; pendentes=[];
+    lista.forEach(function(d){
+      for(var p=d.parentElement; p; p=p.parentElement){ if(lista.indexOf(p)>=0) return; }
+      d.style.display='none'; void d.offsetHeight; d.style.display=''; if(!d.getAttribute('style')) d.removeAttribute('style');
+    });
+    window.scrollTo(x,y);
+  }
+  document.addEventListener('toggle',function(e){
+    var d=e.target; if(!d.tagName||d.tagName!=='DETAILS'||!d.open) return;
+    if(d.classList.contains('art')&&!document.documentElement.dataset.localizarOcorrencias) nivel(d,-1);
+    if(!pendentes.length) requestAnimationFrame(reajustar);
+    pendentes.push(d);
+  },true);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.niveis button'); if(!b) return;
+    nivel(b.closest('details.art'),+b.dataset.nivel);
+  });
+  function irPara(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    for(var p=el; p; p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    document.querySelectorAll('.alvo').forEach(function(e){e.classList.remove('alvo');});
+    el.classList.add('alvo'); el.scrollIntoView({block:'center'});
+    // abrir o artigo também abre os incisos dele (evento toggle, depois desta função),
+    // o que empurra o alvo para baixo: rola de novo quando tudo já abriu
+    setTimeout(function(){ requestAnimationFrame(function(){ el.scrollIntoView({block:'center'}); }); },0);
+  }
+  window.addEventListener('hashchange',irPara); irPara();
+})();
+</script>
+</body>
+</html>

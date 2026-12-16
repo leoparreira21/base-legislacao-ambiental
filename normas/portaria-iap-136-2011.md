@@ -10,13 +10,13 @@ data_assinatura: 2011-07-07
 data_publicacao: 2011-07-13
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Suspende a emissão de Licenças Ambientais para as atividades de Armazenamento Temporário e de Transbordo de Resíduos e da outras Providências."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: ["[[portaria-iap-21-2012]]", "[[portaria-iap-25-2013]]"]
 revoga: []
-revogado_por: []
-cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-21-2012]]", "[[portaria-iap-25-2013]]"]
+revogado_por: ["[[portaria-iap-90-2013]]"]
+cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-21-2012]]", "[[portaria-iap-25-2013]]", "[[portaria-iap-90-2013]]"]
 tags: [armazenamento-temporario, transbordo-residuos]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2462); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2462); texto digitado n
 # Portaria IAP nº 136, de 7 de julho de 2011 {#portaria-iap-136-2011}
 
 > **Ementa:** Suspende a emissão de Licenças Ambientais para as atividades de Armazenamento Temporário e de Transbordo de Resíduos e da outras Providências.
+
+> **Situação:** Revogada por [[portaria-iap-90-2013#art6]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná – IAP, nomeado pelo [[decreto-estadual-114-2011|Decreto nº 114, de 06 de janeiro de 2011]], no uso das atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho de 1992]], com as alterações trazidas pelas Leis nº 11.352, de 13 de fevereiro de 1996 e nº 13.425, de 07 de janeiro de 2002 e de acordo com o seu Regulamento, aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], com alterações posteriores,
 

@@ -13,10 +13,10 @@ ementa: "Dispõe sobre o processo administrativo de apuração de infrações ad
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+alterado_por: ["[[portaria-iap-33-2011]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-2320-1993]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10247-1993]]", "[[lei-estadual-11352-1996]]", "[[lei-federal-9605-1998]]", "[[lei-federal-9784-1999]]", "[[portaria-iap-211-2008]]"]
+cita: ["[[decreto-estadual-2320-1993]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10247-1993]]", "[[lei-estadual-11352-1996]]", "[[lei-federal-9605-1998]]", "[[lei-federal-9784-1999]]", "[[portaria-iap-211-2008]]", "[[portaria-iap-33-2011]]"]
 tags: [fiscalizacao, multa, processo-administrativo]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2125); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -24,6 +24,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2125); texto digitado n
 # Portaria IAP nº 210, de 20 de novembro de 2008 {#portaria-iap-210-2008}
 
 > **Ementa:** Dispõe sobre o processo administrativo de apuração de infrações administrativas ambientais no âmbito do Instituto Ambiental do Paraná e dá outras providências.
+
+> **Vigência:** Suspensa pelo art. 1º da [[portaria-iap-33-2011#art1]].
 
 **Preâmbulo** {#preambulo} O DIRETOR-PRESIDENTE DO INSTITUTO AMBIENTAL DO PARANÁ, usando das atribuições que lhe confere a [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho de 1992]], alterada pela [[lei-estadual-11352-1996|Lei Estadual nº 11.352, de 13 de fevereiro de 1996]], e em atenção à [[lei-estadual-10247-1993|Lei Estadual nº 10.247, de 12 de janeiro de 1993]], ao [[decreto-estadual-2320-1993|Decreto Estadual nº 2.320, de 20 de maio de 1993]], à Lei Federal nº 6.938, de 31 de agosto de 1891, à [[lei-federal-9605-1998|Lei Federal nº 9.605, de 13 de fevereiro de 1998]], à [[lei-federal-9784-1999|Lei Federal nº 9.784, de 29 de janeiro de 1999]], e ao [[decreto-federal-6514-2008|Decreto Federal nº 6.514, de 22 de julho de 2008]];
 
@@ -509,6 +511,12 @@ RESOLVE editar a presente Portaria, nos seguintes termos:
 Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-33-2011#art1]] | Toda a portaria | Suspensão da vigência a partir de 10/03/2011 |
 
 ## Notas de transcrição {#notas-transcricao}
 

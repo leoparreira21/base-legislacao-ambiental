@@ -2465,6 +2465,18 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "decreto-federal-1775-1996",
+"norma": "Decreto Federal nº 1.775/1996",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "",
+"ano": 1996,
+"ementa": "Dispõe sobre o procedimento administrativo de demarcação das terras indígenas e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "decreto-federal-1922-1996",
 "norma": "Decreto Federal nº 1.922/1996",
 "tipo": "decreto",
@@ -3110,6 +3122,19 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "decreto-federal-76470-1975",
+"norma": "Decreto Federal nº 76.470/1975",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "",
+"ano": 1975,
+"ementa": "Cria o Programa Nacional de Conservação dos Solos - P.N.C.S., e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "decreto-federal-7709-2012",
 "norma": "Decreto Federal nº 7.709/2012",
 "tipo": "decreto",
@@ -3369,6 +3394,19 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2018,
 "ementa": "Regulamenta o Decreto-Lei nº 227, de 28 de fevereiro de 1967, a Lei nº 6.567, de 24 de setembro de 1978, a Lei nº 7.805, de 18 de julho de 1989, e a Lei nº 13.575, de 26 de dezembro de 2017.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-94076-1987",
+"norma": "Decreto Federal nº 94.076/1987",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "",
+"ano": 1987,
+"ementa": "Institui o Programa Nacional de Microbacias Hidrográficas e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {},
@@ -9026,6 +9064,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-1-2017",
+"norma": "Instrução Normativa IBAMA nº 1/2017",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2017,
+"ementa": "Medidas de restrição e liberação de acesso no Módulo DOF (bloqueio gerencial, suspensão e liberação de usuários, empreendimentos, ofertas e unidades transportadoras).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-10-2026",
 "norma": "Instrução Normativa IBAMA nº 10/2026",
 "tipo": "instrucao-normativa",
@@ -9052,6 +9102,18 @@ window.CATALOGO_NORMAS = [
 "puçá": "art2_cpt_inc6",
 "recipiente de contenção - rc": "art2_cpt_inc7"
 }
+},
+{
+"arquivo": "instrucao-normativa-ibama-11-2013",
+"norma": "Instrução Normativa IBAMA nº 11/2013",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2013,
+"ementa": "Altera a Instrução Normativa nº 08/2011, que regulamenta, no âmbito do IBAMA, o procedimento para a Compensação Ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "instrucao-normativa-ibama-12-2021",
@@ -9182,6 +9244,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-146-2007",
+"norma": "Instrução Normativa IBAMA nº 146/2007",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2007,
+"ementa": "Estabelece critérios para procedimentos relativos ao manejo de fauna silvestre (levantamento, monitoramento, salvamento, resgate e destinação) em áreas de influência de empreendimentos e atividades sujeitas ao licenciamento ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-19-2018",
 "norma": "Instrução Normativa IBAMA nº 19/2018",
 "tipo": "instrucao-normativa",
@@ -9222,6 +9296,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-21-2014",
+"norma": "Instrução Normativa IBAMA nº 21/2014",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2014,
+"ementa": "Institui o Sistema Nacional de Controle da Origem dos Produtos Florestais – Sinaflor, em observância ao disposto no art. 35 da Lei nº 12.651, de 2012, com a finalidade de controlar a origem da madeira, do carvão e de outros produtos e subprodutos florestais e integrar os respectivos dados dos diferentes entes federativos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incluido": "art20-a_cpt",
+"redacao-alterada": "art31_cpt",
+"revogado": "art32_cpt_inc1_alig"
+}
+},
+{
 "arquivo": "instrucao-normativa-ibama-23-2025",
 "norma": "Instrução Normativa IBAMA nº 23/2025",
 "tipo": "instrucao-normativa",
@@ -9245,6 +9335,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-5-2012",
+"norma": "Instrução Normativa IBAMA nº 5/2012",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2012,
+"ementa": "Dispõe sobre o procedimento transitório de autorização ambiental para o exercício da atividade de transporte marítimo e interestadual, terrestre e fluvial, de produtos perigosos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-5-2026",
 "norma": "Instrução Normativa IBAMA nº 5/2026",
 "tipo": "instrucao-normativa",
@@ -9262,6 +9364,56 @@ window.CATALOGO_NORMAS = [
 "inventario-florestal": "",
 "alteracao": ""
 }
+},
+{
+"arquivo": "instrucao-normativa-ibama-6-2009",
+"norma": "Instrução Normativa IBAMA nº 6/2009",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2009,
+"ementa": "Disciplina os procedimentos relativos às autorizações de supressão de vegetação (ASV) e de utilização de matéria-prima florestal (AUMPF) nos empreendimentos licenciados pela Diretoria de Licenciamento Ambiental do Ibama.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "instrucao-normativa-ibama-8-2011",
+"norma": "Instrução Normativa IBAMA nº 8/2011",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2011,
+"ementa": "Regulamenta, no âmbito do IBAMA, o procedimento da Compensação Ambiental, conforme disposto nos Decretos nº 4.340, de 22 de agosto de 2002, com as alterações introduzidas pelo Decreto 6.848, de 14 de maio de 2009.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art9_par1"
+}
+},
+{
+"arquivo": "instrucao-normativa-mma-2-2014",
+"norma": "Instrução Normativa MMA nº 2/2014",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – MMA",
+"ano": 2014,
+"ementa": "Dispõe sobre os procedimentos para a integração, execução e compatibilização do Sistema de Cadastro Ambiental Rural-SICAR e define os procedimentos gerais do Cadastro Ambiental Rural-CAR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "instrucao-normativa-mma-3-2014",
+"norma": "Instrução Normativa MMA nº 3/2014",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – MMA",
+"ano": 2014,
+"ementa": "Institui a Política de Integração e Segurança da Informação do Sistema de Cadastro Ambiental Rural e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "lei-complementar-estadual-170-2014",
@@ -14935,6 +15087,19 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "lei-federal-6902-1981",
+"norma": "Lei Federal nº 6.902/1981",
+"tipo": "lei",
+"esfera": "federal",
+"orgao": "",
+"ano": 1981,
+"ementa": "Dispõe sobre a criação de Estações Ecológicas, Áreas de Proteção Ambiental e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "lei-federal-6938-1981",
 "norma": "Lei Federal nº 6.938/1981",
 "tipo": "lei",
@@ -15231,6 +15396,19 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 1989,
 "ementa": "Altera a redação da Lei nº 4.771, de 15 de setembro de 1965, e revoga as Leis nºs 6.535, de 15 de junho de 1978, e 7.511, de 7 de julho de 1986.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "lei-federal-7804-1989",
+"norma": "Lei Federal nº 7.804/1989",
+"tipo": "lei",
+"esfera": "federal",
+"orgao": "",
+"ano": 1989,
+"ementa": "Altera a Lei nº 6.938, de 31 de agosto de 1981, que dispõe sobre a Política Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação, a Lei nº 7.735, de 22 de fevereiro de 1989, a Lei nº 6.803, de 2 de julho de 1980, a Lei 6902, de 21 de abril de 1981, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {},
@@ -17509,6 +17687,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-conjunta-mma-ibama-icmbio-225-2011",
+"norma": "Portaria Conjunta MMA/IBAMA/ICMBio nº 225/2011",
+"tipo": "portaria-conjunta",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente; Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA; Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio",
+"ano": 2011,
+"ementa": "Cria, no âmbito do IBAMA, o Comitê de Compensação Ambiental Federal - CCAF (composição, presidência, atribuições e apoio técnico-administrativo).",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-der-62-2016",
 "norma": "Portaria DER nº 62/2016",
 "tipo": "portaria",
@@ -17775,7 +17965,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2012,
 "ementa": "Estabelece conceitos para algumas categorias de manejo de unidades de conservação conforme estipulado pela Lei Federal n 9958/2000",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
@@ -18063,7 +18253,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2016,
 "ementa": "Instituir o modelo de REQUERIMENTO DE CANCELAMENTO DO CAR.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "sicar": ""
@@ -18412,7 +18602,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2011,
 "ementa": "Suspende a emissão de Licenças Ambientais para as atividades de Armazenamento Temporário e de Transbordo de Resíduos e da outras Providências.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "armazenamento-temporario": "",
@@ -18810,7 +19000,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2003,
 "ementa": "Loteamentos e Condomínios nas Áreas de Entorno de Reservatórios de Hidrelétricas, Concessão de Licenciamento Ambiental em consonância com os Planos de Uso e Ocupação Aprovados e derroga a Portaria IAP nº 072/2003.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "condominio": "",
@@ -18896,7 +19086,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "defeso": "",
-"pesca": ""
+"pesca": "",
+"redacao-alterada": "art1_cpt"
 }
 },
 {
@@ -19083,7 +19274,8 @@ window.CATALOGO_NORMAS = [
 "autorizacao-florestal": "",
 "licenca-previa": "",
 "licenciamento-ambiental": "",
-"taxa-ambiental": ""
+"taxa-ambiental": "",
+"redacao-alterada": "art2_cpt_inc8"
 }
 },
 {
@@ -19186,7 +19378,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
-"zoneamento": ""
+"zoneamento": "",
+"redacao-alterada": "anexo3_lin1"
 }
 },
 {
@@ -19338,7 +19531,8 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
-"zoneamento": ""
+"zoneamento": "",
+"incluido": "art8_cpt_inc2_ite3"
 }
 },
 {
@@ -20329,7 +20523,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2014,
 "ementa": "Estabelece normas e define os locais, formas e quantidades de captura de peixes oriundos da pesca amadora e profissional na bacia hidrográfica do rio Ivaí.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "pesca": ""
@@ -20507,7 +20701,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2004,
 "ementa": "Baixa normas para exercício da pesca profissional em águas do território paranaense",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "pesca": ""
@@ -20536,7 +20730,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2011,
 "ementa": "Baixar as normas para exercício da pesca profissional e amoadora em águas do território paranaense.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "pesca": ""
@@ -20751,12 +20945,14 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2004,
 "ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Chavantes",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
-"zoneamento": ""
+"zoneamento": "",
+"revogado": "art5_cpt_inc1_ite5",
+"incluido": "art6_cpt_inc1_ite5"
 }
 },
 {
@@ -20799,7 +20995,8 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "app": "",
-"reserva-legal": ""
+"reserva-legal": "",
+"redacao-alterada": "art14_cpt"
 }
 },
 {
@@ -21041,7 +21238,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 1998,
 "ementa": "Cria o Lacre de Controle de Qualidade Ambiental para controle da origem do palmito comercializado in natura.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "autorizacao-florestal": "",
@@ -21404,11 +21601,14 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 1998,
 "ementa": "Cria, organiza e atualiza o Cadastro Estadual de Unidades de Conservação e Áreas Protegidas (CEUC); define conceitos, parâmetros e procedimentos para o cálculo dos Coeficientes de Conservação da Biodiversidade e dos Índices Ambientais dos Municípios por Unidades de Conservação, bem como fixa procedimentos para publicação, democratização de informações, planejamento, gestão, avaliação e capacitação, normatizando o cumprimento das Leis Complementares Estadual nº 059/91 e nº 067/93.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "icms-ecologico": "",
-"unidade-conservacao": ""
+"unidade-conservacao": "",
+"redacao-alterada": "art7_cpt",
+"incluido": "art14_par1",
+"revogado": "art15_par3"
 }
 },
 {
@@ -21614,7 +21814,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2012,
 "ementa": "Substitui o Anexo I da Portaria IAP nº 21/2012, sobre locais de armazenamento temporário de agrotóxicos proibidos.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "agrotoxico": "",
@@ -21665,6 +21865,64 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-iap-308-2018",
+"norma": "Portaria IAP nº 308/2018",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2018,
+"ementa": "Regulamenta os horários e as condições de emissão sonora na Ilha do Mel.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"poluicao-sonora": ""
+}
+},
+{
+"arquivo": "portaria-iap-31-2002",
+"norma": "Portaria IAP nº 31/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Dispõe sobre concessão de Licenciamento Ambiental de Loteamentos e Condomínios nas áreas de entorno de Reservatórios de Hidrelétricas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": ""
+}
+},
+{
+"arquivo": "portaria-iap-31-2008",
+"norma": "Portaria IAP nº 31/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Empreendimentos de Avicultura.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"avicultura": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-31-2009",
+"norma": "Portaria IAP nº 31/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Cria o Selo Amigo da Fauna, e estabelece seus critérios de recebimento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": ""
+}
+},
+{
 "arquivo": "portaria-iap-311-2018",
 "norma": "Portaria IAP nº 311/2018",
 "tipo": "portaria",
@@ -21678,6 +21936,94 @@ window.CATALOGO_NORMAS = [
 "area-verde-urbana": "",
 "expansao-urbana": "",
 "reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-318-2013",
+"norma": "Portaria IAP nº 318/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Plano de Manejo do Parque Estadual da Ilha do Mel e o Plano de Manejo da Estação Ecológica da Ilha do Mel",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-33-2006",
+"norma": "Portaria IAP nº 33/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Aprovar o Plano de Manejo do Parque Estadual Lago Azul.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-33-2011",
+"norma": "Portaria IAP nº 33/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Súmula: Suspende Portarias n0s: 210/08; 211/08 e 212/08 e da outras Providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"multa": "",
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iap-34-2005",
+"norma": "Portaria IAP nº 34/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Altera a Portaria 233/2004.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-34-2011",
+"norma": "Portaria IAP nº 34/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Também são considerados faxinalenses aqueles que vivem em criadouros comunitários, segundo as mesmas características do sistema Faxinal.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"faxinal": ""
+}
+},
+{
+"arquivo": "portaria-iap-34-2016",
+"norma": "Portaria IAP nº 34/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Disciplina a autorização de consumo de bebidas alcoólicas e os horários de funcionamento em unidades de conservação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
 }
 },
 {
@@ -21696,6 +22042,37 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-35-2012",
+"norma": "Portaria IAP nº 35/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Permitir à partir da data de publicação desta Portaria, a emissão de Licença de Operação e renovação de Licença de Operação.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"armazenamento-temporario": "",
+"licenciamento-ambiental": "",
+"transbordo-residuos": ""
+}
+},
+{
+"arquivo": "portaria-iap-37-2000",
+"norma": "Portaria IAP nº 37/2000",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2000,
+"ementa": "Cria o LCQA IN NATURA Lacre de Controle de Qualidade Ambiental destinado a garantir a origem legal do Palmito e revoga Portaria IAP nº 245/98.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reposicao-florestal": "",
+"serflor": ""
+}
+},
+{
 "arquivo": "portaria-iap-38-2010",
 "norma": "Portaria IAP nº 38/2010",
 "tipo": "portaria",
@@ -21709,6 +22086,60 @@ window.CATALOGO_NORMAS = [
 "estudo-impacto-ambiental": "",
 "licenciamento-ambiental": "",
 "responsavel-tecnico": ""
+}
+},
+{
+"arquivo": "portaria-iap-39-2008",
+"norma": "Portaria IAP nº 39/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Para a emissão de declaração/informação deverá ser protocolado requerimento junto aos setores de protocolo do IAP",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-4-2003",
+"norma": "Portaria IAP nº 4/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Revoga a Portaria IAP nº 183/1999, que extinguiu o Escritório Regional de Curitiba.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-4-2006",
+"norma": "Portaria IAP nº 4/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Atualiza o cadastramento de turistas, visitantes e usuários da Ilha do Mel e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-40-2008",
+"norma": "Portaria IAP nº 40/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Regulamenta a manifestação técnica, jurídica e/ou administrativa do IAP nos casos de ligações de energia elétrica, água e esgotos domiciliares em áreas urbanas municipais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
 }
 },
 {
@@ -21731,6 +22162,183 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-42-2003",
+"norma": "Portaria IAP nº 42/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Corredor Ferroviário Oeste de Curitiba, projeto do Ministério dos Transportes e IPPUC, Processo de Licenciamento, designa grupo de análise, avaliação, monitoramento e fiscalização dos procedimentos...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-42-2004",
+"norma": "Portaria IAP nº 42/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Revoga Portaria IAP n° 076/2003, seus efeitos cessados a partir de 06/02/2004.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-43-2003",
+"norma": "Portaria IAP nº 43/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Manual de Fiscalização Ambiental e dos procedimentos de fiscalização ambiental, designa grupo de revisão.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-43-2010",
+"norma": "Portaria IAP nº 43/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
+}
+},
+{
+"arquivo": "portaria-iap-43-2015",
+"norma": "Portaria IAP nº 43/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Disciplina a cobrança de créditos em dívida ativa pelo IAP e os casos de dispensa de execução fiscal.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"divida-ativa": "",
+"multa": ""
+}
+},
+{
+"arquivo": "portaria-iap-44-2001",
+"norma": "Portaria IAP nº 44/2001",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2001,
+"ementa": "Restringe a pesca, as queimadas, o lazer aquático e a captação de água na área atingida pelo vazamento do oleoduto OLAPA.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-46-2001",
+"norma": "Portaria IAP nº 46/2001",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2001,
+"ementa": "Acidente ecológico causado pelo vazamento de óleo pela PETROBRÁS, no oleoduto OLAPA, estabelece Comissão Técnica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"impacto-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-46-2008",
+"norma": "Portaria IAP nº 46/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Regulamentar e determinar o cumprimento de procedimentos internos relativos a Solicitação, Recebimento e uso de bens de consumo e permanentes por parte do IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-46-2015",
+"norma": "Portaria IAP nº 46/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Institui os procedimentos para controle da exploração do Pinhão e define outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
+}
+},
+{
+"arquivo": "portaria-iap-46-2019",
+"norma": "Portaria IAP nº 46/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Tornar sem efeito a Portaria N. 305 de 18 de dezembro 2018.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-47-2006",
+"norma": "Portaria IAP nº 47/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Suspender a emissão de Autorizações Florestais, emitidas pelo Escritório Regional de Pato Branco, por um prazo indeterminado.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-47-2012",
+"norma": "Portaria IAP nº 47/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
+}
+},
+{
+"arquivo": "portaria-iap-48-2004",
+"norma": "Portaria IAP nº 48/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Proíbe prazo indeterminado, concessão de autorização para novas construções na Ilha do Mel; permitir-se-á somente reforma das edificações nas ocupações regulares e fica revogada Portaria IAP n° 145/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
 "arquivo": "portaria-iap-48-2011",
 "norma": "Portaria IAP nº 48/2011",
 "tipo": "portaria",
@@ -21743,6 +22351,105 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "especie-ameacada": "",
 "semente": ""
+}
+},
+{
+"arquivo": "portaria-iap-49-2002",
+"norma": "Portaria IAP nº 49/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Revoga Portaria IAP nº 037/2001.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-49-2004",
+"norma": "Portaria IAP nº 49/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Procedimentos para pedido de informação de corte e informação de desbaste, para imóveis rurais nos municípios de Tijucas do Sul, Itaperuçu, Cerro Azul, Tunas do Paraná, Adrianópolis, Rio Branco do Sul, e Dr. Ulisses.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-49-2005",
+"norma": "Portaria IAP nº 49/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Súmula: Determina a realização de Auditoria Ambiental Compulsória, até 30 de junho de 2005, pelas empresas e empreendimentos enquadrados nas tipologias listadas no Anexo I, em cumprimento a Lei No. 13. 448/02 e Decreto No. 2.076/03.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": ""
+}
+},
+{
+"arquivo": "portaria-iap-49-2015",
+"norma": "Portaria IAP nº 49/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Cancela licença de operação para atividade de logística e armazenamento de fertilizantes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-5-2002",
+"norma": "Portaria IAP nº 5/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Institui zoneamento ambiental e define diretrizes normas e critérios de licenciamento para uso e ocupação do solo da área de entorno do reservatório da UHE Capivara.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-50-2006",
+"norma": "Portaria IAP nº 50/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Suspender de imediato a emissão de licenças para aproveitamento de material lenhoso.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"lenha": ""
+}
+},
+{
+"arquivo": "portaria-iap-50-2007",
+"norma": "Portaria IAP nº 50/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Proibir terminantemente o abate de Pinheiros adultos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
 }
 },
 {
@@ -21766,6 +22473,135 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-51-2014",
+"norma": "Portaria IAP nº 51/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Substitui o mapa de zoneamento do entorno dos reservatórios das UHEs Canoas I e II.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-52-2003",
+"norma": "Portaria IAP nº 52/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Suspende a emissão de Licença Ambiental Prévia (LP), de Instalação (LI) e de Operação (LO) pelo IAP, inclusive Escritórios Regionais, por prazo indeterminado, e, revoga Portaria IAP nº 028/2003.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-52-2006",
+"norma": "Portaria IAP nº 52/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Suspender por prazo indeterminado e emissão de Licenças Ambientais de Corte.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-54-2008",
+"norma": "Portaria IAP nº 54/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
+}
+},
+{
+"arquivo": "portaria-iap-54-2009",
+"norma": "Portaria IAP nº 54/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Aprovar o Plano de Manejo da APA Estadual da Serra da Esperança.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-54-2010",
+"norma": "Portaria IAP nº 54/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Aprova o Zoneamento Ambiental Minerário.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"mineracao": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-55-2002",
+"norma": "Portaria IAP nº 55/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Revoga Portaria IAP nº 048, de 21 de março de 2002 e Portaria IAP nº 052, de 27 de março de 2002.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-55-2004",
+"norma": "Portaria IAP nº 55/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Estabelece o período de Piracema até 31 de março de 2004, nos rios de domínio Estadual e mantém demais condicionantes da Portaria IAP n° 157/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-55-2009",
+"norma": "Portaria IAP nº 55/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Estabelece e define o mapeamento das Áreas Prioritárias para a Conservação e para a Recuperação da Biodiversidade no Estado do Paraná e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"biodiversidade": ""
+}
+},
+{
 "arquivo": "portaria-iap-55-2014",
 "norma": "Portaria IAP nº 55/2014",
 "tipo": "portaria",
@@ -21779,6 +22615,61 @@ window.CATALOGO_NORMAS = [
 "area-verde-urbana": "",
 "reserva-legal": "",
 "restauracao-ecologica": ""
+}
+},
+{
+"arquivo": "portaria-iap-56-2008",
+"norma": "Portaria IAP nº 56/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Empreendimentos de Avicultura.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"avicultura": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-57-2006",
+"norma": "Portaria IAP nº 57/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Acrescenta um membro à comissão de sindicância instituída pela Portaria IAP nº 53/2006.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-57-2010",
+"norma": "Portaria IAP nº 57/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Suspende a interdição da POUSADA PLANCTON, situada na Ilha do Mel, no município de Paranaguá.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-59-2009",
+"norma": "Portaria IAP nº 59/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Altera e acresce dispositivos à Portaria IAP nº 166, de 26 de setembro de 2008, que dispõe sobre conceitos e a documentação necessária para instrução dos procedimentos administrativos das diversas modalidades de licenciamentos ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
 }
 },
 {
@@ -21807,6 +22698,145 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-6-2019",
+"norma": "Portaria IAP nº 6/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Regulamenta a criação, o manejo, o cadastro, a fiscalização e o transporte de abelhas sociais nativas no Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"meliponicultura": ""
+}
+},
+{
+"arquivo": "portaria-iap-60-2007",
+"norma": "Portaria IAP nº 60/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Exclui da tabela ANEXO II da Portaria IAP nº 096/96 - Categorias para Cadastramento junto ao SERFLOR .",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"serflor": ""
+}
+},
+{
+"arquivo": "portaria-iap-60-2008",
+"norma": "Portaria IAP nº 60/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Regulamenta o artigo 6º da Resolução Conjunta IBAMA/SEMA/IAP nº 05 de 28 de março de 2008, que define critérios para avaliação das áreas úmidas e seus entornos protetivos, normatiza sua conservação e estabelece condicionantes para o licenciamento das atividades neles permissíveis no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-umida": ""
+}
+},
+{
+"arquivo": "portaria-iap-60-2009",
+"norma": "Portaria IAP nº 60/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Revoga os dispositivos e efeitos da Portaria IAP nº 154/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-60-2019",
+"norma": "Portaria IAP nº 60/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Prazo de 15 dias para protocolar licenciamentos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-61-2015",
+"norma": "Portaria IAP nº 61/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Disciplina a divulgação dos termos de compromisso firmados e cumpridos perante o IAP.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"termo-compromisso": ""
+}
+},
+{
+"arquivo": "portaria-iap-62-2003",
+"norma": "Portaria IAP nº 62/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Submete a emissão de licenças e autorizações de obras de significativo impacto à Diretoria competente e à assinatura da Presidência.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"impacto-ambiental": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-62-2005",
+"norma": "Portaria IAP nº 62/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Proibir o abate de pinheiros adultos nativos (Araucária angustifólia), portadores de pinhas nos meses de abril, maio, junho e julho.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
+}
+},
+{
+"arquivo": "portaria-iap-62-2006",
+"norma": "Portaria IAP nº 62/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Amplia o objeto da sindicância instituída pela Portaria IAP nº 53/2006 e prorroga o prazo para o relatório final.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-63-2003",
+"norma": "Portaria IAP nº 63/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Determina a identificação e vistoria técnica das maiores indústrias da área de cada Escritório Regional.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
 "arquivo": "portaria-iap-63-2006",
 "norma": "Portaria IAP nº 63/2006",
 "tipo": "portaria",
@@ -21823,6 +22853,227 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-63-2012",
+"norma": "Portaria IAP nº 63/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Substitui o Anexo I da Portaria IAP nº 21/2012 e revoga a Portaria IAP nº 30/2012.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"armazenamento-temporario": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-64-2007",
+"norma": "Portaria IAP nº 64/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Fixar o período de 05 de abril a 20 de maio de 2007, como defeso á migração realizada por peixes jovens nos Rios de Domínio Existentes no Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-64-2015",
+"norma": "Portaria IAP nº 64/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Disciplina a publicação dos termos de compromisso firmados e cumpridos com o IAP e revoga a Portaria IAP nº 61/2015.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"termo-compromisso": ""
+}
+},
+{
+"arquivo": "portaria-iap-64-2016",
+"norma": "Portaria IAP nº 64/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Disciplina o consumo de bebidas alcoólicas, os horários e o comércio de alimentos em unidades de conservação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-65-2011",
+"norma": "Portaria IAP nº 65/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Estabelece prazos para o cadastro e a apresentação de proposta de readequação dos revendedores de combustíveis.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"posto-combustivel": ""
+}
+},
+{
+"arquivo": "portaria-iap-66-2015",
+"norma": "Portaria IAP nº 66/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Suspende a Dispensa de Licenciamento Ambiental Estadual nº 002719.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-67-1994",
+"norma": "Portaria IAP nº 67/1994",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1994,
+"ementa": "Definição de Conceitos, Parâmetros e Procedimentos para o Calculo do Coeficiente de Restrição Territorial e dos Índices de Compensação Fiscal por Conservação Ambiental, Originadas pela Existência de Unidades de Conservação, em Território Municipal, bem assim, fixa Procedimentos de Publicação, Comunicação, Avaliação, Planejamento e Capacitação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-67-2003",
+"norma": "Portaria IAP nº 67/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Suspende o licenciamento e as licenças de centrais hidrelétricas, com ressalva para renovação de licenças de operação, e revoga as Portarias 28/2003 e 52/2003.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-67-2005",
+"norma": "Portaria IAP nº 67/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Identifica a lotação e o local de exercício das funções profissionais, dos advogados abaixos identificados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-67-2014",
+"norma": "Portaria IAP nº 67/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Altera zonas do entorno do reservatório de Capivara em Sertaneja, Rancho Alegre e Leópolis.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-68-2011",
+"norma": "Portaria IAP nº 68/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Institui os procedimentos para aproveitamento de material lenhoso proveniente das enxurradas e inundações do litoral paranaense.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"lenha": ""
+}
+},
+{
+"arquivo": "portaria-iap-69-2015",
+"norma": "Portaria IAP nº 69/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Adota a metodologia de Dias para a delimitação de APP de reservatórios de geração hidrelétrica no licenciamento ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"licenciamento-ambiental": "",
+"reservatorio": ""
+}
+},
+{
+"arquivo": "portaria-iap-70-2016",
+"norma": "Portaria IAP nº 70/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Fixa taxas de alteração ou atualização do Cadastro Ambiental de Agrotóxicos e outros Biocidas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"taxa-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-71-2010",
+"norma": "Portaria IAP nº 71/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Aprova o perímetro da zona de amortecimento do Parque Florestal de Ibiporã.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": "",
+"zona-amortecimento": ""
+}
+},
+{
+"arquivo": "portaria-iap-72-2003",
+"norma": "Portaria IAP nº 72/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Dispõe sobre a concessão de Licenciamento Ambiental de Loteamentos e Condomínios nas áreas de entorno de Reservatórios de Hidrelétricas, e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": ""
+}
+},
+{
 "arquivo": "portaria-iap-73-2017",
 "norma": "Portaria IAP nº 73/2017",
 "tipo": "portaria",
@@ -21834,6 +23085,119 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-74-2004",
+"norma": "Portaria IAP nº 74/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Proíbe por 90 dias, qualquer atividade de pesca, coleta de organismos aquáticos, uso de água ou práticas desportivas que impliquem em banho ou contato com a água, desde o local do acidente (Km 5 da ferrovia Morretes – Curitiba) até a cidade de Morretes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-75-2001",
+"norma": "Portaria IAP nº 75/2001",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2001,
+"ementa": "Restringe a pesca, as queimadas, o lazer aquático e a captação de água na área atingida pelo derramamento de óleo em Morretes.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-75-2005",
+"norma": "Portaria IAP nº 75/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Súmula: Normatiza a doação de material lenhoso apreendido pela Fiscalização Ambiental e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"lenha": ""
+}
+},
+{
+"arquivo": "portaria-iap-75-2019",
+"norma": "Portaria IAP nº 75/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Concede licença especial a servidores do Instituto Ambiental do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-78-2004",
+"norma": "Portaria IAP nº 78/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Suspende a emissão de Autorizações Florestais, pelo ERPAB, por um prazo de 120 (cento e vinte) dias e determina que os processos deverão ser encaminhados ao DLR/DIRAM.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-78-2013",
+"norma": "Portaria IAP nº 78/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
+}
+},
+{
+"arquivo": "portaria-iap-79-2011",
+"norma": "Portaria IAP nº 79/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Disciplina a averbação da Reserva Legal nos procedimentos de licenciamento ambiental de competência do IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iap-79-2015",
+"norma": "Portaria IAP nº 79/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Altera a exigência do Cadastro Ambiental Rural no licenciamento ambiental disciplinado pela Portaria IAP nº 97/2014.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"sicar": ""
 }
 },
 {
@@ -21869,6 +23233,91 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-80-2014",
+"norma": "Portaria IAP nº 80/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Cessa os efeitos da interdição aplicada à Fabril Indústria e Comércio de Farinha Ltda. em Toledo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-81-2015",
+"norma": "Portaria IAP nº 81/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Define critérios para o agravamento de penalidades por reincidência em infrações ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"multa": "",
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iap-83-2010",
+"norma": "Portaria IAP nº 83/2010",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2010,
+"ementa": "Define critérios administrativos para Renovações de Licenciamentos Ambientais",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-83-2018",
+"norma": "Portaria IAP nº 83/2018",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2018,
+"ementa": "Dispõe sobre a normatização e padronização de procedimentos para desenvolvimento, divulgação e utilização de resultados das pesquisas científicas em Unidades de Conservação Estaduais e promoção e apoio às pesquisas científicas que contribuam de forma efetiva para o manejo da unidade.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesquisa-cientifica": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-85-2006",
+"norma": "Portaria IAP nº 85/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Torna sem efeito a Portaria IAP nº 80/2006.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-85-2009",
+"norma": "Portaria IAP nº 85/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Proibir a colocação de redes de espera partindo da praia que seja no sentido longitudinal ou perpendicular a esta.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
 "arquivo": "portaria-iap-86-2012",
 "norma": "Portaria IAP nº 86/2012",
 "tipo": "portaria",
@@ -21885,6 +23334,140 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-87-2004",
+"norma": "Portaria IAP nº 87/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Dispõe sobre uso e ocupação das águas e do entorno do Reservatório Salto Caxias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-87-2007",
+"norma": "Portaria IAP nº 87/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Aprovar o Plano de Manejo do Horto Florestal de Jacarezinho.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-88-2003",
+"norma": "Portaria IAP nº 88/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Determina que nenhuma Licença ou Autorização Ambiental, atinentes as obras de licenciamento estratégico (EIA - RIMA - RAP), sejam emitidas sem análise e apreciação da Procuradora Jurídica (Sede Curitiba) e revoga Portaria IAP n° 062/2003.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"impacto-ambiental": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-88-2004",
+"norma": "Portaria IAP nº 88/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Estabelece Conselho Consultivo do Parque Estadual do Monge, contribuir para o planejamento e implementação de ações do Plano de Manejo da Unidade de Conservação e desenvolvimento sustentável no seu entorno.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-89-2005",
+"norma": "Portaria IAP nº 89/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Revoga a Portaria n° 202, de 01 de outubro de 2004 que proíbe por tempo indeterminado uso da água do Rio São João.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iap-90-2004",
+"norma": "Portaria IAP nº 90/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Altera Portaria IAP n° 018/2003, com as complementações abaixo, que institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para uso e ocupação do solo da área de entorno do reservatório da UHE Taquaruçu.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-90-2013",
+"norma": "Portaria IAP nº 90/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Disciplina o licenciamento de empreendimentos de armazenamento temporário e transbordo de resíduos sólidos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"armazenamento-temporario": "",
+"licenciamento-ambiental": "",
+"transbordo-residuos": ""
+}
+},
+{
+"arquivo": "portaria-iap-90-2017",
+"norma": "Portaria IAP nº 90/2017",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2017,
+"ementa": "Institui o Comitê Técnico de Gestão do SiCAR - Sistema de Cadastramento Ambiental Rural do Paraná – SICAR/PR, instituído pelo Decreto Estadual 8680/2013 de 06 de agosto de 2013.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"sicar": ""
+}
+},
+{
+"arquivo": "portaria-iap-91-2005",
+"norma": "Portaria IAP nº 91/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Acrescenta usos permitidos ao zoneamento do entorno do reservatório da UHE Chavantes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
 "arquivo": "portaria-iap-91-2018",
 "norma": "Portaria IAP nº 91/2018",
 "tipo": "portaria",
@@ -21898,6 +23481,47 @@ window.CATALOGO_NORMAS = [
 "autorizacao-florestal": "",
 "licenciamento-ambiental": "",
 "responsavel-tecnico": ""
+}
+},
+{
+"arquivo": "portaria-iap-92-2016",
+"norma": "Portaria IAP nº 92/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Estabelece normas e define os locais, formas e quantidades de captura de peixes oriundos da pesca amadora e profissional na bacia hidrográfica do rio Ivaí e outras providências para as águas interiores ao Estado do Paraná, componentes da bacia hidrográfica do Rio Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-94-2015",
+"norma": "Portaria IAP nº 94/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Altera a representação do IAP prevista no art. 2º, inciso I, da Portaria IAP nº 63/2015.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-96-1996",
+"norma": "Portaria IAP nº 96/1996",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 1996,
+"ementa": "Institui formulário \\\"A\\\" - FORMULARIO DE CADASTRAMENTO DE CONSUMIDORES DE MATERIA PRIMA DE ORIGEM FLORESTAL.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"serflor": "",
+"revogado": "anexo2_lin19"
 }
 },
 {
@@ -21922,6 +23546,20 @@ window.CATALOGO_NORMAS = [
 "serflor": "",
 "taxa-ambiental": "",
 "transporte-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-97-2004",
+"norma": "Portaria IAP nº 97/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Dispõe que os produtores de palmeira real e pupunha, em sistema de cultivo agrícola deverão providenciar “Informação de Corte” perante o IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
 }
 },
 {
@@ -21954,7 +23592,81 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "licenciamento-ambiental": "",
 "reserva-legal": "",
-"sicar": ""
+"sicar": "",
+"redacao-alterada": "art12_cpt"
+}
+},
+{
+"arquivo": "portaria-iap-97-2016",
+"norma": "Portaria IAP nº 97/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Revoga seis portarias do IAP, incluindo normas sobre pesca profissional e amadora.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-98-2009",
+"norma": "Portaria IAP nº 98/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Disciplina o controle do porco-feral no Parque Estadual de Vila Velha e no entorno.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica-invasora": "",
+"fauna": ""
+}
+},
+{
+"arquivo": "portaria-iap-98-2016",
+"norma": "Portaria IAP nº 98/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Altera o zoneamento de área do reservatório da UHE Canoas I em Itambaracá.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-10-2021",
+"norma": "Portaria IAT nº 10/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Declara os municípios de Cafelândia, Nova Aurora, Jesuítas, Iracema do Oeste e Formosa do Oeste como áreas críticas quanto ao uso de recursos hídricos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-100-2026",
+"norma": "Portaria IAT nº 100/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Determina a instauração de PAD, com a finalidade de apurar os fatos que referenciam a ocorrência e indícios de irregularidade administrativa e funcional, do ex bolsista V.B.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"processo-administrativo": ""
 }
 },
 {
@@ -21991,6 +23703,123 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-104-2026",
+"norma": "Portaria IAT nº 104/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Estabelece o Conselho Consultivo do Parque Estadual do Monge contribuir para o planejamento e implementação de ações do Plano de Manejo da Unidade de Conservação e Desenvolvimento Sustentável.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conselho-consultivo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-1056-2026",
+"norma": "Portaria IAT nº 1056/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Designa pontos focais dos escritórios regionais para atuação junto à Diretoria do Patrimônio Natural e ao Núcleo de Educação Ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"educacao-ambiental": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-109-2025",
+"norma": "Portaria IAT nº 109/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Suspende temporariamente o licenciamento ambiental de novas construções e ampliações na Ilha do Mel.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-11-2022",
+"norma": "Portaria IAT nº 11/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Instituir procedimentos para o apoio aos Viveiros e Laboratórios de Sementes, no âmbito do Programa Paraná Mais Verde.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"restauracao-ecologica": "",
+"semente": "",
+"viveiro": ""
+}
+},
+{
+"arquivo": "portaria-iat-112-2025",
+"norma": "Portaria IAT nº 112/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Suspende temporariamente os processos de licenciamento e de autorização ambiental de novas construções e ampliações na Ilha do Mel.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-113-2022",
+"norma": "Portaria IAT nº 113/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Instituir a Política de Privacidade de Dados Pessoais-PPD no âmbito do Instituto Água e Terra.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"protecao-dados": ""
+}
+},
+{
+"arquivo": "portaria-iat-113-2025",
+"norma": "Portaria IAT nº 113/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Institui comissão de verificação preliminar e fixa prazo para conclusão dos trabalhos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iat-114-2025",
+"norma": "Portaria IAT nº 114/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Designa grupo de trabalho para analisar condomínio de lotes em Ortigueira.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
 "arquivo": "portaria-iat-116-2023",
 "norma": "Portaria IAT nº 116/2023",
 "tipo": "portaria",
@@ -22001,6 +23830,91 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iat-117-2021",
+"norma": "Portaria IAT nº 117/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Tornar sem efeito a Portaria IAP n 16, de 30 de janeiro de 2019.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-117-2024",
+"norma": "Portaria IAT nº 117/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa servidor do IAT para exercer suas atividades junto à Secretaria do Turismo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-119-2025",
+"norma": "Portaria IAT nº 119/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Designa servidores para gestão e fiscalização de contratos das unidades de conservação.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-12-2024",
+"norma": "Portaria IAT nº 12/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Disciplina os estudos de fauna no licenciamento ambiental estadual.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"estudo-ambiental": "",
+"fauna": "",
+"licenciamento-ambiental": "",
+"afugentamento e resgate de fauna": "art2_cpt_inc1",
+"autorização ambiental - aa": "art2_cpt_inc2",
+"campanhas": "art2_cpt_inc3",
+"compensação": "art2_cpt_inc4",
+"dados primários": "art2_cpt_inc5",
+"dados secundários": "art2_cpt_inc6",
+"espécie alvo": "art2_cpt_inc7",
+"estudo de fauna": "art2_cpt_inc8",
+"fauna silvestre": "art2_cpt_inc9",
+"hotspot": "art2_cpt_inc10",
+"impacto ambiental": "art2_cpt_inc11",
+"levantamento de fauna": "art2_cpt_inc12",
+"medidas de mitigação": "art2_cpt_inc13",
+"mitigação": "art2_cpt_inc14",
+"monitoramento de fauna": "art2_cpt_inc15",
+"taxa de detecção": "art2_cpt_inc16"
+}
+},
+{
+"arquivo": "portaria-iat-120-2025",
+"norma": "Portaria IAT nº 120/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Designa comissão de declaração de inservibilidade e desnecessidade de bens e disciplina suas atribuições.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"inservíveis/desnecessários": "art2_cpt_inc1",
+"desnecessário": "art2_cpt_inc2"
+}
 },
 {
 "arquivo": "portaria-iat-125-2022",
@@ -22018,7 +23932,65 @@ window.CATALOGO_NORMAS = [
 "outorga": "",
 "prazo": "",
 "recurso-hidrico": "",
-"renovacao": ""
+"renovacao": "",
+"redacao-alterada": "art3_cpt"
+}
+},
+{
+"arquivo": "portaria-iat-127-2022",
+"norma": "Portaria IAT nº 127/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Reabrir o Caminho do Itupava com a adoção de algumas determinações.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-1273-2026",
+"norma": "Portaria IAT nº 1273/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Regulamenta a Avaliação Especial de Desempenho de Estágio Probatório no IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"estagio-probatorio": ""
+}
+},
+{
+"arquivo": "portaria-iat-128-2021",
+"norma": "Portaria IAT nº 128/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer a metodologia de avaliação dos requerimentos para obtenção do Certificado de Cadastramento de Laboratório de Ensaios Ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"laboratorio": ""
+}
+},
+{
+"arquivo": "portaria-iat-129-2021",
+"norma": "Portaria IAT nº 129/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer que, a partir de 15 de maio de 2021 todos os requerimentos de Outorga deverão ser solicitados através do SIGARH.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
 }
 },
 {
@@ -22054,6 +24026,63 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-137-2021",
+"norma": "Portaria IAT nº 137/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Designa responsáveis e disciplina a realização da consulta pública sobre o PACUERA da UHE Governador Parigot de Souza.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": ""
+}
+},
+{
+"arquivo": "portaria-iat-138-2024",
+"norma": "Portaria IAT nº 138/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Instituir o regulamento do processo de Avaliação Especial de Desempenho de Estágio Probatório-AEDEP",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"estagio-probatorio": ""
+}
+},
+{
+"arquivo": "portaria-iat-139-2026",
+"norma": "Portaria IAT nº 139/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Aprova Plano de Manejo do Parque Estadual de Santa Clara",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-142-2020",
+"norma": "Portaria IAT nº 142/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Estabelecer que somente poderão adentrar na Ilha do Mel, materiais de construção com o devido Termo de Anuência emitido pela unidade administrativa do Escritório Local da Ilha do Mel.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
 "arquivo": "portaria-iat-143-2021",
 "norma": "Portaria IAT nº 143/2021",
 "tipo": "portaria",
@@ -22075,6 +24104,275 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-145-2024",
+"norma": "Portaria IAT nº 145/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Priorização de processos de Licenciamento Ambiental originários de Municípios com IDH baixo ou muito baixo",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-146-2021",
+"norma": "Portaria IAT nº 146/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Declarar Área crítica quanto ao uso de recursos hídricos a porção hidrográfica do Ribeirão Hong Kong, no município de Nova Aurora.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-147-2021",
+"norma": "Portaria IAT nº 147/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Declarar Área crítica quanto ao uso de recursos hídricos a porção hidrográfica do Córrego Pinhalzinho Segundo, no município de Umuarama.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-15-2021",
+"norma": "Portaria IAT nº 15/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Os proprietários e possuidores de imóveis rurais que realizaram a inscrição no CAR até 31 de dezembro de 2020, poderão aderir ao PRA (Programa de Regularização Ambiental) em até 2 (dois) anos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pra": "",
+"sicar": ""
+}
+},
+{
+"arquivo": "portaria-iat-152-2024",
+"norma": "Portaria IAT nº 152/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa servidora do IAT para exercer suas atividades na Secretaria de Estado do Turismo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-152-2026",
+"norma": "Portaria IAT nº 152/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Aprova Plano de Manejo do Parque Estadual Salto São Francisco da Esperança",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-154-2026",
+"norma": "Portaria IAT nº 154/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Estabelece regras temporárias para o uso de veículos elétricos na Ilha do Mel.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-156-2020",
+"norma": "Portaria IAT nº 156/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Proibir por tempo indeterminado o uso das águas da bacia do Rio Despique.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"captacao": "",
+"pesca": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-156-2022",
+"norma": "Portaria IAT nº 156/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Determinar a análise dos Termos de Compromisso não cumpridos sob abrangência da Gerencia Regional de Bacia Hidrográfica-Escritório de Curitiba.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"recursos-hidricos": "",
+"termo-compromisso": ""
+}
+},
+{
+"arquivo": "portaria-iat-157-2020",
+"norma": "Portaria IAT nº 157/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Proibir a pesca nas diferentes modalidades em águas continentais sob competência do Estado do Paraná até que os rios tenham seus níveis, suas cotas hídricas e volumes normalizados.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-16-2020",
+"norma": "Portaria IAT nº 16/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Suspender a Portaria IAP nº 303, de 11 de dezembro de 2019, publicada no DIOE 10.583 em 12 de dezembro de 2019",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-160-2026",
+"norma": "Portaria IAT nº 160/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Revoga três itens sobre usos permitidos no entorno do reservatório da UHE Chavantes.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-162-2025",
+"norma": "Portaria IAT nº 162/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Designa servidores para acompanhar e fiscalizar contrato e identifica os setores receptores.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-164-2025",
+"norma": "Portaria IAT nº 164/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Regulamenta a autorização de eventos comerciais nas unidades de conservação estaduais administradas pelo IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-166-2024",
+"norma": "Portaria IAT nº 166/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa servidor do IAT para exercer atividades na Secretaria de Estado do Turismo em Umuarama.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-167-2020",
+"norma": "Portaria IAT nº 167/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Deverão ser fornecidas todas e quaisquer informações solicitadas por particulares para a defesa de direitos e esclarecimentos de situações, devidamente registradas por meio de certidões.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-168-2020",
+"norma": "Portaria IAT nº 168/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso dos recursos hídricos na porção hidrográfica do Córrego Acero.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-169-2020",
+"norma": "Portaria IAT nº 169/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso dos recursos hídricos em trecho do Rio Ligeiro.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-169-2026",
+"norma": "Portaria IAT nº 169/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Disciplina o uso de aeronaves não tripuladas em unidades de conservação estaduais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
 "arquivo": "portaria-iat-17-2025",
 "norma": "Portaria IAT nº 17/2025",
 "tipo": "portaria",
@@ -22082,6 +24380,197 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra – IAT",
 "ano": 2025,
 "ementa": "Estabelecer procedimentos para elaboração, análise, aprovação, execução e monitoramento de Projetos de Recuperação de Áreas Degradadas ou Alteradas - PRADs em ecossistemas terrestres.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-176-2020",
+"norma": "Portaria IAT nº 176/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declarar Situação Crítica de Escassez Hídrica Superficial na porção hidrográfica, abrangendo a região à montante da Captação Miringuava SANEPAR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-176-2025",
+"norma": "Portaria IAT nº 176/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Estabelece requisitos, critérios, diretrizes e procedimentos para impermeabilização de lagoas de tratamento, em empreendimentos novos ou em operação localizados no Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"efluente": "",
+"impermeabilizacao": "",
+"lagoa-tratamento": "",
+"lagoa de tratamento": "art2_cpt_inc1",
+"impermeabilização": "art2_cpt_inc2",
+"resíduos sólidos": "art2_cpt_inc3",
+"efluente líquido": "art2_cpt_inc4"
+}
+},
+{
+"arquivo": "portaria-iat-177-2020",
+"norma": "Portaria IAT nº 177/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Proíbe a pesca nas diferentes modalidades em águas continentais públicas sob competência do Estado do Paraná, até que os rios tenham seus níveis, suas cotas hídricas e volumes normalizados.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-177-2025",
+"norma": "Portaria IAT nº 177/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Estabelece normas e delimita locais, formas e quantidade para captura e estoque de peixes oriundos da pesca amadora e profissional nas Bacias Hidrográficas interiores do Estado do Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-18-2024",
+"norma": "Portaria IAT nº 18/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Dispensa autorização para supressão de exemplares exóticos nas condições de controle do greening em APP e Reserva Legal.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"app": "",
+"especie-exotica-invasora": "",
+"reserva-legal": ""
+}
+},
+{
+"arquivo": "portaria-iat-186-2022",
+"norma": "Portaria IAT nº 186/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Altera dispositivos do Cadastro Estadual de Unidades de Conservação e revoga disposições da Portaria IAP nº 263/1998.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-189-2020",
+"norma": "Portaria IAT nº 189/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Autorizar a pesca no Rio Ivaí e no Rio Piquiri.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-189-2024",
+"norma": "Portaria IAT nº 189/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Exclui servidor da Portaria IAT nº 340/2023 e revoga a Portaria IAT nº 184/2024.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-194-2022",
+"norma": "Portaria IAT nº 194/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Edital de Cadastramento para empresas de turismo de aventura atuarem e UCs.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"turismo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-195-2023",
+"norma": "Portaria IAT nº 195/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Aprova a atualização do Plano de Trabalho da Ouvidoria e de Transparência do IAT",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-196-2022",
+"norma": "Portaria IAT nº 196/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Publicar Edital de Cadastramento tendo como objeto determinar especificações básicas a serem seguidas pelos profissionais condutores de visitantes nas Unidades de Conservação Estaduais.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"turismo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-196-2023",
+"norma": "Portaria IAT nº 196/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Revoga Portarias referentes a mineração na APA da Escarpa Devoniana",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"mineracao": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-198-2022",
+"norma": "Portaria IAT nº 198/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Aprovar o Plano de Trabalho da Unidade de Transparência, na forma do Anexo Único da presente Portaria, cuja execução ficará a cargo do Agente de Ouvidoria e de Transparência no âmbito desta autarquia.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -22100,6 +24589,84 @@ window.CATALOGO_NORMAS = [
 "compensacao": "",
 "impacto-ambiental": "",
 "unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-20-2022",
+"norma": "Portaria IAT nº 20/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Revoga a Portaria IAT nº 61/2021 e restabelece os usos permissíveis nos trechos paranaenses do Rio São João.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-200-2020",
+"norma": "Portaria IAT nº 200/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Autorizar a pesca nos Rios Ivaí, Piquiri, Cinzas, Tibagi, Pirapó, São Francisco Falso, São Francisco Verdadeiro, Laranjinha e Jordão.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-200-2023",
+"norma": "Portaria IAT nº 200/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Disciplina exigências ambientais para atividades do programa Asfalto Novo, Vida Nova.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-203-2020",
+"norma": "Portaria IAT nº 203/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Alterar dispositivos da Portaria IAP 071/2018, publicada em 04 de fevereiro de 2018.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-203-2022",
+"norma": "Portaria IAT nº 203/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Instituir a Frente de Especialistas em Reconhecimento de Animais Silvestres.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"animal silvestre": "art2_cpt_inc1",
+"canais de comunicação": "art2_cpt_inc2",
+"colaborador voluntário": "art2_cpt_inc3",
+"especialista": "art2_cpt_inc4",
+"espécie": "art2_cpt_inc5"
 }
 },
 {
@@ -22143,6 +24710,167 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-204-2022",
+"norma": "Portaria IAT nº 204/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Inclui critérios de uso e cobertura da terra no cálculo do índice de qualidade ambiental de mananciais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"manancial": ""
+}
+},
+{
+"arquivo": "portaria-iat-204-2024",
+"norma": "Portaria IAT nº 204/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa servidora do IAT para exercer atividades na Secretaria de Estado do Turismo.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-205-2021",
+"norma": "Portaria IAT nº 205/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Fica criado, com base no disposto na Lei Federal nº 9.608, de 18 de fevereiro de 1998, o Programa Voluntariado nos Viveiros e Laboratórios de Sementes do Instituto Água e Terra.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"semente": "",
+"viveiro": ""
+}
+},
+{
+"arquivo": "portaria-iat-205-2025",
+"norma": "Portaria IAT nº 205/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Institui verificação preliminar de indícios de irregularidades em processo de licenciamento ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iat-207-2025",
+"norma": "Portaria IAT nº 207/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Determina a instauração de Comissão de Auditoria, com a finalidade de apuração de indícios de irregularidades ante ao contido no protocolo nº 18.328.797-4.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": "",
+"processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iat-208-2021",
+"norma": "Portaria IAT nº 208/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer um prazo de 90 dias para apresentação de documentos pelos estabelecimentos e atividades que operem com o óleo lubrificante usado ou contaminado.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"oleo-lubrificante": "",
+"residuo-perigoso": "",
+"gerador": "art2_cpt_inc1",
+"gerenciamento de resíduos sólidos": "art2_cpt_inc2",
+"armazenamento de resíduos sólidos": "art2_cpt_inc3",
+"destinação final": "art2_cpt_inc4"
+}
+},
+{
+"arquivo": "portaria-iat-213-2020",
+"norma": "Portaria IAT nº 213/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos e estabelece critérios temporários de outorga.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-217-2022",
+"norma": "Portaria IAT nº 217/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Inclui regra decorrente de decisão judicial no licenciamento de queimadas controladas de cana-de-açúcar.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"queima-controlada": ""
+}
+},
+{
+"arquivo": "portaria-iat-221-2020",
+"norma": "Portaria IAT nº 221/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Suspender, pelo período mínimo de 30 (trinta) dias, a prática da queima controlada como método para a despalha de cana de açúcar no Estado do Paraná;",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"queima-controlada": "",
+"redacao-alterada": "art3_cpt"
+}
+},
+{
+"arquivo": "portaria-iat-222-2023",
+"norma": "Portaria IAT nº 222/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Disciplina a constituição do Centro Interativo de Informação e Memória do IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-223-2025",
+"norma": "Portaria IAT nº 223/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Estabelece normas e delimita locais, formas e quantidade para captura e estoque de peixes oriundos da pesca amadora e profissional nas Bacias Hidrográficas interiores do Estado do Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
 "arquivo": "portaria-iat-224-2020",
 "norma": "Portaria IAT nº 224/2020",
 "tipo": "portaria",
@@ -22153,6 +24881,358 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iat-225-2020",
+"norma": "Portaria IAT nº 225/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Altera a vigência da suspensão da queima controlada da cana-de-açúcar e disciplina o cancelamento de autos de infração.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": "",
+"queima-controlada": ""
+}
+},
+{
+"arquivo": "portaria-iat-225-2022",
+"norma": "Portaria IAT nº 225/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Afastamento para concorrer ao pleito eleitoral.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-226-2022",
+"norma": "Portaria IAT nº 226/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Altera o prazo máximo de outorga de direito de uso de recursos hídricos para concessionárias de serviços públicos.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-229-2021",
+"norma": "Portaria IAT nº 229/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Fica declarada Área crítica quanto ao uso de recursos hídricos porção do Rio Pioneiro.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-23-2020",
+"norma": "Portaria IAT nº 23/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Estabelecer critérios e procedimentos para a coleta de sementes florestais nativas oriundas de Unidades de Conservação no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"semente": "art2_cpt_inc1",
+"unidade-conservacao": "",
+"árvore matriz": "art2_cpt_inc2",
+"área de coleta de sementes - acs": "art2_cpt_inc3",
+"responsável técnico": "art2_cpt_inc4",
+"utilização das sementes": "art2_cpt_inc5",
+"órgão gestor": "art2_cpt_inc6"
+}
+},
+{
+"arquivo": "portaria-iat-23-2023",
+"norma": "Portaria IAT nº 23/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece procedimentos para o cancelamento administrativo do CAR visando correções junto ao Sistema SICAR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"sicar": ""
+}
+},
+{
+"arquivo": "portaria-iat-23-2025",
+"norma": "Portaria IAT nº 23/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Designa responsáveis pela fiscalização do contrato de gestão do Projeto VRS — Parques Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-230-2022",
+"norma": "Portaria IAT nº 230/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Rio Isolina.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-231-2024",
+"norma": "Portaria IAT nº 231/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Altera a composição da Câmara Técnica de Cavernas e revoga a Portaria IAT nº 22/2023.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cavidade-natural": ""
+}
+},
+{
+"arquivo": "portaria-iat-232-2022",
+"norma": "Portaria IAT nº 232/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Aprovar o Plano de Trabalho Anual elaborado pelo Agente de Compliance.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-232-2024",
+"norma": "Portaria IAT nº 232/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Disciplina a devolução, a vistoria e o registro das embalagens de agrotóxicos e afins.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"logistica-reversa": ""
+}
+},
+{
+"arquivo": "portaria-iat-234-2022",
+"norma": "Portaria IAT nº 234/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Revogar as Portarias IAT n. 099 e 356 de 2020.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-236-2022",
+"norma": "Portaria IAT nº 236/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Revoga a Portaria IAT nº 229/2022.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-238-2024",
+"norma": "Portaria IAT nº 238/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Afastamento para concorrer ás eleições 2024.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-239-2021",
+"norma": "Portaria IAT nº 239/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer procedimentos administrativos para autorização de atividades condicionadas ao controle do poder público e não sujeitas ao licenciamento ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-239-2023",
+"norma": "Portaria IAT nº 239/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Institui a composição e as atribuições da Câmara Técnica de Combustíveis.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"posto-combustivel": ""
+}
+},
+{
+"arquivo": "portaria-iat-241-2021",
+"norma": "Portaria IAT nº 241/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Regulamentar o manejo sustentável dos Produtos Florestais Não Madeireiros (PFNM) no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": "",
+"agricultor familiar e empreendedor familiar": "art2_cpt_inc1",
+"coleta": "art2_cpt_inc3",
+"exploração": "art2_cpt_inc4",
+"interesse social": "art2_cpt_inc5",
+"licença ambiental por adesão e compromisso – lac": "art2_cpt_inc6",
+"manejo sustentável": "art2_cpt_inc7",
+"povos e comunidades tradicionais": "art2_cpt_inc8",
+"produto florestal não madeireiro (pfnm)": "art2_cpt_inc9"
+}
+},
+{
+"arquivo": "portaria-iat-242-2020",
+"norma": "Portaria IAT nº 242/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Córrego Três Angicos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-242-2021",
+"norma": "Portaria IAT nº 242/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Proibir a pesca em todas as suas modalidades na Bacia Hidrográfica do Rio das Cinzas e de seus afluentes, assim como a posse e o transporte de pescados, sem devida comprovação de origem.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-243-2020",
+"norma": "Portaria IAT nº 243/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Rio Vinte e Três.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-244-2020",
+"norma": "Portaria IAT nº 244/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Rio Passa Dois.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-244-2021",
+"norma": "Portaria IAT nº 244/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer critérios para adesão ao Programa de Conversão de Multas Ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conversao-multa": "",
+"multa": ""
+}
+},
+{
+"arquivo": "portaria-iat-244-2023",
+"norma": "Portaria IAT nº 244/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Regulamenta a observação de aves em unidades de conservação estaduais no âmbito do Projeto Passarinhar Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fauna": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-248-2021",
+"norma": "Portaria IAT nº 248/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Fica declarada Área crítica quanto ao uso de recursos hídricos no Rio da Divisa em Laranjeiras.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
 },
 {
 "arquivo": "portaria-iat-250-2020",
@@ -22167,6 +25247,329 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "compensacao": "",
 "unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-250-2023",
+"norma": "Portaria IAT nº 250/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece especificações para sacos de resgate fornecidos por lojas e/ou comercio de agrotóxicos",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"logistica-reversa": ""
+}
+},
+{
+"arquivo": "portaria-iat-253-2022",
+"norma": "Portaria IAT nº 253/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Arroio Jaguarandi.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-254-2021",
+"norma": "Portaria IAT nº 254/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Fica declarada Área crítica quanto ao uso de recursos hídricos no Rio Açu em Palotina.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-255-2023",
+"norma": "Portaria IAT nº 255/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Institui critérios para Conselhos Consultivos e Deliberativos de Unidades de Conservação Estaduais",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conselho-consultivo": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-255-2024",
+"norma": "Portaria IAT nº 255/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Disciplina as autorizações para pesquisas científicas e aulas práticas nas unidades de conservação do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesquisa-cientifica": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-257-2023",
+"norma": "Portaria IAT nº 257/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece procedimentos para o cultivo e o controle de dispersão de Pinus no Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica-invasora": "",
+"silvicultura": ""
+}
+},
+{
+"arquivo": "portaria-iat-258-2023",
+"norma": "Portaria IAT nº 258/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece condições de uso e controle de gramíneas exóticas invasoras da categoria II.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica-invasora": ""
+}
+},
+{
+"arquivo": "portaria-iat-259-2021",
+"norma": "Portaria IAT nº 259/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Revoga a Portaria IAT n 21 de 2021.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-259-2023",
+"norma": "Portaria IAT nº 259/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece procedimentos para o plantio de árvores frutíferas, plantas ornamentais e para sombreamento e de Acacia mearnsii",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica-invasora": ""
+}
+},
+{
+"arquivo": "portaria-iat-260-2021",
+"norma": "Portaria IAT nº 260/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Revoga a Portaria IAT n 22 de 2021.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-261-2023",
+"norma": "Portaria IAT nº 261/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Aprova o Plano Ambiental de Conservação e Uso do Entorno do Reservatório Artificial - PACUERA da PCH Bela Vista",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-262-2025",
+"norma": "Portaria IAT nº 262/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Revoga as Portarias IAT nº 270/2024, 271/2024 e 290/2024.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-263-2026",
+"norma": "Portaria IAT nº 263/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Aprova o Plano Ambiental de Conservação e Uso do Entorno do Reservatório Artificial - PACUERA da UHE Santa Clara.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-265-2023",
+"norma": "Portaria IAT nº 265/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Autoriza as ligações de energia elétrica nas áreas urbanas do Município de Jaguariaíva",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"area-urbana": ""
+}
+},
+{
+"arquivo": "portaria-iat-266-2024",
+"norma": "Portaria IAT nº 266/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Estabelece procedimentos para instalações necessárias à drenagem de água pluvial em APP",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"app": "",
+"drenagem": "",
+"drenagem de água pluvial": "art2_cpt_inc1",
+"área de preservação permanente - app": "art2_cpt_inc2",
+"dissipadores de energia": "art2_cpt_inc3",
+"estruturas de fomentação de dissipação de energia": "art2_cpt_inc4",
+"emissários": "art2_cpt_inc5"
+}
+},
+{
+"arquivo": "portaria-iat-266-2026",
+"norma": "Portaria IAT nº 266/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Suspende a Portaria IAT nº 257/2023 até finalização do processo de revisão definido na Portaria nº 265/2026",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"especie-exotica-invasora": "",
+"silvicultura": ""
+}
+},
+{
+"arquivo": "portaria-iat-27-2025",
+"norma": "Portaria IAT nº 27/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Alterar os dispositivos da Portaria nº 324, de 26 de setembro de 2022, que institui a Central Gerenciadora de Receitas e a integra à estrutura organizacional do Instituto Água e Terra-IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"divida-ativa": ""
+}
+},
+{
+"arquivo": "portaria-iat-272-2022",
+"norma": "Portaria IAT nº 272/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Aprova critérios de seleção de municípios para convênios com recursos do Fundo Estadual do Meio Ambiente.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"recursos-hidricos": "",
+"saneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-273-2025",
+"norma": "Portaria IAT nº 273/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Disciplina o monitoramento preventivo de águas subterrâneas em áreas com atividades potencialmente geradoras de contaminação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agua-subterranea": "",
+"area-contaminada": "",
+"monitoramento": "",
+"água subterrânea": "art2_cpt_inc1",
+"área com potencial de contaminação - ap": "art2_cpt_inc2",
+"área fonte": "art2_cpt_inc3",
+"contaminação": "art2_cpt_inc4",
+"fonte potencial de contaminação": "art2_cpt_inc5",
+"solo": "art2_cpt_inc6",
+"unidade hidroestratigráfica": "art2_cpt_inc7",
+"valor de investigação - vi": "art2_cpt_inc8"
+}
+},
+{
+"arquivo": "portaria-iat-273-2026",
+"norma": "Portaria IAT nº 273/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Disciplina a conversão em advertência de autos de infração lavrados na operação Água Controlada.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auto-infracao": "",
+"fiscalizacao": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-278-2022",
+"norma": "Portaria IAT nº 278/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Aprova o PACUERA da Usina Hidrelétrica Baixo Iguaçu e disciplina o uso do entorno do reservatório.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": "",
+"reservatorio": "",
+"zoneamento": ""
 }
 },
 {
@@ -22186,6 +25589,82 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-28-2025",
+"norma": "Portaria IAT nº 28/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Retifica os Anexos I, II e III da Portaria IAT nº 615/2024, relativos ao programa Investe Parques.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-284-2023",
+"norma": "Portaria IAT nº 284/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Alterar o Manual Técnico de Outorgas",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-286-2023",
+"norma": "Portaria IAT nº 286/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Aprova o PACUERA da Usina Hidrelétrica Governador Parigot de Souza e disciplina o uso do entorno do reservatório.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-286-2024",
+"norma": "Portaria IAT nº 286/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Determina prazos para a frequência de envio de determinadas condicionantes nas Portarias e Declarações de Uso de Recursos Hídricos",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"condicionante": "",
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-29-2022",
+"norma": "Portaria IAT nº 29/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Regulamentar normas e procedimentos para cadastramento e autorização de empresas prestadoras de serviços de atividades de turismo de aventura e ecoturismo nas unidades de conservação estaduais do IAT",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"turismo": "",
+"unidade-conservacao": ""
+}
+},
+{
 "arquivo": "portaria-iat-29-2023",
 "norma": "Portaria IAT nº 29/2023",
 "tipo": "portaria",
@@ -22202,6 +25681,164 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-29-2025",
+"norma": "Portaria IAT nº 29/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Aprova o cronograma do Plano de Ação para procedimentos contábeis patrimoniais no IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-290-2025",
+"norma": "Portaria IAT nº 290/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Declara área crítica quanto ao uso de águas subterrâneas em Engenheiro Beltrão.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agua-subterranea": "",
+"area-contaminada": "",
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-291-2025",
+"norma": "Portaria IAT nº 291/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Estabelece critérios para doação e transferência de sementes e mudas",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"restauracao-ecologica": "",
+"vegetacao-nativa": ""
+}
+},
+{
+"arquivo": "portaria-iat-294-2021",
+"norma": "Portaria IAT nº 294/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Aprovar o Manual de Fiscalização Ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-295-2024",
+"norma": "Portaria IAT nº 295/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa os integrantes e o apoio técnico da Câmara Técnica de Gerenciamento de Áreas Contaminadas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-contaminada": ""
+}
+},
+{
+"arquivo": "portaria-iat-297-2022",
+"norma": "Portaria IAT nº 297/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Encerramento da ação discriminatória administrativa Imóvel Campo Alto.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"regularizacao-fundiaria": ""
+}
+},
+{
+"arquivo": "portaria-iat-297-2023",
+"norma": "Portaria IAT nº 297/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece critérios e procedimentos para o requerimento de Uso Alternativo do Solo",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"inventario-florestal": "",
+"supressao-vegetacao": "",
+"uso-alternativo-solo": ""
+}
+},
+{
+"arquivo": "portaria-iat-298-2022",
+"norma": "Portaria IAT nº 298/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Encerramento da Ação Discriminatória Administrativa Imóvel Gleba Javacaem.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"regularizacao-fundiaria": ""
+}
+},
+{
+"arquivo": "portaria-iat-298-2023",
+"norma": "Portaria IAT nº 298/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece no âmbito da Operação Percola a inclusão do EIA/RIMA para ampliação de Aterros Sanitários",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aterro-sanitario": "",
+"eia-rima": "",
+"residuo-solido-urbano": ""
+}
+},
+{
+"arquivo": "portaria-iat-299-2022",
+"norma": "Portaria IAT nº 299/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Encerramento Ação Discriminatória Administrativa Imóvel Poço Grande.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"regularizacao-fundiaria": ""
+}
+},
+{
+"arquivo": "portaria-iat-299-2025",
+"norma": "Portaria IAT nº 299/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Aprova o Relatório de Cálculo de Área dos Municípios do Estado do Paraná",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-iat-300-2022",
 "norma": "Portaria IAT nº 300/2022",
 "tipo": "portaria",
@@ -22215,6 +25852,109 @@ window.CATALOGO_NORMAS = [
 "autorizacao-florestal": "",
 "flora": "",
 "supressao-vegetacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-308-2026",
+"norma": "Portaria IAT nº 308/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Fica instituída a Câmara Técnica de Resíduos, vinculada à Divisão de Licenciamento de Atividades Poluidoras.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"residuo-solido": ""
+}
+},
+{
+"arquivo": "portaria-iat-31-2022",
+"norma": "Portaria IAT nº 31/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Declarar como Área Crítica quanto a uso de recursos hídricos porção de córrego no município de Três Barras.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"efluente": "",
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-312-2021",
+"norma": "Portaria IAT nº 312/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Declarar Área crítica quanto ao uso de recursos hídricos a porção hidrográfica localizada no Córrego Gavião, nos municípios de Toledo-PR e Nova Santa Rosa -PR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"efluente": "",
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-319-2024",
+"norma": "Portaria IAT nº 319/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Aprova o Relatório de Cálculo de Área dos Municípios do Estado do Paraná",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-321-2023",
+"norma": "Portaria IAT nº 321/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece o enquadramento transitório para fins de outorga de trechos do Rio Ligeiro e do Lajeado Passo das Pedras.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-323-2026",
+"norma": "Portaria IAT nº 323/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Dispõe sobre a proibição temporária da pesca, do consumo de pescado e do uso da água na Represa do Capivari, no município de Campina Grande do Sul – PR.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-328-2022",
+"norma": "Portaria IAT nº 328/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Aprovar o Manual de Procedimentos Administrativos do IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licitacao": ""
 }
 },
 {
@@ -22247,6 +25987,138 @@ window.CATALOGO_NORMAS = [
 "autorizacao-florestal": "",
 "lenha": "",
 "sinaflor": ""
+}
+},
+{
+"arquivo": "portaria-iat-332-2021",
+"norma": "Portaria IAT nº 332/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Dispor acerca dos critérios para conversão de multas para autuados considerados como economicamente carentes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conversao-multa": "",
+"fiscalizacao": "",
+"multa": ""
+}
+},
+{
+"arquivo": "portaria-iat-338-2024",
+"norma": "Portaria IAT nº 338/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Suspende a prática da queima controlada como método para a despalha de cana de açúcar",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cana-de-acucar": "",
+"queima-controlada": ""
+}
+},
+{
+"arquivo": "portaria-iat-339-2025",
+"norma": "Portaria IAT nº 339/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Disciplina o uso de drones nas unidades de conservação de proteção integral administradas pelo IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-344-2023",
+"norma": "Portaria IAT nº 344/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece a Plataforma AECR como ferramenta de Conservação e Restauração da Biodiversidade no Paraná",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"biodiversidade": "",
+"restauracao-ecologica": "",
+"vegetacao-nativa": ""
+}
+},
+{
+"arquivo": "portaria-iat-345-2021",
+"norma": "Portaria IAT nº 345/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelece normas de pesca para o defeso de 2021–2022 nas bacias dos rios Paraná e Iguaçu no Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-347-2024",
+"norma": "Portaria IAT nº 347/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Estabelece a metodologia da matriz para a valoração dos impactos negativos e não mitigáveis sobre o meio ambiente",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"compensacao-ambiental": "",
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-348-2024",
+"norma": "Portaria IAT nº 348/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Estabelece proibição temporária de pesca nas bacias dos rios das Cinzas, Ivaí, Piquiri e Tibagi.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-349-2022",
+"norma": "Portaria IAT nº 349/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Anular o PAD instaurado pela Portaria IAT nº 359/2021.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-350-2022",
+"norma": "Portaria IAT nº 350/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Suspende a Autorização Ambiental nº 57952, na área de atuação do Escritório Regional de Paranaguá.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"suspensao-licenca": ""
 }
 },
 {
@@ -22289,6 +26161,78 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-354-2021",
+"norma": "Portaria IAT nº 354/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer critérios para a análise técnica de requerimentos de Outorga para empreendimentos localizados na subbacia hidrográfica do rio Azul.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": "",
+"coeficiente c": "art2_cpt_inc1"
+}
+},
+{
+"arquivo": "portaria-iat-354-2025",
+"norma": "Portaria IAT nº 354/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Revoga a Portaria IAT nº 130/2024.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-360-2024",
+"norma": "Portaria IAT nº 360/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Orientação aos proprietários ou possuidores de imóveis rurais atingidos por incêndios florestais",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"dano-ambiental": "",
+"incendio-florestal": "",
+"restauracao-ecologica": ""
+}
+},
+{
+"arquivo": "portaria-iat-363-2024",
+"norma": "Portaria IAT nº 363/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Instaura processo de verificação preliminar",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-367-2023",
+"norma": "Portaria IAT nº 367/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Altera o Plano de Manejo da APA da Serra da Esperança - utilização de Organismos Geneticamente Modificados",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"apa": "",
+"plano-manejo": "",
+"unidade-conservacao": ""
+}
+},
+{
 "arquivo": "portaria-iat-37-2022",
 "norma": "Portaria IAT nº 37/2022",
 "tipo": "portaria",
@@ -22322,6 +26266,65 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-371-2021",
+"norma": "Portaria IAT nº 371/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Instituir o Roteiro Metodológico único para elaboração de Planos de Manejo de Reservas Particulares do Patrimônio Natural no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"rppn": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-373-2024",
+"norma": "Portaria IAT nº 373/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Aprova o modelo de Documento de Oficialização da Demanda para contratações de sistemas de informação finalísticos no IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licitacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-377-2022",
+"norma": "Portaria IAT nº 377/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Estabelece normas de pesca para a piracema de 2022–2023 e revoga a Portaria IAT nº 345/2021.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-378-2022",
+"norma": "Portaria IAT nº 378/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Câmara Técnica de Gerenciamento de áreas Contaminadas",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-contaminada": ""
+}
+},
+{
 "arquivo": "portaria-iat-38-2022",
 "norma": "Portaria IAT nº 38/2022",
 "tipo": "portaria",
@@ -22339,6 +26342,94 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-381-2021",
+"norma": "Portaria IAT nº 381/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Publicar o Termo de Ajustamento de Gestão-TAG nº 21/21.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-381-2024",
+"norma": "Portaria IAT nº 381/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Proíbe temporariamente a pesca nas bacias dos rios das Cinzas, Ivaí, Itararé, Paranapanema 4, Piquiri, Pirapó e Tibagi.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-382-2022",
+"norma": "Portaria IAT nº 382/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Subcomissão Permanente de Avaliação de Documentos/Gestão Hídrica",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-382-2024",
+"norma": "Portaria IAT nº 382/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Estabelecer procedimento para Requerimento Ambiental para Reforma Simples - RARS em residências localizadas nas Áreas de Vila e da Área da Ponta Oeste, na Ilha do Mel.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"anuencia": "",
+"unidade-conservacao": "",
+"reforma simples": "art2_cpt_inc1"
+}
+},
+{
+"arquivo": "portaria-iat-382-2026",
+"norma": "Portaria IAT nº 382/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Revoga a Portaria IAP nº 230/2004 e a Portaria IAT nº 160/2026.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-384-2021",
+"norma": "Portaria IAT nº 384/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Estabelecer até o dia 31 de julho de 2022 a validade para as Declarações de Uso Insignificante emitidas sem vencimento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"recursos-hidricos": "",
+"uso-insignificante": ""
+}
+},
+{
 "arquivo": "portaria-iat-386-2020",
 "norma": "Portaria IAT nº 386/2020",
 "tipo": "portaria",
@@ -22346,12 +26437,114 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra – IAT",
 "ano": 2020,
 "ementa": "Normativas referentes à doação de mudas nativas proveniente dos viveiros do Instituto Água e Terra priorizando atendimento ao Programa de Regularização Ambiental e ao Paraná Mais Verde.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "restauracao-ecologica": "",
 "semente": "",
 "viveiro": ""
+}
+},
+{
+"arquivo": "portaria-iat-390-2025",
+"norma": "Portaria IAT nº 390/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Designa a Câmara Técnica de apoio ao licenciamento e à fiscalização de empreendimentos de combustíveis.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-contaminada": "",
+"licenciamento-ambiental": "",
+"posto-combustivel": ""
+}
+},
+{
+"arquivo": "portaria-iat-394-2023",
+"norma": "Portaria IAT nº 394/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Atualizar a Política de Privacidade de Dados Pessoais (PPD)",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"protecao-dados": ""
+}
+},
+{
+"arquivo": "portaria-iat-396-2026",
+"norma": "Portaria IAT nº 396/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Aprova relatório de Cálculo de Área dos Municípios do Estado 2026",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-398-2021",
+"norma": "Portaria IAT nº 398/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Aprovar o Plano Ambiental de Conservação e Uso do Entorno do Reservatório Artificial-PACUERA da UHE Tibagi Montante.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-4-2022",
+"norma": "Portaria IAT nº 4/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Extinguir pelo término do prazo contratual, os Contratos por Prazo Determinado em Regime Especial.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-4-2025",
+"norma": "Portaria IAT nº 4/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Regulamenta o Cadastro Estadual de Unidades de Conservação e Áreas Especialmente Protegidas - CEUC",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"icms-ecologico": "",
+"unidade-conservacao": "",
+"zona-amortecimento": ""
+}
+},
+{
+"arquivo": "portaria-iat-40-2022",
+"norma": "Portaria IAT nº 40/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Alterar o Plano de Manejo do Parque Estadual do Guartelá.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"plano-manejo": "",
+"unidade-conservacao": "",
+"zoneamento": ""
 }
 },
 {
@@ -22368,6 +26561,43 @@ window.CATALOGO_NORMAS = [
 "compensacao-reserva-legal": "",
 "regularizacao-fundiaria": "",
 "unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-404-2025",
+"norma": "Portaria IAT nº 404/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Disciplina a impermeabilização de lagoas de tratamento e a dispensa condicionada para agroindústrias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agua-subterranea": "",
+"efluente": "",
+"impermeabilizacao": "",
+"lagoa-tratamento": "",
+"lagoa de tratamento": "art2_cpt_inc1",
+"impermeabilização": "art2_cpt_inc2",
+"resíduos sólidos": "art2_cpt_inc3",
+"efluente líquido": "art2_cpt_inc4"
+}
+},
+{
+"arquivo": "portaria-iat-407-2025",
+"norma": "Portaria IAT nº 407/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Determina Suspensão da LI e Portaria de Outorga Prévia",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenca-instalacao": "",
+"outorga-previa": "",
+"suspensao-licenca": ""
 }
 },
 {
@@ -22400,7 +26630,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2023,
 "ementa": "Regulamenta o uso de drones e similares em unidades de conservação estaduais (ementa descritiva do conversor).",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
@@ -22453,6 +26683,30 @@ window.CATALOGO_NORMAS = [
 "sisnama": "",
 "informacao-pessoal": ""
 }
+},
+{
+"arquivo": "portaria-interministerial-60-2015",
+"norma": "Portaria Interministerial MMA/MJ/MinC/MS nº 60/2015",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente; Ministério da Justiça; Ministério da Cultura; Ministério da Saúde",
+"ano": 2015,
+"ementa": "Estabelece procedimentos administrativos que disciplinam a atuação dos órgãos e entidades da administração pública federal em processos de licenciamento ambiental de competência do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iphan-271-2025",
+"norma": "Portaria IPHAN nº 271/2025",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto do Patrimônio Histórico e Artístico Nacional – IPHAN",
+"ano": 2025,
+"ementa": "Estabelece os requisitos para aptidão e cadastro de Instituições de Guarda e Pesquisa de Bens Arqueológicos, seus deveres e as normas para emissão de Declaração de Endosso Institucional.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-mma-280-2020",
@@ -22517,6 +26771,18 @@ window.CATALOGO_NORMAS = [
 "resíduos perigosos": "art3_cpt_inc26",
 "resíduos sólidos urbanos": "art3_cpt_inc27"
 }
+},
+{
+"arquivo": "portaria-mma-422-2011",
+"norma": "Portaria MMA nº 422/2011",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – MMA",
+"ano": 2011,
+"ementa": "Dispõe sobre procedimentos para o licenciamento ambiental federal de atividades e empreendimentos de exploração e produção de petróleo e gás natural no ambiente marinho e em zona de transição terra-mar.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-ms-2914-2011",
@@ -24025,7 +28291,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1998,
 "ementa": "Exclui item do anexo 10 da Resolução CONAMA nº 23, de 12 de dezembro de 1996",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
@@ -24838,6 +29104,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-397-2008",
+"norma": "Resolução CONAMA nº 397/2008",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2008,
+"ementa": "Altera o inciso II do § 4º e a Tabela X do § 5º, ambos do art. 34 da Resolução do Conselho Nacional do Meio Ambiente- CONAMA nº 357, de 2005, que dispõe sobre a classificação dos corpos de água e diretrizes ambientais para o seu enquadramento, bem como estabelece as condições e padrões de lançamento de efluentes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-4-1993",
 "norma": "Resolução CONAMA nº 4/1993",
 "tipo": "resolucao",
@@ -24944,7 +29222,7 @@ window.CATALOGO_NORMAS = [
 "esfera": "federal",
 "orgao": "Conselho Nacional do Meio Ambiente - CONAMA",
 "ano": 2009,
-"ementa": "Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.",
+"ementa": "Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos florestais madeireiros brutos e processados de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
@@ -24962,7 +29240,7 @@ window.CATALOGO_NORMAS = [
 "prazo": "",
 "sancao": "",
 "sisnama": "",
-"redacao-alterada": "art6_cpt",
+"redacao-alterada": "art1_cpt",
 "revogado": "art6_par3",
 "incluido": "art9_par7"
 }
@@ -25078,7 +29356,9 @@ window.CATALOGO_NORMAS = [
 "valores orientadores": "art6_cpt_inc21",
 "valor de referência de qualidade-vrq": "art6_cpt_inc22",
 "valor de prevenção-vp": "art6_cpt_inc23",
-"valor de investigação-vi": "art6_cpt_inc24"
+"valor de investigação-vi": "art6_cpt_inc24",
+"redacao-alterada": "art8_cpt",
+"incluido": "art8_par3"
 }
 },
 {
@@ -25245,6 +29525,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-448-2012",
+"norma": "Resolução CONAMA nº 448/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2012,
+"ementa": "Altera os arts. 2º, 4º, 5º, 6º, 8º, 9º, 10 e 11 da Resolução nº 307, de 5 de julho de 2002, do Conselho Nacional do Meio Ambiente- CONAMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-450-2012",
 "norma": "Resolução CONAMA nº 450/2012",
 "tipo": "resolucao",
@@ -25255,6 +29547,28 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "resolucao-conama-452-2012",
+"norma": "Resolução CONAMA nº 452/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2012,
+"ementa": "Dispõe sobre os procedimentos de controle da importação de resíduos, conforme as normas adotadas pela Convenção da Basiléia sobre o Controle de Movimentos Transfronteiriços de Resíduos Perigosos e seu Depósito.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"resíduos perigosos - classe i": "art2_cpt_inc1",
+"resíduos não inertes - classe iia": "art2_cpt_inc2",
+"resíduos inertes - classe iib": "art2_cpt_inc3",
+"outros resíduos": "art2_cpt_inc4",
+"rejeitos": "art2_cpt_inc5",
+"resíduos controlados": "art2_cpt_inc6",
+"destinador de resíduos": "art2_cpt_inc7",
+"reciclagem": "art2_cpt_inc8",
+"importadores de resíduos": "art2_cpt_inc9"
+}
 },
 {
 "arquivo": "resolucao-conama-458-2013",
@@ -25281,6 +29595,30 @@ window.CATALOGO_NORMAS = [
 "uso alternativo do solo": "art2_cpt_inc6",
 "empreendimentos de infraestrutura": "art2_cpt_inc7"
 }
+},
+{
+"arquivo": "resolucao-conama-460-2013",
+"norma": "Resolução CONAMA nº 460/2013",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2013,
+"ementa": "Altera a Resolução CONAMA nº 420, de 28 de dezembro de 2009, que dispõe sobre critérios e valores orientadores de qualidade do solo quanto à presença de substâncias químicas e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-469-2015",
+"norma": "Resolução CONAMA nº 469/2015",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2015,
+"ementa": "Altera a Resolução CONAMA nº 307, de 05 de julho de 2002, que estabelece diretrizes, critérios e procedimentos para a gestão dos resíduos da construção civil.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-470-2015",
@@ -25357,6 +29695,30 @@ window.CATALOGO_NORMAS = [
 "resíduos sólidos urbanos": "art2_cpt_inc13",
 "unidade de compostagem": "art2_cpt_inc14"
 }
+},
+{
+"arquivo": "resolucao-conama-484-2018",
+"norma": "Resolução CONAMA nº 484/2018",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2018,
+"ementa": "Altera a Resolução nº 474, de 6 de abril de 2016, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de coeficientes de rendimento volumétricos de madeira serrada.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-497-2020",
+"norma": "Resolução CONAMA nº 497/2020",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2020,
+"ementa": "Altera a Resolução nº 411, de 6 de maio de 2009, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-498-2020",
@@ -25648,6 +30010,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-6-1987",
+"norma": "Resolução CONAMA nº 6/1987",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1987,
+"ementa": "Dispõe sobre o licenciamento ambiental de obras do setor de geração de energia elétrica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-6-1991",
 "norma": "Resolução CONAMA nº 6/1991",
 "tipo": "resolucao",
@@ -25660,6 +30034,32 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-7-1987",
+"norma": "Resolução CONAMA nº 7/1987",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1987,
+"ementa": "Dispõe sobre a regulamentação do uso de amianto (asbestos) no Brasil.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art6_cpt"
+}
+},
+{
+"arquivo": "resolucao-conama-8-1990",
+"norma": "Resolução CONAMA nº 8/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre o estabelecimento de limites máximos de emissão de poluentes no ar para processos de combustão externa de fontes fixas de poluição.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-8-1991",
 "norma": "Resolução CONAMA nº 8/1991",
 "tipo": "resolucao",
@@ -25667,7 +30067,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1991,
 "ementa": "Dispõe sobre a vedação da entrada no país de materiais residuais destinados à disposição final e incineração no Brasil.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
@@ -25691,6 +30091,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1988,
 "ementa": "Dispõe sobre a alteração da Resolução nº 7/87.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-9-1990",
+"norma": "Resolução CONAMA nº 9/1990",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1990,
+"ementa": "Dispõe sobre normas específicas para o licenciamento ambiental de extração mineral, classes I, III a IX.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -28005,6 +32417,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
 "ano": 2004,
 "ementa": "Os deslocamentos fora da região de jurisdição de trabalho, inclusive por Servidores de Unidades Regionais, sejam previamente submetidos à apreciação do Gabinete Secretarial, ainda que as despesas...",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-sfb-16-2012",
+"norma": "Resolução SFB nº 16/2012",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Serviço Florestal Brasileiro – SFB",
+"ano": 2012,
+"ementa": "Estabelece os parâmetros para a fixação do valor da garantia dos contratos de concessão florestal federais, as hipóteses e formas de sua atualização, execução e recomposição, revoga as Resoluções nº 06, de 06 de dezembro de 2011, e nº 09, de 31 de janeiro de 2012, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}

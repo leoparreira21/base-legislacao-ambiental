@@ -8,13 +8,13 @@ numero: 386
 ano: 2020
 orgao: Instituto Água e Terra – IAT
 ementa: "Normativas referentes à doação de mudas nativas proveniente dos viveiros do Instituto Água e Terra priorizando atendimento ao Programa de Regularização Ambiental e ao Paraná Mais Verde."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: ["[[portaria-iap-143-2015]]"]
-revogado_por: []
-cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-federal-5153-2004]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-19848-2019]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-6174-1970]]", "[[lei-federal-10711-2003]]", "[[portaria-iap-143-2015]]"]
+revogado_por: ["[[portaria-iat-291-2025]]"]
+cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-federal-5153-2004]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-19848-2019]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-6174-1970]]", "[[lei-federal-10711-2003]]", "[[portaria-iap-143-2015]]", "[[portaria-iat-291-2025]]"]
 tags: [restauracao-ecologica, semente, viveiro]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4658); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -22,6 +22,8 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4658); texto digitado n
 # Portaria IAT nº 386/2020 {#portaria-iat-386-2020}
 
 > **Ementa (cadastro do SIA):** Normativas referentes à doação de mudas nativas proveniente dos viveiros do Instituto Água e Terra priorizando atendimento ao Programa de Regularização Ambiental e ao Paraná Mais Verde.
+
+> **Situação:** Revogada por [[portaria-iat-291-2025#art37]]. Revogação expressa.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-3820-2020|Decreto Estadual n° 3.820, de 10 de janeiro de 2020]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual n° 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual n° 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual n° 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-4696-2016|Decreto Estadual n° 4.696 de 27 de julho de 2016]], e
 

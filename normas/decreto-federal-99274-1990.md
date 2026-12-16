@@ -9,7 +9,7 @@ data_assinatura: 1990-06-06
 ementa: "REGULAMENTA A LEI 6.902, DE 27 DE ABRIL DE 1981, E A LEI 6.938, DE 31 DE AGOSTO DE 1981, QUE DISPÕEM, RESPECTIVAMENTE, SOBRE A CRIAÇÃO DE ESTAÇÕES ECOLOGICAS E AREAS DE PROTEÇÃO AMBIENTAL E SOBRE A POLITICA NACIONAL DO MEIO AMBIENTE, E DA OUTRAS PROVIDENCIAS."
 situacao: vigente
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
-regulamenta: ["[[lei-federal-6938-1981]]"]
+regulamenta: ["[[lei-federal-6938-1981]]", "[[lei-federal-6902-1981]]"]
 regulamentado_por: []
 altera: []
 alterado_por: []
