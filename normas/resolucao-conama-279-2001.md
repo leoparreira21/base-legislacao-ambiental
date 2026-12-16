@@ -8,14 +8,14 @@ ano: 2001
 data_assinatura: 2001-06-27
 ementa: "Estabelece procedimentos para o licenciamento ambiental simplificado de empreendimentos elétricos com pequeno potencial de impacto ambiental"
 situacao: vigente
-texto: "transcrição do PDF fornecido; relações conferidas no acervo em 2026-11-10"
+texto: compilado (atualizado até a Resolução CONAMA nº 462/2014)
 regulamenta: []
 regulamentado_por: []
 altera: []
-alterado_por: []
+alterado_por: ["[[resolucao-conama-462-2014]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[medida-provisoria-2152-2-2001]]", "[[resolucao-conama-1-1986]]", "[[resolucao-conama-237-1997]]", "[[resolucao-conama-279-2001-anexo1]]", "[[resolucao-conama-6-1987]]"]
+cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[medida-provisoria-2152-2-2001]]", "[[resolucao-conama-1-1986]]", "[[resolucao-conama-237-1997]]", "[[resolucao-conama-279-2001-anexo1]]", "[[resolucao-conama-6-1987]]", "[[resolucao-conama-462-2014]]"]
 tags: [geracao-energia, licenca-instalacao, licenciamento-ambiental, licenca-operacao, licenca-previa, outorga, prazo, recurso-hidrico, risco-ambiental]
 fonte: "PDF fornecido: conama 279 2001.pdf; coletânea Resoluções do CONAMA (publicação DOU indicada no documento)."
 anexos: ["[[resolucao-conama-279-2001-anexo1]]"]
@@ -53,9 +53,11 @@ Considerando que os procedimentos de licenciamento ambiental atuais são estabel
 
 - **Art. 1º, caput, inciso III** {#art1_cpt_inc3} Sistemas de transmissão de energia elétrica (linhas de transmissão e subestações);
 
-- **Art. 1º, caput, inciso IV** {#art1_cpt_inc4} Usinas Eólicas e outras fontes alternativas de energia.
+- **Art. 1º, caput, inciso IV** {#art1_cpt_inc4} #redacao-alterada Outras fontes alternativas de energia. *(Redação dada pela [[resolucao-conama-462-2014#art19_cpt_alt1|Resolução CONAMA nº 462/2014, art. 19]])*
 
-**Art. 1º, parágrafo único** {#art1_par1u} Para fins de aplicação desta Resolução, os sistemas associados serão analisados conjuntamente aos empreendimentos principais.
+**Art. 1º, § 1º** {#art1_par1} #redacao-alterada Para fins de aplicação desta Resolução, os sistemas associados serão analisados conjuntamente aos empreendimentos principais. *(Redação dada pela [[resolucao-conama-462-2014#art19_cpt_alt1|Resolução CONAMA nº 462/2014, art. 19]])*
+
+**Art. 1º, § 2º** {#art1_par2} #incluido As usinas eólicas serão reguladas por Resolução CONAMA específica. *(Incluído pela [[resolucao-conama-462-2014#art19_cpt_alt1|Resolução CONAMA nº 462/2014, art. 19]])*
 
 ###### Art. 2º {#art2}
 
@@ -177,6 +179,20 @@ JOSÉ SARNEY FILHO - Presidente do Conselho
 
 [[resolucao-conama-279-2001-anexo1|PROPOSTA DE CONTEÚDO MÍNIMO PARA O RELATÓRIO AMBIENTAL SIMPLIFICADO]]
 
+## Relação com outras normas {#relacao-outras-normas}
+
+Observações do conversor, sem efeito sobre o texto:
+
+- **Alteração pela [[resolucao-conama-462-2014|Resolução CONAMA 462/2014]].** O art. 19 da 462/2014 deu nova redação ao art. 1º: o inciso IV deixou de incluir as "Usinas Eólicas", o parágrafo único virou § 1º e foi acrescentado o § 2º, que remete as usinas eólicas a Resolução CONAMA específica (a própria 462/2014). O restante da 279/2001 continua como estava.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[resolucao-conama-462-2014|Resolução CONAMA nº 462/2014]] | [[#art1_cpt_inc4|Art. 1º, caput, inciso IV]] | Nova redação. Texto de 2001: "Usinas Eólicas e outras fontes alternativas de energia." |
+| [[resolucao-conama-462-2014|Resolução CONAMA nº 462/2014]] | [[#art1_par1|Art. 1º, § 1º]] | Nova redação (antigo parágrafo único, texto igual). |
+| [[resolucao-conama-462-2014|Resolução CONAMA nº 462/2014]] | [[#art1_par2|Art. 1º, § 2º]] | Acrescentado (usinas eólicas reguladas por Resolução CONAMA específica). |
+
 ## Notas de transcrição
 
 - Transcrição a partir do texto extraído do PDF fornecido. Cabeçalhos, rodapés e marcadores de página foram removidos; palavras partidas por mudança de linha/página foram reunidas. Grafia e redação originais preservadas.
@@ -184,3 +200,4 @@ JOSÉ SARNEY FILHO - Presidente do Conselho
 - Art. 14: preservado o trecho ‘um 1 ano’. A nota editorial 182 informa reedição da MP 2.152-2/2001 pela MP 2.198/2001; a nota 183 refere DOU 128-E, de 04/07/2001, p. 163.
 
 - Sobrescritos de ordinais nos rótulos foram representados por º. Notas editoriais da coletânea foram separadas do texto normativo.
+- **Compilação com a Resolução CONAMA 462/2014 (16/12/2026).** O texto de 2001 do inciso IV e do parágrafo único do art. 1º consta do Histórico; a nova redação foi tirada do art. 19 da 462/2014. O "§ 1º" substitui o antigo parágrafo único (o ID passou de `art1_par1u` para `art1_par1`; nenhuma norma da base o citava).

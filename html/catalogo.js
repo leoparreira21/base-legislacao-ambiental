@@ -28410,6 +28410,8 @@ window.CATALOGO_NORMAS = [
 "prazo": "",
 "recurso-hidrico": "",
 "risco-ambiental": "",
+"redacao-alterada": "art1_cpt_inc4",
+"incluido": "art1_par2",
 "relatório ambiental simplificado ras": "art2_cpt_inc1",
 "relatório de detalhamento dos programas ambientais": "art2_cpt_inc2",
 "reunião técnica informativa": "art2_cpt_inc3",
@@ -29728,6 +29730,22 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "resolucao-conama-462-2014",
+"norma": "Resolução CONAMA nº 462/2014",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2014,
+"ementa": "Estabelece procedimentos para o licenciamento ambiental de empreendimentos de geração de energia elétrica a partir de fonte eólica em superfície terrestre, altera o art. 1º da Resolução CONAMA n.º 279, de 27 de julho de 2001, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"empreendimento eólico": "art2_cpt_inc1",
+"microgerador eólico": "art2_cpt_inc2",
+"sistemas associados": "art2_cpt_inc3"
+}
 },
 {
 "arquivo": "resolucao-conama-469-2015",

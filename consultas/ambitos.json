@@ -1836,6 +1836,7 @@
   "resolucao-conama-459-2013": ["aquicultura", "parque aquicola", "piscicultura", "tanque rede", "especie exotica"],
   "resolucao-conama-491-2018": ["qualidade do ar", "padrao de qualidade do ar", "episodio critico", "poluicao do ar", "iqar", "indice de qualidade do ar", "material particulado", "nivel de atencao", "nivel de alerta", "nivel de emergencia"],
   "resolucao-conama-418-2009": ["inspecao veicular", "poluicao veicular", "veiculo automotor", "motociclo", "plano de controle de poluicao veicular", "pcpv", "opacidade", "ruido de veiculo", "emissao veicular"],
-  "resolucao-conama-435-2011": ["inspecao veicular", "motociclo", "poluicao veicular", "veiculo automotor"]
+  "resolucao-conama-435-2011": ["inspecao veicular", "motociclo", "poluicao veicular", "veiculo automotor"],
+  "resolucao-conama-462-2014": ["energia eolica", "usina eolica", "parque eolico", "complexo eolico", "aerogerador", "microgerador eolico", "geracao de energia eletrica"]
  }
 }

@@ -239,7 +239,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#educacao-ambiental` | 21 |
 | `#efluente` | 111 |
 | `#efluentes` | 1 |
-| `#eia-rima` | 2 |
+| `#eia-rima` | 4 |
 | `#eletroeletronico` | 3 |
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
@@ -253,6 +253,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#encerramento` | 28 |
 | `#encerramento-parcial` | 2 |
 | `#energia-eletrica` | 1 |
+| `#energia-eolica` | 3 |
 | `#ensaio` | 1 |
 | `#ensaio-percolacao` | 1 |
 | `#episodio-critico` | 5 |
@@ -316,7 +317,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#georreferenciamento` | 27 |
 | `#geotecnia` | 7 |
 | `#geracao-calor` | 2 |
-| `#geracao-energia` | 7 |
+| `#geracao-energia` | 8 |
 | `#gerador` | 10 |
 | `#gerenciamento` | 1 |
 | `#germoplasma` | 2 |
@@ -428,14 +429,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 51 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 317 |
+| `#licenciamento-ambiental` | 320 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 49 |
 | `#licenciamento-municipal` | 12 |
 | `#licenciamento-ordinario` | 1 |
 | `#licenciamento-previo` | 1 |
-| `#licenciamento-simplificado` | 2 |
+| `#licenciamento-simplificado` | 4 |
 | `#licenciamento-trifasico` | 18 |
 | `#licitacao` | 7 |
 | `#limite-tolerancia` | 1 |
