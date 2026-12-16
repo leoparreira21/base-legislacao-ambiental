@@ -9,7 +9,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#advertencia` | 5 |
 | `#aecr` | 1 |
 | `#aeroporto` | 11 |
-| `#agricultura-familiar` | 10 |
+| `#agricultura-familiar` | 11 |
 | `#agroindustria` | 1 |
 | `#agropecuaria` | 14 |
 | `#agrotoxico` | 34 |
@@ -34,7 +34,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#anvisa` | 4 |
 | `#apa` | 26 |
 | `#apicultura` | 1 |
-| `#app` | 121 |
+| `#app` | 122 |
 | `#apreensao` | 6 |
 | `#aquicultura` | 23 |
 | `#arborizacao-urbana` | 4 |
@@ -161,6 +161,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#compensacao-reserva-legal` | 8 |
 | `#compostagem` | 20 |
 | `#comprovante-destinacao` | 1 |
+| `#comunicacao-ambiental` | 1 |
 | `#comunidade-tradicional` | 17 |
 | `#concessao-florestal` | 1 |
 | `#concessao-uso` | 1 |
@@ -253,7 +254,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ecotoxicidade` | 1 |
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
-| `#educacao-ambiental` | 21 |
+| `#educacao-ambiental` | 22 |
 | `#efluente` | 112 |
 | `#efluentes` | 1 |
 | `#eia-rima` | 6 |
@@ -410,7 +411,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#instrucao-processual` | 1 |
 | `#integridade` | 1 |
 | `#interdicao` | 2 |
-| `#interesse-social` | 9 |
+| `#interesse-social` | 10 |
 | `#intertravamento` | 1 |
 | `#intimacao` | 1 |
 | `#invalidacao-ato` | 1 |
@@ -679,6 +680,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#potabilidade` | 9 |
 | `#potencial-poluidor` | 20 |
 | `#pousio` | 3 |
+| `#povos-e-comunidades-tradicionais` | 1 |
 | `#pra` | 8 |
 | `#prad` | 1 |
 | `#praia` | 1 |

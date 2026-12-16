@@ -29674,6 +29674,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-422-2010",
+"norma": "Resolução CONAMA nº 422/2010",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2010,
+"ementa": "Estabelece diretrizes para as campanhas, ações e projetos de Educação Ambiental, conforme Lei nº 9.795, de 27 de abril de 1999, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-424-2010",
 "norma": "Resolução CONAMA nº 424/2010",
 "tipo": "resolucao",
@@ -29681,6 +29693,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 2010,
 "ementa": "Revoga o parágrafo único do art. 16 da Resolução CONAMA nº 401/2008.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-425-2010",
+"norma": "Resolução CONAMA nº 425/2010",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2010,
+"ementa": "Dispõe sobre critérios para a caracterização de atividades e empreendimentos agropecuários sustentáveis do agricultor familiar, empreendedor rural familiar, e dos povos e comunidades tradicionais como de interesse social para fins de produção, intervenção e recuperação de Áreas de Preservação Permanente e outras de uso limitado.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
