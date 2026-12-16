@@ -718,7 +718,8 @@ def converter(item, forcar=False):
     # relações
     revoga = set()
     altera = set()
-    trecho_revoga = r'\brevoga(?:-se|m-se|das?|dos?|r|ndo)?\b(?:[^.;]|\.(?=\s*\d)|(?<=\bn)\.(?=[º°])){0,400}'
+    trecho_revoga = (r'\b(?:revoga(?:-se|m-se|das?|dos?|r|ndo)?|tornar?\s+sem\s+efeito)\b'
+                     r'(?:[^.;]|\.(?=\s*\d)|(?<=\bn)\.(?=[º°])){0,400}')
     data_lista = re.sub(r'\(\?P<[^>]+>', '(?:', DATA)
     item_lista = r'(?:n\.?[º°o]s?\.?\s*)?\d+' + data_lista
     for m in re.finditer(trecho_revoga, '\n'.join(corpo), re.I):

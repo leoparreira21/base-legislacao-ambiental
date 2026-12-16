@@ -22017,6 +22017,129 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-43-2015",
+"norma": "Portaria IAP nº 43/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Disciplina a cobrança de créditos em dívida ativa pelo IAP e os casos de dispensa de execução fiscal.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"divida-ativa": "",
+"multa": ""
+}
+},
+{
+"arquivo": "portaria-iap-44-2001",
+"norma": "Portaria IAP nº 44/2001",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2001,
+"ementa": "Restringe a pesca, as queimadas, o lazer aquático e a captação de água na área atingida pelo vazamento do oleoduto OLAPA.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iap-46-2001",
+"norma": "Portaria IAP nº 46/2001",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2001,
+"ementa": "Acidente ecológico causado pelo vazamento de óleo pela PETROBRÁS, no oleoduto OLAPA, estabelece Comissão Técnica.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"impacto-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-46-2008",
+"norma": "Portaria IAP nº 46/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Regulamentar e determinar o cumprimento de procedimentos internos relativos a Solicitação, Recebimento e uso de bens de consumo e permanentes por parte do IAP.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-46-2015",
+"norma": "Portaria IAP nº 46/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Institui os procedimentos para controle da exploração do Pinhão e define outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
+}
+},
+{
+"arquivo": "portaria-iap-46-2019",
+"norma": "Portaria IAP nº 46/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Tornar sem efeito a Portaria N. 305 de 18 de dezembro 2018.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-47-2006",
+"norma": "Portaria IAP nº 47/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Suspender a emissão de Autorizações Florestais, emitidas pelo Escritório Regional de Pato Branco, por um prazo indeterminado.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-47-2012",
+"norma": "Portaria IAP nº 47/2012",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2012,
+"ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
+}
+},
+{
+"arquivo": "portaria-iap-48-2004",
+"norma": "Portaria IAP nº 48/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Proíbe prazo indeterminado, concessão de autorização para novas construções na Ilha do Mel; permitir-se-á somente reforma das edificações nas ocupações regulares e fica revogada Portaria IAP n° 145/2003.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
 "arquivo": "portaria-iap-48-2011",
 "norma": "Portaria IAP nº 48/2011",
 "tipo": "portaria",
@@ -22029,6 +22152,105 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "especie-ameacada": "",
 "semente": ""
+}
+},
+{
+"arquivo": "portaria-iap-49-2002",
+"norma": "Portaria IAP nº 49/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Revoga Portaria IAP nº 037/2001.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-49-2004",
+"norma": "Portaria IAP nº 49/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Procedimentos para pedido de informação de corte e informação de desbaste, para imóveis rurais nos municípios de Tijucas do Sul, Itaperuçu, Cerro Azul, Tunas do Paraná, Adrianópolis, Rio Branco do Sul, e Dr. Ulisses.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-49-2005",
+"norma": "Portaria IAP nº 49/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Súmula: Determina a realização de Auditoria Ambiental Compulsória, até 30 de junho de 2005, pelas empresas e empreendimentos enquadrados nas tipologias listadas no Anexo I, em cumprimento a Lei No. 13. 448/02 e Decreto No. 2.076/03.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auditoria": ""
+}
+},
+{
+"arquivo": "portaria-iap-49-2015",
+"norma": "Portaria IAP nº 49/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Cancela licença de operação para atividade de logística e armazenamento de fertilizantes.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-5-2002",
+"norma": "Portaria IAP nº 5/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Institui zoneamento ambiental e define diretrizes normas e critérios de licenciamento para uso e ocupação do solo da área de entorno do reservatório da UHE Capivara.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-50-2006",
+"norma": "Portaria IAP nº 50/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Suspender de imediato a emissão de licenças para aproveitamento de material lenhoso.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"lenha": ""
+}
+},
+{
+"arquivo": "portaria-iap-50-2007",
+"norma": "Portaria IAP nº 50/2007",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2007,
+"ementa": "Proibir terminantemente o abate de Pinheiros adultos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
 }
 },
 {
@@ -22049,6 +22271,63 @@ window.CATALOGO_NORMAS = [
 "licenca-operacao": "",
 "prazo": "",
 "renovacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-51-2014",
+"norma": "Portaria IAP nº 51/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Substitui o mapa de zoneamento do entorno dos reservatórios das UHEs Canoas I e II.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-52-2003",
+"norma": "Portaria IAP nº 52/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Suspende a emissão de Licença Ambiental Prévia (LP), de Instalação (LI) e de Operação (LO) pelo IAP, inclusive Escritórios Regionais, por prazo indeterminado, e, revoga Portaria IAP nº 028/2003.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iap-52-2006",
+"norma": "Portaria IAP nº 52/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Suspender por prazo indeterminado e emissão de Licenças Ambientais de Corte.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-54-2008",
+"norma": "Portaria IAP nº 54/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": ""
 }
 },
 {

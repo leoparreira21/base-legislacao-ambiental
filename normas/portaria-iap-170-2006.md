@@ -13,10 +13,11 @@ ementa: "Institui o Zoneamento Ambiental e define normas e critérios de licenci
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: []
+texto: compilado (atualizado até portaria-iap-51-2014)
+alterado_por: ["[[portaria-iap-51-2014]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-6766-1979]]", "[[lei-federal-9785-1999]]", "[[portaria-iap-188-2004]]", "[[resolucao-conama-302-2002]]"]
+cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-387-1999]]", "[[decreto-estadual-48-2003]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-6766-1979]]", "[[lei-federal-9785-1999]]", "[[portaria-iap-188-2004]]", "[[portaria-iap-51-2014]]", "[[resolucao-conama-302-2002]]"]
 tags: [licenciamento-ambiental, reservatorio, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1712); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -229,11 +230,19 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1712); texto digitado n
 
 **Texto pendente de conferência** #anexo-pendente
 
+*(Substituído pelo art. 1º da [[portaria-iap-51-2014#art1]].)*
+
 ## Relação com outras normas {#relacao-outras-normas}
 
 Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
+
+## Histórico de alterações {#historico-alteracoes}
+
+| Norma | Dispositivo | Alteração |
+|---|---|---|
+| [[portaria-iap-51-2014#art1]] | Anexo III | Substituição do mapa de zoneamento, pendente de transcrição |
 
 ## Notas de transcrição {#notas-transcricao}
 

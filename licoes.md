@@ -809,3 +809,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - A edição nº 8421 do Diário Oficial, p. 32, confirma os arts. 1º a 3º da Portaria IAP 33/2011 e a publicação em 10/03/2011. Os ordinais da ficha aparecem como zero. O art. 1º suspende a vigência, efeito registrado no histórico das Portarias 210/2008 e 211/2008.
 - A 34/2005 altera os arts. 14 e 27 da Portaria IAP 233/2004. A ficha coloca as duas redações na mesma citação. Os textos foram compilados com seus respectivos identificadores, incluindo o § 2º do art. 27.
 - As diretrizes de avicultura da 31/2008 e de transbordo da 35/2012 foram separadas em arquivos próprios. Os planos da Ilha do Mel da 318/2013 e o cadastro de visitantes da 4/2006 requerem conferência nos originais.
+
+## Lote cx-021 do SIA
+
+- O conversor passou a detectar a fórmula “tornar sem efeito” quando o comando identifica a norma atingida. Na Portaria IAP 46/2019, o art. 1º torna sem efeito a Portaria 305/2018.
+- O relatório pode indicar anexo ausente quando os anexos de tabelas ou formulários foram unidos às assinaturas. Na Portaria IAP 49/2005, foram separados os onze anexos de auditoria. Na Portaria 5/2002, foram reconstituídos os quadros I e II e marcado o mapa III como pendente.
+- A Portaria IAP 51/2014 identifica o mapa do Anexo III da Portaria 170/2006, mas remete ao art. 2º. O art. 3º, § 1º, é o que remete ao mapa nessa portaria. A compilação registra a substituição e preserva a pendência cartográfica.
+- A Portaria IAP 46/2015 fixa 1º de abril para o pinhão e revoga expressamente a Portaria 59/2014. Foram sinalizadas para conferência as portarias que adotavam 15 de abril.

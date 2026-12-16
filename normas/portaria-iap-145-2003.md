@@ -25,7 +25,7 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=570); texto digitado no
 
 > **Ementa:** Ilha do Mel, suspende pelo prazo de 180 dias a concessão de autorizações para novas obras de construções.
 
-> **Situação:** Revogada por [[portaria-iap-48-2004]], segundo a ficha do SIA.
+> **Situação:** Revogada por [[portaria-iap-48-2004#art5]], segundo a ficha do SIA.
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Ambiental do Paraná - IAP, no uso das atribuições legais que lhe são conferidas pela [[lei-estadual-10066-1992|Lei nº 10.066, de 27 de julho de 1992]] e seu regulamento aprovado pelo [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]], [[lei-estadual-11352-1996|Lei nº 11.352, de 13 de fevereiro de 1996]] e [[lei-estadual-13425-2002|Lei nº 13.425, de 07 de janeiro de 2002]], combinado com o [[decreto-estadual-48-2003|Decreto nº 048, de 02 de janeiro de 2003]]:
 
