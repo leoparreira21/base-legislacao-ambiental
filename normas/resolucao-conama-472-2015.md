@@ -209,6 +209,7 @@ Observações do conversor, sem efeito sobre o texto:
 - **Remissões a normas fora da base:** Lei 6.938/1981 (preâmbulo; na base) e Decreto nº 8.127/2013 (Plano Nacional de Contingência, art. 29; fora da base).
 - **Vigência diferida já ocorrida.** Os prazos do [[#art14|art. 14]] (90 dias para a instrução normativa), do [[#art15|art. 15]] (15 dias após a aplicação) e do [[#art16|art. 16]] (90 dias após o monitoramento) contam de eventos, e o do art. 14 venceu em 2016.
 - O portal não anota revogação nem alteração da resolução.
+- **Técnica complementar.** A [[resolucao-conama-482-2017]] regula outra técnica de resposta a incidentes de poluição por óleo no mar, a queima controlada emergencial, com árvore de decisão própria.
 
 ## Notas de transcrição {#notas-transcricao}
 

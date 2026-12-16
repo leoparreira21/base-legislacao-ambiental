@@ -30131,6 +30131,37 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-482-2017",
+"norma": "Resolução CONAMA nº 482/2017",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2017,
+"ementa": "Dispõe sobre a utilização da técnica de queima controlada emergencial como ação de resposta a incidentes de poluição por óleo no mar.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"ação de resposta": "art2_cpt_inc1",
+"áreas ambientalmente sensíveis": "art2_cpt_inc2",
+"árvore de decisão": "art2_cpt_inc3",
+"descarga": "art2_cpt_inc4",
+"descarga contínua com volume relevante": "art2_cpt_inc5",
+"estudo de dispersão atmosférica – eda": "art2_cpt_inc6",
+"incidente de poluição por óleo": "art2_cpt_inc7",
+"incidente de poluição por óleo de significância nacional": "art2_cpt_inc8",
+"intemperização do óleo": "art2_cpt_inc9",
+"material particulado mp10": "art2_cpt_inc10",
+"material particulado mp2,5": "art2_cpt_inc11",
+"observador de bordo": "art2_cpt_inc12",
+"óleo": "art2_cpt_inc13",
+"plano de área - pa": "art2_cpt_inc14",
+"plano de emergência individual - pei": "art2_cpt_inc15",
+"pluma": "art2_cpt_inc17",
+"queima controlada": "art2_cpt_inc18",
+"respondedor": "art2_cpt_inc19"
+}
+},
+{
 "arquivo": "resolucao-conama-484-2018",
 "norma": "Resolução CONAMA nº 484/2018",
 "tipo": "resolucao",

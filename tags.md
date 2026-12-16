@@ -5,7 +5,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | Tag | Normas que usam |
 |---|---|
 | `#abastecimento` | 27 |
-| `#acidente-ambiental` | 3 |
+| `#acidente-ambiental` | 4 |
 | `#advertencia` | 5 |
 | `#aecr` | 1 |
 | `#aeroporto` | 11 |
@@ -544,7 +544,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#od` | 1 |
 | `#odor` | 18 |
 | `#ogm` | 3 |
-| `#oleo` | 7 |
+| `#oleo` | 10 |
 | `#oleo-combustivel` | 1 |
 | `#oleo-comestivel` | 1 |
 | `#oleo-diesel` | 1 |
@@ -609,7 +609,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pesquisa-cientifica` | 3 |
 | `#pesquisa-mineral` | 5 |
 | `#pesquisa-sismica` | 1 |
-| `#petroleo` | 10 |
+| `#petroleo` | 11 |
 | `#petroleo-gas` | 3 |
 | `#pev` | 4 |
 | `#pfnm` | 1 |
@@ -628,7 +628,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#plano-de-acao` | 1 |
 | `#plano-de-contingencia` | 1 |
 | `#plano-de-desativacao` | 1 |
-| `#plano-de-emergencia` | 5 |
+| `#plano-de-emergencia` | 6 |
 | `#plano-diretor` | 11 |
 | `#plano-encerramento` | 3 |
 | `#plano-estadual-residuos-solidos` | 3 |
@@ -660,7 +660,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#politica-nacional-do-meio-ambiente` | 1 |
 | `#poluente-organico-persistente` | 2 |
 | `#poluicao` | 2 |
-| `#poluicao-por-oleo` | 6 |
+| `#poluicao-por-oleo` | 9 |
 | `#poluicao-sonora` | 20 |
 | `#poluicao-veicular` | 3 |
 | `#ponto-abastecimento` | 1 |
@@ -721,11 +721,11 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#publicidade` | 4 |
 | `#qualidade-ar` | 10 |
 | `#qualidade-da-agua` | 2 |
-| `#qualidade-do-ar` | 1 |
+| `#qualidade-do-ar` | 3 |
 | `#qualidade-solo` | 3 |
 | `#qualificacao` | 1 |
 | `#queima-ceu-aberto` | 7 |
-| `#queima-controlada` | 4 |
+| `#queima-controlada` | 7 |
 | `#queimada` | 1 |
 | `#radiografia-industrial` | 1 |
 | `#radioisotopo` | 2 |
@@ -947,6 +947,6 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#vrq` | 1 |
 | `#xisto` | 1 |
 | `#zona-amortecimento` | 17 |
-| `#zona-costeira` | 12 |
+| `#zona-costeira` | 13 |
 | `#zona-de-mistura` | 1 |
 | `#zoneamento` | 69 |

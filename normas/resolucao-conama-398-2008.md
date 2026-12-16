@@ -262,6 +262,7 @@ Observações do conversor, sem efeito sobre o texto:
 - **Remissões a normas fora da base:** Portaria nº 168/2005 (Regimento Interno do CONAMA, preâmbulo), Decreto nº 2.870/1998 (Convenção sobre Preparo, Resposta e Cooperação em Caso de Poluição por Óleo, preâmbulo), Resolução CONAMA 269/2000 (dispersantes químicos; Anexo I, item 3.5.6, e Anexo III, item 2.3), Decreto nº 2.508/1998 (Convenção MARPOL e SOPEP; Anexo III, item 3), portarias da ANP e o SINDEC (Anexo I, item 3.5.12).
 - **Plano de área.** O [[#art1_par2|art. 1º, § 2º]] e o [[#art5_cpt_inc5|art. 5º, V]] exigem integração com o Plano de Área; a norma não o regula, e ele só é definido no [[#art2_cpt_inc21|art. 2º, XXI]].
 - O portal não anota revogação nem alteração da resolução.
+- **Técnica complementar.** A [[resolucao-conama-482-2017]] só admite a queima controlada emergencial se ela constar do PEI ou do PA, e fixa no Anexo I o conteúdo mínimo dessas informações técnicas.
 
 ## Notas de transcrição {#notas-transcricao}
 
