@@ -140,7 +140,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#comercio` | 3 |
 | `#compactacao-solo` | 3 |
 | `#compensacao` | 32 |
-| `#compensacao-ambiental` | 2 |
+| `#compensacao-ambiental` | 4 |
 | `#compensacao-reserva-legal` | 8 |
 | `#compostagem` | 20 |
 | `#comprovante-destinacao` | 1 |
@@ -224,6 +224,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#edificacao-rural` | 2 |
 | `#educacao-ambiental` | 20 |
 | `#efluente` | 105 |
+| `#eia-rima` | 1 |
 | `#eletroeletronico` | 3 |
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
@@ -269,7 +270,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fiscalizacao` | 76 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
-| `#flora` | 49 |
+| `#flora` | 50 |
 | `#floresta-plantada` | 10 |
 | `#fonte-existente` | 1 |
 | `#fonte-fixa` | 5 |
@@ -336,7 +337,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#industria-farmaceutica` | 2 |
 | `#industria-fumo` | 5 |
 | `#industria-grafica` | 2 |
-| `#industria-madeira` | 14 |
+| `#industria-madeira` | 15 |
 | `#industria-material-transporte` | 5 |
 | `#industria-mecanica` | 5 |
 | `#industria-metalurgica` | 9 |
@@ -400,9 +401,9 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 50 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 261 |
+| `#licenciamento-ambiental` | 263 |
 | `#licenciamento-bifasico` | 11 |
-| `#licenciamento-federal` | 1 |
+| `#licenciamento-federal` | 3 |
 | `#licenciamento-monofasico` | 49 |
 | `#licenciamento-municipal` | 12 |
 | `#licenciamento-previo` | 1 |
@@ -728,7 +729,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#siacr` | 1 |
 | `#sicar` | 6 |
 | `#siderurgia` | 1 |
-| `#sinaflor` | 22 |
+| `#sinaflor` | 23 |
 | `#sinalizacao-seguranca` | 3 |
 | `#singreh` | 2 |
 | `#sinima` | 2 |
@@ -810,7 +811,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#turbina-gas` | 1 |
 | `#turismo` | 6 |
 | `#ugl` | 6 |
-| `#unidade-conservacao` | 179 |
+| `#unidade-conservacao` | 180 |
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 8 |
 | `#uso-agricola-efluente` | 5 |

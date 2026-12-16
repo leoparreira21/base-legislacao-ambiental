@@ -9066,6 +9066,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-11-2013",
+"norma": "Instrução Normativa IBAMA nº 11/2013",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2013,
+"ementa": "Altera a Instrução Normativa nº 08/2011, que regulamenta, no âmbito do IBAMA, o procedimento para a Compensação Ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-12-2021",
 "norma": "Instrução Normativa Ibama nº 12/2021",
 "tipo": "instrucao-normativa",
@@ -9301,6 +9313,20 @@ window.CATALOGO_NORMAS = [
 "especie-ameacada": "",
 "inventario-florestal": "",
 "alteracao": ""
+}
+},
+{
+"arquivo": "instrucao-normativa-ibama-8-2011",
+"norma": "Instrução Normativa IBAMA nº 8/2011",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2011,
+"ementa": "Regulamenta, no âmbito do IBAMA, o procedimento da Compensação Ambiental, conforme disposto nos Decretos nº 4.340, de 22 de agosto de 2002, com as alterações introduzidas pelo Decreto 6.848, de 14 de maio de 2009.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art9_par1"
 }
 },
 {
