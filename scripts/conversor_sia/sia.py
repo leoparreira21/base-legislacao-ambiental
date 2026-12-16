@@ -404,6 +404,11 @@ def preparar_corpo(corpo, notas):
         if re.match(r'^Art\.[º°]\s*(?=\d)', l, re.I):
             l = re.sub(r'^Art\.[º°]\s*', 'Art. ', l, flags=re.I)
             notas.append('O ordinal deslocado para depois de “Art.” foi retirado do rótulo.')
+        l, ajustou_paragrafo = re.subn(r'^§[º°]\s*(\d+)\.?\s*', r'§ \1º ', l)
+        if ajustou_paragrafo:
+            nota_paragrafo = 'O ordinal deslocado para depois do símbolo de parágrafo foi recolocado após o número.'
+            if nota_paragrafo not in notas:
+                notas.append(nota_paragrafo)
         l, ajustou_ordinal = re.subn(r'^(Art(?:igo)?\.?\s*[1-9])œ\.?(?:\s*[-–])?\s*', r'\1º ', l, flags=re.I)
         if ajustou_ordinal:
             nota_ordinal = 'O caractere “œ” depois do número de artigo foi tratado como ordinal.'
@@ -466,7 +471,21 @@ def preparar_corpo(corpo, notas):
             juntas += 1
         else:
             unidas.append(l)
-    for l in unidas:
+    # A sequência A., B., C. é alfabética; C. isolado pode ser inciso romano.
+    marcador_alfabetico = re.compile(r'^([A-Z])\.\s+')
+    proxima_letra = None
+    ali_maiuscula = 0
+    for i, l in enumerate(unidas):
+        m = marcador_alfabetico.match(l)
+        if (m and m[1] == 'A' and i + 1 < len(unidas)
+                and unidas[i + 1].startswith('B. ')):
+            proxima_letra = 'A'
+        if m and m[1] == proxima_letra:
+            proxima_letra = chr(ord(m[1]) + 1)
+            l = m[1].lower() + ') ' + l[m.end():]
+            ali_maiuscula += 1
+        else:
+            proxima_letra = None
         l = re.sub(r'^Art\.\s*[–—-]\s*(?=\d)', 'Art. ', l)
         l = re.sub(r'^§\s*(?=Par[áa]grafo\s+[úu]nico\b)', '', l, flags=re.I)
         l = re.sub(r'^Par[áa]grafo\s+(\d+)\s*[º°o]?\s*[.–—:-]?\s*', r'§ \1º ', l, flags=re.I)
@@ -529,6 +548,8 @@ def preparar_corpo(corpo, notas):
         notas.append(f'{juntas} linha(s) do SIA partidas no meio da frase foram unidas ao parágrafo anterior.')
     if ali_ponto:
         notas.append(f'Alíneas grafadas "a." no SIA ({ali_ponto}): o rótulo usa "alínea \\"a\\"".')
+    if ali_maiuscula:
+        notas.append(f'Alíneas grafadas em sequência “A., B., C.” no SIA ({ali_maiuscula}): o rótulo usa letras minúsculas.')
     if sem_art:
         notas.append(f'Artigos grafados "Art N" (sem ponto) no SIA ({sem_art}): o rótulo usa "Art. Nº".')
     return out

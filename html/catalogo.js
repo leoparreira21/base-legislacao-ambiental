@@ -25351,6 +25351,38 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-273-2026",
+"norma": "Portaria IAT nº 273/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Disciplina a conversão em advertência de autos de infração lavrados na operação Água Controlada.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auto-infracao": "",
+"fiscalizacao": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-278-2022",
+"norma": "Portaria IAT nº 278/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Aprova o PACUERA da Usina Hidrelétrica Baixo Iguaçu e disciplina o uso do entorno do reservatório.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
 "arquivo": "portaria-iat-28-2023",
 "norma": "Portaria IAT nº 28/2023",
 "tipo": "portaria",
@@ -25364,6 +25396,82 @@ window.CATALOGO_NORMAS = [
 "autorizacao-ambiental": "",
 "fauna": "",
 "licenciamento-ambiental": ""
+}
+},
+{
+"arquivo": "portaria-iat-28-2025",
+"norma": "Portaria IAT nº 28/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Retifica os Anexos I, II e III da Portaria IAT nº 615/2024, relativos ao programa Investe Parques.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-284-2023",
+"norma": "Portaria IAT nº 284/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Alterar o Manual Técnico de Outorgas",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-286-2023",
+"norma": "Portaria IAT nº 286/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Aprova o PACUERA da Usina Hidrelétrica Governador Parigot de Souza e disciplina o uso do entorno do reservatório.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"pacuera": "",
+"reservatorio": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iat-286-2024",
+"norma": "Portaria IAT nº 286/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Determina prazos para a frequência de envio de determinadas condicionantes nas Portarias e Declarações de Uso de Recursos Hídricos",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"condicionante": "",
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-29-2022",
+"norma": "Portaria IAT nº 29/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Regulamentar normas e procedimentos para cadastramento e autorização de empresas prestadoras de serviços de atividades de turismo de aventura e ecoturismo nas unidades de conservação estaduais do IAT",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"turismo": "",
+"unidade-conservacao": ""
 }
 },
 {
@@ -25383,6 +25491,164 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-29-2025",
+"norma": "Portaria IAT nº 29/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Aprova o cronograma do Plano de Ação para procedimentos contábeis patrimoniais no IAT.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iat-290-2025",
+"norma": "Portaria IAT nº 290/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Declara área crítica quanto ao uso de águas subterrâneas em Engenheiro Beltrão.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agua-subterranea": "",
+"area-contaminada": "",
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-291-2025",
+"norma": "Portaria IAT nº 291/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Estabelece critérios para doação e transferência de sementes e mudas",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"restauracao-ecologica": "",
+"vegetacao-nativa": ""
+}
+},
+{
+"arquivo": "portaria-iat-294-2021",
+"norma": "Portaria IAT nº 294/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Aprovar o Manual de Fiscalização Ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-295-2024",
+"norma": "Portaria IAT nº 295/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa os integrantes e o apoio técnico da Câmara Técnica de Gerenciamento de Áreas Contaminadas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"area-contaminada": ""
+}
+},
+{
+"arquivo": "portaria-iat-297-2022",
+"norma": "Portaria IAT nº 297/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Encerramento da ação discriminatória administrativa Imóvel Campo Alto.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"regularizacao-fundiaria": ""
+}
+},
+{
+"arquivo": "portaria-iat-297-2023",
+"norma": "Portaria IAT nº 297/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece critérios e procedimentos para o requerimento de Uso Alternativo do Solo",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"inventario-florestal": "",
+"supressao-vegetacao": "",
+"uso-alternativo-solo": ""
+}
+},
+{
+"arquivo": "portaria-iat-298-2022",
+"norma": "Portaria IAT nº 298/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Encerramento da Ação Discriminatória Administrativa Imóvel Gleba Javacaem.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"regularizacao-fundiaria": ""
+}
+},
+{
+"arquivo": "portaria-iat-298-2023",
+"norma": "Portaria IAT nº 298/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Estabelece no âmbito da Operação Percola a inclusão do EIA/RIMA para ampliação de Aterros Sanitários",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aterro-sanitario": "",
+"eia-rima": "",
+"residuo-solido-urbano": ""
+}
+},
+{
+"arquivo": "portaria-iat-299-2022",
+"norma": "Portaria IAT nº 299/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Encerramento Ação Discriminatória Administrativa Imóvel Poço Grande.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"regularizacao-fundiaria": ""
+}
+},
+{
+"arquivo": "portaria-iat-299-2025",
+"norma": "Portaria IAT nº 299/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Aprova o Relatório de Cálculo de Área dos Municípios do Estado do Paraná",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-iat-300-2022",
 "norma": "Portaria IAT nº 300/2022",
 "tipo": "portaria",
@@ -25396,6 +25662,37 @@ window.CATALOGO_NORMAS = [
 "autorizacao-florestal": "",
 "flora": "",
 "supressao-vegetacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-308-2026",
+"norma": "Portaria IAT nº 308/2026",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Fica instituída a Câmara Técnica de Resíduos, vinculada à Divisão de Licenciamento de Atividades Poluidoras.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-ambiental": "",
+"residuo-solido": ""
+}
+},
+{
+"arquivo": "portaria-iat-31-2022",
+"norma": "Portaria IAT nº 31/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Declarar como Área Crítica quanto a uso de recursos hídricos porção de córrego no município de Três Barras.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"efluente": "",
+"outorga": "",
+"recursos-hidricos": ""
 }
 },
 {
@@ -25527,7 +25824,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra – IAT",
 "ano": 2020,
 "ementa": "Normativas referentes à doação de mudas nativas proveniente dos viveiros do Instituto Água e Terra priorizando atendimento ao Programa de Regularização Ambiental e ao Paraná Mais Verde.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "restauracao-ecologica": "",

@@ -883,3 +883,10 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - Os anexos dos PACUERAs da PCH Bela Vista e da UHE Santa Clara traziam endereços da pasta antiga. Os nove caminhos públicos atuais foram conferidos. O art. 16 da Portaria 263/2026 enumera três anexos, embora a publicação ofereça também o arquivo vetorial de autossalvamento como Anexo IV.
 - Os anexos da Portaria IAT 273/2025 foram separados em duas diretrizes de estudo. A extração do SIA coincide com o PDF oficial depois de reunir as linhas partidas e retirar o rodapé repetido.
 - As tabelas de espécies das Portarias IAT 258/2023 e 259/2023 e o cronograma da Portaria 27/2025 foram conferidos nas páginas renderizadas das publicações oficiais.
+
+## Lote cx-031 (portarias IAT)
+
+- O SIA publicou parágrafos como “§º 1” na Portaria IAT 273/2026. O conversor agora normaliza essa grafia antes de estruturar os dispositivos, preservando a numeração e os IDs dos §§ 1º a 3º.
+- A sequência de alíneas maiúsculas “A., B., C.” passa a ser interpretada como lista alfabética quando começa com A. e B. consecutivos. Isso evita que C. seja interpretado como inciso cem, como ocorria na Portaria IAT 291/2025.
+- Formulários que contêm artigos internos podem interferir na leitura do corpo da portaria. Neste lote a revisão separou os modelos das regras do Manual Técnico de Outorgas e do credenciamento para turismo. A Portaria IAT 284/2023 anuncia uma inclusão sem seção correspondente no Anexo I da ficha, registrada para cotejo.
+- As planilhas anexas e os termos de referência do uso alternativo do solo foram tratados a partir dos arquivos oficiais. Em caso de endereço legado do IAT, conferir se a página intermediária realmente contém o arquivo. Na Portaria IAT 286/2023 o site lista o shapefile do Anexo VI sem link de download e o art. 17 cita um Anexo VII ausente da relação.
