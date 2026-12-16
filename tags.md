@@ -234,6 +234,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#dominio-uniao` | 3 |
 | `#dragagem` | 3 |
 | `#drenagem` | 2 |
+| `#durabilidade` | 1 |
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
 | `#educacao-ambiental` | 21 |
@@ -244,12 +245,13 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 71 |
+| `#emissao-atmosferica` | 74 |
 | `#emissao-evaporativa` | 2 |
 | `#emissario-submarino` | 1 |
 | `#emolumento` | 1 |
 | `#empreendimento-imobiliario` | 11 |
 | `#empreendimento-rodoviario` | 15 |
+| `#encarrocamento` | 1 |
 | `#encerramento` | 28 |
 | `#encerramento-parcial` | 2 |
 | `#energia-eletrica` | 1 |
@@ -282,6 +284,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#evento-hidrologico-critico` | 3 |
 | `#expansao-urbana` | 3 |
 | `#fabricante` | 9 |
+| `#fator-deterioracao` | 1 |
 | `#fauna` | 89 |
 | `#fauna-marinha` | 1 |
 | `#faxinal` | 2 |
@@ -296,7 +299,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#florestas-publicas` | 1 |
 | `#fonte-existente` | 1 |
 | `#fonte-fixa` | 6 |
-| `#fonte-movel` | 8 |
+| `#fonte-movel` | 12 |
 | `#fonte-radioativa` | 1 |
 | `#formas-jovens` | 3 |
 | `#forno` | 1 |
@@ -468,7 +471,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#mata-atlantica` | 26 |
 | `#materia-prima-florestal` | 6 |
 | `#materiais-sedimentaveis` | 5 |
-| `#material-particulado` | 7 |
+| `#material-particulado` | 8 |
 | `#material-radioativo` | 1 |
 | `#material-radioativo-natural` | 1 |
 | `#mce` | 13 |
@@ -503,6 +506,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#monitoramento-preventivo` | 2 |
 | `#motivacao` | 1 |
 | `#motociclo` | 1 |
+| `#motor-diesel` | 1 |
 | `#motor-estacionario` | 1 |
 | `#motosserra` | 1 |
 | `#movimentacao-solo` | 15 |
@@ -531,6 +535,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#oleo-soja` | 1 |
 | `#oleos-graxas` | 6 |
 | `#olfatometria` | 1 |
+| `#opacidade` | 1 |
 | `#operacao-urbana-consorciada` | 1 |
 | `#operador-checkout` | 1 |
 | `#orgao-ambiental-capacitado` | 2 |
@@ -544,7 +549,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pacuera` | 7 |
 | `#padrao-condicionamento` | 1 |
 | `#padrao-de-emissao` | 2 |
-| `#padrao-emissao` | 12 |
+| `#padrao-emissao` | 15 |
 | `#padrao-intermediario` | 1 |
 | `#padrao-lancamento` | 13 |
 | `#padrao-qualidade` | 14 |
@@ -637,7 +642,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#politica-nacional-do-meio-ambiente` | 1 |
 | `#poluente-organico-persistente` | 2 |
 | `#poluicao` | 2 |
-| `#poluicao-sonora` | 19 |
+| `#poluicao-sonora` | 20 |
 | `#poluicao-veicular` | 2 |
 | `#ponto-abastecimento` | 1 |
 | `#pop` | 2 |
@@ -662,7 +667,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#processo-industrial` | 2 |
 | `#processo-produtivo` | 1 |
 | `#processo-termico` | 1 |
-| `#proconve` | 1 |
+| `#proconve` | 5 |
 | `#procuracao` | 16 |
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 2 |
@@ -768,7 +773,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#risco-ambiental` | 14 |
 | `#rotulagem` | 1 |
 | `#rppn` | 5 |
-| `#ruido` | 13 |
+| `#ruido` | 14 |
 | `#sancao` | 94 |
 | `#saneamento` | 36 |
 | `#saneante-desinfestante` | 1 |
@@ -900,6 +905,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#vaso-pressao` | 1 |
 | `#vazao` | 15 |
 | `#vegetacao-nativa` | 46 |
+| `#veiculo-leve` | 2 |
 | `#veterinario` | 1 |
 | `#vetor` | 17 |
 | `#via-urbana` | 2 |

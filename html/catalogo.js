@@ -28096,6 +28096,34 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-14-1995",
+"norma": "Resolução CONAMA nº 14/1995",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1995,
+"ementa": "Estabelece prazo para os fabricantes de veículos automotores leves de passageiros equipados com motor de ciclo Otto apresentarem ao IBAMA um programa trienal para a execução de ensaios de durabilidade por agrupamento de motores.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"incluido": "art2_par1"
+}
+},
+{
+"arquivo": "resolucao-conama-15-1995",
+"norma": "Resolução CONAMA nº 15/1995",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1995,
+"ementa": "Dispõe sobre a nova classificação dos veículos automotores para o controle da emissão veicular de gases, material particulado e evaporativo, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art5_par2"
+}
+},
+{
 "arquivo": "resolucao-conama-16-1993",
 "norma": "Resolução CONAMA nº 16/1993",
 "tipo": "resolucao",
@@ -28103,6 +28131,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1993,
 "ementa": "Dispõe sobre a obrigatoriedade de licenciamento ambiental para as especificações, fabricação, comercialização, e distribuição de novos combustíveis, e da outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-16-1995",
+"norma": "Resolução CONAMA nº 16/1995",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1995,
+"ementa": "Dispõe sobre os limites máximos de emissão de poluentes para os motores destinados a veículos pesados novos, nacionais e importados, e determina a homologação e certificação de veículos novos do ciclo Diesel quanto ao índice de fumaça em aceleração livre.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -28127,6 +28167,18 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1989,
 "ementa": "Dispõe sobre a destinação de produtos e subprodutos não comestíveis de animais silvestres apreendidos pelo IBAMA.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-17-1995",
+"norma": "Resolução CONAMA nº 17/1995",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1995,
+"ementa": "Dispõe sobre os limites máximos de ruído para veículos de passageiros ou modificados.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
