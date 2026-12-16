@@ -947,3 +947,5 @@ Ajustes sugeridos para as habilidades que ficam fora do repositório. Remova o i
 - **`gerar_html.py` reescreve sempre as páginas `instrucao-normativa-iat-21/28/33/41-2025`** sem mudança de conteúdo (nenhuma cita as normas do lote). Descartar com `git checkout --` junto com as demais páginas não afetadas.
 - **A ementa de uma norma alterada pela alteradora também muda em `consultas/uso-normas.csv`.** O CSV tem BOM: reescrever em binário ou com `newline=''` e `utf-8` preservando o primeiro byte.
 
+
+- **Anexo em lista com colunas quebradas no PDF (CONAMA 499/2020, Anexos I e III).** Valor de célula compartilhado entre linhas (PCDF/PCDD; os quatro éteres bromodifenílicos) vem uma vez só no texto extraído: repetir o valor em cada linha e conferir na imagem da página. Remissão "ANEXO / III." partida em duas linhas pelo PDF vira item solto: reunir antes de converter.
