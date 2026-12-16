@@ -78,7 +78,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#auto-infracao` | 16 |
 | `#autodiagnose` | 6 |
 | `#automonitoramento` | 30 |
-| `#autorizacao-ambiental` | 96 |
+| `#autorizacao-ambiental` | 97 |
 | `#autorizacao-florestal` | 66 |
 | `#autorizacao-supressao` | 1 |
 | `#avaliacao-ambiental-estrategica` | 2 |
@@ -132,7 +132,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#certidao-negativa-debito` | 2 |
 | `#chamine` | 5 |
 | `#chumbo` | 6 |
-| `#cianobacteria` | 5 |
+| `#cianobacteria` | 6 |
 | `#cimento` | 4 |
 | `#cipa` | 1 |
 | `#cites` | 1 |
@@ -175,13 +175,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#conteiner` | 2 |
 | `#contratacao-terceiro` | 6 |
 | `#contrato-administrativo` | 4 |
+| `#controle-de-organismos` | 1 |
 | `#convencao-basileia` | 1 |
 | `#convenio` | 4 |
 | `#conversao-multa` | 6 |
 | `#cooperacao-institucional` | 15 |
 | `#coprocessamento` | 8 |
 | `#corpo-bombeiros` | 3 |
-| `#corpo-hidrico` | 38 |
+| `#corpo-hidrico` | 39 |
 | `#corredor-ecologico` | 2 |
 | `#cortina-vegetal` | 2 |
 | `#cov` | 1 |
@@ -742,7 +743,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#recomposicao-vegetacao` | 2 |
 | `#recuperacao-energetica` | 2 |
 | `#recurso-hidrico` | 61 |
-| `#recursos-hidricos` | 49 |
+| `#recursos-hidricos` | 50 |
 | `#redacao-alterada` | 35 |
 | `#rede-eletrica` | 2 |
 | `#rede-esgoto` | 4 |

@@ -30016,6 +30016,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-467-2015",
+"norma": "Resolução CONAMA nº 467/2015",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2015,
+"ementa": "Dispõe sobre critérios para a autorização de uso de produtos ou de agentes de processos físicos, químicos ou biológicos para o controle de organismos ou contaminantes em corpos hídricos superficiais e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-469-2015",
 "norma": "Resolução CONAMA nº 469/2015",
 "tipo": "resolucao",
