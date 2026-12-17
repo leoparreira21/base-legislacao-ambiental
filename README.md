@@ -8,6 +8,7 @@ Normas de licenciamento ambiental convertidas em Markdown, uma norma por arquivo
 normas/            um arquivo .md por norma
 normas/anexos/     anexos de diretrizes de estudos e termos de referência (tipo 2), um arquivo por anexo
 normas/comentarios/ comentários oficiais a uma norma (ex.: versão comentada da Anvisa), um arquivo por documento
+normas/auxiliares/ normas auxiliares: só alteram ou revogam outras (ver "Normas diretoras, mistas e auxiliares")
 scripts/validar.py validação da base (rodar antes de cada commit)
 scripts/conversor_planalto/ conversor de PDF compilado (Planalto/Câmara) para o padrão da base
 scripts/conversor_sia/ conversor das páginas do SIA (celepar7.pr.gov.br/sia) para o padrão da base (rascunho + relatório); portal.py usa o portal legislacao.pr.gov.br para leis e decretos estaduais
@@ -203,6 +204,18 @@ Na norma, o dispositivo comentado termina com o link de volta: `[[rdc-anvisa-222
 - `situacao`: `pendente` → `em-andamento` (quem pegou o lote marca `responsavel` e `lote`, para duas ferramentas não pegarem a mesma norma) → `convertida` → `revisada` (depois da revisão de Leo); `na-base` quando o arquivo já existe; `descartada`.
 - Fonte `sia`: `python scripts/conversor_sia/sia.py --lote N --prioridade P` (ou `sia.py <arquivo> ...`) grava o rascunho em `normas/` e um relatório por norma em `$SIA_CACHE` (padrão `~/.cache/sia`): palavras do SIA ausentes no Markdown, parágrafos sem marcador, IDs duplicados, ementa do cadastro, revogação/alteração detectada, anexos citados e tags sugeridas. O texto do SIA é redigitado (não é a publicação oficial). Revisar o relatório, as tags e a seção "Relação com outras normas", acrescentar `consultas/uso-normas.csv` (e `ambitos.json`, se setorial), compilar na norma alterada as alterações detectadas e marcar a fila (`sia.marcar`). Depois de editar à mão, não rodar de novo com `--forcar` (sobrescreve).
 - Leis, leis complementares e decretos estaduais: preferir `python scripts/conversor_sia/portal.py <arquivo> ...`, que busca o texto no portal da Casa Civil (legislacao.pr.gov.br, visualização "Alterado"), já com as anotações de redação dada, incluído e revogado ligadas, e passa pelo mesmo `sia.py`. O texto do SIA dessas normas costuma ser OCR ruim e sem as alterações. A visualização "Compilado" do portal omite artigos revogados inteiros; não usar.
+
+## Normas diretoras, mistas e auxiliares
+
+Decisão de Leo (17/12/2026). Cada norma tem um papel, dado por `python scripts/classificar_normas.py`:
+
+- **diretora**: não altera nem revoga outra norma; vale até ser revogada (ex.: Lei 12.651/2012, o Código Florestal);
+- **mista**: altera ou revoga outra norma, mas tem ao menos um artigo com conteúdo próprio;
+- **auxiliar**: altera ou revoga outra norma e todos os artigos dela são alteração, revogação, vigência ou veto. Só existe para mudar a diretora, cujo texto compilado já traz a mudança.
+
+As auxiliares ficam em `normas/auxiliares/`, com `papel: auxiliar` e `tags: []`, sem âmbito (`consultas/ambitos.json`) e sem linha na planilha de uso (`consultas/uso-normas.csv`). **Nunca são resultado de busca** (simples, avançada ou por sentido): o Worker as exclui pela lista `auxiliares` de `/sentido/config.json` e a biblioteca as deixa fora do catálogo. A página HTML delas continua existindo, porque a diretora aponta para elas ("Redação dada pela..."). Só as tags das diretoras e das mistas entram em `tags.md`.
+
+Norma nova que só altera ou revoga outras: converta normalmente (relações, texto compilado da diretora) e rode `python scripts/classificar_normas.py --aplicar`, que a move para `normas/auxiliares/`, marca `papel: auxiliar`, zera as tags e a tira de `ambitos.json` e `uso-normas.csv`. O `validar.py` avisa quando uma norma em `normas/` parece auxiliar e dá erro se uma auxiliar tiver tags ou não tiver `papel: auxiliar`.
 
 ## Alterações e revogações (texto compilado)
 

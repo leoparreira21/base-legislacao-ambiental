@@ -14,10 +14,10 @@ ementa: "Declarada para os fins de que trata o inciso da Lei Especial de Proteç
 situacao: vigente
 regulamenta: []
 altera: []
-alterado_por: ["[[decreto-estadual-11684-2014]]"]
+alterado_por: ["[[decreto-estadual-11136-2014]]", "[[decreto-estadual-11684-2014]]"]
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-11684-2014]]", "[[decreto-estadual-1751-1996]]", "[[lei-estadual-12248-1998]]"]
+cita: ["[[decreto-estadual-11136-2014]]", "[[decreto-estadual-11684-2014]]", "[[decreto-estadual-1751-1996]]", "[[lei-estadual-12248-1998]]"]
 tags: [apa, loteamento, manancial, unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1633); texto digitado no sistema, não é a publicação oficial"
 ---
@@ -116,6 +116,7 @@ Observação do conversor (não é texto normativo):
 
 | Norma | Dispositivo | Alteração |
 |---|---|---|
+| [[decreto-estadual-11136-2014|Decreto 11136/2014]] | Arts. 7º, 8º, 9º e 12; Tabelas I, II e III e Mapa | nova redação, revogada pelo [[decreto-estadual-11684-2014|Decreto 11684/2014]], que deu redação própria aos mesmos dispositivos (não compilada) |
 | [[decreto-estadual-11684-2014|Decreto 11684/2014]] | [[#art7_cpt|Art. 7º, caput]] e [[#art7_par1u|parágrafo único]] | nova redação (o parágrafo único passa a ser dispositivo próprio) |
 | [[decreto-estadual-11684-2014|Decreto 11684/2014]] | [[#art8_cpt|Art. 8º, caput]] e [[#art8_par1u|parágrafo único]] | nova redação |
 | [[decreto-estadual-11684-2014|Decreto 11684/2014]] | [[#art9_par1u|Art. 9º, parágrafo único]] | nova redação |
@@ -132,3 +133,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - 10 parágrafo(s) sem marcador de dispositivo foram unidos ao dispositivo anterior (listas, quadros, títulos internos).
 - Conferência automática do parser: ID duplicado: art5_cpt_inc1; sequência de inciso: art5_cpt_inc1-dup2 após art5_cpt_inc1; sequência de inciso: art5_cpt_inc3 após art5_cpt_inc1-dup2.
 - Compilado o [[decreto-estadual-11684-2014|Decreto 11.684/2014]] (arts. 1º a 5º). Redações anteriores (SIA): art. 7º, caput (com o parágrafo único dentro do caput): "Constituem-se Áreas de Ocupação Orientada as áreas onde será permitido parcelamento de média e baixa densidade, podendo haver acréscimo de potencial construtivo, desde que não cause qualquer tipo de poluição ou danos nos corpos d'água superficiais ou subterrâneos. Nas Áreas de Ocupação Orientada, os empreendimentos na forma de loteamentos ou edificações em condomínio horizontal deverão efetuar a doação de áreas proporcionalmente ao número de frações geradas, em locais previamente estabelecidos pela Prefeitura Municipal, a ser detalhada em legislação própria."; art. 8º, caput: "As Áreas de Ocupação Orientada subdividem-se em: Zona de Ocupação Orientada I - áreas de média densidade de ocupação, onde poderá ocorrer aquisição de potencial construtivo e taxa de ocupação, com taxa de ocupação máxima equivalente a 25% uma fração média de 20.000,00 m² e lote mínimo de 10.000,00 m². Zona de Ocupação Orientada II - áreas de média densidade de ocupação onde poderá ocorrer aquisição de potencial construtivo e taxa de ocupação, com taxa de ocupação máxima equivalente a 25%, uma fração média de 10.000,00 m² de lote mínimo de 5.000,00 m². Zona de Ocupação Orientada III - áreas onde será mantida a baixa densidade, com uma fração média de 4.000,00 m² e lote mínimo de 2.000,00 m², preservando as condições atuais de ocupação. Zona de Ocupação Orientada IV - áreas de média densidade de ocupação, onde poderá ocorrer acréscimo de potencial construtivo e taxa de ocupação, com taxa de ocupação máxima equivalente a 30%, uma fração média de 5.000,00 m² e lote mínimo de 3.000,00 m²."; art. 8º, parágrafo único: "Caberá ao município estabelecer, através de lei própria, as normas quanto à permuta do potencial construtivo."; art. 9º, parágrafo único: "Excepcionalmente, nas Áreas de Urbanização Consolidada, observadas as normas da Lei Estadual n² 12.248/98 e deste Decreto, poderão ser criadas através de Decreto do Poder Executivo Municipal, Áreas de Interesse Social de Ocupação destinadas a: assentamentos habitacionais precários, objetos de interesse público para recuperação ambiental; atendimento habitacional das famílias residentes em áreas de risco e reassentamento de famílias removidas das Áreas de Restrição à Ocupação e das Áreas de Ocupação Orientada, de acordo com o Plano de Proteção Ambiental e Reordenamento Territorial da RMC e desde que aprovados pelo Conselho Gestor dos Mananciais da RMC."; art. 12: "Os parâmetros de Uso e Ocupação do Solo previstos no Zoneamento e os parâmetros para transferência de área em troca de potencial construtivo encontram-se, respectivamente, nas Tabelas I, II e III anexas a este Decreto.". O art. 5º do 11.684 substituiu as Tabelas I, II e III e o Mapa: as tabelas novas não estão no portal e as antigas, que o SIA também não traz, não foram transcritas.
+- O [[decreto-estadual-11136-2014|Decreto 11.136/2014]] alterou os mesmos dispositivos em 22/05/2014 e foi revogado pelo Decreto 11.684/2014 em 18/07/2014; a base compila só a redação do 11.684/2014.

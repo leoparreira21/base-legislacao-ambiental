@@ -135,6 +135,14 @@ export function lerFiltros(src) {
   };
 }
 
+// Filtros de uma busca, com as normas auxiliares (só alteram ou revogam outras) fora do resultado.
+// A lista vem de /sentido/config.json (montar_biblioteca.py, pasta normas/auxiliares/).
+async function filtrosDaBusca(env, src) {
+  const f = lerFiltros(src);
+  f.excluir = (await lerConfigSentido(env)).auxiliares;
+  return f;
+}
+
 // trecho do WHERE (com d = dispositivos e l = legislacoes já no FROM)
 function whereFiltros(f) {
   let sql = '';
@@ -146,6 +154,7 @@ function whereFiltros(f) {
   // Norma revogada é a de situacao = 'revogada' (README); a coluna l.revogado foi preenchida
   // pela carga a partir da tag de controle #revogado, que marca dispositivos, e não serve aqui.
   if (f.ocultarRevogados) sql += " AND COALESCE(l.situacao, 'vigente') <> 'revogada' AND d.revogado = 0";
+  if (f.excluir?.length) { sql += ' AND l.slug NOT IN (SELECT value FROM json_each(?))'; args.push(JSON.stringify(f.excluir)); }
   return { sql, args };
 }
 
@@ -496,6 +505,8 @@ export function prepararConfig(bruta = {}) {
     relacionados, excecoes: Object.entries(excecoes).map(([k, v]) => ({ t: radicais(k), gerais: v.map(frase) })),
     termosConhecidos: [...new Set([...Object.keys(gerais), ...Object.values(gerais).flat(), ...Object.keys(relacionados)])].map(frase),
     vocabulario: (bruta.vocabulario ?? []).filter((t) => typeof t === 'string' && t.trim()),
+    // normas auxiliares (só alteram ou revogam outras): fora do resultado de todas as buscas
+    auxiliares: (bruta.auxiliares ?? []).filter((t) => typeof t === 'string'),
     vocabT: (bruta.vocabulario ?? []).filter((t) => typeof t === 'string' && t.trim()).map(frase).filter((f) => f.t.length),
     filhos: (g) => gerais[g] ?? [],
   };
@@ -836,6 +847,7 @@ function whereFiltrosNorma(f) {
   if (f.esferas.length) { sql += ` AND l.esfera IN (${marcadores(f.esferas)})`; args.push(...f.esferas); }
   if (f.anos.length) { sql += ` AND l.ano IN (${marcadores(f.anos)})`; args.push(...f.anos); }
   if (f.ocultarRevogados) sql += " AND COALESCE(l.situacao, 'vigente') <> 'revogada'";
+  if (f.excluir?.length) { sql += ' AND l.slug NOT IN (SELECT value FROM json_each(?))'; args.push(JSON.stringify(f.excluir)); }
   return { sql, args };
 }
 
@@ -1306,7 +1318,7 @@ async function api(request, env, url, ctx) {
     if (sp.get('modo') === 'sentido') {
       const q = String(sp.get('q') ?? '').trim();
       if (!/[\p{L}\p{N}]{2}/u.test(q)) return Response.json({ erro: 'Escreva a pergunta ou o assunto que procura.' }, { status: 400 });
-      const filtros = lerFiltros(Object.fromEntries(sp));
+      const filtros = await filtrosDaBusca(env, Object.fromEntries(sp));
       const corpo = await buscarPorSentido(env, q, filtros);
       // durante a carga inicial (ou depois de uma recarga do D1) "nenhuma sugestão" pode ser só
       // falta de vetor: a lacuna só é gravada com a carga completa
@@ -1316,7 +1328,7 @@ async function api(request, env, url, ctx) {
     }
     const consulta = montarConsulta(sp.get('q'), sp.get('modo'));
     if (!consulta) return Response.json({ erro: sp.get('modo') === 'avancado' ? 'Escreva a expressão da consulta avançada.' : ERRO_SIMPLES }, { status: 400 });
-    const filtros = lerFiltros(Object.fromEntries(sp));
+    const filtros = await filtrosDaBusca(env, Object.fromEntries(sp));
     const slug = sp.get('slug');
     const inteiro = (nome, padrao, teto) => Math.min(parseInt(sp.get(nome) || String(padrao), 10) || padrao, teto);
     const cabecalho = { modo: consulta.modo, query: sp.get('q'), consulta_executada: consulta.expressao, termos: consulta.termos };
@@ -1342,7 +1354,7 @@ async function api(request, env, url, ctx) {
     try { body = await request.json(); } catch { return Response.json({ erro: 'Corpo JSON inválido.' }, { status: 400 }); }
     const consulta = montarConsulta(body?.q, 'avancado');
     if (!consulta) return Response.json({ erro: 'Campo "q" é obrigatório.', dica: DICA_AVANCADA }, { status: 400 });
-    const corpo = await buscar(env, consulta.expressao, lerFiltros(body), Math.min(parseInt(body.limit, 10) || 50, 100));
+    const corpo = await buscar(env, consulta.expressao, await filtrosDaBusca(env, body), Math.min(parseInt(body.limit, 10) || 50, 100));
     return Response.json({ modo: 'avancado', query: body.q, consulta_executada: consulta.expressao, termos: consulta.termos, ...corpo });
   }
 

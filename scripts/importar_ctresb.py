@@ -101,7 +101,7 @@ def relacoes_da_base():
     inv = {"alterado_por": "altera", "regulamentado_por": "regulamenta", "revogado_por": "revoga",
            "altera": "alterado_por", "regulamenta": "regulamentado_por", "revoga": "revogado_por"}
     rel = {}
-    for f in glob.glob(os.path.join(RAIZ, "normas", "*.md")):
+    for f in glob.glob(os.path.join(RAIZ, "normas", "*.md")) + glob.glob(os.path.join(RAIZ, "normas", "auxiliares", "*.md")):
         t = open(f, encoding="utf-8").read()
         if not t.startswith("---\n"):
             continue
@@ -388,7 +388,7 @@ def main():
     a = ap.parse_args()
     commit = subprocess.check_output(["git", "-C", a.ctresb, "rev-parse", "HEAD"], text=True).strip()
     os.makedirs(a.saida, exist_ok=True)
-    base = {os.path.basename(f)[:-3] for f in glob.glob(os.path.join(RAIZ, "normas", "*.md"))}
+    base = {os.path.basename(f)[:-3] for f in glob.glob(os.path.join(RAIZ, "normas", "*.md")) + glob.glob(os.path.join(RAIZ, "normas", "auxiliares", "*.md"))}
     rel = relacoes_da_base()
     feitos, log = {}, []
     for lin in csv.DictReader(open(a.csv, encoding="utf-8-sig"), delimiter=";"):

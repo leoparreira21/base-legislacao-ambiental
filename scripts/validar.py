@@ -48,7 +48,7 @@ TAG_CORPO = re.compile(r"(?<![\w/&|#`])#([a-z0-9][a-z0-9-]*)(?![\w-])")
 def carregar():
     normas = {}
     for f in sorted(glob.glob(os.path.join(PASTA, "*.md")) + glob.glob(os.path.join(PASTA, "anexos", "*.md"))
-                    + glob.glob(os.path.join(PASTA, "comentarios", "*.md"))):
+                    + glob.glob(os.path.join(PASTA, "comentarios", "*.md")) + glob.glob(os.path.join(PASTA, "auxiliares", "*.md"))):
         with open(f, encoding="utf-8") as entrada:
             t = entrada.read()
         if not t.startswith("---\n"):
@@ -71,7 +71,8 @@ def carregar():
                 erro_yaml = str(getattr(e, "problem", None) or e).strip()
                 if getattr(e, "problem_mark", None):
                     erro_yaml += f" (linha {e.problem_mark.line + 2} do arquivo)"
-        normas[os.path.basename(f)[:-3]] = {"fm": fm, "corpo": corpo, "erro_fm": False, "erro_yaml": erro_yaml}
+        normas[os.path.basename(f)[:-3]] = {"fm": fm, "corpo": corpo, "erro_fm": False, "erro_yaml": erro_yaml,
+                                             "auxiliar": os.path.basename(os.path.dirname(f)) == "auxiliares", "texto": t}
     return normas
 
 
@@ -104,7 +105,7 @@ def validar_consultas(normas):
             if (l.get("uso") or "").strip().lower() not in ("norma", "dispositivo", "ambos"):
                 erros.append(f"consultas/uso-normas.csv: uso inválido {l.get('uso')!r} em {l.get('slug')} (norma, dispositivo ou ambos)")
         erros += [f"consultas/uso-normas.csv: {s} repetida ({c} linhas)" for s, c in vistos.items() if c > 1]
-        principais = [n for n, d in normas.items() if "norma_mae" not in d["fm"] and not d["erro_fm"]]
+        principais = [n for n, d in normas.items() if "norma_mae" not in d["fm"] and not d["erro_fm"] and not d.get("auxiliar")]
         faltam = [n for n in principais if n not in vistos]
         if faltam:
             avisos.append(f"consultas/uso-normas.csv: {len(faltam)} norma(s) sem linha (contam como 'ambos' na busca por sentido): {', '.join(faltam[:10])}")
@@ -147,8 +148,32 @@ def cabecalho_repetido(fm, corpo):
     return achados
 
 
+def validar_papel(normas):
+    """Normas auxiliares (só alteram ou revogam outras): ficam em normas/auxiliares/, sem tags e com
+    papel: auxiliar. Norma nova em normas/ que o critério classifica como auxiliar gera aviso."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("classificar_normas", os.path.join(RAIZ, "scripts", "classificar_normas.py"))
+    cl = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(cl)
+    erros, avisos = [], []
+    for n, d in normas.items():
+        if d["erro_fm"] or "norma_mae" in d["fm"]:
+            continue
+        if d.get("auxiliar"):
+            if tags_fm(d["fm"]):
+                erros.append(f"{n}: norma auxiliar não tem tags (normas/auxiliares/)")
+            if d["fm"].get("papel", "").strip() != "auxiliar":
+                erros.append(f"{n}: norma em normas/auxiliares/ precisa de 'papel: auxiliar' no frontmatter")
+        elif cl.classificar(d["texto"])[0] == "auxiliar":
+            avisos.append(f"{n}: parece norma auxiliar (só altera ou revoga outras); confira e rode python scripts/classificar_normas.py --aplicar")
+    return erros, avisos
+
+
 def validar(normas):
     erros, avisos = validar_consultas(normas)
+    e2, a2 = validar_papel(normas)
+    erros += e2
+    avisos += a2
     ids = {n: ids_de(d["corpo"]) for n, d in normas.items()}
     for n, d in normas.items():
         fm, corpo = d["fm"], d["corpo"]
