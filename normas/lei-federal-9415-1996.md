@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 9.415, de 23 de dezembro de 1996 {#lei-federal-9415-1996}
 
-> **Ementa:** Dá nova redação ao inciso III do art. 82 da Lei nº. 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.
+> **Ementa:** Dá nova redação ao inciso III do art. 82 da [[lei-federal-5869-1973|Lei n° 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 1
-
-LEI N° 9.415, DE 23 DE DEZEMBRO DE 1996.
-
-Dá nova redação ao inciso III do art. 82 da [[lei-federal-5869-1973|Lei n° 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 O **PRESIDENTE DA REPÚBLICA**
 

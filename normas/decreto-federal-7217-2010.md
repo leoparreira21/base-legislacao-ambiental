@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.217, de 21 de junho de 2010 {#decreto-federal-7217-2010}
 
-> **Ementa:** REGULAMENTA A LEI 11.445, DE 5 DE JANEIRO DE 2007, QUE ESTABELECE DIRETRIZES NACIONAIS PARA O SANEAMENTO BASICO, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 7.217, DE 21 DE JUNHO DE 2010.**
-
-***Regulamenta a Lei no 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, e dá outras providências.***
+> **Ementa:** Regulamenta a Lei no 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o art. 84, incisos IV e VI, alínea “a”, da Constituição, e tendo em vista o disposto na Lei no 11.445, de 5 de janeiro de 2007,
 

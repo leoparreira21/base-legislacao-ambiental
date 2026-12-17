@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.112, de 17 de março de 2025 {#lei-federal-15112-2025}
 
-> **Ementa:** Altera a Lei nº 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para prever a possibilidade de emprego de recursos públicos em serviços de drenagem e manejo de águas urbanas em condições emergenciais.
-
-LEI Nº 15.112, DE 17 DE MARÇO DE 2025
-
-Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]] (Lei de Saneamento Básico), para prever a possibilidade de emprego de recursos públicos em serviços de drenagem e manejo de águas urbanas em condições emergenciais.
+> **Ementa:** Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]] (Lei de Saneamento Básico), para prever a possibilidade de emprego de recursos públicos em serviços de drenagem e manejo de águas urbanas em condições emergenciais.
 
 **O PRESIDENTE DA REPÚBLICA**
 

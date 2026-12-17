@@ -34,10 +34,6 @@ sha256_md_historico: "6be41a7f97168a25b16a5ffa19a274959ebce3807e672f0fbb6ef427d2
 
 > **Ementa:** Altera o art. 40 da Constituição Federal, relativamente ao limite de idade para a aposentadoria compulsória do servidor público em geral, e acrescenta dispositivo ao Ato das Disposições Constitucionais Transitórias.
 
-EMENDA CONSTITUCIONAL Nº 88
-
-***Altera o art. 40 da Constituição Federal, relativamente ao limite de idade para a aposentadoria compulsória do servidor público em geral, e acrescenta dispositivo ao Ato das Disposições Constitucionais Transitórias.***
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

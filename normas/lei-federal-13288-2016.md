@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre os contratos de integração, obrigações e responsabilidades nas relações contratuais entre produtores integrados e integradores, e dá outras providências.
 
-LEI Nº 13.288, DE 16 DE MAIO DE 2016
-
-Dispõe sobre os contratos de integração, obrigações e responsabilidades nas relações contratuais entre produtores integrados e integradores, e dá outras providências.
-
 **O VICE-PRESIDENTE DA REPÚBLICA**, no exercício do cargo de **PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

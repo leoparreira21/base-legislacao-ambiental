@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 4.947, de 6 de abril de 1966 {#lei-federal-4947-1966}
 
-> **Ementa:** Fixa normas de Direito Agrário, dispõe sôbre o sistema de organização e funcionamento do Instituto Brasileiro de Reforma Agrária, e dá outras providências.
-
-**LEI Nº 4.947, DE 6 DE ABRIL DE 1966**
-
-Fixa normas de Direito Agrário, dispõe sobre o sistema de organização e funcionamento do Instituto Brasileiro de Reforma Agrária, e dá outras providências.
+> **Ementa:** Fixa normas de Direito Agrário, dispõe sobre o sistema de organização e funcionamento do Instituto Brasileiro de Reforma Agrária, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

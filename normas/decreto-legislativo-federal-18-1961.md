@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Legislativo nº 18, de 15 de dezembro de 1961 {#decreto-legislativo-federal-18-1961}
 
-> **Ementa:** CONCEDE ANISTIA AOS QUE COMETERAM CRIMES DEFINIDOS COMO CRIME QUE MENCIONA.
-
-Decreto Legislativo nº 18, de 1961.
-
-Concede anistia aos que praticaram fatos definidos como crimes que menciona.
+> **Ementa:** Concede anistia aos que praticaram fatos definidos como crimes que menciona.
 
 ###### Art. 1º {#art1}
 

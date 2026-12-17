@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 3.919, de 14 de setembro de 2001 {#decreto-federal-3919-2001}
 
-> **Ementa:** ACRESCENTA ARTIGO AO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE, E DA OUTRAS PROVIDENCIAS.
-
-DECRETO Nº 3.919, DE 14 DE SETEMBRO DE 2001
-
-Acrescenta artigo ao Decreto no 3.179, de 21 de setembro de 1999, que dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente, e dá outras providências.
+> **Ementa:** Acrescenta artigo ao Decreto no 3.179, de 21 de setembro de 1999, que dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto no Capítulo VI da [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]],
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 5.925, de 1º de outubro de 1973 {#lei-federal-5925-1973}
 
-> **Ementa:** Retifica dispositivos da Lei nº 5.869, de 11 de janeiro de 1973, que instituiu o Código de Processo Civil.
-
-LEI Nº 5.925, DE 1 DE OUTUBRO DE 1973
-
-Retifica dispositivos da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]], que instituiu o Código de Processo Civil.
+> **Ementa:** Retifica dispositivos da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]], que instituiu o Código de Processo Civil.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:
 

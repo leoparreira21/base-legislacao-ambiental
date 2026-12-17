@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Disciplina o mandado de segurança individual e coletivo e dá outras providências.
 
-**LEI Nº 12.016, DE 7 DE AGOSTO DE 2009**
-
-Disciplina o mandado de segurança individual e coletivo e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

@@ -32,11 +32,7 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Institui, no âmbito da União, Estados, Distrito Federal e Municípios, nos termos do art. 37, inciso XXI, da Constituição Federal, modalidade de licitação denominada pregão, para aquisição de bens e serviços comuns, e dá outras providências.
 
-**LEI Nº 10.520, DE 17 DE JULHO DE 2002**
-
 *(Revogada em 30/12/2023 pela Lei nº 14.133, de 1º/4/2021, com redação dada pela Lei Complementar nº 198, de 28/6/2023)* #revogado
-
-Institui, no âmbito da União, Estados, Distrito Federal e Municípios, nos termos do art. 37, inciso XXI, da Constituição Federal, modalidade de licitação denominada pregão, para aquisição de bens e serviços comuns, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

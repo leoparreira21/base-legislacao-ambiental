@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 2.519, de 16 de março de 1998 {#decreto-federal-2519-1998}
 
-> **Ementa:** PROMULGA A CONVENÇÃO SOBRE DIVERSIDADE BIOLOGICA, ASSINADA NO RIO DE JANEIRO, EM 05 DE JUNHO DE 1992.
-
-**DECRETO Nº 2.519, DE 16 DE MARÇO DE 1998**
-
-*Promulga a Convenção sobre Diversidade Biológica, assinada no Rio de Janeiro, em 05 de junho de 1992.*
+> **Ementa:** Promulga a Convenção sobre Diversidade Biológica, assinada no Rio de Janeiro, em 05 de junho de 1992.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, inciso VIII, da Constituição,
 

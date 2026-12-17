@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Institui a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência).
 
-**LEI Nº 13.146, DE 6 DE JULHO DE 2015**
-
-Institui a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência).
-
 **A PRESIDENTA DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

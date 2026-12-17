@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 7.844, de 18 de outubro de 1989 {#lei-federal-7844-1989}
 
-> **Ementa:** Disciplina o inciso LXXVI do art. 5° da Constituição da República Federativa do Brasil, alterando a redação do art. 30 da Lei n° 6.015, de 31 de dezembro de 1973.
+> **Ementa:** Disciplina o inciso LXXVI do art. 5° da Constituição da República Federativa do Brasil, alterando a redação do art. 30 da [[lei-federal-6015-1973|Lei n° 6.015, de 31 de dezembro de 1973]].
 
 1
-
-LEI N° 7.844, DE 18 DE OUTUBRO DE 1989
-
-Disciplina o inciso LXXVI do art. 5° da Constituição da República Federativa do Brasil, alterando a redação do art. 30 da [[lei-federal-6015-1973|Lei n° 6.015, de 31 de dezembro de 1973]].
 
 **O PRESIDENTE DA REPÚBLICA** Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

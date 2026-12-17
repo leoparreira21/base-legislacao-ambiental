@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Medida Provisória nº 698, de 23 de outubro de 2015 {#medida-provisoria-698-2015}
 
-> **Ementa:** Altera a Lei nº 11.977, de 7 de julho de 2009, para dispor sobre operações de financiamento habitacional com desconto ao beneficiário concedido pelo Fundo de Garantia do Tempo de Serviço - FGTS para aquisição de imóveis no âmbito do Programa Minha Casa Minha Vida construídos com recursos do Fundo de Arrendamento Residencial - FAR.
-
-MEDIDA PROVISÓRIA Nº 698, DE 23 DE OUTUBRO DE 2015
-
-Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], para dispor sobre operações de financiamento habitacional com desconto ao beneficiário concedido pelo Fundo de Garantia do Tempo de Serviço - FGTS para aquisição de imóveis no âmbito do Programa Minha Casa Minha Vida construídos com recursos do Fundo de Arrendamento Residencial - FAR.
+> **Ementa:** Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], para dispor sobre operações de financiamento habitacional com desconto ao beneficiário concedido pelo Fundo de Garantia do Tempo de Serviço - FGTS para aquisição de imóveis no âmbito do Programa Minha Casa Minha Vida construídos com recursos do Fundo de Arrendamento Residencial - FAR.
 
 **A PRESIDENTA DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

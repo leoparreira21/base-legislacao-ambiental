@@ -32,11 +32,7 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Estabelece a organização básica dos órgãos da Presidência da República e dos Ministérios.
 
-**MEDIDA PROVISÓRIA Nº 870, DE 1º DE JANEIRO DE 2019**
-
 *(Convertida com alterações na Lei nº 13.844, de 18/6/2019)*
-
-Estabelece a organização básica dos órgãos da Presidência da República e dos Ministérios.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 9.462, de 19 de junho de 1997 {#lei-federal-9462-1997}
 
-> **Ementa:** Determina seja dada maior publicidade aos editais, avisos, anúncios e   quadro geral de credores na falência, na concordata e na insolvência civil.
-
-LEI Nº 9.462, DE 19 DE JUNHO DE 1997
-
-Determina seja dada maior publicidade aos editais, avisos, anúncios e quadro geral de credores na falência, na concordata e na insolvência civil.
+> **Ementa:** Determina seja dada maior publicidade aos editais, avisos, anúncios e quadro geral de credores na falência, na concordata e na insolvência civil.
 
 **O VICE-PRESIDENTE DA REPÚBLICA** no exercício de cargo de PRESIDENTE DA REPÚBLICA, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

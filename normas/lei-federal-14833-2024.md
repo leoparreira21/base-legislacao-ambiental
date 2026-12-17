@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.833, de 27 de março de 2024 {#lei-federal-14833-2024}
 
-> **Ementa:** Acrescenta parágrafo único ao art. 499 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para conferir ao réu a oportunidade de cumprir a tutela específica em caso de requerimento de sua conversão em perdas e danos.
-
-LEI Nº 14.833, DE 27 DE MARÇO DE 2024
-
-Acrescenta parágrafo único ao art. 499 da [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), para conferir ao réu a oportunidade de cumprir a tutela específica em caso de requerimento de sua conversão em perdas e danos.
+> **Ementa:** Acrescenta parágrafo único ao art. 499 da [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), para conferir ao réu a oportunidade de cumprir a tutela específica em caso de requerimento de sua conversão em perdas e danos.
 
 **O PRESIDENTE DA REPÚBLICA**
 

@@ -32,8 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Altera os arts. 40, 42, 102, 103, 150, 155, 156, 160, 167 da Constituição Federal.
 
-EMENDA CONSTITUCIONAL Nº 3, DE 1993
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

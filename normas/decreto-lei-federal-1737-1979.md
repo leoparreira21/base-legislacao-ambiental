@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Decreto-Lei nº 1.737, de 20 de dezembro de 1979 {#decreto-lei-federal-1737-1979}
 
-> **Ementa:** Disciplina os depósitos de interesse da administração pública efetuados na   Caixa Econômica Federal.
-
-Decreto-lei nº 1.737, de 20 de dezembro de 1979
-
-Disciplina os depósitos de interesse da administração pública efetuados na Caixa Econômica Federal.
+> **Ementa:** Disciplina os depósitos de interesse da administração pública efetuados na Caixa Econômica Federal.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 55, item II, da Constituição,
 

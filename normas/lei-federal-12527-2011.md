@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.527, de 18 de novembro de 2011 {#lei-federal-12527-2011}
 
-> **Ementa:** Regula o acesso a informações previsto no inciso XXXIII do art. 5º, no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição Federal; altera a Lei nº 8.112, de 11 de dezembro de 1990; revoga a Lei nº 11.111, de 5 de maio de 2005, e dispositivos da Lei nº 8.159, de 8 de janeiro de 1991; e dá outras providências.
-
-**LEI Nº 12.527, DE 18 DE NOVEMBRO DE 2011**
-
-Regula o acesso a informações previsto no inciso XXXIII do art. 5º, no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição Federal; altera a [[lei-federal-8112-1990|Lei nº 8.112, de 11 de dezembro de 1990]]; revoga a [[lei-federal-11111-2005|Lei nº 11.111, de 5 de maio de 2005]], e dispositivos da [[lei-federal-8159-1991|Lei nº 8.159, de 8 de janeiro de 1991]]; e dá outras providências.
+> **Ementa:** Regula o acesso a informações previsto no inciso XXXIII do art. 5º, no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição Federal; altera a [[lei-federal-8112-1990|Lei nº 8.112, de 11 de dezembro de 1990]]; revoga a [[lei-federal-11111-2005|Lei nº 11.111, de 5 de maio de 2005]], e dispositivos da [[lei-federal-8159-1991|Lei nº 8.159, de 8 de janeiro de 1991]]; e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**
 

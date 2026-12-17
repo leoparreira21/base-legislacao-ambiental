@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.212, de 24 de julho de 1991 {#lei-federal-8212-1991}
 
-> **Ementa:** Dispõe sobre a organização da Seguridade Social, institui Plano de Custeio, e dá outras providências. ; ;
-
-LEI Nº 8.212, DE 24 DE JULHO DE 1991
-
-Dispõe sobre a organização da Seguridade Social, institui Plano de Custeio, e dá outras providências.
+> **Ementa:** Dispõe sobre a organização da Seguridade Social, institui Plano de Custeio, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre o Fundo de Garantia do Tempo de Serviço e dá outras providências.
 
-LEI Nº 8.036, DE 11 DE MAIO DE 1990
-
-Dispõe sobre o Fundo de Garantia do Tempo de Serviço e dá outras providências.
-
 O PRESIDENTE DA REPÚBLICA
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

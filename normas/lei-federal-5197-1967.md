@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 5.197, de 3 de janeiro de 1967 {#lei-federal-5197-1967}
 
-> **Ementa:** Dispõe sôbre a proteção à fauna e dá outras providências.
-
-**LEI Nº 5.197, DE 3 DE JANEIRO DE 1967**
-
-Dispõe sobre a proteção à fauna e dá outras providências.
+> **Ementa:** Dispõe sobre a proteção à fauna e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA:
 

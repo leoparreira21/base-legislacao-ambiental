@@ -32,11 +32,7 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre o regime jurídico da exploração dos portos organizados e das instalações portuárias e dá outras providências.
 
-LEI Nº 8.630, DE 25 DE FEVEREIRO DE 1993
-
 *(Revogada pela Medida Provisória nº 595, de 6/12/2012, convertida na Lei nº 12.815, de 5/6/2013)* #revogado
-
-Dispõe sobre o regime jurídico da exploração dos portos organizados e das instalações portuárias e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 6.017, de 17 de janeiro de 2007 {#decreto-federal-6017-2007}
 
-> **Ementa:** REGULAMENTA A LEI 11.107, DE 6 DE ABRIL DE 2005, QUE DISPÕE SOBRE NORMAS GERAIS DE CONTRATAÇÃO DE CONSORCIOS PUBLICOS.
-
-**DECRETO Nº 6.017, DE 17 DE JANEIRO DE 2007.**
-
-***Regulamenta a Lei no 11.107, de 6 de abril de 2005, que dispõe sobre normas gerais de contratação de consórcios públicos.***
+> **Ementa:** Regulamenta a Lei no 11.107, de 6 de abril de 2005, que dispõe sobre normas gerais de contratação de consórcios públicos.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto no art. 20 da Lei no 11.107, de 6 de abril de 2005,
 

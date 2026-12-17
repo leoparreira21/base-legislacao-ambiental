@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 6.321, de 21 de dezembro de 2007 {#decreto-federal-6321-2007}
 
-> **Ementa:** DISPÕE SOBRE AÇÕES RELATIVAS A PREVENÇÃO, MONITORAMENTO E CONTROLE DE DESMATAMENTO NO BIOMA AMAZONIA, BEM COMO ALTERA E ACRESCE DISPOSITIVOS AO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 6.321, DE 21 DE DEZEMBRO DE 2007.**
-
-***Dispõe sobre ações relativas à prevenção, monitoramento e controle de desmatamento no Bioma Amazônia, bem como altera e acresce dispositivos ao Decreto no 3.179, de 21 de setembro de 1999, que dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente, e dá outras providências.***
+> **Ementa:** Dispõe sobre ações relativas à prevenção, monitoramento e controle de desmatamento no Bioma Amazônia, bem como altera e acresce dispositivos ao Decreto no 3.179, de 21 de setembro de 1999, que dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente, e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto nos arts. 2o, incisos II e IX, 4o, inciso II, da Lei no 6.938, de 31 de agosto de 1981, no art. 14, alínea “a”, da Lei no 4.771, de 15 de setembro de 1965, no art. 2o, § 3o, da Lei no 5.868, de 12 de dezembro de 1972, no art. 46, inciso I, alínea “c”, da Lei no 4.504, de 30 de novembro de 1964, e no Capítulo VI da Lei no 9.605, de 12 de fevereiro de 1998,
 

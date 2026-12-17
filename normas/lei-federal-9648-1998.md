@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Altera dispositivos das Leis nº 3.890-A, de 25 de abril de 1961, nº 8.666, de 21 de junho de 1993, nº 8.987, de 13 de fevereiro de 1995, nº 9.074, de 7 de julho de 1995, nº 9.427, de 26 de dezembro de 1996, e autoriza o Poder Executivo a promover a reestruturação da Centrais Elétricas Brasileiras - ELETROBRÁS e de suas subsidiárias e dá outras providências.
 
-LEI Nº 9.648, DE 27 DE MAIO DE 1998
-
-Altera dispositivos das Leis nº 3.890-A, de 25 de abril de 1961, nº 8.666, de 21 de junho de 1993, nº 8.987, de 13 de fevereiro de 1995, nº 9.074, de 7 de julho de 1995, nº 9.427, de 26 de dezembro de 1996, e autoriza o Poder Executivo a promover a reestruturação da Centrais Elétricas Brasileiras - ELETROBRÁS e de suas subsidiárias e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

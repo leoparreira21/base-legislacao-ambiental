@@ -110,7 +110,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#cadmio` | 1 |
 | `#cafe` | 1 |
 | `#cal-calcario` | 1 |
-| `#caldeira` | 6 |
+| `#caldeira` | 7 |
 | `#cana-de-acucar` | 5 |
 | `#canalizacao` | 3 |
 | `#cancelamento-licenca` | 6 |
@@ -132,10 +132,10 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#certidao-municipal` | 31 |
 | `#certidao-negativa-debito` | 2 |
 | `#chamine` | 5 |
-| `#chumbo` | 6 |
+| `#chumbo` | 7 |
 | `#cianobacteria` | 6 |
 | `#ciclomotor` | 1 |
-| `#cimento` | 4 |
+| `#cimento` | 5 |
 | `#cipa` | 1 |
 | `#cites` | 1 |
 | `#classe-risco-solo` | 3 |
@@ -264,7 +264,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#embalagem` | 15 |
 | `#embalagem-agrotoxico` | 1 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 85 |
+| `#emissao-atmosferica` | 86 |
 | `#emissao-evaporativa` | 5 |
 | `#emissario-submarino` | 1 |
 | `#emolumento` | 1 |
@@ -309,7 +309,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#faxinal` | 2 |
 | `#fca` | 1 |
 | `#fds` | 1 |
-| `#fertilizante` | 10 |
+| `#fertilizante` | 11 |
 | `#fiscalizacao` | 90 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
@@ -317,7 +317,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#floresta-plantada` | 10 |
 | `#florestas-publicas` | 1 |
 | `#fonte-existente` | 1 |
-| `#fonte-fixa` | 6 |
+| `#fonte-fixa` | 7 |
 | `#fonte-movel` | 22 |
 | `#fonte-radioativa` | 1 |
 | `#formas-jovens` | 3 |
@@ -463,6 +463,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenciamento-simplificado` | 4 |
 | `#licenciamento-trifasico` | 18 |
 | `#licitacao` | 7 |
+| `#limite-de-emissao` | 1 |
 | `#limite-tolerancia` | 1 |
 | `#linha-transmissao` | 1 |
 | `#lir` | 18 |
@@ -520,7 +521,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#modalidade` | 13 |
 | `#modalidade-licenciamento` | 1 |
 | `#modulo-fiscal` | 3 |
-| `#monitoramento` | 112 |
+| `#monitoramento` | 113 |
 | `#monitoramento-ambiental` | 7 |
 | `#monitoramento-continuo` | 6 |
 | `#monitoramento-descontinuo` | 2 |
@@ -580,7 +581,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#padrao-lancamento` | 13 |
 | `#padrao-qualidade` | 14 |
 | `#padroes-de-lancamento` | 1 |
-| `#papel-celulose` | 8 |
+| `#papel-celulose` | 9 |
 | `#parcelamento-solo` | 23 |
 | `#parecer-tecnico` | 11 |
 | `#parque-aquicola` | 3 |
@@ -758,7 +759,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#redacao-alterada` | 35 |
 | `#rede-eletrica` | 2 |
 | `#rede-esgoto` | 4 |
-| `#refinaria` | 3 |
+| `#refinaria` | 4 |
 | `#regiao-metropolitana` | 21 |
 | `#regularizacao` | 44 |
 | `#regularizacao-fundiaria` | 10 |
@@ -832,7 +833,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#setor-eletrico` | 1 |
 | `#siacr` | 1 |
 | `#sicar` | 12 |
-| `#siderurgia` | 1 |
+| `#siderurgia` | 2 |
 | `#silvicultura` | 2 |
 | `#sinaflor` | 23 |
 | `#sinalizacao-seguranca` | 3 |
@@ -919,7 +920,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tubulacao` | 1 |
 | `#turbidez` | 3 |
 | `#turbina` | 1 |
-| `#turbina-gas` | 1 |
+| `#turbina-gas` | 2 |
 | `#turismo` | 10 |
 | `#ugl` | 6 |
 | `#unidade-conservacao` | 220 |
@@ -949,7 +950,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#viabilidade-ambiental` | 5 |
 | `#viabilidade-locacional` | 4 |
 | `#vida-util` | 3 |
-| `#vidro` | 2 |
+| `#vidro` | 3 |
 | `#vinhaca` | 1 |
 | `#vistoria` | 18 |
 | `#viveiro` | 10 |

@@ -34,10 +34,6 @@ sha256_md_historico: "714a4a17e88b125f813f6ff7b181437c93c40d93168aa4d03cf83b9074
 
 > **Ementa:** Acrescenta § 7º ao art. 225 da Constituição Federal para determinar que práticas desportivas que utilizem animais não são consideradas cruéis, nas condições que especifica.
 
-EMENDA CONSTITUCIONAL Nº 96
-
-Acrescenta § 7º ao art. 225 da Constituição Federal para determinar que práticas desportivas que utilizem animais não são consideradas cruéis, nas condições que especifica.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.787, de 11 de janeiro de 2013 {#lei-federal-12787-2013}
 
-> **Ementa:** Dispõe sobre a Política Nacional de Irrigação; altera o art. 25 da Lei nº 10.438, de 26 de abril de 2002; revoga as Leis nºs 6.662, de 25 de junho de 1979, 8.657, de 21 de maio de 1993, e os Decretos-Lei nºs 2.032, de 9 de junho de 1983, e 2.369, de 11 de novembro de 1987; e dá outras providências.
-
-**LEI Nº 12.787, DE 11 DE JANEIRO DE 2013**
-
-Dispõe sobre a Política Nacional de Irrigação; altera o art. 25 da [[lei-federal-10438-2002|Lei nº 10.438, de 26 de abril de 2002]]; revoga as Leis nºs 6.662, de 25 de junho de 1979, 8.657, de 21 de maio de 1993, e os Decretos-Lei nºs 2.032, de 9 de junho de 1983, e 2.369, de 11 de novembro de 1987; e dá outras providências.
+> **Ementa:** Dispõe sobre a Política Nacional de Irrigação; altera o art. 25 da [[lei-federal-10438-2002|Lei nº 10.438, de 26 de abril de 2002]]; revoga as Leis nºs 6.662, de 25 de junho de 1979, 8.657, de 21 de maio de 1993, e os Decretos-Lei nºs 2.032, de 9 de junho de 1983, e 2.369, de 11 de novembro de 1987; e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**
 

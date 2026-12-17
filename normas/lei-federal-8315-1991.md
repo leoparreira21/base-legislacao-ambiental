@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a criação do Serviço Nacional de Aprendizagem Rural - SENAR nos termos do art. 62 do Ato das Disposições Constitucionais Transitórias.
 
-**LEI Nº 8.315, DE 23 DE DEZEMBRO DE 1991**
-
-Dispõe sobre a criação do Serviço Nacional de Aprendizagem Rural - SENAR nos termos do art. 62 do Ato das Disposições Constitucionais Transitórias.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre enquadramento e contribuição sindical rural.
 
-DECRETO-LEI Nº 1.166, DE 15 DE ABRIL DE 1971
-
-Dispõe sobre enquadramento e contribuição sindical rural.
-
 O PRESIDENTE DA REPÚBLICA, usando da atribuição que lhe confere o artigo 55, item II, da Constituição,
 
 DECRETA:

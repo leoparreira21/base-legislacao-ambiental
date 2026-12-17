@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 7.359, de 10 de setembro de 1985 {#lei-federal-7359-1985}
 
-> **Ementa:** Acrescenta parágrafo ao artigo 232 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.
-
-LEI Nº 7.359, DE 10 DE SETEMBRO DE 1985.
-
-Acrescenta parágrafo ao art. 232 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
+> **Ementa:** Acrescenta parágrafo ao art. 232 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

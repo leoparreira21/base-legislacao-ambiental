@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Emenda Constitucional nº 33, de 11 de dezembro de 2001 {#emenda-constitucional-federal-33-2001}
 
-> **Ementa:** Altera os arts. 149, 155 e 177 da Constituição Federal
-
-EMENDA CONSTITUCIONAL Nº 33
-
-***Altera os arts. 149, 155 e 177 da Constituição Federal.***
+> **Ementa:** Altera os arts. 149, 155 e 177 da Constituição Federal.
 
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal,
 

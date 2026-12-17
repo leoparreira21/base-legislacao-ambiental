@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.308, de 6 de julho de 2016 {#lei-federal-13308-2016}
 
-> **Ementa:** Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, determinando a manutenção preventiva das redes de drenagem pluvial.
-
-LEI Nº 13.308, DE 6 DE JULHO DE 2016
-
-Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]], que estabelece diretrizes nacionais para o saneamento básico, determinando a manutenção preventiva das redes de drenagem pluvial.
+> **Ementa:** Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]], que estabelece diretrizes nacionais para o saneamento básico, determinando a manutenção preventiva das redes de drenagem pluvial.
 
 **O VICE-PRESIDENTE DA REPÚBLICA**, no exercício do cargo de **PRESIDENTE DA REPÚBLICA**
 

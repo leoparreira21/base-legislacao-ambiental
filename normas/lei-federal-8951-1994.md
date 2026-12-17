@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.951, de 13 de dezembro de 1994 {#lei-federal-8951-1994}
 
-> **Ementa:** Altera dispositivos do Código de Processo Civil sobre as ações de   consignação em pagamento e de usucapião.
+> **Ementa:** Altera dispositivos do Código de Processo Civil sobre as ações de consignação em pagamento e de usucapião.
 
 1
-
-LEI Nº 8.951, DE 13 DE DEZEMBRO DE 1994
-
-Altera dispositivos do Código de Processo Civil sobre as ações de consignação em pagamento e de usucapião.
 
 **O PRESIDENTE DA CÂMARA DOS DEPUTADOS** no exercício do cargo de PRESIDENTE DA REPÚBLICA
 

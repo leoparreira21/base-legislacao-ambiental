@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 9.177, de 23 de outubro de 2017 {#decreto-federal-9177-2017}
 
-> **Ementa:** Regulamenta o art. 33 da Lei nº 12.305, de 2 de agosto de 2010, que institui a Política Nacional de Resíduos Sólidos, e complementa os art. 16 e art. 17 do Decreto nº 7.404, de 23 de dezembro de 2010 e dá outras providências.
-
-DECRETO Nº 9.177, DE 23 DE OUTUBRO DE 2017
-
-Regulamenta o art. 33 da [[lei-federal-12305-2010|Lei nº 12.305, de 2 de agosto de 2010]], que institui a Política Nacional de Resíduos Sólidos, e complementa os art. 16 e art. 17 do [[decreto-federal-7404-2010|Decreto nº 7.404, de 23 de dezembro de 2010]] e dá outras providências.
+> **Ementa:** Regulamenta o art. 33 da [[lei-federal-12305-2010|Lei nº 12.305, de 2 de agosto de 2010]], que institui a Política Nacional de Resíduos Sólidos, e complementa os art. 16 e art. 17 do [[decreto-federal-7404-2010|Decreto nº 7.404, de 23 de dezembro de 2010]] e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, **caput**, inciso IV, da Constituição, e tendo em vista o disposto nos art. 33 e art. 34 da [[lei-federal-12305-2010|Lei nº 12.305, de 2 de agosto de 2010]],
 

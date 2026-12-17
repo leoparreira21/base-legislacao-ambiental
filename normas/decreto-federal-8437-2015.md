@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 8.437, de 22 de abril de 2015 {#decreto-federal-8437-2015}
 
-> **Ementa:** REGULAMENTA O DISPOSTO NO ART. 7º, CAPUT, INCISO XIV, ALÍNEA "H", E PARÁGRAFO ÚNICO, DA LEI COMPLEMENTAR Nº 140, DE 8 DE DEZEMBRO DE 2011, PARA ESTABELECER AS TIPOLOGIAS DE EMPREENDIMENTOS E ATIVIDADES CUJO LICENCIAMENTO AMBIENTAL SERÁ DE COMPETÊNCIA DA UNIÃO.
-
-DECRETO Nº 8.437, DE 22 DE ABRIL DE 2015
-
-***Regulamenta o disposto no art. 7º, caput, inciso XIV, alínea "h", e parágrafo único, da [[lei-complementar-federal-140-2011|Lei Complementar nº 140, de 8 de dezembro de 2011]], para estabelecer as tipologias de empreendimentos e atividades cujo licenciamento ambiental será de competência da União.***
+> **Ementa:** Regulamenta o disposto no art. 7º, caput, inciso XIV, alínea "h", e parágrafo único, da [[lei-complementar-federal-140-2011|Lei Complementar nº 140, de 8 de dezembro de 2011]], para estabelecer as tipologias de empreendimentos e atividades cujo licenciamento ambiental será de competência da União.
 
 **A PRESIDENTA DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, caput, IV, da Constituição, e tendo em vista o disposto no art. 7º, caput, inciso XIV, alínea "h" e parágrafo único, da [[lei-complementar-federal-140-2011|Lei Complementar nº 140, de 8 de dezembro de 2011]],
 

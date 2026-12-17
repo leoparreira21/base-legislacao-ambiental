@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.546, de 4 de abril de 2023 {#lei-federal-14546-2023}
 
-> **Ementa:** Altera a Lei nº 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para estabelecer medidas de prevenção a desperdícios, de aproveitamento das águas de chuva e de reúso não potável das águas cinzas.
-
-**LEI Nº 14.546, DE 4 DE ABRIL DE 2023**
-
-***Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]] (Lei de Saneamento Básico), para estabelecer medidas de prevenção a desperdícios, de aproveitamento das águas de chuva e de reúso não potável das águas cinzas.***
+> **Ementa:** Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]] (Lei de Saneamento Básico), para estabelecer medidas de prevenção a desperdícios, de aproveitamento das águas de chuva e de reúso não potável das águas cinzas.
 
 **O PRESIDENTE DA REPÚBLICA**
 

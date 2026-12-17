@@ -32,10 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Institui o Programa Nacional de Apoio à Aquisição de Habitação para Profissionais da Segurança Pública - Programa Habite Seguro.
 
-MEDIDA PROVISÓRIA Nº 1.070, DE 13 DE SETEMBRO DE 2021
-
-Institui o Programa Nacional de Apoio à Aquisição de Habitação para Profissionais da Segurança Pública - Programa Habite Seguro.
-
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 
 #### CAPÍTULO I — DO PROGRAMA NACIONAL DE APOIO À AQUISIÇÃO DE HABITAÇÃO PARA PROFISSIONAIS DA SEGURANÇA PÚBLICA

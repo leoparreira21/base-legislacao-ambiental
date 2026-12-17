@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.363, de 25 de novembro de 2016 {#lei-federal-13363-2016}
 
-> **Ementa:** Altera a Lei nº 8.906, de 4 de julho de 1994, e a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para estipular direitos e garantias para a advogada gestante, lactante, adotante ou que der à luz e para o advogado que se tornar pai.
-
-LEI Nº 13.363, DE 25 DE NOVEMBRO DE 2016
-
-Altera a [[lei-federal-8906-1994|Lei nº 8.906, de 4 de julho de 1994]], e a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), para estipular direitos e garantias para a advogada gestante, lactante, adotante ou que der à luz e para o advogado que se tornar pai.
+> **Ementa:** Altera a [[lei-federal-8906-1994|Lei nº 8.906, de 4 de julho de 1994]], e a [[lei-federal-13105-2015|Lei nº 13.105, de 16 de março de 2015]] (Código de Processo Civil), para estipular direitos e garantias para a advogada gestante, lactante, adotante ou que der à luz e para o advogado que se tornar pai.
 
 **O PRESIDENTE DA REPÚBLICA**
 

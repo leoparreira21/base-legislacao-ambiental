@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a organização da Presidência da República e dos Ministérios, e dá outras providências.
 
-LEI Nº 9.649, DE 27 DE MAIO DE 1998
-
-Dispõe sobre a organização da Presidência da República e dos Ministérios, e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA,**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

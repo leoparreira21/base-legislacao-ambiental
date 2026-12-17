@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.932, de 23 de julho de 2024 {#lei-federal-14932-2024}
 
-> **Ementa:** Acrescenta § 5º ao art. 29 da Lei nº 12.651, de 25 de maio de 2012 (Código Florestal), para autorizar a apresentação do Cadastro Ambiental Rural (CAR) para fins de apuração da área tributável de imóvel rural; e revoga o § 1º do art. 17-O da Lei nº 6.938, de 31 de agosto de 1981, para retirar o caráter obrigatório da utilização do Ato Declaratório Ambiental (ADA) para efeito de redução do valor a pagar do Imposto sobre a Propriedade Territorial Rural (ITR).
-
-LEI Nº 14.932, DE 23 DE JULHO DE 2024
-
-Acrescenta § 5º ao art. 29 da [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]] (Código Florestal), para autorizar a apresentação do Cadastro Ambiental Rural (CAR) para fins de apuração da área tributável de imóvel rural; e revoga o § 1º do art. 17-O da [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], para retirar o caráter obrigatório da utilização do Ato Declaratório Ambiental (ADA) para efeito de redução do valor a pagar do Imposto sobre a Propriedade Territorial Rural (ITR).
+> **Ementa:** Acrescenta § 5º ao art. 29 da [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]] (Código Florestal), para autorizar a apresentação do Cadastro Ambiental Rural (CAR) para fins de apuração da área tributável de imóvel rural; e revoga o § 1º do art. 17-O da [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], para retirar o caráter obrigatório da utilização do Ato Declaratório Ambiental (ADA) para efeito de redução do valor a pagar do Imposto sobre a Propriedade Territorial Rural (ITR).
 
 **O PRESIDENTE DA REPÚBLICA**
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Emenda Constitucional nº 31, de 14 de dezembro de 2000 {#emenda-constitucional-federal-31-2000}
 
-> **Ementa:** Altera o Ato das Disposições Transitórias, introduzindo artigos que criam o Fundo de Combate e Erradicação da Pobreza.
-
-EMENDA CONSTITUCIONAL Nº 31.
-
-Altera o Ato das Disposições Constitucionais Transitórias, introduzindo artigos que criam o Fundo de Combate e Erradicação da Pobreza.
+> **Ementa:** Altera o Ato das Disposições Constitucionais Transitórias, introduzindo artigos que criam o Fundo de Combate e Erradicação da Pobreza.
 
 As Mesas da Câmara dos Deputados e do Senado Federal nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte emenda ao texto constitucional:
 

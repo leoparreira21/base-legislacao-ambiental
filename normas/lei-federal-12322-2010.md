@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.322, de 9 de setembro de 2010 {#lei-federal-12322-2010}
 
-> **Ementa:** Transforma o agravo de instrumento interposto contra decisão que não admite recurso extraordinário ou especial em agravo nos próprios autos, alterando dispositivos da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.
-
-**LEI Nº 12.322, DE 9 DE SETEMBRO DE 2010**
-
-***Transforma o agravo de instrumento interposto contra decisão que não admite recurso extraordinário ou especial em agravo nos próprios autos, alterando dispositivos da Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.***
+> **Ementa:** Transforma o agravo de instrumento interposto contra decisão que não admite recurso extraordinário ou especial em agravo nos próprios autos, alterando dispositivos da Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.
 
 **O PRESIDENTE DA REPÚBLICA** Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

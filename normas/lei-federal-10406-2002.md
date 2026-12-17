@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Institui o Código Civil.
 
-LEI Nº 10.406, DE 10 DE JANEIRO DE 2002
-
-Institui o Código Civil.
-
 O PRESIDENTE DA REPÚBLICA
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

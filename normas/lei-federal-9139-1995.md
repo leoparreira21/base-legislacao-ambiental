@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 9.139, de 30 de novembro de 1995 {#lei-federal-9139-1995}
 
-> **Ementa:** Altera dispositivos da Lei nº 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil, que tratam do agravo de instrumento.
+> **Ementa:** Altera dispositivos da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]], que institui o Código de Processo Civil, que tratam do agravo de instrumento.
 
 1
-
-LEI Nº 9.139, DE 30 DE NOVEMBRO DE 1995.
-
-Altera dispositivos da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]], que institui o Código de Processo Civil, que tratam do agravo de instrumento.
 
 **O PRESIDENTE DA REPÚBLICA**
 

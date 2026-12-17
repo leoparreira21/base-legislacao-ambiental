@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Institui o Código Eleitoral.
 
-LEI Nº 4.737, DE 15 DE JULHO DE 1965
-
-Institui o Código Eleitoral.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que sanciono a seguinte Lei, aprovada pelo Congresso Nacional, nos termos do art. 4º, *caput*, do Ato Institucional, de 9 de abril de 1964.

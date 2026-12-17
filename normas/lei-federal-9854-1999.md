@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 9.854, de 27 de outubro de 1999 {#lei-federal-9854-1999}
 
-> **Ementa:** Altera dispositivos da Lei n. 8666, de 21 de junho de 1993, que regula o art 37, inciso XXI, da Constituição Federal, institui normas para licitações e contratos da Administração Pública e dá outras providências.
-
-LEI Nº 9.854, DE 27 DE OUTUBRO DE 1999.
-
-Altera dispositivos da [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]], que regula o art. 37, inciso XXI, da Constituição Federal, institui normas para licitações e contratos da Administração Pública e dá outras providências.
+> **Ementa:** Altera dispositivos da [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]], que regula o art. 37, inciso XXI, da Constituição Federal, institui normas para licitações e contratos da Administração Pública e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:
 

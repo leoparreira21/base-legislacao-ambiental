@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.066, de 30 de setembro de 2020 {#lei-federal-14066-2020}
 
-> **Ementa:** Altera a Lei nº 12.334, de 20 de setembro de 2010, que estabelece a Política Nacional de Segurança de Barragens (PNSB), a Lei nº 7.797, de 10 de julho de 1989, que cria o Fundo Nacional do Meio Ambiente (FNMA), a Lei nº 9.433, de 8 de janeiro de 1997, que institui a Política Nacional de Recursos Hídricos, e o Decreto-Lei nº 227, de 28 de fevereiro de 1967 (Código de Mineração).
-
-LEI Nº 14.066, DE 30 DE SETEMBRO DE 2020
-
-Altera a [[lei-federal-12334-2010|Lei nº 12.334, de 20 de setembro de 2010]], que estabelece a Política Nacional de Segurança de Barragens (PNSB), a [[lei-federal-7797-1989|Lei nº 7.797, de 10 de julho de 1989]], que cria o Fundo Nacional do Meio Ambiente (FNMA), a [[lei-federal-9433-1997|Lei nº 9.433, de 8 de janeiro de 1997]], que institui a Política Nacional de Recursos Hídricos, e o [[decreto-lei-federal-227-1967|Decreto-Lei nº 227, de 28 de fevereiro de 1967]] (Código de Mineração).
+> **Ementa:** Altera a [[lei-federal-12334-2010|Lei nº 12.334, de 20 de setembro de 2010]], que estabelece a Política Nacional de Segurança de Barragens (PNSB), a [[lei-federal-7797-1989|Lei nº 7.797, de 10 de julho de 1989]], que cria o Fundo Nacional do Meio Ambiente (FNMA), a [[lei-federal-9433-1997|Lei nº 9.433, de 8 de janeiro de 1997]], que institui a Política Nacional de Recursos Hídricos, e o [[decreto-lei-federal-227-1967|Decreto-Lei nº 227, de 28 de fevereiro de 1967]] (Código de Mineração).
 
 **O PRESIDENTE DA REPÚBLICA**
 

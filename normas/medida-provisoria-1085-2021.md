@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Medida Provisória nº 1.085, de 27 de dezembro de 2021 {#medida-provisoria-1085-2021}
 
-> **Ementa:** Dispõe sobre o Sistema Eletrônico dos Registros Públicos - SERP, de que trata o art. 37 da Lei nº 11.977, de 7 de julho de 2009, e altera a Lei nº 4.591, de 16 de dezembro de 1964, a Lei nº 6.015, de 31 de dezembro de 1973, a Lei nº 6.766, de 19 de dezembro de 1979, a Lei nº 8.935, de 18 de novembro de 1994, a Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, a Lei nº 11.977, de 2009, a Lei nº 13.097, de 19 de janeiro de 2015, e a Lei nº 13.465, de 11 de julho de 2017.
-
-MEDIDA PROVISÓRIA Nº 1.085, DE 27 de dezembro de 2021
-
-Dispõe sobre o Sistema Eletrônico dos Registros Públicos - SERP, de que trata o art. 37 da [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], e altera a [[lei-federal-4591-1964|Lei nº 4.591, de 16 de dezembro de 1964]], a [[lei-federal-6015-1973|Lei nº 6.015, de 31 de dezembro de 1973]], a [[lei-federal-6766-1979|Lei nº 6.766, de 19 de dezembro de 1979]], a [[lei-federal-8935-1994|Lei nº 8.935, de 18 de novembro de 1994]], a [[lei-federal-10406-2002|Lei nº 10.406, de 10 de janeiro de 2002]] - Código Civil, a [[lei-federal-11977-2009|Lei nº 11.977, de 2009]], a [[lei-federal-13097-2015|Lei nº 13.097, de 19 de janeiro de 2015]], e a [[lei-federal-13465-2017|Lei nº 13.465, de 11 de julho de 2017]].
+> **Ementa:** Dispõe sobre o Sistema Eletrônico dos Registros Públicos - SERP, de que trata o art. 37 da [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], e altera a [[lei-federal-4591-1964|Lei nº 4.591, de 16 de dezembro de 1964]], a [[lei-federal-6015-1973|Lei nº 6.015, de 31 de dezembro de 1973]], a [[lei-federal-6766-1979|Lei nº 6.766, de 19 de dezembro de 1979]], a [[lei-federal-8935-1994|Lei nº 8.935, de 18 de novembro de 1994]], a [[lei-federal-10406-2002|Lei nº 10.406, de 10 de janeiro de 2002]] - Código Civil, a [[lei-federal-11977-2009|Lei nº 11.977, de 2009]], a [[lei-federal-13097-2015|Lei nº 13.097, de 19 de janeiro de 2015]], e a [[lei-federal-13465-2017|Lei nº 13.465, de 11 de julho de 2017]].
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62, da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

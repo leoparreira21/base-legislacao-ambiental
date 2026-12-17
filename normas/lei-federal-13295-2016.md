@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.295, de 14 de junho de 2016 {#lei-federal-13295-2016}
 
-> **Ementa:** Altera a Lei nº 12.096, de 24 de novembro de 2009, a Lei nº 12.844, de 19 de julho de 2013, a Lei nº 12.651, de 25 de maio de 2012, e a Lei nº 10.177, de 12 de janeiro de 2001.
-
-LEI Nº 13.295, DE 14 DE JUNHO DE 2016
-
-Altera a [[lei-federal-12096-2009|Lei nº 12.096, de 24 de novembro de 2009]], a [[lei-federal-12844-2013|Lei nº 12.844, de 19 de julho de 2013]], a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], e a [[lei-federal-10177-2001|Lei nº 10.177, de 12 de janeiro de 2001]].
+> **Ementa:** Altera a [[lei-federal-12096-2009|Lei nº 12.096, de 24 de novembro de 2009]], a [[lei-federal-12844-2013|Lei nº 12.844, de 19 de julho de 2013]], a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], e a [[lei-federal-10177-2001|Lei nº 10.177, de 12 de janeiro de 2001]].
 
 **O VICE-PRESIDENTE DA REPÚBLICA**, no exercício do cargo de **PRESIDENTE DA REPÚBLICA**
 

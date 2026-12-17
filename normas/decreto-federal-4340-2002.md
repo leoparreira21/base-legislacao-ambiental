@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 4.340, de 22 de agosto de 2002 {#decreto-federal-4340-2002}
 
-> **Ementa:** REGULAMENTA ARTIGOS DA LEI 9.985, DE 18 DE JULHO DE 2000, QUE DISPÕE SOBRE O SISTEMA NACIONAL DE UNIDADES DE CONSERVAÇÃO DA NATUREZA- SNUC, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 4.340, DE 22 DE AGOSTO DE 2002**
-
-***Regulamenta artigos da [[lei-federal-9985-2000|Lei nº 9.985, de 18 de julho de 2000]], que dispõe sobre o Sistema Nacional de Unidades de Conservação da Natureza - SNUC, e dá outras providências.***
+> **Ementa:** Regulamenta artigos da [[lei-federal-9985-2000|Lei nº 9.985, de 18 de julho de 2000]], que dispõe sobre o Sistema Nacional de Unidades de Conservação da Natureza - SNUC, e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe conferem o art. 84, inciso IV, e o art. 225, § 1, incisos I, II, III e VII, da Constituição Federal, e tendo em vista o disposto na [[lei-federal-9985-2000|Lei nº 9.985, de 18 de julho de 2000]],
 

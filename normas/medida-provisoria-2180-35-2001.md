@@ -32,9 +32,7 @@ urn: "urn:lex:br:federal:medida.provisoria:2001-08-24;2180-35"
 
 # Medida Provisória nº 2.180-35, de 24 de agosto de 2001 {#medida-provisoria-2180-35-2001}
 
-> **Ementa:** Acresce e altera dispositivos das Leis nºs 8.437, de 30 de junho de 1992, 9.028, de 12 de abril de 1995, 9.494, de 10 de setembro de 1997, 7.347, de 24 de julho de 1985, 8.429, de 2 de junho de 1992, 9.704, de 17 de novembro de 1998, do Decreto-Lei nº 5.452, de 1º de maio de 1943, das Leis nºs 5.869, de 11 de janeiro de 1973, e 4.348, de 26 de junho de 1964, e dá outras providências.
-
-Acresce e altera dispositivos das Leis nºs 8.437, de 30 de junho de 1992, 9.028, de 12 de abril de 1995, 9.494, de 10 de setembro de 1997, 7.347, de 24 de julho de 1985, 8.429, de 2 de junho de 1992, 9.704, de 17 de novembro de 1998, do [[decreto-lei-federal-5452-1943|Decreto-Lei nº 5.452, de 1º de maio de 1943]], das Leis nºs 5.869, de 11 de janeiro de 1973, e 4.348, de 26 de junho de 1964, e dá outras providências.
+> **Ementa:** Acresce e altera dispositivos das Leis nºs 8.437, de 30 de junho de 1992, 9.028, de 12 de abril de 1995, 9.494, de 10 de setembro de 1997, 7.347, de 24 de julho de 1985, 8.429, de 2 de junho de 1992, 9.704, de 17 de novembro de 1998, do [[decreto-lei-federal-5452-1943|Decreto-Lei nº 5.452, de 1º de maio de 1943]], das Leis nºs 5.869, de 11 de janeiro de 1973, e 4.348, de 26 de junho de 1964, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

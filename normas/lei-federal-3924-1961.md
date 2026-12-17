@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 3.924, de 26 de julho de 1961 {#lei-federal-3924-1961}
 
-> **Ementa:** Dispõe sobre os monumentos arqueológicos e pré-históricos.
-
-LEI Nº 3.924, DE 26 DE JULHO DE 1961
-
-Dispõe sôbre os monumentos arqueológicos e pré-históricos.
+> **Ementa:** Dispõe sôbre os monumentos arqueológicos e pré-históricos.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:
 

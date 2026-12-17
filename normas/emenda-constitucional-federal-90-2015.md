@@ -34,10 +34,6 @@ sha256_md_historico: "ee17cbe8149f7e803e31b388b9472cb8727bc645606ebca8952a7e2945
 
 > **Ementa:** Dá nova redação ao art. 6º da Constituição Federal, para introduzir o transporte como direito social.
 
-EMENDA CONSTITUCIONAL Nº 90
-
-Dá nova redação ao art. 6º da Constituição Federal, para introduzir o transporte como direito social.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Artigo único {#art1u}

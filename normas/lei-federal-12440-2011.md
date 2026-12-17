@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.440, de 7 de julho de 2011 {#lei-federal-12440-2011}
 
-> **Ementa:** Acrescenta Título VII-A à Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para instituir a Certidão Negativa de Débitos Trabalhistas, e altera a Lei nº 8.666, de 21 de junho de 1993.
-
-**LEI Nº 12.440, DE 7 DE JULHO DE 2011**
-
-***Acrescenta Título VII-A à Consolidação das Leis do Trabalho (CLT), aprovada pelo [[decreto-lei-federal-5452-1943|Decreto-Lei nº 5.452, de 1º de maio de 1943]], para instituir a Certidão Negativa de Débitos Trabalhistas, e altera a [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]].***
+> **Ementa:** Acrescenta Título VII-A à Consolidação das Leis do Trabalho (CLT), aprovada pelo [[decreto-lei-federal-5452-1943|Decreto-Lei nº 5.452, de 1º de maio de 1943]], para instituir a Certidão Negativa de Débitos Trabalhistas, e altera a [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]].
 
 A P R E S I D E N T A D A R E P Ú B L I C A
 

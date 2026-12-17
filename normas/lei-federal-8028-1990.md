@@ -32,11 +32,7 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a organização da Presidência da República e dos Ministérios e dá outras providências.
 
-LEI Nº 8.028, DE 12 DE ABRIL DE 1990
-
 *(Vide art. 34 da Lei nº 8490, de 19/11/1992)*
-
-Dispõe sobre a organização da Presidência da República e dos Ministérios e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA
 

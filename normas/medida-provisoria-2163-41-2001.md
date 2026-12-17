@@ -32,9 +32,7 @@ urn: "urn:lex:br:federal:medida.provisoria:2001-08-23;2163-41"
 
 # Medida Provisória nº 2.163-41, de 23 de agosto de 2001 {#medida-provisoria-2163-41-2001}
 
-> **Ementa:** Acrescenta dispositivo à Lei nº 9.605, de 12 de fevereiro de 1998, que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente.
-
-Acrescenta dispositivo à [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente.
+> **Ementa:** Acrescenta dispositivo à [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

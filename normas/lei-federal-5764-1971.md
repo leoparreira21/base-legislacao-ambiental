@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Define a Política Nacional de Cooperativismo, institui o regime jurídico das sociedades cooperativas, e dá outras providências.
 
-LEI Nº 5.764, DE 16 DE DEZEMBRO DE 1971
-
-Define a Política Nacional de Cooperativismo, institui o regime jurídico das sociedades cooperativas, e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

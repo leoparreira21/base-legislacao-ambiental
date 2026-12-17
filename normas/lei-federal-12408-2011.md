@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.408, de 25 de maio de 2011 {#lei-federal-12408-2011}
 
-> **Ementa:** Altera o art. 65 da Lei nº 9.605, de 12 de fevereiro de 1998, para descriminalizar o ato de grafitar, e dispõe sobre a proibição de comercialização de tintas em embalagens do tipo aerossol a menores de 18 (dezoito) anos.
-
-**LEI Nº 12.408, DE 25 DE MAIO DE 2011**
-
-***Altera o art. 65 da [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], para descriminalizar o ato de grafitar, e dispõe sobre a proibição de comercialização de tintas em embalagens do tipo aerossol a menores de 18 (dezoito) anos.***
+> **Ementa:** Altera o art. 65 da [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], para descriminalizar o ato de grafitar, e dispõe sobre a proibição de comercialização de tintas em embalagens do tipo aerossol a menores de 18 (dezoito) anos.
 
 A P R E S I D E N T A D A R E P Ú B L I C A
 

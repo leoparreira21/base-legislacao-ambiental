@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.675, de 11 de junho de 2018 {#lei-federal-13675-2018}
 
-> **Ementa:** Disciplina a organização e o funcionamento dos órgãos responsáveis pela segurança pública, nos termos do § 7º do art. 144 da Constituição Federal; cria a Política Nacional de Segurança Pública e Defesa Social (PNSPDS); institui o Sistema Único de Segurança Pública (Susp); altera a Lei Complementar nº 79, de 7 de janeiro de 1994, a Lei nº 10.201, de 14 de fevereiro de 2001, e a Lei nº 11.530, de 24 de outubro de 2007; e revoga dispositivos da Lei nº 12.681, de 4 de julho de 2012.
-
-**LEI Nº 13.675, DE 11 DE JUNHO DE 2018**
-
-Disciplina a organização e o funcionamento dos órgãos responsáveis pela segurança pública, nos termos do § 7º do art. 144 da Constituição Federal; cria a Política Nacional de Segurança Pública e Defesa Social (PNSPDS); institui o Sistema Único de Segurança Pública (Susp); altera a [[lei-complementar-federal-79-1994|Lei Complementar nº 79, de 7 de janeiro de 1994]], a [[lei-federal-10201-2001|Lei nº 10.201, de 14 de fevereiro de 2001]], e a [[lei-federal-11530-2007|Lei nº 11.530, de 24 de outubro de 2007]]; e revoga dispositivos da [[lei-federal-12681-2012|Lei nº 12.681, de 4 de julho de 2012]].
+> **Ementa:** Disciplina a organização e o funcionamento dos órgãos responsáveis pela segurança pública, nos termos do § 7º do art. 144 da Constituição Federal; cria a Política Nacional de Segurança Pública e Defesa Social (PNSPDS); institui o Sistema Único de Segurança Pública (Susp); altera a [[lei-complementar-federal-79-1994|Lei Complementar nº 79, de 7 de janeiro de 1994]], a [[lei-federal-10201-2001|Lei nº 10.201, de 14 de fevereiro de 2001]], e a [[lei-federal-11530-2007|Lei nº 11.530, de 24 de outubro de 2007]]; e revoga dispositivos da [[lei-federal-12681-2012|Lei nº 12.681, de 4 de julho de 2012]].
 
 **O PRESIDENTE DA REPÚBLICA**
 

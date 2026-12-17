@@ -34,10 +34,6 @@ sha256_md_historico: "da521d8810d8ad91726b28ce319e52673d32da41a3d4ba45b2e7fef834
 
 > **Ementa:** Altera o Ato das Disposições Constitucionais Transitórias, para instituir o Novo Regime Fiscal, e dá outras providências.
 
-EMENDA CONSTITUCIONAL Nº 95
-
-Altera o Ato das Disposições Constitucionais Transitórias, para instituir o Novo Regime Fiscal, e dá outras providências.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

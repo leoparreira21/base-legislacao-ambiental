@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.455, de 24 de agosto de 1992 {#lei-federal-8455-1992}
 
-> **Ementa:** Altera dispositivos da Lei n° 5.869, de 11 de janeiro de 1973 - Código de   Processo Civil, referentes à prova pericial.
+> **Ementa:** Altera dispositivos da [[lei-federal-5869-1973|Lei n° 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil, referentes à prova pericial.
 
 1
-
-LEI N° 8.455, DE 24 DE AGOSTO DE 1992
-
-Altera dispositivos da [[lei-federal-5869-1973|Lei n° 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil, referentes à prova pericial.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:
 

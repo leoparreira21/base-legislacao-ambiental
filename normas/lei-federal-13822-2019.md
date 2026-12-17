@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.822, de 3 de maio de 2019 {#lei-federal-13822-2019}
 
-> **Ementa:** Altera o § 2º do art. 6º da Lei nº 11.107, de 6 de abril de 2005, para estabelecer que, no consórcio público com personalidade jurídica de direito público, o pessoal será regido pela Consolidação das Leis do Trabalho (CLT).
-
-LEI Nº 13.822, DE 3 DE MAIO DE 2019
-
-Altera o § 2º do art. 6º da [[lei-federal-11107-2005|Lei nº 11.107, de 6 de abril de 2005]], para estabelecer que, no consórcio público com personalidade jurídica de direito público, o pessoal será regido pela Consolidação das Leis do Trabalho (CLT).
+> **Ementa:** Altera o § 2º do art. 6º da [[lei-federal-11107-2005|Lei nº 11.107, de 6 de abril de 2005]], para estabelecer que, no consórcio público com personalidade jurídica de direito público, o pessoal será regido pela Consolidação das Leis do Trabalho (CLT).
 
 **O PRESIDENT E DA REPÚBLICA**
 

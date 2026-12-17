@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre os bens imóveis da União dá outras providêncais.
 
-DECRETO-LEI Nº 9.760, DE 5 DE SETEMBRO DE 1946
-
-Dispõe sobre os bens imóveis da União dá outras providêncais.
-
 **O PRESIDENTE DA REPÚBLICA,** usando da atribuição que lhe confere o artigo 180, da Constituição,
 
 DECRETA:

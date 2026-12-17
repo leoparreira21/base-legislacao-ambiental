@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 91.236, de 8 de maio de 1985 {#decreto-federal-91236-1985}
 
-> **Ementa:** DISPÕE SOBRE A EXECUÇÃO FINANCEIRA DO FUNDO DE INVESTIMENTO SOCIAL FINSOCIAL E DA OUTRAS PROVIDENCIAS.
-
-**Decreto nº 91.236, de 08 de maIO de 1985**
-
-***Dispõe sobre a execução financeira do Fundo de Investimento Social FINSOCIAL e dá outras providências.***
+> **Ementa:** Dispõe sobre a execução financeira do Fundo de Investimento Social FINSOCIAL e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o artigo 81, item III, da Constituição,
 

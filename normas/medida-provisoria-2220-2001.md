@@ -32,10 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Dispõe sobre a concessão de uso especial de que trata o § 1º do art. 183 da Constituição, cria o Conselho Nacional de Desenvolvimento Urbano - CNDU e dá outras providências.
 
-**MEDIDA PROVISÓRIA Nº 2.220, DE 4 DE SETEMBRO DE 2001**
-
-Dispõe sobre a concessão de uso especial de que trata o § 1º do art. 183 da Constituição, cria o Conselho Nacional de Desenvolvimento Urbano - CNDU e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 
 #### CAPÍTULO I — DA CONCESSÃO DE USO ESPECIAL

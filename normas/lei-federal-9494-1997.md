@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 9.494, de 10 de setembro de 1997 {#lei-federal-9494-1997}
 
-> **Ementa:** Disciplina a aplicação da tutela antecipada contra a Fazenda Pública, altera a Lei nº 7.347, de 24 de julho de 1985, e dá outras providências.
-
-LEI Nº 9.494, DE 10 DE SETEMBRO DE 1997
-
-Disciplina a aplicação da tutela antecipada contra a Fazenda Pública, altera a [[lei-federal-7347-1985|Lei nº 7.347, de 24 de julho de 1985]], e dá outras providências.
+> **Ementa:** Disciplina a aplicação da tutela antecipada contra a Fazenda Pública, altera a [[lei-federal-7347-1985|Lei nº 7.347, de 24 de julho de 1985]], e dá outras providências.
 
 Faço saber que o **PRESIDENTE DA REPÚBLICA** adotou a [[medida-provisoria-1570-5-1997|Medida Provisória nº 1.570-5, de 1997]], que o Congresso Nacional aprovou, e eu, Antonio Carlos Magalhães, Presidente, para os efeitos do disposto no parágrafo único do art. 62 da Constituição Federal, promulgo a seguinte Lei:
 

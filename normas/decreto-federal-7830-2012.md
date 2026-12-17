@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.830, de 17 de outubro de 2012 {#decreto-federal-7830-2012}
 
-> **Ementa:** Dispõe sobre o Sistema de Cadastro Ambiental Rural, o Cadastro Ambiental Rural, estabelece normas de caráter geral aos Programas de Regularização Ambiental, de que trata a Lei nº 12.651, de 25 de maio de 2012, e dá outras providências.
-
-DECRETO Nº 7.830, DE 17 DE OUTUBRO DE 2012
-
-Dispõe sobre o Sistema de Cadastro Ambiental Rural, o Cadastro Ambiental Rural, estabelece normas de caráter geral aos Programas de Regularização Ambiental, de que trata a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], e dá outras providências.
+> **Ementa:** Dispõe sobre o Sistema de Cadastro Ambiental Rural, o Cadastro Ambiental Rural, estabelece normas de caráter geral aos Programas de Regularização Ambiental, de que trata a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, caput, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto na [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]],
 

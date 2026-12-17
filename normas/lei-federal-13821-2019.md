@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.821, de 3 de maio de 2019 {#lei-federal-13821-2019}
 
-> **Ementa:** Acrescenta parágrafo único ao art. 14 da Lei nº 11.107, de 6 de abril de 2005, para limitar as exigências legais de regularidade, por ocasião da celebração de convênios com a União, ao próprio consórcio público envolvido, sem estendê-las aos entes federativos nele consorciados.
-
-LEI Nº 13.821, DE 3 DE MAIO DE 2019
-
-Acrescenta parágrafo único ao art. 14 da [[lei-federal-11107-2005|Lei nº 11.107, de 6 de abril de 2005]], para limitar as exigências legais de regularidade, por ocasião da celebração de convênios com a União, ao próprio consórcio público envolvido, sem estendê-las aos entes federativos nele consorciados.
+> **Ementa:** Acrescenta parágrafo único ao art. 14 da [[lei-federal-11107-2005|Lei nº 11.107, de 6 de abril de 2005]], para limitar as exigências legais de regularidade, por ocasião da celebração de convênios com a União, ao próprio consórcio público envolvido, sem estendê-las aos entes federativos nele consorciados.
 
 **O PRESIDENT E DA REPÚBLICA**
 

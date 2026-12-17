@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 88.351, de 1º de junho de 1983 {#decreto-federal-88351-1983}
 
-> **Ementa:** REGULAMENTA A LEI 6.938, DE 31 DE AGOSTO DE 1981, E A LEI 6.902, DE 27 DE ABRIL DE 1981, QUE DISPÕEM, RESPECTIVAMENTE, SOBRE A POLITICA NACIONAL DO MEIO AMBIENTE E SOBRE A CRIAÇÃO DE ESTAÇÕES ECOLOGICAS E AREAS DE PROTEÇÃO AMBIENTAL, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO nº 88.351, de 01 de junho de 1983**
-
-***Regulamenta a [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], e a [[lei-federal-6902-1981|Lei nº 6.902, de 27 de abril de 1981]], que dispõem, respectivamente, sobre a Política Nacional do Meio Ambiente e sobre a criação de Estações Ecológicas e Áreas de Proteção Ambiental, e dá outras providências.***
+> **Ementa:** Regulamenta a [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], e a [[lei-federal-6902-1981|Lei nº 6.902, de 27 de abril de 1981]], que dispõem, respectivamente, sobre a Política Nacional do Meio Ambiente e sobre a criação de Estações Ecológicas e Áreas de Proteção Ambiental, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o artigo 81, itens IIl e V da Constituição, e tendo em vista o disposto nas Leis nºs 6.938, de 31 de agosto de 1981 e 6.902, de 27 de abril de 1981,
 

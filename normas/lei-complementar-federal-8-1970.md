@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Institui o Programa de Formação do Patrimônio do Servidor Público e dá outras providências.
 
-**LEI COMPLEMENTAR Nº 8, DE 3 DE DEZEMBRO DE 1970**
-
-Institui o Programa de Formação do Patrimônio do Servidor Público e dá outras providências.
-
 O PRESIDENTE DA REPÚBLICA
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei Complementar:

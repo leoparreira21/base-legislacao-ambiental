@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.340, de 7 de agosto de 2006 {#lei-federal-11340-2006}
 
-> **Ementa:** Cria mecanismos para coibir a violência doméstica e familiar contra a mulher, nos termos do § 8º do art. 226 da Constituição Federal, da Convenção sobre a Eliminação de Todas as Formas de Discriminação contra as Mulheres e da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher; dispõe sobre a criação dos Juizados de Violência Doméstica e Familiar contra a Mulher; altera o Código de Processo Penal, o Código Penal e a Lei de Execução Penal; e dá outras providências.
-
-**LEI Nº 11.340, DE 7 DE AGOSTO DE 2006**
-
-Cria mecanismos para coibir a violência doméstica e familiar contra a mulher, nos termos do § 8º do art. 226 da Constituição Federal, da Convenção sobre a Eliminação de Todas as Formas de Discriminação contra as Mulheres e da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher; dispõe sobre a criação dos Juizados de Violência Doméstica e Familiar contra a Mulher; altera os Decretos-Lei nºs 3.689, de 3 de outubro de 1941 (Código de Processo Penal), e 2.848, de 7 de dezembro de 1940 (Código Penal), e a [[lei-federal-7210-1984|Lei nº 7.210, de 11 de julho de 1984]] (Lei de Execução Penal); e dá outras providências (Lei Maria da Penha). *(Ementa com redação dada pela Lei nº 15.212, de 19/8/2025)*
+> **Ementa:** Cria mecanismos para coibir a violência doméstica e familiar contra a mulher, nos termos do § 8º do art. 226 da Constituição Federal, da Convenção sobre a Eliminação de Todas as Formas de Discriminação contra as Mulheres e da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher; dispõe sobre a criação dos Juizados de Violência Doméstica e Familiar contra a Mulher; altera os Decretos-Lei nºs 3.689, de 3 de outubro de 1941 (Código de Processo Penal), e 2.848, de 7 de dezembro de 1940 (Código Penal), e a [[lei-federal-7210-1984|Lei nº 7.210, de 11 de julho de 1984]] (Lei de Execução Penal); e dá outras providências (Lei Maria da Penha). *(Ementa com redação dada pela Lei nº 15.212, de 19/8/2025)*
 
 **O PRESIDENTE DA REPÚBLICA**
 

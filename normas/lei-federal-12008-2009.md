@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.008, de 29 de julho de 2009 {#lei-federal-12008-2009}
 
-> **Ementa:** Altera os arts. 1.211-A, 1.211-B e 1.211-C da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, e acrescenta o art. 69-A à Lei nº 9.784, de 29 de janeiro de 1999, que regula o processo administrativo no âmbito da administração pública federal, a fim de estender a prioridade na tramitação de procedimentos judiciais e administrativos às pessoas que especifica.
-
-**LEI Nº 12.008, DE 29 DE JULHO DE 2009.**
-
-***Altera os arts. 1.211-A, 1.211-B e 1.211-C da Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, e acrescenta o art. 69-A à Lei no 9.784, de 29 de janeiro de 1999, que regula o processo administrativo no âmbito da administração pública federal, a fim de estender a prioridade na tramitação de procedimentos judiciais e administrativos às pessoas que especifica.***
+> **Ementa:** Altera os arts. 1.211-A, 1.211-B e 1.211-C da Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, e acrescenta o art. 69-A à Lei no 9.784, de 29 de janeiro de 1999, que regula o processo administrativo no âmbito da administração pública federal, a fim de estender a prioridade na tramitação de procedimentos judiciais e administrativos às pessoas que especifica.
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

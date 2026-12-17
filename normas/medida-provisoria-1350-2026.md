@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Medida Provisória nº 1.350, de 15 de abril de 2026 {#medida-provisoria-1350-2026}
 
-> **Ementa:** Altera a Lei nº 11.977, de 7 de julho de 2009, para aprimorar o Fundo Garantidor da Habitação Popular.
-
-MEDIDA PROVISÓRIA Nº 1.350, DE 15 DE ABRIL DE 2026
-
-Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], para aprimorar o Fundo Garantidor da Habitação Popular.
+> **Ementa:** Altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], para aprimorar o Fundo Garantidor da Habitação Popular.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

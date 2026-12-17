@@ -32,10 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Institui o Programa Casa Verde e Amarela.
 
-MEDIDA PROVISÓRIA Nº 996, DE 25 DE AGOSTO DE 2020
-
-Institui o Programa Casa Verde e Amarela.
-
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 
 ###### Art. 1º {#art1}

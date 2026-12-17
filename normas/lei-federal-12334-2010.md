@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.334, de 20 de setembro de 2010 {#lei-federal-12334-2010}
 
-> **Ementa:** Estabelece a Política Nacional de Segurança de Barragens destinadas à acumulação de água para quaisquer usos, à disposição final ou temporária de rejeitos e à acumulação de resíduos industriais, cria o Sistema Nacional de Informações sobre Segurança de Barragens e altera a redação do art. 35 da Lei nº 9.433, de 8 de janeiro de 1997, e do art. 4º da Lei nº 9.984, de 17 de julho de 2000.
-
-**LEI Nº 12.334, DE 20 DE SETEMBRO DE 2010**
-
-Estabelece a Política Nacional de Segurança de Barragens destinadas à acumulação de água para quaisquer usos, à disposição final ou temporária de rejeitos e à acumulação de resíduos industriais, cria o Sistema Nacional de Informações sobre Segurança de Barragens e altera a redação do art. 35 da [[lei-federal-9433-1997|Lei nº 9.433, de 8 de janeiro de 1997]], e do art. 4º da [[lei-federal-9984-2000|Lei nº 9.984, de 17 de julho de 2000]].
+> **Ementa:** Estabelece a Política Nacional de Segurança de Barragens destinadas à acumulação de água para quaisquer usos, à disposição final ou temporária de rejeitos e à acumulação de resíduos industriais, cria o Sistema Nacional de Informações sobre Segurança de Barragens e altera a redação do art. 35 da [[lei-federal-9433-1997|Lei nº 9.433, de 8 de janeiro de 1997]], e do art. 4º da [[lei-federal-9984-2000|Lei nº 9.984, de 17 de julho de 2000]].
 
 **O PRESIDENTE DA REPÚBLICA**
 

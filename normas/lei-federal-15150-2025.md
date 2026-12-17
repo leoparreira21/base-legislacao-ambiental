@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.150, de 16 de junho de 2025 {#lei-federal-15150-2025}
 
-> **Ementa:** Altera a Lei nº 9.605, de 12 de fevereiro de 1998, que "dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente", para proibir a realização de tatuagens e a colocação de piercings em cães e gatos, com fins estéticos.
-
-LEI Nº 15.150, DE 16 DE JUNHO DE 2025
-
-Altera a [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], que "dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente", para proibir a realização de tatuagens e a colocação de piercings em cães e gatos, com fins estéticos.
+> **Ementa:** Altera a [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], que "dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente", para proibir a realização de tatuagens e a colocação de piercings em cães e gatos, com fins estéticos.
 
 **O VICE-PRESIDENTE DA REPÚBLICA**, no exercício do cargo de **PRESIDENTE DA REPÚBLICA**
 

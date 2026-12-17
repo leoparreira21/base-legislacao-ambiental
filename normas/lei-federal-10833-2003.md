@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Altera a Legislação Tributária Federal e dá outras providências.
 
-**LEI Nº 10.833, DE 29 DE DEZEMBRO DE 2003**
-
-Altera a Legislação Tributária Federal e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA,**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

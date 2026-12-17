@@ -34,10 +34,6 @@ sha256_md_historico: "cfb256e088d05c005c69d31b1a828c4fe07435ac374b1790bf36630030
 
 > **Ementa:** Altera o art. 37 da Constituição Federal para permitir a acumulação remunerada de um cargo de professor com outro de qualquer natureza.
 
-EMENDA CONSTITUCIONAL Nº 138
-
-Altera o art. 37 da Constituição Federal para permitir a acumulação remunerada de um cargo de professor com outro de qualquer natureza.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

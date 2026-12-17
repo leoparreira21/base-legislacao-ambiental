@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Cria o Sistema Nacional de Cadastro Rural e dá outras providências.
 
-**LEI Nº 5.868, DE 12 DE DEZEMBRO DE 1972**
-
-Cria o Sistema Nacional de Cadastro Rural e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**,
 
 Faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:

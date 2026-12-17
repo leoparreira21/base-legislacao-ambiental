@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 7.270, de 10 de dezembro de 1984 {#lei-federal-7270-1984}
 
-> **Ementa:** Acrescenta parágrafo ao artigo 145, da Lei nº 5.869, de 11 de janeiro de   1973 - Código de Processo Civil.
-
-LEi Nº 7.270, de 10 de dezembro de 1984.
-
-Acrescenta Parágrafos ao art. 145, da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
+> **Ementa:** Acrescenta Parágrafos ao art. 145, da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 **O PRESIDENTE DA REPÚBLICA**
 

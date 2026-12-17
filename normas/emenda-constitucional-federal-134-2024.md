@@ -34,10 +34,6 @@ sha256_md_historico: "96c81b1b997eaec5715fee2c054c42302685f37b8a7cc6a4e09eee29c1
 
 > **Ementa:** Altera o art. 96 da Constituição Federal, para dispor sobre a eleição dos órgãos diretivos de Tribunais de Justiça.
 
-EMENDA CONSTITUCIONAL Nº 134
-
-Altera o art. 96 da Constituição Federal, para dispor sobre a eleição dos órgãos diretivos de Tribunais de Justiça.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

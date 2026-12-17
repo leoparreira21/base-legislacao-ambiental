@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.529, de 30 de novembro de 2011 {#lei-federal-12529-2011}
 
-> **Ementa:** Estrutura o Sistema Brasileiro de Defesa da Concorrência; dispõe sobre a prevenção e repressão às infrações contra a ordem econômica; altera a Lei nº 8.137, de 27 de dezembro de 1990, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 - Código de Processo Penal, e a Lei nº 7.347, de 24 de julho de 1985; revoga dispositivos da Lei nº 8.884, de 11 de junho de 1994, e a Lei nº 9.781, de 19 de janeiro de 1999; e dá outras providências.
-
-**LEI Nº 12.529, DE 30 DE NOVEMBRO DE 2011**
-
-Estrutura o Sistema Brasileiro de Defesa da Concorrência; dispõe sobre a prevenção e repressão às infrações contra a ordem econômica; altera a [[lei-federal-8137-1990|Lei nº 8.137, de 27 de dezembro de 1990]], o [[decreto-lei-federal-3689-1941|Decreto-Lei nº 3.689, de 3 de outubro de 1941]] - Código de Processo Penal, e a [[lei-federal-7347-1985|Lei nº 7.347, de 24 de julho de 1985]]; revoga dispositivos da [[lei-federal-8884-1994|Lei nº 8.884, de 11 de junho de 1994]], e a [[lei-federal-9781-1999|Lei nº 9.781, de 19 de janeiro de 1999]]; e dá outras providências.
+> **Ementa:** Estrutura o Sistema Brasileiro de Defesa da Concorrência; dispõe sobre a prevenção e repressão às infrações contra a ordem econômica; altera a [[lei-federal-8137-1990|Lei nº 8.137, de 27 de dezembro de 1990]], o [[decreto-lei-federal-3689-1941|Decreto-Lei nº 3.689, de 3 de outubro de 1941]] - Código de Processo Penal, e a [[lei-federal-7347-1985|Lei nº 7.347, de 24 de julho de 1985]]; revoga dispositivos da [[lei-federal-8884-1994|Lei nº 8.884, de 11 de junho de 1994]], e a [[lei-federal-9781-1999|Lei nº 9.781, de 19 de janeiro de 1999]]; e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**
 

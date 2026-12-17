@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Medida Provisória nº 561, de 8 de março de 2012 {#medida-provisoria-561-2012}
 
-> **Ementa:** Altera as Leis nº 12.409, de 25 de maio de 2011, nº 11.578, de 26 de novembro de 2007, nº 11.977, de 7 de julho de 2009, e nº 10.188, de 12 de fevereiro de 2001.
-
-**MEDIDA PROVISÓRIA N° - 561, DE 8 DE MARÇO DE 2012**
-
-***Altera as Leis n° 12.409, de 25 de maio de 2011, n° 11.578, de 26 de novembro de 2007, n° 11.977, de 7 de julho de 2009, e n° 10.188, de 12 de fevereiro de 2001.***
+> **Ementa:** Altera as Leis n° 12.409, de 25 de maio de 2011, n° 11.578, de 26 de novembro de 2007, n° 11.977, de 7 de julho de 2009, e n° 10.188, de 12 de fevereiro de 2001.
 
 A PRESIDENTA DA REPÚBLICA, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

@@ -32,10 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Promulga a Convenção de Minamata sobre Mercúrio, firmada pela República Federativa do Brasil, em Kumamoto, em 10 de outubro de 2013.
 
-DECRETO Nº 9.470, DE 14 DE AGOSTO DE 2018
-
-Promulga a Convenção de Minamata sobre Mercúrio, firmada pela República Federativa do Brasil, em Kumamoto, em 10 de outubro de 2013.
-
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, **caput**, inciso IV, da Constituição, e
 
 Considerando que a República Federativa do Brasil firmou a Convenção de Minamata sobre Mercúrio, em Kumamoto, em 10 de outubro de 2013;

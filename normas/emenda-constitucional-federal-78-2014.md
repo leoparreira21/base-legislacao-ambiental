@@ -34,10 +34,6 @@ sha256_md_historico: "5f954752d1d8078f0e3eb8f4ff3fc7cd391e0fff47df21f4399537302c
 
 > **Ementa:** Acrescenta art. 54-A ao Ato das Disposições Constitucionais Transitórias, para dispor sobre indenização devida aos seringueiros de que trata o art. 54 desse Ato.
 
-EMENDA CONSTITUCIONAL Nº 78
-
-***Acrescenta art. 54-A ao Ato das Disposições Constitucionais Transitórias, para dispor sobre indenização devida aos seringueiros de que trata o art. 54 desse Ato.***
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

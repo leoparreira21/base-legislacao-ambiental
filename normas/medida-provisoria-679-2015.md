@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Medida Provisória nº 679, de 23 de junho de 2015 {#medida-provisoria-679-2015}
 
-> **Ementa:** Dispõe sobre autorização para a realização de obras e serviços necessários ao fornecimento de energia elétrica temporária para os Jogos Olímpicos e Paraolímpicos de 2016, de que trata a Lei nº 12.035, de 1º de outubro de 2009, e altera a Lei nº 11.977, de 7 de julho de 2009, que dispõe sobre o Programa Minha Casa Minha Vida e sobre a regularização fundiária de assentamentos localizados em áreas urbanas, a Lei nº 12.035, de 2009, que institui o Ato Olímpico, e a Lei nº 11.473, de 10 de maio de 2007, que dispõe sobre cooperação federativa no âmbito da segurança pública.
-
-**MEDIDA PROVISÓRIA Nº 679, DE 23 DE JUNHO DE 2015**
-
-***Dispõe sobre autorização para a realização de obras e serviços necessários ao fornecimento de energia elétrica temporária para os Jogos Olímpicos e Paraolímpicos de 2016, de que trata a [[lei-federal-12035-2009|Lei nº 12.035, de 1º de outubro de 2009]], e altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], que dispõe sobre o Programa Minha Casa Minha Vida e sobre a regularização fundiária de assentamentos localizados em áreas urbanas, a [[lei-federal-12035-2009|Lei nº 12.035, de 2009]], que institui o Ato Olímpico, e a [[lei-federal-11473-2007|Lei nº 11.473, de 10 de maio de 2007]], que dispõe sobre cooperação federativa no âmbito da segurança pública.***
+> **Ementa:** Dispõe sobre autorização para a realização de obras e serviços necessários ao fornecimento de energia elétrica temporária para os Jogos Olímpicos e Paraolímpicos de 2016, de que trata a [[lei-federal-12035-2009|Lei nº 12.035, de 1º de outubro de 2009]], e altera a [[lei-federal-11977-2009|Lei nº 11.977, de 7 de julho de 2009]], que dispõe sobre o Programa Minha Casa Minha Vida e sobre a regularização fundiária de assentamentos localizados em áreas urbanas, a [[lei-federal-12035-2009|Lei nº 12.035, de 2009]], que institui o Ato Olímpico, e a [[lei-federal-11473-2007|Lei nº 11.473, de 10 de maio de 2007]], que dispõe sobre cooperação federativa no âmbito da segurança pública.
 
 **A PRESIDENTA DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

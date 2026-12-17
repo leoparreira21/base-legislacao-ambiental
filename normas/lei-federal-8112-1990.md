@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.112, de 11 de dezembro de 1990 {#lei-federal-8112-1990}
 
-> **Ementa:** Dispõe sobre o Regime Jurídico dos Servidores Públicos Civis da União, das autarquias e das fundações públicas federais
-
-LEI Nº 8.112, DE 11 DE DEZEMBRO DE 1990
-
-Dispõe sobre o Regime Jurídico dos Servidores Públicos Civis da União, das autarquias e das fundações públicas federais.
+> **Ementa:** Dispõe sobre o Regime Jurídico dos Servidores Públicos Civis da União, das autarquias e das fundações públicas federais.
 
 **O PRESIDENTE DA REPÚBLICA**
 

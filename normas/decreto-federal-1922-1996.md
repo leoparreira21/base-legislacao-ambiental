@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 1.922, de 5 de junho de 1996 {#decreto-federal-1922-1996}
 
-> **Ementa:** DISPÕE SOBRE O RECONHECIMENTO DAS RESERVAS PARTICULARES DO PATRIMONIO NATURAL, E DA OUTRAS PROVIDENCIAS.
-
-DECRETO N° 1.922, DE 5 DE JUNHO DE 1996.
-
-Dispõe sobre o reconhecimento das Reservas Particulares do Patrimônio Natural, e dá outras providências.
+> **Ementa:** Dispõe sobre o reconhecimento das Reservas Particulares do Patrimônio Natural, e dá outras providências.
 
 **O Presidente da República**, no uso das atribuições que lhe confere o art. 84, inciso IV e art. 225 da Constituição, e tendo em vista o disposto no Código Florestal - [[lei-federal-4771-1965|Lei n° 4.771, de 15 de setembro de 1965]], e na [[lei-federal-8171-1991|Lei n° 8.171, de 17 de janeiro de 1991]],
 

@@ -32,10 +32,6 @@ baixado_em: 2026-10-16
 
 > **Ementa:** Dispõe sobre a simplificação do atendimento prestado aos usuários dos serviços públicos, ratifica a dispensa do reconhecimento de firma e da autenticação em documentos produzidos no País e institui a Carta de Serviços ao Usuário.
 
-DECRETO Nº 9.094, DE 17 DE JULHO DE 2017
-
-Dispõe sobre a simplificação do atendimento prestado aos usuários dos serviços públicos, ratifica a dispensa do reconhecimento de firma e da autenticação em documentos produzidos no País e institui a Carta de Serviços ao Usuário.
-
 **O PRESIDENTE DA REPÚBLICA,** no uso da atribuição que lhe confere o art. 84, **caput**, inciso VI, alínea "a", da Constituição,
 
 DECRETA:

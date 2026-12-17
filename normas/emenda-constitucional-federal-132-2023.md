@@ -34,10 +34,6 @@ sha256_md_historico: "fef99eb0929cf2c2edee3e1f866a026b3fb526ae0b786ed306d828feed
 
 > **Ementa:** Altera o Sistema Tributário Nacional.
 
-EMENDA CONSTITUCIONAL Nº 132
-
-Altera o Sistema Tributário Nacional.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

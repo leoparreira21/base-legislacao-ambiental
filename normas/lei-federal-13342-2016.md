@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Altera a Lei nº 11.350, de 5 de outubro de 2006, para dispor sobre a formação profissional e sobre benefícios trabalhistas e previdenciários dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, e a Lei nº 11.977, de 7 de julho de 2009, para dispor sobre a prioridade de atendimento desses agentes no Programa Minha Casa, Minha Vida (PMCMV).
 
-**LEI Nº 13.342, DE 3 DE OUTUBRO DE 2016**
-
-Dá nova redação ao Regulamento de Documentos de Viagem a que se refere o Anexo ao [[decreto-federal-1983-1996|Decreto nº 1.983, de 14 de agosto de 1996]], que instituiu o Programa de Modernização, Agilização, Aprimoramento e Segurança da Fiscalização do Tráfego Internacional e do Passaporte Brasileiro - PROMASP.
-
 **O PRESIDENTE DA CÂMARA DOS DEPUTADOS**, no exercício do cargo de **PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
@@ -91,3 +87,5 @@ Fonte: repositório [ctresb-leis](https://github.com/leoparreira21/ctresb-leis),
 **IDs e rótulos** gerados pelo script a partir dos rótulos do texto. Os trechos de alteração de outras normas entre aspas e os rótulos repetidos ficaram sem ID. Tags temáticas não se aplicam a estas normas.
 
 Mudanças feitas na importação: 4 menções viraram wikilink (3 normas); IDs LexML: 4 artigos, 4 dispositivos; frontmatter e título no padrão da base.
+
+- **Ementa repetida na transcrição de origem.** O arquivo importado trazia, depois da epígrafe, um parágrafo de ementa que não pertence a esta lei ("Dá nova redação ao Regulamento de Documentos de Viagem a que se refere o Anexo ao Decreto nº 1.983, de 14 de agosto de 1996, ..."). Foi retirado na uniformização do cabeçalho (epígrafe e ementa repetidas, 16/12/2026); vale a ementa do cabeçalho, que confere com a do campo `ementa`.

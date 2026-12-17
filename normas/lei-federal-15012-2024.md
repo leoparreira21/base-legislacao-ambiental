@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.012, de 4 de novembro de 2024 {#lei-federal-15012-2024}
 
-> **Ementa:** Altera a Lei nº 11.445, de 5 de janeiro de 2007, para conferir publicidade a documentos referentes à regulação e à fiscalização dos serviços públicos de saneamento básico, bem como aos direitos e deveres dos usuários e prestadores, e para instituir como direito da população o acesso a relatórios periódicos sobre o nível dos reservatórios de água para abastecimento público e a outros dados relativos à segurança hídrica.
-
-LEI Nº 15.012, DE 4 DE NOVEMBRO DE 2024
-
-Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]], para conferir publicidade a documentos referentes à regulação e à fiscalização dos serviços públicos de saneamento básico, bem como aos direitos e deveres dos usuários e prestadores, e para instituir como direito da população o acesso a relatórios periódicos sobre o nível dos reservatórios de água para abastecimento público e a outros dados relativos à segurança hídrica.
+> **Ementa:** Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]], para conferir publicidade a documentos referentes à regulação e à fiscalização dos serviços públicos de saneamento básico, bem como aos direitos e deveres dos usuários e prestadores, e para instituir como direito da população o acesso a relatórios periódicos sobre o nível dos reservatórios de água para abastecimento público e a outros dados relativos à segurança hídrica.
 
 **O PRESIDENTE DA REPÚBLICA**
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.699, de 2 de agosto de 2018 {#lei-federal-13699-2018}
 
-> **Ementa:** Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para instituir diretriz de política urbana que visa a garantir condições condignas de acessibilidade, utilização e conforto nas dependências internas das edificações urbanas, inclusive nas destinadas à moradia e ao serviço dos trabalhadores domésticos.
-
-LEI Nº 13.699, DE 2 DE AGOSTO DE 2018
-
-Altera a [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]] (Estatuto da Cidade), para instituir diretriz de política urbana que visa a garantir condições condignas de acessibilidade, utilização e conforto nas dependências internas das edificações urbanas, inclusive nas destinadas à moradia e ao serviço dos trabalhadores domésticos.
+> **Ementa:** Altera a [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]] (Estatuto da Cidade), para instituir diretriz de política urbana que visa a garantir condições condignas de acessibilidade, utilização e conforto nas dependências internas das edificações urbanas, inclusive nas destinadas à moradia e ao serviço dos trabalhadores domésticos.
 
 **O PRESIDENTE DA REPÚBLICA**
 

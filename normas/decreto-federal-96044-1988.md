@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 96.044, de 18 de maio de 1988 {#decreto-federal-96044-1988}
 
-> **Ementa:** APROVA O REGULAMENTO PARA O TRANSPORTE RODOVIARIO DE PRODUTOS PERIGOSOS E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO N° 96.044, DE 18 DE MAIO DE 1988**
-
-*Aprova o Regulamento para o Transporte Rodoviário de Produtos Perigosos e dá outras providências.*
+> **Ementa:** Aprova o Regulamento para o Transporte Rodoviário de Produtos Perigosos e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 81, item III, da Constituição, e considerando o disposto na [[lei-federal-7092-1983|Lei n° 7.092, de 19 de abril de 1983]], e no Decreto-lei n° 2.063, de 6 de outubro de 1983,
 

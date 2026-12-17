@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.105, de 24 de março de 2005 {#lei-federal-11105-2005}
 
-> **Ementa:** Regulamenta os incisos II, IV e V do § 1º do art. 225 da Constituição Federal, estabelece normas de segurança e mecanismos de fiscalização de atividades que envolvam organismos geneticamente modificados - OGM e seus derivados, cria o Conselho Nacional de Biossegurança - CNBS, reestrutura a Comissão Técnica Nacional de Biossegurança - CTNBio, dispõe sobre a Política Nacional de Biossegurança - PNB, revoga a Lei nº 8.974, de 5 de janeiro de 1995, e a Medida Provisória nº 2.191-9, de 23 de agosto de 2001, e os arts. 5º, 6º, 7º, 8º, 9º, 10 e 16 da Lei nº 10.814, de 15 de dezembro de 2003, e dá outras providências.
-
-LEI Nº 11.105, DE 24 DE MARÇO DE 2005
-
-Regulamenta os incisos II, IV e V do § 1º do art. 225 da Constituição Federal, estabelece normas de segurança e mecanismos de fiscalização de atividades que envolvam organismos geneticamente modificados - OGM e seus derivados, cria o Conselho Nacional de Biossegurança - CNBS, reestrutura a Comissão Técnica Nacional de Biossegurança - CTNBio, dispõe sobre a Política Nacional de Biossegurança - PNB, revoga a [[lei-federal-8974-1995|Lei nº 8.974, de 5 de janeiro de 1995]], e a [[medida-provisoria-2191-9-2001|Medida Provisória nº 2.191-9, de 23 de agosto de 2001]], e os arts. 5º, 6º, 7º, 8º, 9º, 10 e 16 da [[lei-federal-10814-2003|Lei nº 10.814, de 15 de dezembro de 2003]], e dá outras providências.
+> **Ementa:** Regulamenta os incisos II, IV e V do § 1º do art. 225 da Constituição Federal, estabelece normas de segurança e mecanismos de fiscalização de atividades que envolvam organismos geneticamente modificados - OGM e seus derivados, cria o Conselho Nacional de Biossegurança - CNBS, reestrutura a Comissão Técnica Nacional de Biossegurança - CTNBio, dispõe sobre a Política Nacional de Biossegurança - PNB, revoga a [[lei-federal-8974-1995|Lei nº 8.974, de 5 de janeiro de 1995]], e a [[medida-provisoria-2191-9-2001|Medida Provisória nº 2.191-9, de 23 de agosto de 2001]], e os arts. 5º, 6º, 7º, 8º, 9º, 10 e 16 da [[lei-federal-10814-2003|Lei nº 10.814, de 15 de dezembro de 2003]], e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

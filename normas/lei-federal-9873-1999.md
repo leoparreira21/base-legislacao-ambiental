@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Estabelece prazo de prescrição para o exercício de ação punitiva pela Administração Pública Federal, direta e indireta, e dá outras providências.
 
-LEI Nº 9.873, DE 23 DE NOVEMBRO DE 1999
-
-Estabelece prazo de prescrição para o exercício de ação punitiva pela Administração Pública Federal, direta e indireta, e dá outras providências.
-
 Faço saber que o **PRESIDENTE DA REPÚBLICA** adotou a [[medida-provisoria-1859-17-1999|Medida Provisória nº 1.859-17, de 1999]], que o Congresso Nacional aprovou, e eu, Antonio Carlos Magalhães, Presidente, para os efeitos do disposto no parágrafo único do art. 62 da Constituição Federal, promulgo a seguinte Lei:
 
 ###### Art. 1º {#art1}

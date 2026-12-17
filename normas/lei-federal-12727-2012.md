@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.727, de 17 de outubro de 2012 {#lei-federal-12727-2012}
 
-> **Ementa:** Altera a Lei nº 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; e revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, a Medida Provisória nº 2.166- 67, de 24 de agosto de 2001, o item 22 do inciso II do art. 167 da Lei nº 6.015, de 31 de dezembro de 1973, e o § 2º do art. 4º da Lei nº 12.651, de 25 de maio de 2012.
-
-LEI Nº 12.727, DE 17 DE OUTUBRO DE 2012
-
-Altera a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], que dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; e revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, a [[medida-provisoria-2166-67-2001|Medida Provisória nº 2.166-67, de 24 de agosto de 2001]], o item 22 do inciso II do art. 167 da [[lei-federal-6015-1973|Lei nº 6.015, de 31 de dezembro de 1973]], e o § 2º do art. 4º da [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]].
+> **Ementa:** Altera a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], que dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; e revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, a [[medida-provisoria-2166-67-2001|Medida Provisória nº 2.166-67, de 24 de agosto de 2001]], o item 22 do inciso II do art. 167 da [[lei-federal-6015-1973|Lei nº 6.015, de 31 de dezembro de 1973]], e o § 2º do art. 4º da [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]].
 
 **A P R E S I D E N T A D A R E P Ú B L I C A**,
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 5.523, de 25 de agosto de 2005 {#decreto-federal-5523-2005}
 
-> **Ementa:** ALTERA E ACRESCE DISPOSITIVOS AO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE.
-
-**DECRETO Nº 5.523, DE 25 DE AGOSTO DE 2005.**
-
-***Altera e acresce dispositivos ao Decreto no 3.179, de 21 de setembro de 1999, que dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente.***
+> **Ementa:** Altera e acresce dispositivos ao Decreto no 3.179, de 21 de setembro de 1999, que dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto na Lei no 9.605, de 12 de fevereiro de 1998,
 

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Institui, para os Estados, Distrito Federal e Municípios, compensação financeira pelo resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica, de recursos minerais em seus respectivos territórios, plataforma continental, mar territorial ou zona econômica exclusiva, e dá outras providências.
 
-LEI Nº 7.990, DE 28 DE DEZEMBRO DE 1989
-
-Institui, para os Estados, Distrito Federal e Municípios, compensação financeira pelo resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica, de recursos minerais em seus respectivos territórios, plataforma continental, mar territorial ou zona econômica exclusiva, e dá outras providências.
-
 O PRESIDENTE DA REPÚBLICA
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

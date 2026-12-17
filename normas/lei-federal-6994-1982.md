@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 6.994, de 26 de maio de 1982 {#lei-federal-6994-1982}
 
-> **Ementa:** Dispõe sobre a fixação do valor das anuidades e taxas   devidas aos órgãos fiscalizadores do exercício profissional, e dá outras   providências.
-
-LEI Nº 6.994, de 26 de maio de 1982.
-
-Dispõe sobre a fixação do valor das anuidades e taxas devidas aos órgãos fiscalizadores do exercício profissional e dá outras providências.
+> **Ementa:** Dispõe sobre a fixação do valor das anuidades e taxas devidas aos órgãos fiscalizadores do exercício profissional e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o Congresso NacionaL decreta e eu sanciono a seguinte Lei:
 

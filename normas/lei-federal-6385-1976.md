@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre o mercado de valores mobiliários e cria a Comissão de Valores Mobiliários.
 
-**LEI Nº 6.385, DE 7 DE DEZEMBRO DE 1976**
-
-Dispõe sobre o mercado de valores mobiliários e cria a Comissão de Valores Mobiliários.
-
 O PRESIDENTE DA REPÚBLICA:
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

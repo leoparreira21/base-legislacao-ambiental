@@ -33,13 +33,9 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 98.812, de 9 de janeiro de 1990 {#decreto-federal-98812-1990}
 
-> **Ementa:** REGULAMENTA A LEI 7.805, DE 18 DE JULHO DE 1989, E DA OUTRAS PROVIDENCIAS.
+> **Ementa:** Regulamenta a [[lei-federal-7805-1989|Lei nº 7.805, de 18 de julho de 1989]], e dá outras providências.
 
 1
-
-DECRETO Nº 98.812, DE 9 DE JANEIRO DE 1990
-
-Regulamenta a [[lei-federal-7805-1989|Lei nº 7.805, de 18 de julho de 1989]], e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe conferem o art. 84, inciso IV, da Constituição e o art. 24 da [[lei-federal-7805-1989|Lei nº 7.805, de 18 de julho de 1989]],
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.393, de 4 de julho de 2022 {#lei-federal-14393-2022}
 
-> **Ementa:** Altera a Lei nº 9.795, de 27 de abril de 1999, que dispõe sobre a Política Nacional de Educação Ambiental, para instituir a Campanha Junho Verde.
-
-LEI Nº 14.393, DE 4 DE JULHO DE 2022
-
-Altera a [[lei-federal-9795-1999|Lei nº 9.795, de 27 de abril de 1999]], que dispõe sobre a Política Nacional de Educação Ambiental, para instituir a Campanha Junho Verde.
+> **Ementa:** Altera a [[lei-federal-9795-1999|Lei nº 9.795, de 27 de abril de 1999]], que dispõe sobre a Política Nacional de Educação Ambiental, para instituir a Campanha Junho Verde.
 
 **O PRESIDENTE DA REPÚBLICA**
 

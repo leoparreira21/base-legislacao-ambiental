@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 6.848, de 14 de maio de 2009 {#decreto-federal-6848-2009}
 
-> **Ementa:** ALTERA E ACRESCENTA DISPOSITIVOS AO DECRETO 4.340, DE 22 DE AGOSTO DE 2002, PARA REGULAMENTAR A COMPENSAÇÃO AMBIENTAL.
-
-**DECRETO Nº 6.848, DE 14 DE MAIO DE 2009.**
-
-***Altera e acrescenta dispositivos ao Decreto no 4.340, de 22 de agosto de 2002, para regulamentar a compensação ambiental.***
+> **Ementa:** Altera e acrescenta dispositivos ao Decreto no 4.340, de 22 de agosto de 2002, para regulamentar a compensação ambiental.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto no art. 36 da Lei no 9.985, de 18 de julho de 2000,
 

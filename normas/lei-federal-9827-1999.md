@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 9.827, de 27 de agosto de 1999 {#lei-federal-9827-1999}
 
-> **Ementa:** Acrescenta parágrafo único ao art. 2º do Decreto-Lei nº 227, de 28 de fevereiro de 1967, com a redação dada pela Lei nº 9.314, de 14 de novembro de 1996.
-
-LEI N° 9.827, DE 27 DE AGOSTO DE 1999.
-
-Acrescenta parágrafo único ao art. 2° do [[decreto-lei-federal-227-1967|Decreto-Lei n° 227, de 28 de fevereiro de 1967]], com a redação dada pela [[lei-federal-9314-1996|Lei n° 9.314, de 14 de novembro de 1996]].
+> **Ementa:** Acrescenta parágrafo único ao art. 2° do [[decreto-lei-federal-227-1967|Decreto-Lei n° 227, de 28 de fevereiro de 1967]], com a redação dada pela [[lei-federal-9314-1996|Lei n° 9.314, de 14 de novembro de 1996]].
 
 **O Presidente Da República**, Faço saber que o congresso nacional decreta e eu sanciono a seguinte Lei:
 

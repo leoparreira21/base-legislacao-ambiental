@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 9.760, de 11 de abril de 2019 {#decreto-federal-9760-2019}
 
-> **Ementa:** Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.
-
-DECRETO Nº 9.760, DE 11 DE ABRIL DE 2019
-
-Altera o [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.
+> **Ementa:** Altera o [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.
 
 **O PRESIDENTE DA REPÚBLICA,** no uso das atribuições que lhe confere o art. 84, **caput**, incisos IV e VI, alínea “a”, da Constituição, e tendo em vista o disposto no art. 72, § 4º, da [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]],
 

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Institui o Plano Nacional de Gerenciamento Costeiro e dá outras providências.
 
-**LEI Nº 7.661, DE 16 DE MAIO DE 1988**
-
-Institui o Plano Nacional de Gerenciamento Costeiro e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:

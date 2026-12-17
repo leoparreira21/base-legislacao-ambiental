@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.052, de 8 de dezembro de 2014 {#lei-federal-13052-2014}
 
-> **Ementa:** Altera o art. 25 da Lei nº 9.605, de 12 de fevereiro de 1998, que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente e dá outras providências, para determinar que animais apreendidos sejam libertados prioritariamente em seu habitat e estabelecer condições necessárias ao bem-estar desses animais.
-
-LEI Nº 13.052, DE 8 DE DEZEMBRO DE 2014
-
-***Altera o art. 25 da [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente e dá outras providências, para determinar que animais apreendidos sejam libertados prioritariamente em seu habitat e estabelecer condições necessárias ao bem estar desses animais.***
+> **Ementa:** Altera o art. 25 da [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente e dá outras providências, para determinar que animais apreendidos sejam libertados prioritariamente em seu habitat e estabelecer condições necessárias ao bem estar desses animais.
 
 **A PRESIDENTA DA REPÚBLICA** Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

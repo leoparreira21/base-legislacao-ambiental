@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 6.528, de 11 de maio de 1978 {#lei-federal-6528-1978}
 
-> **Ementa:** Dispõe sobre as tarifas dos serviços públicos de saneamento básico, e dá   outras providências.
-
-LEI Nº 6.528, de 11 de maio de 1978.
-
-Dispõe sobre as tarifas dos serviços públicos de saneamento básico, e dá outras providências.
+> **Ementa:** Dispõe sobre as tarifas dos serviços públicos de saneamento básico, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

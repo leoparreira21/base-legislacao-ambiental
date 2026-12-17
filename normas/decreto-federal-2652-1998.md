@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 2.652, de 1º de julho de 1998 {#decreto-federal-2652-1998}
 
-> **Ementa:** PROMULGA A CONVENÇÃO-QUADRO DAS NAÇÕES UNIDAS SOBRE MUDANÇA DO CLIMA, ASSINADA EM NOVA YORK, EM 9 DE MAIO DE 1992.
-
-**DECRETO Nº 2.652, DE 1º DE JULHO DE 1998**
-
-***Promulga a Convenção-Quadro das Nações Unidas sobre Mudança do Clima, assinada em Nova York, em 9 de maio de 1992.***
+> **Ementa:** Promulga a Convenção-Quadro das Nações Unidas sobre Mudança do Clima, assinada em Nova York, em 9 de maio de 1992.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, inciso VIII, da Constituição Federal,
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Complementar Federal nº 160, de 7 de agosto de 2017 {#lei-complementar-federal-160-2017}
 
-> **Ementa:** Dispõe sobre convênio que permite aos Estados e ao Distrito Federal deliberar sobre a remissão dos créditos tributários, constituídos ou não, decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais instituídos em desacordo com o disposto na alínea "g" do inciso XII do § 2º do art. 155 da Constituição Federal e a reinstituição das respectivas isenções, incentivos e benefícios fiscais ou financeiro-fiscais; e altera a Lei nº 12.973, de 13 de maio de 2014.
-
-**LEI COMPLEMENTAR Nº 160, DE 7 DE AGOSTO DE 2017**
-
-Dispõe sobre convênio que permite aos Estados e ao Distrito Federal deliberar sobre a remissão dos créditos tributários, constituídos ou não, decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais instituídos em desacordo com o disposto na alínea "g" do inciso XII do § 2º do art. 155 da Constituição Federal e a reinstituição das respectivas isenções, incentivos e benefícios fiscais ou financeiro-fiscais; e altera a [[lei-federal-12973-2014|Lei nº 12.973, de 13 de maio de 2014]].
+> **Ementa:** Dispõe sobre convênio que permite aos Estados e ao Distrito Federal deliberar sobre a remissão dos créditos tributários, constituídos ou não, decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais instituídos em desacordo com o disposto na alínea "g" do inciso XII do § 2º do art. 155 da Constituição Federal e a reinstituição das respectivas isenções, incentivos e benefícios fiscais ou financeiro-fiscais; e altera a [[lei-federal-12973-2014|Lei nº 12.973, de 13 de maio de 2014]].
 
 **O PRESIDENTE DA REPÚBLICA**
 

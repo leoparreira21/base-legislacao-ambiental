@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 5.300, de 7 de dezembro de 2004 {#decreto-federal-5300-2004}
 
-> **Ementa:** REGULAMENTA A LEI 7.661, DE 16 DE MAIO DE 1988, QUE INSTITUI O PLANO NACIONAL DE GERENCIAMENTO COSTEIRO - PNGC, DISPÕE SOBRE REGRAS DE USO E OCUPAÇÃO DA ZONA COSTEIRA E ESTABELECE CRITERIOS DE GESTÃO DA ORLA MARITIMA, E DA OUTRAS PROVIDENCIAS.
-
-DECRETO Nº 5.300 DE 7 DE DEZEMBRO DE 2004
-
-Regulamenta a [[lei-federal-7661-1988|Lei nº 7.661, de 16 de maio de 1988]], que institui o Plano Nacional de Gerenciamento Costeiro - PNGC, dispõe sobre regras de uso e ocupação da zona costeira e estabelece critérios de gestão da orla marítima, e dá outras providências.
+> **Ementa:** Regulamenta a [[lei-federal-7661-1988|Lei nº 7.661, de 16 de maio de 1988]], que institui o Plano Nacional de Gerenciamento Costeiro - PNGC, dispõe sobre regras de uso e ocupação da zona costeira e estabelece critérios de gestão da orla marítima, e dá outras providências.
 
 O **PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto no art. 30 e no § 4º do art. 225 da Constituição, no art. 11 da [[lei-federal-7661-1988|Lei nº 7.661, de 16 de maio de 1988]], no art. 5º da [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], nos arts. 1º e 2º da Lei no 8.617, de 4 de janeiro de 1993, no Decreto Legislativo nº 2, de 1994, no inciso VI do art. 3º da [[lei-federal-9433-1997|Lei nº 9.433, de 8 de janeiro de 1997]], nos arts. 4º e 33 da [[lei-federal-9636-1998|Lei nº 9.636, de 15 de maio de 1998]], e no art. 1º do [[decreto-federal-3725-2001|Decreto nº 3.725, de 10 de janeiro de 2001]],
 

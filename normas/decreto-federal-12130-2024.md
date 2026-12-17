@@ -32,10 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis, e remaneja e transforma cargos em comissão e funções de confiança.
 
-DECRETO Nº 12.130, DE 7 DE AGOSTO DE 2024
-
-Aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis, e remaneja e transforma cargos em comissão e funções de confiança.
-
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, ***caput***, inciso VI, alínea "a", da Constituição,
 
 **DECRETA:**

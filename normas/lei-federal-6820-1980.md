@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 6.820, de 16 de setembro de 1980 {#lei-federal-6820-1980}
 
-> **Ementa:** Dá nova redação ao art. 923 da Lei n° ;5.869, de 11 de janeiro de 1973   - Código de Processo Civil.
-
-LEI Nº 6.820, DE 16 DE SETEMBRO DE 1980
-
-Dá nova redação ao art. 923 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
+> **Ementa:** Dá nova redação ao art. 923 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 **O PRESIDENTE DA REPÚBLICA**
 

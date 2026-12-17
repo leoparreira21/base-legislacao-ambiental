@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Cria a Agência Nacional de Aviação Civil - ANAC, e dá outras providências.
 
-Lei nº 11.182, de 27 de Setembro de 2005
-
-Cria a Agência Nacional de Aviação Civil - ANAC, e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.405, de 23 de dezembro de 2010 {#decreto-federal-7405-2010}
 
-> **Ementa:** INSTITUI O PROGRAMA PRO-CATADOR, DENOMINA COMITE INTERMINISTERIAL PARA INCLUSÃO SOCIAL  E ECONOMICA DOS CATADORES DE MATERIAIS  REUTILIZAVEIS E RECICLAVEIS O COMITE  INTERMINISTERIAL DA INCLUSÃO SOCIAL DE CATADORES  DE LIXO CRIADO PELO DECRETO DE 11  DE SETEMBRO DE 2003, DISPÕE SOBRE SUA ORGANIZAÇÃO E FUNCIONAMENTO, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 7.405, DE 23 DE DEZEMBRO DE 2010.**
-
-***Institui o Programa Pró-Catador, denomina Comitê Interministerial para Inclusão Social e Econômica dos Catadores de Materiais Reutilizáveis e Recicláveis o Comitê Interministerial da Inclusão Social de Catadores de Lixo criado pelo Decreto de 11 de setembro de 2003, dispõe sobre sua organização e funcionamento, e dá outras providências.***
+> **Ementa:** Institui o Programa Pró-Catador, denomina Comitê Interministerial para Inclusão Social e Econômica dos Catadores de Materiais Reutilizáveis e Recicláveis o Comitê Interministerial da Inclusão Social de Catadores de Lixo criado pelo Decreto de 11 de setembro de 2003, dispõe sobre sua organização e funcionamento, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, inciso VI, alínea “a”, da Constituição,
 

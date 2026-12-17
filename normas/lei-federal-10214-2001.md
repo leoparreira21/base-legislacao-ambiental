@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a atuação das câmaras e dos prestadores de serviços de compensação e de liquidação, no âmbito do sistema de pagamentos brasileiro, e dá outras providências.
 
-**LEI Nº 10.214, DE 27 DE MARÇO DE 2001**
-
-Dispõe sobre a atuação das câmaras e dos prestadores de serviços de compensação e de liquidação, no âmbito do sistema de pagamentos brasileiro, e dá outras providências.
-
 Faço saber que o **PRESIDENTE DA REPÚBLICA** adotou a [[medida-provisoria-2115-16-2001|Medida Provisória nº 2.115-16, de 2001]], que o Congresso Nacional aprovou, e eu, Jader Barbalho, **PRESIDENTE DO SENADO FEDERAL**, para os efeitos do disposto no parágrafo único do art. 62 da Constituição Federal, promulgo a seguinte Lei:
 
 ###### Art. 1º {#art1}

@@ -32,11 +32,7 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a organização da Presidência da República e dos Ministérios, e dá outras providências.
 
-**LEI Nº 10.683, DE 28 DE MAIO DE 2003**
-
 *(Revogada pela Medida Provisória nº 782, de 31/5/2017, convertida na Lei nº 13.502, de 1/11/2017, com produção de efeitos nos termos do art. 81 da referida Lei)* #revogado
-
-Dispõe sobre a organização da Presidência da República e dos Ministérios, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

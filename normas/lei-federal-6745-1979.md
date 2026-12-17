@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 6.745, de 5 de dezembro de 1979 {#lei-federal-6745-1979}
 
-> **Ementa:** Acrescenta parágrafo ao art. 20 da Lei n. 5869, de 11 de janeiro de 1973 - Código de Proceso Civil.
-
-LEI Nº 6.745, DE 05 DE DEZEMBRO DE 1979
-
-Acrescenta parágrafo ao art. 20 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
+> **Ementa:** Acrescenta parágrafo ao art. 20 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:
 

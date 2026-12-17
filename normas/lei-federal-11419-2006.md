@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.419, de 19 de dezembro de 2006 {#lei-federal-11419-2006}
 
-> **Ementa:** Dispõe sobre a informatização do processo judicial; altera a Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil; e dá outras providências.
-
-**LEI Nº 11.419, DE 19 DE DEZEMBRO DE 2006**
-
-Dispõe sobre a informatização do processo judicial; altera a [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil; e dá outras providências.
+> **Ementa:** Dispõe sobre a informatização do processo judicial; altera a [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil; e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

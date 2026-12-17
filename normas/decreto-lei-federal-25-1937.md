@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Organiza a proteção do patrimônio histórico e artístico nacional.
 
-**DECRETO-LEI Nº 25, DE 30 DE NOVEMBRO DE 1937**
-
-Organiza a proteção do patrimônio histórico e artístico nacional.
-
 **O PRESIDENTE DA REPÚBLICA DOS ESTADOS UNIDOS DO BRASIL,** usando da atribuição que lhe confere o art. 180 da Constituição,
 
 **DECRETA:**

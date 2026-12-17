@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 91.305, de 3 de junho de 1985 {#decreto-federal-91305-1985}
 
-> **Ementa:** ALTERA DISPOSITIVOS DO REGULAMENTO DO CONSELHO NACIONAL DO MEIO AMBIENTE (CONAMA).
-
-**DECRETO Nº 91.305, de 03 de junho de 1985.**
-
-***Altera dispositivos do Regulamento do Conselho Nacional do Meio Ambiente (CONAMA).***
+> **Ementa:** Altera dispositivos do Regulamento do Conselho Nacional do Meio Ambiente (CONAMA).
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere a artigo 81, itens III e V, da Constituição e, tendo em vista o disposto na [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]],
 

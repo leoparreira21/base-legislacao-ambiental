@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.500, de 26 de outubro de 2017 {#lei-federal-13500-2017}
 
-> **Ementa:** Altera a Lei Complementar nº 79, de 7 de janeiro de 1994, para dispor sobre a transferência de recursos financeiros do Fundo Penitenciário Nacional (Funpen), a Lei nº 11.473, de 10 de maio de 2007, para permitir a prestação de serviços, em caráter excepcional e voluntário, à Secretaria Nacional de Segurança Pública (Senasp), na qual se inclui a Força Nacional de Segurança Pública (FNSP), e as Leis nºs 8.666, de 21 de junho de 1993, e 10.826, de 22 de dezembro de 2003; e revoga a Medida Provisória nº 755, de 19 de dezembro de 2016.
-
-LEI Nº 13.500, DE 26 DE OUTUBRO DE 2017
-
-Altera a [[lei-complementar-federal-79-1994|Lei Complementar nº 79, de 7 de janeiro de 1994]], para dispor sobre a transferência de recursos financeiros do Fundo Penitenciário Nacional (Funpen), a [[lei-federal-11473-2007|Lei nº 11.473, de 10 de maio de 2007]], para permitir a prestação de serviços, em caráter excepcional e voluntário, à Secretaria Nacional de Segurança Pública (Senasp), na qual se inclui a Força Nacional de Segurança Pública (FNSP), e as Leis nºs 8.666, de 21 de junho de 1993, e 10.826, de 22 de dezembro de 2003; e revoga a [[medida-provisoria-755-2016|Medida Provisória nº 755, de 19 de dezembro de 2016]].
+> **Ementa:** Altera a [[lei-complementar-federal-79-1994|Lei Complementar nº 79, de 7 de janeiro de 1994]], para dispor sobre a transferência de recursos financeiros do Fundo Penitenciário Nacional (Funpen), a [[lei-federal-11473-2007|Lei nº 11.473, de 10 de maio de 2007]], para permitir a prestação de serviços, em caráter excepcional e voluntário, à Secretaria Nacional de Segurança Pública (Senasp), na qual se inclui a Força Nacional de Segurança Pública (FNSP), e as Leis nºs 8.666, de 21 de junho de 1993, e 10.826, de 22 de dezembro de 2003; e revoga a [[medida-provisoria-755-2016|Medida Provisória nº 755, de 19 de dezembro de 2016]].
 
 **O PRESIDENTE DA REPÚBLICA**
 

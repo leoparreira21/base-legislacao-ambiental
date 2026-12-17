@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.512, de 22 de setembro de 2026 {#lei-federal-15512-2026}
 
-> **Ementa:** Dispõe sobre princípios e diretrizes para a formulação e a implementação de políticas públicas para a efetivação, com absoluta prioridade, do direito da criança e do adolescente à natureza; e altera a Lei nº 6.938, de 31 de agosto de 1981, a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 12.187, de 29 de dezembro de 2009.
-
-LEI Nº 15.512, DE 22 DE SETEMBRO DE 2026
-
-Dispõe sobre princípios e diretrizes para a formulação e a implementação de políticas públicas para a efetivação, com absoluta prioridade, do direito da criança e do adolescente à natureza; e altera a [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], a [[lei-federal-8069-1990|Lei nº 8.069, de 13 de julho de 1990]] (Estatuto da Criança e do Adolescente), e a [[lei-federal-12187-2009|Lei nº 12.187, de 29 de dezembro de 2009]].
+> **Ementa:** Dispõe sobre princípios e diretrizes para a formulação e a implementação de políticas públicas para a efetivação, com absoluta prioridade, do direito da criança e do adolescente à natureza; e altera a [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], a [[lei-federal-8069-1990|Lei nº 8.069, de 13 de julho de 1990]] (Estatuto da Criança e do Adolescente), e a [[lei-federal-12187-2009|Lei nº 12.187, de 29 de dezembro de 2009]].
 
 **O VICE-PRESIDENTE DA REPÚBLICA**, no exercício do cargo de **PRESIDENTE DA REPÚBLICA**
 

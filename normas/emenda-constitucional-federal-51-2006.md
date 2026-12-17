@@ -34,10 +34,6 @@ sha256_md_historico: "24f440e7019d8609a9753ab05074d0ad0dc7b2356229db4ed0235de750
 
 > **Ementa:** Acrescenta os §§ 4º, 5º e 6º ao art. 198 da Constituição Federal.
 
-**EMENDA CONSTITUCIONAL Nº 51, DE 14 DE FEVEREIRO DE 2006**
-
-***Acrescenta os §§ 4º, 5º e 6º ao art. 198 da Constituição Federal.***
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

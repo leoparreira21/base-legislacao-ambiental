@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 4.592, de 11 de fevereiro de 2003 {#decreto-federal-4592-2003}
 
-> **Ementa:** ACRESCE PARAGRAFO AO ARTIGO 47-A DO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE.
-
-DECRETO Nº 4.592, DE 11 DE FEVEREIRO DE 2003.
-
-***Acresce parágrafo ao art. 47-A do Decreto no 3.179, de 21 de setembro de 1999, que dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente.***
+> **Ementa:** Acresce parágrafo ao art. 47-A do Decreto no 3.179, de 21 de setembro de 1999, que dispõe sobre a especificação das sanções aplicáveis às condutas e atividades lesivas ao meio ambiente.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto no Capítulo VI da Lei no 9.605, de 12 de fevereiro de 1998,
 

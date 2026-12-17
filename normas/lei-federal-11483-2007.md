@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.483, de 31 de maio de 2007 {#lei-federal-11483-2007}
 
-> **Ementa:** Dispõe sobre a revitalização do setor ferroviário, altera dispositivos da Lei nº 10.233, de 5 de junho de 2001, e dá outras providências.
-
-LEI Nº 11.483, DE 31 DE MAIO DE 2007
-
-Dispõe sobre a revitalização do setor ferroviário, altera dispositivos da [[lei-federal-10233-2001|Lei nº 10.233, de 5 de junho de 2001]], e dá outras providências.
+> **Ementa:** Dispõe sobre a revitalização do setor ferroviário, altera dispositivos da [[lei-federal-10233-2001|Lei nº 10.233, de 5 de junho de 2001]], e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA
 

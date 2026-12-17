@@ -33,13 +33,9 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 97.632, de 10 de abril de 1989 {#decreto-federal-97632-1989}
 
-> **Ementa:** DISPÕE SOBRE A REGULAMENTAÇÃO DO ARTIGO 2, INCISO VIII, DA LEI 6.938, DE 31 DE AGOSTO DE 1981, E DA OUTRAS PROVIDENCIAS.
+> **Ementa:** Dispõe sobre a regulamentação do Artigo 2°, inciso VIII, da [[lei-federal-6938-1981|Lei n° 6.938, de 31 de agosto de 1981]], e dá outras providências.
 
 1
-
-DECRETO N° 97.632, DE 10 DE ABRIL DE 1989
-
-Dispõe sobre a regulamentação do Artigo 2°, inciso VIII, da [[lei-federal-6938-1981|Lei n° 6.938, de 31 de agosto de 1981]], e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o artigo 84, inciso IV, da Constituição,
 

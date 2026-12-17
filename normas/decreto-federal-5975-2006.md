@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 5.975, de 30 de novembro de 2006 {#decreto-federal-5975-2006}
 
-> **Ementa:** REGULAMENTA OS ARTIGOS 12, PARTE FINAL, 15, 16, 19, 20 E 21 DA LEI 4.771, DE 15 DE SETEMBRO DE 1965, O ARTIGO 4, INCISO III, DA LEI 6.938, DE 31 DE AGOSTO DE 1981, O ARTIGO 2 DA LEI 10.650, DE 16 DE ABRIL DE 2003, ALTERA E ACRESCENTA DISPOSITIVOS AOS DECRETOS 3.179, DE 21 DE SETEMBRO DE 1999, E 3.420, DE 20 DE ABRIL DE 2000, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 5.975 DE 30 DE NOVEMBRO DE 2006.**
-
-***Regulamenta os arts. 12, parte final, 15, 16, 19, 20 e 21 da Lei no 4.771, de 15 de setembro de 1965, o art. 4o, inciso III, da Lei no 6.938, de 31 de agosto de 1981, o art. 2o da Lei no 10.650, de 16 de abril de 2003, altera e acrescenta dispositivos aos Decretos nos 3.179, de 21 de setembro de 1999, e 3.420, de 20 de abril de 2000, e dá outras providências.***
+> **Ementa:** Regulamenta os arts. 12, parte final, 15, 16, 19, 20 e 21 da Lei no 4.771, de 15 de setembro de 1965, o art. 4o, inciso III, da Lei no 6.938, de 31 de agosto de 1981, o art. 2o da Lei no 10.650, de 16 de abril de 2003, altera e acrescenta dispositivos aos Decretos nos 3.179, de 21 de setembro de 1999, e 3.420, de 20 de abril de 2000, e dá outras providências.
 
 O VICE-PRESIDENTE DA REPÚBLICA, no exercício do cargo de Presidente da República, usando da atribuição que lhe confere o art. 84, inciso IV, e tendo em vista o disposto nos arts. 12, parte final, 15, 16, 19, 20 e 21 da Lei no 4.771, de 15 de setembro de 1965, no art. 4o, inciso III, da Lei no 6.938, de 31 de agosto de 1981, no art. 46, parágrafo único, da Lei no 9.605, de 12 de fevereiro de 1998, e no art. 2o da Lei no 10.650, de 16 de abril de 2003,
 

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Configura infrações à legislação sanitária federal, estabelece as sanções respectivas, e dá outras providências.
 
-LEI Nº 6.437, DE 20 DE AGOSTO DE 1977
-
-Configura infrações à legislação sanitária federal, estabelece as sanções respectivas, e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:

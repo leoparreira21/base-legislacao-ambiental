@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 12.877, de 12 de março de 2026 {#decreto-federal-12877-2026}
 
-> **Ementa:** Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências.
-
-DECRETO Nº 12.877, DE 12 DE MARÇO DE 2026
-
-Altera o [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências.
+> **Ementa:** Altera o [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, ***caput***, incisos IV e VI, alínea "a", da Constituição, tendo em vista o disposto na [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], no Capítulo VI da [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], na [[lei-federal-9784-1999|Lei nº 9.784, de 29 de janeiro de 1999]], e na [[lei-federal-9873-1999|Lei nº 9.873, de 23 de novembro de 1999]],
 

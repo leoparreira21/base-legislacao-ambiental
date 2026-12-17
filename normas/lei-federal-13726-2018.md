@@ -35,11 +35,7 @@ baixado_em: "2026-10-15"
 
 **Presidência da República Secretaria-Geral Subchefia para Assuntos Jurídicos**
 
-**LEI Nº 13.726, DE 8 DE OUTUBRO DE 2018.**
-
 Mensagem de veto
-
-Racionaliza atos e procedimentos administrativos dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios e institui o Selo de Desburocratização e Simplificação.
 
 **O PRESIDENTE DA REPÚBLICA** Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

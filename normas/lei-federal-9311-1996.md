@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 9.311, de 24 de outubro de 1996 {#lei-federal-9311-1996}
 
-> **Ementa:** Institui a Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira (CPMF), e dá outras providências.
-
-**LEI Nº 9.311, DE 24 DE OUTUBRO DE 1996**
-
-Institui a Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira - CPMF, e dá outras providências.
+> **Ementa:** Institui a Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira - CPMF, e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Decreto-Lei nº 4.657, de 4 de setembro de 1942 {#decreto-lei-federal-4657-1942}
 
-> **Ementa:** Lei de introdução ao Código Civil Brasileiro.
-
-DECRETO-LEI Nº 4.657, DE 4 DE SETEMBRO DE 1942
-
-Lei de Introdução às normas do Direito Brasileiro. *(Ementa com redação dada pela Lei nº 12.376, de 30/12/2010)*
+> **Ementa:** Lei de Introdução às normas do Direito Brasileiro. *(Ementa com redação dada pela Lei nº 12.376, de 30/12/2010)*
 
 **O PRESIDENTE DA REPÚBLICA**, usando da atribuição que lhe confere o artigo 180 da Constituição, decreta:
 

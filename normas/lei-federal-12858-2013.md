@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.858, de 9 de setembro de 2013 {#lei-federal-12858-2013}
 
-> **Ementa:** Dispõe sobre a destinação para as áreas de educação e saúde de parcela da participação no resultado ou da compensação financeira pela exploração de petróleo e gás natural, com a finalidade de cumprimento da meta prevista no inciso VI do caput do art. 214 e no art. 196 da Constituição Federal; altera a Lei nº 7.990, de 28 de dezembro de 1989; e dá outras providências.
-
-**LEI Nº 12.858, DE 9 DE SETEMBRO DE 2013**
-
-Dispõe sobre a destinação para as áreas de educação e saúde de parcela da participação no resultado ou da compensação financeira pela exploração de petróleo e gás natural, com a finalidade de cumprimento da meta prevista no inciso VI do *caput* do art. 214 e no art. 196 da Constituição Federal; altera a [[lei-federal-7990-1989|Lei nº 7.990, de 28 de dezembro de 1989]]; e dá outras providências.
+> **Ementa:** Dispõe sobre a destinação para as áreas de educação e saúde de parcela da participação no resultado ou da compensação financeira pela exploração de petróleo e gás natural, com a finalidade de cumprimento da meta prevista no inciso VI do *caput* do art. 214 e no art. 196 da Constituição Federal; altera a [[lei-federal-7990-1989|Lei nº 7.990, de 28 de dezembro de 1989]]; e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**
 

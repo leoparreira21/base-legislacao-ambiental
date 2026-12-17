@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.637, de 31 de março de 1993 {#lei-federal-8637-1993}
 
-> **Ementa:** Dá nova redação ao art. 132 da Lei nº 5869, de 11 de janeiro de 1973 -   Código de Processo Civil.
+> **Ementa:** Dá nova redação ao art. 132 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 1
-
-LEI Nº 8.637, de 31 de março DE 1993.
-
-Dá nova redação ao art. 132 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 O PRESIDENTE DA REPÚBLICA
 

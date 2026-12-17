@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 3.607, de 21 de setembro de 2000 {#decreto-federal-3607-2000}
 
-> **Ementa:** DISPÕE SOBRE A IMPLEMENTAÇÃO DA CONVENÇÃO SOBRE COMERCIO INTERNACIONAL DAS ESPECIES DA FLORA E FAUNA SELVAGENS EM PERIGO DE EXTINÇÃO - CITES, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 3.607, DE 21 DE SETEMBRO DE 2000.**
-
-***Dispõe sobre a implementação da Convenção sobre Comércio Internacional das Espécies da Flora e Fauna Selvagem em Perigo de Extinção - CITES, e dá outras providências.***
+> **Ementa:** Dispõe sobre a implementação da Convenção sobre Comércio Internacional das Espécies da Flora e Fauna Selvagem em Perigo de Extinção - CITES, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto na Convenção sobre Comércio Internacional das Espécies da Flora e Fauna Selvagem em Perigo de Extinção, firmada em Washington, em 3 de março de 1973, aprovada pelo Decreto Legislativo nº 54, de 24 de junho de 1975, e promulgada pelo [[decreto-federal-76623-1975|Decreto nº 76.623, de 17 de novembro de 1975]], tendo sido aprovada sua alteração pelo Decreto Legislativo nº 35, de 5 de dezembro de 1985, e promulgada pelo [[decreto-federal-92446-1986|Decreto nº 92.446, de 7 de março de 1986]], e
 

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Altera a legislação sobre o Fundo Federal de Eletrificação e dá outras providências.
 
-**LEI Nº 4.156, DE 28 DE NOVEMBRO DE 1962**
-
-Altera a legislação sobre o Fundo Federal de Eletrificação e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA,**
 
 Faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:

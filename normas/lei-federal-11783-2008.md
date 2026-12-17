@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.783, de 17 de setembro de 2008 {#lei-federal-11783-2008}
 
-> **Ementa:** Acrescenta o inciso XXIX ao caput do art. 24 da Lei nº 8.666, de 21 de junho de 1993, que regulamenta o inciso XXI do caput do art. 37 da Constituição Federal, institui normas para licitações e contratos da administração pública e dá outras providências.
-
-**LEI Nº 11.783, DE 17 DE SETEMBRO DE 2008.**
-
-***Acrescenta o inciso XXIX ao caput do art. 24 da Lei no 8.666, de 21 de junho de 1993, que regulamenta o inciso XXI do caput do art. 37 da Constituição Federal, institui normas para licitações e contratos da administração pública e dá outras providências.***
+> **Ementa:** Acrescenta o inciso XXIX ao caput do art. 24 da Lei no 8.666, de 21 de junho de 1993, que regulamenta o inciso XXI do caput do art. 37 da Constituição Federal, institui normas para licitações e contratos da administração pública e dá outras providências.
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre regime especial para exploração e o aproveitamento das substâncias minerais que especifica e dá outras providências.
 
-**LEI Nº 6.567, DE 24 DE SETEMBRO DE 1978**
-
-Dispõe sobre regime especial para exploração e o aproveitamento das substâncias minerais que especifica e dá outras providências.
-
 O PRESIDENTE DA REPÚBLICA,
 
 Faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:

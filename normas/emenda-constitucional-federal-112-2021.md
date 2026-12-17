@@ -34,10 +34,6 @@ sha256_md_historico: "5ca8203aa9ba991ca68043210bd04a672480a37190841fc7fa59bab70c
 
 > **Ementa:** Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios.
 
-EMENDA CONSTITUCIONAL Nº 112
-
-Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

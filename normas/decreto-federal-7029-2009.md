@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 7.029, de 10 de dezembro de 2009 {#decreto-federal-7029-2009}
 
-> **Ementa:** INSTITUI O PROGRAMA FEDERAL DE APOIO A REGULARIZAÇÃO AMBIENTAL DE IMOVEIS RURAIS, DENOMINADO "PROGRAMA MAIS AMBIENTE", E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 7.029, DE 10 DE DEZEMBRO DE 2009.**
-
-***Institui o Programa Federal de Apoio à Regularização Ambiental de Imóveis Rurais, denominado “Programa Mais Ambiente”, e dá outras providências.***
+> **Ementa:** Institui o Programa Federal de Apoio à Regularização Ambiental de Imóveis Rurais, denominado “Programa Mais Ambiente”, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, incisos IV e VI, alínea “a”, da Constituição, e tendo em vista o disposto no art. 27, inciso XV, alíneas “c” e “d”, da Lei no 10.683, de 28 de maio de 2003,
 

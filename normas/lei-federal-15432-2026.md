@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.432, de 13 de junho de 2026 {#lei-federal-15432-2026}
 
-> **Ementa:** Institui o marco legal do transporte público coletivo urbano; e altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), a Lei nº 10.336, de 19 de dezembro de 2001, a Lei nº 10.636, de 30 de dezembro de 2002, e a Lei nº 12.587, de 3 de janeiro de 2012 (Lei de Mobilidade Urbana).
-
-LEI Nº 15.432, DE 13 DE JUNHO DE 2026
-
-Institui o marco legal do transporte público coletivo urbano; e altera a [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]] (Estatuto da Cidade), a [[lei-federal-10336-2001|Lei nº 10.336, de 19 de dezembro de 2001]], a [[lei-federal-10636-2002|Lei nº 10.636, de 30 de dezembro de 2002]], e a [[lei-federal-12587-2012|Lei nº 12.587, de 3 de janeiro de 2012]] (Lei de Mobilidade Urbana).
+> **Ementa:** Institui o marco legal do transporte público coletivo urbano; e altera a [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]] (Estatuto da Cidade), a [[lei-federal-10336-2001|Lei nº 10.336, de 19 de dezembro de 2001]], a [[lei-federal-10636-2002|Lei nº 10.636, de 30 de dezembro de 2002]], e a [[lei-federal-12587-2012|Lei nº 12.587, de 3 de janeiro de 2012]] (Lei de Mobilidade Urbana).
 
 **O PRESIDENTE DA REPÚBLICA**
 

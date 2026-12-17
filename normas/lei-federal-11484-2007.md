@@ -30,17 +30,13 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.484, de 31 de maio de 2007 {#lei-federal-11484-2007}
 
-> **Ementa:** Dispõe sobre os incentivos às indústrias de equipamentos para TV Digital e de componentes eletrônicos semicondutores e sobre a proteção à propriedade intelectual das topografias de circuitos integrados, instituindo o Programa de Apoio ao Desenvolvimento Tecnológico da Indústria de Semicondutores - PADIS e o Programa de Apoio ao Desenvolvimento Tecnológico da Indústria de Equipamentos para a TV Digital - PATVD; altera a Lei nº 8.666, de 21 de junho de 1993; e revoga o art. 26 da Lei nº 11.196, de 21 de novembro de 2005.
+> **Ementa:** Dispõe sobre os incentivos às indústrias de equipamentos para TV Digital e de componentes eletrônicos semicondutores e sobre a proteção à propriedade intelectual das topografias de circuitos integrados, instituindo o Programa de Apoio ao Desenvolvimento Tecnológico da Indústria de Semicondutores - PADIS e o Programa de Apoio ao Desenvolvimento Tecnológico da Indústria de Equipamentos para a TV Digital - PATVD; altera a [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]]; e revoga o art. 26 da [[lei-federal-11196-2005|Lei nº 11.196, de 21 de novembro de 2005]].
 
 ‘
 
 **CÂMARA DOS DEPUTADOS**
 
 Centro de Documentação e Informação
-
-**LEI Nº 11.484, DE 31 DE MAIO DE 2007**
-
-Dispõe sobre os incentivos às indústrias de equipamentos para TV Digital e de componentes eletrônicos semicondutores e sobre a proteção à propriedade intelectual das topografias de circuitos integrados, instituindo o Programa de Apoio ao Desenvolvimento Tecnológico da Indústria de Semicondutores - PADIS e o Programa de Apoio ao Desenvolvimento Tecnológico da Indústria de Equipamentos para a TV Digital - PATVD; altera a [[lei-federal-8666-1993|Lei nº 8.666, de 21 de junho de 1993]]; e revoga o art. 26 da [[lei-federal-11196-2005|Lei nº 11.196, de 21 de novembro de 2005]].
 
 **O PRESIDENTE DA REPÚBLICA**
 

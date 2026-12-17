@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.904, de 27 de junho de 2024 {#lei-federal-14904-2024}
 
-> **Ementa:** Estabelece diretrizes para a elaboração de planos de adaptação aÌ mudança do clima; altera a Lei nº 12.114, de 9 de dezembro de 2009; e dá outras providências.
-
-LEI Nº 14.904, DE 27 DE JUNHO DE 2024
-
-Estabelece diretrizes para a elaboração de planos de adaptação aÌ mudança do clima; altera a [[lei-federal-12114-2009|Lei nº 12.114, de 9 de dezembro de 2009]]; e dá outras providências.
+> **Ementa:** Estabelece diretrizes para a elaboração de planos de adaptação aÌ mudança do clima; altera a [[lei-federal-12114-2009|Lei nº 12.114, de 9 de dezembro de 2009]]; e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

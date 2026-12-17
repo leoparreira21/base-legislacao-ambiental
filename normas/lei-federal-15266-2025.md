@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.266, de 21 de novembro de 2025 {#lei-federal-15266-2025}
 
-> **Ementa:** Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para prever o uso do Sistema de Compras Expressas (Sicx) na contratação de bens e serviços comuns padronizados.
-
-LEI Nº 15.266, DE 21 DE NOVEMBRO DE 2025
-
-Altera a [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]] (Lei de Licitações e Contratos Administrativos), para prever o uso do Sistema de Compras Expressas (Sicx) na contratação de bens e serviços comuns padronizados.
+> **Ementa:** Altera a [[lei-federal-14133-2021|Lei nº 14.133, de 1º de abril de 2021]] (Lei de Licitações e Contratos Administrativos), para prever o uso do Sistema de Compras Expressas (Sicx) na contratação de bens e serviços comuns padronizados.
 
 O **VICE-PRESIDENTE DA REPÚBLICA**, no exercício do cargo de **PRESIDENTE DA REPÚBLICA**
 

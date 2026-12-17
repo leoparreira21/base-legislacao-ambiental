@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Complementar Federal nº 87, de 13 de setembro de 1996 {#lei-complementar-federal-87-1996}
 
-> **Ementa:** Dispõe sobre o imposto dos Estados e do Distrito Federal sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, e dá outras providências.
-
-LEI COMPLEMENTAR Nº 87, DE 13 DE SETEMBRO DE 1996
+> **Ementa:** Dispõe sobre o Imposto dos Estados e do Distrito Federal sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação, e dá outras providências.
 
 *(Vide Lei Complementar nº 214, de 16/1/2025)*
-
-Dispõe sobre o Imposto dos Estados e do Distrito Federal sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**,
 

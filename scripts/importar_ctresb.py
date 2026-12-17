@@ -16,7 +16,9 @@ O texto do ctresb é mantido. O script só faz correções mecânicas:
   8. seção "Notas de transcrição" com a origem e as mudanças feitas.
 Nada vai para normas/. O log de cada norma sai em <saida>/../relatorio-importacao.csv.
 """
-import argparse, csv, json, os, re, subprocess, glob
+import argparse, csv, json, os, re, subprocess, glob, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import uniformizar_cabecalho
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
@@ -478,7 +480,7 @@ def main():
                 continue  # mesmo valor já gravado no campo da base
             fm.append((k + "_fonte" if k in usados else k, v))
 
-        # Título e ementa no padrão da base (o H1 do ctresb sai; a epígrafe do corpo fica).
+        # Título e ementa no padrão da base (o H1 do ctresb sai; a epígrafe e a ementa repetidas do corpo saem depois, em uniformizar_cabecalho).
         corpo = re.sub(r"\A\s*# .*\n", "", corpo, count=1)
         topo = f"\n# {h1} {{#{nome}}}\n\n> **Ementa:** {ementa}\n" if ementa else f"\n# {h1} {{#{nome}}}\n"
         mud.append("frontmatter e título no padrão da base")
@@ -503,6 +505,7 @@ def main():
         corpo = corpo.rstrip() + "\n" + "\n".join(notas)
 
         saida = "---\n" + "\n".join(f"{k}: {v}" for k, v in fm) + "\n---\n" + topo + "\n" + corpo.lstrip("\n")
+        saida = uniformizar_cabecalho.corrigir(saida)[0]   # um só título e uma só ementa (README, "Cabeçalho")
         open(os.path.join(a.saida, nome + ".md"), "w", encoding="utf-8").write(saida)
         feitos[nome] = 1
         log.append({"arquivo": nome, "origem": caminho, "qualidade": lin["qualidade"], "situacao": situacao,

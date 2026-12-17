@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.718, de 14 de outubro de 1993 {#lei-federal-8718-1993}
 
-> **Ementa:** Altera o art. 294 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de   Processo Civil.
+> **Ementa:** Altera o art. 294 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 1
-
-LEI Nº 8.718, DE 14 DE OUTUBRO DE 1993
-
-Altera o art. 294 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 **O PRESIDENTE DA CÂMARA DOS DEPUTADOS** no exercício do cargo de **PRESIDENTE DA REPÚBLICA**
 

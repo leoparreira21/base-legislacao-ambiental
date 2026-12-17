@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 6.535, de 15 de junho de 1978 {#lei-federal-6535-1978}
 
-> **Ementa:** Acrescenta dispositivo ao art. 2º da Lei nº 4771, de 15 de setembro de 1965, que institui o novo Código Florestal.
-
-LEI Nº 6.535, de 15 de junho de 1978.
-
-Acrescenta dispositivo ao art. 2º da [[lei-federal-4771-1965|Lei nº 4.771, de 15 de setembro de 1965]], que institui o novo Código Florestal.
+> **Ementa:** Acrescenta dispositivo ao art. 2º da [[lei-federal-4771-1965|Lei nº 4.771, de 15 de setembro de 1965]], que institui o novo Código Florestal.
 
 **O PRESIDENTE DA REPÚBLICA**
 

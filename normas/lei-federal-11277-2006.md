@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.277, de 7 de fevereiro de 2006 {#lei-federal-11277-2006}
 
-> **Ementa:** Acresce o art. 285-A à Lei nº 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.
-
-**LEI Nº 11.277, DE 7 DE FEVEREIRO DE 2006.**
-
-***Acresce o art. 285-A à Lei no 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.***
+> **Ementa:** Acresce o art. 285-A à Lei no 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

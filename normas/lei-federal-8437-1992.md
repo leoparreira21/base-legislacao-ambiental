@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre a concessão de medidas cautelares contra atos do Poder Público e dá outras providências.
 
-**LEI Nº 8.437, DE 30 DE JUNHO DE 1992**
-
-Dispõe sobre a concessão de medidas cautelares contra atos do Poder Público e dá outras providências.
-
 O PRESIDENTE DA REPÚBLICA
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 10.267, de 28 de agosto de 2001 {#lei-federal-10267-2001}
 
-> **Ementa:** Altera dispositivos das Leis nºs 4.947, de 6 de abril de 1966, 5.868, de 12 de dezembro de 1972, 6.015, de 31 de dezembro de 1973, 6.739, de 5 de dezembro de 1979, 9.393, de 19 de dezembro de 1996, e dá outras providências.
-
-**LEI Nº 10.267, DE 28 DE AGOSTO DE 2001**
-
-***Altera dispositivos das Leis no 4.947, de 6 de abril de 1966, 5.868, de 12 de dezembro de 1972, 6.015, de 31 de dezembro de 1973, 6.739, de 5 de dezembro de 1979, 9.393, de 19 de dezembro de 1996, e dá outras providências.***
+> **Ementa:** Altera dispositivos das Leis no 4.947, de 6 de abril de 1966, 5.868, de 12 de dezembro de 1972, 6.015, de 31 de dezembro de 1973, 6.739, de 5 de dezembro de 1979, 9.393, de 19 de dezembro de 1996, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

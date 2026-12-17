@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 14.064, de 29 de setembro de 2020 {#lei-federal-14064-2020}
 
-> **Ementa:** Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para aumentar as penas cominadas ao crime de maus-tratos aos animais quando se tratar de cão ou gato.
-
-LEI Nº 14.064, DE 29 DE SETEMBRO DE 2020
-
-Altera a [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], para aumentar as penas cominadas ao crime de maus-tratos aos animais quando se tratar de cão ou gato.
+> **Ementa:** Altera a [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], para aumentar as penas cominadas ao crime de maus-tratos aos animais quando se tratar de cão ou gato.
 
 **O PRESIDENTE DA REPÚBLICA**
 

@@ -32,9 +32,7 @@ urn: "urn:lex:br:federal:medida.provisoria:2001-08-24;2166-67"
 
 # Medida Provisória nº 2.166-67, de 24 de agosto de 2001 {#medida-provisoria-2166-67-2001}
 
-> **Ementa:** Altera os arts. 1º, 4º, 14, 16 e 44, e acresce dispositivos à Lei nº 4.771, de 15 de setembro de 1965, que institui o Código Florestal, bem como altera o art. 10 da Lei nº 9.393, de 19 de dezembro de 1996, que dispõe sobre o Imposto sobre a Propriedade Territorial Rural - ITR, e dá outras providências.
-
-Altera os arts. 1º, 4º, 14, 16 e 44, e acresce dispositivos à [[lei-federal-4771-1965|Lei nº 4.771, de 15 de setembro de 1965]], que institui o Código Florestal, bem como altera o art. 10 da [[lei-federal-9393-1996|Lei nº 9.393, de 19 de dezembro de 1996]], que dispõe sobre o Imposto sobre a Propriedade Territorial Rural - ITR, e dá outras providências.
+> **Ementa:** Altera os arts. 1º, 4º, 14, 16 e 44, e acresce dispositivos à [[lei-federal-4771-1965|Lei nº 4.771, de 15 de setembro de 1965]], que institui o Código Florestal, bem como altera o art. 10 da [[lei-federal-9393-1996|Lei nº 9.393, de 19 de dezembro de 1996]], que dispõe sobre o Imposto sobre a Propriedade Territorial Rural - ITR, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 62, e tendo em vista o disposto no art. 225, § 4º, da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

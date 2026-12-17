@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre o Código Brasileiro de Aeronáutica.
 
-LEI Nº 7.565, DE 19 DE DEZEMBRO DE 1986
-
-Dispõe sobre o Código Brasileiro de Aeronáutica.
-
 **O PRESIDENTE DA REPÚBLICA,**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:

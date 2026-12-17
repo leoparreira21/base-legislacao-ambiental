@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Decreto-Lei nº 1.940, de 25 de maio de 1982 {#decreto-lei-federal-1940-1982}
 
-> **Ementa:** Institui contribuição social, cria o Fundo de Investimento Social (   FINSOCIAL ) e dá outras providências.
-
-Decreto-lei nº 1.940, de 25 de maio de 1982
-
-Institui contribuição social, cria o Fundo de Investimento Social (FINSOCIAL) e dá outras providências.
+> **Ementa:** Institui contribuição social, cria o Fundo de Investimento Social (FINSOCIAL) e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o inciso Il do artigo 55, e tendo em vista o disposto no parágrafo 2º do artigo 21 da Constituição,
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.069, de 13 de julho de 1990 {#lei-federal-8069-1990}
 
-> **Ementa:** Dispõe sobre o ESTATUTO DA CRIANÇA E DO ADOLESCENTE, e dá outras providências.
-
-LEI Nº 8.069, DE 13 DE JULHO DE 1990
-
-Dispõe sobre o Estatuto da Criança e do Adolescente, e dá outras providências.
+> **Ementa:** Dispõe sobre o Estatuto da Criança e do Adolescente, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**
 

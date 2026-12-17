@@ -34,10 +34,6 @@ sha256_md_historico: "6fe8bc6234033cdb7c5c16ed0334467d3ff013110380099fdaa1b5493c
 
 > **Ementa:** Altera o art. 93 da Constituição Federal para permitir a permuta entre juízes de direito vinculados a diferentes tribunais.
 
-EMENDA CONSTITUCIONAL Nº 130
-
-Altera o art. 93 da Constituição Federal para permitir a permuta entre juízes de direito vinculados a diferentes tribunais.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

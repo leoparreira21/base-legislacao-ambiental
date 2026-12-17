@@ -36,10 +36,6 @@ baixado_em: 2026-10-21
 
 > **Ementa:** Altera a Resolução nº 382/2006, que estabelece os limites máximos de emissão de poluentes atmosféricos para fontes fixas.
 
-RESOLUÇÃO CONAMA/MMA Nº 501, DE 21 DE OUTUBRO DE 2021
-
-Altera a Resolução nº 382/2006, que estabelece os limites máximos de emissão de poluentes atmosféricos para fontes fixas.
-
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das competências que lhe são conferidas pelos arts. 6º, inciso II, e 8º, inciso VII, da [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], regulamentada pelo Decreto no 99.274, de 6 de junho de 1990 e suas alterações, tendo em vista o disposto em seu Regimento Interno, resolve:
 
 ###### Art. 1º {#art1}

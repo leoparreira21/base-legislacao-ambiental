@@ -33,11 +33,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 99.658, de 30 de outubro de 1990 {#decreto-federal-99658-1990}
 
-> **Ementa:** REGULAMENTA, NO AMBITO DA ADMINISTRAÇÃO PUBLICA FEDERAL, O REAPROVEITAMENTO, A MOVIMENTAÇÃO, A ALIENAÇÃO E OUTRAS FORMAS DE DESFAZIMENTO DE MATERIAL.
-
-**DECRETO Nº 99.658, DE 30 DE OUTUBRO DE 1990**
-
-***Regulamenta, no âmbito da Administração Pública Federal, o reaproveitamento, a movimentação, a alienação e outras formas de desfazimento de material.***
+> **Ementa:** Regulamenta, no âmbito da Administração Pública Federal, o reaproveitamento, a movimentação, a alienação e outras formas de desfazimento de material.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e tendo em vista o disposto na [[lei-federal-8028-1990|Lei nº 8.028, de 12 de abril de 1990]], no [[decreto-lei-federal-200-1967|Decreto-Lei nº 200, de 25 de fevereiro de 1967]], e no [[decreto-lei-federal-2300-1986|Decreto-Lei nº 2.300, de 21 de novembro de 1986]],
 

@@ -34,10 +34,6 @@ sha256_md_historico: "737010f19b87c7bce58c3e4e190ce10a36fd813f7e9326b42957224ff4
 
 > **Ementa:** Institui o piso salarial nacional do enfermeiro, do técnico de enfermagem, do auxiliar de enfermagem e da parteira.
 
-EMENDA CONSTITUCIONAL Nº 124
-
-Institui o piso salarial nacional do enfermeiro, do técnico de enfermagem, do auxiliar de enfermagem e da parteira.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

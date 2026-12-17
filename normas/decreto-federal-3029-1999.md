@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 3.029, de 16 de abril de 1999 {#decreto-federal-3029-1999}
 
-> **Ementa:** APROVA O REGULAMENTO DA AGENCIA NACIONAL DE VIGILANCIA SANITARIA, E DA OUTRAS PROVIDENCIAS.
-
-DECRETO Nº 3.029, DE 16 de ABRIL DE 1999.
-
-Aprova o Regulamento da Agência Nacional de Vigilância Sanitária, e dá outras providências.
+> **Ementa:** Aprova o Regulamento da Agência Nacional de Vigilância Sanitária, e dá outras providências.
 
 **O VICE-PRESIDENTE DA REPÚBLICA**, no exercício do cargo de Presidente da República, usando das atribuições que lhe confere o art. 84, incisos IV e VI, da Constituição, e tendo em vista o disposto na [[lei-federal-9782-1999|Lei nº 9.782, de 26 de janeiro de 1999]],
 

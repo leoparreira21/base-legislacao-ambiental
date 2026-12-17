@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 11.373, de 1º de janeiro de 2023 {#decreto-federal-11373-2023}
 
-> **Ementa:** Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências.
-
-DECRETO Nº 11.373, DE 1 DE JANEIRO DE 2023
-
-Altera o [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências.
+> **Ementa:** Altera o [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]], que dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe confere o art. 84, **caput**, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto no art. 225, § 3º, da Constituição e o disposto nos art. 72, § 4º, e art. 73, da [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]],
 

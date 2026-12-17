@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 15.164, de 14 de julho de 2025 {#lei-federal-15164-2025}
 
-> **Ementa:** Altera a Lei nº 12.351, de 22 de dezembro de 2010, a fim de aperfeiçoar os mecanismos disponíveis ao Fundo Social (FS) para enfrentamento dos desafios socioeconômicos do País; autoriza a União a alienar seus direitos e obrigações decorrentes de acordos de individualização da produção em áreas não concedidas ou não partilhadas na área do pré-sal e em áreas estratégicas; e altera as Leis nºs 14.620, de 13 de julho de 2023, e 11.977, de 7 de julho de 2009.
-
-LEI Nº 15.164, DE 14 DE JULHO DE 2025
-
-Altera a [[lei-federal-12351-2010|Lei nº 12.351, de 22 de dezembro de 2010]], a fim de aperfeiçoar os mecanismos disponíveis ao Fundo Social (FS) para enfrentamento dos desafios socioeconômicos do País; autoriza a União a alienar seus direitos e obrigações decorrentes de acordos de individualização da produção em áreas não concedidas ou não partilhadas na área do pré-sal e em áreas estratégicas; e altera as Leis nºs 14.620, de 13 de julho de 2023, e 11.977, de 7 de julho de 2009.
+> **Ementa:** Altera a [[lei-federal-12351-2010|Lei nº 12.351, de 22 de dezembro de 2010]], a fim de aperfeiçoar os mecanismos disponíveis ao Fundo Social (FS) para enfrentamento dos desafios socioeconômicos do País; autoriza a União a alienar seus direitos e obrigações decorrentes de acordos de individualização da produção em áreas não concedidas ou não partilhadas na área do pré-sal e em áreas estratégicas; e altera as Leis nºs 14.620, de 13 de julho de 2023, e 11.977, de 7 de julho de 2009.
 
 **O PRESIDENTE DA REPÚBLICA**
 

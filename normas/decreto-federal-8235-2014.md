@@ -33,11 +33,7 @@ baixado_em: 2026-10-20
 
 # Decreto Federal nº 8.235, de 5 de maio de 2014 {#decreto-federal-8235-2014}
 
-> **Ementa:** ESTABELECE NORMAS GERAIS COMPLEMENTARES AOS PROGRAMAS DE REGULARIZAÇÃO AMBIENTAL DOS ESTADOS E DO DISTRITO FEDERAL, DE QUE TRATA O DECRETO  7.830, DE 17 DE OUTUBRO DE 2012, INSTITUI O PROGRAMA MAIS AMBIENTE BRASIL, E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 8.235, DE 5 DE MAIO DE 2014**
-
-***Estabelece normas gerais complementares aos Programas de Regularização Ambiental dos Estados e do Distrito Federal, de que trata o Decreto no 7.830, de 17 de outubro de 2012, institui o Programa Mais Ambiente Brasil, e dá outras providências.***
+> **Ementa:** Estabelece normas gerais complementares aos Programas de Regularização Ambiental dos Estados e do Distrito Federal, de que trata o Decreto no 7.830, de 17 de outubro de 2012, institui o Programa Mais Ambiente Brasil, e dá outras providências.
 
 **A PRESIDENTA DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, caput, inciso IV, da Constituição, e tendo em vista o disposto na Lei no 12.651, de 25 de maio de 2012, DECRETA:
 

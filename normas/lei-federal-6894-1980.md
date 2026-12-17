@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 6.894, de 16 de dezembro de 1980 {#lei-federal-6894-1980}
 
-> **Ementa:** Dispõe sobre a inspeção e fiscalização da produção e do comércio de fertilizantes, corretivos, inoculantes, estimulantes ou biofertilizantes, destinados à agricultura, e dá outras providências.
-
-**LEI Nº 6.894, DE 16 DE DEZEMBRO DE 1980**
-
-Dispõe sobre a inspeção e a fiscalização da produção e do comércio de fertilizantes, corretivos, inoculantes, estimulantes ou biofertilizantes, remineralizadores e substratos para plantas, destinados à agricultura, e dá outras providências. *(Ementa com redação dada pela Lei nº 12.890, de 10/12/2013)*
+> **Ementa:** Dispõe sobre a inspeção e a fiscalização da produção e do comércio de fertilizantes, corretivos, inoculantes, estimulantes ou biofertilizantes, remineralizadores e substratos para plantas, destinados à agricultura, e dá outras providências. *(Ementa com redação dada pela Lei nº 12.890, de 10/12/2013)*
 
 **O PRESIDENTE DA REPÚBLICA,**
 

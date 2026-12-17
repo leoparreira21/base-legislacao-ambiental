@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 3.551, de 4 de agosto de 2000 {#decreto-federal-3551-2000}
 
-> **Ementa:** INSTITUI O REGISTRO DE BENS CULTURAIS DE NATUREZA IMATERIAL QUE CONSTITUEM PATRIMONIO CULTURAL BRASILEIRO, CRIA O PROGRAMA NACIONAL DO PATRIMONIO IMATERIAL E DA OUTRAS PROVIDENCIAS.
-
-**DECRETO Nº 3.551, DE 4 DE AGOSTO DE 2000.**
-
-***Institui o Registro de Bens Culturais de Natureza Imaterial que constituem patrimônio cultural brasileiro, cria o Programa Nacional do Patrimônio Imaterial e dá outras providências.***
+> **Ementa:** Institui o Registro de Bens Culturais de Natureza Imaterial que constituem patrimônio cultural brasileiro, cria o Programa Nacional do Patrimônio Imaterial e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, inciso IV, e tendo em vista o disposto no art. 14 da [[lei-federal-9649-1998|Lei nº 9.649, de 27 de maio de 1998]].
 

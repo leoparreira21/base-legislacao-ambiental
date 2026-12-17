@@ -32,10 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Dá nova redação à alínea c do inciso XVI do art. 37 da Constituição Federal.
 
-EMENDA CONSTITUCIONAL Nº 34
-
-Dá nova redação à alínea c do inciso XVI do art. 37 da Constituição Federal.
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

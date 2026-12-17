@@ -30,11 +30,7 @@ baixado_em: 2026-10-16
 
 # Decreto Federal nº 3.358, de 2 de fevereiro de 2000 {#decreto-federal-3358-2000}
 
-> **Ementa:** REGULAMENTA O DISPOSTO NA LEI 9.827, DE 27 DE AGOSTO DE 1999, QUE "ACRESCENTA PARAGRAFO UNICO AO ARTIGO 2 DO DECRETO-LEI 227, DE 28 DE FEVEREIRO DE 1967, COM A REDAÇÃO DADA PELA LEI 9.314, DE 14 DE NOVEMBRO DE 1996".
-
-decreto Nº 3.358, DE 2 DE FEVEREIRO DE 2000.
-
-Regulamenta o disposto na [[lei-federal-9827-1999|Lei nº 9.827, de 27 de agosto de 1999]], que “acrescenta o parágrafo único ao art. 2º do [[decreto-lei-federal-227-1967|Decreto-Lei nº 227, de 28 de fevereiro de 1967]],com a redação dada pela [[lei-federal-9314-1996|Lei nº 9.314, de 14 de novembro de 1996]]’’.
+> **Ementa:** Regulamenta o disposto na [[lei-federal-9827-1999|Lei nº 9.827, de 27 de agosto de 1999]], que “acrescenta o parágrafo único ao art. 2º do [[decreto-lei-federal-227-1967|Decreto-Lei nº 227, de 28 de fevereiro de 1967]],com a redação dada pela [[lei-federal-9314-1996|Lei nº 9.314, de 14 de novembro de 1996]]’’.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e em cumprimento ao disposto no art. 2º da Lei nº 9.827,de 27 de agosto de 1999,
 

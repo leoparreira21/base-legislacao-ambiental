@@ -32,10 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Dispõe sobre a revisão e a consolidação dos atos normativos inferiores a decreto.
 
-DECRETO Nº 10.139, DE 28 DE NOVEMBRO DE 2019
-
-Dispõe sobre a revisão e a consolidação dos atos normativos inferiores a decreto.
-
 **O PRESIDENTE DA REPÚBLICA**, no uso das atribuições que lhe conferem o art. 84, **caput**, incisos IV e VI, alínea "a", da Constituição, e tendo em vista o disposto na [[lei-complementar-federal-95-1998|Lei Complementar nº 95, de 26 de fevereiro de 1998]],
 
 DECRETA:

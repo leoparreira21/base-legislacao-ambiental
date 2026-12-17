@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 11.672, de 8 de maio de 2008 {#lei-federal-11672-2008}
 
-> **Ementa:** Acresce o art. 543-C à Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, estabelecendo o procedimento para o julgamento de recursos repetitivos no âmbito do Superior Tribunal de Justiça.
-
-**LEI Nº 11.672, DE 8 MAIO DE 2008.**
-
-***Acresce o art. 543-C à Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, estabelecendo o procedimento para o julgamento de recursos repetitivos no âmbito do Superior Tribunal de Justiça.***
+> **Ementa:** Acresce o art. 543-C à Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, estabelecendo o procedimento para o julgamento de recursos repetitivos no âmbito do Superior Tribunal de Justiça.
 
 O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

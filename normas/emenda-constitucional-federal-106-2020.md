@@ -34,10 +34,6 @@ sha256_md_historico: "c91c3ea90288525c272d80a59e09fa80389a580633df1bf2f87bb913ba
 
 > **Ementa:** Institui regime extraordinário fiscal, financeiro e de contratações para enfrentamento de calamidade pública nacional decorrente de pandemia.
 
-EMENDA CONSTITUCIONAL Nº 106
-
-***Institui regime extraordinário fiscal, financeiro e de contratações para enfrentamento de calamidade pública nacional decorrente de pandemia.***
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}

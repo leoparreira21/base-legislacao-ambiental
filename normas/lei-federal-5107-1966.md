@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 5.107, de 13 de setembro de 1966 {#lei-federal-5107-1966}
 
-> **Ementa:** Cria o Fundo de Garantia do Tempo de Serviço e dá outras providências.
-
-**LEI Nº 5.107, DE 13 DE SETEMBRO DE 1966.**
-
-***Cria o Fundo de Garantia do Tempo de Serviço, e dá outras providências.***
+> **Ementa:** Cria o Fundo de Garantia do Tempo de Serviço, e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que sanciono a seguinte Lei, aprovada pelo CONGRESSO NACIONAL, nos têrmos do artigo 5º, do Ato Institucional nº 2, de 27 de outubro de 1965:
 

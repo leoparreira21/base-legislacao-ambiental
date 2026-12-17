@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 13.575, de 26 de dezembro de 2017 {#lei-federal-13575-2017}
 
-> **Ementa:** Cria a Agência Nacional de Mineração (ANM); extingue o Departamento Nacional de Produção Mineral (DNPM); altera as Leis nºs 11.046, de 27 de dezembro de 2004, e 10.826, de 22 de dezembro de 2003; e revoga a Lei nº 8.876, de 2 de maio de 1994, e dispositivos do Decreto-Lei nº 227, de 28 de fevereiro de 1967 (Código de Mineração).
-
-LEI Nº 13.575, DE 26 DE DEZEMBRO DE 2017
-
-Cria a Agência Nacional de Mineração (ANM); extingue o Departamento Nacional de Produção Mineral (DNPM); altera as Leis nºs 11.046, de 27 de dezembro de 2004, e 10.826, de 22 de dezembro de 2003; e revoga a [[lei-federal-8876-1994|Lei nº 8.876, de 2 de maio de 1994]], e dispositivos do [[decreto-lei-federal-227-1967|Decreto-Lei nº 227, de 28 de fevereiro de 1967]] (Código de Mineração).
+> **Ementa:** Cria a Agência Nacional de Mineração (ANM); extingue o Departamento Nacional de Produção Mineral (DNPM); altera as Leis nºs 11.046, de 27 de dezembro de 2004, e 10.826, de 22 de dezembro de 2003; e revoga a [[lei-federal-8876-1994|Lei nº 8.876, de 2 de maio de 1994]], e dispositivos do [[decreto-lei-federal-227-1967|Decreto-Lei nº 227, de 28 de fevereiro de 1967]] (Código de Mineração).
 
 **O PRESIDENTE DA REPÚBLICA**
 

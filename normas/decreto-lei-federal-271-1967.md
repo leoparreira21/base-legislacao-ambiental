@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Decreto-Lei nº 271, de 28 de fevereiro de 1967 {#decreto-lei-federal-271-1967}
 
-> **Ementa:** Dispõe sôbre loteamento urbano, responsabilidade do loteador, concessão de uso e espaço aéreo e dá outras providências.
-
-**DECRETO-LEI Nº 271, DE 28 DE FEVEREIRO DE 1967**
-
-Dispõe sobre loteamento urbano, responsabilidade do loteador, concessão de uso e espaço aéreo e dá outras providências.
+> **Ementa:** Dispõe sobre loteamento urbano, responsabilidade do loteador, concessão de uso e espaço aéreo e dá outras providências.
 
 **O PRESIDENTE DA REPÚBLICA**, usando da atribuição que lhe confere o art. 9º, § 2º, do Ato Institucional nº 4, de 7 de dezembro de 1966,
 

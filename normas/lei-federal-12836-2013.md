@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.836, de 2 de julho de 2013 {#lei-federal-12836-2013}
 
-> **Ementa:** Altera os arts. 2º, 32 e 33 da Lei nº 10.257, de 10 de julho de 2001 - Estatuto da Cidade.
-
-LEI Nº 12.836, DE 2 DE JULHO DE 2013
-
-Altera os arts. 2º, 32 e 33 da [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]] - Estatuto da Cidade.
+> **Ementa:** Altera os arts. 2º, 32 e 33 da [[lei-federal-10257-2001|Lei nº 10.257, de 10 de julho de 2001]] - Estatuto da Cidade.
 
 A PRESIDENTA DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

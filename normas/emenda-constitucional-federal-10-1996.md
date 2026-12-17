@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Emenda Constitucional nº 10, de 4 de março de 1996 {#emenda-constitucional-federal-10-1996}
 
-> **Ementa:** Altera os arts. 71 e 72 do Ato das Disposições Constitucionais Transitórias, introduzidos pela Emenda Constitucional de Revisão n.º 1, de 1994.
-
-EMENDA CONSTITUCIONAL N° 10
-
-Altera os arts. 71 e 72 do Ato das Disposições Constitucionais Transitórias, introduzidos pela Emenda Constitucional de Revisão n° 1, de 1994.
+> **Ementa:** Altera os arts. 71 e 72 do Ato das Disposições Constitucionais Transitórias, introduzidos pela Emenda Constitucional de Revisão n° 1, de 1994.
 
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3° do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Medida Provisória nº 526, de 4 de março de 2011 {#medida-provisoria-526-2011}
 
-> **Ementa:** Constitui fonte de recursos adicional ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES, altera o art. 1º da Lei nº 12.096, de 24 de novembro de 2009, dispõe sobre medidas de suspensão temporária de exigências de regularidade fiscal, e dá outras providências.
-
-**MEDIDA PROVISÓRIA Nº 526, DE 4 DE MARÇO DE 2011**
-
-***Constitui fonte de recursos adicional ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES, altera o art. 1º a [[lei-federal-12096-2009|Lei nº 12.096, de 24 de novembro de 2009]], dispõe sobre medidas de suspensão temporária de exigências de regularidade fiscal, e dá outras providências.***
+> **Ementa:** Constitui fonte de recursos adicional ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES, altera o art. 1º a [[lei-federal-12096-2009|Lei nº 12.096, de 24 de novembro de 2009]], dispõe sobre medidas de suspensão temporária de exigências de regularidade fiscal, e dá outras providências.
 
 A PRESIDENTA DA REPÚBLICA, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 

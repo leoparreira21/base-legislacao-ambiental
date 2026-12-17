@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre partidos políticos, regulamenta os arts. 17 e 14, § 3º, inciso V, da Constituição Federal.
 
-LEI Nº 9.096, DE 19 DE SETEMBRO DE 1995
-
-Dispõe sobre partidos políticos, regulamenta os arts. 17 e 14, § 3º, inciso V, da Constituição Federal.
-
 O **VICE-PRESIDENTE DA REPÚBLICA** no exercício do cargo de **PRESIDENTE DA REPÚBLICA,**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:

@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre desapropriações por utilidade pública.
 
-DECRETO-LEI Nº 3.365, DE 21 DE JUNHO DE 1941
-
-Dispõe sobre desapropriações por utilidade pública.
-
 O Presidente da República, usando da atribuição que lhe confere o art. 180 da Constituição,
 
 DECRETA:

@@ -32,11 +32,7 @@ sha256_md_historico: "98abbf86a2b8c3484a135c8e5d38a79053dceada0716c7cd8699183364
 
 # Emenda Constitucional nº 135, de 20 de dezembro de 2024 {#emenda-constitucional-federal-135-2024}
 
-> **Ementa:** Altera os arts. 37, 163, 165, 212-A e 239 da Constituição Federal e o Ato das Disposições Constitucionais Transitórias (ADC T).
-
-EMENDA CONSTITUCIONAL Nº 135
-
-Altera os arts. 37, 163, 165, 212-A e 239 da Constituição Federal e o Ato das Disposições Constitucionais Transitórias (ADCT).
+> **Ementa:** Altera os arts. 37, 163, 165, 212-A e 239 da Constituição Federal e o Ato das Disposições Constitucionais Transitórias (ADCT).
 
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 

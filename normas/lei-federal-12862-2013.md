@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 12.862, de 17 de setembro de 2013 {#lei-federal-12862-2013}
 
-> **Ementa:** Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, com o objetivo de incentivar a economia no consumo de água.
-
-**LEI Nº 12.862, DE 17 DE SETEMBRO DE 2013**
-
-***Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]], que estabelece diretrizes nacionais para o saneamento básico, com o objetivo de incentivar a economia no consumo de água.***
+> **Ementa:** Altera a [[lei-federal-11445-2007|Lei nº 11.445, de 5 de janeiro de 2007]], que estabelece diretrizes nacionais para o saneamento básico, com o objetivo de incentivar a economia no consumo de água.
 
 **A P R E S I D E N T A D A R E P Ú B L I C A**
 

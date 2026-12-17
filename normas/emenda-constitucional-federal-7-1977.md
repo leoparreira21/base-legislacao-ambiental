@@ -32,8 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** Incorpora ao texto da Constituição Federal disposições relativas ao Poder Judiciário.
 
-EMENDA CONSTITUCIONAL Nº 7, DE 13 DE ABRIL DE 1977.
-
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o § 1º do artigo 2º do Ato Institucional nº 5, de 13 de dezembro de 1968, e
 
 CONSIDERANDO que, nos termos do Ato Complementar nº 102, de 1º de abril de 1977, foi decretado, a partir dessa data, o recesso do Congresso Nacional,

@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Decreto Federal nº 10.388, de 5 de junho de 2020 {#decreto-federal-10388-2020}
 
-> **Ementa:** Regulamenta o § 1º do caput do art. 33 da Lei nº 12.305, de 2 de agosto de 2010, e institui o sistema de logística reversa de medicamentos domiciliares vencidos ou em desuso, de uso humano, industrializados e manipulados, e de suas embalagens após o descarte pelos consumidores.
-
-DECRETO Nº 10.388, DE 5 DE JUNHO DE 2020
-
-Regulamenta o § 1º do caput do art. 33 da [[lei-federal-12305-2010|Lei nº 12.305, de 2 de agosto de 2010]], e institui o sistema de logística reversa de medicamentos domiciliares vencidos ou em desuso, de uso humano, industrializados e manipulados, e de suas embalagens após o descarte pelos consumidores.
+> **Ementa:** Regulamenta o § 1º do caput do art. 33 da [[lei-federal-12305-2010|Lei nº 12.305, de 2 de agosto de 2010]], e institui o sistema de logística reversa de medicamentos domiciliares vencidos ou em desuso, de uso humano, industrializados e manipulados, e de suas embalagens após o descarte pelos consumidores.
 
 **O PRESIDENTE DA REPÚBLICA**, no uso da atribuição que lhe confere o art. 84, **caput**, inciso IV, da Constituição, e tendo em vista o disposto no art. 33, **caput**, § 1º, da [[lei-federal-12305-2010|Lei nº 12.305, de 2 de agosto de 2010]],
 

@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.079, de 13 de setembro de 1990 {#lei-federal-8079-1990}
 
-> **Ementa:** Altera a redação do § 2º do art. 184 e acrescenta parágrafo único ao art. 240 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.
+> **Ementa:** Altera a redação do § 2º do art. 184 e acrescenta parágrafo único ao art. 240 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 1
-
-LEI Nº 8.079, DE 13 DE SETEMBRO DE 1990
-
-Altera a redação do § 2º do art. 184 e acrescenta parágrafo único ao art. 240 da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 **O PRESIDENTE DA REPÚBLICA**, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:
 

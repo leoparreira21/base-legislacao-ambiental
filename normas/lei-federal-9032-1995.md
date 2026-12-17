@@ -32,10 +32,6 @@ baixado_em: 2026-10-13
 
 > **Ementa:** Dispõe sobre o valor do salário mínimo, altera dispositivos das Leis nº 8.212 e nº 8.213, ambas de 24 de julho de 1991, e dá outras providências.
 
-**LEI Nº 9.032, DE 28 DE ABRIL DE 1995**
-
-Dispõe sobre o valor do salário mínimo, altera dispositivos das Leis nº 8.212 e nº 8.213, ambas de 24 de julho de 1991, e dá outras providências.
-
 **O PRESIDENTE DA REPÚBLICA**
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:

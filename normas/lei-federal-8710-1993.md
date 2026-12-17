@@ -30,13 +30,9 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 8.710, de 24 de setembro de 1993 {#lei-federal-8710-1993}
 
-> **Ementa:** Altera dispositivos da Lei nº 5869, de 11 de janeiro de 1973 - Código de   Processo Civil.
+> **Ementa:** Altera dispositivos da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 1
-
-LEI Nº 8.710, DE 24 DE SETEMBRO DE 1993
-
-Altera dispositivos da [[lei-federal-5869-1973|Lei nº 5.869, de 11 de janeiro de 1973]] - Código de Processo Civil.
 
 **O PRESIDENTE DA REPÚBLICA**
 

@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Lei Federal nº 10.932, de 3 de agosto de 2004 {#lei-federal-10932-2004}
 
-> **Ementa:** Altera o art. 4º da Lei nº 6.766, de 19 de dezembro de 1979, que "dispõe sobre o parcelamento do solo urbano e dá outras providências".
-
-LEI Nº 10.932, DE 03 DE AGOSTO DE 2004
-
-Altera o art. 4º da [[lei-federal-6766-1979|Lei nº 6.766, de 19 de dezembro de 1979]], que "dispõe sobre o parcelamento do solo urbano e dá outras providências".
+> **Ementa:** Altera o art. 4º da [[lei-federal-6766-1979|Lei nº 6.766, de 19 de dezembro de 1979]], que "dispõe sobre o parcelamento do solo urbano e dá outras providências".
 
 **O PRESIDENTE DA REPÚBLICA** Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 

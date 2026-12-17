@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Emenda Constitucional nº 19, de 4 de junho de 1998 {#emenda-constitucional-federal-19-1998}
 
-> **Ementa:** Modifica o regime e dispõe sobre princípio e normas da Administração Pública, Servidores e Agentes políticos, controle de despesas e finanças públicas e custeio de atividades a cargo do Distrito Federal, e dá outras providências.
-
-EMENDA CONSTITUCIONAL Nº 19, DE 1998
-
-Modifica o regime e dispõe sobre princípios e normas da Administração Pública, servidores e agentes políticos, controle de despesas e finanças públicas e custeio de atividades a cargo do Distrito Federal, e dá outras providências.
+> **Ementa:** Modifica o regime e dispõe sobre princípios e normas da Administração Pública, servidores e agentes políticos, controle de despesas e finanças públicas e custeio de atividades a cargo do Distrito Federal, e dá outras providências.
 
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam esta Emenda ao texto constitucional:
 

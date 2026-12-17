@@ -32,8 +32,6 @@ baixado_em: 2026-10-15
 
 > **Ementa:** ALTERA O ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITORIAS PARA INCLUIR DISPOSITIVOS SOBRE O FUNDO SOCIAL DE EMERGENCIA, E DÁ OUTRAS PROVIDENCIAS. (EMENTA ELABORADA PELA SUBSECRETARIA DE ANALISE PARA A COMPOSIÇÃO DA ESTRUTURA DOCUMENTAL DA BASE DE DADOS).
 
-EMENDA CONSTITUCIONAL DE REVISÃO N° 1, DE 1994
-
 A Mesa do Congresso Nacional, nos termos do art. 60 da Constituição Federal, combinado com o art. 3° do Ato das Disposições Constitucionais Transitórias, promulga a seguinte emenda constitucional.
 
 ###### Art. 1º {#art1}

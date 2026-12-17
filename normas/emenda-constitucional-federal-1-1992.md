@@ -30,11 +30,7 @@ baixado_em: 2026-10-15
 
 # Emenda Constitucional nº 1, de 31 de março de 1992 {#emenda-constitucional-federal-1-1992}
 
-> **Ementa:** Dispõe sobre a remuneração dos Deputados Estaduais e do Vereadores.
-
-EMENDA CONSTITUCIONAL Nº 1, DE 1992
-
-**Dispõe sobre a remuneração dos Deputados Estaduais e dos Vereadores.**
+> **Ementa:** Dispõe sobre a remuneração dos Deputados Estaduais e dos Vereadores.
 
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 

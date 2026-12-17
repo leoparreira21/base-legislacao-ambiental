@@ -30,11 +30,7 @@ baixado_em: 2026-10-13
 
 # Decreto-Lei nº 32, de 18 de novembro de 1966 {#decreto-lei-federal-32-1966}
 
-> **Ementa:** Institui o Código Brasileiro do Ar.
-
-DECreto-LEI Nº 32, DE 18 DE NOVEMBRO DE 1966
-
-Institui o Código Brasileiro do Ar
+> **Ementa:** Institui o Código Brasileiro do Ar
 
 **O PRESIDENTE DA REPÚBLICA**, usando da atribuição que lhe confere o artigo 31, parágrafo único, do Ato Institucional nº 2, de 27 de outubro de 1965,
 

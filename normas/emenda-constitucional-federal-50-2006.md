@@ -34,10 +34,6 @@ sha256_md_historico: "d03091ecc875c474534f502823d80f33ac4380e1adfb032a9e8b851ddf
 
 > **Ementa:** Modifica o art. 57 da Constituição Federal.
 
-**EMENDA CONSTITUCIONAL Nº 50, DE 14 DE FEVEREIRO DE 2006**
-
-***Modifica o art. 57 da Constituição Federal.***
-
 As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do art. 60 da Constituição Federal, promulgam a seguinte Emenda ao texto constitucional:
 
 ###### Art. 1º {#art1}
