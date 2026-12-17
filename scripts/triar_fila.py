@@ -276,8 +276,11 @@ def ler_planilha(caminho):
 
 
 def na_base():
-    pasta = os.path.join(RAIZ, 'normas')
-    return {f[:-3] for f in os.listdir(pasta) if f.endswith('.md')}
+    nomes = set()
+    for pasta in (os.path.join(RAIZ, 'normas'), os.path.join(RAIZ, 'normas', 'auxiliares')):
+        if os.path.isdir(pasta):
+            nomes |= {f[:-3] for f in os.listdir(pasta) if f.endswith('.md')}
+    return nomes
 
 
 def gravar(itens):

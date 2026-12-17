@@ -30,7 +30,9 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-PASTAS = [RAIZ / 'normas', RAIZ / 'normas' / 'anexos', RAIZ / 'normas' / 'comentarios']
+# normas/auxiliares: normas que só alteram ou revogam outras (scripts/classificar_normas.py). Têm página,
+# porque a norma diretora aponta para elas, mas ficam fora do índice e do catálogo (não são resultado de busca).
+PASTAS = [RAIZ / 'normas', RAIZ / 'normas' / 'auxiliares', RAIZ / 'normas' / 'anexos', RAIZ / 'normas' / 'comentarios']
 
 RE_CABECALHO = re.compile(r'^(#{1,6})\s+(.*?)\s*(?:\{#([^}]+)\}\s*(.*?))?\s*$')
 RE_ANEXO = re.compile(r'^ANEXO(?!S)\b', re.I)
@@ -1048,7 +1050,7 @@ def main():
         (saida / f'{f.stem}.html').write_text(pagina(titulo_html, cabecalho, render(raiz), fm, getattr(raiz, 'id_titulo', None), nomes, existentes, corpo), encoding='utf-8')
         if f.parent.name == 'normas':
             itens.append((f.stem, fm.get('norma') or f.stem, fm.get('ementa', '')))
-        if f.parent.name != 'comentarios':
+        if f.parent.name not in ('comentarios', 'auxiliares'):
             catalogo.append({**item_catalogo(f.stem, fm), 'temas': temas_norma(fm, corpo)})
             fms[f.stem] = fm
     # apaga páginas que não existem mais (normas que saíram da base, anexos agora dentro da norma)

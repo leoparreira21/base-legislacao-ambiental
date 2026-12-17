@@ -88,7 +88,7 @@ def config_sentido(destino):
         if grupo != 'outra':
             normas.setdefault(arquivo.stem, {'uso': 'ambos', 'ambito': []})['grupo'] = grupo
     destino.parent.mkdir(parents=True, exist_ok=True)
-    destino.write_text(json.dumps({'normas': normas, 'sinonimos': sinonimos, 'hierarquia': hierarquia, 'vocabulario': vocabulario(normas, sinonimos, hierarquia, consultas)}, ensure_ascii=False), encoding='utf-8')
+    destino.write_text(json.dumps({'normas': normas, 'auxiliares': sorted(f.stem for f in (RAIZ / 'normas' / 'auxiliares').glob('*.md')), 'sinonimos': sinonimos, 'hierarquia': hierarquia, 'vocabulario': vocabulario(normas, sinonimos, hierarquia, consultas)}, ensure_ascii=False), encoding='utf-8')
 
 
 def main():

@@ -213,41 +213,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "decreto-estadual-11660-2014",
-"norma": "Decreto Estadual nº 11660/2014",
-"tipo": "decreto",
-"esfera": "estadual",
-"orgao": "Governo do Estado do Paraná",
-"ano": 2014,
-"ementa": "Altera e atualiza o Zoneamento Ecológico-Econômico da APA do Iraí, definido pelo Decreto Estadual nº 2.200, de 12 de junho de 2000.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"zoneamento": "",
-"apa": "",
-"manancial": "",
-"unidade-conservacao": ""
-},
-"ambiental": true
-},
-{
-"arquivo": "decreto-estadual-11684-2014",
-"norma": "Decreto Estadual nº 11684/2014",
-"tipo": "decreto",
-"esfera": "estadual",
-"orgao": "Governo do Estado do Paraná",
-"ano": 2014,
-"ementa": "Altera e Atualiza o Zoneamento do Uso e Ocupação do Solo da Unidade Territorial de Planejamento do Itaqui, instituído pelo Decreto Estadual nº 1.454, de 26 de outubro de 1999.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"zoneamento": "",
-"manancial": "",
-"parcelamento-solo": ""
-},
-"ambiental": true
-},
-{
 "arquivo": "decreto-estadual-1228-1992",
 "norma": "Decreto Estadual nº 1228/1992",
 "tipo": "decreto",
@@ -317,44 +282,6 @@ window.CATALOGO_NORMAS = [
 "zoneamento": ""
 },
 "ambiental": true
-},
-{
-"arquivo": "decreto-estadual-12799-2026",
-"norma": "Decreto Estadual nº 12.799/2026",
-"tipo": "decreto",
-"esfera": "estadual",
-"orgao": "Governo do Estado do Paraná",
-"ano": 2026,
-"ementa": "Altera o Decreto nº 9.541, de 10 de abril de 2025, que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"agricultura-familiar": "",
-"autorizacao-ambiental": "",
-"baixo-impacto-ambiental": "",
-"certidao-municipal": "",
-"dila": "",
-"dispensa": "",
-"dominialidade": "",
-"esgotamento-sanitario": "",
-"publicacao-dioe": "",
-"tratamento-efluente": ""
-},
-"ambiental": true
-},
-{
-"arquivo": "decreto-estadual-140-2015",
-"norma": "Decreto Estadual nº 140/2015",
-"tipo": "decreto",
-"esfera": "estadual",
-"orgao": "Governo do Estado do Paraná",
-"ano": 2015,
-"ementa": "Altera o Decreto Estadual nº 7.969, de 16 abril de 2013, que regulamenta o disposto no artigo 1.º da Lei nº 17.445, de 27 de dezembro de 2012, que dispõe sobre a Taxa de Fiscalização do Uso ou Ocupação da Faixa de Domínio das Rodovias no Estado do Paraná, administradas pelo DER – Departamento de Estradas de Rodagem do Estado do Paraná. Republicado Dioe 9387 - 06/02/2015",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"empreendimento-rodoviario": ""
-}
 },
 {
 "arquivo": "decreto-estadual-1454-1999",
@@ -490,21 +417,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "decreto-estadual-1654-1992",
-"norma": "Decreto Estadual nº 1654/1992",
-"tipo": "decreto",
-"esfera": "estadual",
-"orgao": "Governo do Estado do Paraná",
-"ano": 1992,
-"ementa": "Altera Decreto nº 1.502, de 04 de agosto de 1992.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"fiscalizacao": ""
-},
-"ambiental": true
-},
-{
 "arquivo": "decreto-estadual-1752-1996",
 "norma": "Decreto Estadual nº 1752/1996",
 "tipo": "decreto",
@@ -600,23 +512,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "auditoria": ""
-},
-"ambiental": true
-},
-{
-"arquivo": "decreto-estadual-2124-1993",
-"norma": "Decreto Estadual nº 2124/1993",
-"tipo": "decreto",
-"esfera": "estadual",
-"orgao": "Governo do Estado do Paraná",
-"ano": 1993,
-"ementa": "DISPÕE SOBRE A INCLUSÃO DA ALINEA AO INCISO II, DO PARAGRÁFO 1º, DO ARTIGO 3º DO DECRETO N° 974 ,DE 09 DE DEZEMBRO DE 1991 COM A REDAÇÃO MENCIONADA NESSE DECRETO.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"icms-ecologico": "",
-"unidade-conservacao": "",
-"terra-indigena": ""
 },
 "ambiental": true
 },
@@ -1077,21 +972,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "decreto-estadual-4475-2005",
-"norma": "Decreto Estadual nº 4475/2005",
-"tipo": "decreto",
-"esfera": "estadual",
-"orgao": "Governo do Estado do Paraná",
-"ano": 2005,
-"ementa": "Inclusões no art. 3º. do Anexo ao Decreto 2458, de 14 de agosto de 2000, que aprovou o Regulamento do Departamento de Estradas de Rodagem - DER.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"orgao-gestor": "",
-"empreendimento-rodoviario": ""
-}
-},
-{
 "arquivo": "decreto-estadual-4493-1998",
 "norma": "Decreto Estadual nº 4493/1998",
 "tipo": "decreto",
@@ -1336,36 +1216,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "decreto-estadual-5793-2016",
-"norma": "Decreto Estadual nº 5793/2016",
-"tipo": "decreto",
-"esfera": "estadual",
-"orgao": "Governo do Estado do Paraná",
-"ano": 2016,
-"ementa": "Altera o Regulamento que define o documento técnico científico Zoneamento Ecológico-Econômico do Litoral Paranaense, ZEE PR – Litoral.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"zoneamento": "",
-"uso-solo": ""
-},
-"ambiental": true
-},
-{
-"arquivo": "decreto-estadual-5894-1989",
-"norma": "Decreto Estadual nº 5894/1989",
-"tipo": "decreto",
-"esfera": "estadual",
-"orgao": "Governo do Estado do Paraná",
-"ano": 1989,
-"ementa": "DISPÕE DE NOVA REDAÇÃO DADA AOS ARTIGOS 1º E 2º DO DECRETO ESTADUAL Nº 729, DE 27 DE JUNHO DE 1979...",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"unidade-conservacao": ""
-}
-},
-{
 "arquivo": "decreto-estadual-5899-2017",
 "norma": "Decreto Estadual nº 5899/2017",
 "tipo": "decreto",
@@ -1427,25 +1277,6 @@ window.CATALOGO_NORMAS = [
 "licitacao": "",
 "contrato-administrativo": "",
 "poder-publico": ""
-},
-"ambiental": true
-},
-{
-"arquivo": "decreto-estadual-6314-2006",
-"norma": "Decreto Estadual nº 6314/2006",
-"tipo": "decreto",
-"esfera": "estadual",
-"orgao": "Governo do Estado do Paraná",
-"ano": 2006,
-"ementa": "Dispõe sobre o Decreto Estadual nº809, de 31 de maio de 1999",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"manancial": "",
-"parcelamento-solo": "",
-"regiao-metropolitana": "",
-"uso-solo": "",
-"zoneamento": ""
 },
 "ambiental": true
 },
@@ -2275,32 +2106,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "decreto-federal-11080-2022",
-"norma": "Decreto Federal nº 11.080/2022",
-"tipo": "decreto",
-"esfera": "federal",
-"orgao": "Presidência da República",
-"ano": 2022,
-"ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, para dispor sobre as infrações e sanções administrativas por condutas e atividades lesivas ao meio ambiente.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "decreto-federal-11373-2023",
-"norma": "Decreto Federal nº 11.373/2023",
-"tipo": "decreto",
-"esfera": "federal",
-"orgao": "",
-"ano": 2023,
-"ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "decreto-federal-11413-2023",
 "norma": "Decreto Federal nº 11.413/2023",
 "tipo": "decreto",
@@ -2362,19 +2167,6 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
-},
-{
-"arquivo": "decreto-federal-12189-2024",
-"norma": "Decreto Federal nº 12.189/2024",
-"tipo": "decreto",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
 },
 {
 "arquivo": "decreto-federal-12343-2024",
@@ -2450,19 +2242,6 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
-},
-{
-"arquivo": "decreto-federal-12877-2026",
-"norma": "Decreto Federal nº 12.877/2026",
-"tipo": "decreto",
-"esfera": "federal",
-"orgao": "",
-"ano": 2026,
-"ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
 },
 {
 "arquivo": "decreto-federal-1775-1996",
@@ -2934,32 +2713,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "decreto-federal-6686-2008",
-"norma": "Decreto Federal nº 6.686/2008",
-"tipo": "decreto",
-"esfera": "federal",
-"orgao": "",
-"ano": 2008,
-"ementa": "ALTERA E ACRESCE DISPOSITIVOS AO DECRETO 6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO AMBIENTE E ESTABELECE O PROCESSO ADMINISTRATIVO FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "decreto-federal-6695-2008",
-"norma": "Decreto Federal nº 6.695/2008",
-"tipo": "decreto",
-"esfera": "federal",
-"orgao": "",
-"ano": 2008,
-"ementa": "DA NOVA REDAÇÃO AO ARTIGO 152-A DO DECRETO 6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO AMBIENTE, ESTABELECE O PROCESSO ADMINISTRATIVO FEDERAL PARA APURAÇÃO DESTA INFRAÇÕES.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "decreto-federal-6780-2009",
 "norma": "Decreto Federal nº 6.780/2009",
 "tipo": "decreto",
@@ -3157,19 +2910,6 @@ window.CATALOGO_NORMAS = [
 "situacao": "revogada",
 "apelidos": [],
 "temas": {}
-},
-{
-"arquivo": "decreto-federal-7719-2012",
-"norma": "Decreto Federal nº 7.719/2012",
-"tipo": "decreto",
-"esfera": "federal",
-"orgao": "",
-"ano": 2012,
-"ementa": "ALTERA O ARTIGO 152 DO DECRETO  6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO AMBIENTE E ESTABELECE O PROCESSO ADMINISTRATIVO  FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
 },
 {
 "arquivo": "decreto-federal-7746-2012",
@@ -3469,19 +3209,6 @@ window.CATALOGO_NORMAS = [
 "ano": 2019,
 "ementa": "Aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério do Meio Ambiente, remaneja cargos em comissão e funções de confiança e substitui cargos em comissão do Grupo-Direção e Assessoramento Superiores - DAS por Funções Comissionadas do Poder Executivo - FCPE.",
 "situacao": "revogada",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "decreto-federal-9760-2019",
-"norma": "Decreto Federal nº 9.760/2019",
-"tipo": "decreto",
-"esfera": "federal",
-"orgao": "",
-"ano": 2019,
-"ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações.",
-"situacao": "vigente",
 "apelidos": [],
 "temas": {},
 "ambiental": true
@@ -3889,30 +3616,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-1-1992",
-"norma": "Emenda Constitucional nº 1/1992",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1992,
-"ementa": "Dispõe sobre a remuneração dos Deputados Estaduais e do Vereadores.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-10-1996",
-"norma": "Emenda Constitucional nº 10/1996",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1996,
-"ementa": "Altera os arts. 71 e 72 do Ato das Disposições Constitucionais Transitórias, introduzidos pela Emenda Constitucional de Revisão n.º 1, de 1994.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-100-2019",
 "norma": "Emenda Constitucional nº 100/2019",
 "tipo": "emenda-constitucional",
@@ -3920,30 +3623,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2019,
 "ementa": "Altera os arts. 165 e 166 da Constituição Federal para tornar obrigatória a execução da programação orçamentária proveniente de emendas de bancada de parlamentares de Estado ou do Distrito Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-101-2019",
-"norma": "Emenda Constitucional nº 101/2019",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2019,
-"ementa": "Acrescenta § 3º ao art. 42 da Constituição Federal para estender aos militares dos Estados, do Distrito Federal e dos Territórios o direito à acumulação de cargos públicos prevista no art. 37, inciso XVI.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-102-2019",
-"norma": "Emenda Constitucional nº 102/2019",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2019,
-"ementa": "Dá nova redação ao art. 20 da Constituição Federal e altera o art. 165 da Constituição Federal e o art. 107 do Ato das Disposições Constitucionais Transitórias.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -4033,18 +3712,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-11-1996",
-"norma": "Emenda Constitucional nº 11/1996",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1996,
-"ementa": "Permite a admissão de professores, técnicos e cientistas estrangeiros pelas universidades brasileiras e concede autonomia às instituições de pesquisa científica e tecnológica.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-111-2021",
 "norma": "Emenda Constitucional nº 111/2021",
 "tipo": "emenda-constitucional",
@@ -4093,30 +3760,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-115-2022",
-"norma": "Emenda Constitucional nº 115/2022",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2022,
-"ementa": "Altera a Constituição Federal para incluir a proteção de dados pessoais entre os direitos e garantias fundamentais e para fixar a competência privativa da União para legislar sobre proteção e tratamento de dados pessoais.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-116-2022",
-"norma": "Emenda Constitucional nº 116/2022",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2022,
-"ementa": "Acrescenta § 1º-A ao art. 156 da Constituição Federal para prever a não incidência sobre templos de qualquer culto do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), ainda que as entidades abrangidas pela imunidade tributária sejam apenas locatárias do bem imóvel.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-117-2022",
 "norma": "Emenda Constitucional nº 117/2022",
 "tipo": "emenda-constitucional",
@@ -4124,18 +3767,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2022,
 "ementa": "Altera o art. 17 da Constituição Federal para impor aos partidos políticos a aplicação de recursos do fundo partidário na promoção e difusão da participação política das mulheres, bem como a aplicação de recursos desse fundo e do Fundo Especial de Financiamento de Campanha e a divisão do tempo de propaganda gratuita no rádio e na televisão no percentual mínimo de 30% (trinta por cento) para candidaturas femininas.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-118-2022",
-"norma": "Emenda Constitucional nº 118/2022",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2022,
-"ementa": "Dá nova redação às alíneas \\\"b\\\" e \\\"c\\\" do inciso XXIII do caput do art. 21 da Constituição Federal, para autorizar a produção, a comercialização e a utilização de radioisótopos para pesquisa e uso médicos.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -4153,42 +3784,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-12-1996",
-"norma": "Emenda Constitucional nº 12/1996",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1996,
-"ementa": "Outorga competência à União, para instituir contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-120-2022",
-"norma": "Emenda Constitucional nº 120/2022",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2022,
-"ementa": "Acrescenta §§ 7º, 8º, 9º, 10 e 11 ao art. 198 da Constituição Federal, para dispor sobre a responsabilidade financeira da União, corresponsável pelo Sistema Único de Saúde (SUS), na política remuneratória e na valorização dos profissionais que exercem atividades de agente comunitário de saúde e de agente de combate às endemias.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-122-2022",
-"norma": "Emenda Constitucional nº 122/2022",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2022,
-"ementa": "Altera a Constituição Federal para elevar para setenta anos a idade máxima para a escolha e nomeação de membros do Supremo Tribunal Federal, do Superior Tribunal de Justiça, dos Tribunais Regionais Federais, do Tribunal Superior do Trabalho, dos Tribunais Regionais do Trabalho, do Tribunal de Contas da União e dos Ministros civis do Superior Tribunal Militar.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-123-2022",
 "norma": "Emenda Constitucional nº 123/2022",
 "tipo": "emenda-constitucional",
@@ -4201,30 +3796,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-124-2022",
-"norma": "Emenda Constitucional nº 124/2022",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2022,
-"ementa": "Institui o piso salarial nacional do enfermeiro, do técnico de enfermagem, do auxiliar de enfermagem e da parteira.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-125-2022",
-"norma": "Emenda Constitucional nº 125/2022",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2022,
-"ementa": "Altera o art. 105 da Constituição Federal para instituir no recurso especial o requisito da relevância das questões de direito federal infraconstitucional.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-126-2022",
 "norma": "Emenda Constitucional nº 126/2022",
 "tipo": "emenda-constitucional",
@@ -4232,66 +3803,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2022,
 "ementa": "Altera a Constituição Federal, para dispor sobre as emendas individuais ao projeto de lei orçamentária, e o Ato das Disposições Constitucionais Transitórias para excluir despesas dos limites previstos no art. 107; define regras para a transição da Presidência da República aplicáveis à Lei Orçamentária de 2023; e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-127-2022",
-"norma": "Emenda Constitucional nº 127/2022",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2022,
-"ementa": "Altera a Constituição Federal e o Ato das Disposições Constitucionais Transitórias para estabelecer que compete à União prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, para o cumprimento dos pisos salariais profissionais nacionais para o enfermeiro, o técnico de enfermagem, o auxiliar de enfermagem e a parteira; altera a Emenda Constitucional nº 109, de 15 de março de 2021, para estabelecer o superávit financeiro dos fundos públicos do Poder Executivo como fonte de recursos para o cumprimento dos pisos salariais profissionais nacionais para o enfermeiro, o técnico de enfermagem, o auxiliar de enfermagem e a parteira; e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-128-2022",
-"norma": "Emenda Constitucional nº 128/2022",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2022,
-"ementa": "Acrescenta § 7º ao art. 167 da Constituição Federal, para proibir a imposição e a transferência, por lei, de qualquer encargo financeiro decorrente da prestação de serviço público para a União, os Estados, o Distrito Federal e os Municípios.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-129-2023",
-"norma": "Emenda Constitucional nº 129/2023",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2023,
-"ementa": "Acrescenta o art. 123 ao Ato das Disposições Constitucionais Transitórias, para assegurar prazo de vigência adicional aos instrumentos de permissão lotérica.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-130-2023",
-"norma": "Emenda Constitucional nº 130/2023",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2023,
-"ementa": "Altera o art. 93 da Constituição Federal para permitir a permuta entre juízes de direito vinculados a diferentes tribunais.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-131-2023",
-"norma": "Emenda Constitucional nº 131/2023",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2023,
-"ementa": "Altera o art. 12 da Constituição Federal para suprimir a perda da nacionalidade brasileira em razão da mera aquisição de outra nacionalidade, incluir a exceção para situações de apatridia e acrescentar a possibilidade de a pessoa requerer a perda da própria nacionalidade.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -4321,18 +3832,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-134-2024",
-"norma": "Emenda Constitucional nº 134/2024",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Altera o art. 96 da Constituição Federal, para dispor sobre a eleição dos órgãos diretivos de Tribunais de Justiça.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-135-2024",
 "norma": "Emenda Constitucional nº 135/2024",
 "tipo": "emenda-constitucional",
@@ -4357,54 +3856,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-137-2025",
-"norma": "Emenda Constitucional nº 137/2025",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2025,
-"ementa": "Altera o art. 155 da Constituição Federal para conceder imunidade do Imposto sobre a Propriedade de Veículos Automotores (IPVA) aos veículos que especifica.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-138-2025",
-"norma": "Emenda Constitucional nº 138/2025",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2025,
-"ementa": "Altera o art. 37 da Constituição Federal para permitir a acumulação remunerada de um cargo de professor com outro de qualquer natureza.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-139-2026",
-"norma": "Emenda Constitucional nº 139/2026",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2026,
-"ementa": "Altera o § 1º do art. 31 e o art. 75 da Constituição Federal para estabelecer os Tribunais de Contas como órgãos permanentes e essenciais ao controle externo da administração pública.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-14-1996",
-"norma": "Emenda Constitucional nº 14/1996",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1996,
-"ementa": "Modifica os arts. 34, 208, 211 e 212 da Constituição Federal e dá nova redação ao art. 60 do Ato das Disposições Constitucionais Transitórias.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-15-1996",
 "norma": "Emenda Constitucional nº 15/1996",
 "tipo": "emenda-constitucional",
@@ -4417,18 +3868,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-16-1997",
-"norma": "Emenda Constitucional nº 16/1997",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1997,
-"ementa": "Dá nova redação ao § 5º do art. 14, ao \\\"caput\\\" do art. 28, ao inciso II do art. 29, ao \\\"caput\\\" do art. 77 e ao art. 82 da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-17-1997",
 "norma": "Emenda Constitucional nº 17/1997",
 "tipo": "emenda-constitucional",
@@ -4436,18 +3875,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 1997,
 "ementa": "Altera dispositivos dos arts. 71 e 72 do Ato das Disposições Constitucionais Transitórias, introduzidos pela Emenda Constitucional de Revisão n. 1, de 1994.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-18-1998",
-"norma": "Emenda Constitucional nº 18/1998",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1998,
-"ementa": "Dispõe sobre o regime constitucional dos militares.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -4477,42 +3904,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-21-1999",
-"norma": "Emenda Constitucional nº 21/1999",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1999,
-"ementa": "Prorroga, alterando a alíquota, a contribuição provisória sobre movimentação ou transmissão de valores e de créditos e de direitos de natureza financeira, a que se refere o art. 74 do Ato das Disposições Constitucionais Transitórias.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-22-1999",
-"norma": "Emenda Constitucional nº 22/1999",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1999,
-"ementa": "Acrescenta parágrafo único ao art. 98 e altera as alíneas \\\"i\\\" do inciso I do art. 102, e \\\"c\\\" do inciso I do art. 105 da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-23-1999",
-"norma": "Emenda Constitucional nº 23/1999",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1999,
-"ementa": "Altera os arts. 12, 52, 84, 91, 102, e 105 da Constituição Federal (criação do Ministério da Defesa).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-24-1999",
 "norma": "Emenda Constitucional nº 24/1999",
 "tipo": "emenda-constitucional",
@@ -4520,42 +3911,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 1999,
 "ementa": "Altera dispositivos da Constituição Federal pertinentes à representação classista na Justiça do Trabalho.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-25-2000",
-"norma": "Emenda Constitucional nº 25/2000",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2000,
-"ementa": "Altera o inciso VI do art. 29 e acrescenta o art. 29-A à Constituição Federal, que dispõem sobre limites de despesas com o Poder Legislativo Municipal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-28-2000",
-"norma": "Emenda Constitucional nº 28/2000",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2000,
-"ementa": "Dá nova redação ao inciso XXIX do art. 7º e revoga o art. 233 da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-29-2000",
-"norma": "Emenda Constitucional nº 29/2000",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2000,
-"ementa": "Altera os arts. 34, 35, 156, 160, 167 e 198 da Constituição Federal e acrescenta artigo ao Ato das Disposições Constitucionais Transitórias, para assegurar os recursos mínimos para o financiamento das ações e serviços públicos de saúde.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -4573,30 +3928,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-30-2000",
-"norma": "Emenda Constitucional nº 30/2000",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2000,
-"ementa": "Altera a redação do art. 100 da Constituição Federal e acrescenta o art. 78 no Ato das Disposições Constitucionais Transitórias, referente ao pagamento de precatórios judiciários.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-31-2000",
-"norma": "Emenda Constitucional nº 31/2000",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2000,
-"ementa": "Altera o Ato das Disposições Transitórias, introduzindo artigos que criam o Fundo de Combate e Erradicação da Pobreza.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-32-2001",
 "norma": "Emenda Constitucional nº 32/2001",
 "tipo": "emenda-constitucional",
@@ -4604,102 +3935,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2001,
 "ementa": "Altera dispositivos dos arts. 48, 57, 61, 62, 64, 66, 84, 88 e 246 da Constituição Federal, e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-33-2001",
-"norma": "Emenda Constitucional nº 33/2001",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2001,
-"ementa": "Altera os arts. 149, 155 e 177 da Constituição Federal",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-34-2001",
-"norma": "Emenda Constitucional nº 34/2001",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2001,
-"ementa": "Dá nova redação à alínea c do inciso XVI do art. 37 da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-35-2001",
-"norma": "Emenda Constitucional nº 35/2001",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2001,
-"ementa": "Dá nova redação ao art. 53 da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-36-2002",
-"norma": "Emenda Constitucional nº 36/2002",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2002,
-"ementa": "Dá nova redação ao art. 222 da Constituição Federal, para permitir a participação de pessoas jurídicas no capital social de empresas jornalísticas e de radiodifusão sonora e de sons e imagens, nas condições que especifica.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-37-2002",
-"norma": "Emenda Constitucional nº 37/2002",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2002,
-"ementa": "Altera os arts. 100 e 156 da Constituição Federal e acrescenta os arts. 84, 85, 86, 87 e 88 ao Ato das Disposições Constitucionais Transitórias.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-39-2002",
-"norma": "Emenda Constitucional nº 39/2002",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2002,
-"ementa": "Acrescenta o art. 149-A à Constituição Federal (instituindo contribuição para custeio do serviço de iluminação pública nos Municípios e no Distrito Federal).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-4-1993",
-"norma": "Emenda Constitucional nº 4/1993",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1993,
-"ementa": "Dá nova redação ao art. 16 da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-40-2003",
-"norma": "Emenda Constitucional nº 40/2003",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2003,
-"ementa": "Altera o inciso V do art. 163 e o art. 192 da Constituição Federal, e o caput do art. 52 do Ato das Disposições Constitucionais Transitórias.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -4741,18 +3976,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-46-2005",
-"norma": "Emenda Constitucional nº 46/2005",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2005,
-"ementa": "Altera o inciso IV do art. 20 da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-47-2005",
 "norma": "Emenda Constitucional nº 47/2005",
 "tipo": "emenda-constitucional",
@@ -4760,54 +3983,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2005,
 "ementa": "Altera os arts. 37, 40, 195 e 201 da Constituição Federal, para dispor sobre a previdência social, e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-48-2005",
-"norma": "Emenda Constitucional nº 48/2005",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2005,
-"ementa": "Acrescenta o § 3º ao art. 215 da Constituição Federal, instituindo o Plano Nacional de Cultura.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-49-2006",
-"norma": "Emenda Constitucional nº 49/2006",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2006,
-"ementa": "Altera a redação da alínea b e acrescenta alínea c ao inciso XXIII do caput do art. 21 e altera a redação do inciso V do caput do art. 177 da Constituição Federal para excluir do monopólio da União a produção, a comercialização e a utilização de radioisótopos de meia-vida curta, para usos médicos, agrícolas e industriais.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-5-1995",
-"norma": "Emenda Constitucional nº 5/1995",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1995,
-"ementa": "Altera o § 2º do art. 25 da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-50-2006",
-"norma": "Emenda Constitucional nº 50/2006",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2006,
-"ementa": "Modifica o art. 57 da Constituição Federal.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -4825,30 +4000,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-53-2006",
-"norma": "Emenda Constitucional nº 53/2006",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2006,
-"ementa": "Dá nova redação aos arts. 7º, 23, 30, 206, 208, 211 e 212 da Constituição Federal e ao art. 60 do Ato das Disposições Constitucionais Transitórias.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-54-2007",
-"norma": "Emenda Constitucional nº 54/2007",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2007,
-"ementa": "Dá nova redação à alínea c do inciso I do art. 12 da Constituição Federal e acrescenta art. 95 ao Ato das Disposições Constitucionais Transitórias, assegurando o registro nos consulados de brasileiros nascidos no estrangeiro.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-55-2007",
 "norma": "Emenda Constitucional nº 55/2007",
 "tipo": "emenda-constitucional",
@@ -4856,18 +4007,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2007,
 "ementa": "Altera o art. 159 da Constituição Federal, aumentando a entrega de recursos pela União ao Fundo de Participação dos Municípios.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-57-2008",
-"norma": "Emenda Constitucional nº 57/2008",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2008,
-"ementa": "Acrescenta artigo ao Ato das Disposições Constitucionais Transitórias para convalidar os atos de criação, fusão, incorporação e desmembramento de Municípios.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -4885,42 +4024,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-6-1995",
-"norma": "Emenda Constitucional nº 6/1995",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1995,
-"ementa": "Altera o inciso IX do art. 170, o art. 171 e o § 1º do art. 176 da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-60-2009",
-"norma": "Emenda Constitucional nº 60/2009",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2009,
-"ementa": "Altera o art. 89 do Ato das Disposições Constitucionais Transitórias para dispor sobre o quadro de servidores civis e militares do ex-Território Federal de Rondônia.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-61-2009",
-"norma": "Emenda Constitucional nº 61/2009",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2009,
-"ementa": "Altera o art. 103-B da Constituição Federal, para modificar a composição do Conselho Nacional de Justiça.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-62-2009",
 "norma": "Emenda Constitucional nº 62/2009",
 "tipo": "emenda-constitucional",
@@ -4933,42 +4036,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-63-2010",
-"norma": "Emenda Constitucional nº 63/2010",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2010,
-"ementa": "Altera o § 5º do art. 198 da Constituição Federal para dispor sobre piso salarial profissional nacional e diretrizes para os Planos de Carreira de agentes comunitários de saúde e de agentes de combate às endemias.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-65-2010",
-"norma": "Emenda Constitucional nº 65/2010",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2010,
-"ementa": "Altera a denominação do Capítulo VII do Título VIII da Constituição Federal e modifica o seu art. 227, para cuidar dos interesses da juventude.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-66-2010",
-"norma": "Emenda Constitucional nº 66/2010",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2010,
-"ementa": "Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade do casamento civil pelo divórcio, suprimindo o requisito de prévia separação judicial por mais de 1 (um) ano ou de comprovada separação de fato por mais de 2 (dois) anos.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-67-2010",
 "norma": "Emenda Constitucional nº 67/2010",
 "tipo": "emenda-constitucional",
@@ -4976,18 +4043,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2010,
 "ementa": "Prorroga, por tempo indeterminado, o prazo de vigência do Fundo de Combate e Erradicação da Pobreza.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-68-2011",
-"norma": "Emenda Constitucional nº 68/2011",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2011,
-"ementa": "Altera o art. 76 do Ato das Disposições Constitucionais Transitórias.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -5017,30 +4072,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-7-1995",
-"norma": "Emenda Constitucional nº 7/1995",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 1995,
-"ementa": "Altera o art. 178 da Constituição Federal e dispõe sobre a adoção de Medidas Provisórias.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-71-2012",
-"norma": "Emenda Constitucional nº 71/2012",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2012,
-"ementa": "Acrescenta o art. 216-A à Constituição Federal para instituir o Sistema Nacional de Cultura.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-73-2013",
 "norma": "Emenda Constitucional nº 73/2013",
 "tipo": "emenda-constitucional",
@@ -5048,66 +4079,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2013,
 "ementa": "Cria os Tribunais Regionais Federais da 6ª, 7ª, 8ª e 9ª Regiões.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-74-2013",
-"norma": "Emenda Constitucional nº 74/2013",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2013,
-"ementa": "Altera o art. 134 da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-75-2013",
-"norma": "Emenda Constitucional nº 75/2013",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2013,
-"ementa": "Acrescenta a alínea e ao inciso VI do art. 150 da Constituição Federal, instituindo imunidade tributária sobre os fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-76-2013",
-"norma": "Emenda Constitucional nº 76/2013",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2013,
-"ementa": "Altera o § 2º do art. 55 e o § 4º do art. 66 da Constituição Federal, para abolir a votação secreta nos casos de perda de mandato de Deputado ou Senador e de apreciação de veto.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-77-2014",
-"norma": "Emenda Constitucional nº 77/2014",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2014,
-"ementa": "Altera os incisos II, III e VIII do § 3º do art. 142 da Constituição Federal, para estender aos profissionais de saúde das Forças Armadas a possibilidade de cumulação de cargo a que se refere o art. 37, inciso XVI, alínea \\\"c\\\".",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-78-2014",
-"norma": "Emenda Constitucional nº 78/2014",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2014,
-"ementa": "Acrescenta art. 54-A ao Ato das Disposições Constitucionais Transitórias, para dispor sobre indenização devida aos seringueiros de que trata o art. 54 desse Ato.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -5125,66 +4096,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-80-2014",
-"norma": "Emenda Constitucional nº 80/2014",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2014,
-"ementa": "Altera o Capítulo IV - Das Funções Essenciais à Justiça, do Título IV - Da Organização dos Poderes, e acrescenta artigo ao Ato das Disposições Constitucionais Transitórias da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-81-2014",
-"norma": "Emenda Constitucional nº 81/2014",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2014,
-"ementa": "Dá nova redação ao art. 243 da Constituição Federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-82-2014",
-"norma": "Emenda Constitucional nº 82/2014",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2014,
-"ementa": "Inclui o § 10 ao art. 144 da Constituição Federal, para disciplinar a segurança viária no âmbito dos Estados, do Distrito Federal e dos Municípios.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-83-2014",
-"norma": "Emenda Constitucional nº 83/2014",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2014,
-"ementa": "Acrescenta o art. 92-A ao Ato das Disposições Constitucionais Transitórias - ADCT.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-84-2014",
-"norma": "Emenda Constitucional nº 84/2014",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2014,
-"ementa": "Altera o art. 159 da Constituição Federal para aumentar a entrega de recursos pela União para o Fundo de Participação dos Municípios.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-86-2015",
 "norma": "Emenda Constitucional nº 86/2015",
 "tipo": "emenda-constitucional",
@@ -5192,42 +4103,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2015,
 "ementa": "Altera os arts. 165, 166 e 198 da Constituição Federal, para tornar obrigatória a execução da programação orçamentária que especifica.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-87-2015",
-"norma": "Emenda Constitucional nº 87/2015",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2015,
-"ementa": "Altera o § 2º do art. 155 da Constituição Federal e inclui o art. 99 no Ato das Disposições Constitucionais Transitórias, para tratar da sistemática de cobrança do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação incidente sobre as operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-88-2015",
-"norma": "Emenda Constitucional nº 88/2015",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2015,
-"ementa": "Altera o art. 40 da Constituição Federal, relativamente ao limite de idade para a aposentadoria compulsória do servidor público em geral, e acrescenta dispositivo ao Ato das Disposições Constitucionais Transitórias.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-89-2015",
-"norma": "Emenda Constitucional nº 89/2015",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2015,
-"ementa": "Dá nova redação ao art. 42 do Ato das Disposições Constitucionais Transitórias, ampliando o prazo em que a União deverá destinar às Regiões Centro-Oeste e Nordeste percentuais mínimos dos recursos destinados à irrigação.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -5245,18 +4120,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-90-2015",
-"norma": "Emenda Constitucional nº 90/2015",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2015,
-"ementa": "Dá nova redação ao art. 6º da Constituição Federal, para introduzir o transporte como direito social.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-91-2016",
 "norma": "Emenda Constitucional nº 91/2016",
 "tipo": "emenda-constitucional",
@@ -5269,54 +4132,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "emenda-constitucional-federal-92-2016",
-"norma": "Emenda Constitucional nº 92/2016",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2016,
-"ementa": "Altera os arts. 92 e 111-A da Constituição Federal, para explicitar o Tribunal Superior do Trabalho como órgão do Poder Judiciário, alterar os requisitos para o provimento dos cargos de Ministros daquele Tribunal e modificar-lhe a competência.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-94-2016",
-"norma": "Emenda Constitucional nº 94/2016",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2016,
-"ementa": "Altera o art. 100 da Constituição Federal, para dispor sobre o regime de pagamento de débitos públicos decorrentes de condenações judiciais; e acrescenta dispositivos ao Ato das Disposições Constitucionais Transitórias, para instituir regime especial de pagamento para os casos em mora.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-95-2016",
-"norma": "Emenda Constitucional nº 95/2016",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2016,
-"ementa": "Altera o Ato das Disposições Constitucionais Transitórias, para instituir o Novo Regime Fiscal, e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-federal-96-2017",
-"norma": "Emenda Constitucional nº 96/2017",
-"tipo": "emenda-constitucional",
-"esfera": "federal",
-"orgao": "",
-"ano": 2017,
-"ementa": "Acrescenta § 7º ao art. 225 da Constituição Federal para determinar que práticas desportivas que utilizem animais não são consideradas cruéis, nas condições que especifica.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "emenda-constitucional-federal-97-2017",
 "norma": "Emenda Constitucional nº 97/2017",
 "tipo": "emenda-constitucional",
@@ -5324,66 +4139,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2017,
 "ementa": "Altera a Constituição Federal para vedar as coligações partidárias nas eleições proporcionais, estabelecer normas sobre acesso dos partidos políticos aos recursos do fundo partidário e ao tempo de propaganda gratuito no rádio e na televisão e dispor sobre regras de transição.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-revisao-federal-1-1994",
-"norma": "Emenda Constitucional de Revisão nº 1/1994",
-"tipo": "emenda-constitucional-revisao",
-"esfera": "federal",
-"orgao": "",
-"ano": 1994,
-"ementa": "ALTERA O ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITORIAS PARA INCLUIR DISPOSITIVOS SOBRE O FUNDO SOCIAL DE EMERGENCIA, E DÁ OUTRAS PROVIDENCIAS. (EMENTA ELABORADA PELA SUBSECRETARIA DE ANALISE PARA A COMPOSIÇÃO DA ESTRUTURA DOCUMENTAL DA BASE DE DADOS).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-revisao-federal-2-1994",
-"norma": "Emenda Constitucional de Revisão nº 2/1994",
-"tipo": "emenda-constitucional-revisao",
-"esfera": "federal",
-"orgao": "",
-"ano": 1994,
-"ementa": "ALTERA DISPOSITIVOS DA CONSTITUIÇÃO FEDERAL, ACRESCENTANDO EXPRESSÕES AO SEU ARTIGO 50. (EMENTA ELABORADA PELA SUBSECRETARIA DE ANALISE PARA A COMPOSIÇÃO DA ESTRUTURA DOCUMENTAL DA BASE DE DADOS).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-revisao-federal-3-1994",
-"norma": "Emenda Constitucional de Revisão nº 3/1994",
-"tipo": "emenda-constitucional-revisao",
-"esfera": "federal",
-"orgao": "",
-"ano": 1994,
-"ementa": "ALTERA DISPOSITIVOS DA CONSTITUIÇÃO FEDERAL SOBRE NACIONALIDADE BRASILEIRA E DA OUTRAS PROVIDENCIAS. (EMENTA ELABORADA PELA SUBSECRETARIA DE ANALISE PARA A COMPOSIÇÃO DA ESTRUTURA DOCUMENTAL DA BASE DE DADOS).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-revisao-federal-4-1994",
-"norma": "Emenda Constitucional de Revisão nº 4/1994",
-"tipo": "emenda-constitucional-revisao",
-"esfera": "federal",
-"orgao": "",
-"ano": 1994,
-"ementa": "\\\"ACRESCENTA EXPRESSÕES AO TEXTO CONSTITUCIONAL QUE DISPÕE SOBRE DIREITOS POLITICOS NOS CASOS DE INELEGIBILIDADE.\\\" (EMENTA ELABORADA PELA SUBSECRETARIA DE ANALISE PARA A COMPOSIÇÃO DA ESTRUTURA DOCUMENTAL DA BASE DE DADOS).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "emenda-constitucional-revisao-federal-6-1994",
-"norma": "Emenda Constitucional de Revisão nº 6/1994",
-"tipo": "emenda-constitucional-revisao",
-"esfera": "federal",
-"orgao": "",
-"ano": 1994,
-"ementa": "\\\"ACRESCENTA O PARAGRAFO 4 AO ARTIGO 55 DA CONSTITUIÇÃO FEDERAL, QUE DISPÕE SOBRE PERDA DE MANDATO DO DEPUTADO OU SENADOR.\\\" (EMENTA ELABORADA PELA SUBSECRETARIA DE ANALISE PARA A COMPOSIÇÃO DA ESTRUTURA DOCUMENTAL DA BASE DE DADOS).",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -9104,18 +7859,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "instrucao-normativa-ibama-11-2013",
-"norma": "Instrução Normativa IBAMA nº 11/2013",
-"tipo": "instrucao-normativa",
-"esfera": "federal",
-"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
-"ano": 2013,
-"ementa": "Altera a Instrução Normativa nº 08/2011, que regulamenta, no âmbito do IBAMA, o procedimento para a Compensação Ambiental.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "instrucao-normativa-ibama-12-2021",
 "norma": "Instrução Normativa Ibama nº 12/2021",
 "tipo": "instrucao-normativa",
@@ -9312,29 +8055,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "instrucao-normativa-ibama-23-2025",
-"norma": "Instrução Normativa IBAMA nº 23/2025",
-"tipo": "instrucao-normativa",
-"esfera": "federal",
-"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
-"ano": 2025,
-"ementa": "Altera a Instrução Normativa Ibama nº 13, de 23 de agosto de 2021, que regulamenta a obrigação de inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"agrotoxico": "",
-"alteracao": "",
-"certidao": "",
-"ctf": "",
-"dof": "",
-"incluido": "anexo1_lin1",
-"potencial-poluidor": "",
-"redacao-alterada": "anexo1_lin15",
-"revogado": "anexo1_lin20",
-"tcfa": ""
-}
-},
-{
 "arquivo": "instrucao-normativa-ibama-5-2012",
 "norma": "Instrução Normativa IBAMA nº 5/2012",
 "tipo": "instrucao-normativa",
@@ -9345,25 +8065,6 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
-},
-{
-"arquivo": "instrucao-normativa-ibama-5-2026",
-"norma": "Instrução Normativa IBAMA nº 5/2026",
-"tipo": "instrucao-normativa",
-"esfera": "federal",
-"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
-"ano": 2026,
-"ementa": "Altera a Instrução Normativa nº 28, de 11 de dezembro de 2024, que estabelece os procedimentos relativos às atividades de Manejo Florestal Sustentável das espécies listadas no Anexo II da Convenção sobre o Comércio Internacional das Espécies da Flora e Fauna Selvagens em Perigo de Extinção - CITES.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"cites": "",
-"manejo-florestal": "",
-"flora": "",
-"especie-ameacada": "",
-"inventario-florestal": "",
-"alteracao": ""
-}
 },
 {
 "arquivo": "instrucao-normativa-ibama-6-2009",
@@ -9416,24 +8117,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-complementar-estadual-170-2014",
-"norma": "Lei Complementar Estadual nº 170/2014",
-"tipo": "lei-complementar",
-"esfera": "estadual",
-"orgao": "Assembleia Legislativa do Estado do Paraná",
-"ano": 2014,
-"ementa": "Altera a Lei Complementar nº 59, de 1º de outubro de 1991.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"icms-ecologico": "",
-"manancial": "",
-"unidade-conservacao": "",
-"abastecimento": ""
-},
-"ambiental": true
-},
-{
 "arquivo": "lei-complementar-estadual-59-1991",
 "norma": "Lei Complementar Estadual nº 59/1991",
 "tipo": "lei-complementar",
@@ -9448,23 +8131,6 @@ window.CATALOGO_NORMAS = [
 "manancial": "",
 "unidade-conservacao": "",
 "redacao-alterada": "art2_cpt"
-},
-"ambiental": true
-},
-{
-"arquivo": "lei-complementar-estadual-67-1993",
-"norma": "Lei Complementar Estadual nº 67/1993",
-"tipo": "lei-complementar",
-"esfera": "estadual",
-"orgao": "Assembleia Legislativa do Estado do Paraná",
-"ano": 1993,
-"ementa": "Dá nova redação ao art. 2º., da Lei Complementar nº. 59, de 1º. de outubro de 1991.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"icms-ecologico": "",
-"unidade-conservacao": "",
-"terra-indigena": ""
 },
 "ambiental": true
 },
@@ -9870,23 +8536,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "lei-estadual-10671-1993",
-"norma": "Lei Estadual nº 10671/1993",
-"tipo": "lei",
-"esfera": "estadual",
-"orgao": "Assembleia Legislativa do Estado do Paraná",
-"ano": 1993,
-"ementa": "Acresce parágrafo ao art. 4º, da Lei 10.233, de 28.12.92 ( Lei da Taxa Ambiental).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"taxa-ambiental": "",
-"isencao": "",
-"imovel-rural": ""
-},
-"ambiental": true
-},
-{
 "arquivo": "lei-estadual-11054-1995",
 "norma": "Lei Estadual nº 11054/1995",
 "tipo": "lei",
@@ -10266,41 +8915,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-estadual-15001-2006",
-"norma": "Lei Estadual nº 15001/2006",
-"tipo": "lei",
-"esfera": "estadual",
-"orgao": "Assembleia Legislativa do Estado do Paraná",
-"ano": 2006,
-"ementa": "Altera o art. 7º, da Lei nº 11.054, de 14 de janeiro de 1995, alterada pela Lei nº 14.582, de 28 de dezembro de 2004. Lei Florestal do Estado.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"reserva-legal": "",
-"vegetacao-nativa": "",
-"condominio": ""
-},
-"ambiental": true
-},
-{
-"arquivo": "lei-estadual-15431-2007",
-"norma": "Lei Estadual nº 15431/2007",
-"tipo": "lei",
-"esfera": "estadual",
-"orgao": "Assembleia Legislativa do Estado do Paraná",
-"ano": 2007,
-"ementa": "Altera o art. 4º da Lei nº 10.233, de 28.12.92. (Institui a Taxa Ambiental).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"taxa-ambiental": "",
-"isencao": "",
-"imovel-rural": "",
-"baixo-impacto-ambiental": ""
-},
-"ambiental": true
-},
-{
 "arquivo": "lei-estadual-15616-2007",
 "norma": "Lei Estadual nº 15.616/2007",
 "tipo": "lei",
@@ -10413,22 +9027,6 @@ window.CATALOGO_NORMAS = [
 "asfalto": "",
 "reciclagem": "",
 "pneu": ""
-},
-"ambiental": true
-},
-{
-"arquivo": "lei-estadual-18189-2014",
-"norma": "Lei Estadual nº 18189/2014",
-"tipo": "lei",
-"esfera": "estadual",
-"orgao": "Assembleia Legislativa do Estado do Paraná",
-"ano": 2014,
-"ementa": "Revoga dispositivos da Lei Florestal do Estado bem como a Lei de auditoria ambiental.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"auditoria": "",
-"reserva-legal": ""
 },
 "ambiental": true
 },
@@ -10995,30 +9593,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-10352-2001",
-"norma": "Lei Federal nº 10.352/2001",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2001,
-"ementa": "Altera dispositivos da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, referentes a recursos e reexame necessário.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-10358-2001",
-"norma": "Lei Federal nº 10.358/2001",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2001,
-"ementa": "Altera dispositivos da Lei nº 5.869, de 11 de janeiro de 1973 - Código de   Processo Civil, relativos ao processo de conhecimento.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-10406-2002",
 "norma": "Lei Federal nº 10.406/2002",
 "tipo": "lei",
@@ -11152,19 +9726,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "lei-federal-10932-2004",
-"norma": "Lei Federal nº 10.932/2004",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2004,
-"ementa": "Altera o art. 4º da Lei nº 6.766, de 19 de dezembro de 1979, que \\\"dispõe sobre o parcelamento do solo urbano e dá outras providências\\\".",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-10973-2004",
 "norma": "Lei Federal nº 10.973/2004",
 "tipo": "lei",
@@ -11266,31 +9827,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-federal-11112-2005",
-"norma": "Lei Federal nº 11.112/2005",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2005,
-"ementa": "Altera o art. 1.121 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, para incluir, como requisito indispensável à petição da separação consensual, o acordo entre os cônjuges relativo ao regime de visitas dos filhos menores.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-11132-2005",
-"norma": "Lei Federal nº 11.132/2005",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2005,
-"ementa": "Acrescenta artigo à Lei nº 9.985, de 18 de julho de 2000, que regulamenta o art. 225, § 1º, incisos I, II, III e VII da Constituição Federal e institui o Sistema Nacional de Unidades de Conservação da Natureza.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-11182-2005",
 "norma": "Lei Federal nº 11.182/2005",
 "tipo": "lei",
@@ -11305,18 +9841,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-federal-11187-2005",
-"norma": "Lei Federal nº 11.187/2005",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2005,
-"ementa": "Altera a Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, para conferir nova disciplina ao cabimento dos agravos retido e de instrumento, e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-11196-2005",
 "norma": "Lei Federal nº 11.196/2005",
 "tipo": "lei",
@@ -11329,43 +9853,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "revogado": "art2_par2"
 }
-},
-{
-"arquivo": "lei-federal-11276-2006",
-"norma": "Lei Federal nº 11.276/2006",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2006,
-"ementa": "Altera os arts. 504, 506, 515 e 518 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, relativamente à forma de interposição de recursos, ao saneamento de nulidades processuais, ao recebimento de recurso de apelação e a outras questões.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-11277-2006",
-"norma": "Lei Federal nº 11.277/2006",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2006,
-"ementa": "Acresce o art. 285-A à Lei nº 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-11280-2006",
-"norma": "Lei Federal nº 11.280/2006",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2006,
-"ementa": "Altera os arts. 112, 114, 154, 219, 253, 305, 322, 338, 489 e 555 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, relativos à incompetência relativa, meios eletrônicos, prescrição, distribuição por dependência, exceção de incompetência, revelia, carta precatória e rogatória, ação rescisória e vista dos autos; e revoga o art. 194 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-11284-2006",
@@ -11514,18 +10001,6 @@ window.CATALOGO_NORMAS = [
 "vegetacao-nativa": ""
 },
 "ambiental": true
-},
-{
-"arquivo": "lei-federal-11441-2007",
-"norma": "Lei Federal nº 11.441/2007",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2007,
-"ementa": "Altera dispositivos da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, possibilitando a realização de inventário, partilha, separação consensual e divórcio consensual por via administrativa.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-11445-2007",
@@ -11712,67 +10187,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-federal-11672-2008",
-"norma": "Lei Federal nº 11.672/2008",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2008,
-"ementa": "Acresce o art. 543-C à Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, estabelecendo o procedimento para o julgamento de recursos repetitivos no âmbito do Superior Tribunal de Justiça.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-11673-2008",
-"norma": "Lei Federal nº 11.673/2008",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2008,
-"ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 - Estatuto da Cidade, para prorrogar o prazo para a elaboração dos planos diretores municipais.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-11694-2008",
-"norma": "Lei Federal nº 11.694/2008",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2008,
-"ementa": "Altera dispositivos da Lei nº 9.096, de 19 de setembro de 1995 - Lei dos Partidos Políticos, e da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, para dispor sobre a responsabilidade civil e a execução de dívidas de Partidos Políticos.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-11763-2008",
-"norma": "Lei Federal nº 11.763/2008",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2008,
-"ementa": "Dá nova redação ao § 2º-B do art. 17 da Lei nº 8.666, de 21 de junho de 1993, que regulamenta o inciso XXI do caput do art. 37 da Constituição Federal e institui normas para licitações e contratos da administração pública.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-11783-2008",
-"norma": "Lei Federal nº 11.783/2008",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2008,
-"ementa": "Acrescenta o inciso XXIX ao caput do art. 24 da Lei nº 8.666, de 21 de junho de 1993, que regulamenta o inciso XXI do caput do art. 37 da Constituição Federal, institui normas para licitações e contratos da administração pública e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-11934-2009",
 "norma": "Lei Federal nº 11.934/2009",
 "tipo": "lei",
@@ -11883,18 +10297,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-federal-12008-2009",
-"norma": "Lei Federal nº 12.008/2009",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2009,
-"ementa": "Altera os arts. 1.211-A, 1.211-B e 1.211-C da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, e acrescenta o art. 69-A à Lei nº 9.784, de 29 de janeiro de 1999, que regula o processo administrativo no âmbito da administração pública federal, a fim de estender a prioridade na tramitação de procedimentos judiciais e administrativos às pessoas que especifica.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-12016-2009",
 "norma": "Lei Federal nº 12.016/2009",
 "tipo": "lei",
@@ -11935,18 +10337,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-federal-12122-2009",
-"norma": "Lei Federal nº 12.122/2009",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2009,
-"ementa": "Altera o art. 275 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, incluindo como sujeitas ao procedimento sumário as causas relativas à revogação de doação.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-12125-2009",
 "norma": "Lei Federal nº 12.125/2009",
 "tipo": "lei",
@@ -11972,18 +10362,6 @@ window.CATALOGO_NORMAS = [
 "revogado": "art9_cpt"
 },
 "ambiental": true
-},
-{
-"arquivo": "lei-federal-12195-2010",
-"norma": "Lei Federal nº 12.195/2010",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2010,
-"ementa": "Altera o art. 990 da Lei nº 5.869, de 11 de janeiro de 1973 (Código de Processo Civil), para assegurar ao companheiro sobrevivente o mesmo tratamento legal conferido ao cônjuge supérstite, quanto à nomeação do inventariante.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-12232-2010",
@@ -12102,18 +10480,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "lei-federal-12322-2010",
-"norma": "Lei Federal nº 12.322/2010",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2010,
-"ementa": "Transforma o agravo de instrumento interposto contra decisão que não admite recurso extraordinário ou especial em agravo nos próprios autos, alterando dispositivos da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-12334-2010",
 "norma": "Lei Federal nº 12.334/2010",
 "tipo": "lei",
@@ -12220,18 +10586,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-12398-2011",
-"norma": "Lei Federal nº 12.398/2011",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2011,
-"ementa": "Acrescenta parágrafo único ao art. 1.589 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, e dá nova redação ao inciso VII do art. 888 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, para estender aos avós o direito de visita aos netos.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-12408-2011",
 "norma": "Lei Federal nº 12.408/2011",
 "tipo": "lei",
@@ -12252,18 +10606,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2011,
 "ementa": "Altera a Lei nº 11.977, de 7 de julho de 2009, que dispõe sobre o Programa Minha Casa, Minha Vida - PMCMV e a regularização fundiária de assentamentos localizados em áreas urbanas, as Leis nºs 10.188, de 12 de fevereiro de 2001, 6.015, de 31 de dezembro de 1973, 6.766, de 19 de dezembro de 1979, 4.591, de 16 de dezembro de 1964, 8.212, de 24 de julho de 1991, e 10.406, de 10 de janeiro de 2002 - Código Civil; revoga dispositivos da Medida Provisória nº 2.197-43, de 24 de agosto de 2001; e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-12440-2011",
-"norma": "Lei Federal nº 12.440/2011",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2011,
-"ementa": "Acrescenta Título VII-A à Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para instituir a Certidão Negativa de Débitos Trabalhistas, e altera a Lei nº 8.666, de 21 de junho de 1993.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -12464,18 +10806,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-12693-2012",
-"norma": "Lei Federal nº 12.693/2012",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2012,
-"ementa": "Altera as Leis nºs 12.409, de 25 de maio de 2011, 11.578, de 26 de novembro de 2007, 11.977, de 7 de julho de 2009, 10.188, de 12 de fevereiro de 2001, 10.150, de 21 de dezembro de 2000, 10.637, de 30 de dezembro de 2002, 9.636, de 15 de maio de 1998, 6.015, de 31 de dezembro de 1973, e 11.941, de 27 de maio de 2009.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-12715-2012",
 "norma": "Lei Federal nº 12.715/2012",
 "tipo": "lei",
@@ -12540,19 +10870,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "lei-federal-12727-2012",
-"norma": "Lei Federal nº 12.727/2012",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2012,
-"ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; e revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, a Medida Provisória nº 2.166- 67, de 24 de agosto de 2001, o item 22 do inciso II do art. 167 da Lei nº 6.015, de 31 de dezembro de 1973, e o § 2º do art. 4º da Lei nº 12.651, de 25 de maio de 2012.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-12787-2013",
 "norma": "Lei Federal nº 12.787/2013",
 "tipo": "lei",
@@ -12606,19 +10923,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-federal-12836-2013",
-"norma": "Lei Federal nº 12.836/2013",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2013,
-"ementa": "Altera os arts. 2º, 32 e 33 da Lei nº 10.257, de 10 de julho de 2001 - Estatuto da Cidade.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-12846-2013",
 "norma": "Lei Federal nº 12.846/2013",
 "tipo": "lei",
@@ -12670,19 +10974,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-12862-2013",
-"norma": "Lei Federal nº 12.862/2013",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2013,
-"ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, com o objetivo de incentivar a economia no consumo de água.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-12873-2013",
 "norma": "Lei Federal nº 12.873/2013",
 "tipo": "lei",
@@ -12690,18 +10981,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2013,
 "ementa": "Autoriza a Companhia Nacional de Abastecimento a utilizar o Regime Diferenciado de Contratações Públicas - RDC, instituído pela Lei nº 12.462, de 4 de agosto de 2011, para a contratação de todas as ações relacionadas à reforma, modernização, ampliação ou construção de unidades armazenadoras próprias destinadas às atividades de guarda e conservação de produtos agropecuários em ambiente natural; altera as Leis nºs 8.212, de 24 de julho de 1991, e 8.213, de 24 de julho de 1991, o Decreto- Lei nº 5.452, de 1o de maio de 1942 - Consolidação das Leis do Trabalho, as Leis nºs 11.491, de 20 de junho de 2007, e 12.512, de 14 de outubro de 2011; dispõe sobre os contratos de financiamento do Fundo de Terras e da Reforma Agrária, de que trata a Lei Complementar nº 93, de 4 de fevereiro de 1998; autoriza a inclusão de despesas acessórias relativas à aquisição de imóvel rural nos financiamentos de que trata a Lei Complementar nº 93, de 4 de fevereiro de 1998; institui o Programa Nacional de Apoio à Captação de Água de Chuva e Outras Tecnologias Sociais de Acesso à Água - Programa Cisternas; altera a Lei nº 8.666, de 21 de junho de 1993, o Decreto-Lei nº 167, de 14 de fevereiro de 1967, as Leis nºs 10.406, de 10 de janeiro de 2002 - Código Civil, 9.718, de 27 de novembro de 1998, e 12.546, de 14 de setembro de 2011; autoriza a União a conceder subvenção econômica, referente à safra 2011/2012, para produtores independentes de cana-de-açúcar que desenvolvem suas atividades no Estado do Rio de Janeiro; altera a Lei nº 11.101, de 9 de fevereiro de 2005; institui o Programa de Fortalecimento das Entidades Privadas Filantrópicas e das Entidades sem Fins Lucrativos que Atuam na Área da Saúde e que Participam de Forma Complementar do Sistema Único de Saúde - PROSUS; dispõe sobre a utilização pelos Estados, Distrito Federal e Municípios dos registros de preços realizados pelo Ministério da Saúde; autoriza a União, por intermédio do Ministério do Planejamento, Orçamento e Gestão, a conceder o uso de bens públicos imobiliários dominicais, mediante emissão de Certificado de Direito de Uso de Bem Público Imobiliário - CEDUPI; altera o Decreto- Lei nº 3.365, de 21 de junho de 1941; dispõe sobre as dívidas originárias de perdas constatadas nas armazenagens de produtos vinculados à Política de Garantia de Preços Mínimos - PGPM e Estoques Reguladores do Governo Federal, depositados em armazéns de terceiros, anteriores a 31 de dezembro de 2011; altera a Lei nº 10.438, de 26 de abril de 2002; autoriza o Poder Executivo a declarar estado de emergência fitossanitária ou zoossanitária, quando for constatada situação epidemiológica que indique risco iminente de introdução de doença exótica ou praga quarentenária ausente no País, ou haja risco de surto ou epidemia de doença ou praga já existente; altera a Lei nº 9.430, de 27 de dezembro de 1996; dispõe sobre o repasse pelas entidades privadas filantrópicas e entidades sem fins lucrativos às suas mantenedoras de recursos financeiros recebidos dos entes públicos; altera a Medida Provisória nº 2.158- 35, de 24 de agosto de 2001, as Leis nºs 10.848, de 15 de março de 2004, 12.350, de 20 de dezembro de 2010, 12.096, de 24 de novembro de 2009, 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, 12.087, de 11 de novembro de 2009, e 10.260, de 12 de julho de 2001; e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-12983-2014",
-"norma": "Lei Federal nº 12.983/2014",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2014,
-"ementa": "Altera a Lei nº 12.340, de 1º de dezembro de 2010, para dispor sobre as transferências de recursos da União aos órgãos e entidades dos Estados, Distrito Federal e Municípios para a execução de ações de prevenção em áreas de risco e de resposta e recuperação em áreas atingidas por desastres e sobre o Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil, e as Leis nºs 10.257, de 10 de julho de 2001, e 12.409, de 25 de maio de 2011, e revoga dispositivos da Lei nº 12.340, de 1º de dezembro de 2010.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -12913,30 +11192,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-13256-2016",
-"norma": "Lei Federal nº 13.256/2016",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2016,
-"ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para disciplinar o processo e o julgamento do recurso extraordinário e do recurso especial, e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-13274-2016",
-"norma": "Lei Federal nº 13.274/2016",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2016,
-"ementa": "Altera a Lei nº 11.977, de 7 de julho de 2009, para dispor sobre operações de financiamento habitacional com desconto ao beneficiário concedido pelo Fundo de Garantia do Tempo de Serviço - FGTS para aquisição de imóveis no âmbito do Programa Minha Casa, Minha Vida - PMCMV construídos com recursos do Fundo de Arrendamento Residencial - FAR.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-13288-2016",
 "norma": "Lei Federal nº 13.288/2016",
 "tipo": "lei",
@@ -12947,19 +11202,6 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
-},
-{
-"arquivo": "lei-federal-13295-2016",
-"norma": "Lei Federal nº 13.295/2016",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2016,
-"ementa": "Altera a Lei nº 12.096, de 24 de novembro de 2009, a Lei nº 12.844, de 19 de julho de 2013, a Lei nº 12.651, de 25 de maio de 2012, e a Lei nº 10.177, de 12 de janeiro de 2001.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
 },
 {
 "arquivo": "lei-federal-13303-2016",
@@ -12994,19 +11236,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-federal-13308-2016",
-"norma": "Lei Federal nº 13.308/2016",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2016,
-"ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, determinando a manutenção preventiva das redes de drenagem pluvial.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-13311-2016",
 "norma": "Lei Federal nº 13.311/2016",
 "tipo": "lei",
@@ -13032,19 +11261,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "lei-federal-13329-2016",
-"norma": "Lei Federal nº 13.329/2016",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2016,
-"ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, para criar o Regime Especial de Incentivos para o Desenvolvimento do Saneamento Básico - REISB, com o objetivo de estimular a pessoa jurídica prestadora de serviços públicos de saneamento básico a aumentar seu volume de investimentos, por meio da concessão de créditos relativos à contribuição para o Programa de Integração Social - PIS e para o Programa de Formação do Patrimônio do Servidor Público - PASEP e à Contribuição para Financiamento da Seguridade Social - COFINS.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-13342-2016",
 "norma": "Lei Federal nº 13.342/2016",
 "tipo": "lei",
@@ -13052,18 +11268,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2016,
 "ementa": "Altera a Lei nº 11.350, de 5 de outubro de 2006, para dispor sobre a formação profissional e sobre benefícios trabalhistas e previdenciários dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, e a Lei nº 11.977, de 7 de julho de 2009, para dispor sobre a prioridade de atendimento desses agentes no Programa Minha Casa, Minha Vida (PMCMV).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-13363-2016",
-"norma": "Lei Federal nº 13.363/2016",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2016,
-"ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994, e a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para estipular direitos e garantias para a advogada gestante, lactante, adotante ou que der à luz e para o advogado que se tornar pai.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -13091,31 +11295,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-federal-13500-2017",
-"norma": "Lei Federal nº 13.500/2017",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2017,
-"ementa": "Altera a Lei Complementar nº 79, de 7 de janeiro de 1994, para dispor sobre a transferência de recursos financeiros do Fundo Penitenciário Nacional (Funpen), a Lei nº 11.473, de 10 de maio de 2007, para permitir a prestação de serviços, em caráter excepcional e voluntário, à Secretaria Nacional de Segurança Pública (Senasp), na qual se inclui a Força Nacional de Segurança Pública (FNSP), e as Leis nºs 8.666, de 21 de junho de 1993, e 10.826, de 22 de dezembro de 2003; e revoga a Medida Provisória nº 755, de 19 de dezembro de 2016.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-13501-2017",
-"norma": "Lei Federal nº 13.501/2017",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2017,
-"ementa": "Altera o art. 2º da Lei nº 9.433, de 8 de janeiro de 1997, que institui a Política Nacional de Recursos Hídricos, para incluir o aproveitamento de águas pluviais como um de seus objetivos.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-13575-2017",
 "norma": "Lei Federal nº 13.575/2017",
 "tipo": "lei",
@@ -13141,19 +11320,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-13668-2018",
-"norma": "Lei Federal nº 13.668/2018",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2018,
-"ementa": "Altera as Leis nºs 11.516, de 28 de agosto de 2007, 7.957, de 20 de dezembro de 1989, e 9.985, de 18 de julho de 2000, para dispor sobre a destinação e a aplicação dos recursos de compensação ambiental e sobre a contratação de pessoal por tempo determinado pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) e pelo Instituto Chico Mendes de Conservação da Biodiversidade (Instituto Chico Mendes).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-13675-2018",
 "norma": "Lei Federal nº 13.675/2018",
 "tipo": "lei",
@@ -13164,19 +11330,6 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
-},
-{
-"arquivo": "lei-federal-13699-2018",
-"norma": "Lei Federal nº 13.699/2018",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2018,
-"ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para instituir diretriz de política urbana que visa a garantir condições condignas de acessibilidade, utilização e conforto nas dependências internas das edificações urbanas, inclusive nas destinadas à moradia e ao serviço dos trabalhadores domésticos.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
 },
 {
 "arquivo": "lei-federal-13709-2018",
@@ -13224,30 +11377,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-13786-2018",
-"norma": "Lei Federal nº 13.786/2018",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2018,
-"ementa": "Altera as Leis nos 4.591, de 16 de dezembro de 1964, e 6.766, de 19 de dezembro de 1979, para disciplinar a resolução do contrato por inadimplemento do adquirente de unidade imobiliária em incorporação imobiliária e em parcelamento de solo urbano.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-13793-2019",
-"norma": "Lei Federal nº 13.793/2019",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2019,
-"ementa": "Altera as Leis nos 8.906, de 4 de julho de 1994, 11.419, de 19 de dezembro de 2006, e 13.105, de 16 de março de 2015 (Código de Processo Civil), para assegurar a advogados o exame e a obtenção de cópias de atos e documentos de processos e de procedimentos eletrônicos.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-13800-2019",
 "norma": "Lei Federal nº 13.800/2019",
 "tipo": "lei",
@@ -13266,30 +11395,6 @@ window.CATALOGO_NORMAS = [
 "rendimentos": "art2_cpt_inc6",
 "instrumento de parceria": "art2_cpt_inc7"
 }
-},
-{
-"arquivo": "lei-federal-13821-2019",
-"norma": "Lei Federal nº 13.821/2019",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2019,
-"ementa": "Acrescenta parágrafo único ao art. 14 da Lei nº 11.107, de 6 de abril de 2005, para limitar as exigências legais de regularidade, por ocasião da celebração de convênios com a União, ao próprio consórcio público envolvido, sem estendê-las aos entes federativos nele consorciados.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-13822-2019",
-"norma": "Lei Federal nº 13.822/2019",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2019,
-"ementa": "Altera o § 2º do art. 6º da Lei nº 11.107, de 6 de abril de 2005, para estabelecer que, no consórcio público com personalidade jurídica de direito público, o pessoal será regido pela Consolidação das Leis do Trabalho (CLT).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-13844-2019",
@@ -13321,31 +11426,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-federal-13887-2019",
-"norma": "Lei Federal nº 13.887/2019",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2019,
-"ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-13894-2019",
-"norma": "Lei Federal nº 13.894/2019",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2019,
-"ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para prever a competência dos Juizados de Violência Doméstica e Familiar contra a Mulher para a ação de divórcio, separação, anulação de casamento ou dissolução de união estável nos casos de violência e para tornar obrigatória a informação às vítimas acerca da possibilidade de os serviços de assistência judiciária ajuizarem as ações mencionadas; e altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para prever a competência do foro do domicílio da vítima de violência doméstica e familiar para a ação de divórcio, separação judicial, anulação de casamento e reconhecimento da união estável a ser dissolvida, para determinar a intervenção obrigatória do Ministério Público nas ações de família em que figure como parte vítima de violência doméstica e familiar, e para estabelecer a prioridade de tramitação dos procedimentos judiciais em que figure como parte vítima de violência doméstica e familiar.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-14026-2020",
 "norma": "Lei Federal nº 14.026/2020",
 "tipo": "lei",
@@ -13374,32 +11454,6 @@ window.CATALOGO_NORMAS = [
 "certificado digital": "art3_cpt_inc3",
 "certificado digital icp-brasil": "art3_cpt_inc4"
 }
-},
-{
-"arquivo": "lei-federal-14064-2020",
-"norma": "Lei Federal nº 14.064/2020",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2020,
-"ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para aumentar as penas cominadas ao crime de maus-tratos aos animais quando se tratar de cão ou gato.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-14066-2020",
-"norma": "Lei Federal nº 14.066/2020",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2020,
-"ementa": "Altera a Lei nº 12.334, de 20 de setembro de 2010, que estabelece a Política Nacional de Segurança de Barragens (PNSB), a Lei nº 7.797, de 10 de julho de 1989, que cria o Fundo Nacional do Meio Ambiente (FNMA), a Lei nº 9.433, de 8 de janeiro de 1997, que institui a Política Nacional de Recursos Hídricos, e o Decreto-Lei nº 227, de 28 de fevereiro de 1967 (Código de Mineração).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
 },
 {
 "arquivo": "lei-federal-14118-2021",
@@ -13513,18 +11567,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-14210-2021",
-"norma": "Lei Federal nº 14.210/2021",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2021,
-"ementa": "Acrescenta o Capítulo XI-A à Lei nº 9.784, de 29 de janeiro de 1999, para dispor sobre a decisão coordenada no âmbito da administração pública federal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-14273-2021",
 "norma": "Lei Federal nº 14.273/2021",
 "tipo": "lei",
@@ -13560,19 +11602,6 @@ window.CATALOGO_NORMAS = [
 "usuário ferroviário": "art3_cpt_inc23",
 "usuário investidor": "art3_cpt_inc24"
 }
-},
-{
-"arquivo": "lei-federal-14285-2021",
-"norma": "Lei Federal nº 14.285/2021",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2021,
-"ementa": "Altera as Leis nºs 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa, 11.952, de 25 de junho de 2009, que dispõe sobre regularização fundiária em terras da União, e 6.766, de 19 de dezembro de 1979, que dispõe sobre o parcelamento do solo urbano, para dispor sobre as áreas de preservação permanente no entorno de cursos d'água em áreas urbanas consolidadas.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
 },
 {
 "arquivo": "lei-federal-14341-2022",
@@ -13624,19 +11653,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "lei-federal-14406-2022",
-"norma": "Lei Federal nº 14.406/2022",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2022,
-"ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa, e o Decreto-Lei nº 917, de 8 de outubro de 1969, que dispõe sobre o emprego da aviação agrícola no País, para incluir o uso da aviação agrícola nas diretrizes e políticas governamentais de combate a incêndios florestais.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-14462-2022",
 "norma": "Lei Federal nº 14.462/2022",
 "tipo": "lei",
@@ -13647,32 +11663,6 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
-},
-{
-"arquivo": "lei-federal-14546-2023",
-"norma": "Lei Federal nº 14.546/2023",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2023,
-"ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para estabelecer medidas de prevenção a desperdícios, de aproveitamento das águas de chuva e de reúso não potável das águas cinzas.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-14595-2023",
-"norma": "Lei Federal nº 14.595/2023",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2023,
-"ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, de forma a regulamentar prazos e condições para a adesão ao Programa de Regularização Ambiental (PRA), e a Lei nº 11.428, de 22 de dezembro de 2006.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
 },
 {
 "arquivo": "lei-federal-14601-2023",
@@ -13716,19 +11706,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-14653-2023",
-"norma": "Lei Federal nº 14.653/2023",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2023,
-"ementa": "Altera as Leis nºs 12.651, de 25 de maio de 2012, e 14.119, de 13 de janeiro de 2021, para disciplinar a intervenção e a implantação de instalações necessárias à recuperação e à proteção de nascentes.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-14662-2023",
 "norma": "Lei Federal nº 14.662/2023",
 "tipo": "lei",
@@ -13753,42 +11730,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-14713-2023",
-"norma": "Lei Federal nº 14.713/2023",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2023,
-"ementa": "Altera as Leis nºs 10.406, de 10 de janeiro de 2002 (Código Civil), 13.105, de 16 de março de 2015 (Código de Processo Civil), para estabelecer o risco de violência doméstica ou familiar como causa impeditiva ao exercício da guarda compartilhada, bem como para impor ao juiz o dever de indagar previamente o Ministério Público e as partes sobre situações de violência doméstica ou familiar que envolvam o casal ou os filhos.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-14729-2023",
-"norma": "Lei Federal nº 14.729/2023",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2023,
-"ementa": "Altera as Leis nºs 13.724, de 4 de outubro de 2018, e 10.257, de 10 de julho de 2001, para ampliar a participação popular no processo de implantação de infraestruturas destinadas à circulação de bicicletas, bem como para determinar a compatibilização do Plano de Mobilidade Urbana com a ampliação do perímetro urbano.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-14770-2023",
-"norma": "Lei Federal nº 14.770/2023",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2023,
-"ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para determinar o modo de disputa fechado nas licitações de obras e serviços que especifica, facultar a adesão de Município a ata de registro de preços licitada por outro ente do mesmo nível federativo, dispor sobre a execução e liquidação do objeto remanescente de contrato administrativo rescindido, permitir a prestação de garantia na forma de título de capitalização e promover a gestão e a aplicação eficientes dos recursos oriundos de convênios e contratos de repasse.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-14817-2024",
 "norma": "Lei Federal nº 14.817/2024",
 "tipo": "lei",
@@ -13799,43 +11740,6 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
-},
-{
-"arquivo": "lei-federal-14828-2024",
-"norma": "Lei Federal nº 14.828/2024",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Altera a Lei nº 11.326, de 24 de julho de 2006 (Lei da Agricultura Familiar), para ampliar o âmbito do planejamento e da execução das ações da Política Nacional da Agricultura Familiar e Empreendimentos Familiares Rurais.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-14833-2024",
-"norma": "Lei Federal nº 14.833/2024",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Acrescenta parágrafo único ao art. 499 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para conferir ao réu a oportunidade de cumprir a tutela específica em caso de requerimento de sua conversão em perdas e danos.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-14849-2024",
-"norma": "Lei Federal nº 14.849/2024",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para exigir análise de mobilidade urbana nos estudos prévios de impacto de vizinhança.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
 },
 {
 "arquivo": "lei-federal-14850-2024",
@@ -13870,31 +11774,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "lei-federal-14876-2024",
-"norma": "Lei Federal nº 14.876/2024",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Altera a descrição do Código 20 do Anexo VIII da Lei nº 6.938, de 31 de agosto de 1981, acrescido pela Lei nº 10.165, de 27 de dezembro de 2000, para excluir a silvicultura do rol de atividades potencialmente poluidoras e utilizadoras de recursos ambientais.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-14879-2024",
-"norma": "Lei Federal nº 14.879/2024",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para estabelecer que a eleição de foro deve guardar pertinência com o domicílio das partes ou com o local da obrigação e que o ajuizamento de ação em juízo aleatório constitui prática abusiva, passível de declinação de competência de ofício.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-14904-2024",
 "norma": "Lei Federal nº 14.904/2024",
 "tipo": "lei",
@@ -13906,44 +11785,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {},
 "ambiental": true
-},
-{
-"arquivo": "lei-federal-14926-2024",
-"norma": "Lei Federal nº 14.926/2024",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Altera a Lei nº 9.795, de 27 de abril de 1999, para assegurar atenção às mudanças do clima, à proteção da biodiversidade e aos riscos e vulnerabilidades a desastres socioambientais no âmbito da Política Nacional de Educação Ambiental.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-14932-2024",
-"norma": "Lei Federal nº 14.932/2024",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Acrescenta § 5º ao art. 29 da Lei nº 12.651, de 25 de maio de 2012 (Código Florestal), para autorizar a apresentação do Cadastro Ambiental Rural (CAR) para fins de apuração da área tributável de imóvel rural; e revoga o § 1º do art. 17-O da Lei nº 6.938, de 31 de agosto de 1981, para retirar o caráter obrigatório da utilização do Ato Declaratório Ambiental (ADA) para efeito de redução do valor a pagar do Imposto sobre a Propriedade Territorial Rural (ITR).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-14939-2024",
-"norma": "Lei Federal nº 14.939/2024",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para prever que o tribunal determine a correção do vício de não comprovação da ocorrência de feriado local pelo recorrente, ou desconsidere a omissão caso a informação conste do processo eletrônico.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-14944-2024",
@@ -13969,31 +11810,6 @@ window.CATALOGO_NORMAS = [
 "manejo integrado do fogo": "art2_cpt_inc11",
 "autorização por adesão e compromisso": "art2_cpt_inc12"
 },
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-14976-2024",
-"norma": "Lei Federal nº 14.976/2024",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), a fim de dispor sobre a competência dos juizados especiais cíveis para o processamento e o julgamento das causas previstas no inciso II do art. 275 da Lei nº 5.869, de 11 de janeiro de 1973.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-15012-2024",
-"norma": "Lei Federal nº 15.012/2024",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, para conferir publicidade a documentos referentes à regulação e à fiscalização dos serviços públicos de saneamento básico, bem como aos direitos e deveres dos usuários e prestadores, e para instituir como direito da população o acesso a relatórios periódicos sobre o nível dos reservatórios de água para abastecimento público e a outros dados relativos à segurança hídrica.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
 "ambiental": true
 },
 {
@@ -14104,43 +11920,6 @@ window.CATALOGO_NORMAS = [
 "unidade de produção de bioinsumos para uso próprio": "art2_cpt_inc16"
 },
 "ambiental": true
-},
-{
-"arquivo": "lei-federal-15081-2024",
-"norma": "Lei Federal nº 15.081/2024",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2024,
-"ementa": "Altera a Lei nº 11.977, de 7 de julho de 2009, que dispõe sobre o Programa Minha Casa, Minha Vida (PMCMV), para assegurar o apoio técnico e financeiro às iniciativas de regularização fundiária de assentamentos urbanos.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-15088-2025",
-"norma": "Lei Federal nº 15.088/2025",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2025,
-"ementa": "Altera a Lei nº 12.305, de 2 de agosto de 2010 (Lei de Resíduos Sólidos), para proibir a importação de resíduos sólidos e de rejeitos, ressalvados os casos que especifica.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-15109-2025",
-"norma": "Lei Federal nº 15.109/2025",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2025,
-"ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para dispensar o advogado do adiantamento de custas processuais em ações de cobrança e em execuções de honorários advocatícios.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-15112-2025",
@@ -14299,30 +12078,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "lei-federal-15210-2025",
-"norma": "Lei Federal nº 15.210/2025",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2025,
-"ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para estabelecer requisitos para a compra de equipamentos destinados a procedimentos diagnósticos ou terapêuticos no âmbito do Sistema Único de Saúde (SUS).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-15266-2025",
-"norma": "Lei Federal nº 15.266/2025",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2025,
-"ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para prever o uso do Sistema de Compras Expressas (Sicx) na contratação de bens e serviços comuns padronizados.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-15269-2025",
 "norma": "Lei Federal nº 15.269/2025",
 "tipo": "lei",
@@ -14359,19 +12114,6 @@ window.CATALOGO_NORMAS = [
 "prioridade": "",
 "via-urbana": ""
 },
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-15333-2026",
-"norma": "Lei Federal nº 15.333/2026",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2026,
-"ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para incluir diretriz de política urbana relativa à construção, instalação, sinalização, higienização e conservação de equipamentos de uso coletivo.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
 "ambiental": true
 },
 {
@@ -14746,19 +12488,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-federal-5870-1973",
-"norma": "Lei Federal nº 5.870/1973",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1973,
-"ementa": "Acrescenta alínea ao artigo 26, da Lei nº ;4.771, de 15 de setembro de 1965, que institui o novo Código Florestal.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-5925-1973",
 "norma": "Lei Federal nº 5.925/1973",
 "tipo": "lei",
@@ -14807,18 +12536,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 1975,
 "ementa": "Suspende a vigência do artigo 1.215 do Código de Processo Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-6355-1976",
-"norma": "Lei Federal nº 6.355/1976",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1976,
-"ementa": "Altera o caput do Artigo 20 da Lei nº 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -14921,19 +12638,6 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
-"arquivo": "lei-federal-6535-1978",
-"norma": "Lei Federal nº 6.535/1978",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1978,
-"ementa": "Acrescenta dispositivo ao art. 2º da Lei nº 4771, de 15 de setembro de 1965, que institui o novo Código Florestal.",
-"situacao": "revogada",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
 "arquivo": "lei-federal-6567-1978",
 "norma": "Lei Federal nº 6.567/1978",
 "tipo": "lei",
@@ -14947,18 +12651,6 @@ window.CATALOGO_NORMAS = [
 "revogado": "art12_cpt"
 },
 "ambiental": true
-},
-{
-"arquivo": "lei-federal-6745-1979",
-"norma": "Lei Federal nº 6.745/1979",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1979,
-"ementa": "Acrescenta parágrafo ao art. 20 da Lei n. 5869, de 11 de janeiro de 1973 - Código de Proceso Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-6746-1979",
@@ -15012,18 +12704,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-6780-1980",
-"norma": "Lei Federal nº 6.780/1980",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1980,
-"ementa": "Acrescenta dispositivo ao art. 1218 da Lei n. 5869, de 11 de janeiro de   1973 (Código de Processo Civil).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-6803-1980",
 "norma": "Lei Federal nº 6.803/1980",
 "tipo": "lei",
@@ -15035,18 +12715,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {},
 "ambiental": true
-},
-{
-"arquivo": "lei-federal-6820-1980",
-"norma": "Lei Federal nº 6.820/1980",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1980,
-"ementa": "Dá nova redação ao art. 923 da Lei n° ;5.869, de 11 de janeiro de 1973   - Código de Processo Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-6830-1980",
@@ -15183,30 +12851,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-7005-1982",
-"norma": "Lei Federal nº 7.005/1982",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1982,
-"ementa": "Altera a redação do § 2º, do art. 416 do Código de   Processo Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-7019-1982",
-"norma": "Lei Federal nº 7.019/1982",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1982,
-"ementa": "Altera o Código de Processo Civil, para simplificar o   processo de homologação judicial da partilha amigável e da partilha de bens de   pequeno valor.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-7115-1983",
 "norma": "Lei Federal nº 7.115/1983",
 "tipo": "lei",
@@ -15214,18 +12858,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 1983,
 "ementa": "Dispõe sobre prova documental nos casos que indica e dá outras   providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-7270-1984",
-"norma": "Lei Federal nº 7.270/1984",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1984,
-"ementa": "Acrescenta parágrafo ao artigo 145, da Lei nº 5.869, de 11 de janeiro de   1973 - Código de Processo Civil.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -15242,18 +12874,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {},
 "ambiental": true
-},
-{
-"arquivo": "lei-federal-7359-1985",
-"norma": "Lei Federal nº 7.359/1985",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1985,
-"ementa": "Acrescenta parágrafo ao artigo 232 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-7542-1986",
@@ -15396,19 +13016,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 1989,
 "ementa": "Altera a redação da Lei nº 4.771, de 15 de setembro de 1965, e revoga as Leis nºs 6.535, de 15 de junho de 1978, e 7.511, de 7 de julho de 1986.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
-},
-{
-"arquivo": "lei-federal-7804-1989",
-"norma": "Lei Federal nº 7.804/1989",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1989,
-"ementa": "Altera a Lei nº 6.938, de 31 de agosto de 1981, que dispõe sobre a Política Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação, a Lei nº 7.735, de 22 de fevereiro de 1989, a Lei nº 6.803, de 2 de julho de 1980, a Lei 6902, de 21 de abril de 1981, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {},
@@ -15564,18 +13171,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 1990,
 "ementa": "Dispõe sobre a proteção do consumidor e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-8079-1990",
-"norma": "Lei Federal nº 8.079/1990",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1990,
-"ementa": "Altera a redação do § 2º do art. 184 e acrescenta parágrafo único ao art. 240 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -15739,18 +13334,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-8455-1992",
-"norma": "Lei Federal nº 8.455/1992",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1992,
-"ementa": "Altera dispositivos da Lei n° 5.869, de 11 de janeiro de 1973 - Código de   Processo Civil, referentes à prova pericial.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-8629-1993",
 "norma": "Lei Federal nº 8.629/1993",
 "tipo": "lei",
@@ -15775,18 +13358,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "revogado": "art36_cpt_inc6"
 }
-},
-{
-"arquivo": "lei-federal-8637-1993",
-"norma": "Lei Federal nº 8.637/1993",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1993,
-"ementa": "Dá nova redação ao art. 132 da Lei nº 5869, de 11 de janeiro de 1973 -   Código de Processo Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-8666-1993",
@@ -15824,30 +13395,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "revogado": "art3_par1u_alia"
 }
-},
-{
-"arquivo": "lei-federal-8710-1993",
-"norma": "Lei Federal nº 8.710/1993",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1993,
-"ementa": "Altera dispositivos da Lei nº 5869, de 11 de janeiro de 1973 - Código de   Processo Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-8718-1993",
-"norma": "Lei Federal nº 8.718/1993",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1993,
-"ementa": "Altera o art. 294 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de   Processo Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-8847-1994",
@@ -15900,42 +13447,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-8951-1994",
-"norma": "Lei Federal nº 8.951/1994",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1994,
-"ementa": "Altera dispositivos do Código de Processo Civil sobre as ações de   consignação em pagamento e de usucapião.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-8952-1994",
-"norma": "Lei Federal nº 8.952/1994",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1994,
-"ementa": "Altera dispositivos do Código de Processo Civil sobre o processo de   conhecimento e o processo cautelar.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-8953-1994",
-"norma": "Lei Federal nº 8.953/1994",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1994,
-"ementa": "Altera dispositivos do Código de Processo Civil relativos ao processo de execução.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-8987-1995",
 "norma": "Lei Federal nº 8.987/1995",
 "tipo": "lei",
@@ -15980,18 +13491,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-9079-1995",
-"norma": "Lei Federal nº 9.079/1995",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1995,
-"ementa": "Altera dispositivos do Código de Processo Civil, com a adoção da ação monitória.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-9096-1995",
 "norma": "Lei Federal nº 9.096/1995",
 "tipo": "lei",
@@ -16013,30 +13512,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 1995,
 "ementa": "Dispõe sobre os Juizados Especiais Cíveis e Criminais e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-9139-1995",
-"norma": "Lei Federal nº 9.139/1995",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1995,
-"ementa": "Altera dispositivos da Lei nº 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil, que tratam do agravo de instrumento.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "lei-federal-9280-1996",
-"norma": "Lei Federal nº 9.280/1996",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1996,
-"ementa": "Acrescenta um § 2º ao art. 1.031 do Código de Processo Civil, transformando o atual parágrafo único em § 1º.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -16117,18 +13592,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "lei-federal-9415-1996",
-"norma": "Lei Federal nº 9.415/1996",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1996,
-"ementa": "Dá nova redação ao inciso III do art. 82 da Lei nº. 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-9433-1997",
 "norma": "Lei Federal nº 9.433/1997",
 "tipo": "lei",
@@ -16181,18 +13644,6 @@ window.CATALOGO_NORMAS = [
 "zona-costeira": ""
 },
 "ambiental": true
-},
-{
-"arquivo": "lei-federal-9462-1997",
-"norma": "Lei Federal nº 9.462/1997",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1997,
-"ementa": "Determina seja dada maior publicidade aos editais, avisos, anúncios e   quadro geral de credores na falência, na concordata e na insolvência civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "lei-federal-9469-1997",
@@ -16372,18 +13823,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "lei-federal-9668-1998",
-"norma": "Lei Federal nº 9.668/1998",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 1998,
-"ementa": "Altera os arts. 17 e 18 da Lei nº 5.869, de 11 de janeiro de 1973, que   institui o Código de Processo Civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "lei-federal-9782-1999",
 "norma": "Lei Federal nº 9.782/1999",
 "tipo": "lei",
@@ -16513,19 +13952,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "revogado": "art3_cpt_inc2"
 }
-},
-{
-"arquivo": "lei-federal-9960-2000",
-"norma": "Lei Federal nº 9.960/2000",
-"tipo": "lei",
-"esfera": "federal",
-"orgao": "",
-"ano": 2000,
-"ementa": "Institui a Taxa de Serviços Administrativos - TSA, em favor da Superintendência da Zona Franca de Manaus - Suframa, estabelece preços a serem cobrados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama, cria a Taxa de Fiscalização Ambiental - TFA, e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {},
-"ambiental": true
 },
 {
 "arquivo": "lei-federal-9966-2000",
@@ -16709,18 +14135,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "medida-provisoria-1350-2026",
-"norma": "Medida Provisória nº 1.350/2026",
-"tipo": "medida-provisoria",
-"esfera": "federal",
-"orgao": "",
-"ano": 2026,
-"ementa": "Altera a Lei nº 11.977, de 7 de julho de 2009, para aprimorar o Fundo Garantidor da Habitação Popular.",
-"situacao": "revogada",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "medida-provisoria-136-1990",
 "norma": "Medida Provisória nº 136/1990",
 "tipo": "medida-provisoria",
@@ -16728,18 +14142,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 1990,
 "ementa": "Dispõe sobre a cobrança e a atualização dos créditos do Instituto   Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis IBAMA e dá outras   providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "medida-provisoria-2163-41-2001",
-"norma": "Medida Provisória nº 2.163-41/2001",
-"tipo": "medida-provisoria",
-"esfera": "federal",
-"orgao": "",
-"ano": 2001,
-"ementa": "Acrescenta dispositivo à Lei nº 9.605, de 12 de fevereiro de 1998, que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -16805,18 +14207,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "medida-provisoria-514-2010",
-"norma": "Medida Provisória nº 514/2010",
-"tipo": "medida-provisoria",
-"esfera": "federal",
-"orgao": "",
-"ano": 2010,
-"ementa": "Altera a Lei nº 11.977, de 7 de julho de 2009, que dispõe sobre o Programa Minha Casa, Minha Vida - PMCMV e a regularização fundiária de assentamentos localizados em áreas urbanas, as Lei nºs 10.188, de 12 de fevereiro de 2001, 6.015, de 31 de dezembro de 1973, 6.766, de 19 de dezembro de 1979, e 4.591, de 16 de dezembro de 1964, e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "medida-provisoria-526-2011",
 "norma": "Medida Provisória nº 526/2011",
 "tipo": "medida-provisoria",
@@ -16836,30 +14226,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2011,
 "ementa": "Estabelece normas especiais para as compras, as contratações de produtos, de sistemas de defesa, e de desenvolvimento de produtos e de sistemas de defesa, e dispõe sobre regras de incentivo à área estratégica de defesa e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "medida-provisoria-561-2012",
-"norma": "Medida Provisória nº 561/2012",
-"tipo": "medida-provisoria",
-"esfera": "federal",
-"orgao": "",
-"ano": 2012,
-"ementa": "Altera as Leis nº 12.409, de 25 de maio de 2011, nº 11.578, de 26 de novembro de 2007, nº 11.977, de 7 de julho de 2009, e nº 10.188, de 12 de fevereiro de 2001.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "medida-provisoria-571-2012",
-"norma": "Medida Provisória nº 571/2012",
-"tipo": "medida-provisoria",
-"esfera": "federal",
-"orgao": "",
-"ano": 2012,
-"ementa": "Altera a Lei nº 12.651, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, e a Medida Provisória nº 2.166-67, de 24 de agosto de 2001.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -16908,18 +14274,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2015,
 "ementa": "Altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, para dispor sobre a Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional - Condecine, e a Lei nº 12.529, de 30 de novembro de 2011, para dispor sobre as taxas processuais sobre os processos de competência do Conselho Administrativo de Defesa Econômica - Cade, e autoriza o Poder Executivo federal a atualizar monetariamente o valor das taxas e dos preços estabelecidos pela Lei nº 6.938, de 31 de agosto de 1981.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "medida-provisoria-698-2015",
-"norma": "Medida Provisória nº 698/2015",
-"tipo": "medida-provisoria",
-"esfera": "federal",
-"orgao": "",
-"ano": 2015,
-"ementa": "Altera a Lei nº 11.977, de 7 de julho de 2009, para dispor sobre operações de financiamento habitacional com desconto ao beneficiário concedido pelo Fundo de Garantia do Tempo de Serviço - FGTS para aquisição de imóveis no âmbito do Programa Minha Casa Minha Vida construídos com recursos do Fundo de Arrendamento Residencial - FAR.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -17833,20 +15187,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-102-2015",
-"norma": "Portaria IAP nº 102/2015",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2015,
-"ementa": "Em cumprimento a decisão judicial exarada nos Agravos de Instrumento",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"autorizacao-florestal": ""
-}
-},
-{
 "arquivo": "portaria-iap-103-2006",
 "norma": "Portaria IAP nº 103/2006",
 "tipo": "portaria",
@@ -17874,18 +15214,6 @@ window.CATALOGO_NORMAS = [
 "apa": "",
 "unidade-conservacao": ""
 }
-},
-{
-"arquivo": "portaria-iap-103-2009",
-"norma": "Portaria IAP nº 103/2009",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2009,
-"ementa": "retifica o contido no art.1º da Portaria IAP nº 099/2009",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iap-104-2017",
@@ -18217,18 +15545,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-118-2016",
-"norma": "Portaria IAP nº 118/2016",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2016,
-"ementa": "Torna sem efeito a Portaria IAP nº 111, de 13 de junho de 2016.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-119-1996",
 "norma": "Portaria IAP nº 119/1996",
 "tipo": "portaria",
@@ -18347,18 +15663,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-123-2019",
-"norma": "Portaria IAP nº 123/2019",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2019,
-"ementa": "Revoga os efeitos da Portaria IAP nº 235, de 19 de dezembro de 2017.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-124-2001",
 "norma": "Portaria IAP nº 124/2001",
 "tipo": "portaria",
@@ -18388,18 +15692,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-126-2017",
-"norma": "Portaria IAP nº 126/2017",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2017,
-"ementa": "Republica a Portaria IAP nº 122, de 6 de julho de 2017, para corrigir erro de publicação.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-127-2008",
 "norma": "Portaria IAP nº 127/2008",
 "tipo": "portaria",
@@ -18413,18 +15705,6 @@ window.CATALOGO_NORMAS = [
 "anuencia": "",
 "licenciamento-ambiental": ""
 }
-},
-{
-"arquivo": "portaria-iap-127-2019",
-"norma": "Portaria IAP nº 127/2019",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2019,
-"ementa": "Fica retificada a Portaria nº 096/2019, de 13 de maio de 2019, que cita sobre o convênio celebrado entre o IAP e a Prefeitura de Tapira.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iap-128-2006",
@@ -18465,20 +15745,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "portaria-iap-131-2003",
-"norma": "Portaria IAP nº 131/2003",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2003,
-"ementa": "Revoga Portaria IAP nº 001/2003, que proíbe atividades no Reservatório de Alagados, Municípios de Ponta Grossa e Carambeí”.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"pesca": ""
-}
-},
-{
 "arquivo": "portaria-iap-132-2004",
 "norma": "Portaria IAP nº 132/2004",
 "tipo": "portaria",
@@ -18486,18 +15752,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2004,
 "ementa": "Delega ao coordenador da Ilha do Mel, designado pela Portaria IAP n° 178/2003 os poderes necessários à decisão administrativa relativa ao fiel cumprimento do Plano de Uso da Ilha do Mel.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "portaria-iap-132-2015",
-"norma": "Portaria IAP nº 132/2015",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2015,
-"ementa": "Revogar os efeitos da Portaria IAP nº 123, de 30 de junho de 2015, a partir desta data.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -18635,20 +15889,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-139-2004",
-"norma": "Portaria IAP nº 139/2004",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2004,
-"ementa": "Re-Ratificar Portaria IAP nº 124/2004, que anula a Portaria IAP nº 117/2003.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"posto-combustivel": ""
-}
-},
-{
 "arquivo": "portaria-iap-139-2016",
 "norma": "Portaria IAP nº 139/2016",
 "tipo": "portaria",
@@ -18679,18 +15919,6 @@ window.CATALOGO_NORMAS = [
 "licenciamento-ambiental": "",
 "vistoria": ""
 }
-},
-{
-"arquivo": "portaria-iap-140-2015",
-"norma": "Portaria IAP nº 140/2015",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2015,
-"ementa": "Revoga os efeitos da Portaria IAP nº 118/2015.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iap-141-2003",
@@ -19299,18 +16527,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-168-2005",
-"norma": "Portaria IAP nº 168/2005",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2005,
-"ementa": "Torna sem efeito a Portaria IAP nº 161, de 21 de outubro de 2005.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-169-2004",
 "norma": "Portaria IAP nº 169/2004",
 "tipo": "portaria",
@@ -19323,18 +16539,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "pesca": ""
 }
-},
-{
-"arquivo": "portaria-iap-169-2005",
-"norma": "Portaria IAP nº 169/2005",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2005,
-"ementa": "Torna sem efeito a Portaria IAP nº 162, de 21 de outubro de 2005.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iap-17-2007",
@@ -19411,18 +16615,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-171-2019",
-"norma": "Portaria IAP nº 171/2019",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2019,
-"ementa": "Revogar os efeitos da Portaria IAP nº 306/2018.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-172-2015",
 "norma": "Portaria IAP nº 172/2015",
 "tipo": "portaria",
@@ -19436,18 +16628,6 @@ window.CATALOGO_NORMAS = [
 "conselho-consultivo": "",
 "unidade-conservacao": ""
 }
-},
-{
-"arquivo": "portaria-iap-174-2013",
-"norma": "Portaria IAP nº 174/2013",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2013,
-"ementa": "Revoga os efeitos da Portaria IAP nº 162, de 6 de junho de 2013.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iap-175-2019",
@@ -19477,21 +16657,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-178-2004",
-"norma": "Portaria IAP nº 178/2004",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2004,
-"ementa": "Altera a Portaria IAP n° 041/04, incluindo a MINEROPAR no Conselho Consultivo do Parque Estadual de Vila Velha.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"conselho-consultivo": "",
-"unidade-conservacao": ""
-}
-},
-{
 "arquivo": "portaria-iap-178-2010",
 "norma": "Portaria IAP nº 178/2010",
 "tipo": "portaria",
@@ -19505,18 +16670,6 @@ window.CATALOGO_NORMAS = [
 "incendio-florestal": "",
 "queima-ceu-aberto": ""
 }
-},
-{
-"arquivo": "portaria-iap-179-2014",
-"norma": "Portaria IAP nº 179/2014",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2014,
-"ementa": "Revoga os efeitos da Portaria IAP nº 154, de 1º de agosto de 2014, em cumprimento a decisão judicial.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iap-18-2003",
@@ -19614,35 +16767,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "autorizacao-ambiental": ""
-}
-},
-{
-"arquivo": "portaria-iap-183-2002",
-"norma": "Portaria IAP nº 183/2002",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2002,
-"ementa": "Revoga Portaria IAP nº 051, de 14 de março de 2001.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"pesca": ""
-}
-},
-{
-"arquivo": "portaria-iap-183-2003",
-"norma": "Portaria IAP nº 183/2003",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2003,
-"ementa": "Revoga Portarias IAP n° 097/2003, nº 098/2003, nº 099/2003 e nº 100/2003.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"reservatorio": "",
-"zoneamento": ""
 }
 },
 {
@@ -20340,18 +17464,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-208-2019",
-"norma": "Portaria IAP nº 208/2019",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2019,
-"ementa": "Revogar os efeitos da Portaria IAP nº 11/2016.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-21-2012",
 "norma": "Portaria IAP nº 21/2012",
 "tipo": "portaria",
@@ -20588,21 +17700,6 @@ window.CATALOGO_NORMAS = [
 "uso de resíduos para fins agrícolas": "art2_cpt_inc29",
 "revogado": "art9",
 "anexo-pendente": "anexo1"
-}
-},
-{
-"arquivo": "portaria-iap-215-2011",
-"norma": "Portaria IAP nº 215/2011",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2011,
-"ementa": "Substituir o anexo III da Portaria IAP 005/2002, estabelece limites da represa Capivari",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"reservatorio": "",
-"zoneamento": ""
 }
 },
 {
@@ -21074,18 +18171,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-238-2014",
-"norma": "Portaria IAP nº 238/2014",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2014,
-"ementa": "Revoga os efeitos da Portaria IAP nº 19, de 21 de janeiro de 2014.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-239-2010",
 "norma": "Portaria IAP nº 239/2010",
 "tipo": "portaria",
@@ -21258,18 +18343,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "fiscalizacao": ""
 }
-},
-{
-"arquivo": "portaria-iap-247-2015",
-"norma": "Portaria IAP nº 247/2015",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2015,
-"ementa": "Torna sem efeito a Portaria IAP nº 223/2015.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iap-248-2011",
@@ -21582,18 +18655,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-262-2013",
-"norma": "Portaria IAP nº 262/2013",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2013,
-"ementa": "Revoga os efeitos da Portaria IAP nº 75/2013.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-263-1998",
 "norma": "Portaria IAP nº 263/1998",
 "tipo": "portaria",
@@ -21669,18 +18730,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-27-2017",
-"norma": "Portaria IAP nº 27/2017",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2017,
-"ementa": "Revoga a alínea relativa à Assessoria Técnica no Anexo Único da Portaria IAP nº 171/2016.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-279-2013",
 "norma": "Portaria IAP nº 279/2013",
 "tipo": "portaria",
@@ -21722,30 +18771,6 @@ window.CATALOGO_NORMAS = [
 "fertilizante": "",
 "licenciamento-ambiental": ""
 }
-},
-{
-"arquivo": "portaria-iap-280-2013",
-"norma": "Portaria IAP nº 280/2013",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2013,
-"ementa": "Acrescenta parágrafo à Portaria IAP nº 187/2013.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "portaria-iap-281-2019",
-"norma": "Portaria IAP nº 281/2019",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2019,
-"ementa": "Revogar os efeitos da Portaria IAP no 262",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iap-29-2006",
@@ -21804,21 +18829,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "plantio-florestal": ""
-}
-},
-{
-"arquivo": "portaria-iap-30-2012",
-"norma": "Portaria IAP nº 30/2012",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2012,
-"ementa": "Substitui o Anexo I da Portaria IAP nº 21/2012, sobre locais de armazenamento temporário de agrotóxicos proibidos.",
-"situacao": "revogada",
-"apelidos": [],
-"temas": {
-"agrotoxico": "",
-"armazenamento-temporario": ""
 }
 },
 {
@@ -21969,36 +18979,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-33-2011",
-"norma": "Portaria IAP nº 33/2011",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2011,
-"ementa": "Súmula: Suspende Portarias n0s: 210/08; 211/08 e 212/08 e da outras Providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"fiscalizacao": "",
-"multa": "",
-"processo-administrativo": ""
-}
-},
-{
-"arquivo": "portaria-iap-34-2005",
-"norma": "Portaria IAP nº 34/2005",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2005,
-"ementa": "Altera a Portaria 233/2004.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"reserva-legal": ""
-}
-},
-{
 "arquivo": "portaria-iap-34-2011",
 "norma": "Portaria IAP nº 34/2011",
 "tipo": "portaria",
@@ -22103,18 +19083,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-4-2003",
-"norma": "Portaria IAP nº 4/2003",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2003,
-"ementa": "Revoga a Portaria IAP nº 183/1999, que extinguiu o Escritório Regional de Curitiba.",
-"situacao": "revogada",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-4-2006",
 "norma": "Portaria IAP nº 4/2006",
 "tipo": "portaria",
@@ -22174,18 +19142,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "licenciamento-ambiental": ""
 }
-},
-{
-"arquivo": "portaria-iap-42-2004",
-"norma": "Portaria IAP nº 42/2004",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2004,
-"ementa": "Revoga Portaria IAP n° 076/2003, seus efeitos cessados a partir de 06/02/2004.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iap-43-2003",
@@ -22285,18 +19241,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-46-2019",
-"norma": "Portaria IAP nº 46/2019",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2019,
-"ementa": "Tornar sem efeito a Portaria N. 305 de 18 de dezembro 2018.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-47-2006",
 "norma": "Portaria IAP nº 47/2006",
 "tipo": "portaria",
@@ -22352,18 +19296,6 @@ window.CATALOGO_NORMAS = [
 "especie-ameacada": "",
 "semente": ""
 }
-},
-{
-"arquivo": "portaria-iap-49-2002",
-"norma": "Portaria IAP nº 49/2002",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2002,
-"ementa": "Revoga Portaria IAP nº 037/2001.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iap-49-2004",
@@ -22473,21 +19405,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-51-2014",
-"norma": "Portaria IAP nº 51/2014",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2014,
-"ementa": "Substitui o mapa de zoneamento do entorno dos reservatórios das UHEs Canoas I e II.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"reservatorio": "",
-"zoneamento": ""
-}
-},
-{
 "arquivo": "portaria-iap-52-2003",
 "norma": "Portaria IAP nº 52/2003",
 "tipo": "portaria",
@@ -22561,18 +19478,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-55-2002",
-"norma": "Portaria IAP nº 55/2002",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2002,
-"ementa": "Revoga Portaria IAP nº 048, de 21 de março de 2002 e Portaria IAP nº 052, de 27 de março de 2002.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-55-2004",
 "norma": "Portaria IAP nº 55/2004",
 "tipo": "portaria",
@@ -22633,18 +19538,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-57-2006",
-"norma": "Portaria IAP nº 57/2006",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2006,
-"ementa": "Acrescenta um membro à comissão de sindicância instituída pela Portaria IAP nº 53/2006.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-57-2010",
 "norma": "Portaria IAP nº 57/2010",
 "tipo": "portaria",
@@ -22656,20 +19549,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "fiscalizacao": ""
-}
-},
-{
-"arquivo": "portaria-iap-59-2009",
-"norma": "Portaria IAP nº 59/2009",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2009,
-"ementa": "Altera e acresce dispositivos à Portaria IAP nº 166, de 26 de setembro de 2008, que dispõe sobre conceitos e a documentação necessária para instrução dos procedimentos administrativos das diversas modalidades de licenciamentos ambientais.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"licenciamento-ambiental": ""
 }
 },
 {
@@ -22713,20 +19592,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-60-2007",
-"norma": "Portaria IAP nº 60/2007",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2007,
-"ementa": "Exclui da tabela ANEXO II da Portaria IAP nº 096/96 - Categorias para Cadastramento junto ao SERFLOR .",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"serflor": ""
-}
-},
-{
 "arquivo": "portaria-iap-60-2008",
 "norma": "Portaria IAP nº 60/2008",
 "tipo": "portaria",
@@ -22739,18 +19604,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "area-umida": ""
 }
-},
-{
-"arquivo": "portaria-iap-60-2009",
-"norma": "Portaria IAP nº 60/2009",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2009,
-"ementa": "Revoga os dispositivos e efeitos da Portaria IAP nº 154/2003.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iap-60-2019",
@@ -22850,22 +19703,6 @@ window.CATALOGO_NORMAS = [
 "autorizacao-florestal": "",
 "especie-ameacada": "",
 "supressao-vegetacao": ""
-}
-},
-{
-"arquivo": "portaria-iap-63-2012",
-"norma": "Portaria IAP nº 63/2012",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2012,
-"ementa": "Substitui o Anexo I da Portaria IAP nº 21/2012 e revoga a Portaria IAP nº 30/2012.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"agrotoxico": "",
-"armazenamento-temporario": "",
-"licenciamento-ambiental": ""
 }
 },
 {
@@ -23292,18 +20129,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iap-85-2006",
-"norma": "Portaria IAP nº 85/2006",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2006,
-"ementa": "Torna sem efeito a Portaria IAP nº 80/2006.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iap-85-2009",
 "norma": "Portaria IAP nº 85/2009",
 "tipo": "portaria",
@@ -23390,20 +20215,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
-}
-},
-{
-"arquivo": "portaria-iap-89-2005",
-"norma": "Portaria IAP nº 89/2005",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2005,
-"ementa": "Revoga a Portaria n° 202, de 01 de outubro de 2004 que proíbe por tempo indeterminado uso da água do Rio São João.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"recursos-hidricos": ""
 }
 },
 {
@@ -23594,20 +20405,6 @@ window.CATALOGO_NORMAS = [
 "reserva-legal": "",
 "sicar": "",
 "redacao-alterada": "art12_cpt"
-}
-},
-{
-"arquivo": "portaria-iap-97-2016",
-"norma": "Portaria IAP nº 97/2016",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
-"ano": 2016,
-"ementa": "Revoga seis portarias do IAP, incluindo normas sobre pesca profissional e amadora.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"pesca": ""
 }
 },
 {
@@ -23827,18 +20624,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2023,
 "ementa": "Critérios de enquadramento de infrações e multas por entrega irregular de embalagens de agrotóxicos (ementa descritiva do conversor).",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "portaria-iat-117-2021",
-"norma": "Portaria IAT nº 117/2021",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2021,
-"ementa": "Tornar sem efeito a Portaria IAP n 16, de 30 de janeiro de 2019.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -24250,35 +21035,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iat-16-2020",
-"norma": "Portaria IAT nº 16/2020",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2020,
-"ementa": "Suspender a Portaria IAP nº 303, de 11 de dezembro de 2019, publicada no DIOE 10.583 em 12 de dezembro de 2019",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"licenciamento-ambiental": ""
-}
-},
-{
-"arquivo": "portaria-iat-160-2026",
-"norma": "Portaria IAT nº 160/2026",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2026,
-"ementa": "Revoga três itens sobre usos permitidos no entorno do reservatório da UHE Chavantes.",
-"situacao": "revogada",
-"apelidos": [],
-"temas": {
-"reservatorio": "",
-"zoneamento": ""
-}
-},
-{
 "arquivo": "portaria-iat-162-2025",
 "norma": "Portaria IAT nº 162/2025",
 "tipo": "portaria",
@@ -24465,21 +21221,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iat-186-2022",
-"norma": "Portaria IAT nº 186/2022",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2022,
-"ementa": "Altera dispositivos do Cadastro Estadual de Unidades de Conservação e revoga disposições da Portaria IAP nº 263/1998.",
-"situacao": "revogada",
-"apelidos": [],
-"temas": {
-"icms-ecologico": "",
-"unidade-conservacao": ""
-}
-},
-{
 "arquivo": "portaria-iat-189-2020",
 "norma": "Portaria IAT nº 189/2020",
 "tipo": "portaria",
@@ -24492,18 +21233,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "pesca": ""
 }
-},
-{
-"arquivo": "portaria-iat-189-2024",
-"norma": "Portaria IAT nº 189/2024",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2024,
-"ementa": "Exclui servidor da Portaria IAT nº 340/2023 e revoga a Portaria IAT nº 184/2024.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iat-194-2022",
@@ -24589,21 +21318,6 @@ window.CATALOGO_NORMAS = [
 "compensacao": "",
 "impacto-ambiental": "",
 "unidade-conservacao": ""
-}
-},
-{
-"arquivo": "portaria-iat-20-2022",
-"norma": "Portaria IAT nº 20/2022",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2022,
-"ementa": "Revoga a Portaria IAT nº 61/2021 e restabelece os usos permissíveis nos trechos paranaenses do Rio São João.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"outorga": "",
-"recursos-hidricos": ""
 }
 },
 {
@@ -24710,21 +21424,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iat-204-2022",
-"norma": "Portaria IAT nº 204/2022",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2022,
-"ementa": "Inclui critérios de uso e cobertura da terra no cálculo do índice de qualidade ambiental de mananciais.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"icms-ecologico": "",
-"manancial": ""
-}
-},
-{
 "arquivo": "portaria-iat-204-2024",
 "norma": "Portaria IAT nº 204/2024",
 "tipo": "portaria",
@@ -24815,21 +21514,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iat-217-2022",
-"norma": "Portaria IAT nº 217/2022",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2022,
-"ementa": "Inclui regra decorrente de decisão judicial no licenciamento de queimadas controladas de cana-de-açúcar.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"licenciamento-ambiental": "",
-"queima-controlada": ""
-}
-},
-{
 "arquivo": "portaria-iat-221-2020",
 "norma": "Portaria IAT nº 221/2020",
 "tipo": "portaria",
@@ -24883,21 +21567,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "portaria-iat-225-2020",
-"norma": "Portaria IAT nº 225/2020",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2020,
-"ementa": "Altera a vigência da suspensão da queima controlada da cana-de-açúcar e disciplina o cancelamento de autos de infração.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"fiscalizacao": "",
-"queima-controlada": ""
-}
-},
-{
 "arquivo": "portaria-iat-225-2022",
 "norma": "Portaria IAT nº 225/2022",
 "tipo": "portaria",
@@ -24908,21 +21577,6 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
-},
-{
-"arquivo": "portaria-iat-226-2022",
-"norma": "Portaria IAT nº 226/2022",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2022,
-"ementa": "Altera o prazo máximo de outorga de direito de uso de recursos hídricos para concessionárias de serviços públicos.",
-"situacao": "revogada",
-"apelidos": [],
-"temas": {
-"outorga": "",
-"recursos-hidricos": ""
-}
 },
 {
 "arquivo": "portaria-iat-229-2021",
@@ -25042,30 +21696,6 @@ window.CATALOGO_NORMAS = [
 "agrotoxico": "",
 "logistica-reversa": ""
 }
-},
-{
-"arquivo": "portaria-iat-234-2022",
-"norma": "Portaria IAT nº 234/2022",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2022,
-"ementa": "Revogar as Portarias IAT n. 099 e 356 de 2020.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "portaria-iat-236-2022",
-"norma": "Portaria IAT nº 236/2022",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2022,
-"ementa": "Revoga a Portaria IAT nº 229/2022.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iat-238-2024",
@@ -25354,18 +21984,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iat-259-2021",
-"norma": "Portaria IAT nº 259/2021",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2021,
-"ementa": "Revoga a Portaria IAT n 21 de 2021.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iat-259-2023",
 "norma": "Portaria IAT nº 259/2023",
 "tipo": "portaria",
@@ -25378,18 +21996,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "especie-exotica-invasora": ""
 }
-},
-{
-"arquivo": "portaria-iat-260-2021",
-"norma": "Portaria IAT nº 260/2021",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2021,
-"ementa": "Revoga a Portaria IAT n 22 de 2021.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "portaria-iat-261-2023",
@@ -25405,20 +22011,6 @@ window.CATALOGO_NORMAS = [
 "pacuera": "",
 "reservatorio": "",
 "zoneamento": ""
-}
-},
-{
-"arquivo": "portaria-iat-262-2025",
-"norma": "Portaria IAT nº 262/2025",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2025,
-"ementa": "Revoga as Portarias IAT nº 270/2024, 271/2024 e 290/2024.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"unidade-conservacao": ""
 }
 },
 {
@@ -25470,21 +22062,6 @@ window.CATALOGO_NORMAS = [
 "dissipadores de energia": "art2_cpt_inc3",
 "estruturas de fomentação de dissipação de energia": "art2_cpt_inc4",
 "emissários": "art2_cpt_inc5"
-}
-},
-{
-"arquivo": "portaria-iat-266-2026",
-"norma": "Portaria IAT nº 266/2026",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2026,
-"ementa": "Suspende a Portaria IAT nº 257/2023 até finalização do processo de revisão definido na Portaria nº 265/2026",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"especie-exotica-invasora": "",
-"silvicultura": ""
 }
 },
 {
@@ -25586,20 +22163,6 @@ window.CATALOGO_NORMAS = [
 "autorizacao-ambiental": "",
 "fauna": "",
 "licenciamento-ambiental": ""
-}
-},
-{
-"arquivo": "portaria-iat-28-2025",
-"norma": "Portaria IAT nº 28/2025",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2025,
-"ementa": "Retifica os Anexos I, II e III da Portaria IAT nº 615/2024, relativos ao programa Investe Parques.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"unidade-conservacao": ""
 }
 },
 {
@@ -26177,18 +22740,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "portaria-iat-354-2025",
-"norma": "Portaria IAT nº 354/2025",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2025,
-"ementa": "Revoga a Portaria IAT nº 130/2024.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "portaria-iat-360-2024",
 "norma": "Portaria IAT nº 360/2024",
 "tipo": "portaria",
@@ -26397,21 +22948,6 @@ window.CATALOGO_NORMAS = [
 "anuencia": "",
 "unidade-conservacao": "",
 "reforma simples": "art2_cpt_inc1"
-}
-},
-{
-"arquivo": "portaria-iat-382-2026",
-"norma": "Portaria IAT nº 382/2026",
-"tipo": "portaria",
-"esfera": "estadual",
-"orgao": "Instituto Água e Terra – IAT",
-"ano": 2026,
-"ementa": "Revoga a Portaria IAP nº 230/2004 e a Portaria IAT nº 160/2026.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"reservatorio": "",
-"zoneamento": ""
 }
 },
 {
@@ -26635,25 +23171,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "portaria-ibama-27-2026",
-"norma": "Portaria Ibama nº 27/2026",
-"tipo": "portaria",
-"esfera": "federal",
-"orgao": "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
-"ano": 2026,
-"ementa": "Altera a Portaria Ibama, nº 95, de 19 de abril de 2023.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"ctf": "",
-"tcfa": "",
-"taxa-ambiental": "",
-"cooperacao-institucional": "",
-"sisnama": "",
-"informacao-pessoal": ""
-}
-},
-{
 "arquivo": "portaria-ibama-73-2025",
 "norma": "Portaria Ibama nº 73/2025",
 "tipo": "portaria",
@@ -26664,25 +23181,6 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
-},
-{
-"arquivo": "portaria-ibama-95-2023",
-"norma": "Portaria Ibama nº 95/2023",
-"tipo": "portaria",
-"esfera": "federal",
-"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
-"ano": 2023,
-"ementa": "Estabelece a utilização de procedimento operacional padrão para emissão de Acordo de Cooperação Técnica (ACT) referente à gestão integrada do Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais (CTF/APP) e cadastros técnicos distrital e estaduais, incluindo os procedimentos para recolhimento da Taxa de Controle e Fiscalização Ambiental (TCFA) e das Taxas de Fiscalização Ambiental (TFA) do Distrito Federal e dos estados.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"ctf": "",
-"tcfa": "",
-"taxa-ambiental": "",
-"cooperacao-institucional": "",
-"sisnama": "",
-"informacao-pessoal": ""
-}
 },
 {
 "arquivo": "portaria-interministerial-60-2015",
@@ -27449,29 +23947,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "resolucao-cema-72-2009",
-"norma": "Resolução CEMA nº 72/2009",
-"tipo": "resolucao",
-"esfera": "estadual",
-"orgao": "Conselho Estadual do Meio Ambiente – CEMA/PR",
-"ano": 2009,
-"ementa": "Re-ratificação da Resolução CEMA nº. 070/2009, que dispõe sobre o licenciamento ambiental para Empreendimentos Industriais, haja vista revisão do texto de alguns dos artigos da referida norma.",
-"situacao": "revogada",
-"apelidos": [],
-"temas": {
-"carvao-vegetal": "",
-"industria": "",
-"industria-alimenticia": "",
-"laticinio": "",
-"licenca-instalacao": "",
-"licenca-operacao": "",
-"licenca-previa": "",
-"licenciamento-monofasico": "",
-"regularizacao": "",
-"reserva-legal": ""
-}
-},
-{
 "arquivo": "resolucao-cema-76-2009",
 "norma": "Resolução CEMA nº 76/2009",
 "tipo": "resolucao",
@@ -28024,18 +24499,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "resolucao-conama-11-1986",
-"norma": "Resolução CONAMA nº 11/1986",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 1986,
-"ementa": "Dispõe sobre alterações na Resolução no 1/86",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "resolucao-conama-11-1989",
 "norma": "Resolução CONAMA nº 11/1989",
 "tipo": "resolucao",
@@ -28368,42 +24831,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1998,
 "ementa": "Dispõe sobre limites de emissão de material particulado para veículo leve comercial e limite máximo de ruído emitido por veículos com características especiais para uso fora de estradas.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "resolucao-conama-244-1998",
-"norma": "Resolução CONAMA nº 244/1998",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 1998,
-"ementa": "Exclui item do anexo 10 da Resolução CONAMA nº 23, de 12 de dezembro de 1996",
-"situacao": "revogada",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "resolucao-conama-268-2000",
-"norma": "Resolução CONAMA nº 268/2000",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2000,
-"ementa": "Estabelece método alternativo para monitoramento de ruído de motociclo.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "resolucao-conama-27-1986",
-"norma": "Resolução CONAMA nº 27/1986",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 1986,
-"ementa": "Dispõe sobre a execução de procedimentos administrativos visando a inclusão de Reserva Ecológica do IBGE na ARIE Capetinga – Taquara no Distrito Federal.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -28747,30 +25174,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "resolucao-conama-319-2002",
-"norma": "Resolução CONAMA nº 319/2002",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2002,
-"ementa": "Dá nova redação a dispositivos da Resolução CONAMA nº 273/00, de 29 de novembro de 2000, que dispõe sobre a prevenção e controle da poluição em postos de combustíveis e serviços.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "resolucao-conama-348-2004",
-"norma": "Resolução CONAMA nº 348/2004",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2004,
-"ementa": "Altera a Resolução CONAMA nº 307, de 5 de julho de 2002, incluindo o amianto na classe de resíduos perigosos.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "resolucao-conama-357-2005",
 "norma": "Resolução CONAMA nº 357/2005",
 "tipo": "resolucao",
@@ -29002,18 +25405,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "resolucao-conama-370-2006",
-"norma": "Resolução CONAMA nº 370/2006",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2006,
-"ementa": "Prorroga o prazo para complementação das condições e padrões de lançamento de efluentes, previsto no art. 44 da Resolução nº 357, de 17 de março de 2005.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "resolucao-conama-375-2006",
 "norma": "Resolução CONAMA nº 375/2006",
 "tipo": "resolucao",
@@ -29177,18 +25568,6 @@ window.CATALOGO_NORMAS = [
 "regularizacao": "",
 "certidao-municipal": ""
 }
-},
-{
-"arquivo": "resolucao-conama-386-2006",
-"norma": "Resolução CONAMA nº 386/2006",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2006,
-"ementa": "Altera o art. 18 da Resolução CONAMA nº 316, de 29 de outubro de 2002.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "resolucao-conama-388-2007",
@@ -29395,18 +25774,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "resolucao-conama-402-2008",
-"norma": "Resolução CONAMA nº 402/2008",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2008,
-"ementa": "Altera os artigos 11 e 12 da Resolução nº 335, de 3 de abril de 2003.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "resolucao-conama-403-2008",
 "norma": "Resolução CONAMA nº 403/2008",
 "tipo": "resolucao",
@@ -29433,42 +25800,6 @@ window.CATALOGO_NORMAS = [
 "residuo-solido-urbano": "",
 "licenciamento-monofasico": ""
 }
-},
-{
-"arquivo": "resolucao-conama-407-2009",
-"norma": "Resolução CONAMA nº 407/2009",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2009,
-"ementa": "Dispõe sobre a revogação da Resolução CONAMA nº 400, de 29 de agosto de 2008.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "resolucao-conama-409-2009",
-"norma": "Resolução CONAMA nº 409/2009",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2009,
-"ementa": "Revoga a Resolução nº 408, de 14 de abril de 2009, em face da Decisão judicial liminar monocrática proferida pelo Tribunal Regional Federal da 4ª Região no Mandado de Segurança nº 2009.04.00.010675-9/PR.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "resolucao-conama-410-2009",
-"norma": "Resolução CONAMA nº 410/2009",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2009,
-"ementa": "Prorroga o prazo para complementação das condições e padrões de lançamento de efluentes, previsto no art. 44 da Resolução nº 357, de 17 de março de 2005, e no art. 3º da Resolução nº 397, de 3 de abril de 2008.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "resolucao-conama-411-2009",
@@ -29700,18 +26031,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "resolucao-conama-424-2010",
-"norma": "Resolução CONAMA nº 424/2010",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2010,
-"ementa": "Revoga o parágrafo único do art. 16 da Resolução CONAMA nº 401/2008.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "resolucao-conama-425-2010",
 "norma": "Resolução CONAMA nº 425/2010",
 "tipo": "resolucao",
@@ -29827,18 +26146,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "resolucao-conama-431-2011",
-"norma": "Resolução CONAMA nº 431/2011",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2011,
-"ementa": "Altera o art. 3º da Resolução nº 307, de 5 de julho de 2002, do Conselho Nacional do Meio Ambiente-CONAMA, estabelecendo nova classificação para o gesso.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "resolucao-conama-432-2011",
 "norma": "Resolução CONAMA nº 432/2011",
 "tipo": "resolucao",
@@ -29908,30 +26215,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "resolucao-conama-448-2012",
-"norma": "Resolução CONAMA nº 448/2012",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2012,
-"ementa": "Altera os arts. 2º, 4º, 5º, 6º, 8º, 9º, 10 e 11 da Resolução nº 307, de 5 de julho de 2002, do Conselho Nacional do Meio Ambiente- CONAMA.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "resolucao-conama-450-2012",
-"norma": "Resolução CONAMA nº 450/2012",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2012,
-"ementa": "Altera os arts. 9º, 16, 19, 20, 21 e 22, e acrescenta o art. 24-A à Resolução nº 362, de 23 de junho de 2005, do Conselho Nacional do Meio Ambiente-CONAMA, que dispõe sobre recolhimento, coleta e destinação final de óleo lubrificante usado ou contaminado.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "resolucao-conama-451-2012",
 "norma": "Resolução CONAMA nº 451/2012",
 "tipo": "resolucao",
@@ -29995,18 +26278,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "resolucao-conama-456-2013",
-"norma": "Resolução CONAMA nº 456/2013",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2013,
-"ementa": "Corrige a Tabela I do Anexo da Resolução Conama n. 432, de 13 de julho de 2011.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "resolucao-conama-458-2013",
 "norma": "Resolução CONAMA nº 458/2013",
 "tipo": "resolucao",
@@ -30031,30 +26302,6 @@ window.CATALOGO_NORMAS = [
 "uso alternativo do solo": "art2_cpt_inc6",
 "empreendimentos de infraestrutura": "art2_cpt_inc7"
 }
-},
-{
-"arquivo": "resolucao-conama-459-2013",
-"norma": "Resolução CONAMA nº 459/2013",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2013,
-"ementa": "Altera a Resolução nº 413, de 26 de junho de 2009, do Conselho Nacional do Meio Ambiente-CONAMA, que dispõe sobre o licenciamento ambiental da aquicultura, e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "resolucao-conama-460-2013",
-"norma": "Resolução CONAMA nº 460/2013",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2013,
-"ementa": "Altera a Resolução CONAMA nº 420, de 28 de dezembro de 2009, que dispõe sobre critérios e valores orientadores de qualidade do solo quanto à presença de substâncias químicas e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "resolucao-conama-462-2014",
@@ -30114,18 +26361,6 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
-"arquivo": "resolucao-conama-469-2015",
-"norma": "Resolução CONAMA nº 469/2015",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2015,
-"ementa": "Altera a Resolução CONAMA nº 307, de 05 de julho de 2002, que estabelece diretrizes, critérios e procedimentos para a gestão dos resíduos da construção civil.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "resolucao-conama-470-2015",
 "norma": "Resolução CONAMA nº 470/2015",
 "tipo": "resolucao",
@@ -30174,18 +26409,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "resolucao-conama-473-2015",
-"norma": "Resolução CONAMA nº 473/2015",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2015,
-"ementa": "Prorroga os prazos previstos no §2º do art. 1º e inciso III do art. 5º da Resolução nº 428, de 17 de dezembro de 2010, que dispõe no âmbito do licenciamento ambiental sobre a autorização do órgão responsável pela administração da Unidade de Conservação (UC), de que trata o § 3º do artigo 36 da Lei nº 9.985 de 18 de julho de 2000, bem como sobre a ciência do órgão responsável pela administração da UC no caso de licenciamento ambiental de empreendimentos não sujeitos a EIA-RIMA e dá outras providências.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "resolucao-conama-474-2016",
 "norma": "Resolução CONAMA nº 474/2016",
 "tipo": "resolucao",
@@ -30198,18 +26421,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "incluido": "art6_par1"
 }
-},
-{
-"arquivo": "resolucao-conama-480-2017",
-"norma": "Resolução CONAMA nº 480/2017",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2017,
-"ementa": "Reconhece a revogação das resoluções discriminadas neste ato.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "resolucao-conama-481-2017",
@@ -30270,42 +26481,6 @@ window.CATALOGO_NORMAS = [
 "queima controlada": "art2_cpt_inc18",
 "respondedor": "art2_cpt_inc19"
 }
-},
-{
-"arquivo": "resolucao-conama-484-2018",
-"norma": "Resolução CONAMA nº 484/2018",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2018,
-"ementa": "Altera a Resolução nº 474, de 6 de abril de 2016, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de coeficientes de rendimento volumétricos de madeira serrada.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "resolucao-conama-486-2018",
-"norma": "Resolução CONAMA nº 486/2018",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2018,
-"ementa": "Reconhece a revogação das resoluções discriminadas neste ato.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "resolucao-conama-488-2018",
-"norma": "Resolução CONAMA nº 488/2018",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2018,
-"ementa": "Reconhece a revogação da Resolução nº 341, de 25 de setembro de 2003, que dispõe sobre critérios para a caracterização de atividades ou empreendimentos turísticos sustentáveis como de interesse social para fins de ocupação de dunas originalmente desprovidas de vegetação, na Zona Costeira.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "resolucao-conama-490-2018",
@@ -30500,18 +26675,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "resolucao-conama-501-2021",
-"norma": "Resolução CONAMA nº 501/2021",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Ministério do Meio Ambiente/Conselho Nacional do Meio Ambiente",
-"ano": 2021,
-"ementa": "Altera a Resolução nº 382/2006, que estabelece os limites máximos de emissão de poluentes atmosféricos para fontes fixas.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
 "arquivo": "resolucao-conama-506-2024",
 "norma": "Resolução CONAMA nº 506/2024",
 "tipo": "resolucao",
@@ -30545,18 +26708,6 @@ window.CATALOGO_NORMAS = [
 "partículas totais em suspensão - pts": "art2_cpt_inc8",
 "índice de qualidade do ar - iqar": "art2_cpt_inc9"
 }
-},
-{
-"arquivo": "resolucao-conama-508-2025",
-"norma": "Resolução CONAMA nº 508/2025",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 2025,
-"ementa": "Dispõe sobre a alteração do art. 5º da Resolução Conama nº 428, de 17 de dezembro de 2010, que trata de ciência do órgão responsável pela administração da unidade de conservação.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
 },
 {
 "arquivo": "resolucao-conama-513-2026",
@@ -30765,18 +26916,6 @@ window.CATALOGO_NORMAS = [
 "orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
 "ano": 1987,
 "ementa": "Dispõe sobre a realização de Audiências Públicas no processo de licenciamento ambiental.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {}
-},
-{
-"arquivo": "resolucao-conama-9-1988",
-"norma": "Resolução CONAMA nº 9/1988",
-"tipo": "resolucao",
-"esfera": "federal",
-"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
-"ano": 1988,
-"ementa": "Dispõe sobre a alteração da Resolução nº 7/87.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
@@ -32255,21 +28394,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "resolucao-sema-16-2005",
-"norma": "Resolução SEMA nº 16/2005",
-"tipo": "resolucao",
-"esfera": "estadual",
-"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
-"ano": 2005,
-"ementa": "Alterar a Resolução 019/2004 - SEMA, que dispõe sobre o licenciamento ambiental de cemitérios",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"cemiterio": "",
-"licenciamento-ambiental": ""
-}
-},
-{
 "arquivo": "resolucao-sema-16-2006",
 "norma": "Resolução SEMA nº 16/2006",
 "tipo": "resolucao",
@@ -32540,21 +28664,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "resolucao-sema-25-2006",
-"norma": "Resolução SEMA nº 25/2006",
-"tipo": "resolucao",
-"esfera": "estadual",
-"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
-"ano": 2006,
-"ementa": "Revogar, em todos os seus efeitos, a [[resolucao-sema-14-2006|Resolução 014/06-SEMA de 29 de março de 2006]].",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"biomassa": "",
-"emissao-atmosferica": ""
-}
-},
-{
 "arquivo": "resolucao-sema-26-2003",
 "norma": "Resolução SEMA nº 26/2003",
 "tipo": "resolucao",
@@ -32787,20 +28896,6 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
-"arquivo": "resolucao-sema-33-2004",
-"norma": "Resolução SEMA nº 33/2004",
-"tipo": "resolucao",
-"esfera": "estadual",
-"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
-"ano": 2004,
-"ementa": "Altera a composição do grupo de trabalho sobre a empresa Vega do Sul S.A.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"fiscalizacao": ""
-}
-},
-{
 "arquivo": "resolucao-sema-33-2006",
 "norma": "Resolução SEMA nº 33/2006",
 "tipo": "resolucao",
@@ -32812,20 +28907,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "zona-costeira": ""
-}
-},
-{
-"arquivo": "resolucao-sema-34-2003",
-"norma": "Resolução SEMA nº 34/2003",
-"tipo": "resolucao",
-"esfera": "estadual",
-"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
-"ano": 2003,
-"ementa": "Inclui representante da OAB na Câmara Técnica da Auditoria Ambiental Compulsória.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"auditoria": ""
 }
 },
 {
@@ -32870,21 +28951,6 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "agrotoxico": "",
 "licenciamento-ambiental": ""
-}
-},
-{
-"arquivo": "resolucao-sema-35-2006",
-"norma": "Resolução SEMA nº 35/2006",
-"tipo": "resolucao",
-"esfera": "estadual",
-"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
-"ano": 2006,
-"ementa": "Revoga as Resoluções 024/2006 e 034/2006",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"autorizacao-florestal": "",
-"mata-atlantica": ""
 }
 },
 {
@@ -33036,21 +29102,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "residuo-solido": ""
-}
-},
-{
-"arquivo": "resolucao-sema-5-2001",
-"norma": "Resolução SEMA nº 5/2001",
-"tipo": "resolucao",
-"esfera": "estadual",
-"orgao": "Secretaria de Estado do Meio Ambiente e Recursos Hídricos – SEMA/PR",
-"ano": 2001,
-"ementa": "Empreendimentos Minerários dá nova redação aos artigos 116, 117, 119, 120 e 121 da Resolução SEMA n° 031/98, publicada no Diário Oficial do Estado n° 5.327, de 02 de setembro de 1998.",
-"situacao": "vigente",
-"apelidos": [],
-"temas": {
-"licenciamento-ambiental": "",
-"mineracao": ""
 }
 },
 {

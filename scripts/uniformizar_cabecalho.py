@@ -122,7 +122,7 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     aplicar = "--aplicar" in sys.argv
     arquivos = [a if os.path.isabs(a) or os.path.exists(a) else os.path.join(RAIZ, "normas", a) for a in args] \
-        or sorted(glob.glob(os.path.join(RAIZ, "normas", "*.md")))
+        or sorted(glob.glob(os.path.join(RAIZ, "normas", "*.md")) + glob.glob(os.path.join(RAIZ, "normas", "auxiliares", "*.md")))
     n = 0
     for f in arquivos:
         texto = open(f, encoding="utf-8").read()

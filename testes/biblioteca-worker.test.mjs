@@ -871,3 +871,18 @@ test('/api/especificar devolve as opções sem gerar vetor', async () => {
   assert.deepEqual(r.opcoes, ['loteamento', 'loteamento manancial']);
   assert.equal(chamadas.ai.length, 0);
 });
+
+// ── Normas auxiliares fora das buscas ──
+test('normas auxiliares (só alteram outras) ficam fora da busca simples, avançada e por sentido', async () => {
+  const chamadas = {};
+  const env = ambienteSentido({ chamadas, config: { normas: {}, sinonimos: {}, auxiliares: ['decreto-que-so-altera'] } });
+  await worker.fetch(new Request('https://biblioteca.test/api/buscar?q=efluentes&agrupar=norma'), env);
+  await worker.fetch(new Request('https://biblioteca.test/api/buscar?q=efluentes&modo=avancado&agrupar=norma'), env);
+  await worker.fetch(new Request('https://biblioteca.test/api/buscar?q=efluentes&modo=sentido'), env);
+  const consultas = chamadas.sql.filter((c) => /dispositivos_fts MATCH|FROM legislacoes l/.test(c.sql));
+  assert.ok(consultas.length >= 3);
+  for (const c of consultas) {
+    assert.match(c.sql, /l\.slug NOT IN \(SELECT value FROM json_each\(\?\)\)/);
+    assert.ok(c.args.includes(JSON.stringify(['decreto-que-so-altera'])));
+  }
+});

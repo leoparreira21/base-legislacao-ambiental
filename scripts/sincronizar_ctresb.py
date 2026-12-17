@@ -95,7 +95,7 @@ def main():
     paths = git('ls-tree', '-r', '--name-only', commit, *PREFIXES).splitlines()
     if not paths:
         raise ValueError('Recorte vazio; índice anterior preservado')
-    local = {path.stem for path in (ROOT/'normas').glob('*.md')}
+    local = {path.stem for path in [*(ROOT/'normas').glob('*.md'), *(ROOT/'normas'/'auxiliares').glob('*.md')]}
     docs, omitted, seen = [], [], set()
     for path in sorted(paths):
         if not path.endswith('.md'):

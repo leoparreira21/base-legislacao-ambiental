@@ -12,6 +12,7 @@ Regras principais:
 - Decisões de Leo sobre a busca por sentido: compare com as regras gerais de `consultas/regras-busca.md` e registre lá como regra geral ou exceção (na dúvida, pergunte). Equivalência vai em `consultas/sinonimos.json`; termo geral → específico, relacionados e exceções, em `consultas/hierarquia.json`.
 - Norma setorial nova (rege uma atividade específica): acrescente o âmbito dela em `consultas/ambitos.json`, senão o site de busca a trata como transversal.
 - Lei ou decreto ambiental novo que a regra de `consultas/normas-ambientais.json` não reconheça (confira `"ambiental": true` em `html/catalogo.js`): acrescente-o em `incluir`; lei ou decreto não ambiental reconhecido por engano vai em `excluir`.
+- Norma que só altera ou revoga outras (todos os artigos são alteração, revogação ou vigência) é **auxiliar**: rode `python scripts/classificar_normas.py --aplicar` (vai para `normas/auxiliares/`, sem tags). Auxiliares nunca aparecem nas buscas; veja README, "Normas diretoras, mistas e auxiliares".
 - Mensagem de commit: `norma: <arquivo> (nova | altera <arquivo> | revoga <arquivo>)`.
 
 ## Comportamento Adaptativo
