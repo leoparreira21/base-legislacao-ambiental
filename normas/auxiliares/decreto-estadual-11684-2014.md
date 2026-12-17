@@ -85,4 +85,4 @@ Fonte: portal Legislação Estadual do Paraná, Casa Civil (https://www.legislac
 
 - Convertido automaticamente pelo `scripts/conversor_sia/portal.py` (texto do portal, parser do `sia.py`).
 - Título no portal: "Decreto 11684 - 18 de Julho de 2014".
-- [[#art6_cpt|Art. 6º]]: revoga o [[decreto-estadual-11136-2014|Decreto 11.136/2014]] (fora da base). O [[#art4_cpt|art. 4º, caput]] começa com "Art. 4º" repetido no texto ("Art. 4º O art. 12 ..."), como no portal.
+- [[#art6_cpt|Art. 6º]]: revoga o [[decreto-estadual-11136-2014|Decreto 11.136/2014]]. O [[#art4_cpt|art. 4º, caput]] começa com "Art. 4º" repetido no texto ("Art. 4º O art. 12 ..."), como no portal.
