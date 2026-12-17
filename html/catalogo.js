@@ -15300,6 +15300,23 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-11-2016",
+"norma": "Portaria IAP nº 11/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "DETERMINAR a suspensão da Licença de Operação",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"interdicao": "",
+"licenca-operacao": "",
+"residuo-servico-saude": "",
+"suspensao-licenca": ""
+}
+},
+{
 "arquivo": "portaria-iap-110-2007",
 "norma": "Portaria IAP nº 110/2007",
 "tipo": "portaria",
@@ -15358,6 +15375,21 @@ window.CATALOGO_NORMAS = [
 "auditoria": "",
 "licenciamento-ambiental": "",
 "renovacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-111-2016",
+"norma": "Portaria IAP nº 111/2016",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2016,
+"ementa": "Cancelar a pedido da empresa a Licença de Operação",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"cancelamento-licenca": "",
+"licenca-operacao": ""
 }
 },
 {
@@ -15545,6 +15577,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-118-2015",
+"norma": "Portaria IAP nº 118/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Designar a servidora RITA DE CASSIA LOPES DA SILVA,",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-iap-119-1996",
 "norma": "Portaria IAP nº 119/1996",
 "tipo": "portaria",
@@ -15661,6 +15705,18 @@ window.CATALOGO_NORMAS = [
 "aterro-sanitario": "",
 "residuo-solido": ""
 }
+},
+{
+"arquivo": "portaria-iap-123-2015",
+"norma": "Portaria IAP nº 123/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Designar o servidor JOSÉ PEREIRA PADILHA,",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-iap-124-2001",
@@ -16253,6 +16309,24 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-154-2014",
+"norma": "Portaria IAP nº 154/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Suspender as Licenças e Autorizações Ambientais",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"destinacao-final": "",
+"residuo-industrial": "",
+"residuo-solido": "",
+"suspensao-licenca": "",
+"transporte-residuos": ""
+}
+},
+{
 "arquivo": "portaria-iap-156-2006",
 "norma": "Portaria IAP nº 156/2006",
 "tipo": "portaria",
@@ -16400,6 +16474,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-16-2019",
+"norma": "Portaria IAP nº 16/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Afastar a servidora [nome omitido].",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-iap-160-2008",
 "norma": "Portaria IAP nº 160/2008",
 "tipo": "portaria",
@@ -16425,6 +16511,46 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iap-161-2005",
+"norma": "Portaria IAP nº 161/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Designar o servidor RENE GUGELMIN JUNIOR.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-162-2005",
+"norma": "Portaria IAP nº 162/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Designar o servidor JOSMARI MULLER BERALDO.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "portaria-iap-162-2013",
+"norma": "Portaria IAP nº 162/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Suspender a Licença de Operação",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"interdicao": "",
+"licenca-operacao": "",
+"suspensao-licenca": ""
 }
 },
 {
@@ -16860,6 +16986,31 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-187-2013",
+"norma": "Portaria IAP nº 187/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Unidades de Transbordo de Resíduos Sólidos Urbanos Não Perigosos.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"destinacao-final": "",
+"licenca-instalacao": "",
+"licenca-operacao": "",
+"licenciamento-ambiental": "",
+"residuo-nao-perigoso": "",
+"residuo-solido-urbano": "",
+"transbordo-residuos": "",
+"fonte de poluição": "art2_cpt_inc1",
+"licenciamento ambiental": "art2_cpt_inc2",
+"licença ambiental": "art2_cpt_inc3",
+"unidade de transbordo de resíduos sólidos urbanos não perigosos": "art2_cpt_inc4",
+"incluido": "art12_par2"
+}
+},
+{
 "arquivo": "portaria-iap-187-2015",
 "norma": "Portaria IAP nº 187/2015",
 "tipo": "portaria",
@@ -16912,6 +17063,20 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "temas": {
 "autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-19-2014",
+"norma": "Portaria IAP nº 19/2014",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2014,
+"ementa": "Interdita a empresa CENTRO NORTE SOLUÇÕES AMBIENTAIS LTDA, situada no município de Jardim Alegre/PR.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"interdicao": ""
 }
 },
 {
@@ -17314,6 +17479,25 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-202-2004",
+"norma": "Portaria IAP nº 202/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Revoga Portaria IAP nº 169, de 13 de agosto de 2004 e proíbe por tempo indeterminado uso da água do Rio São João",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"abastecimento": "",
+"acidente-ambiental": "",
+"aquicultura": "",
+"irrigacao": "",
+"pesca": "",
+"qualidade-da-agua": ""
+}
+},
+{
 "arquivo": "portaria-iap-203-2006",
 "norma": "Portaria IAP nº 203/2006",
 "tipo": "portaria",
@@ -17613,6 +17797,23 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-212-2008",
+"norma": "Portaria IAP nº 212/2008",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2008,
+"ementa": "Institui os Colegiados de Julgamento de Infrações Administrativas Ambientais, a Câmara de Avaliação de Projetos e Planos de Aplicação de Conversão de Multa e dá outras providências",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"auto-infracao": "",
+"conversao-multa": "",
+"infracao-ambiental": "",
+"multa": ""
+}
+},
+{
 "arquivo": "portaria-iap-212-2013",
 "norma": "Portaria IAP nº 212/2013",
 "tipo": "portaria",
@@ -17865,6 +18066,18 @@ window.CATALOGO_NORMAS = [
 "autorizacao-florestal": "",
 "supressao-vegetacao": ""
 }
+},
+{
+"arquivo": "portaria-iap-223-2015",
+"norma": "Portaria IAP nº 223/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Designar o servidor ERIBERTO ANSELMO KAGHOFER",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-iap-224-2004",
@@ -18157,6 +18370,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-235-2017",
+"norma": "Portaria IAP nº 235/2017",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2017,
+"ementa": "PORTARIA GABINETE",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"estudo-impacto-ambiental": "",
+"licenciamento-ambiental": "",
+"mineracao": ""
+}
+},
+{
 "arquivo": "portaria-iap-237-2016",
 "norma": "Portaria IAP nº 237/2016",
 "tipo": "portaria",
@@ -18230,6 +18459,21 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "unidade-conservacao": "",
 "voluntariado": ""
+}
+},
+{
+"arquivo": "portaria-iap-242-2011",
+"norma": "Portaria IAP nº 242/2011",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2011,
+"ementa": "Portaria de pesca - piracema",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"defeso": "",
+"pesca": ""
 }
 },
 {
@@ -18655,6 +18899,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-262-2019",
+"norma": "Portaria IAP nº 262/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Designar os servidores abaixo, sob a coordenação do primeiro, para compor Comissão Técnica Multidisciplinar com objetivo de análise do Estudo e respectivo Relatório de Impacto Ambiental-EIA/RIMA",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"estudo-impacto-ambiental": "",
+"licenciamento-ambiental": "",
+"porto": ""
+}
+},
+{
 "arquivo": "portaria-iap-263-1998",
 "norma": "Portaria IAP nº 263/1998",
 "tipo": "portaria",
@@ -18873,6 +19133,22 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iap-306-2018",
+"norma": "Portaria IAP nº 306/2018",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2018,
+"ementa": "PORTARIA GABINETE",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"apa": "",
+"conselho-consultivo": "",
+"unidade-conservacao": ""
+}
 },
 {
 "arquivo": "portaria-iap-308-2018",
@@ -19130,6 +19406,22 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-41-2004",
+"norma": "Portaria IAP nº 41/2004",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2004,
+"ementa": "Cria o Conselho Consultivo do Parque Estadual de Vila Velha e revoga a Portaria IAP n° 038/2004. PORTARIA IAP Nº 178, DE 31 DE AGOSTO DE 2004 - Altera a Portaria IAP n° 041/04, incluindo a MINEROPAR no Conselho Consultivo do Parque Estadual de Vila Velha.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"conselho-consultivo": "",
+"unidade-conservacao": "",
+"incluido": "art2_cpt_inc18"
+}
+},
+{
 "arquivo": "portaria-iap-42-2003",
 "norma": "Portaria IAP nº 42/2003",
 "tipo": "portaria",
@@ -19269,6 +19561,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-48-2002",
+"norma": "Portaria IAP nº 48/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Concede a MAURO SCHARNIK, LICENÇA SEM VENCIMENTO, pelo período de 01 (um) ano, a contar de 15 de abril de 2002.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-iap-48-2004",
 "norma": "Portaria IAP nº 48/2004",
 "tipo": "portaria",
@@ -19385,6 +19689,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-51-2001",
+"norma": "Portaria IAP nº 51/2001",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2001,
+"ementa": "Designa Jean Carlos Helferich, para a Comissão De Avaliação e Inservibilidade dos veículos do IAP, substituindo Natalício Erminio Rosa, conforme Portaria IAP nº 064/1999.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-iap-51-2010",
 "norma": "Portaria IAP nº 51/2010",
 "tipo": "portaria",
@@ -19403,6 +19719,18 @@ window.CATALOGO_NORMAS = [
 "prazo": "",
 "renovacao": ""
 }
+},
+{
+"arquivo": "portaria-iap-52-2002",
+"norma": "Portaria IAP nº 52/2002",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2002,
+"ementa": "Concede a Alaor Gomes Pinheiro, Licença sem Vencimento, pelo período de 03 (três) meses, a contar de 01 de abril de 2002 a 29 de junho de 2002.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-iap-52-2003",
@@ -19426,6 +19754,20 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2006,
 "ementa": "Suspender por prazo indeterminado e emissão de Licenças Ambientais de Corte.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": ""
+}
+},
+{
+"arquivo": "portaria-iap-53-2006",
+"norma": "Portaria IAP nº 53/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Instaurar Sindicância para averiguar se ocorreram irregularidades nas autorizações emitidas, constantes no referido relatório, que será parte integrante desta sindicância.",
 "situacao": "vigente",
 "apelidos": [],
 "temas": {
@@ -19674,6 +20016,23 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iap-62-2015",
+"norma": "Portaria IAP nº 62/2015",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2015,
+"ementa": "Suspender os efeitos da Licença Prévia",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"autorizacao-florestal": "",
+"licenca-instalacao": "",
+"licenca-previa": "",
+"suspensao-licenca": ""
+}
 },
 {
 "arquivo": "portaria-iap-63-2003",
@@ -19968,6 +20327,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-75-2013",
+"norma": "Portaria IAP nº 75/2013",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2013,
+"ementa": "INTERDITAR a atividade da empresa MM CONSULTORIA CONSTRUÇÕES E SERVIÇOS LTDA.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"interdicao": "",
+"lavagem-veiculo": ""
+}
+},
+{
 "arquivo": "portaria-iap-75-2019",
 "norma": "Portaria IAP nº 75/2019",
 "tipo": "portaria",
@@ -19978,6 +20352,24 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iap-76-2003",
+"norma": "Portaria IAP nº 76/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Suspende as Licenças Prévias (LP), de Instalação (LI) e de Operação (LO), de todas as centrais hidroelétricas no Estado do Paraná e revoga Portaria IAP nº 067/2003.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"geracao-energia": "",
+"licenca-instalacao": "",
+"licenca-operacao": "",
+"licenca-previa": "",
+"suspensao-licenca": ""
+}
 },
 {
 "arquivo": "portaria-iap-78-2004",
@@ -20070,6 +20462,18 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-80-2006",
+"norma": "Portaria IAP nº 80/2006",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2006,
+"ementa": "Exonerar o servidor JOSÉ LUIZ BOLICENHA.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-iap-80-2014",
 "norma": "Portaria IAP nº 80/2014",
 "tipo": "portaria",
@@ -20097,6 +20501,21 @@ window.CATALOGO_NORMAS = [
 "fiscalizacao": "",
 "multa": "",
 "processo-administrativo": ""
+}
+},
+{
+"arquivo": "portaria-iap-82-2005",
+"norma": "Portaria IAP nº 82/2005",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2005,
+"ementa": "Re-ratificar a Portaria.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"pesca": "",
+"reservatorio": ""
 }
 },
 {
@@ -20360,6 +20779,39 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-96-2019",
+"norma": "Portaria IAP nº 96/2019",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2019,
+"ementa": "Designar o servidor FELIPE FURQUIM DE OLIVEIRA para acompanhamento e a fiscalização do convênio e dos recursos repassados, bem como a forma do acompanhamento.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "preambulo_cons2"
+}
+},
+{
+"arquivo": "portaria-iap-97-2003",
+"norma": "Portaria IAP nº 97/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Salto Caxias no território do Estado do Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"condominio": "",
+"parcelamento-solo": "",
+"reservatorio": "",
+"turismo": "",
+"uso-solo": "",
+"zoneamento": ""
+}
+},
+{
 "arquivo": "portaria-iap-97-2004",
 "norma": "Portaria IAP nº 97/2004",
 "tipo": "portaria",
@@ -20408,6 +20860,25 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iap-98-2003",
+"norma": "Portaria IAP nº 98/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Foz do Areia no território do Estado do Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"condominio": "",
+"parcelamento-solo": "",
+"reservatorio": "",
+"turismo": "",
+"uso-solo": "",
+"zoneamento": ""
+}
+},
+{
 "arquivo": "portaria-iap-98-2009",
 "norma": "Portaria IAP nº 98/2009",
 "tipo": "portaria",
@@ -20435,6 +20906,41 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "reservatorio": "",
 "zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-99-2003",
+"norma": "Portaria IAP nº 99/2003",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2003,
+"ementa": "Institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Salto Santiago no território do Estado do Paraná.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"condominio": "",
+"parcelamento-solo": "",
+"reservatorio": "",
+"turismo": "",
+"uso-solo": "",
+"zoneamento": ""
+}
+},
+{
+"arquivo": "portaria-iap-99-2009",
+"norma": "Portaria IAP nº 99/2009",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
+"ano": 2009,
+"ementa": "Instituir Grupo de Trabalho Multidisciplinar para análise da proposta de PLANO DE ENCERRAMENTO DO ATERRO SANITÁRIO DE CURITIBA (CAXIMBA)",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"aterro-sanitario": "",
+"plano-encerramento": "",
+"redacao-alterada": "art1_cpt"
 }
 },
 {
@@ -20789,6 +21295,22 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iat-130-2024",
+"norma": "Portaria IAT nº 130/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "GT licenciamento empreendimento Masterplan Fazenda Regina",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"loteamento": "",
+"parcelamento-solo": ""
+}
 },
 {
 "arquivo": "portaria-iat-131-2020",
@@ -21499,6 +22021,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-21-2021",
+"norma": "Portaria IAT nº 21/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Suspensão da Licença Ambiental Prévia n 33.133",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenca-previa": "",
+"suspensao-licenca": ""
+}
+},
+{
 "arquivo": "portaria-iat-213-2020",
 "norma": "Portaria IAT nº 213/2020",
 "tipo": "portaria",
@@ -21511,6 +22048,21 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-22-2021",
+"norma": "Portaria IAT nº 22/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Suspensão da Licença Prévia Ambiental n 21.484.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenca-instalacao": "",
+"suspensao-licenca": ""
 }
 },
 {
@@ -21591,6 +22143,20 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
+}
+},
+{
+"arquivo": "portaria-iat-229-2022",
+"norma": "Portaria IAT nº 229/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Nova chefia do Parque Estadual do Monge.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
 }
 },
 {
@@ -22079,6 +22645,34 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-270-2024",
+"norma": "Portaria IAT nº 270/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa ponto focal do patrimônio natural",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "portaria-iat-271-2024",
+"norma": "Portaria IAT nº 271/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa ponto focal do patrimônio natural",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
+},
+{
 "arquivo": "portaria-iat-272-2022",
 "norma": "Portaria IAT nº 272/2022",
 "tipo": "portaria",
@@ -22254,6 +22848,20 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iat-290-2024",
+"norma": "Portaria IAT nº 290/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa ponto focal",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"unidade-conservacao": ""
+}
 },
 {
 "arquivo": "portaria-iat-290-2025",
@@ -22598,6 +23206,20 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-340-2023",
+"norma": "Portaria IAT nº 340/2023",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2023,
+"ementa": "Designa servidores para fiscalização",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
+}
+},
+{
 "arquivo": "portaria-iat-344-2023",
 "norma": "Portaria IAT nº 344/2023",
 "tipo": "portaria",
@@ -22738,6 +23360,18 @@ window.CATALOGO_NORMAS = [
 "recursos-hidricos": "",
 "coeficiente c": "art2_cpt_inc1"
 }
+},
+{
+"arquivo": "portaria-iat-356-2020",
+"norma": "Portaria IAT nº 356/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Retificar a Portaria IAT número 99/2020.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "portaria-iat-360-2024",
@@ -23159,6 +23793,55 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-iat-43-2022",
+"norma": "Portaria IAT nº 43/2022",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2022,
+"ementa": "Determinar que as usinas sucroalcooleiras deverão apresentar anualmente o Plano de Ação.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"cana-de-acucar": "",
+"plano-acao": "",
+"queima-controlada": "",
+"sucroalcooleira": "",
+"incluido": "art1_par1u"
+}
+},
+{
+"arquivo": "portaria-iat-61-2021",
+"norma": "Portaria IAT nº 61/2021",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2021,
+"ementa": "Interdição de atividades no Rio São João devido a acidente ambiental.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"acidente-ambiental": "",
+"interdicao": "",
+"pesca": ""
+}
+},
+{
+"arquivo": "portaria-iat-615-2024",
+"norma": "Portaria IAT nº 615/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Instituir procedimentos para o apoio as Unidades de Conservação do Paraná, por meio de doações de pessoas jurídicas de direito privado - INVESTE PARQUES.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"doacao": "",
+"unidade-conservacao": ""
+}
+},
+{
 "arquivo": "portaria-iat-86-2023",
 "norma": "Portaria IAT nº 86/2023",
 "tipo": "portaria",
@@ -23169,6 +23852,20 @@ window.CATALOGO_NORMAS = [
 "situacao": "revogada",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "portaria-iat-99-2020",
+"norma": "Portaria IAT nº 99/2020",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2020,
+"ementa": "Designar as servidoras CINTIA FURQUIN GARCIA KNOB e CRISTIANE MACIEL ABRHAMS, para responderem pela Gestão dos Convênios com repasses financeiros.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"redacao-alterada": "art1_cpt"
+}
 },
 {
 "arquivo": "portaria-ibama-73-2025",
@@ -23344,6 +24041,24 @@ window.CATALOGO_NORMAS = [
 "monitoramento": "",
 "manancial": "",
 "plano-seguranca-agua": ""
+}
+},
+{
+"arquivo": "portaria-suderhsa-44-1996",
+"norma": "Portaria SUDERHSA nº 44/1996",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Superintendência de Desenvolvimento de Recursos Hídricos e Saneamento Ambiental – SUDERHSA (sucedida pelo Instituto das Águas do Paraná e, depois, pelo IAT)",
+"ano": 1996,
+"ementa": "SÚMULA - estabelece conceitos , parâmetros , procedimentos e critérios técnicos para cálculo do fator ambiental relativo aos municípios contemplados pela existência de mananciais de abastecimento público, bem assim, institui o extrato municipal.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"abastecimento": "",
+"icms-ecologico": "",
+"manancial": "",
+"qualidade-da-agua": "",
+"incluido": "art1_par1u"
 }
 },
 {
@@ -24836,6 +25551,22 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-248-1999",
+"norma": "Resolução CONAMA nº 248/1999",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1999,
+"ementa": "Determina o Manejo florestal sustentável, Licenciamento Ambiental e Controle e Monitoramento dos empreendimentos de base florestal, na Mata Atlântica no Sul da Bahia",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"licenciamento-ambiental": "",
+"manejo-florestal": "",
+"mata-atlantica": ""
+}
+},
+{
 "arquivo": "resolucao-conama-273-2000",
 "norma": "Resolução CONAMA nº 273/2000",
 "tipo": "resolucao",
@@ -25174,6 +25905,57 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-335-2003",
+"norma": "Resolução CONAMA nº 335/2003",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2003,
+"ementa": "Dispõe sobre o licenciamento ambiental de cemitérios.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agua-subterranea": "",
+"cemiterio": "",
+"licenciamento-ambiental": "",
+"cemitério": "art2_cpt_inc1",
+"sepultar ou inumar": "art2_cpt_inc2",
+"sepultura": "art2_cpt_inc3",
+"construção tumular": "art2_cpt_inc4",
+"lóculo": "art2_cpt_inc5",
+"produto da coliqüação": "art2_cpt_inc6",
+"exumar": "art2_cpt_inc7",
+"reinumar": "art2_cpt_inc8",
+"urna, caixão, ataúde ou esquife": "art2_cpt_inc9",
+"urna ossuária": "art2_cpt_inc10",
+"urna cinerária": "art2_cpt_inc11",
+"cinerário": "art2_cpt_inc13",
+"columbário": "art2_cpt_inc14",
+"nicho": "art2_cpt_inc15",
+"translado": "art2_cpt_inc16",
+"redacao-alterada": "art3_par1",
+"revogado": "art3_par3_inc3",
+"incluido": "art5_par1"
+}
+},
+{
+"arquivo": "resolucao-conama-341-2003",
+"norma": "Resolução CONAMA nº 341/2003",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2003,
+"ementa": "Dispõe sobre critérios para a caracterização de atividades ou empreendimentos turísticos sustentáveis como de interesse social para fins de ocupação de dunas originalmente desprovidas de vegetação, na Zona Costeira.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"app": "",
+"interesse-social": "",
+"turismo": "",
+"zona-costeira": ""
+}
+},
+{
 "arquivo": "resolucao-conama-357-2005",
 "norma": "Resolução CONAMA nº 357/2005",
 "tipo": "resolucao",
@@ -25402,6 +26184,24 @@ window.CATALOGO_NORMAS = [
 "redacao-alterada": "art9_cpt",
 "incluido": "art16_cpt_inc7",
 "revogado": "anexo1"
+}
+},
+{
+"arquivo": "resolucao-conama-368-2006",
+"norma": "Resolução CONAMA nº 368/2006",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2006,
+"ementa": "Altera dispositivos da Resolução n o 335, de 3 de abril de 2003, que dispõe sobre o licenciamento ambiental de cemitérios.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agua-subterranea": "",
+"cemiterio": "",
+"licenciamento-ambiental": "",
+"manancial": "",
+"revogado": "art3_cpt"
 }
 },
 {
@@ -25724,6 +26524,20 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "temas": {}
+},
+{
+"arquivo": "resolucao-conama-4-1995",
+"norma": "Resolução CONAMA nº 4/1995",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 1995,
+"ementa": "São consideradas Área de Segurança Aeroportuária - ASA as áreas abrangidas por um determinado raio a partir do centro geométrico do aeródromo,",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"aeroporto": ""
+}
 },
 {
 "arquivo": "resolucao-conama-401-2008",

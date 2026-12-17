@@ -866,7 +866,7 @@ Pela hierarquia normativa, prevalece o decreto. A IN não foi alterada formalmen
 
 **Prazos de validade ([[#art18|art. 18]]).** Coincidem, em geral, com os do Decreto 9.541/2025 ([[decreto-estadual-9541-2025#art75|arts. 75]], [[decreto-estadual-9541-2025#art88|88]], [[decreto-estadual-9541-2025#art94|94]], [[decreto-estadual-9541-2025#art99|99]] e [[decreto-estadual-9541-2025#art105|105]]), com diferenças de redação: a LAS é "de até 10 (dez) anos" na IN e "no mínimo 4 e no máximo 10 anos" no decreto (art. 75); a LP é "de 05 (cinco) anos, não prorrogável se concedido o prazo máximo" na IN e "no máximo 05 anos, sendo prorrogável" nas condições do decreto (art. 88), que a própria IN repete no [[#art20_par1u|art. 20, parágrafo único]].
 
-**Revogação expressa ([[#art65|art. 65]]).** A IN revoga a [[portaria-iap-187-2013|Portaria IAP 187, de 27 de junho de 2013]], que não está na base; a relação foi registrada só no frontmatter (`revoga`). O artigo também revoga "demais disposições em contrário" (revogação tácita, sem indicar normas).
+**Revogação expressa ([[#art65|art. 65]]).** A IN revoga a [[portaria-iap-187-2013|Portaria IAP 187, de 27 de junho de 2013]] (a revogação total está registrada nos dois arquivos). O artigo também revoga "demais disposições em contrário" (revogação tácita, sem indicar normas).
 
 **Efeitos retroativos ([[#art65|art. 65]]).** A IN tem data de 28 de abril de 2025, foi assinada digitalmente em 30/05/2025 e "entra em vigor na data de sua publicação, com efeitos a partir de 28 de abril de 2025". A data de publicação no DIOE não consta do PDF.
 
