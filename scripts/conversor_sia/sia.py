@@ -47,13 +47,15 @@ ORGAO = {
     'portaria-suderhsa': 'Superintendência de Desenvolvimento de Recursos Hídricos e Saneamento Ambiental – SUDERHSA (sucedida pelo Instituto das Águas do Paraná e, depois, pelo IAT)',
     'portaria-surehma': 'Superintendência dos Recursos Hídricos e Meio Ambiente – SUREHMA (sucedida pelo IAP)',
     'decreto-estadual': 'Governo do Estado do Paraná',
+    'resolucao-conama': 'Conselho Nacional do Meio Ambiente – CONAMA',
     'lei-estadual': 'Assembleia Legislativa do Estado do Paraná',
     'lei-complementar-estadual': 'Assembleia Legislativa do Estado do Paraná',
 }
-TIPO = {'resolucao-conjunta-sema-iap': 'resolucao', 'resolucao-conjunta-sedest-iap': 'resolucao', 'portaria-der': 'portaria', 'portaria-aguasparana': 'portaria', 'portaria-iap': 'portaria', 'portaria-iat': 'portaria', 'resolucao-sema': 'resolucao', 'resolucao-cema': 'resolucao', 'resolucao-sedest': 'resolucao', 'portaria-suderhsa': 'portaria',
+TIPO = {'resolucao-conama': 'resolucao', 'resolucao-conjunta-sema-iap': 'resolucao', 'resolucao-conjunta-sedest-iap': 'resolucao', 'portaria-der': 'portaria', 'portaria-aguasparana': 'portaria', 'portaria-iap': 'portaria', 'portaria-iat': 'portaria', 'resolucao-sema': 'resolucao', 'resolucao-cema': 'resolucao', 'resolucao-sedest': 'resolucao', 'portaria-suderhsa': 'portaria',
         'portaria-surehma': 'portaria', 'decreto-estadual': 'decreto', 'lei-estadual': 'lei',
         'lei-complementar-estadual': 'lei-complementar'}
-ROTULO = {'resolucao-conjunta-sema-iap': 'Resolução Conjunta SEMA/IAP', 'resolucao-conjunta-sedest-iap': 'Resolução Conjunta SEDEST/IAP', 'portaria-der': 'Portaria DER', 'portaria-aguasparana': 'Portaria AGUASPARANÁ', 'portaria-iap': 'Portaria IAP', 'portaria-iat': 'Portaria IAT', 'resolucao-sema': 'Resolução SEMA', 'resolucao-cema': 'Resolução CEMA', 'resolucao-sedest': 'Resolução SEDEST',
+FEDERAL = {'resolucao-conama'}  # atos federais que o SIA também guarda
+ROTULO = {'resolucao-conama': 'Resolução CONAMA', 'resolucao-conjunta-sema-iap': 'Resolução Conjunta SEMA/IAP', 'resolucao-conjunta-sedest-iap': 'Resolução Conjunta SEDEST/IAP', 'portaria-der': 'Portaria DER', 'portaria-aguasparana': 'Portaria AGUASPARANÁ', 'portaria-iap': 'Portaria IAP', 'portaria-iat': 'Portaria IAT', 'resolucao-sema': 'Resolução SEMA', 'resolucao-cema': 'Resolução CEMA', 'resolucao-sedest': 'Resolução SEDEST',
           'portaria-suderhsa': 'Portaria SUDERHSA', 'portaria-surehma': 'Portaria SUREHMA',
           'decreto-estadual': 'Decreto Estadual', 'lei-estadual': 'Lei Estadual',
           'lei-complementar-estadual': 'Lei Complementar Estadual'}
@@ -844,7 +846,7 @@ def converter(item, forcar=False):
         rev.append('título da ficha marcado como revogado, sem identificação do revogador')
 
     cabecalho = ['---', f'norma: {rot} nº {num}/{ano}', f'arquivo: {arquivo}', f'tipo: {TIPO.get(pref, "portaria")}',
-                 'esfera: estadual', 'uf: PR', f'numero: {num}', f'ano: {ano}']
+                 *(['esfera: federal'] if pref in FEDERAL else ['esfera: estadual', 'uf: PR']), f'numero: {num}', f'ano: {ano}']
     if data:
         cabecalho.append(f'data_assinatura: {data}')
     if pub:
