@@ -110,7 +110,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#cafe` | 1 |
 | `#cal-calcario` | 1 |
 | `#caldeira` | 7 |
-| `#cana-de-acucar` | 6 |
+| `#cana-de-acucar` | 7 |
 | `#canalizacao` | 3 |
 | `#cancelamento-licenca` | 7 |
 | `#captacao` | 26 |
@@ -253,7 +253,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#educacao-ambiental` | 22 |
 | `#efluente` | 112 |
 | `#efluentes` | 1 |
-| `#eia-rima` | 6 |
+| `#eia-rima` | 7 |
 | `#eletroeletronico` | 3 |
 | `#eletromagnetico` | 4 |
 | `#embalagem` | 15 |
@@ -393,7 +393,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#informacao-falsa` | 6 |
 | `#informacao-pessoal` | 2 |
 | `#infracao` | 1 |
-| `#infracao-ambiental` | 56 |
+| `#infracao-ambiental` | 57 |
 | `#infracao-sanitaria` | 4 |
 | `#injecao` | 1 |
 | `#insalubridade` | 1 |
@@ -685,7 +685,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#prioridade` | 7 |
 | `#prioridade-tramitacao` | 1 |
 | `#procedimento-administrativo` | 1 |
-| `#processo-administrativo` | 21 |
+| `#processo-administrativo` | 22 |
 | `#processo-industrial` | 2 |
 | `#processo-produtivo` | 1 |
 | `#processo-termico` | 1 |
@@ -728,7 +728,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#qualidade-solo` | 2 |
 | `#qualificacao` | 1 |
 | `#queima-ceu-aberto` | 7 |
-| `#queima-controlada` | 6 |
+| `#queima-controlada` | 7 |
 | `#queimada` | 1 |
 | `#radiografia-industrial` | 1 |
 | `#radioisotopo` | 2 |

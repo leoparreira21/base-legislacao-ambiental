@@ -48,7 +48,7 @@ Considerando a ordem judicial de 22 de abril de 2009 do Tribunal Regional Federa
 
 Observações do conversor, sem efeito sobre o texto:
 
-- **Revogação expressa.** O [[#art1|art. 1º]] revoga a Resolução CONAMA 408/2009 (publicada no DOU de 15/04/2009, Seção 1, pág. 101), expedida por força de ordem judicial liminar e revogada depois da suspensão dos efeitos dessa ordem pelo TRF da 4ª Região. A 408/2009 não está na base; o vínculo `revoga` fica como remissão pendente.
+- **Revogação expressa.** O [[#art1|art. 1º]] revoga a Resolução CONAMA 408/2009 (publicada no DOU de 15/04/2009, Seção 1, pág. 101), expedida por força de ordem judicial liminar e revogada depois da suspensão dos efeitos dessa ordem pelo TRF da 4ª Região. A [[resolucao-conama-408-2009]] entrou na base em 18/12/2026, marcada como revogada.
 - **Vigência diferida.** Não há.
 - **Revogação tácita:** não identifiquei.
 
