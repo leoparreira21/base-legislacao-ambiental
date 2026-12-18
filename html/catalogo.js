@@ -17685,7 +17685,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2008,
 "ementa": "Dispõe sobre o processo administrativo de apuração de infrações administrativas ambientais no âmbito do Instituto Ambiental do Paraná e dá outras providências.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "fiscalizacao": "",
@@ -17734,7 +17734,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2008,
 "ementa": "Institui procedimentos para a aplicação da conversão de multa administrativa imposta antes da entrada em vigor da Portaria nº 210/2008 em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, a ser formalizada mediante celebração de Termo de Compromisso, e dá outras providências.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "conversao-multa": "",
@@ -17804,7 +17804,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2008,
 "ementa": "Institui os Colegiados de Julgamento de Infrações Administrativas Ambientais, a Câmara de Avaliação de Projetos e Planos de Aplicação de Conversão de Multa e dá outras providências",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "auto-infracao": "",
@@ -22078,6 +22078,20 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "queima-controlada": "",
 "redacao-alterada": "art3_cpt"
+}
+},
+{
+"arquivo": "portaria-iat-221-2024",
+"norma": "Portaria IAT nº 221/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa servidores para fiscalização",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
 }
 },
 {

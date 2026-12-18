@@ -210,6 +210,6 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Incisos grafados "I." no SIA (2): o rótulo usa "inciso I".
 - 1 parágrafo(s) sem marcador de dispositivo foram unidos ao dispositivo anterior (listas, quadros, títulos internos).
 - Conferência automática do parser: sequência de inciso: art3_par3_inc4 após art3_par3_inc2.
-- Arts. 11 e 12: a Resolução CONAMA nº 402/2008 deu nova redação ao caput de cada um e só transcreveu o caput, entre linhas pontilhadas. Os parágrafos únicos dos dois artigos foram mantidos, porque a norma alteradora não os revoga de forma expressa; isso pede conferência.
+- Arts. 11 e 12: a Resolução CONAMA nº 402/2008 deu nova redação ao caput de cada um e só transcreveu o caput, entre linhas pontilhadas. Os parágrafos únicos dos dois artigos foram mantidos, porque a norma alteradora não os revoga de forma expressa (no art. 12 a nova redação ainda termina em linha pontilhada). Decisão de Leo, 18/12/2026: manter os dois parágrafos únicos.
 - Art. 3º, § 3º: no SIA o inciso III vem unido ao inciso II ("...Monumento Natural; IIIlocalizem-se em terrenos predominantemente cársticos, que apresentam cavernas, sumidouros ou rios subterrâneos; e"). O inciso III foi revogado pela Resolução CONAMA nº 368/2006 e, pela regra da base, fica só o rótulo.
 - Arts. 3º e 5º: alterados pela Resolução CONAMA nº 368/2006 (nova redação do art. 3º, § 1º, e do art. 5º, inciso I; inclusão dos §§ 1º e 2º do art. 5º). O texto novo foi copiado da transcrição dela na base.
