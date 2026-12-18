@@ -305,7 +305,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fca` | 1 |
 | `#fds` | 1 |
 | `#fertilizante` | 11 |
-| `#fiscalizacao` | 87 |
+| `#fiscalizacao` | 88 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
 | `#flora` | 48 |

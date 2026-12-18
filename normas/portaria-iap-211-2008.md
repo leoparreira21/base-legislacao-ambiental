@@ -10,12 +10,12 @@ data_assinatura: 2008-11-20
 data_publicacao: 2008-12-24
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Institui procedimentos para a aplicação da conversão de multa administrativa imposta antes da entrada em vigor da Portaria nº 210/2008 em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, a ser formalizada mediante celebração de Termo de Compromisso, e dá outras providências."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
-alterado_por: ["[[portaria-iap-33-2011]]"]
+alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[portaria-iap-33-2011]]"]
 cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-77-2007]]", "[[decreto-federal-6514-2008]]", "[[instrucao-normativa-ibama-8-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7347-1985]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-210-2008]]", "[[portaria-iap-33-2011]]"]
 tags: [conversao-multa, multa]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2126); texto digitado no sistema, não é a publicação oficial"
@@ -867,9 +867,11 @@ Observação do conversor (não é texto normativo):
 
 | Norma | Dispositivo | Alteração |
 |---|---|---|
-| [[portaria-iap-33-2011#art1]] | Toda a portaria | Suspensão da vigência a partir de 10/03/2011 |
+| [[portaria-iap-33-2011#art1]] | Toda a portaria | Suspensão da vigência, sem prazo (tratada como revogação total na base) |
 
 ## Notas de transcrição {#notas-transcricao}
+
+- Vigência suspensa sem prazo pela [[portaria-iap-33-2011#art1_cpt|Portaria IAP nº 33/2011]]. Como a base só tem `vigente` e `revogada`, a portaria foi marcada como revogada (decisão de Leo, 18/12/2026); o texto continua no arquivo.
 
 Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consulta de atos normativos (https://celepar7.pr.gov.br/sia/atosnormativos/form_cons_ato1.asp?Codigo=2126). O texto do SIA é digitado no sistema e não é a publicação oficial.
 

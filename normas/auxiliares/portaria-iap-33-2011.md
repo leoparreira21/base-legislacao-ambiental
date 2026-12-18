@@ -13,9 +13,9 @@ ementa: "Súmula: Suspende Portarias n0s: 210/08; 211/08 e 212/08 e da outras Pr
 situacao: vigente
 papel: auxiliar
 regulamenta: []
-altera: ["[[portaria-iap-210-2008]]", "[[portaria-iap-211-2008]]", "[[portaria-iap-212-2008]]"]
+altera: []
 alterado_por: []
-revoga: []
+revoga: ["[[portaria-iap-210-2008]]", "[[portaria-iap-211-2008]]", "[[portaria-iap-212-2008]]"]
 revogado_por: []
 cita: ["[[decreto-estadual-114-2011]]", "[[decreto-estadual-1502-1992]]", "[[decreto-estadual-2320-1993]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[portaria-iap-210-2008]]", "[[portaria-iap-211-2008]]", "[[portaria-iap-212-2008]]"]
 tags: []
@@ -51,6 +51,7 @@ RESOLVE:
 Observação do conversor (não é texto normativo):
 
 - Sem observações no cadastro do SIA.
+- O art. 1º suspende, sem prazo, a vigência das Portarias IAP nº 210, 211 e 212/2008. Na base, a suspensão foi registrada como revogação total (`revoga`), porque só há `vigente` e `revogada` (decisão de Leo, 18/12/2026).
 
 ## Notas de transcrição {#notas-transcricao}
 

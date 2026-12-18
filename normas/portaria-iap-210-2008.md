@@ -10,12 +10,12 @@ data_assinatura: 2008-11-20
 data_publicacao: 2008-11-24
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Dispõe sobre o processo administrativo de apuração de infrações administrativas ambientais no âmbito do Instituto Ambiental do Paraná e dá outras providências."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
-alterado_por: ["[[portaria-iap-33-2011]]"]
+alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[portaria-iap-33-2011]]"]
 cita: ["[[decreto-estadual-2320-1993]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10247-1993]]", "[[lei-estadual-11352-1996]]", "[[lei-federal-9605-1998]]", "[[lei-federal-9784-1999]]", "[[portaria-iap-211-2008]]", "[[portaria-iap-33-2011]]"]
 tags: [fiscalizacao, multa, processo-administrativo]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2125); texto digitado no sistema, não é a publicação oficial"
@@ -516,9 +516,11 @@ Observação do conversor (não é texto normativo):
 
 | Norma | Dispositivo | Alteração |
 |---|---|---|
-| [[portaria-iap-33-2011#art1]] | Toda a portaria | Suspensão da vigência a partir de 10/03/2011 |
+| [[portaria-iap-33-2011#art1]] | Toda a portaria | Suspensão da vigência, sem prazo (tratada como revogação total na base) |
 
 ## Notas de transcrição {#notas-transcricao}
+
+- Vigência suspensa sem prazo pela [[portaria-iap-33-2011#art1_cpt|Portaria IAP nº 33/2011]]. Como a base só tem `vigente` e `revogada`, a portaria foi marcada como revogada (decisão de Leo, 18/12/2026); o texto continua no arquivo.
 
 Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consulta de atos normativos (https://celepar7.pr.gov.br/sia/atosnormativos/form_cons_ato1.asp?Codigo=2125). O texto do SIA é digitado no sistema e não é a publicação oficial.
 
