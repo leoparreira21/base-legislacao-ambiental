@@ -61,6 +61,7 @@ Observação do conversor (não é texto normativo):
 |---|---|---|
 | [[portaria-iat-184-2024#art1_cpt\|Portaria IAT nº 184/2024]] | Anexo Único | Exclusão de servidor (portaria revogada pela Portaria IAT nº 189/2024) |
 | [[portaria-iat-189-2024#art1_cpt\|Portaria IAT nº 189/2024]] | Anexo Único | Exclusão de servidor |
+| [[portaria-iat-221-2024#art2_cpt\|Portaria IAT nº 221/2024]] | Toda a portaria | Revogação total |
 
 ## Notas de transcrição {#notas-transcricao}
 

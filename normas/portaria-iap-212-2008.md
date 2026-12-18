@@ -10,12 +10,12 @@ data_assinatura: 2008-12-20
 data_publicacao: 2008-12-24
 orgao: Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)
 ementa: "Institui os Colegiados de Julgamento de Infrações Administrativas Ambientais, a Câmara de Avaliação de Projetos e Planos de Aplicação de Conversão de Multa e dá outras providências"
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
-alterado_por: ["[[portaria-iap-33-2011]]"]
+alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[portaria-iap-33-2011]]"]
 cita: ["[[decreto-estadual-2320-1993]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10247-1993]]", "[[lei-estadual-11352-1996]]", "[[lei-federal-9605-1998]]", "[[lei-federal-9784-1999]]", "[[portaria-iap-210-2008]]", "[[portaria-iap-211-2008]]"]
 tags: [auto-infracao, conversao-multa, infracao-ambiental, multa]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2127); texto digitado no sistema, não é a publicação oficial"
@@ -84,7 +84,7 @@ RESOLVE:
 
 Observação do conversor (não é texto normativo):
 
-- A [[portaria-iap-33-2011#art1_cpt|Portaria IAP nº 33/2011]] suspendeu a vigência desta Portaria a partir da sua publicação. A suspensão não é revogação; a base só registra `vigente` ou `revogada`, por isso o campo `situacao` ficou `vigente`.
+- A [[portaria-iap-33-2011#art1_cpt|Portaria IAP nº 33/2011]] suspendeu a vigência desta Portaria a partir da sua publicação. A suspensão não é revogação, mas a base só registra `vigente` ou `revogada`; por decisão de Leo (18/12/2026), o campo `situacao` ficou `revogada`.
 
 - Sem observações no cadastro do SIA.
 
@@ -92,9 +92,11 @@ Observação do conversor (não é texto normativo):
 
 | Norma | Dispositivo | Alteração |
 |---|---|---|
-| [[portaria-iap-33-2011#art1_cpt\|Portaria IAP nº 33/2011]] | Todo o ato | Vigência suspensa |
+| [[portaria-iap-33-2011#art1_cpt\|Portaria IAP nº 33/2011]] | Todo o ato | Suspensão da vigência, sem prazo (tratada como revogação total na base) |
 
 ## Notas de transcrição {#notas-transcricao}
+
+- Vigência suspensa sem prazo pela [[portaria-iap-33-2011#art1_cpt|Portaria IAP nº 33/2011]]. Como a base só tem `vigente` e `revogada`, a portaria foi marcada como revogada (decisão de Leo, 18/12/2026); o texto continua no arquivo.
 
 Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consulta de atos normativos (https://celepar7.pr.gov.br/sia/atosnormativos/form_cons_ato1.asp?Codigo=2127). O texto do SIA é digitado no sistema e não é a publicação oficial.
 

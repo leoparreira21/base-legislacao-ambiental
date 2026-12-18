@@ -17685,7 +17685,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2008,
 "ementa": "Dispõe sobre o processo administrativo de apuração de infrações administrativas ambientais no âmbito do Instituto Ambiental do Paraná e dá outras providências.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "fiscalizacao": "",
@@ -17734,7 +17734,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2008,
 "ementa": "Institui procedimentos para a aplicação da conversão de multa administrativa imposta antes da entrada em vigor da Portaria nº 210/2008 em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, a ser formalizada mediante celebração de Termo de Compromisso, e dá outras providências.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "conversao-multa": "",
@@ -17804,7 +17804,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Ambiental do Paraná – IAP (atual Instituto Água e Terra – IAT)",
 "ano": 2008,
 "ementa": "Institui os Colegiados de Julgamento de Infrações Administrativas Ambientais, a Câmara de Avaliação de Projetos e Planos de Aplicação de Conversão de Multa e dá outras providências",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "auto-infracao": "",
@@ -22078,6 +22078,20 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "queima-controlada": "",
 "redacao-alterada": "art3_cpt"
+}
+},
+{
+"arquivo": "portaria-iat-221-2024",
+"norma": "Portaria IAT nº 221/2024",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2024,
+"ementa": "Designa servidores para fiscalização",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"fiscalizacao": ""
 }
 },
 {
@@ -26540,6 +26554,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-400-2008",
+"norma": "Resolução CONAMA nº 400/2008",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2008,
+"ementa": "Institui a Câmara Técnica Recursal de Infrações Ambientais, define sua finalidade, composição e competência.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"infracao-ambiental": "",
+"processo-administrativo": ""
+}
+},
+{
 "arquivo": "resolucao-conama-401-2008",
 "norma": "Resolução CONAMA nº 401/2008",
 "tipo": "resolucao",
@@ -26613,6 +26642,22 @@ window.CATALOGO_NORMAS = [
 "aterro-sanitario": "",
 "residuo-solido-urbano": "",
 "licenciamento-monofasico": ""
+}
+},
+{
+"arquivo": "resolucao-conama-408-2009",
+"norma": "Resolução CONAMA nº 408/2009",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2009,
+"ementa": "Inclui a queima controlada de palha de cana-de-açúcar como atividade poluidora sujeita a prévio Estudo de Impacto Ambiental, por força da ordem judicial liminar proferida pelo Juízo da 2ª Vara da Subseção Federal de Umuarama, no Estado do Paraná, no Processo nº 2009.70.04.000528-2.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"cana-de-acucar": "",
+"queima-controlada": "",
+"eia-rima": ""
 }
 },
 {

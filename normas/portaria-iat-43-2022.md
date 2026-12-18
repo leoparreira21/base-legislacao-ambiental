@@ -19,7 +19,7 @@ revogado_por: []
 cita: ["[[decreto-estadual-10068-2014]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-federal-2661-1998]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-14582-2004]]", "[[lei-estadual-16346-2009]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9605-1998]]", "[[portaria-iat-32-2022]]", "[[portaria-iat-357-2020]]", "[[resolucao-cema-107-2020]]", "[[resolucao-conama-491-2018]]", "[[resolucao-sema-16-2014]]"]
 tags: [cana-de-acucar, plano-acao, queima-controlada, sucroalcooleira]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5149); texto digitado no sistema, não é a publicação oficial"
-texto: "compilado (atualizado até a Portaria IAT nº 217/2022)"
+texto: "compilado (atualizado até a Portaria IAT nº 451/2024)"
 ---
 
 # Portaria IAT nº 43, de 24 de fevereiro de 2022 {#portaria-iat-43-2022}
@@ -48,11 +48,13 @@ RESOLVE
 
 ###### Art. 1º {#art1}
 
-Alterações: [[portaria-iat-217-2022|Portaria IAT nº 217/2022]] (incluído: parágrafo único)
+Alterações: [[portaria-iat-217-2022|Portaria IAT nº 217/2022]] (incluído: parágrafo único); [[portaria-iat-451-2024|Portaria IAT nº 451/2024]] (incluído: outro parágrafo único)
 
 **Art. 1º, caput** {#art1_cpt} Determinar que os empreendimentos que desenvolvem a atividade de produção de açúcar e/ou álcool, as usinas sucroalcooleiras, em operação no Estado do Paraná e que realizem a despalha de cana-de-açúcar por meio de queima controlada, deverão apresentar anualmente, em um prazo limite de 30 (trinta) dias antes do início da safra, o Plano de Ação a ser elaborado de acordo com o Termo de Referência do ANEXO I da presente Portaria.
 
 **Art. 1º, parágrafo único** {#art1_par1u} #incluido Em cumprimento à decisão judicial transitada em julgado prolatada nos Autos de Ação Civil Pública no. 5003104-83.2012.404.7003/PR, que tramita perante a 1ª. Vara Federal de Maringá, nos municípios da Subseção Judiciária de Maringá (Ângulo, Astorga, Atalaia, Cafeara, Cambira, Cianorte, Colorado, Cruzeiro do Sul, Doutor Camargo, Floraí, Floresta, Florida, Iguaraçu, Inajá, Indianópolis, Itaguajé, Itambé, Ivatuba, Jandaia do Sul, Japurá, Jardim Olinda, Jussara, Lobato, Lupionópolis, Mandaguaçu, Mandaguari, Marialva, Maringá, Munhoz de Melo, Nossa Senhora das Graças, Nova Esperança, Ourizona, Paiçandu, Paranacity, Paranapoema, Presidente Castelo Branco, Sabáudia, Santa Fé, Santa Inês, Santo Inácio, São Jorge do Ivaí, São Manoel do Paraná, São Tomé, Sarandi e Uniflor), para desenvolvimento da queima controlada da palha de cana-de-açúcar os empreendimentos deverão promover junto ao IBAMA o procedimento de licenciamento ambiental e respectivo EIA/RIMA das queimadas de cana-de-açúcar, além do cumprimento do disposto no "caput" do presente artigo. *(Incluído pela [[portaria-iat-217-2022#art1_cpt_alt1|Portaria IAT nº 217/2022]])*
+
+**Art. 1º, parágrafo único (repetido no original)** {#art1_par1u-a} #incluido Para desenvolvimento da queima controlada da palha de cana-de-açúcar, os municípios da Subseção Judiciária de Umuarama: Alto Paraíso (antiga Vila Alta), Alto Piquiri, Altônia, Brasilândia do Sul, Cafezal do Sul, Cidade Gaúcha, Cruzeiro do Oeste, Douradina, Esperança Nova, Francisco Alves, Guaporema, Icaraíma, Iporã, Ivate, Maria Helena, Mariluz, Nova Olímpia, Palotina, Perobal, Pérola, Querência do Norte, Rondon, Santa Cruz do Monte Castelo, Santa Izabel do Ivaí, São Jorge do Patrocínio, Tapejara, Tapira, Umuarama e Xambre, deverão promover junto ao IBAMA ou ao órgão ambiental delegado pela autarquia federal, o procedimento de licenciamento ambiental e respectivo EIA/RIMA visando a queima controlada de cana-de-açúcar. *(Incluído pela [[portaria-iat-451-2024#art1_cpt_alt1|Portaria IAT nº 451/2024]])*
 
 ###### Art. 2º {#art2}
 
@@ -132,6 +134,7 @@ Observação do conversor (não é texto normativo):
 | Norma | Dispositivo | Alteração |
 |---|---|---|
 | [[portaria-iat-217-2022#art1_cpt_alt1\|Portaria IAT nº 217/2022]] | [[#art1_par1u\|Art. 1º, parágrafo único]] | Inclusão |
+| [[portaria-iat-451-2024#art1_cpt_alt1\|Portaria IAT nº 451/2024]] | [[#art1_par1u-a\|Art. 1º, parágrafo único (repetido)]] | Inclusão |
 
 ## Notas de transcrição {#notas-transcricao}
 
@@ -145,5 +148,6 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - 18 linha(s) do SIA partidas no meio da frase foram unidas ao parágrafo anterior.
 - Alíneas grafadas "a." no SIA (23): o rótulo usa "alínea \"a\"".
 - 36 parágrafo(s) sem marcador de dispositivo foram unidos ao dispositivo anterior (listas, quadros, títulos internos).
-- Art. 1º, parágrafo único: incluído pela Portaria IAT nº 217/2022, copiado do texto dela na base. O cadastro do SIA também cita alteração pela Portaria nº 451, de 07/11/2024, que não está na base e não foi aplicada.
+- Art. 1º, parágrafo único: incluído pela Portaria IAT nº 217/2022, copiado do texto dela na base.
+- Art. 1º, segundo parágrafo único (`art1_par1u-a`): a Portaria IAT nº 451/2024 incluiu "o Parágrafo único" no art. 1º sem mencionar o que a Portaria 217/2022 já tinha incluído e sem revogá-lo. Os dois tratam de subseções judiciárias diferentes (Maringá e Umuarama), por isso ambos foram mantidos; o segundo recebeu o sufixo `-a`, como manda a regra da base para dispositivo repetido. Texto copiado da Portaria 451/2024 na base (aplicada por decisão de Leo, 18/12/2026).
 - Considerandos: no SIA os 15 considerandos começam com um marcador gráfico que não foi reproduzido; o texto começa com espaço.

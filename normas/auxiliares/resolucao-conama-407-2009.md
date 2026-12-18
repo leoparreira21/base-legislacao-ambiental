@@ -41,7 +41,7 @@ Considerando o advento do [[decreto-federal-6792-2009|Decreto nº 6.792, de 10 d
 
 Observações do conversor, sem efeito sobre o texto:
 
-- **Revogação expressa.** O [[#art1|art. 1º]] revoga a Resolução CONAMA 400/2008 (Câmara Técnica Recursal de Infrações Ambientais), que não está na base; o vínculo `revoga` fica como remissão pendente. O considerando cita o Decreto 6.792/2009, que criou a Câmara Especial Recursal do Conselho.
+- **Revogação expressa.** O [[#art1|art. 1º]] revoga a Resolução CONAMA 400/2008 (Câmara Técnica Recursal de Infrações Ambientais), que entrou na base em 18/12/2026, marcada como revogada. O considerando cita o Decreto 6.792/2009, que criou a Câmara Especial Recursal do Conselho.
 - **Vigência diferida.** Não há.
 - **Revogação tácita:** não identifiquei.
 
