@@ -89,7 +89,7 @@ class ClassificacaoTest(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         ds, graph = gerar(root, 'a'*40)
         by_id = {d['chave']: d for d in ds['dispositivos']}
-        self.assertIn('limites-parametros', by_id['resolucao-conama-430-2011#art16_cpt_inc1_alia']['funcao']['categorias'])
+        self.assertIn('limites-parametros', by_id['resolucao-conama-520-2026#art23_par1u_inc1']['funcao']['categorias'])
         self.assertIn('licenciamento', by_id['resolucao-conama-237-1997#art8_cpt_inc1']['funcao']['categorias'])
         # Tabelas de anexo: enquadramento (LAS) e validade da LO herdam do título.
         self.assertIn('enquadramento', by_id['instrucao-normativa-iat-65-2025#anexo2_tab1_lin106']['funcao']['categorias'])
@@ -99,7 +99,7 @@ class ClassificacaoTest(unittest.TestCase):
                 self.assertTrue(set(d['funcao']['categorias']) <= set(CATEGORIAS))
             else:
                 self.assertNotIn('funcao', d)
-        f = fatias(ds, graph)['resolucao-conama-430-2011']
+        f = fatias(ds, graph)['resolucao-conama-520-2026']
         self.assertTrue(all(d.get('funcao') for d in f['dispositivos']))
 
 

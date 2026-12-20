@@ -47,15 +47,14 @@
         {"campo": "efluentes", "valores": ["lancamento corpo receptor padrao"], "trecho": "antes do lançamento em corpo receptor"}
       ]
     },
-    "resolucao-conama-430-2011#art1_par1u": {
-      "texto_sha256": "58703b91719bbde49b1d9d6c02aa91cec5c02b5aa7545eb0afc4e9ee39025d7c",
+    "resolucao-conama-520-2026#art5_cpt": {
+      "texto_sha256": "ea9cc5a5083a5869d761978f52898c695b5b1701a8e633be1a191a1da3571e71",
       "condicoes": [
-        {"campo": "efluentes", "valores": ["lancamento rede coletora esgoto"], "trecho": "O lançamento indireto de efluentes no corpo receptor"},
-        {"fato": "Não há legislação ou normas específicas, disposições do órgão ambiental nem diretrizes da operadora do sistema de coleta e tratamento.", "trecho": "quando verificada a inexistência de legislação ou normas específicas"}
+        {"campo": "efluentes", "valores": ["lancamento rede coletora esgoto"], "trecho": "O lançamento indireto de efluentes"}
       ]
     },
-    "resolucao-conama-430-2011#art2_cpt": {
-      "texto_sha256": "e07216bbfd86b3d586f123301ffcd64826b2f965598acbd51ef8dd418d2dea1a",
+    "resolucao-conama-520-2026#art3_cpt": {
+      "texto_sha256": "dffbcc83d5989862134913981c408588500367db210db69f791444322421a066",
       "condicoes": [
         {"campo": "efluentes", "valores": ["infiltracao solo sumidouro"], "trecho": "A disposição de efluentes no solo"}
       ]
