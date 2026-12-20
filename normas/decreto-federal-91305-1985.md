@@ -7,14 +7,14 @@ numero: 91305
 ano: 1985
 data_assinatura: 1985-06-03
 ementa: "ALTERA DISPOSITIVOS DO REGULAMENTO DO CONSELHO NACIONAL DO MEIO AMBIENTE (CONAMA)."
-situacao: vigente
+situacao: revogada
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[decreto-federal-99274-1990]]"]
 cita: ["[[decreto-federal-88351-1983]]", "[[lei-federal-6938-1981]]"]
 tags: []
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1985-06-03;91305"
@@ -22,7 +22,7 @@ origem: "ctresb-leis 15eb09b618f federal/decretos/1985/dec-91305-1985-06-03.md"
 titulo: "Decreto nº 91.305 de 03/06/1985"
 tipo_fonte: "Decreto"
 data: 1985-06-03
-revogada: null
+revogada: "Decreto nº 99.274/1990, art. 46"
 forca_legal_fonte: "[\"NotInForce\"]"
 fonte_metadados: "https://normas.leg.br/api/public/normas?urn=urn:lex:br:federal:decreto:1985-06-03;91305&tipo_documento=maior-detalhe"
 sha256_metadados_fonte: "534f7d71eb62176d6f42130d4d802c98096e827e9e3de2e0c02b5d99e56f04ad"
@@ -32,6 +32,8 @@ baixado_em: 2026-10-16
 ---
 
 # Decreto Federal nº 91.305, de 3 de junho de 1985 {#decreto-federal-91305-1985}
+
+> **Revogado** pelo [[decreto-federal-99274-1990#art46|Decreto nº 99.274/1990, art. 46]].
 
 > **Ementa:** Altera dispositivos do Regulamento do Conselho Nacional do Meio Ambiente (CONAMA).
 
