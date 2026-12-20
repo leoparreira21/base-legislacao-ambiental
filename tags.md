@@ -43,7 +43,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#area-contigua` | 3 |
 | `#area-critica` | 1 |
 | `#area-de-preservacao-permanente` | 1 |
-| `#area-de-protecao-ambiental` | 1 |
+| `#area-de-protecao-ambiental` | 2 |
 | `#area-degradada` | 11 |
 | `#area-fragil` | 7 |
 | `#area-influencia` | 17 |
@@ -192,7 +192,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#credito-rural` | 2 |
 | `#crematorio` | 1 |
 | `#crime-ambiental` | 10 |
-| `#ctf` | 28 |
+| `#ctf` | 29 |
 | `#ctnbio` | 1 |
 | `#cubagem` | 4 |
 | `#curtume` | 2 |
@@ -286,12 +286,12 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#especie-exotica-invasora` | 5 |
 | `#estabilidade-solo` | 1 |
 | `#estacao-de-tratamento` | 1 |
-| `#estacao-ecologica` | 1 |
+| `#estacao-ecologica` | 2 |
 | `#estagio-probatorio` | 2 |
 | `#estagio-sucessional` | 10 |
 | `#estrutura-nautica` | 6 |
 | `#estudo-ambiental` | 60 |
-| `#estudo-impacto-ambiental` | 55 |
+| `#estudo-impacto-ambiental` | 56 |
 | `#estudo-impacto-vizinhanca` | 4 |
 | `#estudo-tecnico-preliminar` | 1 |
 | `#eta` | 1 |
@@ -305,7 +305,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fca` | 1 |
 | `#fds` | 1 |
 | `#fertilizante` | 11 |
-| `#fiscalizacao` | 88 |
+| `#fiscalizacao` | 89 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
 | `#flora` | 48 |
@@ -393,7 +393,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#informacao-falsa` | 6 |
 | `#informacao-pessoal` | 2 |
 | `#infracao` | 1 |
-| `#infracao-ambiental` | 57 |
+| `#infracao-ambiental` | 58 |
 | `#infracao-sanitaria` | 4 |
 | `#injecao` | 1 |
 | `#insalubridade` | 1 |
@@ -441,13 +441,13 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#lenha` | 9 |
 | `#liberacao-comercial` | 1 |
 | `#licenca-ampliacao` | 39 |
-| `#licenca-instalacao` | 59 |
-| `#licenca-operacao` | 63 |
+| `#licenca-instalacao` | 60 |
+| `#licenca-operacao` | 64 |
 | `#licenca-para-uso-da-configuracao` | 1 |
-| `#licenca-previa` | 53 |
+| `#licenca-previa` | 54 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 320 |
+| `#licenciamento-ambiental` | 321 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 6 |
 | `#licenciamento-monofasico` | 48 |
@@ -531,7 +531,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#movimentacao-solo` | 15 |
 | `#mtr` | 13 |
 | `#mudanca-uso` | 1 |
-| `#multa` | 35 |
+| `#multa` | 36 |
 | `#multa-ambiental` | 1 |
 | `#multa-diaria` | 1 |
 | `#municipio` | 21 |
@@ -654,7 +654,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pmgirs` | 7 |
 | `#pncp` | 1 |
 | `#pneu` | 7 |
-| `#pnma` | 7 |
+| `#pnma` | 8 |
 | `#pnrs` | 4 |
 | `#poco` | 12 |
 | `#poder-calorifico` | 1 |
@@ -832,7 +832,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sinima` | 2 |
 | `#sinir` | 12 |
 | `#sinisa` | 2 |
-| `#sisnama` | 14 |
+| `#sisnama` | 15 |
 | `#sistema-drenagem` | 71 |
 | `#sistema-gerenciamento-riscos` | 1 |
 | `#sistema-informacao-ambiental` | 3 |
@@ -873,7 +873,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#teleatendimento` | 1 |
 | `#termeletrica` | 1 |
 | `#terminal` | 2 |
-| `#termo-compromisso` | 22 |
+| `#termo-compromisso` | 23 |
 | `#termo-encerramento` | 2 |
 | `#termo-responsabilidade-solidaria` | 2 |
 | `#terra-indigena` | 17 |
@@ -914,7 +914,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#turbina-gas` | 2 |
 | `#turismo` | 13 |
 | `#ugl` | 6 |
-| `#unidade-conservacao` | 215 |
+| `#unidade-conservacao` | 216 |
 | `#unidade-de-conservacao` | 1 |
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 8 |
@@ -951,7 +951,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#voluntariado` | 2 |
 | `#vrq` | 1 |
 | `#xisto` | 1 |
-| `#zona-amortecimento` | 15 |
+| `#zona-amortecimento` | 16 |
 | `#zona-costeira` | 14 |
 | `#zona-de-mistura` | 1 |
 | `#zoneamento` | 63 |
