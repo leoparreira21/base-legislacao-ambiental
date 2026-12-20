@@ -12,10 +12,10 @@ publicacao: Diário Oficial da União nº 053, de 18/03/2005, págs. 58-63
 vigencia: na data da publicação
 ementa: "Dispõe sobre a classificação dos corpos de água e diretrizes ambientais para o seu enquadramento, bem como estabelece as condições e padrões de lançamento de efluentes, e dá outras providências."
 situacao: vigente
-texto: compilado (atualizado até a Resolução CONAMA 430/2011)
+texto: compilado (atualizado até a Resolução CONAMA 520/2026)
 regulamenta: []
 altera: []
-alterado_por: ["[[resolucao-conama-370-2006]]", "[[resolucao-conama-397-2008]]", "[[resolucao-conama-410-2009]]", "[[resolucao-conama-430-2011]]"]
+alterado_por: ["[[resolucao-conama-370-2006]]", "[[resolucao-conama-397-2008]]", "[[resolucao-conama-410-2009]]", "[[resolucao-conama-430-2011]]", "[[resolucao-conama-520-2026]]"]
 revoga: ["[[resolucao-conama-20-1986]]"]
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]", "[[decreto-federal-99274-1990]]", "[[resolucao-conama-274-2000]]", "[[lei-federal-9433-1997]]", "[[decreto-legislativo-204-2004]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-20-1986]]", "[[resolucao-conama-397-2008]]"]
@@ -28,6 +28,8 @@ fonte: "Portal do CONAMA, texto compilado (27 páginas; 'Este texto não substit
 > **Ementa:** Dispõe sobre a classificação dos corpos de água e diretrizes ambientais para o seu enquadramento, bem como estabelece as condições e padrões de lançamento de efluentes, e dá outras providências.
 
 > Nota do portal: Publicada no DOU nº 053, de 18/03/2005, págs. 58-63. • Alterada pela [[resolucao-conama-397-2008|Resolução 397/2008]], pela [[resolucao-conama-410-2009|Resolução 410/2009]] e pela [[resolucao-conama-430-2011|430/2011]].
+
+> Nota do conversor: a [[resolucao-conama-430-2011|Resolução CONAMA 430/2011]] foi revogada pela [[resolucao-conama-520-2026|Resolução CONAMA 520/2026]], que revogou de novo os mesmos dispositivos desta Resolução ([[resolucao-conama-520-2026#art34_cpt_inc1|art. 34, I]]). As condições e padrões de lançamento de efluentes estão agora na 520/2026.
 
 **Preâmbulo** {#preambulo} O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pelos [[lei-federal-6938-1981#art6_cpt_inc2|arts. 6º, inciso II e 8º, inciso VII, da Lei nº 6.938, de 31 de agosto de 1981]], regulamentada pelo [[decreto-federal-99274-1990|Decreto nº 99.274, de 6 de junho de 1990]] e suas alterações, tendo em vista o disposto em seu Regimento Interno, e
 
@@ -51,7 +53,7 @@ fonte: "Portal do CONAMA, texto compilado (27 páginas; 'Este texto não substit
 ## CAPÍTULO I – DAS DEFINIÇÕES
 
 ###### Art. 2º {#art2}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (revogado: inciso XXXVIII)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (revogado: inciso XXXVIII); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
 **Art. 2º, caput** {#art2_cpt} Para efeito desta Resolução são adotadas as seguintes definições:
 - **Art. 2º, caput, inciso I** {#art2_cpt_inc1} águas doces: águas com salinidade igual ou inferior a 0,5 ‰;
@@ -91,7 +93,7 @@ Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (revogado
 - **Art. 2º, caput, inciso XXXV** {#art2_cpt_inc35} tributário (ou curso de água afluente): corpo de água que flui para um rio maior ou para um lago ou reservatório;
 - **Art. 2º, caput, inciso XXXVI** {#art2_cpt_inc36} vazão de referência: vazão do corpo hídrico utilizada como base para o processo de gestão, tendo em vista o uso múltiplo das águas e a necessária articulação das instâncias do Sistema Nacional de Meio Ambiente-SISNAMA e do Sistema Nacional de Gerenciamento de Recursos Hídricos-SINGRH;
 - **Art. 2º, caput, inciso XXXVII** {#art2_cpt_inc37} virtualmente ausentes: que não é perceptível pela visão, olfato ou paladar; e
-- **Art. 2º, caput, inciso XXXVIII** {#art2_cpt_inc38} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+- **Art. 2º, caput, inciso XXXVIII** {#art2_cpt_inc38} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ## CAPÍTULO II – DA CLASSIFICAÇÃO DOS CORPOS DE ÁGUA
 
@@ -783,113 +785,113 @@ Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (revogado
 ## CAPÍTULO IV – DAS CONDIÇÕES E PADRÕES DE LANÇAMENTO DE EFLUENTES
 
 ###### Art. 24 {#art24}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 24, caput** {#art24_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 24, caput** {#art24_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 24, parágrafo único** {#art24_par1u} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 24, parágrafo único, inciso I** {#art24_par1u_inc1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 24, parágrafo único, inciso II** {#art24_par1u_inc2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 24, parágrafo único** {#art24_par1u} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 24, parágrafo único, inciso I** {#art24_par1u_inc1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 24, parágrafo único, inciso II** {#art24_par1u_inc2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 25 {#art25}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 25, caput** {#art25_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 25, caput** {#art25_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 25, parágrafo único** {#art25_par1u} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 25, parágrafo único, inciso I** {#art25_par1u_inc1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 25, parágrafo único, inciso II** {#art25_par1u_inc2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 25, parágrafo único, inciso III** {#art25_par1u_inc3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 25, parágrafo único, inciso IV** {#art25_par1u_inc4} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 25, parágrafo único, inciso V** {#art25_par1u_inc5} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 25, parágrafo único** {#art25_par1u} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 25, parágrafo único, inciso I** {#art25_par1u_inc1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 25, parágrafo único, inciso II** {#art25_par1u_inc2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 25, parágrafo único, inciso III** {#art25_par1u_inc3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 25, parágrafo único, inciso IV** {#art25_par1u_inc4} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 25, parágrafo único, inciso V** {#art25_par1u_inc5} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 26 {#art26}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 26, caput** {#art26_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 26, caput** {#art26_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 26, § 1º** {#art26_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 26, § 1º** {#art26_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 26, § 2º** {#art26_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 26, § 2º** {#art26_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 26, § 3º** {#art26_par3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 26, § 3º** {#art26_par3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 26, § 4º** {#art26_par4} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 26, § 4º** {#art26_par4} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 27 {#art27}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 27, caput** {#art27_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 27, caput** {#art27_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 27, parágrafo único** {#art27_par1u} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 27, parágrafo único** {#art27_par1u} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 28 {#art28}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 28, caput** {#art28_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 28, caput** {#art28_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 28, § 1º** {#art28_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 28, § 1º** {#art28_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 28, § 2º** {#art28_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 28, § 2º** {#art28_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 28, § 3º** {#art28_par3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 28, § 3º** {#art28_par3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 29 {#art29}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 29, caput** {#art29_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 29, caput** {#art29_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 30 {#art30}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 30, caput** {#art30_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 30, caput** {#art30_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 31 {#art31}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 31, caput** {#art31_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 31, caput** {#art31_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 32 {#art32}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 32, caput** {#art32_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 32, caput** {#art32_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 32, § 1º** {#art32_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 32, § 1º, inciso I** {#art32_par1_inc1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 32, § 1º, inciso II** {#art32_par1_inc2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 32, § 1º, inciso III** {#art32_par1_inc3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 32, § 1º** {#art32_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 32, § 1º, inciso I** {#art32_par1_inc1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 32, § 1º, inciso II** {#art32_par1_inc2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 32, § 1º, inciso III** {#art32_par1_inc3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 32, § 2º** {#art32_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 32, § 2º** {#art32_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 33 {#art33}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 33, caput** {#art33_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 33, caput** {#art33_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 33, parágrafo único** {#art33_par1u} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 33, parágrafo único** {#art33_par1u} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 34 {#art34}
-Alterações: [[resolucao-conama-397-2008#art1|Resolução 397/2008]] (inciso II do § 4º, Tabela X do § 5º e §§ 6º e 7º, estes acrescentados); [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-397-2008#art1|Resolução 397/2008]] (inciso II do § 4º, Tabela X do § 5º e §§ 6º e 7º, estes acrescentados); [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 34, caput** {#art34_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 34, caput** {#art34_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 34, § 1º** {#art34_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 34, § 1º** {#art34_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 34, § 2º** {#art34_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 34, § 2º** {#art34_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 34, § 3º** {#art34_par3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 34, § 3º** {#art34_par3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 34, § 4º** {#art34_par4} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 34, § 4º, inciso I** {#art34_par4_inc1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 34, § 4º, inciso II** {#art34_par4_inc2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 34, § 4º, inciso III** {#art34_par4_inc3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 34, § 4º, inciso IV** {#art34_par4_inc4} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 34, § 4º, inciso V** {#art34_par4_inc5} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-  - **Art. 34, § 4º, inciso V, item 1** {#art34_par4_inc5_ite1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-  - **Art. 34, § 4º, inciso V, item 2** {#art34_par4_inc5_ite2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 34, § 4º, inciso VI** {#art34_par4_inc6} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 34, § 4º** {#art34_par4} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 34, § 4º, inciso I** {#art34_par4_inc1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 34, § 4º, inciso II** {#art34_par4_inc2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 34, § 4º, inciso III** {#art34_par4_inc3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 34, § 4º, inciso IV** {#art34_par4_inc4} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 34, § 4º, inciso V** {#art34_par4_inc5} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+  - **Art. 34, § 4º, inciso V, item 1** {#art34_par4_inc5_ite1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+  - **Art. 34, § 4º, inciso V, item 2** {#art34_par4_inc5_ite2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 34, § 4º, inciso VI** {#art34_par4_inc6} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 34, § 5º** {#art34_par5} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 34, § 5º** {#art34_par5} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 **Art. 34, Tabela X** {#art34_tab10} #revogado
 
@@ -918,28 +920,28 @@ Alterações: [[resolucao-conama-397-2008#art1|Resolução 397/2008]] (inciso II
 - **Art. 34, Tabela X, linha 23** {#art34_tab10_lin23} #revogado 
 - **Art. 34, Tabela X, linha 24** {#art34_tab10_lin24} #revogado 
 
-*(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+*(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 34, § 6º** {#art34_par6} #revogado *(Incluído pela [[resolucao-conama-397-2008#art1|Resolução 397/2008]]; revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 34, § 6º** {#art34_par6} #revogado *(Incluído pela [[resolucao-conama-397-2008#art1|Resolução 397/2008]]; revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 34, § 7º** {#art34_par7} #revogado *(Incluído pela [[resolucao-conama-397-2008#art1|Resolução 397/2008]]; revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 34, § 7º** {#art34_par7} #revogado *(Incluído pela [[resolucao-conama-397-2008#art1|Resolução 397/2008]]; revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 35 {#art35}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 35, caput** {#art35_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 35, caput, inciso I** {#art35_cpt_inc1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
-- **Art. 35, caput, inciso II** {#art35_cpt_inc2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 35, caput** {#art35_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 35, caput, inciso I** {#art35_cpt_inc1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
+- **Art. 35, caput, inciso II** {#art35_cpt_inc2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 36 {#art36}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 36, caput** {#art36_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 36, caput** {#art36_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 37 {#art37}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 37, caput** {#art37_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 37, caput** {#art37_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ## CAPÍTULO V – DIRETRIZES AMBIENTAIS PARA O ENQUADRAMENTO
 
@@ -962,9 +964,9 @@ Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo r
 ## CAPÍTULO VI – DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 ###### Art. 39 {#art39}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 39, caput** {#art39_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 39, caput** {#art39_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 40 {#art40}
 
@@ -979,22 +981,22 @@ Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo r
 **Art. 42, caput** {#art42_cpt} Enquanto não aprovados os respectivos enquadramentos, as águas doces serão consideradas classe 2, as salinas e salobras classe 1, exceto se as condições de qualidade atuais forem melhores, o que determinará a aplicação da classe mais rigorosa correspondente.
 
 ###### Art. 43 {#art43}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 43, caput** {#art43_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 43, caput** {#art43_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 43, § 1º** {#art43_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 43, § 1º** {#art43_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 43, § 2º** {#art43_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 43, § 2º** {#art43_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 43, § 3º** {#art43_par3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 43, § 3º** {#art43_par3} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 43, § 4º** {#art43_par4} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 43, § 4º** {#art43_par4} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 44 {#art44}
-Alterações: [[resolucao-conama-370-2006#art1|Resolução CONAMA nº 370/2006]] (prazo prorrogado até 18/03/2007); [[resolucao-conama-410-2009#art1|Resolução CONAMA nº 410/2009]] (prorrogação por seis meses da publicação); [[resolucao-conama-430-2011#art32|Resolução CONAMA nº 430/2011]] (revogação posterior, mantida).
+Alterações: [[resolucao-conama-370-2006#art1|Resolução CONAMA nº 370/2006]] (prazo prorrogado até 18/03/2007); [[resolucao-conama-410-2009#art1|Resolução CONAMA nº 410/2009]] (prorrogação por seis meses da publicação); [[resolucao-conama-430-2011#art32|Resolução CONAMA nº 430/2011]] (revogação posterior, mantida).; [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 44, caput** {#art44_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 44, caput** {#art44_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 > Nota de rodapé ¹ do original: .
 
@@ -1007,13 +1009,13 @@ Alterações: [[resolucao-conama-370-2006#art1|Resolução CONAMA nº 370/2006]]
 **Art. 45, § 2º** {#art45_par2} As exigências e deveres previstos nesta Resolução caracterizam obrigação de relevante interesse ambiental.
 
 ###### Art. 46 {#art46}
-Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado)
+Alterações: [[resolucao-conama-430-2011#art32|Resolução 430/2011]] (artigo revogado); [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] (revogação reiterada)
 
-**Art. 46, caput** {#art46_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 46, caput** {#art46_cpt} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 46, § 1º** {#art46_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 46, § 1º** {#art46_par1} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
-**Art. 46, § 2º** {#art46_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]])*
+**Art. 46, § 2º** {#art46_par2} #revogado *(Revogado pela [[resolucao-conama-430-2011#art32|Resolução 430/2011]] e pela [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]])*
 
 ###### Art. 47 {#art47}
 
@@ -1067,6 +1069,25 @@ Este texto não substitui o publicado no DOU de 18/03/2005
 | [[resolucao-conama-410-2009#art1|Resolução 410/2009]] | [[#art44|Art. 44]] | Prorrogação histórica por seis meses a partir da publicação em 05/05/2009; dispositivo atualmente revogado |
 | [[resolucao-conama-430-2011#art32|Resolução 430/2011]] | [[#art44|Art. 44]] | Revogado |
 | [[resolucao-conama-430-2011#art32|Resolução 430/2011]] | [[#art46|Art. 46]] | Revogado |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art2_cpt_inc38|Art. 2º, inciso XXXVIII]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art24|Art. 24]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art25|Art. 25]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art26|Art. 26]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art27|Art. 27]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art28|Art. 28]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art29|Art. 29]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art30|Art. 30]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art31|Art. 31]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art32|Art. 32]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art33|Art. 33]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art34|Art. 34]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art35|Art. 35]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art36|Art. 36]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art37|Art. 37]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art39|Art. 39]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art43|Art. 43]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art44|Art. 44]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
+| [[resolucao-conama-520-2026#art34_cpt_inc1|Resolução 520/2026]] | [[#art46|Art. 46]] | Revogado (revogação reiterada; já revogado pela 430/2011) |
 
 Convenção: só o texto em vigor é transcrito. Redações anteriores e texto revogado foram removidos (decisão de Leo, 06/10/2026); os dispositivos revogados mantêm rótulo, ID, `#revogado` e a anotação da norma revogadora, e os alterados mantêm `#redacao-alterada` e a anotação. Para buscar só o texto vigente, exclua os dispositivos `#revogado`.
 
@@ -1109,6 +1130,7 @@ Tabelas (lidas das imagens das páginas 7 a 22 e 25, com a estrutura das célula
 
 Observação do conversor (não é texto normativo):
 
+- A [[resolucao-conama-520-2026|Resolução CONAMA 520/2026]] revogou a 430/2011 por inteiro e, no [[resolucao-conama-520-2026#art34_cpt_inc1|art. 34, I]], revogou de novo o inciso XXXVIII do art. 2º, os arts. 24 a 37 e os arts. 39, 43, 44 e 46 desta Resolução, os mesmos já revogados pela 430/2011. Por isso os dispositivos continuam revogados, agora com as duas notas. Nenhum dispositivo recebeu nova redação.
 - A [[resolucao-conama-430-2011|Resolução CONAMA 430/2011]] revogou o inciso XXXVIII do art. 2º, os arts. 24 a 37 e os arts. 39, 43, 44 e 46 ([[resolucao-conama-430-2011#art32|art. 32]]) e passou a tratar das condições e padrões de lançamento de efluentes. Para lançamento de efluentes, consulte a 430/2011; esta resolução segue valendo para a classificação dos corpos de água, o enquadramento e os padrões de qualidade (Tabelas I a IX).
 - O PDF cita apenas as Resoluções 410/2009 e 430/2011 como alteradoras. As Resoluções CONAMA 370/2006 (prorrogação do prazo do art. 44) e 397/2008 (alterações no art. 34) também mexeram nesses dispositivos, hoje revogados; o texto compilado do PDF não mostra essas redações intermediárias. Conferir se for preciso aplicar a redação vigente em data anterior a 2011.
 - O [[#art42|art. 42]] (águas doces sem enquadramento aprovado são consideradas classe 2) segue em vigor e é o ponto de partida para a análise de outorga e de lançamento quando o corpo receptor não tem enquadramento.

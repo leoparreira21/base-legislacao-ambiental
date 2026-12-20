@@ -34,7 +34,7 @@
     "esperados": [
       "rdc-anvisa-222-2018#art71_cpt",
       "rdc-anvisa-222-2018#art81_cpt",
-      "resolucao-conama-430-2011#art1_par1u"
+      "resolucao-conama-520-2026#art5_cpt"
     ],
     "criterio_manual": "Rede não autoriza descarte irrestrito; verificar tratamento, periculosidade e diretrizes da operadora."
   },
@@ -277,7 +277,7 @@
       "instrucao-normativa-iat-29-2026#art7_cpt_inc2",
       "instrucao-normativa-iat-29-2026#art7_par2",
       "instrucao-normativa-iat-29-2026#art7_cpt_inc1_alia",
-      "resolucao-conama-430-2011#art2_cpt"
+      "resolucao-conama-520-2026#art3_cpt"
     ],
     "criterio_manual": "Infiltração doméstica tratada, vedação Karst e ponto final da rede são verificações distintas; não presumir localização."
   },
@@ -340,7 +340,7 @@
       "enquadramentos aprovados"
     ],
     "esperados": [
-      "resolucao-conama-430-2011#art21_cpt",
+      "resolucao-conama-520-2026#art19_cpt",
       "resolucao-conama-357-2005#art42_cpt"
     ],
     "criterio_manual": "Separar padrão de emissão e qualidade do receptor; não usar artigos revogados da CONAMA 357 como limites atuais."

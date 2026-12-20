@@ -11,13 +11,13 @@ data_publicacao: 2011-05-16
 publicacao: Diário Oficial da União nº 92, de 16/05/2011, pág. 89
 vigencia: na data da publicação
 ementa: "Dispõe sobre as condições e padrões de lançamento de efluentes, complementa e altera a Resolução nº 357, de 17 de março de 2005, do Conselho Nacional do Meio Ambiente-CONAMA."
-situacao: vigente
+situacao: revogada
 natureza: complementa e altera (revoga dispositivos) a Resolução CONAMA 357/2005
 regulamenta: []
 altera: ["[[resolucao-conama-357-2005]]"]
 alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[resolucao-conama-520-2026]]"]
 cita: ["[[lei-federal-6938-1981]]", "[[decreto-federal-99274-1990]]", "[[portaria-mma-168-2005]]", "[[resolucao-conama-357-2005]]", "[[lei-federal-9605-1998]]"]
 tags: [abastecimento, automonitoramento, baixo-impacto-ambiental, balneabilidade, cancelamento-licenca, carga-poluidora, cianobacteria, dcp, diluicao, disposicao-solo, efluente, emissario-submarino, esgoto-sanitario, fosforo, laboratorio-acreditado, lagoa-tratamento, lancamento, laudo-tecnico, lixiviado, materiais-sedimentaveis, monitoramento, oleos-graxas, padrao-lancamento, padrao-qualidade, pop, prorrogacao-prazo, responsavel-tecnico, restricao-temporaria, agua-reuso, sancao, servico-saude, suspensao-licenca, transicao, tratamento-efluente, vazao]
 fonte: "PDF redigitado em Word (11 páginas, sem brasão, sem assinatura), enviado por Leo; texto conferido com o PDF"
@@ -26,6 +26,8 @@ fonte: "PDF redigitado em Word (11 páginas, sem brasão, sem assinatura), envia
 # Resolução CONAMA nº 430, de 13 de maio de 2011 {#resolucao-conama-430-2011}
 
 > **Ementa:** Dispõe sobre as condições e padrões de lançamento de efluentes, complementa e altera a [[resolucao-conama-357-2005|Resolução nº 357, de 17 de março de 2005]], do Conselho Nacional do Meio Ambiente-CONAMA.
+
+> **Revogada** pela [[resolucao-conama-520-2026#art34_cpt_inc2|Resolução CONAMA nº 520/2026]] (art. 34, II), publicada no DOU de 17/12/2026, que passou a dispor sobre as condições e padrões de lançamento de efluentes.
 
 **Preâmbulo** {#preambulo} O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pelo [[lei-federal-6938-1981#art8_cpt_inc7|inciso VII do art. 8º da Lei nº 6.938, de 31 de agosto de 1981]], regulamentada pelo [[decreto-federal-99274-1990|Decreto nº 99.274, de 6 de junho de 1990]] e suas alterações, tendo em vista o disposto em seu Regimento Interno, Anexo à [[portaria-mma-168-2005|Portaria nº 168, de 13 de junho de 2005]], resolve:
 
@@ -368,6 +370,8 @@ Fonte: PDF enviado por Leo, redigitado em Word (11 páginas), sem brasão, sem i
 Tabela I do art. 16: lida das imagens das páginas 5 e 6. São 31 linhas: 21 de parâmetros inorgânicos e 10 de parâmetros orgânicos. A tabela atravessa a quebra de página sem repetir o cabeçalho; o cabeçalho "Parâmetros Orgânicos | Valores máximos" é intermediário e foi incorporado a cada linha. "Cr+6" e "Cr+3" têm a carga em sobrescrito; "C6H5OH" tem os números em subscrito.
 
 ## Relação com outras normas {#relacao-outras-normas}
+
+- **Revogação total.** A [[resolucao-conama-520-2026|Resolução CONAMA 520/2026]] revogou esta Resolução ([[resolucao-conama-520-2026#art34_cpt_inc2|art. 34, II]]), com vigência na data da publicação (DOU de 17/12/2026), e revogou de novo os dispositivos da 357/2005 citados no [[#art32|art. 32]]. Licenças já expedidas podem ter prazo de até 5 anos para se adequar às condições novas ou mais rigorosas ([[resolucao-conama-520-2026#art32|art. 32 da 520]]).
 
 Observação do conversor (não é texto normativo):
 
