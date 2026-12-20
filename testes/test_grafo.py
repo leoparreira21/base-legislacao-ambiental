@@ -21,9 +21,9 @@ class GrafoTeste(unittest.TestCase):
         cls.itens = {d["chave"]: d for d in cls.dispositivos["dispositivos"]}
 
     def test_granularidade_e_hierarquia(self):
-        chave = "resolucao-conama-430-2011#art1_par1u"
+        chave = "resolucao-conama-520-2026#art5_cpt"
         dispositivo = self.itens[chave]
-        self.assertEqual(dispositivo["pai"], "resolucao-conama-430-2011#art1")
+        self.assertEqual(dispositivo["pai"], "resolucao-conama-520-2026#art5")
         self.assertIn("lançamento indireto", dispositivo["texto"])
         # tags temáticas ficam só no frontmatter (2026-11-15): nada a herdar no corpo
         self.assertEqual(dispositivo["tags_herdadas"], [])
@@ -45,8 +45,8 @@ class GrafoTeste(unittest.TestCase):
         self.assertTrue(all(a["origem"] for a in self.grafo["pendentes"]))
 
     def test_verificador_da_resposta(self):
-        chave = "resolucao-conama-430-2011#art1_par1u"
-        trecho = "O lançamento indireto de efluentes no corpo receptor"
+        chave = "resolucao-conama-520-2026#art5_cpt"
+        trecho = "O lançamento indireto de efluentes deve atender"
         resposta = {
             "versao": "consulta-hibrida/1", "commit": "a" * 40,
             "itens": [{
@@ -98,8 +98,8 @@ class GrafoTeste(unittest.TestCase):
         self.assertEqual(set(fs), set(self.dispositivos["documentos"]))
         # revogada não entra; remissão para outra norma vem copiada em destinos
         self.assertEqual(fs["rdc-anvisa-306-2004"]["dispositivos"], [])
-        origem = "resolucao-conama-430-2011#art1_par1u"
-        self.assertTrue(any(d["chave"] == origem for d in fs["resolucao-conama-430-2011"]["dispositivos"]))
+        origem = "resolucao-conama-520-2026#art5_cpt"
+        self.assertTrue(any(d["chave"] == origem for d in fs["resolucao-conama-520-2026"]["dispositivos"]))
         externos = [(n, k) for n, f in fs.items() for ds in f["remissoes"].values() for k in ds
                     if k.split("#")[0] != n]
         self.assertTrue(externos)
@@ -107,7 +107,7 @@ class GrafoTeste(unittest.TestCase):
 
     def test_fatia_adulterada_e_detectada(self):
         fs = fatias(self.dispositivos, self.grafo)
-        norma = "resolucao-conama-430-2011"
+        norma = "resolucao-conama-520-2026"
         texto = copy.deepcopy(fs)
         texto[norma]["dispositivos"][0]["texto"] += " acréscimo"
         self.assertTrue(validar_fatias(self.dispositivos, self.grafo, texto))
