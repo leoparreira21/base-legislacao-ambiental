@@ -9,7 +9,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#advertencia` | 5 |
 | `#aecr` | 1 |
 | `#aeroporto` | 12 |
-| `#agricultura-familiar` | 10 |
+| `#agricultura-familiar` | 11 |
 | `#agroindustria` | 1 |
 | `#agropecuaria` | 13 |
 | `#agrotoxico` | 31 |
@@ -34,7 +34,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#anvisa` | 4 |
 | `#apa` | 25 |
 | `#apicultura` | 1 |
-| `#app` | 123 |
+| `#app` | 124 |
 | `#apreensao` | 6 |
 | `#aquicultura` | 23 |
 | `#arborizacao-urbana` | 4 |
@@ -57,7 +57,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#area-urbana` | 14 |
 | `#area-urbana-consolidada` | 6 |
 | `#area-verde` | 2 |
-| `#area-verde-urbana` | 10 |
+| `#area-verde-urbana` | 11 |
 | `#arie` | 1 |
 | `#armazenamento` | 5 |
 | `#armazenamento-agrotoxico` | 4 |
@@ -114,7 +114,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#canalizacao` | 3 |
 | `#cancelamento-licenca` | 7 |
 | `#captacao` | 26 |
-| `#car` | 70 |
+| `#car` | 71 |
 | `#caracterizacao-agronomica` | 2 |
 | `#caracterizacao-empreendimento` | 3 |
 | `#carcinicultura` | 3 |
@@ -160,7 +160,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#compostagem` | 20 |
 | `#comprovante-destinacao` | 1 |
 | `#comunicacao-ambiental` | 1 |
-| `#comunidade-tradicional` | 17 |
+| `#comunidade-tradicional` | 19 |
 | `#concessao-florestal` | 1 |
 | `#concessao-uso` | 1 |
 | `#condicao-hiperbarica` | 1 |
@@ -281,7 +281,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#esgotamento-sanitario` | 14 |
 | `#esgoto-sanitario` | 27 |
 | `#espaco-confinado` | 1 |
-| `#especie-ameacada` | 21 |
+| `#especie-ameacada` | 22 |
 | `#especie-exotica` | 31 |
 | `#especie-exotica-invasora` | 5 |
 | `#estabilidade-solo` | 1 |
@@ -470,14 +470,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#logistica-reversa` | 25 |
 | `#londrina` | 1 |
 | `#lor` | 26 |
-| `#loteamento` | 11 |
+| `#loteamento` | 12 |
 | `#lqa` | 1 |
 | `#lqp` | 1 |
 | `#maltearia` | 1 |
 | `#manancial` | 44 |
 | `#mandioca` | 3 |
 | `#manejo-fauna` | 2 |
-| `#manejo-florestal` | 18 |
+| `#manejo-florestal` | 20 |
 | `#manguezal` | 2 |
 | `#manifestacao-juridica` | 3 |
 | `#manual-tecnico` | 2 |
@@ -576,7 +576,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#padrao-qualidade` | 14 |
 | `#padroes-de-lancamento` | 1 |
 | `#papel-celulose` | 9 |
-| `#parcelamento-solo` | 25 |
+| `#parcelamento-solo` | 26 |
 | `#parecer-tecnico` | 11 |
 | `#parque-aquicola` | 2 |
 | `#parque-urbano` | 1 |
@@ -632,7 +632,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#plano-de-contingencia` | 1 |
 | `#plano-de-desativacao` | 1 |
 | `#plano-de-emergencia` | 6 |
-| `#plano-diretor` | 11 |
+| `#plano-diretor` | 12 |
 | `#plano-encerramento` | 3 |
 | `#plano-estadual-residuos-solidos` | 3 |
 | `#plano-gerencia-rejeito-radioativo` | 2 |
@@ -694,7 +694,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#procuracao` | 16 |
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 2 |
-| `#produto-florestal-nao-madeireiro` | 9 |
+| `#produto-florestal-nao-madeireiro` | 10 |
 | `#produto-perigoso` | 18 |
 | `#produto-remediador` | 1 |
 | `#produtos-perigosos` | 2 |
@@ -826,7 +826,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sicar` | 12 |
 | `#siderurgia` | 2 |
 | `#silvicultura` | 1 |
-| `#sinaflor` | 22 |
+| `#sinaflor` | 23 |
 | `#sinalizacao-seguranca` | 3 |
 | `#singreh` | 2 |
 | `#sinima` | 2 |
@@ -932,7 +932,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#valor-orientador` | 5 |
 | `#vaso-pressao` | 1 |
 | `#vazao` | 15 |
-| `#vegetacao-nativa` | 45 |
+| `#vegetacao-nativa` | 46 |
 | `#veiculo-leve` | 5 |
 | `#veiculo-pesado` | 3 |
 | `#veterinario` | 1 |

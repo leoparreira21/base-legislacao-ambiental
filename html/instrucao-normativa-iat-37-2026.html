@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instrução Normativa IAT nº 37, de 09 de novembro de 2026</title>
+<style>
+:root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#0D2238;--texto:#F6F7F5;--suave:#C6D5DE;--linha:#4B6A7C;--realce:#A6D36A;--realce-fundo:#1B4B3E;--revogado:#A7B9C4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
+header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
+.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
+.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
+.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
+.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
+.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
+.barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
+.barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
+.barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
+details{margin:2px 0}
+summary{cursor:pointer;list-style:none;padding:3px 6px;border-radius:4px;font-family:system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--suave);margin:0 .5em 1px .1em;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:var(--realce-fundo)}
+.corpo{margin-left:1.1em;padding-left:10px;border-left:1px solid var(--linha)}
+.sec>summary{font-weight:700;text-transform:none}
+.sec.n2>summary{font-size:1.05rem}
+.sec.extra>summary{font-weight:500;color:var(--suave)}
+.sec.anexo>summary{font-weight:700;color:var(--texto)}
+.art>summary{font-weight:600;color:var(--realce)}
+.disp>summary{display:inline-block;font-size:.92rem;color:var(--realce)}
+.disp[open]>summary{float:left;margin-right:6px;line-height:1.6;padding-top:0;padding-bottom:0}
+.disp[open]>.corpo{margin-left:0;padding-left:0;border-left:none;display:flow-root}
+.disp[open]>.corpo>.texto:first-child{margin-top:0}
+.disp[open]>.corpo>details{margin-left:1.6em}
+p{margin:4px 0}
+.texto{margin:2px 0 6px}
+.lin{margin:3px 0}
+.nota{font:.8rem/1.4 system-ui,sans-serif;color:var(--suave);margin:6px 0}
+.item{padding-left:1em}
+.item.r1{padding-left:2em}.item.r2{padding-left:3em}.item.r3{padding-left:4em}.item.r4{padding-left:5em}
+.revogado>summary,.revogado .texto{color:var(--revogado)}
+del{color:var(--revogado)}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--linha);color:var(--suave)}
+a{color:var(--realce)}
+.pendente{border-bottom:1px dotted var(--suave)}
+.extra{font-weight:400;font-size:.85rem}
+.tabela{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+th,td{border:1px solid var(--linha);padding:4px 8px;vertical-align:top;text-align:left}
+th{background:var(--realce-fundo);font-weight:600}
+tr.revogado td{color:var(--revogado);text-decoration:line-through}
+td.alvo,tr.alvo td{background:var(--marca)}
+img{max-width:100%;height:auto}
+code{font-size:.85em}
+.alvo{background:var(--marca);color:var(--marca-texto);border-radius:4px}
+.alvo summary,.alvo a,.alvo .texto,.alvo del{color:var(--marca-texto)}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-thumb{background:var(--scrollbar);border:2px solid var(--fundo);border-radius:6px}
+*::-webkit-scrollbar-thumb:hover{background:var(--suave)}
+:focus-visible{outline:2px solid var(--realce);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important}}
+@media(forced-colors:active){*{scrollbar-color:auto}.alvo{background:Highlight;color:HighlightText}.alvo summary,.alvo a,.alvo .texto,.alvo del{color:HighlightText}}
+.niveis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0 8px;font:.78rem system-ui,sans-serif;color:var(--suave)}
+.niveis span{margin-right:2px}
+.niveis button{font:inherit;padding:2px 8px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--suave);cursor:pointer}
+.niveis button:hover{border-color:var(--realce);color:var(--realce)}
+.niveis button.ativo{background:var(--realce-fundo);border-color:var(--realce);color:var(--realce);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="instrucao-normativa-iat-37-2026">Instrução Normativa IAT nº 37, de 09 de novembro de 2026</h1><p class="ementa"><strong>Súmula:</strong> Regulamentar as especificidades dos projetos de loteamentos licenciados pelo poder público, considerando a <a href="lei-estadual-15616-2007.html">Lei Estadual n° 15.616</a> de 04 de setembro de 2007.</p></header>
+<div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
+<details class="disp" id="preambulo"><summary title="Preâmbulo">Preâmbulo</summary><div class="corpo"><p class="texto">O Diretor-Presidente do Instituto Água e Terra - IAT, nomeado pelo <span class="pendente" title="Norma ainda não incluída na base: decreto-estadual-13433-2026">Decreto Estadual n.º 13.433</span>, de 23 de abril de 2026, no uso das atribuições que lhe conferem a <a href="lei-estadual-10066-1992.html">Lei Estadual nº 10.066</a>, de 27 de julho de 1992, <a href="lei-estadual-20070-2019.html">Lei Estadual nº 20.070</a>, de 18 de dezembro de 2019, <span class="pendente" title="Norma ainda não incluída na base: decreto-estadual-3813-2020">Decreto Estadual nº 3.813</span>, de 09 de janeiro de 2020 e <span class="pendente" title="Norma ainda não incluída na base: decreto-estadual-11977-2022">Decreto Estadual nº 11.977</span>, de 16 de agosto de 2022, e</p><p>Considerando a <a href="lei-federal-6766-1979.html">Lei Federal nº 6.766</a>, de 19 de dezembro de 1979, e alterações posteriores, que dispõe sobre o Parcelamento do Solo Urbano e dá outras providências;</p><p>Considerando a <a href="lei-federal-10257-2001.html">Lei Federal nº 10.257</a>, de 10 de julho de 2001, que institui o Estatuto das Cidades;</p><p>Considerando a <a href="lei-federal-11428-2006.html">Lei Federal nº 11.428</a>, de 22 de dezembro de 2006, que dispõe sobre a utilização e proteção da vegetação nativa do Bioma Atlântica, e dá outras providências;</p><p>Considerando a <a href="lei-complementar-federal-140-2011.html">Lei Complementar nº 140</a>, de 8 de dezembro de 2011, que fixa normas, nos termos dos incisos III, VI e VII do caput e do parágrafo único do art. 23 da Constituição Federal, para a cooperação entre a União, os Estados, o Distrito Federal e os Municípios nas ações administrativas decorrentes do exercício da competência comum relativas à proteção das paisagens naturais notáveis, à proteção do meio ambiente, ao combate à poluição em qualquer de suas formas e à preservação das florestas, da fauna e da flora.</p><p>Considerando a <a href="lei-federal-12651-2012.html">Lei Federal nº 12.651</a>, de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa e suas alterações posteriores;</p><p>Considerando as finalidades básicas do Instituto Água e Terra conforme estabelecido na <a href="lei-estadual-20070-2019.html">Lei Estadual n° 20.070</a>, de 18 de dezembro de 2019;</p><p>Considerando a <a href="lei-estadual-15616-2007.html">Lei Estadual n° 15.616</a>, de 04 de setembro de 2007, dispõe que os loteamentos licenciados pelo Poder Público devem ser projetados conforme especifica e adota outras providências;</p><p>Considerando a <a href="lei-federal-15190-2025.html">Lei Federal n° 15.190</a>, de 08 de agosto de 2025, a qual estabeleceu as normas gerais nacionais para o licenciamento ambiental de atividades ou empreendimentos que utilizam recursos ambientais ou que sejam efetiva ou potencialmente poluidores;</p><p>Considerando o disposto na Resolução do Conselho Nacional de Meio AmbienteCONAMA nº 237, de 19 de dezembro de 1997;</p><p>Considerando a <a href="lei-estadual-22252-2024.html">Lei Estadual nº 22.252</a>, de 12 de dezembro de 2024 que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;</p><p>Considerando o <a href="decreto-estadual-9541-2025.html">Decreto Estadual nº 9541</a>, de 10 de abril de 2025, que regulamenta a <a href="lei-estadual-22252-2024.html">Lei Estadual nº 22.252</a>, de 12 de dezembro de 2024 que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná;</p><p>Considerando o disposto na <a href="instrucao-normativa-iat-21-2025.html">Instrução Normativa IAT nº 21</a>, de 25 de abril de 2025, ou outra que vier a substituí-la, que estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de empreendimentos imobiliários urbanos no território paranaense;</p><p>Considerando o disposto na <a href="instrucao-normativa-iat-5-2026.html">Instrução Normativa IAT nº 05</a>, de 13 de janeiro de 2026, ou outra que vier a substituí-la, que estabelece critérios e procedimentos para autorização de supressão de vegetação nativa no Estado do Paraná, nos termos que especifica;</p><p>RESOLVE:</p></div></details><details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="cpt" id="art1_cpt"><p class="texto">Regulamentar as especificidades dos projetos de loteamentos licenciados pelo poder público, considerando a <a href="lei-estadual-15616-2007.html">Lei Estadual n° 15.616</a> de 04 de setembro de 2007.</p></div></div></details><details class="sec estrutura n2"><summary>CAPÍTULO I – DAS DEFINIÇÕES</summary><div class="corpo"><details class="art" id="art2"><summary>Art. 2º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: incisos">incisos</button></div><div class="cpt" id="art2_cpt"><p class="texto">Para os fins desta Instrução Normativa, consideram-se as seguintes definições:</p><details class="disp" id="art2_cpt_inc1" data-p="1"><summary title="Art. 2º, caput, inciso I">I</summary><div class="corpo"><p class="texto">Área de Preservação Permanente – APP: área protegida, coberta ou não por vegetação nativa, com a função ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica e a biodiversidade, facilitar o fluxo gênico de fauna e flora, proteger o solo e assegurar o bem-estar das populações humanas, conforme <a href="lei-federal-12651-2012.html">Lei Federal nº 12.651</a>/2012;</p></div></details><details class="disp" id="art2_cpt_inc2" data-p="1"><summary title="Art. 2º, caput, inciso II">II</summary><div class="corpo"><p class="texto">Área verde urbana: espaços, públicos ou privados, com predomínio de vegetação, preferencialmente nativa, natural ou recuperada, previstos no Plano Diretor, nas Leis de Zoneamento Urbano e Uso do Solo do Município, indisponíveis para construção de moradias, destinados aos propósitos de recreação, lazer, melhoria da qualidade ambiental urbana, proteção dos recursos hídricos, manutenção ou melhoria paisagística, proteção de bens e manifestações culturais;</p></div></details><details class="disp" id="art2_cpt_inc3" data-p="1"><summary title="Art. 2º, caput, inciso III">III</summary><div class="corpo"><p class="texto">Lote: terreno servido de infraestrutura básica cujas dimensões atendam aos índices urbanísticos definidos pelo plano diretor ou lei municipal para a zona em que se situe, podendo ser constituído sob a forma de imóvel autônomo ou de unidade imobiliária integrante de condomínio de lotes;</p></div></details><details class="disp" id="art2_cpt_inc4" data-p="1"><summary title="Art. 2º, caput, inciso IV">IV</summary><div class="corpo"><p class="texto">Loteamento: subdivisão de uma gleba em lotes destinados à edificação, com abertura de novas vias de circulação, logradouros públicos ou prolongamento, modificação ou ampliação das vias existentes, em conformidade com a <a href="lei-federal-6766-1979.html">Lei Federal nº 6.766</a>, de 19 de dezembro de 1979.</p></div></details><details class="disp" id="art2_cpt_inc5" data-p="1"><summary title="Art. 2º, caput, inciso V">V</summary><div class="corpo"><p class="texto">Nascente: afloramento natural do lençol freático que apresenta perenidade e dá início a um curso d’água;</p></div></details><details class="disp" id="art2_cpt_inc6" data-p="1"><summary title="Art. 2º, caput, inciso VI">VI</summary><div class="corpo"><p class="texto">Projeto Paisagístico: Projeto elaborado por técnico habilitado, integrando os remanescentes florestais, Áreas Verdes Urbanas e APPs ao meio urbano, de modo a contribuir para o bem-estar e qualidade de vida da população e a preservação ambiental.</p></div></details><details class="disp" id="art2_cpt_inc7" data-p="1"><summary title="Art. 2º, caput, inciso VII">VII</summary><div class="corpo"><p class="texto">Remanescente de Vegetação Nativa: área de vegetação que mantém, total ou parcialmente, características da vegetação original de um ecossistema, mesmo após intervenções humanas, além de desempenhar funções ecológicas essenciais, como a manutenção do ciclo hidrológico, a proteção do solo contra erosão e a preservação de polinizadores e outras espécies. Inclui formações florestais, savânicas, campestres e demais tipos de vegetação que, apesar de modificações ou degradações, ainda preservam aspectos significativos da biodiversidade, da estrutura e das funções ecológicas originais.</p></div></details><details class="disp" id="art2_cpt_inc8" data-p="1"><summary title="Art. 2º, caput, inciso VIII">VIII</summary><div class="corpo"><p class="texto">Sistema viário: conjunto de vias de circulação terrestre, incluindo ruas, avenidas, estradas, rodovias e caminhos, que são planejadas, classificadas e hierarquizadas de acordo com sua função no transporte de pessoas e bens.</p></div></details><details class="disp" id="art2_cpt_inc9" data-p="1"><summary title="Art. 2º, caput, inciso IX">IX</summary><div class="corpo"><p class="texto">Via paisagística: rua situada após as faixas de Áreas de Preservação Permanente APPs com a função de delimitação destas áreas, contemplando paisagismo apropriado à cada situação, destinada a permitir livre acesso para monitoramento e conservação por parte da administração pública.</p></div></details></div></div></details></div></details><details class="sec estrutura n2"><summary>CAPÍTULO II – DOS CRITÉRIOS PARA LOTEAMENTO</summary><div class="corpo"><details class="art" id="art3"><summary>Art. 3º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art3_cpt"><p class="texto">Nos projetos de loteamentos em que haja a incidência de Área de Preservação Permanente, deve ser prevista uma via paisagística entre os limites da APP e os lotes, conforme exemplificado no Anexo I.</p></div><details class="disp" id="art3_par1" data-p="1"><summary title="Art. 3º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">As divisas laterais ou de fundos dos lotes não poderão confrontar diretamente as Áreas de Preservação Permanente.</p></div></details><details class="disp" id="art3_par2" data-p="1"><summary title="Art. 3º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">É vedada a inclusão de Áreas Verdes Urbanas e Áreas de Preservação Permanente APPs como área privativa dos lotes projetados.</p></div></details><details class="disp" id="art3_par3" data-p="1"><summary title="Art. 3º, § 3º">§ 3º</summary><div class="corpo"><p class="texto">A distância da via paisagística em relação ao curso d’água deverá obedecer ao disposto na <a href="lei-federal-12651-2012.html">Lei Federal nº 12.651</a>/2012, ou outra que vier a substituí-la, no que se refere à Área de Preservação Permanente.</p></div></details><details class="disp" id="art3_par4" data-p="1"><summary title="Art. 3º, § 4º">§ 4º</summary><div class="corpo"><p class="texto">As vias paisagísticas devem atender às diretrizes de arruamento estabelecidas pela legislação do Sistema Viário Municipal e Estadual.</p></div></details><details class="disp" id="art3_par5" data-p="1"><summary title="Art. 3º, § 5º">§ 5º</summary><div class="corpo"><p class="texto">Em loteamentos adjacentes que compartilhem APPs ou áreas de remanescentes de vegetação nativa com vias paisagísticas, os projetos devem ser harmonizados para assegurar a continuidade dessas áreas de preservação, dos remanescentes e suas respectivas vias, independentemente da distância da via paisagística ao curso d'água.</p></div></details></div></details><details class="art" id="art4"><summary>Art. 4º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" title="Abre o texto até: §§">§§</button><button type="button" data-nivel="2" class="ativo" title="Abre o texto até: incisos">incisos</button></div><div class="cpt" id="art4_cpt"><p class="texto">As dimensões das vias paisagísticas serão estabelecidas pelo Plano Diretor Municipal, por meio da Lei do Sistema Viário.</p></div><details class="disp" id="art4_par1" data-p="1"><summary title="Art. 4º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">Na ausência de definição específica, serão aplicáveis as dimensões mínimas definidas para as vias locais, podendo o Conselho Municipal de Urbanismo alterar sua classificação conforme a necessidade local.</p></div></details><details class="disp" id="art4_par2" data-p="1"><summary title="Art. 4º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">As vias paisagísticas mencionadas no caput deverão ter seus traçados ajustados para contornar áreas verdes urbanas quando adjacentes às APPs, podendo incluir, a critério do órgão licenciador competente, áreas com condições naturais específicas, como:</p><details class="disp" id="art4_par2_inc1" data-p="2"><summary title="Art. 4º, § 2º, inciso I">I</summary><div class="corpo"><p class="texto">Entorno da APP com declividade superior a 30%;</p></div></details><details class="disp" id="art4_par2_inc2" data-p="2"><summary title="Art. 4º, § 2º, inciso II">II</summary><div class="corpo"><p class="texto">Ocupações irregulares;</p></div></details><details class="disp" id="art4_par2_inc3" data-p="2"><summary title="Art. 4º, § 2º, inciso III">III</summary><div class="corpo"><p class="texto">Áreas com riscos geológicos e geotécnicos;</p></div></details><details class="disp" id="art4_par2_inc4" data-p="2"><summary title="Art. 4º, § 2º, inciso IV">IV</summary><div class="corpo"><p class="texto">Áreas sujeitas à inundação.</p></div></details></div></details></div></details><details class="art" id="art5"><summary>Art. 5º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art5_cpt"><p class="texto">As Áreas de Preservação Permanente, Áreas Verdes Urbanas e as Vias Paisagísticas devidamente implantadas com infraestrutura básica deverão ser doadas ao município.</p></div><details class="disp" id="art5_par1" data-p="1"><summary title="Art. 5º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">A área destinada às vias paisagísticas poderá ser computada naquelas a serem doadas para sistemas de circulação ou para implantação de equipamentos urbanos e comunitários em loteamentos.</p></div></details><details class="disp" id="art5_par2" data-p="1"><summary title="Art. 5º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">Deverá ser apresentado no licenciamento ambiental, o projeto paisagístico elaborado por técnico habilitado visando o desempenho das funções ecológicas, paisagísticas e recreativas destas áreas, propiciando a melhoria da qualidade estética, funcional e ambiental do loteamento, sendo dotada de vegetação arbórea arbustiva e espaços livres de impermeabilização.</p></div></details></div></details><details class="art" id="art6"><summary>Art. 6º</summary><div class="corpo"><div class="cpt" id="art6_cpt"><p class="texto">Na impossibilidade de implantação da via paisagística, devido às condições naturais do terreno ou a mobilidade local ou regional tornar inviável sua execução, desde que atestado por técnico habilitado, o empreendedor deverá apresentar uma solução técnica possível, sujeita à aprovação no licenciamento ambiental pelo órgão competente, desde que não implique na promoção de lotes junto às Áreas de Preservação Permanente.</p></div></div></details><details class="art" id="art7"><summary>Art. 7º</summary><div class="corpo"><div class="cpt" id="art7_cpt"><p class="texto">O município poderá estabelecer uma faixa adicional entre o curso hídrico e a via paisagística, após a finalização da Área de Preservação Permanente.</p></div></div></details><details class="art" id="art8"><summary>Art. 8º</summary><div class="corpo"><div class="cpt" id="art8_cpt"><p class="texto">Após a implantação do loteamento, a manutenção da integridade física e do equilíbrio físico e biológico das Áreas de Preservação Permanente e das vias paisagísticas será de responsabilidade do Poder Público local.</p></div></div></details></div></details><details class="sec estrutura n2"><summary>CAPÍTULO III – DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS</summary><div class="corpo"><details class="art" id="art9"><summary>Art. 9º</summary><div class="corpo"><div class="cpt" id="art9_cpt"><p class="texto">O órgão licenciador estadual poderá atuar de forma subsidiária, quando solicitado pelo município, através de apoio técnico para fins de atendimento dos dispositivos desta Instrução Normativa.</p></div></div></details><details class="art" id="art10"><summary>Art. 10</summary><div class="corpo"><div class="cpt" id="art10_cpt"><p class="texto">Esta Instrução Normativa não se aplica aos empreendimentos que já tenham sua implantação licenciada, pelo órgão ambiental competente.</p></div></div></details><details class="art" id="art11"><summary>Art. 11</summary><div class="corpo"><div class="cpt" id="art11_cpt"><p class="texto">Esta Instrução Normativa entrará em vigor na data de sua publicação.</p></div></div></details></div></details><details class="sec anexo n2"><summary>ANEXOS</summary><div class="corpo"><details class="sec anexo n3" id="anexo1"><summary>ANEXO 1</summary><div class="corpo"><p><strong>Figura – Faixa de preservação de fundo de vale</strong></p><p><img src="../normas/anexos/imagens/instrucao-normativa-iat-37-2026-anexo1.png" alt="Esquema do loteamento, via paisagística e faixa de preservação" loading="lazy"></p></div></details></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p class="item r0">Texto convertido do Markdown da skill norma-para-markdown (<code>instrucao-normativa-iat-37-2026.md</code>), conferido contra o PDF. Fonte: PDF do Instituto Água e Terra enviado pelo usuário; o arquivo não informa a data de publicação no Diário Oficial.</p><p class="item r0">No art. 2º, incisos II a IX, e no art. 4º, § 2º, incisos I a IV, a extração separou os marcadores do texto; a sequência foi recomposta conforme as páginas 3 e 4 do PDF.</p><p class="item r0">O Anexo 1 é uma figura (sem título impresso); preservou-se a imagem da página 6, sem carimbos e rodapé.</p><p class="item r0">O art. 2º, inciso VII, e o art. 3º, § 2º, usam expressões e grafias do original, inclusive “APPs” e “Bioma Atlântica” no preâmbulo.</p></div></details>
+</main>
+<script>
+(function(){
+  // O estado fica no próprio botão (data-estado): a página salva pelo navegador
+  // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
+  // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var situacao=document.getElementById('situacao');
+  if(situacao){
+    var painel=document.getElementById('detalhes-revogacao');
+    situacao.addEventListener('click',function(){
+      var aberto=situacao.getAttribute('aria-expanded')!=='true';
+      situacao.setAttribute('aria-expanded',String(aberto));
+      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
+    });
+  }
+  var btn=document.getElementById('alternar');
+  var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
+  function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
+  btn.textContent=rotulos[estado()];
+  btn.addEventListener('click',function(){
+    var e=estado(), todos=document.querySelectorAll('main details');
+    if(e===0){todos.forEach(function(d){d.open=true;});}
+    else if(e===1){todos.forEach(function(d){d.open=d.classList.contains('estrutura');});}
+    else{todos.forEach(function(d){d.open=false;});}
+    e=(e+1)%3; btn.setAttribute('data-estado',e); btn.textContent=rotulos[e];
+  });
+  // abrir um artigo abre todos os dispositivos dele, com os textos
+  function nivel(art,n){
+    art.querySelectorAll('details.disp[data-p]').forEach(function(d){d.open=n<0||(+d.dataset.p)<=n;});
+    art.querySelectorAll('.niveis button').forEach(function(b){
+      var bn=+b.dataset.nivel, max=art.querySelectorAll('.niveis button').length-1;
+      b.classList.toggle('ativo', n<0 ? bn===max : bn===n);
+    });
+  }
+  // Refaz o layout de cada bloco recém-aberto no quadro seguinte. Alguns navegadores
+  // calculavam o espaço dos subitens antes de abri-los (sobravam vãos vazios até o
+  // usuário fechar e reabrir); display:none e de volta recria as caixas, como esse
+  // fechar/abrir, sem mudar o que está aberto.
+  var pendentes=[];
+  function reajustar(){
+    var lista=pendentes, x=window.scrollX, y=window.scrollY; pendentes=[];
+    lista.forEach(function(d){
+      for(var p=d.parentElement; p; p=p.parentElement){ if(lista.indexOf(p)>=0) return; }
+      d.style.display='none'; void d.offsetHeight; d.style.display=''; if(!d.getAttribute('style')) d.removeAttribute('style');
+    });
+    window.scrollTo(x,y);
+  }
+  document.addEventListener('toggle',function(e){
+    var d=e.target; if(!d.tagName||d.tagName!=='DETAILS'||!d.open) return;
+    if(d.classList.contains('art')&&!document.documentElement.dataset.localizarOcorrencias) nivel(d,-1);
+    if(!pendentes.length) requestAnimationFrame(reajustar);
+    pendentes.push(d);
+  },true);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.niveis button'); if(!b) return;
+    nivel(b.closest('details.art'),+b.dataset.nivel);
+  });
+  function irPara(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    for(var p=el; p; p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    document.querySelectorAll('.alvo').forEach(function(e){e.classList.remove('alvo');});
+    el.classList.add('alvo'); el.scrollIntoView({block:'center'});
+    // abrir o artigo também abre os incisos dele (evento toggle, depois desta função),
+    // o que empurra o alvo para baixo: rola de novo quando tudo já abriu
+    setTimeout(function(){ requestAnimationFrame(function(){ el.scrollIntoView({block:'center'}); }); },0);
+  }
+  window.addEventListener('hashchange',irPara); irPara();
+})();
+</script>
+</body>
+</html>

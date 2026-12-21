@@ -11,12 +11,12 @@ data_publicacao: 2021-07-29
 publicacao: "Diário Oficial nº 10987, p. 41"
 orgao: Instituto Água e Terra – IAT
 ementa: "Regulamentar o manejo sustentável dos Produtos Florestais Não Madeireiros (PFNM) no Estado do Paraná."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[instrucao-normativa-iat-42-2026]]"]
 cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-estadual-7830-2012]]", "[[decreto-estadual-9064-2017]]", "[[decreto-federal-10088-2019]]", "[[decreto-federal-2519-1998]]", "[[decreto-federal-4339-2002]]", "[[decreto-federal-4703-2003]]", "[[decreto-federal-5051-2004]]", "[[decreto-federal-6040-2007]]", "[[decreto-federal-6660-2008]]", "[[decreto-federal-8772-2016]]", "[[decreto-federal-8972-2017]]", "[[decreto-federal-9064-2017]]", "[[decreto-federal-9334-2018]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-10831-2003]]", "[[lei-federal-11326-2006]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12188-2010]]", "[[lei-federal-12651-2012]]", "[[lei-federal-13123-2015]]", "[[lei-federal-6938-1981]]", "[[portaria-iat-241-2021-anexo1]]", "[[resolucao-conama-278-2001]]", "[[resolucao-conama-300-2002]]", "[[resolucao-conama-317-2002]]"]
 tags: [produto-florestal-nao-madeireiro]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4943); texto digitado no sistema, não é a publicação oficial"
@@ -223,3 +223,5 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Linha do SIA identificando o órgão na epígrafe: "INSTITUTO ÁGUA E TERRA".
 - Artigos grafados "Art N" (sem ponto) no SIA (3): o rótulo usa "Art. Nº".
 - O Anexo 1 tem 22 itens, conferidos na página 43 da edição nº 10987 do Diário Oficial. A versão publicada confirma a remissão a “§4º deste artigo” no item 14. O anexo está organizado em itens, e o item 13 trata dos carreadores.
+
+- Revogação expressa pelo art. 15 da [[instrucao-normativa-iat-42-2026#art15|IN IAT nº 42/2026]], conforme o PDF fornecido; a data de publicação da IN no Diário Oficial não foi informada.
