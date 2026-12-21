@@ -1844,6 +1844,9 @@
   "resolucao-conama-368-2006": ["cemiterio", "licenciamento de cemiterios"],
   "resolucao-conama-400-2008": ["camara tecnica recursal", "recurso contra auto de infracao ambiental"],
   "resolucao-conama-408-2009": ["queima controlada de palha de cana-de-acucar", "subsecao judiciaria de umuarama"],
-  "resolucao-conama-4-1995": ["area de seguranca aeroportuaria", "asa", "aerodromo"]
+  "resolucao-conama-4-1995": ["area de seguranca aeroportuaria", "asa", "aerodromo"],
+  "instrucao-normativa-iat-37-2026": ["loteamento", "parcelamento do solo urbano", "via paisagistica"],
+  "instrucao-normativa-iat-40-2026": ["manejo florestal familiar", "agricultura familiar", "povos e comunidades tradicionais"],
+  "instrucao-normativa-iat-42-2026": ["produto florestal nao madeireiro", "pfnm", "extrativismo vegetal"]
  }
 }

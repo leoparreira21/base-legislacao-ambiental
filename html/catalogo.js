@@ -6653,6 +6653,32 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-iat-37-2026",
+"norma": "Instrução Normativa IAT nº 37/2026",
+"tipo": "instrucao-normativa",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Regulamentar as especificidades dos projetos de loteamentos licenciados pelo poder público, considerando a Lei Estadual n° 15.616 de 04 de setembro de 2007.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"loteamento": "art2_cpt_inc4",
+"parcelamento-solo": "",
+"area-verde-urbana": "",
+"app": "",
+"plano-diretor": "",
+"área de preservação permanente – app": "art2_cpt_inc1",
+"área verde urbana": "art2_cpt_inc2",
+"lote": "art2_cpt_inc3",
+"nascente": "art2_cpt_inc5",
+"projeto paisagístico": "art2_cpt_inc6",
+"remanescente de vegetação nativa": "art2_cpt_inc7",
+"sistema viário": "art2_cpt_inc8",
+"via paisagística": "art2_cpt_inc9"
+}
+},
+{
 "arquivo": "instrucao-normativa-iat-38-2025",
 "norma": "Instrução Normativa IAT nº 38/2025",
 "tipo": "instrucao-normativa",
@@ -6840,6 +6866,24 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-iat-40-2026",
+"norma": "Instrução Normativa IAT nº 40/2026",
+"tipo": "instrucao-normativa",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Estabelece normas e procedimentos para o manejo florestal sustentável praticado pelos agricultores familiares, povos e comunidades tradicionais no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manejo-florestal": "",
+"agricultura-familiar": "",
+"comunidade-tradicional": "",
+"vegetacao-nativa": "",
+"car": ""
+}
+},
+{
 "arquivo": "instrucao-normativa-iat-41-2025",
 "norma": "Instrução Normativa IAT nº 41/2025",
 "tipo": "instrucao-normativa",
@@ -6962,6 +7006,24 @@ window.CATALOGO_NORMAS = [
 "uso agrícola do composto": "art3_cpt_inc22",
 "responsável legal": "art3_cpt_inc23",
 "responsável técnico": "art3_cpt_inc24"
+}
+},
+{
+"arquivo": "instrucao-normativa-iat-42-2026",
+"norma": "Instrução Normativa IAT nº 42/2026",
+"tipo": "instrucao-normativa",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Estabelece critérios e procedimentos para o licenciamento ambiental das atividades de manejo sustentável relacionadas aos Produtos Florestais Não Madeireiros – PFNMs.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"produto-florestal-nao-madeireiro": "",
+"manejo-florestal": "",
+"comunidade-tradicional": "",
+"especie-ameacada": "",
+"sinaflor": ""
 }
 },
 {
@@ -22346,7 +22408,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "Instituto Água e Terra – IAT",
 "ano": 2021,
 "ementa": "Regulamentar o manejo sustentável dos Produtos Florestais Não Madeireiros (PFNM) no Estado do Paraná.",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "produto-florestal-nao-madeireiro": "",
