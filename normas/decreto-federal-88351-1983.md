@@ -7,14 +7,14 @@ numero: 88351
 ano: 1983
 data_assinatura: 1983-06-01
 ementa: "REGULAMENTA A LEI 6.938, DE 31 DE AGOSTO DE 1981, E A LEI 6.902, DE 27 DE ABRIL DE 1981, QUE DISPÕEM, RESPECTIVAMENTE, SOBRE A POLITICA NACIONAL DO MEIO AMBIENTE E SOBRE A CRIAÇÃO DE ESTAÇÕES ECOLOGICAS E AREAS DE PROTEÇÃO AMBIENTAL, E DA OUTRAS PROVIDENCIAS."
-situacao: vigente
+situacao: revogada
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: ["[[lei-federal-6902-1981]]"]
 regulamentado_por: []
 altera: []
 alterado_por: []
 revoga: []
-revogado_por: []
+revogado_por: ["[[decreto-federal-99274-1990]]"]
 cita: ["[[decreto-federal-69382-1971]]", "[[lei-federal-6902-1981]]", "[[lei-federal-6938-1981]]"]
 tags: []
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1983-06-01;88351"
@@ -22,7 +22,7 @@ origem: "ctresb-leis 15eb09b618f federal/decretos/1983/dec-88351-1983-06-01.md"
 titulo: "Decreto nº 88.351 de 01/06/1983"
 tipo_fonte: "Decreto"
 data: 1983-06-01
-revogada: null
+revogada: "Decreto nº 99.274/1990, art. 46"
 forca_legal_fonte: "[\"NotInForce\"]"
 fonte_metadados: "https://normas.leg.br/api/public/normas?urn=urn:lex:br:federal:decreto:1983-06-01;88351&tipo_documento=maior-detalhe"
 sha256_metadados_fonte: "d6f1b49521ca92f04e811fdcdf249ded7e15d780ca98128a76bb6788c3c7dc35"
@@ -32,6 +32,8 @@ baixado_em: 2026-10-16
 ---
 
 # Decreto Federal nº 88.351, de 1º de junho de 1983 {#decreto-federal-88351-1983}
+
+> **Revogado** pelo [[decreto-federal-99274-1990#art46|Decreto nº 99.274/1990, art. 46]].
 
 > **Ementa:** Regulamenta a [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], e a [[lei-federal-6902-1981|Lei nº 6.902, de 27 de abril de 1981]], que dispõem, respectivamente, sobre a Política Nacional do Meio Ambiente e sobre a criação de Estações Ecológicas e Áreas de Proteção Ambiental, e dá outras providências.
 
