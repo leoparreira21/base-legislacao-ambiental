@@ -521,6 +521,20 @@ test('/api/sentido-diagnostico exige o token', async () => {
   assert.equal(r.status, 404);
 });
 
+test('/api/sentido-diagnostico aceita o token no cabeçalho Authorization e recusa o errado', async () => {
+  const env = { LACUNAS_TOKEN: 'segredo' };
+  const pedir = (cab) => worker.fetch(new Request('https://biblioteca.test/api/sentido-diagnostico?q=', { headers: cab }), env);
+  assert.equal((await pedir({ Authorization: 'Bearer errado' })).status, 404);
+  assert.equal((await pedir({ Authorization: 'segredo' })).status, 404); // sem "Bearer"
+  assert.notEqual((await pedir({ Authorization: 'Bearer segredo' })).status, 404);
+  assert.notEqual((await pedir({ Authorization: 'bearer  segredo ' })).status, 404);
+});
+
+test('/api/lacunas continua exigindo o token na URL (o cabeçalho vale só no diagnóstico)', async () => {
+  const r = await worker.fetch(new Request('https://biblioteca.test/api/lacunas', { headers: { Authorization: 'Bearer segredo' } }), { LACUNAS_TOKEN: 'segredo' });
+  assert.equal(r.status, 404);
+});
+
 test('/api/sentido-diagnostico: n normas sem corte e nota exata das esperadas, mesmo fora do topK', async () => {
   const chamadas = {};
   const env = ambienteSentido({

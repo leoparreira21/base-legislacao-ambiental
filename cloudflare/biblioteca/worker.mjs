@@ -1211,6 +1211,14 @@ function tokenValido(informado, esperado) {
   return diferenca === 0;
 }
 
+// Token das lacunas no cabeçalho `Authorization: Bearer <token>` (não fica em logs nem em histórico)
+// ou, como antes, em `?token=`. O cabeçalho vale só para a rota de diagnóstico.
+function tokenDoPedido(request, url) {
+  const cabecalho = request.headers.get('Authorization') ?? '';
+  const m = /^Bearer\s+(.+)$/i.exec(cabecalho.trim());
+  return m ? m[1].trim() : url.searchParams.get('token');
+}
+
 const escaparHtml = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 async function listarLacunas(env, status, ordem) {
@@ -1411,11 +1419,12 @@ async function api(request, env, url, ctx) {
   }
 
   // GET /api/sentido-diagnostico?token=...&q=[&n=50][&esperadas=slug1,slug2]  (calibração da nota mínima)
+  // O token também pode vir no cabeçalho `Authorization: Bearer <token>`.
   // As n primeiras notas de normas (padrão 10, até TOPK_NORMAS) e as 5 de dispositivos, SEM o corte,
   // e quantos já têm vetor. Com `esperadas`, a nota exata e a posição de cada norma pedida, mesmo
   // fora das n primeiras (usado por scripts/avaliar_sentido.py --calibrar).
   if (url.pathname === '/api/sentido-diagnostico' && request.method === 'GET') {
-    const token = url.searchParams.get('token');
+    const token = tokenDoPedido(request, url);
     if (!tokenValido(token, env.LACUNAS_TOKEN)) return new Response('Não encontrado', { status: 404 });
     const q = String(url.searchParams.get('q') ?? '').trim();
     const filtros = lerFiltros(Object.fromEntries(url.searchParams));
