@@ -10,7 +10,9 @@ lacuna=0, para não gravar a pergunta de teste nas lacunas) e confere:
   de normas gerais);
 - se aparece algo de "nao_deveria_aparecer".
 
-Com --calibrar (token das lacunas em --token ou na variável LACUNAS_TOKEN), chama
+Com --calibrar (token das lacunas em --token ou na variável LACUNAS_TOKEN, enviado no
+cabeçalho Authorization, não na URL; na sessão na nuvem, com o token guardado como segredo
+de rede do host do Worker, passe --token proxy e o proxy põe o valor real), chama
 /api/sentido-diagnostico, que devolve as notas SEM o corte: as 50 primeiras normas e a
 nota exata das normas esperadas, mesmo fora delas. Para cada pergunta, mostra a nota da
 norma esperada e a da norma errada mais bem colocada; depois simula notas mínimas de
@@ -43,10 +45,13 @@ def sem_caput(ref):
     return ref[:-4] if ref.endswith('_cpt') else ref
 
 
-def obter(url, rota, params):
+def obter(url, rota, params, token=None):
     # o Cloudflare recusa (403) o User-Agent padrão do urllib
-    pedido = urllib.request.Request(f'{url}{rota}?{urllib.parse.urlencode(params)}',
-                                    headers={'User-Agent': 'avaliar-sentido/1.0 (base-legislacao-ambiental)'})
+    cabecalhos = {'User-Agent': 'avaliar-sentido/1.0 (base-legislacao-ambiental)'}
+    if token:
+        # no cabeçalho, não na URL: não fica em logs, e o proxy da sessão na nuvem pode injetá-lo
+        cabecalhos['Authorization'] = f'Bearer {token}'
+    pedido = urllib.request.Request(f'{url}{rota}?{urllib.parse.urlencode(params)}', headers=cabecalhos)
     with urllib.request.urlopen(pedido, timeout=60) as r:
         return json.load(r)
 
@@ -60,7 +65,7 @@ CORTES = [round(0.50 + 0.02 * i, 2) for i in range(9)]  # 0,50 a 0,66
 
 def diagnostico(url, token, linha):
     esperadas = [x for x in lista(linha['normas_esperadas']) if '#' not in x]
-    r = obter(url, '/api/sentido-diagnostico', {'token': token, 'q': linha['pergunta'], 'n': 50, 'esperadas': ','.join(esperadas)})
+    r = obter(url, '/api/sentido-diagnostico', {'q': linha['pergunta'], 'n': 50, 'esperadas': ','.join(esperadas)}, token)
     citadas = set(r.get('ambitos_citados') or {})
     validas = [e for e in r.get('esperadas', []) if e.get('encontrada') and e.get('uso') != 'dispositivo']
     # a busca esconde as revogadas por padrão: não contam como erradas
