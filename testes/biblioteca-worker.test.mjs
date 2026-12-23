@@ -453,6 +453,34 @@ test('sincronização indexa só os pendentes e apaga os órfãos, nos dois índ
   assert.match(escritas[2].sql, /INSERT INTO vetores_normas/);
 });
 
+test('sincronizarVetores apaga órfãos em lotes de até 100 ids (limite do Vectorize)', async () => {
+  const chamadas = [], chamadasNormas = [];
+  const limite = (lista) => async (ids) => { if (ids.length > 100) throw new Error('VECTOR_DELETE_ERROR (code = 40007)'); lista.push(ids); };
+  const env = {
+    AI: { async run(_m, { text }) { return { data: text.map(() => [1, 0, 0]) }; } },
+    VECTORIZE: { async upsert() {}, deleteByIds: limite(chamadas) },
+    VECTORIZE_NORMAS: { async upsert() {}, deleteByIds: limite(chamadasNormas) },
+    ASSETS: { async fetch() { return Response.json({ normas: {}, sinonimos: {} }); } },
+    DB: {
+      prepare(sql) {
+        const resultado = () => {
+          if (/LEFT JOIN dispositivos d ON d\.id = v\.dispositivo_id/.test(sql)) return Array.from({ length: 1000 }, (_, i) => ({ id: i + 1 }));
+          if (/LEFT JOIN legislacoes l ON l\.id = v\.legislacao_id/.test(sql)) return Array.from({ length: 150 }, (_, i) => ({ id: i + 1 }));
+          return [];
+        };
+        const exec = () => ({ async all() { return { results: resultado() }; }, async run() { return {}; } });
+        return { bind: () => exec(), all: () => exec().all(), run: () => exec().run() };
+      },
+      async batch() {},
+    },
+  };
+  const r = await sincronizarVetores(env);
+  assert.equal(r.removidos, 1000);
+  assert.deepEqual(chamadas.map((c) => c.length), Array(10).fill(100));
+  assert.equal(chamadas.flat().length, new Set(chamadas.flat()).size);
+  assert.deepEqual(chamadasNormas.map((c) => c.length), [100, 50]);
+});
+
 test('âmbito citado: todas as palavras da expressão, pelo radical, com os sinônimos', () => {
   const cfg = prepararConfig({
     normas: {

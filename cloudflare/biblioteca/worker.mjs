@@ -717,6 +717,12 @@ async function gerarVetores(env, textos) {
   return r.data;
 }
 
+// O Vectorize aceita no máximo 100 ids por deleteByIds (erro 40007 acima disso).
+const MAX_IDS_APAGAR = 100;
+async function apagarVetores(indice, ids) {
+  for (let i = 0; i < ids.length; i += MAX_IDS_APAGAR) await indice.deleteByIds(ids.slice(i, i + MAX_IDS_APAGAR).map(String));
+}
+
 // Rodada do cron: apaga os vetores de dispositivos que sumiram do D1 e (re)indexa até
 // MAX_POR_RODADA dispositivos novos ou alterados. Sem pendências, só lê e sai.
 export async function sincronizarVetores(env, maximo = MAX_POR_RODADA) {
@@ -726,7 +732,7 @@ export async function sincronizarVetores(env, maximo = MAX_POR_RODADA) {
     LEFT JOIN dispositivos d ON d.id = v.dispositivo_id WHERE d.id IS NULL LIMIT 1000`).all();
   if (orfaos.length) {
     const ids = orfaos.map((o) => o.id);
-    await env.VECTORIZE.deleteByIds(ids.map(String));
+    await apagarVetores(env.VECTORIZE, ids);
     await env.DB.prepare('DELETE FROM vetores WHERE dispositivo_id IN (SELECT value FROM json_each(?))')
       .bind(JSON.stringify(ids)).run();
   }
@@ -764,7 +770,7 @@ async function sincronizarNormas(env) {
     LEFT JOIN legislacoes l ON l.id = v.legislacao_id WHERE l.id IS NULL LIMIT 1000`).all();
   if (orfas.length) {
     const ids = orfas.map((o) => o.id);
-    await env.VECTORIZE_NORMAS.deleteByIds(ids.map(String));
+    await apagarVetores(env.VECTORIZE_NORMAS, ids);
     await env.DB.prepare('DELETE FROM vetores_normas WHERE legislacao_id IN (SELECT value FROM json_each(?))')
       .bind(JSON.stringify(ids)).run();
   }
