@@ -563,7 +563,7 @@
    "rerrefino",
    "rerrefinador",
    "coleta de oleo usado"
-  ],
+  , "rerrefino de oleo lubrificante", "certificado de coleta de oleo"],
   "portaria-ms-2914-2011": [
    "agua para consumo humano",
    "potabilidade",
@@ -578,14 +578,14 @@
    "residuo organico",
    "usina de compostagem",
    "higienizacao de residuo organico"
-  ],
+  , "higienizacao na compostagem", "compostagem de residuos organicos"],
   "resolucao-conama-404-2008": [
    "aterro sanitario",
    "aterro de pequeno porte",
    "residuo solido urbano",
    "disposicao final de residuo",
    "licenciamento simplificado de aterro"
-  ],
+  , "aterro de ate 20 toneladas por dia", "aterro de pequeno porte para residuos urbanos"],
   "resolucao-conama-5-1988": [
    "saneamento",
    "abastecimento de agua",
@@ -603,7 +603,7 @@
    "unidade de gerenciamento de lodo",
    "uso agricola de lodo",
    "aplicacao de biossolido em solo"
-  ],
+  , "caracterizacao de lote de biossolido", "aplicacao de biossolido em solos"],
   "resolucao-conama-385-2006": [
    "agroindustria",
    "agroindustria de pequeno porte",
@@ -618,7 +618,7 @@
    "conjunto habitacional",
    "moradia popular",
    "parcelamento do solo para habitacao de interesse social"
-  ],
+  , "procedimento simplificado para habitacao social"],
   "resolucao-conama-375-2006": [
    "lodo",
    "lodo de esgoto",
@@ -640,31 +640,31 @@
    "app",
    "area de uso restrito",
    "programa de regularizacao ambiental"
-  ],
+  , "restauracao de reserva legal"],
   "instrucao-normativa-iat-3-2024": [
    "atividade agropecuaria",
    "agropecuaria",
    "apa escarpa devoniana",
    "escarpa devoniana"
-  ],
+  , "anuencia para financiamento rural", "atividade agropecuaria na escarpa devoniana"],
   "instrucao-normativa-iat-4-2024": [
    "assentamento de reforma agraria",
    "assentamento rural",
    "incra",
    "cadastro ambiental rural",
    "car"
-  ],
+  , "analise perimetral de assentamento", "perimetro de assentamento no sicar"],
   "instrucao-normativa-iat-5-2024": [
    "regularizacao fundiaria urbana",
    "reurb",
    "app urbana"
-  ],
+  , "regularizacao de nucleo urbano em app", "reurb em area de preservacao permanente"],
   "instrucao-normativa-iat-5-2023": [
    "cadastro ambiental rural",
    "car",
    "imovel rural",
    "sicar"
-  ],
+  , "validacao do cadastro ambiental rural", "analise individualizada do car"],
   "instrucao-normativa-iat-6-2023": [
    "uso insignificante",
    "intervencao insignificante",
@@ -672,7 +672,7 @@
    "captacao superficial",
    "captacao subterranea",
    "lancamento de efluente"
-  ],
+  , "somatorio de captacoes superficiais", "cadastro de uso insignificante"],
   "instrucao-normativa-iat-6-2025": [
    "zoologico",
    "mantenedor de fauna",
@@ -681,7 +681,7 @@
    "cetas",
    "cetras",
    "cras"
-  ],
+  , "criadouro conservacionista", "centro de triagem de animais silvestres"],
   "instrucao-normativa-iat-9-2025": [
    "hidreletrica",
    "empreendimento hidreletrico",
@@ -689,81 +689,81 @@
    "pch",
    "cgh",
    "uhe"
-  ],
+  , "microcentral hidreletrica", "central geradora hidreletrica"],
   "instrucao-normativa-iat-13-2026": [
    "estacao de telecomunicacao",
    "antena",
    "campo eletromagnetico",
    "telecomunicacao"
-  ],
+  , "estacao comercial emissora de campos eletromagneticos", "licenciamento de estacao de telecomunicacoes"],
   "instrucao-normativa-iat-14-2025": [
    "especie exotica",
    "retirada de exotica",
    "app"
-  ],
+  , "retirada de arvores exoticas em app", "remocao de exoticas em area de preservacao permanente"],
   "instrucao-normativa-iat-14-2026": [
    "lodo",
    "lodo de esgoto",
    "biossolido",
    "ugl",
    "unidade de gerenciamento de lodo"
-  ],
+  , "uso agricola de lodo higienizado"],
   "instrucao-normativa-iat-15-2025": [
    "resgate de flora",
    "plano de resgate da flora",
    "prf",
    "supressao de vegetacao"
-  ],
+  , "resgate de flora antes da supressao"],
   "instrucao-normativa-iat-16-2025": [
    "compensacao florestal",
    "compensacao por supressao",
    "mata atlantica",
    "supressao de vegetacao"
-  ],
+  , "compensacao por supressao na mata atlantica", "compensacao por supressao de vegetacao nativa"],
   "instrucao-normativa-iat-17-2025": [
    "habitacao de interesse social",
    "empreendimento habitacional",
    "moradia popular"
-  ],
+  , "habitacao social de companhia municipal", "habitacao social de companhia estadual"],
   "instrucao-normativa-iat-18-2025": [
    "gas canalizado",
    "rede de gas",
    "distribuicao de gas"
-  ],
+  , "sistema de transporte de gas canalizado"],
   "instrucao-normativa-iat-19-2025": [
    "drenagem de agua pluvial",
    "drenagem pluvial",
    "app"
-  ],
+  , "dissipador de energia pluvial", "emissario de aguas pluviais"],
   "instrucao-normativa-iat-20-2025": [
    "energia solar",
    "geracao solar",
    "usina fotovoltaica",
    "fotovoltaica"
-  ],
+  , "central geradora fotovoltaica", "sistema fotovoltaico flutuante"],
   "instrucao-normativa-iat-22-2025": [
    "energia eolica",
    "geracao eolica",
    "parque eolico",
    "aerogerador"
-  ],
+  , "complexo eolico", "microgerador eolico"],
   "instrucao-normativa-iat-23-2025": [
    "aerodromo",
    "aeroporto",
    "pista de pouso"
-  ],
+  , "aerodromo privado", "aerodromo militar"],
   "instrucao-normativa-iat-24-2025": [
    "biodigestor",
    "biogas",
    "biometano",
    "digestao anaerobia"
-  ],
+  , "aproveitamento energetico de biogas"],
   "instrucao-normativa-iat-29-2025": [
    "floresta plantada",
    "especie nativa plantada",
    "araucaria plantada",
    "supressao de floresta plantada"
-  ],
+  , "exploracao de floresta nativa plantada", "autorizacao de exploracao de especies nativas plantadas"],
   "instrucao-normativa-iat-30-2026": [
    "estrutura nautica",
    "empreendimento nautico",
@@ -771,121 +771,121 @@
    "atracadouro",
    "trapiche",
    "pier"
-  ],
+  , "estrutura nautica isolada", "licenciamento de atracadouro"],
   "instrucao-normativa-iat-33-2026": [
    "mineracao",
    "atividade mineraria",
    "lavra",
    "extracao mineral",
    "pesquisa mineral"
-  ],
+  , "licenciamento de empreendimento minerario"],
   "instrucao-normativa-iat-34-2026": [
    "transmissao de energia",
    "distribuicao de energia",
    "subestacao",
    "linha de transmissao"
-  ],
+  , "subestacao de energia eletrica", "sistema de distribuicao de energia eletrica"],
   "instrucao-normativa-iat-35-2026": [
    "canalizacao",
    "curso de agua",
    "faixa marginal nao edificavel",
    "fned",
    "area urbana consolidada"
-  ],
+  , "faixa marginal nao edificavel de drenagem", "canalizacao em area urbana consolidada"],
   "instrucao-normativa-iat-36-2026": [
    "area verde urbana",
    "reserva legal",
    "realocacao de reserva legal",
    "regularizacao fundiaria urbana"
-  ],
+  , "transformacao de reserva legal em area verde urbana", "reserva legal em expansao urbana"],
   "instrucao-normativa-iat-4-2025": [
    "terraplanagem",
    "movimentacao de solo",
    "corte e aterro"
-  ],
+  , "area de bota espera", "disposicao de solo excedente"],
   "instrucao-normativa-iat-44-2025": [
    "porto",
    "terminal portuario",
    "terminal publico",
    "terminal privado"
-  ],
+  , "area de porto organizado"],
   "instrucao-normativa-iat-46-2025": [
    "fundicao de chumbo",
    "chumbo",
    "industria metalurgica"
-  ],
+  , "licenciamento de fundicao de chumbo", "ampliacao de fundicao de chumbo"],
   "instrucao-normativa-iat-52-2025": [
    "estrada rural",
    "via rural",
    "obra viaria rural"
-  ],
+  , "adequacao de estrada rural", "alteracao de tracado de estrada rural"],
   "instrucao-normativa-iat-53-2025": [
    "compensacao de reserva legal",
    "servidao ambiental",
    "cota de reserva ambiental",
    "cra"
-  ],
+  , "cadastramento de area equivalente", "compensacao de reserva legal em unidade de conservacao"],
   "instrucao-normativa-iat-54-2025": [
    "realocacao de reserva legal",
    "reserva legal"
-  ],
+  , "realocacao de reserva legal por utilidade publica", "realocacao de reserva legal por interesse social"],
   "instrucao-normativa-iat-60-2025": [
    "instituicao de ensino",
    "atividade de ensino",
    "escola",
    "universidade",
    "campus"
-  ],
+  , "licenciamento de empreendimento de ensino", "empreendimento virtual de ensino"],
   "instrucao-normativa-iat-61-2025": [
    "cancelamento do car",
    "cadastro ambiental rural",
    "car",
    "imovel rural"
-  ],
+  , "cancelamento administrativo do car", "descaracterizacao de imovel rural"],
   "instrucao-normativa-iat-63-2025": [
    "medidor de vazao",
    "medicao de vazao",
    "captacao de agua",
    "outorga"
-  ],
+  , "medicao de vazao outorgada", "calha parshall para medicao de vazao"],
   "instrucao-normativa-iat-64-2025": [
    "pacuera",
    "reservatorio artificial",
    "entorno de reservatorio",
    "app de reservatorio"
-  ],
+  , "intervencao de baixo impacto no entorno de reservatorio", "app de reservatorio de abastecimento publico"],
   "instrucao-normativa-iat-66-2025": [
    "saneante",
    "desinfestante",
    "domissanitario",
    "controle de vetores",
    "armazenamento temporario"
-  ],
+  , "coleta de saneantes desinfestantes", "embalagens pos consumo de desinfestantes"],
   "instrucao-normativa-iat-8-2025": [
    "reposicao florestal",
    "materia prima florestal",
    "crediflor",
    "serflor",
    "cota arvore"
-  ],
+  , "cota arvore de reposicao florestal", "debito de materia prima florestal"],
   "instrucao-normativa-iat-13-2025": [
    "projeto agropecuario",
    "plantio florestal",
    "especie exotica",
    "area inculta"
-  ],
+  , "plantio florestal em area inculta", "eia de projeto agropecuario"],
   "instrucao-normativa-iat-12-2025": [
    "materia prima florestal",
    "especie exotica",
    "arborizacao urbana",
    "corte de arvore",
    "reposicao florestal"
-  ],
+  , "corte urbano de arvore exotica", "isencao de reposicao de materia prima exotica"],
   "instrucao-normativa-iat-27-2025": [
    "serraria movel",
    "serraria",
    "industria de base florestal"
-  ],
+  , "licenciamento de serraria movel", "serraria movel em complexo industrial"],
   "instrucao-normativa-iat-28-2026": [
    "posto revendedor",
    "posto de combustivel",
@@ -900,43 +900,43 @@
    "sasc",
    "saac",
    "area contaminada"
-  ],
+  , "instalacao de sistema retalhista"],
   "instrucao-normativa-iat-25-2025": [
    "patio caminhao",
    "patio container",
    "patio conteiner",
    "estacionamento caminhao"
-  ],
+  , "estacionamento de caminhoes", "patio de containers"],
   "instrucao-normativa-iat-28-2025": [
    "agrotoxico",
    "embalagem agrotoxico",
    "tratamento semente"
-  ],
+  , "deposito de agrotoxicos para uso final", "tratamento comercial de sementes"],
   "instrucao-normativa-iat-30-2025": [
    "transbordo"
-  ],
+  , "unidade de transbordo de residuos solidos urbanos", "estacao de transferencia de lixo urbano"],
   "instrucao-normativa-iat-31-2025": [
    "triagem",
    "reciclavel",
    "reutilizavel"
-  ],
+  , "triagem de residuos solidos reutilizaveis", "central de separacao de reciclaveis"],
   "instrucao-normativa-iat-33-2025": [
    "aterro sanitario"
-  ],
+  , "aterro sanitario de pequeno porte", "disposicao final em aterro sanitario"],
   "instrucao-normativa-iat-6-2026": [
    "pavimentacao"
-  ],
+  , "dispensa para pavimentacao urbana", "pavimentacao de via terrestre urbana"],
   "instrucao-normativa-iat-65-2025": [
    "industria",
    "industrial"
 ,
    "fecularia"
-  ],
+  , "licenciamento de empreendimento industrial", "enquadramento de unidade industrial"],
   "instrucao-normativa-iat-26-2026": [
    "agricola",
    "agropecuaria",
    "agricultura"
-  ],
+  , "inexigibilidade para cultivos agricolas", "declaracao de inexigibilidade agricola"],
   "portaria-iap-26-2006": [
    "servico saude",
    "estabelecimento saude"
@@ -969,7 +969,7 @@
    "residuo servico saude",
    "rss",
    "pgrss"
-  ],
+  , "estacao de transferencia de residuos de servicos de saude", "tratamento de residuos de servicos de saude"],
   "resolucao-conama-411-2009": [
    "produto florestal",
    "madeira",
@@ -985,20 +985,20 @@
    "agua subterranea",
    "captacao subterranea",
    "outorga"
-  ],
+  , "outorga para captacao subterranea", "licenciamento de poco tubular"],
   "instrucao-normativa-iat-41-2025": [
    "compostagem",
    "composto organico",
    "vermicompostagem",
    "substrato para plantas",
    "fertilizante organico"
-  ],
+  , "compostagem de residuos solidos", "uso do composto de residuos"],
   "instrucao-normativa-iat-24-2026": [
    "suinocultura",
    "suino",
    "granja de suinos",
    "dejeto de suino"
-  ],
+  , "ciclo completo de suinos", "crechario de suinos"],
   "instrucao-normativa-iat-29-2026": [
    "manancial",
    "abastecimento publico",
@@ -1013,7 +1013,7 @@
    "atividade manancial",
    "industria manancial",
    "licenciamento manancial"
-  ],
+  , "bacia manancial de abastecimento publico"],
   "portaria-iap-159-2015": [
    "risco",
    "pgr",
@@ -1023,14 +1023,14 @@
   "instrucao-normativa-iat-11-2026": [
    "baixo risco",
    "dispensa"
-  ],
+  , "atividade economica de risco condicionado", "cnae de baixo risco ambiental"],
   "instrucao-normativa-iat-32-2025": [
    "armazenamento temporario",
    "armazenamento de residuo",
    "armazenamento residuo",
    "deposito de residuo",
    "deposito temporario"
-  ],
+  , "deposito temporario de residuos", "armazenamento de residuos perigosos"],
   "instrucao-normativa-iat-21-2025": [
    "empreendimento imobiliario",
    "imobiliario",
@@ -1041,7 +1041,7 @@
    "barracao",
    "barracoes",
    "parque urbano"
-  ],
+  , "condominio de lotes", "construcao de barracoes"],
   "instrucao-normativa-iat-27-2026": [
    "aquicultura",
    "piscicultura",
@@ -1058,7 +1058,7 @@
    "cultivo de vieira",
    "algicultura",
    "organismo aquatico"
-  ],
+  , "tanques rede em regiao hidrografica"],
   "instrucao-normativa-iat-22-2026": [
    "irrigacao",
    "irrigado",
@@ -1069,7 +1069,7 @@
    "pivo central",
    "fertirrigacao",
    "ptsi"
-  ],
+  , "irrigacao localizada", "irrigacao por superficie"],
   "instrucao-normativa-iat-38-2025": [
    "lodo",
    "lodo de esgoto",
@@ -1089,7 +1089,7 @@
    "compost barn",
    "free stall",
    "tie stall"
-  ],
+  , "confinamento de bovinos de corte", "confinamento de bovinos de leite"],
   "instrucao-normativa-iat-37-2025": [
    "saneamento",
    "sistema de esgotamento sanitario",
@@ -1097,7 +1097,7 @@
    "sistema de abastecimento de agua",
    "estacao de tratamento de agua",
    "rede coletora de esgoto"
-  ],
+  , "unidade de transporte de esgoto"],
   "instrucao-normativa-iat-25-2026": [
    "avicultura",
    "granja",
@@ -1107,7 +1107,7 @@
    "postura de ovos ferteis",
    "avicultura comercial",
    "incubatorio"
-  ],
+  , "aviario de postura", "aviario de corte"],
   "resolucao-sedest-39-2024": [
    "patio caminhao",
    "patio container",
@@ -1312,7 +1312,7 @@
   ],
   "resolucao-conama-302-2002": ["reservatorio artificial", "app de reservatorio", "area de preservacao permanente de reservatorio", "hidreletrica"],
   "resolucao-conama-378-2006": ["supressao de vegetacao", "desmatamento", "licenciamento florestal", "autorizacao de supressao", "impacto ambiental regional"],
-  "resolucao-conama-416-2009": ["pneu", "pneu inservivel", "pneus inserviveis", "reciclagem de pneus", "destinacao de pneus"],
+  "resolucao-conama-416-2009": ["pneu", "pneu inservivel", "pneus inserviveis", "reciclagem de pneus", "destinacao de pneus", "destinacao de pneus inserviveis", "ponto de coleta de pneus"],
   "resolucao-conama-458-2013": ["assentamento de reforma agraria", "assentamento rural", "incra", "reforma agraria"],
   "portaria-iap-232-1998": ["rppn", "reserva particular do patrimonio natural", "unidade de conservacao"],
   "portaria-iap-96-2007": ["reposicao florestal", "especie exotica", "silvicultura", "materia prima florestal", "plano de corte"],
@@ -1366,7 +1366,7 @@
    "estacao de tratamento de esgoto",
    "emissario de esgoto",
    "interceptor de esgoto"
-  ],
+  , "unidades de transporte de esgoto de pequeno porte", "unidades de tratamento de esgoto de medio porte"],
   "portaria-iap-304-2013": [
    "agropecuaria",
    "agricultura",
@@ -1430,7 +1430,7 @@
    "sasc",
    "saac",
    "area contaminada"
-  ],
+  , "posto de abastecimento de combustiveis", "instalacao de sistema retalhista"],
   "resolucao-conama-313-2002": [
    "inventario de residuos",
    "residuo industrial",
@@ -1445,7 +1445,7 @@
    "passivo ambiental",
    "remediacao",
    "qualidade do solo"
-  ],
+  , "investigacao confirmatoria de contaminacao", "valor de investigacao do solo"],
   "resolucao-sedest-10-2021": [
    "cogeracao",
    "cogeracao de energia"
@@ -1554,19 +1554,19 @@
   "resolucao-cema-7-2001": ["petroleo", "derivados de petroleo", "refinaria", "duto", "terminal", "auditoria ambiental"],
   "resolucao-cema-24-2002": ["chumbo", "fundicao de chumbo", "acumuladores", "bateria", "auditoria ambiental"],
   "resolucao-conjunta-sema-sesa-2-2005": ["residuo de servico de saude", "pgrss", "servico de saude", "estabelecimento de saude"],
-  "resolucao-cema-129-2023": ["area contaminada", "contaminacao do solo", "agua subterranea", "passivo ambiental", "posto de combustivel"],
-  "resolucao-cema-76-2009": ["coprocessamento", "forno de cimento", "cimenteira", "clinquer", "substituicao de combustivel", "residuo energetico"],
-  "resolucao-cema-81-2010": ["ecotoxicidade", "efluente liquido", "teste ecotoxicologico", "lancamento de efluente", "corpo receptor"],
+  "resolucao-cema-129-2023": ["area contaminada", "contaminacao do solo", "agua subterranea", "passivo ambiental", "posto de combustivel", "area contaminada sob investigacao", "area contaminada com risco confirmado"],
+  "resolucao-cema-76-2009": ["coprocessamento", "forno de cimento", "cimenteira", "clinquer", "substituicao de combustivel", "residuo energetico", "autorizacao para coprocessamento de residuos", "substituicao de materia prima em forno de cimento"],
+  "resolucao-cema-81-2010": ["ecotoxicidade", "efluente liquido", "teste ecotoxicologico", "lancamento de efluente", "corpo receptor", "toxicidade de efluente em agua superficial", "ensaio de ecotoxicidade do efluente"],
   "resolucao-cema-89-2013": ["empreendimento rodoviario", "rodovia", "obra rodoviaria", "duplicacao de rodovia", "utilidade publica"],
   "resolucao-cema-94-2014": ["aterro sanitario", "residuo solido urbano", "chorume", "disposicao final de residuo", "encerramento de aterro"],
-  "resolucao-cema-109-2021": ["gerenciamento de residuos solidos", "residuo solido", "uso agricola de residuo", "armazenamento temporario de residuo", "queima de residuo em caldeira"],
+  "resolucao-cema-109-2021": ["gerenciamento de residuos solidos", "residuo solido", "uso agricola de residuo", "armazenamento temporario de residuo", "queima de residuo em caldeira", "autorizacao para gerenciamento de residuos"],
   "resolucao-cema-70-2009": ["licenciamento de empreendimento industrial", "industria", "empreendimento industrial", "projeto de controle de poluicao", "licenca ambiental simplificada industrial", "efluente industrial"],
   "resolucao-cerh-42-2026": ["enquadramento de corpos de agua", "bacia do parana 3", "classe de corpo hidrico", "reenquadramento"],
   "resolucao-cerh-43-2026": ["enquadramento de corpos de agua", "bacia do parana 3", "classe de corpo hidrico", "reenquadramento"],
   "lei-federal-6766-1979": ["parcelamento do solo", "loteamento", "desmembramento", "empreendimento imobiliario", "condominio de lotes"],
   "lei-federal-6496-1977": ["anotacao de responsabilidade tecnica", "art", "responsavel tecnico", "crea"],
   "resolucao-cema-90-2013": ["compostagem", "composto organico", "usina de compostagem", "residuo solido urbano compostavel", "grande gerador"],
-  "resolucao-cema-100-2017": ["laboratorio ambiental", "cadastro de laboratorio", "ensaio ambiental", "ccl", "medicao ambiental"],
+  "resolucao-cema-100-2017": ["laboratorio ambiental", "cadastro de laboratorio", "ensaio ambiental", "ccl", "medicao ambiental", "cadastro de equipamento de medicao ambiental", "cadastramento de laboratorio de ensaios ambientais"],
   "resolucao-conama-516-2026": ["equipamento eletroeletronico", "eletroeletronico", "residuo eletroeletronico", "substancia perigosa em equipamento", "fabricacao de equipamentos eletronicos", "importacao de equipamentos eletroeletronicos"],
   "resolucao-conama-517-2026": ["aquicultura", "piscicultura", "carcinicultura", "malacocultura", "algicultura", "ranicultura", "tanque rede", "viveiro escavado", "parque aquicola"],
   "lei-estadual-8935-1989": ["manancial", "bacia manancial", "abastecimento publico"],
@@ -1579,7 +1579,7 @@
   "norma-regulamentadora-federal-12-1978": ["seguranca em maquinas e equipamentos", "protecao de maquinas", "seguranca de maquinas", "maquinas e implementos agricolas", "prensas e similares", "motosserras"],
   "norma-regulamentadora-federal-14-1978": ["forno industrial", "fornos industriais", "forno de processo", "operacao de fornos"],
   "lei-estadual-15616-2007": ["loteamento", "desmembramento", "parcelamento do solo", "empreendimento imobiliario"],
-  "instrucao-normativa-iat-7-2026": ["desmembramento", "loteamento", "parcelamento", "parcelamento de imovel rural", "imovel rural", "fracao minima de parcelamento", "chacara de lazer"],
+  "instrucao-normativa-iat-7-2026": ["desmembramento", "loteamento", "parcelamento", "parcelamento de imovel rural", "imovel rural", "fracao minima de parcelamento", "chacara de lazer", "fracionamento de imovel rural", "desmembramento rural"],
   "norma-regulamentadora-federal-19-1978": [
    "fabricacao de explosivos",
    "armazenamento de explosivos",
@@ -1669,8 +1669,8 @@
   "portaria-iap-212-2019": ["autorizacao ambiental de residuos", "gerenciamento de residuos", "transporte de residuos", "destinacao de residuos", "coprocessamento", "uso agricola de residuos", "inventario de residuos", "cadef"],
   "resolucao-anp-939-2023": ["ponto de abastecimento", "posto de abastecimento", "armazenamento de combustivel para consumo proprio", "abastecimento de frota", "tanque de combustivel"],
   "resolucao-conama-24-1994": ["rejeito radioativo", "importacao de rejeito radioativo", "exportacao de rejeito radioativo", "transporte de rejeito radioativo"],
-  "instrucao-normativa-iat-4-2026": ["corte de arvore isolada", "arvore isolada nativa", "autorizacao para corte de arvore isolada"],
-  "instrucao-normativa-iat-5-2026": ["supressao de vegetacao nativa", "uso alternativo do solo", "inventario de vegetacao nativa", "autorizacao de supressao de vegetacao"],
+  "instrucao-normativa-iat-4-2026": ["corte de arvore isolada", "arvore isolada nativa", "autorizacao para corte de arvore isolada", "autorizacao para arvore isolada", "corte isolado de arvore nativa"],
+  "instrucao-normativa-iat-5-2026": ["supressao de vegetacao nativa", "uso alternativo do solo", "inventario de vegetacao nativa", "autorizacao de supressao de vegetacao", "autorizacao para supressao de vegetacao nativa", "inventario para supressao de vegetacao"],
   "portaria-iat-37-2023": ["movimentacao de residuos", "mtr", "relatorio de recebimento de residuos", "autorizacao ambiental de residuos", "sga-mr"],
   "portaria-iap-224-2015": ["autorizacao florestal", "corte raso", "camara tecnica florestal", "manejo de bracatinga"],
   "decreto-estadual-1940-1996": ["reposicao florestal", "serflor", "consumo de materia-prima florestal", "credito de reposicao florestal"],
@@ -1713,7 +1713,7 @@
   "decreto-estadual-7969-2013": ["faixa de dominio de rodovia", "taxa de fiscalizacao de faixa de dominio"],
   "decreto-estadual-8680-2013": ["sicar", "cadastro ambiental rural"],
   "decreto-estadual-9886-2014": ["eixo modal de paranagua", "porto de paranagua"],
-  "resolucao-cema-98-2016": ["atropelamento de fauna"],
+  "resolucao-cema-98-2016": ["atropelamento de fauna", "monitoramento de atropelamento de fauna", "mitigacao de atropelamento em ferrovia"],
   "resolucao-sedest-27-2021": ["especies exoticas em app"],
   "resolucao-sema-28-2014": ["municipio capacitado"],
   "resolucao-sema-3-2019": ["compensacao em supressao de mata atlantica"],
@@ -1761,7 +1761,7 @@
   "resolucao-conama-452-2012": ["importacao de residuos", "convencao da basileia", "residuo perigoso", "movimento transfronteirico de residuos", "pneu usado"],
   "resolucao-conama-497-2020": ["coeficiente de rendimento volumetrico", "crv", "inspecao de industria madeireira", "glossario de produto de madeira", "madeira beneficiada", "documento de transporte"],
   "resolucao-conama-9-1990": ["mineracao", "extracao mineral", "lavra", "pesquisa mineral", "portaria de lavra", "guia de utilizacao"],
-  "resolucao-conama-499-2020": ["coprocessamento", "forno de clinquer", "forno de cimento", "cimenteira", "combustivel alternativo", "teste de queima", "estudo de viabilidade de queima", "teste em branco"],
+  "resolucao-conama-499-2020": ["coprocessamento", "forno de clinquer", "forno de cimento", "cimenteira", "combustivel alternativo", "teste de queima", "estudo de viabilidade de queima", "teste em branco", "coprocessamento em forno rotativo de clinquer"],
   "resolucao-conama-10-1990": ["mineracao", "extracao mineral", "lavra", "classe ii", "registro de licenciamento", "dnpm"],
   "resolucao-conama-10-1996": ["tartaruga marinha", "desova", "praia", "projeto tamar", "licenciamento em praia"],
   "resolucao-conama-23-1994": ["petroleo", "gas natural", "exploracao de petroleo", "perfuracao de pocos", "exproper", "lpper", "lppro"],
@@ -1783,7 +1783,7 @@
   "resolucao-conama-403-2008": ["poluicao veicular", "proconve", "veiculo automotor", "veiculo pesado", "motor diesel", "emissao veicular", "autodiagnose", "oleo diesel"],
   "resolucao-conama-451-2012": ["poluicao veicular", "inspecao veicular", "motociclo", "veiculo automotor", "emissao veicular"],
   "resolucao-conama-415-2009": ["poluicao veicular", "proconve", "veiculo automotor", "veiculo leve", "motor diesel", "emissao veicular", "autodiagnose", "combustivel de referencia"],
-  "resolucao-conama-465-2014": ["agrotoxico", "embalagem de agrotoxico", "posto de recebimento", "central de recebimento", "afins"],
+  "resolucao-conama-465-2014": ["agrotoxico", "embalagem de agrotoxico", "posto de recebimento", "central de recebimento", "afins", "recebimento de embalagens de agrotoxicos com residuos", "unidade volante de recebimento de embalagens"],
   "resolucao-conama-454-2012": ["dragagem", "material dragado", "sedimento", "disposicao de material dragado", "porto", "canal hidroviario"],
   "resolucao-conama-493-2019": ["poluicao veicular", "promot", "motociclo", "ciclomotor", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"],
   "resolucao-conama-492-2018": ["poluicao veicular", "proconve", "veiculo leve", "veiculo automotor", "emissao veicular", "autodiagnose", "ruido veicular"],
@@ -1845,14 +1845,14 @@
   "portaria-iat-99-2020": ["gestao de convenios", "designacao de servidoras"],
   "portaria-suderhsa-44-1996": ["icms ecologico", "fator ambiental", "mananciais de abastecimento"],
   "resolucao-conama-248-1999": ["manejo florestal sustentavel", "mata atlantica no sul da bahia", "base florestal"],
-  "resolucao-conama-335-2003": ["cemiterio", "licenciamento de cemiterios"],
+  "resolucao-conama-335-2003": ["cemiterio", "licenciamento de cemiterios", "cemiterio vertical", "cemiterio parque ou jardim"],
   "resolucao-conama-341-2003": ["turismo sustentavel", "dunas", "zona costeira", "interesse social"],
   "resolucao-conama-368-2006": ["cemiterio", "licenciamento de cemiterios"],
   "resolucao-conama-400-2008": ["camara tecnica recursal", "recurso contra auto de infracao ambiental"],
   "resolucao-conama-408-2009": ["queima controlada de palha de cana-de-acucar", "subsecao judiciaria de umuarama"],
   "resolucao-conama-4-1995": ["area de seguranca aeroportuaria", "asa", "aerodromo"],
-  "instrucao-normativa-iat-37-2026": ["loteamento", "parcelamento do solo urbano", "via paisagistica"],
-  "instrucao-normativa-iat-40-2026": ["manejo florestal familiar", "agricultura familiar", "povos e comunidades tradicionais"],
-  "instrucao-normativa-iat-42-2026": ["produto florestal nao madeireiro", "pfnm", "extrativismo vegetal"]
+  "instrucao-normativa-iat-37-2026": ["loteamento", "parcelamento do solo urbano", "via paisagistica", "projeto paisagistico de loteamento", "via paisagistica de loteamento"],
+  "instrucao-normativa-iat-40-2026": ["manejo florestal familiar", "agricultura familiar", "povos e comunidades tradicionais", "sistema agroflorestal biodiverso"],
+  "instrucao-normativa-iat-42-2026": ["produto florestal nao madeireiro", "pfnm", "extrativismo vegetal", "coleta de produtos florestais nao madeireiros", "manejo de produtos nao madeireiros"]
  }
 }

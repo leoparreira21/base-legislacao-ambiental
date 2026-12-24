@@ -71,6 +71,18 @@
   "parcelamento solo": [
    "loteamento",
    "desmembramento"
+  ],
+  "irrigacao": [
+   "irrigacao localizada",
+   "irrigacao por superficie"
+  ],
+  "aerodromo": [
+   "aerodromo privado",
+   "aerodromo militar"
+  ],
+  "confinamento de bovinos": [
+   "confinamento de bovinos de corte",
+   "confinamento de bovinos de leite"
   ]
  },
  "relacionados": {
