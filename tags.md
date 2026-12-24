@@ -22,7 +22,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#agua-subterranea` | 43 |
 | `#alocacao-negociada` | 1 |
 | `#alteracao` | 11 |
-| `#amazonia-legal` | 1 |
+| `#amazonia-legal` | 2 |
 | `#amep` | 1 |
 | `#amianto` | 1 |
 | `#ana` | 2 |
@@ -136,6 +136,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ciclomotor` | 1 |
 | `#cimento` | 5 |
 | `#cipa` | 1 |
+| `#cites` | 1 |
 | `#classe-risco-solo` | 3 |
 | `#classificacao-corpo-agua` | 12 |
 | `#classificacao-corpos-dagua` | 1 |
@@ -241,7 +242,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#divida-ativa` | 14 |
 | `#doacao` | 2 |
 | `#doacao-area` | 1 |
-| `#dof` | 9 |
+| `#dof` | 10 |
 | `#dominialidade` | 18 |
 | `#dominio-uniao` | 3 |
 | `#dragagem` | 4 |
@@ -308,7 +309,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fiscalizacao` | 89 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
-| `#flora` | 48 |
+| `#flora` | 49 |
 | `#floresta-plantada` | 11 |
 | `#florestas-publicas` | 1 |
 | `#fonte-existente` | 1 |
@@ -411,7 +412,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#intimacao` | 1 |
 | `#invalidacao-ato` | 1 |
 | `#inventario-emissoes` | 3 |
-| `#inventario-florestal` | 9 |
+| `#inventario-florestal` | 10 |
 | `#inventario-residuos` | 14 |
 | `#iphan` | 11 |
 | `#iqar` | 2 |
@@ -477,7 +478,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#manancial` | 44 |
 | `#mandioca` | 3 |
 | `#manejo-fauna` | 2 |
-| `#manejo-florestal` | 20 |
+| `#manejo-florestal` | 21 |
 | `#manguezal` | 2 |
 | `#manifestacao-juridica` | 3 |
 | `#manual-tecnico` | 2 |
@@ -693,7 +694,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#proconve` | 12 |
 | `#procuracao` | 16 |
 | `#producao-florestal` | 5 |
-| `#produto-florestal` | 2 |
+| `#produto-florestal` | 3 |
 | `#produto-florestal-nao-madeireiro` | 10 |
 | `#produto-perigoso` | 18 |
 | `#produto-remediador` | 1 |
@@ -826,7 +827,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sicar` | 12 |
 | `#siderurgia` | 2 |
 | `#silvicultura` | 1 |
-| `#sinaflor` | 23 |
+| `#sinaflor` | 24 |
 | `#sinalizacao-seguranca` | 3 |
 | `#singreh` | 2 |
 | `#sinima` | 2 |
@@ -853,7 +854,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sucroalcooleira` | 5 |
 | `#suderhsa` | 2 |
 | `#suinocultura` | 7 |
-| `#supressao-vegetacao` | 122 |
+| `#supressao-vegetacao` | 123 |
 | `#suspensao-atividade` | 4 |
 | `#suspensao-licenca` | 14 |
 | `#suspensao-outorga` | 3 |
@@ -943,7 +944,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#vida-util` | 3 |
 | `#vidro` | 3 |
 | `#vinhaca` | 1 |
-| `#vistoria` | 18 |
+| `#vistoria` | 19 |
 | `#viveiro` | 10 |
 | `#vmp` | 1 |
 | `#voc` | 2 |

@@ -53,8 +53,8 @@ fonte: "PDF da página 58 da Seção 1 do DOU nº 25, de 05/02/2026 (edição ce
 
 Observações do conversor, sem efeito sobre o texto:
 
-- **Norma alterada fora da base.** A [[instrucao-normativa-ibama-28-2024|IN Ibama 28/2024]] ainda não está na base. A relação `altera` ficou só no frontmatter desta norma, e o novo texto do art. 24 não foi aplicado como texto compilado. Quando a IN 28/2024 entrar na base, o art. 24 deve receber `#redacao-alterada`, a linha `Alterações:` e o Histórico de alterações, com os IDs `art24_cpt` e `art24_par1u`.
-- **Parágrafo único novo ou alterado.** O texto não diz se o parágrafo único já existia no art. 24 da IN 28/2024 ("passa a vigorar com as seguintes alterações", seguida de "(NR)"). A conferência depende do texto da IN 28/2024.
+- **Norma alterada (na base desde 24/12/2026).** A nova redação do art. 24 foi aplicada como texto compilado na [[instrucao-normativa-ibama-28-2024#art24|IN Ibama 28/2024]], com `#redacao-alterada`, a linha `Alterações:` e o Histórico de alterações.
+- **Parágrafo único já existia.** O parágrafo único do art. 24 foi incluído pela [[instrucao-normativa-ibama-5-2025#art1_cpt_alt16|IN Ibama nº 5/2025]], com o mesmo texto; esta IN o repete e muda só o caput, que deixa de citar Dipteryx ferrea.
 - **Mesma página do DOU.** A página 58 do DOU traz, depois da IN 5/2026, uma retificação da Instrução Normativa Ibama nº 4, de 29 de janeiro de 2026 (publicada em 30/01/2026, Seção 1, p. 89). Ela não faz parte desta norma e não foi transcrita. Registro para quem for cadastrar a IN Ibama 4/2026: a retificação troca "Art. 40-A", "Art. 40-B" e "Art. 40-C" por "Art. 55-A", "Art. 55-B" e "Art. 55-C".
 
 ---

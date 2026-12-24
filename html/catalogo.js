@@ -8137,6 +8137,33 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-28-2024",
+"norma": "Instrução Normativa IBAMA nº 28/2024",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2024,
+"ementa": "Estabelece os procedimentos relativos às atividades de Manejo Florestal Sustentável das espécies listadas no Anexo II da Convenção sobre o Comércio Internacional das Espécies da Flora e Fauna Selvagens em Perigo de Extinção - CITES, dos gêneros Handroanthus, Tabebuia, Dipteryx e Cedrela, por recomendação do Parecer de Extração Não Prejudicial; e as regras de transição para autorização de exportação de produtos e subprodutos madeireiros desses gêneros oriundos de florestas nativas do bioma amazônico.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"manejo-florestal": "",
+"especie-ameacada": "",
+"flora": "",
+"inventario-florestal": "",
+"sinaflor": "",
+"dof": "",
+"vistoria": "",
+"supressao-vegetacao": "",
+"cites": "",
+"amazonia-legal": "",
+"produto-florestal": "",
+"incluido": "art1_par1u",
+"redacao-alterada": "art2_cpt_inc8",
+"revogado": "art9_cpt_inc1"
+}
+},
+{
 "arquivo": "instrucao-normativa-ibama-5-2012",
 "norma": "Instrução Normativa IBAMA nº 5/2012",
 "tipo": "instrucao-normativa",
