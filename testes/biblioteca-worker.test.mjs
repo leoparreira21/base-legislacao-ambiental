@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { construirConsultaSimples, faixaDaNorma, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, citacoesDaPergunta, termosParaEspecificar, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar } from '../cloudflare/biblioteca/worker.mjs';
+import { DatabaseSync } from 'node:sqlite';
+import worker, { construirConsultaSimples, faixaDaNorma, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, citacoesDaPergunta, termosParaEspecificar, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar, cargaCompleta } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -612,7 +613,7 @@ function ambienteLacunaSentido(indexados, total) {
     DB: { prepare(sql) {
       const exec = (args) => ({
         async run() { if (/INSERT INTO buscas_sem_resultado/.test(sql)) gravadas.push(args); return {}; },
-        async first() { return { indexados, total }; },
+        async first() { return { completa: indexados >= total ? 1 : 0 }; },
         async all() { return { results: [] }; },
       });
       return { bind: (...args) => exec(args), run: () => exec([]).run(), first: () => exec([]).first(), all: () => exec([]).all() };
@@ -649,7 +650,7 @@ test('cron roda sempre na carga e só nos múltiplos de 10 min depois', async ()
     DB: { prepare(sql) {
       const exec = () => ({
         async run() { return {}; },
-        async first() { return { indexados, total }; },
+        async first() { return { completa: indexados >= total ? 1 : 0 }; },
         async all() { if (/LEFT JOIN vetores v/.test(sql)) rodou++; return { results: [] }; },
       });
       return { bind: () => exec(), run: () => exec().run(), first: () => exec().first(), all: () => exec().all() };
@@ -927,4 +928,45 @@ test('normas auxiliares (só alteram outras) ficam fora da busca simples, avanç
     assert.match(c.sql, /l\.slug NOT IN \(SELECT value FROM json_each\(\?\)\)/);
     assert.ok(c.args.includes(JSON.stringify(['decreto-que-so-altera'])));
   }
+});
+
+// D1 de verdade (SQLite em memória): a resposta depende do SQL, não de um mock.
+function cargaCom({ dispositivos, vetores, normas = [1], vetoresNormas = [1] }) {
+  const db = new DatabaseSync(':memory:');
+  db.exec('CREATE TABLE dispositivos (id INTEGER PRIMARY KEY); CREATE TABLE legislacoes (id INTEGER PRIMARY KEY)');
+  const DB = {
+    prepare: (sql) => ({
+      async run() { db.prepare(sql).run(); return {}; },
+      async first() { return db.prepare(sql).get() ?? null; },
+    }),
+  };
+  return async () => {
+    await cargaCompleta({ DB }); // cria as tabelas de vetores
+    for (const [tabela, coluna, ids] of [['dispositivos', 'id', dispositivos], ['legislacoes', 'id', normas]]) {
+      for (const id of ids) db.prepare(`INSERT INTO ${tabela} (${coluna}) VALUES (?)`).run(id);
+    }
+    for (const id of vetores) db.prepare("INSERT INTO vetores (dispositivo_id, assinatura) VALUES (?, 's')").run(id);
+    for (const id of vetoresNormas) db.prepare("INSERT INTO vetores_normas (legislacao_id, assinatura) VALUES (?, 's')").run(id);
+    return cargaCompleta({ DB });
+  };
+}
+
+test('cargaCompleta: todo dispositivo e toda norma com vetor, sem sobras', async () => {
+  assert.equal(await cargaCom({ dispositivos: [1, 2], vetores: [1, 2] })(), true);
+});
+
+test('cargaCompleta: logo após a recarga do D1 (só vetores antigos) a carga não está completa', async () => {
+  assert.equal(await cargaCom({ dispositivos: [3, 4], vetores: [1, 2] })(), false);
+});
+
+test('cargaCompleta: vetores antigos não compensam dispositivos sem vetor', async () => {
+  assert.equal(await cargaCom({ dispositivos: [3, 4], vetores: [1, 2, 3] })(), false);
+});
+
+test('cargaCompleta: tudo indexado mas com vetor antigo a apagar ainda não está completa', async () => {
+  assert.equal(await cargaCom({ dispositivos: [3, 4], vetores: [1, 3, 4] })(), false);
+});
+
+test('cargaCompleta: norma sem vetor não é compensada pelos dispositivos', async () => {
+  assert.equal(await cargaCom({ dispositivos: [1], vetores: [1], normas: [7, 8], vetoresNormas: [5, 7] })(), false);
 });

@@ -24027,6 +24027,18 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-mma-1850-2026",
+"norma": "Portaria MMA nº 1.850/2026",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente e Mudança do Clima",
+"ano": 2026,
+"ementa": "Dispõe sobre a periodicidade da disponibilização pública dos dados do módulo do Manifesto de Transporte de Resíduos do Sistema Nacional de Informações sobre a Gestão de Resíduos Sólidos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
 "arquivo": "portaria-mma-280-2020",
 "norma": "Portaria MMA nº 280/2020",
 "tipo": "portaria",
@@ -24382,6 +24394,18 @@ window.CATALOGO_NORMAS = [
 "saneantes desinfestantes": "art3_cpt_inc11",
 "vetores": "art3_cpt_inc12"
 }
+},
+{
+"arquivo": "resolucao-ana-309-2026",
+"norma": "Resolução ANA nº 309/2026",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Agência Nacional de Águas e Saneamento Básico – ANA",
+"ano": 2026,
+"ementa": "Aprova a Norma de Referência nº 17/2026, que dispõe sobre diretrizes para o reúso não potável de água proveniente de efluentes da prestação de serviços públicos de esgotamento sanitário.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-anp-939-2023",
@@ -25213,6 +25237,38 @@ window.CATALOGO_NORMAS = [
 "unidade-conservacao": "",
 "manejo-florestal": "",
 "alteracao": ""
+}
+},
+{
+"arquivo": "resolucao-cnrh-121-2010",
+"norma": "Resolução CNRH nº 121/2010",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional de Recursos Hídricos",
+"ano": 2010,
+"ementa": "Estabelece diretrizes e critérios para a prática de reúso direto não potável de água na modalidade agrícola e florestal, definida na Resolução CNRH nº 54, de 28 de novembro de 2005.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-cnrh-54-2005",
+"norma": "Resolução CNRH nº 54/2005",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional de Recursos Hídricos",
+"ano": 2005,
+"ementa": "Estabelece modalidades, diretrizes e critérios gerais para a prática de reúso direto não potável de água, e dá outras providências.",
+"situacao": "revogada",
+"apelidos": [],
+"temas": {
+"água residuária": "art2_cpt_inc1",
+"reúso de água": "art2_cpt_inc2",
+"água de reúso": "art2_cpt_inc3",
+"reúso direto de água": "art2_cpt_inc4",
+"produtor de água de reúso": "art2_cpt_inc5",
+"distribuidor de água de reúso": "art2_cpt_inc6",
+"usuário de água de reúso": "art2_cpt_inc7"
 }
 },
 {
@@ -27983,6 +28039,31 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conjunta-cnrh-conama-1-2026",
+"norma": "Resolução Conjunta CNRH/CONAMA nº 1/2026",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional de Recursos Hídricos e Conselho Nacional do Meio Ambiente",
+"ano": 2026,
+"ementa": "Estabelece modalidades, diretrizes, critérios gerais e parâmetros mínimos de qualidade para a prática de reúso direto não potável de água proveniente de efluente sanitário tratado em estações de tratamento de esgoto de sistemas públicos de esgotamento sanitário.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"água de reúso": "art2_cpt_inc1",
+"barreira ou medida de prevenção": "art2_cpt_inc2",
+"conexão cruzada": "art2_cpt_inc3",
+"distribuidor de água de reúso": "art2_cpt_inc4",
+"efluente sanitário tratado": "art2_cpt_inc5",
+"produtor de água de reúso": "art2_cpt_inc6",
+"reúso": "art2_cpt_inc7",
+"reúso direto": "art2_cpt_inc8",
+"uso irrestrito": "art2_cpt_inc9",
+"uso restrito": "art2_cpt_inc10",
+"área de concentração e adensamento": "art2_cpt_inc11",
+"usuário de água de reúso": "art2_cpt_inc12"
+}
+},
+{
 "arquivo": "resolucao-conjunta-ibama-sema-iap-7-2008",
 "norma": "Resolução Conjunta IBAMA/SEMA/IAP nº 007/2008",
 "tipo": "resolucao-conjunta",
@@ -28047,6 +28128,18 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "fauna": ""
 }
+},
+{
+"arquivo": "resolucao-conjunta-sedest-iat-20-2026",
+"norma": "Resolução Conjunta SEDEST/IAT nº 20/2026",
+"tipo": "resolucao",
+"esfera": "estadual",
+"orgao": "Secretaria de Estado do Desenvolvimento Sustentável – SEDEST e Instituto Água e Terra – IAT",
+"ano": 2026,
+"ementa": "Institui a Unidade de Gerenciamento de Projeto de Pagamento por Serviços Ambientais UGP/PSA Monos de Castro.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
 },
 {
 "arquivo": "resolucao-conjunta-sedest-iat-9-2022",

@@ -803,13 +803,20 @@ async function sincronizarNormas(env) {
   return { normas_removidas: orfas.length, normas_indexadas: pendentes.length };
 }
 
-// Carga completa: todos os dispositivos e todas as normas do D1 já têm vetor registrado
+// Carga completa: um vetor por dispositivo e por norma, e nenhum de id que já saiu do D1.
+// Só comparar contagens não basta: a recarga do D1 troca os ids, e os vetores antigos, até
+// serem apagados, fazem a conta fechar. Contagens iguais e sem órfãos = mesmos ids.
+// A procura por órfãos lê as tabelas inteiras, então só roda quando as contagens já batem.
 export async function cargaCompleta(env) {
   await env.DB.prepare(SQL_TABELA_VETORES).run();
   await env.DB.prepare(SQL_TABELA_VETORES_NORMAS).run();
-  const r = await env.DB.prepare(`SELECT (SELECT COUNT(*) FROM vetores) + (SELECT COUNT(*) FROM vetores_normas) AS indexados,
-    (SELECT COUNT(*) FROM dispositivos) + (SELECT COUNT(*) FROM legislacoes) AS total`).first();
-  return !!r && r.indexados >= r.total;
+  const r = await env.DB.prepare(`SELECT CASE
+    WHEN (SELECT COUNT(*) FROM vetores) <> (SELECT COUNT(*) FROM dispositivos)
+      OR (SELECT COUNT(*) FROM vetores_normas) <> (SELECT COUNT(*) FROM legislacoes) THEN 0
+    WHEN EXISTS (SELECT 1 FROM vetores v LEFT JOIN dispositivos d ON d.id = v.dispositivo_id WHERE d.id IS NULL)
+      OR EXISTS (SELECT 1 FROM vetores_normas v LEFT JOIN legislacoes l ON l.id = v.legislacao_id WHERE l.id IS NULL) THEN 0
+    ELSE 1 END AS completa`).first();
+  return !!r?.completa;
 }
 
 const vetorDaPergunta = async (env, q) => (await gerarVetores(env, [String(q).trim().slice(0, MAX_CARACTERES_INDEXADOS)]))[0];

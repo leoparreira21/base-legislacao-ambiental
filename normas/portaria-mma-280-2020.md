@@ -223,3 +223,7 @@ Fonte: Diário Oficial da União, Seção 1, nº 123, de 30 de junho de 2020, p�
 - Extração: a página 1 está em duas colunas; o texto foi montado coluna por coluna (PyMuPDF) e conferido pela contagem de palavras com o `pdftotext`.
 - Art. 1º, § 1º: "ferramenta online, autodeclaratório" (concordância do original). Art. 7º, § 3º: "A regularização das informações [...] serão regularizadas". Art. 8º: "Resolução CONAMA nº 452, de 12 de julho de 2012" (a ementa da Resolução 452 é de 2 de julho de 2012, como o próprio art. 3º, XI, diz); mantido como publicado.
 - Os endereços `<mtr.sinir.gov.br>` e `<inventario.sinir.gov.br>` (arts. 18 a 20) foram mantidos com os sinais "<" e ">" do original.
+
+**Atualização analítica de 24/12/2026 (observações do conversor, não constituem texto normativo):**
+
+- A [[portaria-mma-1850-2026|Portaria GM/MMA 1.850/2026]] (vigente desde 15/12/2026) disciplina publicação anual dos dados do MTR Nacional após prazo mínimo de 120 dias do fim do ano-base, sem modificar os prazos operacionais da Portaria 280/2020 ou revogá-la. Preserva acesso de autoridades competentes, proteção de dados e sigilo; potencial para auditorias, sem garantia de API, dados em tempo real ou granularidade irrestrita.

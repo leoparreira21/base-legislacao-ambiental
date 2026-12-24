@@ -425,3 +425,7 @@ fonte: "PDF do Diário Oficial da União (Imprensa Nacional, edição extra nº 
 - Anexo, Tabela I: células mescladas desfeitas, com o valor repetido em cada coluna (pH, temperatura, materiais sedimentáveis, regime de lançamento e materiais flutuantes valem para as quatro colunas; DBO e COT: a 1ª célula cobre as duas primeiras colunas e a 2ª, as duas últimas; nitrogênio amoniacal e fósforo: a última célula cobre as duas últimas colunas). 9 linhas, como no PDF. A nota (1) da Tabela I está na linha de observação.
 - Anexo, Tabela II: 32 linhas, como no PDF. A tabela só tem o cabeçalho "Parâmetros inorgânicos", mas lista também orgânicos (benzeno a xileno), como no original. "Cr+6" e "Cr+3" estão como no texto extraído (sobrescrito no original).
 - Mantido como no original: "corpos d'água receptores" (art. 1º) e "corpos de água receptores" (ementa); "Classes 1 e 2" e grafias "Conama"/"CONAMA" alternadas.
+
+**Atualização analítica de 24/12/2026 (observações do conversor, não constituem texto normativo):**
+
+- A [[resolucao-conjunta-cnrh-conama-1-2026|Resolução Conjunta CNRH/CONAMA 1/2026]] dispõe sobre reúso direto não potável; seu Anexo, item 1, remete expressamente à CONAMA 430/2011 ou a ato que a substitua. A partir de 17/12/2026, a CONAMA 520/2026 é a sucessora. Não equiparar os limites de lançamento dos efluentes em corpos receptores aos parâmetros mínimos para reúso; avaliar a incidência cumulativa de padrões e condições de outorga/licença e regulamentação estadual.
