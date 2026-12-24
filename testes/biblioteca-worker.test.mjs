@@ -951,6 +951,16 @@ function cargaCom({ dispositivos, vetores, normas = [1], vetoresNormas = [1] }) 
   };
 }
 
+test('cargaCompleta cria as tabelas de vetores já com os índices, e rodar de novo não dá erro', async () => {
+  const db = new DatabaseSync(':memory:');
+  db.exec('CREATE TABLE dispositivos (id INTEGER PRIMARY KEY); CREATE TABLE legislacoes (id INTEGER PRIMARY KEY)');
+  const DB = { prepare: (sql) => ({ async run() { db.prepare(sql).run(); return {}; }, async first() { return db.prepare(sql).get() ?? null; } }) };
+  await cargaCompleta({ DB });
+  await cargaCompleta({ DB });
+  const indices = db.prepare("SELECT name FROM sqlite_master WHERE type = 'index' ORDER BY name").all().map((i) => i.name);
+  assert.deepEqual(indices, ['idx_vetores_dispositivo_id', 'idx_vetores_normas_legislacao_id']);
+});
+
 test('cargaCompleta: todo dispositivo e toda norma com vetor, sem sobras', async () => {
   assert.equal(await cargaCom({ dispositivos: [1, 2], vetores: [1, 2] })(), true);
 });

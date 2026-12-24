@@ -422,6 +422,20 @@ const SQL_TABELA_VETORES_NORMAS = `CREATE TABLE IF NOT EXISTS vetores_normas (
   atualizado_em  TEXT NOT NULL DEFAULT (datetime('now'))
 )`;
 
+// Índices das tabelas de controle. As colunas já são a chave primária: o índice só serve de
+// cobertura para as varreduras (contagens e busca de órfãos), que leem menos páginas que na tabela.
+const SQL_INDICE_VETORES = 'CREATE INDEX IF NOT EXISTS idx_vetores_dispositivo_id ON vetores(dispositivo_id)';
+const SQL_INDICE_VETORES_NORMAS = 'CREATE INDEX IF NOT EXISTS idx_vetores_normas_legislacao_id ON vetores_normas(legislacao_id)';
+
+async function criarTabelaVetores(env) {
+  await env.DB.prepare(SQL_TABELA_VETORES).run();
+  await env.DB.prepare(SQL_INDICE_VETORES).run();
+}
+async function criarTabelaVetoresNormas(env) {
+  await env.DB.prepare(SQL_TABELA_VETORES_NORMAS).run();
+  await env.DB.prepare(SQL_INDICE_VETORES_NORMAS).run();
+}
+
 // Revogado para o filtro do Vectorize: o dispositivo ou a norma inteira (mesma regra de whereFiltros)
 const revogadoNoVetor = (r) => (r.revogado || r.situacao === 'revogada' ? 1 : 0);
 
@@ -726,7 +740,7 @@ async function apagarVetores(indice, ids) {
 // Rodada do cron: apaga os vetores de dispositivos que sumiram do D1 e (re)indexa até
 // MAX_POR_RODADA dispositivos novos ou alterados. Sem pendências, só lê e sai.
 export async function sincronizarVetores(env, maximo = MAX_POR_RODADA) {
-  await env.DB.prepare(SQL_TABELA_VETORES).run();
+  await criarTabelaVetores(env);
 
   const { results: orfaos } = await env.DB.prepare(`SELECT v.dispositivo_id AS id FROM vetores v
     LEFT JOIN dispositivos d ON d.id = v.dispositivo_id WHERE d.id IS NULL LIMIT 1000`).all();
@@ -765,7 +779,7 @@ export async function sincronizarVetores(env, maximo = MAX_POR_RODADA) {
 
 // Mesma rotina para o índice de normas (poucas centenas: cabem numa rodada).
 async function sincronizarNormas(env) {
-  await env.DB.prepare(SQL_TABELA_VETORES_NORMAS).run();
+  await criarTabelaVetoresNormas(env);
   const { results: orfas } = await env.DB.prepare(`SELECT v.legislacao_id AS id FROM vetores_normas v
     LEFT JOIN legislacoes l ON l.id = v.legislacao_id WHERE l.id IS NULL LIMIT 1000`).all();
   if (orfas.length) {
@@ -808,8 +822,8 @@ async function sincronizarNormas(env) {
 // serem apagados, fazem a conta fechar. Contagens iguais e sem órfãos = mesmos ids.
 // A procura por órfãos lê as tabelas inteiras, então só roda quando as contagens já batem.
 export async function cargaCompleta(env) {
-  await env.DB.prepare(SQL_TABELA_VETORES).run();
-  await env.DB.prepare(SQL_TABELA_VETORES_NORMAS).run();
+  await criarTabelaVetores(env);
+  await criarTabelaVetoresNormas(env);
   const r = await env.DB.prepare(`SELECT CASE
     WHEN (SELECT COUNT(*) FROM vetores) <> (SELECT COUNT(*) FROM dispositivos)
       OR (SELECT COUNT(*) FROM vetores_normas) <> (SELECT COUNT(*) FROM legislacoes) THEN 0
@@ -1468,8 +1482,8 @@ async function api(request, env, url, ctx) {
         });
       }
     }
-    await env.DB.prepare(SQL_TABELA_VETORES).run();
-    await env.DB.prepare(SQL_TABELA_VETORES_NORMAS).run();
+    await criarTabelaVetores(env);
+    await criarTabelaVetoresNormas(env);
     const cobertura = await env.DB.prepare(`SELECT (SELECT COUNT(*) FROM vetores) AS indexados, (SELECT COUNT(*) FROM dispositivos) AS dispositivos,
       (SELECT COUNT(*) FROM vetores_normas) AS normas_indexadas, (SELECT COUNT(*) FROM legislacoes) AS normas`).first();
     return Response.json({
