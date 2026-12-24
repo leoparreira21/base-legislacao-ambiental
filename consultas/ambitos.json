@@ -1,6 +1,12 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "resolucao-conjunta-cnrh-conama-1-2026": ["reuso direto nao potavel", "agua de reuso", "efluente sanitario tratado", "estacao de tratamento de esgoto", "reuso urbano", "reuso agricola", "reuso florestal", "reuso ambiental", "aquicultura", "reuso industrial"],
+  "resolucao-cnrh-54-2005": ["reuso direto nao potavel", "agua residuaria", "agua de reuso"],
+  "resolucao-cnrh-121-2010": ["reuso agricola", "reuso florestal", "irrigacao com agua de reuso"],
+  "portaria-mma-1850-2026": ["manifesto de transporte de residuos", "mtr nacional", "sinir", "dados publicos de residuos"],
+  "resolucao-conjunta-sedest-iat-20-2026": ["pagamento por servicos ambientais", "monos de castro", "muriqui-do-sul", "psa monos de castro"],
+  "resolucao-ana-309-2026": ["reuso nao potavel", "agua de reuso", "efluente sanitario", "esgotamento sanitario", "estudo de viabilidade tecnico-economica de reuso"],
   "portaria-iat-371-2021": ["roteiro metodologico", "plano de manejo", "rppn"],
   "portaria-iat-373-2024": ["documento de oficializacao da demanda", "sistemas de informacao"],
   "portaria-iat-377-2022": ["piracema", "defeso 2022-2023", "bacias do parana e iguacu"],
