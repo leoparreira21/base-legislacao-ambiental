@@ -89,6 +89,10 @@
   ],
   "energia eolica": [
    "geracao eolica terrestre"
+  ],
+  "remediador": [
+   "biorremediador",
+   "bioestimulador"
   ]
  },
  "relacionados": {
@@ -202,6 +206,10 @@
    "fertilizante",
    "graos",
    "insumo agricola"
+  ],
+  "poluicao por oleo no mar": [
+   "dispersantes quimicos",
+   "queima controlada emergencial"
   ]
  },
  "excecoes_sobe": {
