@@ -93,6 +93,10 @@
   "remediador": [
    "biorremediador",
    "bioestimulador"
+  ],
+  "area cadastrada no programa voo livre": [
+   "area de reabilitacao de animais silvestres",
+   "area de soltura de animais silvestres"
   ]
  },
  "relacionados": {
@@ -210,6 +214,9 @@
   "poluicao por oleo no mar": [
    "dispersantes quimicos",
    "queima controlada emergencial"
+  ],
+  "monitoramento preventivo de aguas subterraneas": [
+   "poco de monitoramento"
   ]
  },
  "excecoes_sobe": {
