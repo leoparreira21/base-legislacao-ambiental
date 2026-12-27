@@ -93,6 +93,10 @@
   "remediador": [
    "biorremediador",
    "bioestimulador"
+  ],
+  "corte de arvores nativas": [
+   "corte raso de vegetacao nativa",
+   "corte isolado de arvores nativas"
   ]
  },
  "relacionados": {
@@ -210,6 +214,9 @@
   "poluicao por oleo no mar": [
    "dispersantes quimicos",
    "queima controlada emergencial"
+  ],
+  "grau de relevancia e importancia ecologica": [
+   "grau de degradacao ambiental da paisagem"
   ]
  },
  "excecoes_sobe": {
