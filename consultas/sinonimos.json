@@ -101,6 +101,15 @@
   ],
   "sistema estadual de reposicao florestal obrigatoria": [
    "serflor"
+  ],
+  "autorizacao de utilizacao de materia prima florestal": [
+   "aumpf"
+  ],
+  "plano de controle de poluicao veicular": [
+   "pcpv"
+  ],
+  "programa nacional de controle da qualidade do ar": [
+   "pronar"
   ]
  }
 }
