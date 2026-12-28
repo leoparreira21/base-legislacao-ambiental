@@ -102,3 +102,7 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Incisos grafados "I." no SIA (5): o rótulo usa "inciso I".
 
 - Continuação da publicação no [DIOE nº 11973, p. 34](https://dioe.pr.gov.br/portal/edicoes/download/16089/34), com a cláusula de revogação e a assinatura.
+
+- Conferência integral com o DOE 11.973, 26/08/2025, pp. 33–34. Os incisos III e IV do art. 2º reaparecem na virada da página. Mantida uma ocorrência de cada, preservadas as aglutinações tipográficas do art. 5º. O art. 7º revoga a [[portaria-iat-116-2023]].
+- No [[#art3|art. 3º]], conferir rigidez da embalagem, miscibilidade ou dispersibilidade em água, rótulo e bula antes de exigir tríplice lavagem ou tecnologia equivalente. No art. 4º, verificar tampas, resíduos, canal autorizado e datas de compra e vencimento para apurar o prazo de até um ano ou autorização superior do registrante.
+- Para o [[#art5|art. 5º]], reunir recibos e laudo de constatação. Distinguir a ação de entrega (R$ 5.000,00) da quantidade de embalagens atestadas irregulares (R$ 100,00 por unidade). Verificar antes a advertência do § 4º para consumidores não reincidentes e a conversão dos autos do período do art. 6º, ressalvada a reincidência específica comprovada.

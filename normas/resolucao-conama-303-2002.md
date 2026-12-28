@@ -12,7 +12,7 @@ texto: "compilado (alterações identificadas no PDF até a Resolução CONAMA 3
 regulamenta: ["[[lei-federal-4771-1965]]"]
 regulamentado_por: []
 altera: []
-alterado_por: ["[[resolucao-conama-341-2003]]"]
+alterado_por: ["[[resolucao-conama-341-2003]]", "[[resolucao-conama-521-2026]]"]
 revoga: ["[[resolucao-conama-4-1985]]"]
 revogado_por: []
 cita: ["[[constituicao-federal-1988]]", "[[decreto-federal-99274-1990]]", "[[lei-federal-4771-1965]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9433-1997]]", "[[resolucao-conama-302-2002]]", "[[resolucao-conama-341-2003]]", "[[resolucao-conama-4-1985]]"]
@@ -55,7 +55,8 @@ Considerando que as Áreas de Preservação Permanente e outros espaços territo
 
 - **Art. 2º, caput, inciso I** {#art2_cpt_inc1} nível mais alto: nível alcançado por ocasião da cheia sazonal do curso d`água perene ou intermitente;
 
-- **Art. 2º, caput, inciso II** {#art2_cpt_inc2} nascente ou olho d`água: local onde aflora naturalmente, mesmo que de forma intermitente, a água subterrânea;
+- **Art. 2º, caput, inciso II** {#art2_cpt_inc2} #redacao-alterada nascente: afloramento natural do lençol freático, de caráter perene ou intermitente, que dá início a um curso d'água; *(Redação dada pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
+- **Art. 2º, caput, inciso II-A** {#art2_cpt_inc2-a} #incluido olho d'água: afloramento natural do lençol freático, de caráter perene ou intermitente, que não dá início a um curso d'água; *(Incluído pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
 
 - **Art. 2º, caput, inciso III** {#art2_cpt_inc3} vereda: espaço brejoso ou encharcado, que contém nascentes ou cabeceiras de cursos d`água, onde há ocorrência de solos hidromórficos, caracterizado predominantemente por renques de buritis do brejo (Mauritia flexuosa) e outras formas de vegetação típica;
 
@@ -97,6 +98,8 @@ Considerando que as Áreas de Preservação Permanente e outros espaços territo
 
   - **Art. 2º, caput, inciso XIII, alínea "c"** {#art2_cpt_inc13_alic} densidade demográfica superior a cinco mil habitantes por km2.
 
+**Art. 2º, parágrafo único** {#art2_par1u} #incluido Para os fins dos incisos II e II-A do caput, ficam excluídos os escoamentos superficiais decorrentes unicamente de precipitações, e não do afloramento natural do lençol freático. *(Incluído pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
+
 ###### Art. 3º {#art3}
 
 
@@ -114,7 +117,10 @@ Considerando que as Áreas de Preservação Permanente e outros espaços territo
 
   - **Art. 3º, caput, inciso I, alínea "e"** {#art3_cpt_inc1_alie} quinhentos metros, para o curso d’água com mais de seiscentos metros de largura;
 
-- **Art. 3º, caput, inciso II** {#art3_cpt_inc2} ao redor de nascente ou olho d’água, ainda que intermitente, com raio mínimo de cinqüenta metros de tal forma que proteja, em cada caso, a bacia hidrográfica contribuinte;
+- **Art. 3º, caput, inciso II** {#art3_cpt_inc2} #redacao-alterada ao redor de nascente, perene ou intermitente, qualquer que seja sua situação topográfica, com raio mínimo de cinquenta metros, a partir do ponto de surgência do afloramento, observados os critérios técnicos de identificação e delimitação estabelecidos pelo órgão ambiental competente; *(Redação dada pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
+- **Art. 3º, caput, inciso II-A** {#art3_cpt_inc2-a} #incluido ao redor dos olhos d'água, perenes ou intermitentes, qualquer que seja sua situação topográfica, observados os critérios técnicos de identificação e delimitação estabelecidos pelo órgão ambiental competente: *(Incluído pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
+  - **Art. 3º, caput, inciso II-A, alínea "a"** {#art3_cpt_inc2-a_alia} #incluido com raio mínimo de cinquenta metros, medido a partir do ponto de surgência, quando pontual; ou *(Incluído pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
+  - **Art. 3º, caput, inciso II-A, alínea "b"** {#art3_cpt_inc2-a_alib} #incluido em faixa marginal com largura mínima de cinquenta metros, medida a partir dos limites externos da área de surgência em estação chuvosa, quando difusa; *(Incluído pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
 
 - **Art. 3º, caput, inciso III** {#art3_cpt_inc3} ao redor de lagos e lagoas naturais, em faixa com metragem mínima de:
 
@@ -150,15 +156,23 @@ Considerando que as Áreas de Preservação Permanente e outros espaços territo
 
 - **Art. 3º, caput, inciso XV** {#art3_cpt_inc15} nas praias, em locais de nidificação e reprodução da fauna silvestre.
 
-**Art. 3º, parágrafo único** {#art3_par1u} Na ocorrência de dois ou mais morros ou montanhas cujos cumes estejam separados entre si por distâncias inferiores a quinhentos metros, a Área de Preservação Permanente abrangerá o conjunto de morros ou montanhas, delimitada a partir da curva de nível correspondente a dois terços da altura em relação à base do morro ou montanha de menor altura do conjunto, aplicando-se o que segue:
+**Art. 3º, § 1º** {#art3_par1u} #redacao-alterada Na ocorrência de dois ou mais morros ou montanhas cujos cumes estejam separados entre si por distâncias inferiores a quinhentos metros, a Área de Preservação Permanente abrangerá o conjunto de morros ou montanhas, delimitada a partir da curva de nível correspondente a 2/3 (dois terços) da altura em relação à base do morro ou montanha de menor altura do conjunto, aplicando-se o que segue: *(Redação dada pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
 
-- **Art. 3º, parágrafo único, inciso I** {#art3_par1u_inc1} agrupam-se os morros ou montanhas cuja proximidade seja de até quinhentos metros entre seus topos;
+- **Art. 3º, § 1º, inciso I** {#art3_par1u_inc1} #redacao-alterada agrupam-se os morros ou montanhas cuja proximidade seja de até quinhentos metros entre seus topos; *(Redação dada pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
 
-- **Art. 3º, parágrafo único, inciso II** {#art3_par1u_inc2} identifica-se o menor morro ou montanha;
+- **Art. 3º, § 1º, inciso II** {#art3_par1u_inc2} #redacao-alterada identifica-se o menor morro ou montanha; *(Redação dada pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
 
-- **Art. 3º, parágrafo único, inciso III** {#art3_par1u_inc3} traça-se uma linha na curva de nível correspondente a dois terços deste; e
+- **Art. 3º, § 1º, inciso III** {#art3_par1u_inc3} #redacao-alterada traça-se uma linha na curva de nível correspondente a 2/3 (dois terços) deste; e *(Redação dada pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
 
-- **Art. 3º, parágrafo único, inciso IV** {#art3_par1u_inc4} considera-se de preservação permanente toda a área acima deste nível.
+- **Art. 3º, § 1º, inciso IV** {#art3_par1u_inc4} #redacao-alterada considera-se de preservação permanente toda a área acima deste nível. *(Redação dada pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
+
+**Art. 3º, § 2º** {#art3_par2} #incluido A definição de critérios técnicos de identificação e delimitação pelos órgãos ambientais competentes de que tratam os incisos II e II-A do caput não pode reduzir o nível de proteção ecológica estabelecido nesta Resolução. *(Incluído pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
+
+###### Art. 3º-A {#art3-a}
+
+**Art. 3º-A, caput** {#art3-a_cpt} #incluido Sem prejuízo aos parâmetros, definições e limites fixados nesta Resolução, fica assegurada a continuidade da análise do Cadastro Ambiental Rural - CAR e a regularização ambiental dos imóveis rurais, inclusive por procedimentos automatizados ou dinamizados, com base nas informações e nos recursos técnicos disponíveis. *(Incluído pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
+
+**Art. 3º-A, parágrafo único** {#art3-a_par1u} #incluido A presente Resolução não implica revisão geral dos cadastros validados antes da vigência desta Resolução, ressalvada a revisão pontual de cadastros, quando verificadas evidências de não atendimento aos parâmetros, definições e limites fixados nesta Resolução, a ser regulamentada pelos órgãos ambientais competentes. *(Incluído pela [[resolucao-conama-521-2026#art1|Resolução CONAMA nº 521/2026]])*
 
 ###### Art. 4º {#art4}
 
@@ -177,6 +191,7 @@ JOSÉ CARLOS CARVALHO - Presidente do Conselho
 | Ato | Alteração registrada no PDF |
 |---|---|
 | [[resolucao-conama-341-2003]] | Acrescenta os quatro considerandos identificados na coletânea; conteúdo já incorporado ao PDF transcrito. |
+| [[resolucao-conama-521-2026]] | Altera os arts. 2º e 3º e inclui o art. 3º-A a partir de 24/12/2026. |
 
 ## Notas de transcrição
 
@@ -187,3 +202,7 @@ JOSÉ CARLOS CARVALHO - Presidente do Conselho
 - Transcrição do documento fornecido; a relação com legislação posterior de proteção da vegetação e eventuais atos/decisões externos ao acervo não foi certificada neste lote.
 
 - Sobrescritos de ordinais nos rótulos foram representados por º. Notas editoriais da coletânea foram separadas do texto normativo.
+
+- Compilação de 24/12/2026 conforme o [art. 1º da Resolução CONAMA 521/2026](https://www.in.gov.br/web/dou/-/resolucao-conama-n-521-de-22-de-dezembro-de-2026-752660051). O antigo parágrafo único do art. 3º passou a § 1º. Foram mantidos os identificadores art3_par1u e derivados para preservar as remissões.
+- Para delimitar a APP, documentar se há afloramento natural, se inicia curso de água e se a surgência é pontual ou difusa. O escoamento exclusivamente pluvial fica excluído dessas definições. Para nascente e olho pontual, medir o raio mínimo de 50 m da surgência. Para olho difuso, medir a faixa mínima de 50 m desde os limites externos da área de surgência na estação chuvosa. Observar os critérios do órgão competente e o § 2º do art. 3º.
+- O [[#art3-a|art. 3º-A]] permite continuar a análise do CAR. A revisão pontual de cadastros validados requer evidências de descumprimento e observa a regulamentação dos órgãos competentes.

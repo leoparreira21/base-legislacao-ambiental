@@ -112,3 +112,7 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Alíneas grafadas "a." no SIA (9): o rótulo usa "alínea \"a\"".
 
 - Continuação da publicação no [DIOE nº 11988, p. 66](https://dioe.pr.gov.br/portal/edicoes/download/16213/66), com a cláusula de revogação e a assinatura.
+
+- Conferência integral com o DOE 11.988, 17/09/2025, pp. 65–66. A repetição parcial dos considerandos na mudança de página foi contada uma vez. O [[#art5|art. 5º]] revoga [[portaria-iat-125-2022]] e [[portaria-iat-226-2022]].
+- Os prazos do [[#art1|art. 1º]] são máximos. Anuência prévia até um ano, com revogação por ato superveniente. Declaração de uso independente até seis anos. Para intervenção independente, distinguir desassoreamento (dois anos, renovável) das demais intervenções (dez anos).
+- Outorga prévia de até três anos para aproveitamento hidrelétrico e lançamento de saneamento, dois nas demais hipóteses do inciso IV. Na outorga de direito, separar os casos de dez anos das alíneas a e b, seis da c e cinco da d. Conferir hipóteses de redução no art. 2º, inclusive compatibilidade com a licença e prazo residual na transferência. Aplicar os limites do contrato de concessão e da autorização ou concessão da ANEEL nos arts. 3º–4º. A classificação da intervenção deve preceder a escolha do prazo.

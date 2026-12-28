@@ -1,6 +1,8 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "resolucao-conama-523-2026": ["proconve", "mar-ii", "maquina agricola", "maquinas agricolas", "maquina rodoviaria", "maquinas rodoviarias", "lcvm", "motor diesel", "ruido veicular"],
+  "resolucao-conama-522-2026": ["residuo solido", "residuos solidos", "logistica reversa", "mtr", "manifesto de transporte de residuos", "sinir", "gerenciamento de residuos", "destinacao de residuos", "fiscalizacao de residuos"],
   "portaria-iat-560-2025": ["outorga de direito", "outorga previa", "prazo de outorga", "uso independente de outorga", "intervencao independente de outorga", "anuencia previa para outorga"],
   "portaria-iat-492-2025": ["embalagem de agrotoxico", "triplice lavagem", "devolucao de embalagens de agrotoxicos", "logistica reversa de embalagens de agrotoxicos"],
   "resolucao-conjunta-cnrh-conama-1-2026": ["reuso direto nao potavel", "agua de reuso", "efluente sanitario tratado", "estacao de tratamento de esgoto", "reuso urbano", "reuso agricola", "reuso florestal", "reuso ambiental", "aquicultura", "reuso industrial", "reuso nao potavel direto de efluente sanitario tratado"],

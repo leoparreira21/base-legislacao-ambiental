@@ -25967,7 +25967,9 @@ window.CATALOGO_NORMAS = [
 "residuo-solido": "",
 "vegetacao-nativa": "",
 "nível mais alto": "art2_cpt_inc1",
-"nascente ou olho d`água": "art2_cpt_inc2",
+"redacao-alterada": "art2_cpt_inc2",
+"nascente": "art2_cpt_inc2",
+"incluido": "art2_cpt_inc2-a",
 "vereda": "art2_cpt_inc3",
 "morro": "art2_cpt_inc4",
 "montanha": "art2_cpt_inc5",
@@ -27968,6 +27970,38 @@ window.CATALOGO_NORMAS = [
 "vazão de referência": "art2_cpt_inc26",
 "visualmente ausente": "art2_cpt_inc27",
 "zona de mistura": "art2_cpt_inc28"
+}
+},
+{
+"arquivo": "resolucao-conama-522-2026",
+"norma": "Resolução CONAMA nº 522/2026",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2026,
+"ementa": "Dispõe sobre a atuação dos órgãos do Sistema Nacional do Meio Ambiente na fiscalização da gestão e do gerenciamento de resíduos sólidos.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-523-2026",
+"norma": "Resolução CONAMA nº 523/2026",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2026,
+"ementa": "Institui a Fase Mar-II do Programa de Controle da Poluição do Ar Por Veículos Automotores - PROCONVE, para o controle das emissões de gases poluentes por máquinas agrícolas e rodoviárias novas e das emissões de ruído por máquinas rodoviárias novas.",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"configuração de motor": "art2_cpt_inc1",
+"família de motores": "art2_cpt_inc2",
+"máquina rodoviária": "art2_cpt_inc3",
+"máquina agrícola": "art2_cpt_inc4",
+"modelo de máquina agrícola ou rodoviária": "art2_cpt_inc5",
+"novo lançamento": "art2_cpt_inc6",
+"sistema de pós-tratamento de emissões": "art2_cpt_inc7"
 }
 },
 {

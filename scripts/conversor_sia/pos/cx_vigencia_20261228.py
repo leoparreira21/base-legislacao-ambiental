@@ -40,6 +40,9 @@ def aplicar():
         url = "https://dioe.pr.gov.br/portal/edicoes/download/" + pagina_final
         if url not in texto:
             texto += f"\n- Continuação da publicação no [DIOE nº {edicao}, p. {paginas.split('–')[1]}]({url}), com a cláusula de revogação e a assinatura.\n"
+        nota = NOTAS_DOE[slug.split("-")[2]]
+        if nota not in texto:
+            texto = texto.rstrip() + "\n\n" + nota + "\n"
         norma.write_text(texto)
         if slug not in json.loads(ambitos)["ambitos"]:
             campo = f'  "{slug}": ' + json.dumps(termos, ensure_ascii=False)
@@ -55,6 +58,9 @@ def aplicar():
             linhas.append(linha.getvalue().rstrip("\n"))
     arquivo.write_text(ambitos)
     planilha.write_bytes(b"\xef\xbb\xbf" + quebra.join(l.encode() for l in linhas) + quebra)
+
+
+NOTAS_DOE = {'492': '- Conferência integral com o DOE 11.973, 26/08/2025, pp. 33–34. Os incisos III e IV do art. 2º reaparecem na virada da página. Mantida uma ocorrência de cada, preservadas as aglutinações tipográficas do art. 5º. O art. 7º revoga a [[portaria-iat-116-2023]].\n- No [[#art3|art. 3º]], conferir rigidez da embalagem, miscibilidade ou dispersibilidade em água, rótulo e bula antes de exigir tríplice lavagem ou tecnologia equivalente. No art. 4º, verificar tampas, resíduos, canal autorizado e datas de compra e vencimento para apurar o prazo de até um ano ou autorização superior do registrante.\n- Para o [[#art5|art. 5º]], reunir recibos e laudo de constatação. Distinguir a ação de entrega (R$ 5.000,00) da quantidade de embalagens atestadas irregulares (R$ 100,00 por unidade). Verificar antes a advertência do § 4º para consumidores não reincidentes e a conversão dos autos do período do art. 6º, ressalvada a reincidência específica comprovada.', '560': '- Conferência integral com o DOE 11.988, 17/09/2025, pp. 65–66. A repetição parcial dos considerandos na mudança de página foi contada uma vez. O [[#art5|art. 5º]] revoga [[portaria-iat-125-2022]] e [[portaria-iat-226-2022]].\n- Os prazos do [[#art1|art. 1º]] são máximos. Anuência prévia até um ano, com revogação por ato superveniente. Declaração de uso independente até seis anos. Para intervenção independente, distinguir desassoreamento (dois anos, renovável) das demais intervenções (dez anos).\n- Outorga prévia de até três anos para aproveitamento hidrelétrico e lançamento de saneamento, dois nas demais hipóteses do inciso IV. Na outorga de direito, separar os casos de dez anos das alíneas a e b, seis da c e cinco da d. Conferir hipóteses de redução no art. 2º, inclusive compatibilidade com a licença e prazo residual na transferência. Aplicar os limites do contrato de concessão e da autorização ou concessão da ANEEL nos arts. 3º–4º. A classificação da intervenção deve preceder a escolha do prazo.'}
 
 
 if __name__ == "__main__":
