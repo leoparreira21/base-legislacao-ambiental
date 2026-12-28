@@ -168,7 +168,8 @@ export function extrairMetadados(fm, arquivo) {
     uf: fm.uf || null,
     ano: Number.isNaN(ano) ? null : ano,
     orgao: fm.orgao || null,
-    apelido: fm.apelido || null,
+    // nomes populares (os mesmos do texto verde da lista): contam como título na consulta simples
+    apelido: listaDe(fm.nomes_alternativos).join('; ') || fm.apelido || null,
     situacao,
     revogado: revogada ? 1 : 0,
     tags: tags.join(','),

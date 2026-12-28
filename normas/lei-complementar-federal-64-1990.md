@@ -8,6 +8,7 @@ ano: 1990
 data_assinatura: 1990-05-18
 ementa: "Estabelece, de acordo com o art. 14, § 9º, da Constituição Federal, casos de inelegibilidade, prazos de cessação e determina outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei das Inelegibilidades"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

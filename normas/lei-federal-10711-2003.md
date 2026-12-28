@@ -8,6 +8,7 @@ ano: 2003
 data_assinatura: 2003-08-05
 ementa: "Dispõe sobre o Sistema Nacional de Sementes e Mudas e dá outras   providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Sementes e Mudas"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

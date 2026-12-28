@@ -8,6 +8,7 @@ ano: 1961
 data_assinatura: 1961-07-26
 ementa: "Dispõe sobre os monumentos arqueológicos e pré-históricos."
 situacao: vigente
+nomes_alternativos: ["Lei da Arqueologia"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

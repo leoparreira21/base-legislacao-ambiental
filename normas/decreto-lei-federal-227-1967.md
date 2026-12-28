@@ -8,6 +8,7 @@ ano: 1967
 data_assinatura: 1967-02-28
 ementa: "Dá nova redação ao Decreto-Lei nº 1.985 (Código de Minas) de 29 de janeiro de 1940."
 situacao: vigente
+nomes_alternativos: ["Código de Mineração", "Código de Minas"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

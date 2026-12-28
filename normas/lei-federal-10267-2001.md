@@ -8,6 +8,7 @@ ano: 2001
 data_assinatura: 2001-08-28
 ementa: "Altera dispositivos das Leis nºs 4.947, de 6 de abril de 1966, 5.868, de 12 de dezembro de 1972, 6.015, de 31 de dezembro de 1973, 6.739, de 5 de dezembro de 1979, 9.393, de 19 de dezembro de 1996, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do Georreferenciamento"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

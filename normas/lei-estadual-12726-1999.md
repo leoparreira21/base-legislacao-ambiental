@@ -12,9 +12,9 @@ publicacao: "Diário Oficial do Estado nº 5628, de 29/11/1999"
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Institui a Política Estadual de Recursos Hídricos e adota outras providências."
 situacao: vigente
+nomes_alternativos: ["Política Estadual de Recursos Hídricos", "PERH", "SEGRH/PR"]
 vigencia: "na data da publicação (art. 61)"
 texto: "compilado (atualizado até a Lei Estadual nº 22.056/2024, conforme as anotações do portal Legislação Estadual do Paraná); sem as redações anteriores"
-nomes_alternativos: ["Política Estadual de Recursos Hídricos", "PERH", "SEGRH/PR"]
 aplicacao: "Norma transversal da gestão de recursos hídricos no Paraná: fundamentos e diretrizes (arts. 2º a 5º); instrumentos (planos, enquadramento, outorga, cobrança e sistema de informações, arts. 6º a 25); águas subterrâneas (arts. 26 a 29); Sistema Estadual de Gerenciamento de Recursos Hídricos, CERH/PR, comitês de bacia e órgão executivo gestor (arts. 32 a 41); participação de municípios e organizações (arts. 42 a 48); infrações e penalidades (arts. 49 a 52); Fundo Estadual de Recursos Hídricos – FRHI/PR (art. 22)."
 regulamenta: []
 regulamentado_por: ["[[decreto-estadual-9957-2014]]"]

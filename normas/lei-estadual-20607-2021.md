@@ -10,6 +10,7 @@ data_assinatura: 2021-06-10
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Dispõe sobre o Plano Estadual de Resíduos Sólidos do Estado do Paraná e dá outras providências"
 situacao: vigente
+nomes_alternativos: ["Plano Estadual de Resíduos Sólidos", "PERS/PR"]
 vigencia: na data da publicação
 regulamenta: []
 regulamentado_por: []

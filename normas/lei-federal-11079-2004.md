@@ -8,6 +8,7 @@ ano: 2004
 data_assinatura: 2004-12-30
 ementa: "Institui normas gerais para licitação e contratação de parceria público-privada no âmbito da administração pública."
 situacao: vigente
+nomes_alternativos: ["Lei das Parcerias Público-Privadas", "Lei das PPPs"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

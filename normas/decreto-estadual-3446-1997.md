@@ -11,6 +11,7 @@ data_publicacao: 1997-07-25
 orgao: Governo do Estado do Paraná
 ementa: "SÚMULA: Cria as Áreas Especiais de Uso Regulamentado - ARESUR no Estado do Paraná e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Áreas Especiais de Uso Regulamentado", "ARESUR"]
 regulamenta: []
 altera: []
 alterado_por: []

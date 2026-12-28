@@ -13,6 +13,7 @@ vigencia: 120 dias após a publicação
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei Estadual do Licenciamento Ambiental"]
 regulamentado_por: ["[[decreto-estadual-9541-2025]]"]
 regulamenta: []
 altera: []

@@ -12,6 +12,7 @@ publicacao: "Publicado no Diário Oficial no. 1930 de 17 de Dezembro de 1984"
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Dispõe sobre a preservação do solo agrícola e adota outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei Estadual de Uso do Solo Agrícola"]
 regulamenta: []
 altera: []
 alterado_por: []

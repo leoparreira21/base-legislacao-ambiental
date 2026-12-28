@@ -41,6 +41,7 @@ ano: 2025
 data_assinatura: 2025-04-10
 ementa: "..."
 situacao: vigente                        # vigente | revogada
+nomes_alternativos: ["..."]              # só se a norma tiver nome popular (ver abaixo)
 regulamenta: ["[[lei-estadual-22252-2024]]"]
 regulamentado_por: []                    # só em leis
 altera: []
@@ -51,6 +52,8 @@ cita: [...]
 tags: [...]                              # tags temáticas da norma (só aqui, nunca no corpo)
 fonte: ...
 ```
+`nomes_alternativos` guarda o **nome popular** da norma (decisão de Leo, 28/12/2026): "Política Nacional de Resíduos Sólidos" e "PNRS", "Novo Código Florestal", "Lei Florestal do Paraná". Norma sem nome popular fica sem o campo; não usar para assunto ("Pneus inservíveis") nem para repetir o título ("CONAMA 517"). Os dois primeiros aparecem em verde sob o título na biblioteca; os demais, e os que trazem o número da norma ("LC 140"), valem só na busca. Contam na busca da lista e, como título, na consulta simples (coluna `apelido` do D1). O campo `apelido` foi unificado neste.
+
 As relações são **recíprocas**: se A `altera` B, B tem A em `alterado_por`. O mesmo vale para `revoga`/`revogado_por` e `regulamenta`/`regulamentado_por`.
 
 ### Cabeçalho: um só título e uma só ementa

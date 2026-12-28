@@ -8,6 +8,7 @@ ano: 1941
 data_assinatura: 1941-06-21
 ementa: "Dispõe sobre desapropriações por utilidade pública."
 situacao: vigente
+nomes_alternativos: ["Lei da Desapropriação"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

@@ -8,6 +8,7 @@ ano: 1990
 data_assinatura: 1990-12-11
 ementa: "Dispõe sobre o Regime Jurídico dos Servidores Públicos Civis da União, das autarquias e das fundações públicas federais"
 situacao: vigente
+nomes_alternativos: ["Estatuto dos Servidores Públicos Federais", "Regime Jurídico Único"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

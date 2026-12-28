@@ -8,6 +8,7 @@ ano: 1964
 data_assinatura: 1964-08-21
 ementa: "Institui a correção monetária nos contratos imobiliários de interesse social, o sistema financeiro para aquisição da casa própria, cria o Banco Nacional da Habitação (BNH), e Sociedades de Crédito Imobiliário, as Letras Imobiliárias, o Serviço Federal de Habitação e Urbanismo e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do Sistema Financeiro da Habitação"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

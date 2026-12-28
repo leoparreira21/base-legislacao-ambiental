@@ -8,6 +8,7 @@ ano: 2023
 data_assinatura: 2023-02-13
 ementa: "Institui o Programa Diogo de Sant'Ana Pró-Catadoras e Pró-Catadores para a Reciclagem Popular e o Comitê Interministerial para Inclusão Socioeconômica de Catadoras e Catadores de Materiais Reutilizáveis e Recicláveis."
 situacao: vigente
+nomes_alternativos: ["Programa Pró-Catadoras e Pró-Catadores"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

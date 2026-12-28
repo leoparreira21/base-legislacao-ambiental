@@ -8,6 +8,7 @@ ano: 2019
 data_assinatura: 2019-11-12
 ementa: "Altera o sistema de previdência social e estabelece regras de transição e disposições transitórias."
 situacao: vigente
+nomes_alternativos: ["Reforma da Previdência"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

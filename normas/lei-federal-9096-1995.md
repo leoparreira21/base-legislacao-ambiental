@@ -8,6 +8,7 @@ ano: 1995
 data_assinatura: 1995-09-19
 ementa: "Dispõe sobre partidos políticos, regulamenta os arts. 17 e 14, § 3º, inciso V, da Constituição Federal."
 situacao: vigente
+nomes_alternativos: ["Lei dos Partidos Políticos"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

@@ -12,6 +12,7 @@ publicacao: "Publicado no Diário Oficial nº. 9330 de 11 de Novembro de 2014"
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Instituição, nos termos do art. 24 da Constituição Federal, do Programa de Regularização Ambiental das propriedades e imóveis rurais, criado pela Lei Federal nº 12.651, de 25 de maio de 2012."
 situacao: vigente
+nomes_alternativos: ["Programa de Regularização Ambiental do Paraná", "PRA/PR"]
 regulamenta: []
 regulamentado_por: ["[[decreto-estadual-11515-2018]]"]
 altera: ["[[lei-estadual-11054-1995]]", "[[lei-estadual-12945-2000]]", "[[lei-estadual-17134-2012]]"]

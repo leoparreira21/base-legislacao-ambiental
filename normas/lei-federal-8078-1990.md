@@ -8,6 +8,7 @@ ano: 1990
 data_assinatura: 1990-09-11
 ementa: "Dispõe sobre a proteção do consumidor e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Código de Defesa do Consumidor", "CDC"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

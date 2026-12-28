@@ -8,6 +8,7 @@ ano: 1990
 data_assinatura: 1990-09-19
 ementa: "Dispõe sobre as condições para promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei Orgânica da Saúde", "Lei do SUS"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

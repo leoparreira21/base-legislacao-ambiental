@@ -8,6 +8,7 @@ ano: 1942
 data_assinatura: 1942-09-04
 ementa: "Lei de introdução ao Código Civil Brasileiro."
 situacao: vigente
+nomes_alternativos: ["Lei de Introdução às Normas do Direito Brasileiro", "LINDB"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

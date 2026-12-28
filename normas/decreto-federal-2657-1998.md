@@ -8,6 +8,7 @@ ano: 1998
 data_assinatura: 1998-07-03
 ementa: "PROMULGA A CONVENÇÃO 170 DA OIT, RELATIVA A SEGURANÇA NA UTILIZAÇÃO DE PRODUTOS QUIMICOS NO TRABALHO, ASSINADA EM GENEBRA, EM 25 DE JUNHO DE 1990."
 situacao: vigente
+nomes_alternativos: ["Convenção 170 da OIT"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

@@ -8,6 +8,7 @@ ano: 1971
 data_assinatura: 1971-12-16
 ementa: "Define a Política Nacional de Cooperativismo, institui o regime jurídico das sociedades cooperativas, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do Cooperativismo", "Política Nacional de Cooperativismo"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

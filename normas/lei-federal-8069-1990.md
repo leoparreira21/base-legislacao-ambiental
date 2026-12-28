@@ -8,6 +8,7 @@ ano: 1990
 data_assinatura: 1990-07-13
 ementa: "Dispõe sobre o ESTATUTO DA CRIANÇA E DO ADOLESCENTE, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Estatuto da Criança e do Adolescente", "ECA"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

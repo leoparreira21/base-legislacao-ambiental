@@ -9,8 +9,8 @@ data_assinatura: 2009-07-07
 vigencia: na data da publicação (art. 83)
 orgao: Presidência da República
 ementa: "Dispõe sobre o Programa Minha Casa, Minha Vida - PMCMV e a regularização fundiária de assentamentos localizados em áreas urbanas; altera o Decreto-Lei nº 3.365, de 21 de junho de 1941, as Leis nºs 4.380, de 21 de agosto de 1964, 6.015, de 31 de dezembro de 1973, 8.036, de 11 de maio de 1990, e 10.257, de 10 de julho de 2001, e a Medida Provisória nº 2.197-43, de 24 de agosto de 2001; e dá outras providências."
-apelido: Lei do Programa Minha Casa, Minha Vida
 situacao: vigente
+nomes_alternativos: ["Lei do Programa Minha Casa, Minha Vida"]
 texto: "compilado (texto atualizado da Câmara dos Deputados, última alteração anotada: Lei nº 15.081/2024)"
 regulamenta: []
 regulamentado_por: []

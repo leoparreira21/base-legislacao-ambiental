@@ -12,6 +12,7 @@ vigencia: na data da publicação (art. 21)
 orgao: Presidência da República
 ementa: "Dispõe sobre a educação ambiental, institui a Política Nacional de Educação Ambiental e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Política Nacional de Educação Ambiental", "PNEA"]
 texto: compilado (atualizado até a Lei nº 14.926/2024, a mais recente anotada no PDF)
 regulamenta: []
 regulamentado_por: ["[[decreto-federal-4281-2002]]"]

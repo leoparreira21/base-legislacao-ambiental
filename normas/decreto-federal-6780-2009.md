@@ -8,6 +8,7 @@ ano: 2009
 data_assinatura: 2009-02-18
 ementa: "APROVA A POLITICA NACIONAL DE AVIAÇÃO CIVIL (PNAC) E DA OUTRAS PROVIDENCIAS."
 situacao: vigente
+nomes_alternativos: ["Política Nacional de Aviação Civil"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

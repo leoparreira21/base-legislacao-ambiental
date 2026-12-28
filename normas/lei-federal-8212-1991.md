@@ -8,6 +8,7 @@ ano: 1991
 data_assinatura: 1991-07-24
 ementa: "Dispõe sobre a organização da Seguridade Social, institui Plano de Custeio, e dá outras providências. ; ;"
 situacao: vigente
+nomes_alternativos: ["Lei Orgânica da Seguridade Social", "Lei do Plano de Custeio"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

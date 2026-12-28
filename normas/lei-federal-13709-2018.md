@@ -8,6 +8,7 @@ ano: 2018
 data_assinatura: 2018-08-14
 ementa: "Lei Geral de Proteção de Dados Pessoais (LGPD)."
 situacao: vigente
+nomes_alternativos: ["Lei Geral de Proteção de Dados Pessoais", "LGPD"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

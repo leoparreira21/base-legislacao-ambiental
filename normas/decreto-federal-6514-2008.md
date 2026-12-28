@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 23/07/2008
 vigencia: na data da publicação (art. 154)
 orgao: Presidência da República
 ementa: "Dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências."
-apelido: Decreto de infrações e sanções ambientais
 situacao: vigente
+nomes_alternativos: ["Decreto de infrações e sanções ambientais"]
 texto: compilado
 regulamenta: ["[[lei-federal-9605-1998]]"]
 regulamentado_por: []

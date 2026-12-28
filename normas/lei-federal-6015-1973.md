@@ -8,6 +8,7 @@ ano: 1973
 data_assinatura: 1973-12-31
 ementa: "Dispõe sobre os registros públicos e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Registros Públicos"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

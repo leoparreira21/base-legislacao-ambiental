@@ -8,6 +8,7 @@ ano: 1999
 data_assinatura: 1999-11-10
 ementa: "Dispõe sobre o processo e julgamento da ação direta de inconstitucionalidade e da ação declaratória de constitucionalidade perante o Supremo Tribunal Federal."
 situacao: vigente
+nomes_alternativos: ["Lei da ADI e da ADC"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

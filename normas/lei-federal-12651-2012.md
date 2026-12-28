@@ -12,6 +12,7 @@ vigencia: "na data da publicação (art. 84)"
 orgao: Presidência da República
 ementa: "Dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, e a Medida Provisória nº 2.166-67, de 24 de agosto de 2001; e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Novo Código Florestal"]
 texto: "compilado (atualizado até a Lei nº 15.042/2024, conforme as anotações do texto da Câmara dos Deputados); sem as redações anteriores"
 regulamenta: []
 regulamentado_por: []

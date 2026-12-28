@@ -8,6 +8,7 @@ ano: 2004
 data_assinatura: 2004-12-02
 ementa: "Dispõe sobre incentivos à inovação e à pesquisa científica e tecnológica no ambiente produtivo e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Inovação"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

@@ -8,6 +8,7 @@ ano: 1970
 data_assinatura: 1970-09-07
 ementa: "Institui o Programa de Integração Social, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do PIS"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

@@ -8,6 +8,7 @@ ano: 2006
 data_assinatura: 2006-12-19
 ementa: "Dispõe sobre a informatização do processo judicial; altera a Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil; e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do Processo Eletrônico"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

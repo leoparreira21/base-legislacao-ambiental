@@ -8,6 +8,7 @@ ano: 2018
 data_assinatura: 2018-08-14
 ementa: "Promulga a Convenção de Minamata sobre Mercúrio, firmada pela República Federativa do Brasil, em Kumamoto, em 10 de outubro de 2013."
 situacao: vigente
+nomes_alternativos: ["Convenção de Minamata sobre Mercúrio"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

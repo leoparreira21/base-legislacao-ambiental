@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 01/04/2021 (edição extra-F); partes v
 vigencia: na data da publicação (art. 194)
 orgao: Presidência da República
 ementa: "Lei de Licitações e Contratos Administrativos."
-apelido: Nova Lei de Licitações
 situacao: vigente
+nomes_alternativos: ["Nova Lei de Licitações"]
 texto: compilado
 regulamenta: []
 regulamentado_por: []

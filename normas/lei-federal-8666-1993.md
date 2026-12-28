@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 22/06/1993 (republicado e retificado em
 vigencia: na data da publicação (art. 125); revogada pela Lei nº 14.133/2021 (arts. 89 a 108 em 01/04/2021; o restante em 30/12/2023)
 orgao: Presidência da República
 ementa: "Regulamenta o art. 37, inciso XXI, da Constituição Federal, institui normas para licitações e contratos da Administração Pública e dá outras providências."
-apelido: Lei de Licitações de 1993 (revogada)
 situacao: revogada
+nomes_alternativos: ["Antiga Lei de Licitações"]
 texto: compilado até a revogação
 regulamenta: ["[[constituicao-federal-1988]]"]
 regulamentado_por: []

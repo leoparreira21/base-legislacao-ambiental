@@ -8,6 +8,7 @@ ano: 1997
 data_assinatura: 1997-08-06
 ementa: "Dispõe sobre a política energética nacional, as atividades relativas ao monopólio do petróleo, institui o Conselho Nacional de Política Energética e a Agência Nacional do Petróleo e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do Petróleo"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

@@ -106,6 +106,13 @@ function numero(n: Norma) {
   return m ? parseFloat(m[1].replace('-', '.')) : 0
 }
 
+// Nomes populares que aparecem em verde: até dois, sem os que só repetem o número do título
+// ("LC 140" na Lei Complementar 140/2011 vale só para a busca)
+function nomesVisiveis(n: Norma): string[] {
+  const num = n.arquivo.match(/-(\d+)(?:-\d+)?-\d{4}$/)?.[1]
+  return n.apelidos.filter((a) => !num || !normalizar(a).split(/[^a-z0-9]+/).includes(num)).slice(0, 2)
+}
+
 function lerHash(): { arquivo: string; ancora: string } {
   const h = decodeURIComponent(location.hash.slice(1))
   const [arquivo = '', ancora = ''] = h.split('/')
@@ -592,8 +599,8 @@ export default function App() {
                             <Badge variant="destructive" className="shrink-0 px-1.5 py-0 text-[10px] uppercase">Revogada</Badge>
                           )}
                         </div>
-                        {n.apelidos.length > 0 && (
-                          <div className="mt-0.5 text-xs font-medium text-primary">{n.apelidos.slice(0, 2).join(' · ')}</div>
+                        {nomesVisiveis(n).length > 0 && (
+                          <div className="mt-0.5 text-xs font-medium text-primary">{nomesVisiveis(n).join(' · ')}</div>
                         )}
                         <p className="mt-0.5 line-clamp-2 text-[13px] leading-snug text-muted-foreground">{n.ementa}</p>
                       </a>

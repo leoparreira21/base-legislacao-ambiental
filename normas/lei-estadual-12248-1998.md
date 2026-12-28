@@ -12,6 +12,7 @@ publicacao: "Publicado no Diário Oficial no. 5305 de 3 de Agosto de 1998"
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Cria o Sistema Integrado de Gestão e Proteção dos Mananciais da RMC."
 situacao: vigente
+nomes_alternativos: ["Lei dos Mananciais da RMC"]
 texto: "compilado conforme as anotações do portal Legislação Estadual do Paraná; sem as redações anteriores e sem o texto dos dispositivos revogados"
 regulamenta: []
 altera: []

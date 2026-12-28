@@ -8,6 +8,7 @@ ano: 1999
 data_assinatura: 1999-10-05
 ementa: "Institui o Estatuto da Microempresa e da Empresa de Pequeno Porte, dispondo sobre o tratamento jurídico diferenciado, simplificado e favorecido previsto nos arts. 170 e 179 da Constituição Federal."
 situacao: revogada
+nomes_alternativos: ["Antigo Estatuto da Microempresa"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

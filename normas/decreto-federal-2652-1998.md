@@ -8,6 +8,7 @@ ano: 1998
 data_assinatura: 1998-07-01
 ementa: "PROMULGA A CONVENÇÃO-QUADRO DAS NAÇÕES UNIDAS SOBRE MUDANÇA DO CLIMA, ASSINADA EM NOVA YORK, EM 9 DE MAIO DE 1992."
 situacao: vigente
+nomes_alternativos: ["Convenção-Quadro das Nações Unidas sobre Mudança do Clima", "Convenção do Clima"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

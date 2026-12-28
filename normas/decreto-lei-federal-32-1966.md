@@ -8,6 +8,7 @@ ano: 1966
 data_assinatura: 1966-11-18
 ementa: "Institui o Código Brasileiro do Ar."
 situacao: revogada
+nomes_alternativos: ["Código Brasileiro do Ar"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []
