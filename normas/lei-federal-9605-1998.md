@@ -12,8 +12,8 @@ vigencia: "sem cláusula de vigência no texto compilado (o art. 81 consta como 
 orgao: Presidência da República
 ementa: "Dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Crimes Ambientais", "Lei dos Crimes Ambientais"]
 texto: "compilado (atualizado até a Lei nº 15.190/2025, conforme as anotações do Planalto); sem as redações anteriores"
-nomes_alternativos: ["Lei de Crimes Ambientais", "Lei dos Crimes Ambientais", "Lei 9.605", "Lei 9.605/1998"]
 aplicacao: "Sanções penais e administrativas por condutas e atividades lesivas ao meio ambiente: aplicação da pena (arts. 6º a 24), apreensão (art. 25), ação e processo penal (arts. 26 a 28), crimes contra a fauna, a flora, a poluição, o ordenamento urbano e a administração ambiental (arts. 29 a 69-A), infração administrativa e suas sanções (arts. 70 a 76: advertência, multa, embargo, suspensão, apreensão), cooperação internacional (arts. 77 e 78) e disposições finais, com o termo de compromisso do art. 79-A. Os arts. 60 e 67 ligam a pena ao licenciamento ambiental."
 regulamenta: []
 regulamentado_por: ["[[decreto-federal-6514-2008]]"]

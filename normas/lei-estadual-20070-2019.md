@@ -14,7 +14,6 @@ ementa: "Autoriza a incorporação do Instituto de Terras, Cartografia e Geologi
 situacao: vigente
 vigencia: "na data da publicação, com efeitos, quanto ao art. 30, para os cálculos das parcelas dos municípios a serem entregues em 2020 (art. 31)"
 texto: "compilado (atualizado até a Lei Estadual nº 22.056/2024, conforme as anotações do portal Legislação Estadual do Paraná); sem as redações anteriores"
-nomes_alternativos: ["Lei de criação do Instituto Água e Terra", "Lei de criação do IAT"]
 aplicacao: "Institui o Instituto Água e Terra (IAT) pela incorporação do IAP, do AGUASPARANÁ e do ITCG: finalidades (art. 3º), competências e sistemas de que integra (art. 3º, §§ 1º a 3º), patrimônio e receitas (arts. 7º a 9º), cargos e funções (arts. 10 a 12, Anexos I e II), administração (art. 13), conversão de multa simples (art. 14), fundo de compensação ambiental para unidades de conservação (art. 16), credenciamento de laboratórios e profissionais e automonitoramento (art. 17), priorização de licenciamentos (art. 18); altera leis estaduais de organização administrativa (arts. 23 a 30) e revoga leis anteriores (art. 32)."
 regulamenta: []
 regulamentado_por: []

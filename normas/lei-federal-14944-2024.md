@@ -8,6 +8,7 @@ ano: 2024
 data_assinatura: 2024-07-31
 ementa: "Institui a Política Nacional de Manejo Integrado do Fogo e altera as Leis nºs 7.735, de 22 de fevereiro de 1989, 12.651, de 25 de maio de 2012 (Código Florestal), e 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais)."
 situacao: vigente
+nomes_alternativos: ["Política Nacional de Manejo Integrado do Fogo"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

@@ -8,6 +8,7 @@ ano: 1991
 data_assinatura: 1991-01-17
 ementa: "Dispõe sobre a política agrícola."
 situacao: vigente
+nomes_alternativos: ["Lei da Política Agrícola"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

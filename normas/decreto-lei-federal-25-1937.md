@@ -8,6 +8,7 @@ ano: 1937
 data_assinatura: 1937-11-30
 ementa: "Organiza a proteção do patrimônio histórico e artístico nacional."
 situacao: vigente
+nomes_alternativos: ["Lei do Tombamento"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

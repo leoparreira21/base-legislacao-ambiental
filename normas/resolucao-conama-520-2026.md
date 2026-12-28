@@ -13,7 +13,6 @@ vigencia: "na data da publicação (art. 35): 17/12/2026"
 ementa: "Dispõe sobre condições, parâmetros, padrões e diretrizes para a gestão do lançamento de efluentes em corpos de água receptores; altera a Resolução nº 357, de 17 de março de 2005, e revoga a Resolução Conama nº 430, de 13 de maio de 2011."
 situacao: vigente
 natureza: "norma geral nacional de condições e padrões de lançamento de efluentes em corpos de água (substitui a Resolução CONAMA 430/2011); revoga de novo os dispositivos da Resolução CONAMA 357/2005 que a 430/2011 já havia revogado"
-nomes_alternativos: ["Lançamento de efluentes", "Padrões de lançamento de efluentes", "CONAMA 520"]
 regulamenta: []
 altera: ["[[resolucao-conama-357-2005]]"]
 alterado_por: []

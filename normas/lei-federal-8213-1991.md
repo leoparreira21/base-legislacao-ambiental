@@ -8,6 +8,7 @@ ano: 1991
 data_assinatura: 1991-07-24
 ementa: "Dispõe sobre os Planos de Benefícios da Previdência Social e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Benefícios da Previdência Social"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

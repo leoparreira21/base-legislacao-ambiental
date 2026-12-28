@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 01/07/2016
 vigencia: na data da publicação (art. 97), com prazos de adaptação (art. 91)
 orgao: Presidência da República
 ementa: "Dispõe sobre o estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias, no âmbito da União, dos Estados, do Distrito Federal e dos Municípios."
-apelido: Lei das Estatais
 situacao: vigente
+nomes_alternativos: ["Lei das Estatais"]
 texto: compilado
 regulamenta: []
 regulamentado_por: []

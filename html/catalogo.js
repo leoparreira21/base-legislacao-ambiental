@@ -24,7 +24,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1988,
 "ementa": "Constituição da República Federativa do Brasil (sem ementa no original).",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Constituição Cidadã",
+"CF/88"
+],
 "temas": {
 "estudo-impacto-ambiental": "",
 "incluido": "art5_cpt_inc78",
@@ -488,7 +491,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1996,
 "ementa": "Institui o Sistema Estadual de Reposição Florestal Obrigatória - SERFLOR.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Sistema Estadual de Reposição Florestal Obrigatória",
+"SERFLOR"
+],
 "temas": {
 "floresta-plantada": "",
 "lenha": "",
@@ -739,7 +745,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1997,
 "ementa": "SÚMULA: Cria as Áreas Especiais de Uso Regulamentado - ARESUR no Estado do Paraná e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Áreas Especiais de Uso Regulamentado",
+"ARESUR"
+],
 "temas": {
 "comunidade-tradicional": "",
 "faxinal": "",
@@ -772,7 +781,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1977,
 "ementa": "Aprova o Regulamento da Lei Complementar nº 4, de 07 de janeiro de 1975, que dispõe sobre o Código Sanitário do Estado.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Código Sanitário do Estado"
+],
 "temas": {
 "saneamento": "",
 "abastecimento": "",
@@ -801,7 +812,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1999,
 "ementa": "Institui o Sistema de Manutenção, Recuperação e Proteção da Reserva Florestal Legal e Áreas de Preservação Permanente",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"SISLEG"
+],
 "temas": {
 "app": "",
 "biodiversidade": "",
@@ -1064,7 +1077,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2016,
 "ementa": "Aprova o Regulamento que define o documento técnico científico Zoneamento Ecológico-Econômico do Litoral Paranaense, ZEE PR – Litoral. REPUBLICADO DIOE 9779 - 12/09/2016",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Zoneamento Ecológico-Econômico do Litoral Paranaense",
+"ZEE Litoral"
+],
 "temas": {
 "zoneamento": "",
 "uso-solo": ""
@@ -1617,7 +1633,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2013,
 "ementa": "Institui o Sistema de Cadastro Ambiental Rural do Estado do Paraná SICAR-PR e adota demais providências - SEMA.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Sistema de Cadastro Ambiental Rural do Paraná",
+"SICAR-PR"
+],
 "temas": {
 "car": "",
 "imovel-rural": "",
@@ -1875,10 +1894,7 @@ window.CATALOGO_NORMAS = [
 "ano": 2014,
 "ementa": "Dispõe sobre o regime de outorga de direitos de uso de recursos hídricos e adota outras providências.",
 "situacao": "vigente",
-"apelidos": [
-"Regulamento de outorga de direitos de uso de recursos hídricos",
-"Decreto de outorga do Paraná"
-],
+"apelidos": [],
 "temas": {
 "agua-subterranea": "",
 "auto-infracao": "",
@@ -2127,7 +2143,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2023,
 "ementa": "Institui o Programa Diogo de Sant'Ana Pró-Catadoras e Pró-Catadores para a Reciclagem Popular e o Comitê Interministerial para Inclusão Socioeconômica de Catadoras e Catadores de Materiais Reutilizáveis e Recicláveis.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Programa Pró-Catadoras e Pró-Catadores"
+],
 "temas": {},
 "ambiental": true
 },
@@ -2277,7 +2295,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1998,
 "ementa": "PROMULGA A CONVENÇÃO SOBRE DIVERSIDADE BIOLOGICA, ASSINADA NO RIO DE JANEIRO, EM 05 DE JUNHO DE 1992.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Convenção sobre Diversidade Biológica",
+"CDB"
+],
 "temas": {},
 "ambiental": true
 },
@@ -2290,7 +2311,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1998,
 "ementa": "PROMULGA A CONVENÇÃO-QUADRO DAS NAÇÕES UNIDAS SOBRE MUDANÇA DO CLIMA, ASSINADA EM NOVA YORK, EM 9 DE MAIO DE 1992.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Convenção-Quadro das Nações Unidas sobre Mudança do Clima",
+"Convenção do Clima"
+],
 "temas": {},
 "ambiental": true
 },
@@ -2303,7 +2327,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1998,
 "ementa": "PROMULGA A CONVENÇÃO 170 DA OIT, RELATIVA A SEGURANÇA NA UTILIZAÇÃO DE PRODUTOS QUIMICOS NO TRABALHO, ASSINADA EM GENEBRA, EM 25 DE JUNHO DE 1990.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Convenção 170 da OIT"
+],
 "temas": {}
 },
 {
@@ -2365,7 +2391,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2000,
 "ementa": "DISPÕE SOBRE A IMPLEMENTAÇÃO DA CONVENÇÃO SOBRE COMERCIO INTERNACIONAL DAS ESPECIES DA FLORA E FAUNA SELVAGENS EM PERIGO DE EXTINÇÃO - CITES, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Decreto da CITES"
+],
 "temas": {},
 "ambiental": true
 },
@@ -2417,7 +2445,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2002,
 "ementa": "INSTITUI PRINCIPIOS E DIRETRIZES PARA A IMPLEMENTAÇÃO DA POLITICA NACIONAL DA BIODIVERSIDADE.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional da Biodiversidade"
+],
 "temas": {},
 "ambiental": true
 },
@@ -2607,7 +2637,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2007,
 "ementa": "INSTITUI A POLITICA NACIONAL DE DESENVOLVIMENTO SUSTENTAVEL DOS POVOS E COMUNIDADES TRADICIONAIS.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais",
+"PNPCT"
+],
 "temas": {},
 "ambiental": true
 },
@@ -2646,7 +2679,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2008,
 "ementa": "Dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Decreto de infrações e sanções ambientais"
+],
 "temas": {
 "advertencia": "",
 "app": "",
@@ -2721,7 +2756,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2009,
 "ementa": "APROVA A POLITICA NACIONAL DE AVIAÇÃO CIVIL (PNAC) E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional de Aviação Civil"
+],
 "temas": {}
 },
 {
@@ -2746,7 +2783,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2009,
 "ementa": "INSTITUI O PROGRAMA FEDERAL DE APOIO A REGULARIZAÇÃO AMBIENTAL DE IMOVEIS RURAIS, DENOMINADO \\\"PROGRAMA MAIS AMBIENTE\\\", E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Programa Mais Ambiente"
+],
 "temas": {
 "regularização ambiental": "art2_cpt_inc1",
 "adesão": "art2_cpt_inc2",
@@ -3047,7 +3086,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2017,
 "ementa": "Promulga o Acordo de Paris sob a Convenção-Quadro das Nações Unidas sobre Mudança do Clima, celebrado em Paris, em 12 de dezembro de 2015, e firmado em Nova Iorque, em 22 de abril de 2016.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Acordo de Paris"
+],
 "temas": {},
 "ambiental": true
 },
@@ -3173,7 +3214,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2018,
 "ementa": "Promulga a Convenção de Minamata sobre Mercúrio, firmada pela República Federativa do Brasil, em Kumamoto, em 10 de outubro de 2013.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Convenção de Minamata sobre Mercúrio"
+],
 "temas": {},
 "ambiental": true
 },
@@ -3186,7 +3229,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1988,
 "ementa": "APROVA O REGULAMENTO PARA O TRANSPORTE RODOVIARIO DE PRODUTOS PERIGOSOS E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Regulamento do Transporte Rodoviário de Produtos Perigosos",
+"RTPP"
+],
 "temas": {
 "produto-perigoso": "",
 "transporte": "",
@@ -3461,7 +3507,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1967,
 "ementa": "Dá nova redação ao Decreto-Lei nº 1.985 (Código de Minas) de 29 de janeiro de 1940.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Código de Mineração",
+"Código de Minas"
+],
 "temas": {
 "revogado": "art5_cpt"
 },
@@ -3476,7 +3525,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1937,
 "ementa": "Organiza a proteção do patrimônio histórico e artístico nacional.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Tombamento"
+],
 "temas": {
 "revogado": "art22_cpt"
 }
@@ -3502,7 +3553,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1940,
 "ementa": "Código Penal.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Código Penal"
+],
 "temas": {
 "revogado": "art51_par1"
 }
@@ -3516,7 +3569,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1966,
 "ementa": "Institui o Código Brasileiro do Ar.",
 "situacao": "revogada",
-"apelidos": [],
+"apelidos": [
+"Código Brasileiro do Ar"
+],
 "temas": {}
 },
 {
@@ -3528,7 +3583,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1941,
 "ementa": "Dispõe sobre desapropriações por utilidade pública.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Desapropriação"
+],
 "temas": {}
 },
 {
@@ -3554,7 +3611,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1942,
 "ementa": "Lei de introdução ao Código Civil Brasileiro.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Introdução às Normas do Direito Brasileiro",
+"LINDB"
+],
 "temas": {
 "revogado": "art1_par2"
 }
@@ -3568,7 +3628,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1943,
 "ementa": "Aprova a Consolidação das Leis do Trabalho.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Consolidação das Leis do Trabalho",
+"CLT"
+],
 "temas": {
 "revogado": "anexo1_art17_cpt"
 }
@@ -3656,7 +3719,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2019,
 "ementa": "Altera o sistema de previdência social e estabelece regras de transição e disposições transitórias.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Reforma da Previdência"
+],
 "temas": {}
 },
 {
@@ -3836,7 +3901,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2023,
 "ementa": "Altera o Sistema Tributário Nacional.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Reforma Tributária"
+],
 "temas": {}
 },
 {
@@ -3908,7 +3975,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1998,
 "ementa": "Modifica o regime e dispõe sobre princípio e normas da Administração Pública, Servidores e Agentes políticos, controle de despesas e finanças públicas e custeio de atividades a cargo do Distrito Federal, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Reforma Administrativa"
+],
 "temas": {}
 },
 {
@@ -3992,7 +4061,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2004,
 "ementa": "Altera dispositivos dos arts. 5º, 36, 52, 92, 93, 95, 98, 99, 102, 103, 104, 105, 107, 109, 111, 112, 114, 115, 125, 126, 127, 128, 129, 134 e 168 da Constituição Federal, e acrescenta os arts. 103-A, 103-B, 111-A e 130-A, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Reforma do Judiciário"
+],
 "temas": {}
 },
 {
@@ -8234,7 +8305,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1991,
 "ementa": "Dispõe sobre a repartição do ICMS, a que alude o art. 2º da Lei nº 9.491, de 21 de dezembro de 1990, aos municípios com mananciais de abastecimento e unidades de conservação ambiental.",
 "situacao": "revogada",
-"apelidos": [],
+"apelidos": [
+"Lei do ICMS Ecológico"
+],
 "temas": {
 "icms-ecologico": "",
 "manancial": "",
@@ -8252,7 +8325,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2000,
 "ementa": "Estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Responsabilidade Fiscal",
+"LRF"
+],
 "temas": {
 "dívida pública consolidada ou fundada": "art29_cpt_inc1",
 "dívida pública mobiliária": "art29_cpt_inc2",
@@ -8270,7 +8346,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2006,
 "ementa": "Institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte; altera dispositivos das Leis nºs 8.212 e 8.213, ambas de 24 de julho de 1991, da Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, da Lei nº 10.189, de 14 de fevereiro de 2001, da Lei Complementar nº 63, de 11 de janeiro de 1990; e revoga as Leis nºs 9.317, de 5 de dezembro de 1996, e 9.841, de 5 de outubro de 1999.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte",
+"Lei Geral da Micro e Pequena Empresa"
+],
 "temas": {
 "revogado": "art4_par1_inc2",
 "inovação": "art64_cpt_inc1",
@@ -8304,7 +8383,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2010,
 "ementa": "Altera a Lei Complementar n° 64, de 18 de maio de 1990, que estabelece, de acordo com o § 9° do art. 14 da Constituição Federal, casos de inelegibilidade, prazos de cessação e determina outras providências, para incluir hipóteses de inelegibilidade que visam a proteger a probidade administrativa e a moralidade no exercício do mandato.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Ficha Limpa"
+],
 "temas": {}
 },
 {
@@ -8317,9 +8398,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixa normas, nos termos dos incisos III, VI e VII do caput e do parágrafo único do art. 23 da Constituição Federal, para a cooperação entre a União, os Estados, o Distrito Federal e os Municípios nas ações administrativas decorrentes do exercício da competência comum relativas à proteção das paisagens naturais notáveis, à proteção do meio ambiente, ao combate à poluição em qualquer de suas formas e à preservação das florestas, da fauna e da flora; e altera a Lei nº 6.938, de 31 de agosto de 1981.",
 "situacao": "vigente",
 "apelidos": [
-"LC 140",
-"Lei Complementar 140/2011",
-"Lei de Cooperação Federativa em Matéria Ambiental"
+"Lei de Cooperação Federativa em Matéria Ambiental",
+"LC 140"
 ],
 "temas": {
 "apa": "",
@@ -8477,7 +8557,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1990,
 "ementa": "Estabelece, de acordo com o art. 14, § 9º, da Constituição Federal, casos de inelegibilidade, prazos de cessação e determina outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei das Inelegibilidades"
+],
 "temas": {
 "revogado": "art22_cpt_inc15"
 }
@@ -8491,7 +8573,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1970,
 "ementa": "Institui o Programa de Integração Social, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do PIS"
+],
 "temas": {
 "revogado": "art8_cpt"
 }
@@ -8517,7 +8601,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1970,
 "ementa": "Institui o Programa de Formação do Patrimônio do Servidor Público e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Pasep"
+],
 "temas": {
 "revogado": "art5_par2"
 }
@@ -8531,7 +8617,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1996,
 "ementa": "Dispõe sobre o imposto dos Estados e do Distrito Federal sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Kandir"
+],
 "temas": {
 "revogado": "art11_cpt_inc2_alic"
 }
@@ -8607,7 +8695,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1992,
 "ementa": "Institui a Taxa Ambiental e adota outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Taxa Ambiental"
+],
 "temas": {
 "taxa-ambiental": "",
 "licenciamento-ambiental": "",
@@ -8653,7 +8743,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1995,
 "ementa": "Dispõe sobre a Lei Florestal do Estado.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Florestal do Paraná"
+],
 "temas": {
 "reserva-legal": "",
 "app": "",
@@ -8738,7 +8830,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1998,
 "ementa": "Cria o Sistema Integrado de Gestão e Proteção dos Mananciais da RMC.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei dos Mananciais da RMC"
+],
 "temas": {
 "manancial": "",
 "abastecimento": "",
@@ -8762,7 +8856,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1999,
 "ementa": "ESTABELECE PRINCÍPIOS, PROCEDIMENTOS, NORMAS E CRITÉRIOS REFERENTES A GERAÇÃO, ACONDICIONAMENTO, ARMAZENAMENTO, COLETA, TRANSPORTE, TRATAMENTO E DESTINAÇÃO FINAL DOS RESÍDUOS SÓLIDOS NO ESTADO DO PARANÁ, VISANDO CONTROLE DA POLUIÇÃO, DA CONTAMINAÇÃO E A MINIMIZAÇÃO DE SEUS IMPACTOS AMBIENTAIS E ADOTA OUTRAS PROVIDÊNCIAS.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Estadual de Resíduos Sólidos"
+],
 "temas": {
 "armazenamento-residuo": "",
 "agrotoxico": "",
@@ -8918,7 +9014,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2001,
 "ementa": "Dispõe sobre organização, regulamentação, fiscalização e controle das ações dos serviços de saúde no Estado do Paraná.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Código de Saúde do Estado do Paraná"
+],
 "temas": {
 "saneamento": "",
 "residuo-servico-saude": "",
@@ -8959,7 +9057,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2002,
 "ementa": "Dispõe sobre Auditoria Ambiental Compulsória e adota outras providências.",
 "situacao": "revogada",
-"apelidos": [],
+"apelidos": [
+"Lei da Auditoria Ambiental Compulsória"
+],
 "temas": {
 "auditoria": "",
 "potencial-poluidor": "",
@@ -8976,7 +9076,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2002,
 "ementa": "Dispõe sobre as atividades pertinentes ao controle da poluição atmosférica, padrões e gestão da qualidade do ar, conforme especifica e adota outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Estadual da Qualidade do Ar"
+],
 "temas": {
 "qualidade-ar": "",
 "emissao-atmosferica": "",
@@ -9148,7 +9250,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2014,
 "ementa": "Instituição, nos termos do art. 24 da Constituição Federal, do Programa de Regularização Ambiental das propriedades e imóveis rurais, criado pela Lei Federal nº 12.651, de 25 de maio de 2012.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Programa de Regularização Ambiental do Paraná",
+"PRA/PR"
+],
 "temas": {
 "pra": "",
 "car": "",
@@ -9202,10 +9307,7 @@ window.CATALOGO_NORMAS = [
 "ano": 2019,
 "ementa": "Autoriza a incorporação do Instituto de Terras, Cartografia e Geologia do Paraná e do Instituto das Águas do Paraná, pelo Instituto Ambiental do Paraná, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [
-"Lei de criação do Instituto Água e Terra",
-"Lei de criação do IAT"
-],
+"apelidos": [],
 "temas": {
 "licenciamento-ambiental": "",
 "outorga": "",
@@ -9288,7 +9390,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2021,
 "ementa": "Dispõe sobre o Plano Estadual de Resíduos Sólidos do Estado do Paraná e dá outras providências",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Plano Estadual de Resíduos Sólidos",
+"PERS/PR"
+],
 "temas": {
 "area-degradada": "",
 "catador": "",
@@ -9365,7 +9470,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2024,
 "ementa": "Dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Estadual do Licenciamento Ambiental"
+],
 "temas": {
 "aeroporto": "",
 "amep": "",
@@ -9511,7 +9618,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1979,
 "ementa": "Institui o sistema de Proteção do Meio Ambiente e adota outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Sistema de Proteção do Meio Ambiente"
+],
 "temas": {
 "poluicao": "",
 "licenciamento-ambiental": "",
@@ -9529,7 +9638,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1984,
 "ementa": "Dispõe sobre a preservação do solo agrícola e adota outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Estadual de Uso do Solo Agrícola"
+],
 "temas": {
 "conservacao-solo": "",
 "erosao": "",
@@ -9665,7 +9776,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2001,
 "ementa": "Regulamenta os arts. 182 e 183 da Constituição Federal, estabelece diretrizes gerais da política urbana e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Estatuto da Cidade"
+],
 "temas": {
 "area-risco": "",
 "estudo-impacto-ambiental": "",
@@ -9698,7 +9811,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2001,
 "ementa": "Altera dispositivos das Leis nºs 4.947, de 6 de abril de 1966, 5.868, de 12 de dezembro de 1972, 6.015, de 31 de dezembro de 1973, 6.739, de 5 de dezembro de 1979, 9.393, de 19 de dezembro de 1996, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Georreferenciamento"
+],
 "temas": {}
 },
 {
@@ -9710,7 +9825,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2002,
 "ementa": "Institui o Código Civil.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Código Civil"
+],
 "temas": {
 "revogado": "art3_cpt_inc1"
 }
@@ -9736,7 +9853,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2002,
 "ementa": "Institui, no âmbito da União, Estados, Distrito Federal e Municípios, nos termos do art. 37, inciso XXI, da Constituição Federal, modalidade de licitação denominada pregão, para aquisição de bens e serviços comuns, e dá outras providências.",
 "situacao": "revogada",
-"apelidos": [],
+"apelidos": [
+"Lei do Pregão"
+],
 "temas": {}
 },
 {
@@ -9748,7 +9867,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1950,
 "ementa": "Estabelece normas para a concessão de assistência judiciária aos necessitados.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Assistência Judiciária Gratuita"
+],
 "temas": {
 "revogado": "art2_cpt"
 }
@@ -9802,7 +9923,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2003,
 "ementa": "Dispõe sobre o Sistema Nacional de Sementes e Mudas e dá outras   providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Sementes e Mudas"
+],
 "temas": {
 "revogado": "art42_cpt"
 }
@@ -9843,7 +9966,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2004,
 "ementa": "Dispõe sobre incentivos à inovação e à pesquisa científica e tecnológica no ambiente produtivo e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Inovação"
+],
 "temas": {
 "agência de fomento": "art2_cpt_inc1",
 "criação": "art2_cpt_inc2",
@@ -9883,7 +10008,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2004,
 "ementa": "Institui normas gerais para licitação e contratação de parceria público-privada no âmbito da administração pública.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei das Parcerias Público-Privadas",
+"Lei das PPPs"
+],
 "temas": {}
 },
 {
@@ -9895,7 +10023,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2005,
 "ementa": "Regulamenta os incisos II, IV e V do § 1º do art. 225 da Constituição Federal, estabelece normas de segurança e mecanismos de fiscalização de atividades que envolvam organismos geneticamente modificados - OGM e seus derivados, cria o Conselho Nacional de Biossegurança - CNBS, reestrutura a Comissão Técnica Nacional de Biossegurança - CTNBio, dispõe sobre a Política Nacional de Biossegurança - PNB, revoga a Lei nº 8.974, de 5 de janeiro de 1995, e a Medida Provisória nº 2.191-9, de 23 de agosto de 2001, e os arts. 5º, 6º, 7º, 8º, 9º, 10 e 16 da Lei nº 10.814, de 15 de dezembro de 2003, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Biossegurança"
+],
 "temas": {
 "organismo": "art3_cpt_inc1",
 "ácido desoxirribonucléico - adn, ácido ribonucléico - arn": "art3_cpt_inc2",
@@ -9920,7 +10050,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2005,
 "ementa": "Dispõe sobre normas gerais de contratação de consórcios públicos e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Consórcios Públicos"
+],
 "temas": {
 "alteracao": "",
 "consorcio-publico": "",
@@ -9958,7 +10090,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2005,
 "ementa": "Institui o Regime Especial de Tributação para a Plataforma de Exportação de Serviços de Tecnologia da Informação - REPES, o Regime Especial de Aquisição de Bens de Capital para Empresas Exportadoras - RECAP e o Programa de Inclusão Digital; dispõe sobre incentivos fiscais para a inovação tecnológica; altera o Decreto-Lei nº 288, de 28 de fevereiro de 1967, o Decreto nº 70.235, de 6 de março de 1972, o Decreto-Lei nº 2.287, de 23 de julho de 1986, as Leis nºs 4.502, de 30 de novembro de 1964, 8.212, de 24 de julho de 1991, 8.245, de 18 de outubro de 1991, 8.387, de 30 de dezembro de 1991, 8.666, de 21 de junho de 1993, 8.981, de 20 de janeiro de 1995, 8.987, de 13 de fevereiro de 1995, 8.989, de 24 de fevereiro de 1995, 9.249, de 26 de dezembro de 1995, 9.250, de 26 de dezembro de 1995, 9.311, de 24 de outubro de 1996, 9.317, de 5 de dezembro de 1996, 9.430, de 27 de dezembro de 1996, 9.718, de 27 de novembro de 1998, 10.336, de 19 de dezembro de 2001, 10.438, de 26 de abril de 2002, 10.485, de 3 de julho de 2002, 10.637, de 30 de dezembro de 2002, 10.755, de 3 de novembro de 2003, 10.833, de 29 de dezembro de 2003, 10.865, de 30 de abril de 2004, 10.925, de 23 de julho de 2004, 10.931, de 2 de agosto de 2004, 11.033, de 21 de dezembro de 2004, 11.051, de 29 de dezembro de 2004, 11.053, de 29 de dezembro de 2004, 11.101, de 9 de fevereiro de 2005, 11.128, de 28 de junho de 2005, e a Medida Provisória nº 2.199-14, de 24 de agosto de 2001; revoga a Lei nº 8.661, de 2 de junho de 1993, e dispositivos das Leis nºs 8.668, de 25 de junho de 1993, 8.981, de 20 de janeiro de 1995, 10.637, de 30 de dezembro de 2002, 10.755, de 3 de novembro de 2003, 10.865, de 30 de abril de 2004, 10.931, de 2 de agosto de 2004, e da Medida Provisória nº 2.158-35, de 24 de agosto de 2001; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Bem"
+],
 "temas": {
 "revogado": "art2_par2"
 }
@@ -9972,7 +10106,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2006,
 "ementa": "Dispõe sobre a gestão de florestas públicas para a produção sustentável; institui, na estrutura do Ministério do Meio Ambiente, o Serviço Florestal Brasileiro - SFB; cria o Fundo Nacional de Desenvolvimento Florestal - FNDF; altera as Leis nºs 10.683, de 28 de maio de 2003, 5.868, de 12 de dezembro de 1972, 9.605, de 12 de fevereiro de 1998, 4.771, de 15 de setembro de 1965, 6.938, de 31 de agosto de 1981, e 6.015, de 31 de dezembro de 1973; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Gestão de Florestas Públicas"
+],
 "temas": {
 "florestas públicas": "art3_cpt_inc1",
 "recursos florestais": "art3_cpt_inc2",
@@ -10002,7 +10138,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2006,
 "ementa": "Estabelece as diretrizes para a formulação da Política Nacional da Agricultura Familiar e Empreendimentos Familiares Rurais.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Agricultura Familiar"
+],
 "temas": {
 "agricultura-familiar": "",
 "incluido": "art3_par2_inc5",
@@ -10018,7 +10156,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2006,
 "ementa": "Cria mecanismos para coibir a violência doméstica e familiar contra a mulher, nos termos do § 8º do art. 226 da Constituição Federal, da Convenção sobre a Eliminação de Todas as Formas de Discriminação contra as Mulheres e da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher; dispõe sobre a criação dos Juizados de Violência Doméstica e Familiar contra a Mulher; altera o Código de Processo Penal, o Código Penal e a Lei de Execução Penal; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Maria da Penha"
+],
 "temas": {}
 },
 {
@@ -10066,7 +10206,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2006,
 "ementa": "Dispõe sobre a informatização do processo judicial; altera a Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Processo Eletrônico"
+],
 "temas": {}
 },
 {
@@ -10079,9 +10221,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [
-"Lei da Mata Atlântica",
-"Lei 11.428",
-"Lei 11.428/2006"
+"Lei da Mata Atlântica"
 ],
 "temas": {
 "agricultura-familiar": "",
@@ -10120,7 +10260,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2007,
 "ementa": "Estabelece as diretrizes nacionais para o saneamento básico; cria o Comitê Interministerial de Saneamento Básico; altera as Leis nºs 6.766, de 19 de dezembro de 1979, 8.666, de 21 de junho de 1993, e 8.987, de 13 de fevereiro de 1995; e revoga a Lei nº 6.528, de 11 de maio de 1978.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Saneamento Básico",
+"Marco Legal do Saneamento"
+],
 "temas": {
 "abastecimento": "",
 "sistema-drenagem": "",
@@ -10290,7 +10433,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2007,
 "ementa": "Estabelece diretrizes e procedimentos para a simplificação e integração do processo de registro e legalização de empresários e de pessoas jurídicas, cria a Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - REDESIM; altera a Lei nº 8.934, de 18 de novembro de 1994; revoga dispositivos do Decreto-Lei nº 1.715, de 22 de novembro de 1979, e das Leis nºs 7.711, de 22 de dezembro de 1988, 8.036, de 11 de maio de 1990, 8.212, de 24 de julho de 1991, e 8.906, de 4 de julho de 1994; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Redesim"
+],
 "temas": {
 "revogado": "art4_par1"
 }
@@ -10360,7 +10505,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2009,
 "ementa": "Dispõe sobre a regularização fundiária das ocupações incidentes em terras situadas em áreas da União, no âmbito da Amazônia Legal; altera as Leis nºs 8.666, de 21 de junho de 1993, e 6.015, de 31 de dezembro de 1973; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Programa Terra Legal"
+],
 "temas": {
 "revogado": "art5_par2"
 }
@@ -10398,7 +10545,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2009,
 "ementa": "Dispõe sobre o Programa Minha Casa, Minha Vida - PMCMV e a regularização fundiária de assentamentos localizados em áreas urbanas; altera o Decreto-Lei nº 3.365, de 21 de junho de 1941, as Leis nºs 4.380, de 21 de agosto de 1964, 6.015, de 31 de dezembro de 1973, 8.036, de 11 de maio de 1990, e 10.257, de 10 de julho de 2001, e a Medida Provisória nº 2.197-43, de 24 de agosto de 2001; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Programa Minha Casa, Minha Vida"
+],
 "temas": {
 "incluido": "art1_par1",
 "redacao-alterada": "art1_cpt",
@@ -10414,7 +10563,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2009,
 "ementa": "Disciplina o mandado de segurança individual e coletivo e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Mandado de Segurança"
+],
 "temas": {}
 },
 {
@@ -10466,7 +10617,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2009,
 "ementa": "Institui a Política Nacional sobre Mudança do Clima - PNMC e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional sobre Mudança do Clima",
+"PNMC"
+],
 "temas": {
 "revogado": "art9_cpt"
 },
@@ -10507,7 +10661,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2010,
 "ementa": "Institui a Política Nacional de Resíduos Sólidos; altera a Lei nº 9.605, de 12 de fevereiro de 1998; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional de Resíduos Sólidos",
+"PNRS"
+],
 "temas": {
 "agrotoxico": "",
 "area-contaminada": "",
@@ -10597,7 +10754,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2010,
 "ementa": "Estabelece a Política Nacional de Segurança de Barragens destinadas à acumulação de água para quaisquer usos, à disposição final ou temporária de rejeitos e à acumulação de resíduos industriais, cria o Sistema Nacional de Informações sobre Segurança de Barragens e altera a redação do art. 35 da Lei nº 9.433, de 8 de janeiro de 1997, e do art. 4º da Lei nº 9.984, de 17 de julho de 2000.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional de Segurança de Barragens",
+"PNSB"
+],
 "temas": {
 "barragem": "art2_cpt_inc1",
 "reservatório": "art2_cpt_inc2",
@@ -10652,7 +10812,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2010,
 "ementa": "Dispõe sobre a exploração e a produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos, sob o regime de partilha de produção, em áreas do pré-sal e em áreas estratégicas; cria o Fundo Social - FS e dispõe sobre sua estrutura e fontes de recursos; altera dispositivos da Lei nº 9.478, de 6 de agosto de 1997; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Pré-Sal"
+],
 "temas": {
 "partilha de produção": "art2_cpt_inc1",
 "custo em óleo": "art2_cpt_inc2",
@@ -10740,7 +10902,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2011,
 "ementa": "Institui o Regime Diferenciado de Contratações Públicas - RDC; altera a Lei nº 10.683, de 28 de maio de 2003, que dispõe sobre a organização da Presidência da República e dos Ministérios, a legislação da Agência Nacional de Aviação Civil (Anac) e a legislação da Empresa Brasileira de Infraestrutura Aeroportuária (Infraero); cria a Secretaria de Aviação Civil, cargos de Ministro de Estado, cargos em comissão e cargos de Controlador de Tráfego Aéreo; autoriza a contratação de controladores de tráfego aéreo temporários; altera as Leis nºs 11.182, de 27 de setembro de 2005, 5.862, de 12 de dezembro de 1972, 8.399, de 7 de janeiro de 1992, 11.526, de 4 de outubro de 2007, 11.458, de 19 de março de 2007, e 12.350, de 20 de dezembro de 2010, e a Medida Provisória nº 2.185-35, de 24 de agosto de 2001; e revoga dispositivos da Lei nº 9.649, de 27 de maio de 1998.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Regime Diferenciado de Contratações"
+],
 "temas": {
 "revogado": "art34_cpt"
 }
@@ -10754,7 +10918,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2011,
 "ementa": "Institui o Programa de Apoio à Conservação Ambiental e o Programa de Fomento às Atividades Produtivas Rurais; altera as Leis nºs 10.696, de 2 de julho de 2003, 10.836, de 9 de janeiro de 2004, e 11.326, de 24 de julho de 2006.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Bolsa Verde"
+],
 "temas": {
 "revogado": "art4_cpt_inc1"
 },
@@ -10769,7 +10935,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2011,
 "ementa": "Regula o acesso a informações previsto no inciso XXXIII do art. 5º, no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição Federal; altera a Lei nº 8.112, de 11 de dezembro de 1990; revoga a Lei nº 11.111, de 5 de maio de 2005, e dispositivos da Lei nº 8.159, de 8 de janeiro de 1991; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Acesso à Informação",
+"LAI"
+],
 "temas": {
 "informação": "art4_cpt_inc1",
 "documento": "art4_cpt_inc2",
@@ -10791,7 +10960,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2011,
 "ementa": "Estrutura o Sistema Brasileiro de Defesa da Concorrência; dispõe sobre a prevenção e repressão às infrações contra a ordem econômica; altera a Lei nº 8.137, de 27 de dezembro de 1990, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 - Código de Processo Penal, e a Lei nº 7.347, de 24 de julho de 1985; revoga dispositivos da Lei nº 8.884, de 11 de junho de 1994, e a Lei nº 9.781, de 19 de janeiro de 1999; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Defesa da Concorrência"
+],
 "temas": {
 "revogado": "art98_par4"
 }
@@ -10817,7 +10988,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2012,
 "ementa": "Institui a Política Nacional de Proteção e Defesa Civil - PNPDEC; dispõe sobre o Sistema Nacional de Proteção e Defesa Civil - SINPDEC e o Conselho Nacional de Proteção e Defesa Civil - CONPDEC; autoriza a criação de sistema de informações e monitoramento de desastres; altera as Leis nºs 12.340, de 1º de dezembro de 2010, 10.257, de 10 de julho de 2001, 6.766, de 19 de dezembro de 1979, 8.239, de 4 de outubro de 1991, e 9.394, de 20 de dezembro de 1996; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional de Proteção e Defesa Civil",
+"PNPDEC"
+],
 "temas": {}
 },
 {
@@ -10829,7 +11003,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2012,
 "ementa": "Dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, e a Medida Provisória nº 2.166-67, de 24 de agosto de 2001; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Novo Código Florestal"
+],
 "temas": {
 "agricultura-familiar": "",
 "agropecuaria": "",
@@ -10911,7 +11087,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2012,
 "ementa": "Dispõe sobre a organização e o funcionamento das Cooperativas de Trabalho; institui o Programa Nacional de Fomento às Cooperativas de Trabalho - PRONACOOP; e revoga o parágrafo único do art. 442 da Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei das Cooperativas de Trabalho"
+],
 "temas": {}
 },
 {
@@ -10987,7 +11165,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2013,
 "ementa": "Dispõe sobre a Política Nacional de Irrigação; altera o art. 25 da Lei nº 10.438, de 26 de abril de 2002; revoga as Leis nºs 6.662, de 25 de junho de 1979, 8.657, de 21 de maio de 1993, e os Decretos-Lei nºs 2.032, de 9 de junho de 1983, e 2.369, de 11 de novembro de 1987; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional de Irrigação"
+],
 "temas": {},
 "ambiental": true
 },
@@ -11014,7 +11194,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2013,
 "ementa": "Dispõe sobre a exploração direta e indireta pela União de portos e instalações portuárias e sobre as atividades desempenhadas pelos operadores portuários; altera as Leis nºs 5.025, de 10 de junho de 1966, 10.233, de 5 de junho de 2001, 10.683, de 28 de maio de 2003, 9.719, de 27 de novembro de 1998, e 8.213, de 24 de julho de 1991; revoga as Leis nºs 8.630, de 25 de fevereiro de 1993, e 11.610, de 12 de dezembro de 2007, e dispositivos das Leis nºs 11.314, de 3 de julho de 2006, e 11.518, de 5 de setembro de 2007; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Nova Lei dos Portos"
+],
 "temas": {
 "porto organizado": "art2_cpt_inc1",
 "área do porto organizado": "art2_cpt_inc2",
@@ -11040,7 +11222,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2013,
 "ementa": "Dispõe sobre a responsabilização administrativa e civil de pessoas jurídicas pela prática de atos contra a administração pública, nacional ou estrangeira, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Anticorrupção"
+],
 "temas": {}
 },
 {
@@ -11052,7 +11236,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2013,
 "ementa": "Define organização criminosa e dispõe sobre a investigação criminal, os meios de obtenção da prova, infrações penais correlatas e o procedimento criminal; altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal); revoga a Lei nº 9.034, de 3 de maio de 1995; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei das Organizações Criminosas"
+],
 "temas": {}
 },
 {
@@ -11103,7 +11289,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2014,
 "ementa": "Dispõe sobre o Estatuto Geral das Guardas Municipais.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Estatuto Geral das Guardas Municipais"
+],
 "temas": {}
 },
 {
@@ -11142,7 +11330,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2015,
 "ementa": "Institui o Estatuto da Metrópole, altera a Lei nº 10.257, de 10 de julho de 2001, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Estatuto da Metrópole"
+],
 "temas": {
 "aglomeração urbana": "art2_cpt_inc1",
 "função pública de interesse comum": "art2_cpt_inc2",
@@ -11181,7 +11371,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2015,
 "ementa": "Código de Processo Civil.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Código de Processo Civil",
+"CPC/2015"
+],
 "temas": {
 "incluido": "art53_cpt_inc1_alid",
 "redacao-alterada": "art12_cpt",
@@ -11197,7 +11390,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2015,
 "ementa": "Estabelece normas gerais para implantação e compartilhamento da infraestrutura de telecomunicações e altera as Leis nºs 9.472, de 16 de julho de 1997, 11.934, de 5 de maio de 2009, e 10.257, de 10 de julho de 2001.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Geral das Antenas"
+],
 "temas": {
 "capacidade excedente": "art3_cpt_inc1",
 "compartilhamento de infraestrutura": "art3_cpt_inc2",
@@ -11220,7 +11415,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2015,
 "ementa": "Institui a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência).",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Estatuto da Pessoa com Deficiência",
+"Lei Brasileira de Inclusão"
+],
 "temas": {
 "acessibilidade": "art3_cpt_inc1",
 "desenho universal": "art3_cpt_inc2",
@@ -11297,7 +11495,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2016,
 "ementa": "Dispõe sobre estímulos ao desenvolvimento científico, à pesquisa, à capacitação científica e tecnológica e à inovação e altera a Lei nº 10.973, de 2 de dezembro de 2004, a Lei nº 6.815, de 19 de agosto de 1980, a Lei nº 8.666, de 21 de junho de 1993, a Lei nº 12.462, de 4 de agosto de 2011, a Lei nº 8.745, de 9 de dezembro de 1993, a Lei nº 8.958, de 20 de dezembro de 1994, a Lei nº 8.010, de 29 de março de 1990, a Lei nº 8.032, de 12 de abril de 1990, e a Lei nº 12.772, de 28 de dezembro de 2012, nos termos da Emenda Constitucional nº 85, de 26 de fevereiro de 2015.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Marco Legal da Ciência, Tecnologia e Inovação"
+],
 "temas": {}
 },
 {
@@ -11309,7 +11509,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2016,
 "ementa": "Dispõe sobre os contratos de integração, obrigações e responsabilidades nas relações contratuais entre produtores integrados e integradores, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Integração"
+],
 "temas": {}
 },
 {
@@ -11321,7 +11523,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2016,
 "ementa": "Dispõe sobre o estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias, no âmbito da União, dos Estados, do Distrito Federal e dos Municípios.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei das Estatais"
+],
 "temas": {
 "contrato-administrativo": "",
 "dispensa-licitacao": "",
@@ -11390,7 +11594,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2017,
 "ementa": "Dispõe sobre a regularização fundiária rural e urbana, sobre a liquidação de créditos concedidos aos assentados da reforma agrária e sobre a regularização fundiária no âmbito da Amazônia Legal; institui mecanismos para aprimorar a eficiência dos procedimentos de alienação de imóveis da União; altera as Leis nº 8.629, de 25 de fevereiro de 1993, 13.001, de 20 de junho de 2014, 11.952, de 25 de junho de 2009, 13.340, de 28 de setembro de 2016, 8.666, de 21 de junho de 1993, 6.015, de 31 de dezembro de 1973, 12.512, de 14 de outubro de 2011, 10.406, de 10 de janeiro de 2002 (Código Civil), 13.105, de 16 de março de 2015 (Código de Processo Civil), 11.977, de 7 de julho de 2009, 9.514, de 20 de novembro de 1997, 11.124, de 16 de junho de 2005, 6.766, de 19 de dezembro de 1979, 10.257, de 10 de julho de 2001, 12.651, de 25 de maio de 2012, 13.240, de 30 de dezembro de 2015, 9.636, de 15 de maio de 1998, 8.036, de 11 de maio de 1990, 13.139, de 26 de junho de 2015, 11.483, de 31 de maio de 2007, e a 12.712, de 30 de agosto de 2012, a Medida Provisória no 2.220, de 4 de setembro de 2001, e os Decretos-Leis nº 2.398, de 21 de dezembro de 1987, 1.876, de 15 de julho de 1981, 9.760, de 5 de setembro de 1946, e 3.365, de 21 de junho de 1941; revoga dispositivos da Lei Complementar nº 76, de 6 de julho de 1993, e da Lei no 13.347, de 10 de outubro de 2016; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Reurb"
+],
 "temas": {
 "núcleo urbano": "art11_cpt_inc1",
 "núcleo urbano informal": "art11_cpt_inc2",
@@ -11437,7 +11643,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2018,
 "ementa": "Disciplina a organização e o funcionamento dos órgãos responsáveis pela segurança pública, nos termos do § 7º do art. 144 da Constituição Federal; cria a Política Nacional de Segurança Pública e Defesa Social (PNSPDS); institui o Sistema Único de Segurança Pública (Susp); altera a Lei Complementar nº 79, de 7 de janeiro de 1994, a Lei nº 10.201, de 14 de fevereiro de 2001, e a Lei nº 11.530, de 24 de outubro de 2007; e revoga dispositivos da Lei nº 12.681, de 4 de julho de 2012.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Susp"
+],
 "temas": {}
 },
 {
@@ -11449,7 +11657,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2018,
 "ementa": "Lei Geral de Proteção de Dados Pessoais (LGPD).",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Geral de Proteção de Dados Pessoais",
+"LGPD"
+],
 "temas": {
 "dado pessoal": "art5_cpt_inc1",
 "dado pessoal sensível": "art5_cpt_inc2",
@@ -11482,7 +11693,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2018,
 "ementa": "Racionaliza atos e procedimentos administrativos dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios e institui o Selo de Desburocratização e Simplificação.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Desburocratização"
+],
 "temas": {}
 },
 {
@@ -11494,7 +11707,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2019,
 "ementa": "Autoriza a administração pública a firmar instrumentos de parceria e termos de execução de programas, projetos e demais finalidades de interesse público com organizações gestoras de fundos patrimoniais; altera as Leis nºs 9.249 e 9.250, de 26 de dezembro de 1995, 9.532, de 10 de dezembro de 1997, e 12.114 de 9 de dezembro de 2009; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei dos Fundos Patrimoniais"
+],
 "temas": {
 "instituição apoiada": "art2_cpt_inc1",
 "organização gestora de fundo patrimonial": "art2_cpt_inc2",
@@ -11529,7 +11744,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2019,
 "ementa": "Institui a Declaração de Direitos de Liberdade Econômica; estabelece garantias de livre mercado; altera as Leis nos 10.406, de 10 de janeiro de 2002 (Código Civil), 6.404, de 15 de dezembro de 1976, 11.598, de 3 de dezembro de 2007, 12.682, de 9 de julho de 2012, 6.015, de 31 de dezembro de 1973, 10.522, de 19 de julho de 2002, 8.934, de 18 de novembro 1994, o Decreto-Lei nº 9.760, de 5 de setembro de 1946 e a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943; revoga a Lei Delegada nº 4, de 26 de setembro de 1962, a Lei nº 11.887, de 24 de dezembro de 2008, e dispositivos do Decreto-Lei nº 73, de 21 de novembro de 1966; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Liberdade Econômica"
+],
 "temas": {
 "revogado": "art3_par4"
 }
@@ -11543,7 +11760,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2020,
 "ementa": "Atualiza o marco legal do saneamento básico e altera a Lei nº 9.984, de 17 de julho de 2000, para atribuir à Agência Nacional de Águas e Saneamento Básico (ANA) competência para editar normas de referência sobre o serviço de saneamento, a Lei nº 10.768, de 19 de novembro de 2003, para alterar o nome e as atribuições do cargo de Especialista em Recursos Hídricos, a Lei nº 11.107, de 6 de abril de 2005, para vedar a prestação por contrato de programa dos serviços públicos de que trata o art. 175 da Constituição Federal, a Lei nº 11.445, de 5 de janeiro de 2007, para aprimorar as condições estruturais do saneamento básico no País, a Lei nº 12.305, de 2 de agosto de 2010, para tratar dos prazos para a disposição final ambientalmente adequada dos rejeitos, a Lei nº 13.089, de 12 de janeiro de 2015 (Estatuto da Metrópole), para estender seu âmbito de aplicação às microrregiões, e a Lei nº 13.529, de 4 de dezembro de 2017, para autorizar a União a participar de fundo com a finalidade exclusiva de financiar serviços técnicos especializados.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Novo Marco Legal do Saneamento"
+],
 "temas": {},
 "ambiental": true
 },
@@ -11556,7 +11775,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2020,
 "ementa": "Dispõe sobre o uso de assinaturas eletrônicas em interações com entes públicos, em atos de pessoas jurídicas e em questões de saúde e sobre as licenças de softwares desenvolvidos por entes públicos; e altera a Lei nº 9.096, de 19 de setembro de 1995, a Lei nº 5.991, de 17 de dezembro de 1973, e a Medida Provisória nº 2.200-2, de 24 de agosto de 2001.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei das Assinaturas Eletrônicas"
+],
 "temas": {
 "autenticação": "art3_cpt_inc1",
 "assinatura eletrônica": "art3_cpt_inc2",
@@ -11573,7 +11794,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2021,
 "ementa": "Institui o Programa Casa Verde e Amarela; altera as Leis n°s 8.036, de 11 de maio de 1990, 8.100, de 5 de dezembro de 1990, 8.677, de 13 de julho de 1993, 11.124, de 16 de junho de 2005, 11.977, de 7 de julho de 2009, 12.024, de 27 de agosto de 2009, 13.465, de 11 de julho de 2017, e 6.766, de 19 de dezembro de 1979; e revoga a Lei nº 13.439, de 27 de abril de 2017.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Programa Casa Verde e Amarela"
+],
 "temas": {}
 },
 {
@@ -11585,7 +11808,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2021,
 "ementa": "Lei de Licitações e Contratos Administrativos.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Nova Lei de Licitações"
+],
 "temas": {
 "contrato-administrativo": "",
 "desapropriacao": "",
@@ -11672,7 +11897,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2021,
 "ementa": "Dispõe sobre a facilitação para abertura de empresas, sobre a proteção de acionistas minoritários, sobre a facilitação do comércio exterior, sobre o Sistema Integrado de Recuperação de Ativos (Sira), sobre as cobranças realizadas pelos conselhos profissionais, sobre a profissão de tradutor e intérprete público, sobre a obtenção de eletricidade, sobre a desburocratização societária e de atos processuais e a prescrição intercorrente na Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil); altera as Leis nºs 11.598, de 3 de dezembro de 2007, 8.934, de 18 de novembro de 1994, 6.404, de 15 de dezembro de 1976, 7.913, de 7 de dezembro de 1989, 12.546, de 14 de dezembro 2011, 9.430, de 27 de dezembro de 1996, 10.522, de 19 de julho de 2002, 12.514, de 28 de outubro de 2011, 6.015, de 31 de dezembro de 1973, 10.406, de 10 de janeiro de 2002 (Código Civil), 13.105, de 16 de março de 2015 (Código de Processo Civil), 4.886, de 9 de dezembro de 1965, 5.764, de 16 de dezembro de 1971, 6.385, de 7 de dezembro de 1976, e 13.874, de 20 de setembro de 2019, e o Decreto-Lei nº 341, de 17 de março de 1938; e revoga as Leis nºs 2.145, de 29 de dezembro de 1953, 2.807, de 28 de junho de 1956, 2.815, de 6 de julho de 1956, 3.187, de 28 de junho de 1957, 3.227, de 27 de julho de 1957, 4.557, de 10 de dezembro de 1964, 7.409, de 25 de novembro de 1985, e 7.690, de 15 de dezembro de 1988, os Decretos nºs 13.609, de 21 de outubro de 1943, 20.256, de 20 de dezembro de 1945, e 84.248, de 28 de novembro de 1979, e os Decretos-Lei nºs 1.416, de 25 de agosto de 1975, e 1.427, de 2 de dezembro de 1975, e dispositivos das Leis nºs 2.410, de 29 de janeiro de 1955, 2.698, de 27 de dezembro de 1955, 3.053, de 22 de dezembro de 1956, 5.025, de 10 de junho de 1966, 6.137, de 7 de novembro de 1974, 8.387, de 30 de dezembro de 1991, 9.279, de 14 de maio de 1996, e 9.472, de 16 de julho de 1997, e dos Decretos-Lei nºs 491, de 5 de março de 1969, 666, de 2 de julho de 1969, e 687, de 18 de julho de 1969; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Ambiente de Negócios"
+],
 "temas": {}
 },
 {
@@ -11684,7 +11911,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2021,
 "ementa": "Estabelece a Lei das Ferrovias; altera o Decreto-Lei nº 3.365, de 21 de junho de 1941, e as Leis nºs 6.015, de 31 de dezembro de 1973, 9.074, de 7 de julho de 1995, 9.636, de 15 de maio de 1998, 10.233, de 5 de junho de 2001, 10.257, de 10 de julho de 2001, 10.636, de 30 de dezembro de 2002, 12.815, de 5 de junho de 2013, 12.379, de 6 de janeiro de 2011, e 13.448, de 5 de junho de 2017; e revoga a Lei nº 5.917, de 10 de setembro de 1973.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei das Ferrovias"
+],
 "temas": {
 "agente transportador ferroviário": "art3_cpt_inc1",
 "autorregulador ferroviário": "art3_cpt_inc2",
@@ -11745,7 +11974,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2022,
 "ementa": "Dispõe sobre o Sistema Eletrônico dos Registros Públicos (Serp); altera as Leis nºs 4.591, de 16 de dezembro de 1964, 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos), 6.766, de 19 de dezembro de 1979, 8.935, de 18 de novembro de 1994, 10.406, de 10 de janeiro de 2002 (Código Civil), 11.977, de 7 de julho de 2009, 13.097, de 19 de janeiro de 2015, e 13.465, de 11 de julho de 2017; e revoga a Lei nº 9.042, de 9 de maio de 1995, e dispositivos das Leis nºs 4.864, de 29 de novembro de 1965, 8.212, de 24 de julho de 1991, 12.441, de 11 de julho de 2011, 12.810, de 15 de maio de 2013, e 14.195, de 26 de agosto de 2021.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Serp"
+],
 "temas": {}
 },
 {
@@ -11782,7 +12013,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2023,
 "ementa": "Institui o Programa Bolsa Família; altera a Lei nº 8.742, de 7 de dezembro de 1993 (Lei Orgânica da Assistência Social), a Lei nº 10.820, de 17 de dezembro de 2003, que dispõe sobre a autorização para desconto em folha de pagamento, e a Lei nº 10.779, de 25 de novembro de 2003; e revoga dispositivos das Leis nºs 14.284, de 29 de dezembro de 2021, e 14.342, de 18 de maio de 2022, e a Medida Provisória nº 1.155, de 1º de janeiro de 2023.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Bolsa Família"
+],
 "temas": {
 "família": "art4_cpt_inc1",
 "renda familiar mensal": "art4_cpt_inc2",
@@ -11799,7 +12032,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2023,
 "ementa": "Dispõe sobre o Programa Minha Casa, Minha Vida, altera o Decreto-Lei nº 3.365, de 21 de junho de 1941 (Lei da Desapropriação), a Lei nº 4.591, de 16 de dezembro de 1964, a Lei nº 6.015, de 31 de dezembro de 1973 (Lei dos Registros Públicos), a Lei nº 6.766, de 19 de dezembro de 1979, a Lei nº 8.036, de 11 de maio de 1990 (Lei do FGTS), a Lei nº 8.677, de 13 de julho de 1993, a Lei nº 9.472, de 16 de julho de 1997, a Lei nº 9.514, de 20 de novembro de 1997, a Lei nº 10.188, de 12 de fevereiro de 2001, a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), a Lei nº 10.931, de 2 de agosto de 2004, a Lei nº 11.977, de 7 de julho de 2009, a Lei nº 12.462, de 4 de agosto de 2011, a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), a Lei nº 13.465, de 11 de julho de 2017, a Lei nº 14.063, de 23 de setembro de 2020, a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), a Lei nº 14.300, de 6 de janeiro de 2022, e a Lei nº 14.382, de 27 de junho de 2022, e revoga dispositivos da Lei nº 14.118, de 12 de janeiro de 2021.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Novo Minha Casa, Minha Vida"
+],
 "temas": {}
 },
 {
@@ -11811,7 +12046,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2023,
 "ementa": "Institui o Programa de Aquisição de Alimentos (PAA) e o Programa Cozinha Solidária; altera as Leis nºs 12.512, de 14 de outubro de 2011, e 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos); e revoga dispositivos das Leis nºs 11.718, de 20 de junho de 2008, 11.775, de 17 de setembro de 2008, 12.512, de 14 de outubro de 2011, e 14.284, de 29 de dezembro de 2021.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Programa de Aquisição de Alimentos",
+"PAA"
+],
 "temas": {}
 },
 {
@@ -11835,7 +12073,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2023,
 "ementa": "Dispõe sobre o aprimoramento das regras de garantia, a execução extrajudicial de créditos garantidos por hipoteca, a execução extrajudicial de garantia imobiliária em concurso de credores, o procedimento de busca e apreensão extrajudicial de bens móveis em caso de inadimplemento de contrato de alienação fiduciária, o resgate antecipado de Letra Financeira, a alíquota de imposto de renda sobre rendimentos no caso de fundos de investimento em participações qualificados que envolvam titulares de cotas com residência ou domicílio no exterior e o procedimento de emissão de debêntures; altera as Leis nºs 9.514, de 20 de novembro de 1997, 10.406, de 10 de janeiro de 2002 (Código Civil), 13.476, de 28 de agosto de 2017, 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos), 6.766, de 19 de dezembro de 1979, 13.105, de 16 de março de 2015 (Código de Processo Civil), 9.492, de 10 de setembro de 1997, 8.935, de 18 de novembro de 1994, 12.249, de 11 de junho de 2010, 14.113, de 25 de dezembro de 2020, 11.312, de 27 de junho de 2006, 6.404, de 15 de dezembro de 1976, e 14.382, de 27 de junho de 2022, e o Decreto-Lei nº 911, de 1º de outubro de 1969; e revoga dispositivos dos Decretos-Lei nºs 70, de 21 de novembro de 1966, e 73, de 21 de novembro de 1966.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Marco Legal das Garantias"
+],
 "temas": {}
 },
 {
@@ -11859,7 +12099,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2024,
 "ementa": "Institui a Política Nacional de Qualidade do Ar.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional de Qualidade do Ar"
+],
 "temas": {
 "gestão da qualidade do ar": "art2_cpt_inc1",
 "padrão de qualidade do ar": "art2_cpt_inc2",
@@ -11904,7 +12146,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2024,
 "ementa": "Institui a Política Nacional de Manejo Integrado do Fogo e altera as Leis nºs 7.735, de 22 de fevereiro de 1989, 12.651, de 25 de maio de 2012 (Código Florestal), e 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais).",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional de Manejo Integrado do Fogo"
+],
 "temas": {
 "incêndio florestal": "art2_cpt_inc1",
 "queima controlada": "art2_cpt_inc2",
@@ -11962,7 +12206,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2024,
 "ementa": "Institui o Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa (SBCE); e altera as Leis nºs 12.187, de 29 de dezembro de 2009, 12.651, de 25 de maio de 2012 (Código Florestal), 6.385, de 7 de dezembro de 1976 (Lei da Comissão de Valores Mobiliários), e 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos).",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Mercado de Carbono",
+"SBCE"
+],
 "temas": {
 "atividade": "art2_cpt_inc1",
 "cancelamento": "art2_cpt_inc2",
@@ -12009,7 +12256,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2024,
 "ementa": "Dispõe sobre a produção, a importação, a exportação, o registro, a comercialização, o uso, a inspeção, a fiscalização, a pesquisa, a experimentação, a embalagem, a rotulagem, a propaganda, o transporte, o armazenamento, as taxas, a prestação de serviços, a destinação de resíduos e embalagens e os incentivos à produção de bioinsumos para uso agrícola, pecuário, aquícola e florestal; e altera as Leis nºs 14.785, de 27 de dezembro de 2023, 10.603, de 17 de dezembro de 2002, e 6.894, de 16 de dezembro de 1980.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei dos Bioinsumos"
+],
 "temas": {
 "biofábrica": "art2_cpt_inc1",
 "bioinsumo": "art2_cpt_inc2",
@@ -12091,9 +12340,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [
 "Lei Geral do Licenciamento Ambiental",
-"LGLA",
-"Lei 15.190",
-"Lei 15.190/2025"
+"LGLA"
 ],
 "temas": {
 "abastecimento": "",
@@ -12209,9 +12456,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento ambiental especial, para a consecução eficiente e eficaz de atividades e de empreendimentos estratégicos, nos termos que especifica; e altera as Leis nºs 15.190, de 8 de agosto de 2025, e 13.116, de 20 de abril de 2015.",
 "situacao": "vigente",
 "apelidos": [
-"Lei do Licenciamento Ambiental Especial",
-"Lei 15.300",
-"Lei 15.300/2025"
+"Lei do Licenciamento Ambiental Especial"
 ],
 "temas": {
 "audiencia-publica": "",
@@ -12234,7 +12479,10 @@ window.CATALOGO_NORMAS = [
 "ano": 2026,
 "ementa": "Institui a Política de Acolhimento e Manejo de Animais Resgatados (Amar); e altera as Leis nºs 9.605, de 12 de fevereiro de 1998, 12.334, de 20 de setembro de 2010, e 12.340, de 1º de dezembro de 2010.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política de Acolhimento e Manejo de Animais Resgatados",
+"Amar"
+],
 "temas": {},
 "ambiental": true
 },
@@ -12247,7 +12495,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2026,
 "ementa": "Institui o marco legal do transporte público coletivo urbano; e altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), a Lei nº 10.336, de 19 de dezembro de 2001, a Lei nº 10.636, de 30 de dezembro de 2002, e a Lei nº 12.587, de 3 de janeiro de 2012 (Lei de Mobilidade Urbana).",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Marco Legal do Transporte Público Coletivo Urbano"
+],
 "temas": {
 "transporte público coletivo": "art6_cpt_inc1",
 "transporte público coletivo urbano": "art6_cpt_inc2",
@@ -12359,7 +12609,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1961,
 "ementa": "Dispõe sobre os monumentos arqueológicos e pré-históricos.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Arqueologia"
+],
 "temas": {}
 },
 {
@@ -12397,7 +12649,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1964,
 "ementa": "Institui a correção monetária nos contratos imobiliários de interesse social, o sistema financeiro para aquisição da casa própria, cria o Banco Nacional da Habitação (BNH), e Sociedades de Crédito Imobiliário, as Letras Imobiliárias, o Serviço Federal de Habitação e Urbanismo e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Sistema Financeiro da Habitação"
+],
 "temas": {
 "revogado": "art6_cpt_alia"
 }
@@ -12411,7 +12665,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1964,
 "ementa": "Dispõe sobre o condomínio em edificações e as incorporações imobiliárias.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Condomínios e Incorporações"
+],
 "temas": {
 "revogado": "art32_cpt_alio"
 }
@@ -12425,7 +12681,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1964,
 "ementa": "Dispõe sôbre a Política e as Instituições Monetárias, Bancárias e Creditícias, cria o Conselho Monetário Nacional e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Reforma Bancária"
+],
 "temas": {
 "revogado": "art3_cpt_inc1"
 }
@@ -12439,7 +12697,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1965,
 "ementa": "Institui o Código Eleitoral.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Código Eleitoral"
+],
 "temas": {
 "revogado": "art7_par1_inc4"
 }
@@ -12453,7 +12713,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1965,
 "ementa": "Institui o novo Código Florestal.",
 "situacao": "revogada",
-"apelidos": [],
+"apelidos": [
+"Antigo Código Florestal",
+"Código Florestal de 1965"
+],
 "temas": {
 "incluido": "art1_par2",
 "redacao-alterada": "art1_par2_inc4_alib",
@@ -12510,7 +12773,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1967,
 "ementa": "Dispõe sôbre a proteção à fauna e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Proteção à Fauna",
+"Código de Caça"
+],
 "temas": {
 "revogado": "art5_cpt"
 },
@@ -12550,7 +12816,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1968,
 "ementa": "Dispõe sobre ação de alimentos e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Alimentos"
+],
 "temas": {}
 },
 {
@@ -12562,7 +12830,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1971,
 "ementa": "Define a Política Nacional de Cooperativismo, institui o regime jurídico das sociedades cooperativas, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Cooperativismo",
+"Política Nacional de Cooperativismo"
+],
 "temas": {
 "revogado": "art10_par3"
 }
@@ -12589,7 +12860,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1973,
 "ementa": "Institui o Código de Processo Civil.",
 "situacao": "revogada",
-"apelidos": [],
+"apelidos": [
+"Antigo Código de Processo Civil",
+"CPC/1973"
+],
 "temas": {
 "incluido": "art10_par2",
 "redacao-alterada": "art5_cpt",
@@ -12617,7 +12891,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1973,
 "ementa": "Dispõe sobre os registros públicos e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Registros Públicos"
+],
 "temas": {
 "revogado": "art46_par2"
 }
@@ -12670,7 +12946,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1976,
 "ementa": "Dispõe sobre o mercado de valores mobiliários e cria a Comissão de Valores Mobiliários.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Comissão de Valores Mobiliários"
+],
 "temas": {
 "revogado": "art11_cpt_inc3"
 }
@@ -12684,7 +12962,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1976,
 "ementa": "Dispõe sobre as sociedades por ações.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei das Sociedades Anônimas",
+"Lei das S.A."
+],
 "temas": {
 "revogado": "art32_cpt"
 }
@@ -12710,7 +12991,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1977,
 "ementa": "Institui a \\\"Anotação de Responsabilidade Técnica\\\" na prestação de serviços de engenharia, de arquitetura e agronomia; autoriza a criação, pelo Conselho Federal de Engenharia, Arquitetura e Agronomia - CONFEA, de uma Mútua de Assistência Profissional; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da ART (Anotação de Responsabilidade Técnica)"
+],
 "temas": {
 "fiscalizacao": "",
 "obra-engenharia": "",
@@ -12728,7 +13011,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1977,
 "ementa": "Regula os casos de dissolução da sociedade conjugal e do casamento, seus efeitos e respectivos processos, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Divórcio"
+],
 "temas": {
 "revogado": "art38_cpt"
 }
@@ -12782,7 +13067,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1979,
 "ementa": "Dispõe sobre o Parcelamento do Solo Urbano e dá outras Providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Parcelamento do Solo Urbano",
+"Lei Lehmann"
+],
 "temas": {
 "abastecimento": "",
 "app": "",
@@ -12821,7 +13109,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1980,
 "ementa": "Dispõe sobre as diretrizes básicas para o zoneamento industrial nas áreas críticas de poluição, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Zoneamento Industrial"
+],
 "temas": {},
 "ambiental": true
 },
@@ -12834,7 +13124,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1980,
 "ementa": "Dispõe sobre a cobrança judicial da Dívida Ativa da Fazenda Pública e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Execução Fiscal",
+"LEF"
+],
 "temas": {}
 },
 {
@@ -12858,7 +13151,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1980,
 "ementa": "Dispõe sobre a inspeção e fiscalização da produção e do comércio de fertilizantes, corretivos, inoculantes, estimulantes ou biofertilizantes, destinados à agricultura, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei dos Fertilizantes"
+],
 "temas": {
 "revogado": "art3_cpt_alic"
 }
@@ -12887,8 +13182,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [
 "Política Nacional do Meio Ambiente",
-"PNMA",
-"Lei da PNMA"
+"PNMA"
 ],
 "temas": {
 "app": "",
@@ -12980,7 +13274,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1985,
 "ementa": "Disciplina a ação civil pública de responsabilidade por danos causados ao meio ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico (VETADO) e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Ação Civil Pública"
+],
 "temas": {},
 "ambiental": true
 },
@@ -13005,7 +13301,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1986,
 "ementa": "Dispõe sobre o Código Brasileiro de Aeronáutica.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Código Brasileiro de Aeronáutica",
+"CBA"
+],
 "temas": {
 "revogado": "art14_par2"
 }
@@ -13031,7 +13330,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1988,
 "ementa": "Institui o Plano Nacional de Gerenciamento Costeiro e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Plano Nacional de Gerenciamento Costeiro",
+"PNGC"
+],
 "temas": {},
 "ambiental": true
 },
@@ -13111,7 +13413,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1989,
 "ementa": "Dispõe sobre a pesquisa, a experimentação, a produção, a embalagem e rotulagem, o transporte, o armazenamento, a comercialização, a propaganda comercial, a utilização, a importação, a exportação, destino final dos resíduos e embalagens, o registro, a classificação, o controle, a inspeção e a fiscalização de agrotóxicos, seus componentes e afins, e dá outras providências.",
 "situacao": "revogada",
-"apelidos": [],
+"apelidos": [
+"Antiga Lei dos Agrotóxicos"
+],
 "temas": {
 "componentes": "art2_cpt_inc2"
 },
@@ -13227,7 +13531,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1990,
 "ementa": "Dispõe sobre o Fundo de Garantia do Tempo de Serviço e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do FGTS"
+],
 "temas": {
 "revogado": "art3_par2"
 }
@@ -13267,7 +13573,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1990,
 "ementa": "Dispõe sobre o ESTATUTO DA CRIANÇA E DO ADOLESCENTE, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Estatuto da Criança e do Adolescente",
+"ECA"
+],
 "temas": {
 "revogado": "art51_par4"
 }
@@ -13281,7 +13590,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1990,
 "ementa": "Dispõe sobre a proteção do consumidor e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Código de Defesa do Consumidor",
+"CDC"
+],
 "temas": {}
 },
 {
@@ -13293,7 +13605,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1990,
 "ementa": "Dispõe sobre as condições para promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Orgânica da Saúde",
+"Lei do SUS"
+],
 "temas": {
 "revogado": "art35_par1"
 }
@@ -13307,7 +13622,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1990,
 "ementa": "Dispõe sobre o Regime Jurídico dos Servidores Públicos Civis da União, das autarquias e das fundações públicas federais",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Estatuto dos Servidores Públicos Federais",
+"Regime Jurídico Único"
+],
 "temas": {
 "revogado": "art8_cpt_inc3"
 }
@@ -13321,7 +13639,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1991,
 "ementa": "Dispõe sobre a política agrícola.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Política Agrícola"
+],
 "temas": {
 "revogado": "art82_cpt_inc4"
 }
@@ -13347,7 +13667,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1991,
 "ementa": "Dispõe sobre a organização da Seguridade Social, institui Plano de Custeio, e dá outras providências. ; ;",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei Orgânica da Seguridade Social",
+"Lei do Plano de Custeio"
+],
 "temas": {
 "revogado": "art6_cpt"
 }
@@ -13361,7 +13684,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1991,
 "ementa": "Dispõe sobre os Planos de Benefícios da Previdência Social e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Benefícios da Previdência Social"
+],
 "temas": {
 "revogado": "art3_par5"
 }
@@ -13387,7 +13712,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1991,
 "ementa": "Dispõe sobre a capacitação e competitividade do setor de informática e automação, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Informática"
+],
 "temas": {
 "revogado": "art1_cpt"
 }
@@ -13425,7 +13752,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1992,
 "ementa": "Dispõe sobre as sanções aplicáveis em virtude da prática de atos de improbidade administrativa, de que trata o § 4º do art. 37 da Constituição Federal; e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Improbidade Administrativa"
+],
 "temas": {
 "revogado": "art1_par1u"
 }
@@ -13451,7 +13780,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1993,
 "ementa": "Dispõe sobre a regulamentação dos dispositivos constitucionais relativos à reforma agrária, previstos no Capítulo III, Título VII, da Constituição Federal.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Reforma Agrária"
+],
 "temas": {}
 },
 {
@@ -13463,7 +13794,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1993,
 "ementa": "Dispõe sobre o regime jurídico da exploração dos portos organizados e das instalações portuárias e dá outras providências.",
 "situacao": "revogada",
-"apelidos": [],
+"apelidos": [
+"Antiga Lei dos Portos"
+],
 "temas": {
 "revogado": "art36_cpt_inc6"
 }
@@ -13477,7 +13810,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1993,
 "ementa": "Regulamenta o art. 37, inciso XXI, da Constituição Federal, institui normas para licitações e contratos da Administração Pública e dá outras providências.",
 "situacao": "revogada",
-"apelidos": [],
+"apelidos": [
+"Antiga Lei de Licitações"
+],
 "temas": {
 "contrato-administrativo": "",
 "dispensa-licitacao": "",
@@ -13540,7 +13875,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1994,
 "ementa": "Regulamenta o art. 236 da Constituição Federal, dispondo sobre serviços notariais e de registro.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei dos Cartórios"
+],
 "temas": {}
 },
 {
@@ -13564,7 +13901,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1995,
 "ementa": "Dispõe sobre o regime de concessão e permissão da prestação de serviços públicos previsto no art. 175 da Constituição Federal, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Concessões"
+],
 "temas": {
 "poder concedente": "art2_cpt_inc1",
 "concessão de serviço público": "art2_cpt_inc2",
@@ -13608,7 +13947,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1995,
 "ementa": "Dispõe sobre partidos políticos, regulamenta os arts. 17 e 14, § 3º, inciso V, da Constituição Federal.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei dos Partidos Políticos"
+],
 "temas": {
 "revogado": "art18_cpt"
 }
@@ -13622,7 +13963,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1995,
 "ementa": "Dispõe sobre os Juizados Especiais Cíveis e Criminais e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei dos Juizados Especiais"
+],
 "temas": {}
 },
 {
@@ -13646,7 +13989,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1996,
 "ementa": "Regulamenta o inciso XII, parte final, do art. 5° da Constituição Federal.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Interceptação Telefônica"
+],
 "temas": {}
 },
 {
@@ -13658,7 +14003,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1996,
 "ementa": "Dispõe sobre a arbitragem.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei de Arbitragem"
+],
 "temas": {
 "revogado": "art22_par4"
 }
@@ -13697,7 +14044,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1996,
 "ementa": "Dispõe sobre o Imposto sobre a Propriedade Territorial Rural - ITR, sobre pagamento da dívida representada por Títulos da Dívida Agrária e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do ITR"
+],
 "temas": {}
 },
 {
@@ -13709,7 +14058,11 @@ window.CATALOGO_NORMAS = [
 "ano": 1997,
 "ementa": "Institui a Política Nacional de Recursos Hídricos, cria o Sistema Nacional de Gerenciamento de Recursos Hídricos, regulamenta o inciso XIX do art. 21 da Constituição Federal, e altera o art. 1º da Lei nº 8.001, de 13 de março de 1990, que modificou a Lei nº 7.990, de 28 de dezembro de 1989.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional de Recursos Hídricos",
+"Lei das Águas",
+"PNRH"
+],
 "temas": {
 "sistema-drenagem": "",
 "agua-subterranea": "",
@@ -13777,7 +14130,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1997,
 "ementa": "Dispõe sobre a política energética nacional, as atividades relativas ao monopólio do petróleo, institui o Conselho Nacional de Política Energética e a Agência Nacional do Petróleo e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Petróleo"
+],
 "temas": {
 "petróleo": "art6_cpt_inc1",
 "gás natural ou gás": "art6_cpt_inc2",
@@ -13838,7 +14193,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1997,
 "ementa": "Dispõe sobre o Sistema de Financiamento Imobiliário, institui a alienação fiduciária de coisa imóvel e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da Alienação Fiduciária de Imóveis"
+],
 "temas": {
 "revogado": "art3_par1u"
 }
@@ -13866,9 +14223,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [
 "Lei de Crimes Ambientais",
-"Lei dos Crimes Ambientais",
-"Lei 9.605",
-"Lei 9.605/1998"
+"Lei dos Crimes Ambientais"
 ],
 "temas": {
 "advertencia": "",
@@ -13954,7 +14309,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1999,
 "ementa": "Regula o processo administrativo no âmbito da Administração Pública Federal.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Processo Administrativo Federal"
+],
 "temas": {
 "delegacao-competencia": "",
 "impedimento-suspeicao": "",
@@ -13978,7 +14335,10 @@ window.CATALOGO_NORMAS = [
 "ano": 1999,
 "ementa": "Dispõe sobre a educação ambiental, institui a Política Nacional de Educação Ambiental e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Política Nacional de Educação Ambiental",
+"PNEA"
+],
 "temas": {
 "biodiversidade": "",
 "comunidade-tradicional": "",
@@ -14021,7 +14381,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1999,
 "ementa": "Institui o Estatuto da Microempresa e da Empresa de Pequeno Porte, dispondo sobre o tratamento jurídico diferenciado, simplificado e favorecido previsto nos arts. 170 e 179 da Constituição Federal.",
 "situacao": "revogada",
-"apelidos": [],
+"apelidos": [
+"Antigo Estatuto da Microempresa"
+],
 "temas": {}
 },
 {
@@ -14045,7 +14407,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1999,
 "ementa": "Dispõe sobre o processo e julgamento da ação direta de inconstitucionalidade e da ação declaratória de constitucionalidade perante o Supremo Tribunal Federal.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei da ADI e da ADC"
+],
 "temas": {}
 },
 {
@@ -14071,7 +14435,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2000,
 "ementa": "Dispõe sobre a prevenção, o controle e a fiscalização da poluição causada por lançamento de óleo e outras substâncias nocivas ou perigosas em águas sob jurisdição nacional e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Lei do Óleo"
+],
 "temas": {
 "marpol 73/78": "art2_cpt_inc1",
 "clc/69": "art2_cpt_inc2",
@@ -14153,10 +14519,9 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o art. 225, § 1º, incisos I, II, III e VII da Constituição Federal, institui o Sistema Nacional de Unidades de Conservação da Natureza e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [
+"Sistema Nacional de Unidades de Conservação",
 "SNUC",
-"Lei do SNUC",
-"Lei 9.985",
-"Lei 9.985/2000"
+"Lei do SNUC"
 ],
 "temas": {
 "biodiversidade": "",
@@ -18933,11 +19298,7 @@ window.CATALOGO_NORMAS = [
 "ano": 2006,
 "ementa": "Aprova e determina o cumprimento da Instrução Normativa 003/2006 – DIRAM/IAP, que estabelece critérios, procedimentos, trâmite administrativo, níveis de competência e premissas para o licenciamento ambiental de empreendimentos de serviços de saúde (ementa do conversor, montada com o art. 1º e a ementa da IN; a Portaria não tem ementa própria).",
 "situacao": "vigente",
-"apelidos": [
-"IN 003/2006 – DIRAM/IAP",
-"Instrução Normativa IAP 003/2006",
-"Portaria IAP 026/2006"
-],
+"apelidos": [],
 "temas": {
 "automonitoramento": "",
 "casos-omissos": "",
@@ -23438,11 +23799,7 @@ window.CATALOGO_NORMAS = [
 "ano": 2020,
 "ementa": "Normatiza os procedimentos para o cadastramento de agricultores familiares e de membros de povos e comunidades tradicionais produtores de Produtos Florestais Não Madeireiros (PFNM), em especial de erva-mate, e a declaração de raleio por meio de DLAE (ementa do conversor, montada com os arts. 1º e 3º; o texto do SIA não traz ementa).",
 "situacao": "vigente",
-"apelidos": [
-"Portaria IAT 354/2020",
-"Cadastro de Silvicultor Familiar de Erva-Mate",
-"Declaração de Corte e Raleio para Manejo Florestal de Baixo Impacto Ambiental"
-],
+"apelidos": [],
 "temas": {
 "agricultura-familiar": "",
 "app": "",
@@ -24164,7 +24521,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2021,
 "ementa": "Altera o Anexo XX da Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017, para dispor sobre os procedimentos de controle e de vigilância da qualidade da água para consumo humano e seu padrão de potabilidade",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Portaria de Potabilidade"
+],
 "temas": {
 "potabilidade": "",
 "padrao-qualidade": "",
@@ -25178,7 +25537,9 @@ window.CATALOGO_NORMAS = [
 "ano": 2009,
 "ementa": "Aprova o Plano Estadual de Recursos Hídricos e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Plano Estadual de Recursos Hídricos"
+],
 "temas": {
 "evento-hidrologico-critico": "",
 "monitoramento": "",
@@ -25574,7 +25935,9 @@ window.CATALOGO_NORMAS = [
 "ano": 1990,
 "ementa": "Dispõe sobre o Programa Nacional de Educação e Controle da Poluição Sonora – <<SILÊNCIO>>.",
 "situacao": "vigente",
-"apelidos": [],
+"apelidos": [
+"Programa Silêncio"
+],
 "temas": {
 "poluicao-sonora": "",
 "educacao-ambiental": ""
@@ -26591,10 +26954,7 @@ window.CATALOGO_NORMAS = [
 "ano": 2008,
 "ementa": "Dispõe sobre a classificação e diretrizes ambientais para o enquadramento das águas subterrâneas e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [
-"Enquadramento das águas subterrâneas",
-"CONAMA 396"
-],
+"apelidos": [],
 "temas": {
 "agua-subterranea": "",
 "area-protecao-aquifero": "",
@@ -26926,10 +27286,7 @@ window.CATALOGO_NORMAS = [
 "ano": 2009,
 "ementa": "Dispõe sobre a prevenção à degradação ambiental causada por pneus inservíveis e sua destinação ambientalmente adequada, e dá outras providências.",
 "situacao": "vigente",
-"apelidos": [
-"Pneus inservíveis",
-"CONAMA 416"
-],
+"apelidos": [],
 "temas": {
 "armazenamento-residuo": "",
 "ctf": "",
@@ -27707,10 +28064,7 @@ window.CATALOGO_NORMAS = [
 "ano": 2024,
 "ementa": "Estabelece padrões nacionais de qualidade do ar e fornece diretrizes para sua aplicação.",
 "situacao": "vigente",
-"apelidos": [
-"Padrões nacionais de qualidade do ar",
-"CONAMA 506"
-],
+"apelidos": [],
 "temas": {
 "episodio-critico": "",
 "guia-tecnico": "",
@@ -27743,9 +28097,8 @@ window.CATALOGO_NORMAS = [
 "ementa": "Reestrutura o Programa Nacional de Controle da Qualidade do Ar.",
 "situacao": "vigente",
 "apelidos": [
-"Pronar",
 "Programa Nacional de Controle da Qualidade do Ar",
-"CONAMA 513"
+"Pronar"
 ],
 "temas": {
 "emissao-atmosferica": "",
@@ -27791,10 +28144,7 @@ window.CATALOGO_NORMAS = [
 "ano": 2026,
 "ementa": "Estabelece restrições ao uso de determinadas substâncias perigosas em equipamentos eletroeletrônicos comercializados no território nacional.",
 "situacao": "vigente",
-"apelidos": [
-"Restrição de substâncias perigosas em equipamentos eletroeletrônicos",
-"CONAMA 516"
-],
+"apelidos": [],
 "temas": {
 "chumbo": "",
 "eletroeletronico": "",
@@ -27837,10 +28187,7 @@ window.CATALOGO_NORMAS = [
 "ano": 2026,
 "ementa": "Dispõe sobre normas e critérios para o licenciamento ambiental da aquicultura.",
 "situacao": "vigente",
-"apelidos": [
-"Licenciamento ambiental da aquicultura",
-"CONAMA 517"
-],
+"apelidos": [],
 "temas": {
 "aquicultura": "",
 "dominio-uniao": "",
@@ -27867,11 +28214,7 @@ window.CATALOGO_NORMAS = [
 "ano": 2026,
 "ementa": "Dispõe sobre condições, parâmetros, padrões e diretrizes para a gestão do lançamento de efluentes em corpos de água receptores; altera a Resolução nº 357, de 17 de março de 2005, e revoga a Resolução Conama nº 430, de 13 de maio de 2011.",
 "situacao": "vigente",
-"apelidos": [
-"Lançamento de efluentes",
-"Padrões de lançamento de efluentes",
-"CONAMA 520"
-],
+"apelidos": [],
 "temas": {
 "agua-reuso": "",
 "automonitoramento": "",

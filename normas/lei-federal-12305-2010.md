@@ -12,6 +12,7 @@ vigencia: na data da publicação (arts. 16 e 18 dois anos após a publicação,
 orgao: Presidência da República
 ementa: "Institui a Política Nacional de Resíduos Sólidos; altera a Lei nº 9.605, de 12 de fevereiro de 1998; e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Política Nacional de Resíduos Sólidos", "PNRS"]
 texto: compilado (atualizado até a Lei nº 15.088/2025)
 regulamenta: []
 regulamentado_por: ["[[decreto-federal-10388-2020]]", "[[decreto-federal-10936-2022]]", "[[decreto-federal-12688-2025]]"]

@@ -8,6 +8,7 @@ ano: 2023
 data_assinatura: 2023-07-20
 ementa: "Institui o Programa de Aquisição de Alimentos (PAA) e o Programa Cozinha Solidária; altera as Leis nºs 12.512, de 14 de outubro de 2011, e 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos); e revoga dispositivos das Leis nºs 11.718, de 20 de junho de 2008, 11.775, de 17 de setembro de 2008, 12.512, de 14 de outubro de 2011, e 14.284, de 29 de dezembro de 2021."
 situacao: vigente
+nomes_alternativos: ["Programa de Aquisição de Alimentos", "PAA"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

@@ -8,6 +8,7 @@ ano: 1986
 data_assinatura: 1986-12-19
 ementa: "Dispõe sobre o Código Brasileiro de Aeronáutica."
 situacao: vigente
+nomes_alternativos: ["Código Brasileiro de Aeronáutica", "CBA"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

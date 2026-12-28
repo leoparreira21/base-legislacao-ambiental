@@ -9,6 +9,7 @@ data_assinatura: 2007-01-05
 orgao: Presidência da República
 ementa: "Estabelece as diretrizes nacionais para o saneamento básico; cria o Comitê Interministerial de Saneamento Básico; altera as Leis nºs 6.766, de 19 de dezembro de 1979, 8.666, de 21 de junho de 1993, e 8.987, de 13 de fevereiro de 1995; e revoga a Lei nº 6.528, de 11 de maio de 1978."
 situacao: vigente
+nomes_alternativos: ["Lei do Saneamento Básico", "Marco Legal do Saneamento"]
 texto: compilado (atualizado até a Lei nº 15.112/2025, a mais recente anotada no PDF)
 regulamenta: []
 regulamentado_por: []

@@ -8,6 +8,7 @@ ano: 2015
 data_assinatura: 2015-01-12
 ementa: "Institui o Estatuto da Metrópole, altera a Lei nº 10.257, de 10 de julho de 2001, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Estatuto da Metrópole"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

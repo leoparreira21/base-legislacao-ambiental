@@ -8,6 +8,7 @@ ano: 2002
 data_assinatura: 2002-07-17
 ementa: "Institui, no âmbito da União, Estados, Distrito Federal e Municípios, nos termos do art. 37, inciso XXI, da Constituição Federal, modalidade de licitação denominada pregão, para aquisição de bens e serviços comuns, e dá outras providências."
 situacao: revogada
+nomes_alternativos: ["Lei do Pregão"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

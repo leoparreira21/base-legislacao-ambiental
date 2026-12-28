@@ -12,8 +12,8 @@ vigencia: "na data da publicação (art. 51)"
 orgao: Presidência da República
 ementa: "Dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei da Mata Atlântica"]
 texto: "compilado (atualizado até a Lei nº 15.190/2025, conforme as anotações do Planalto); sem as redações anteriores"
-nomes_alternativos: ["Lei da Mata Atlântica", "Lei 11.428", "Lei 11.428/2006"]
 aplicacao: "Regime jurídico da conservação, proteção, regeneração e utilização do Bioma Mata Atlântica (Floresta Ombrófila Mista, ou Mata de Araucárias, entre outras formações): definições (art. 3º), regime geral (arts. 8º a 13), regime especial por estágio de regeneração (arts. 20 a 32), incentivos e Fundo de Restauração (arts. 33 a 41) e penalidades (arts. 42 a 44, com o art. 43 acrescentando o art. 38-A à Lei 9.605/1998). A supressão de vegetação primária e secundária em estágio avançado ou médio fica sujeita às vedações do art. 11 e às hipóteses de utilidade pública e interesse social."
 regulamenta: ["[[constituicao-federal-1988]]"]
 regulamentado_por: ["[[decreto-federal-6660-2008]]"]

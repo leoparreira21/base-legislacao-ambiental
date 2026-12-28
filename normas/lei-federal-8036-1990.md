@@ -8,6 +8,7 @@ ano: 1990
 data_assinatura: 1990-05-11
 ementa: "Dispõe sobre o Fundo de Garantia do Tempo de Serviço e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do FGTS"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

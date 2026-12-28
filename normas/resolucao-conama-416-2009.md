@@ -11,7 +11,6 @@ data_publicacao: 2009-10-01
 publicacao: "Diário Oficial da União nº 188, de 01/10/2009, páginas 64-65"
 ementa: "Dispõe sobre a prevenção à degradação ambiental causada por pneus inservíveis e sua destinação ambientalmente adequada, e dá outras providências."
 situacao: vigente
-nomes_alternativos: ["Pneus inservíveis", "CONAMA 416"]
 regulamenta: []
 altera: []
 alterado_por: []

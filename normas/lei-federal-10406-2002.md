@@ -8,6 +8,7 @@ ano: 2002
 data_assinatura: 2002-01-10
 ementa: "Institui o Código Civil."
 situacao: vigente
+nomes_alternativos: ["Código Civil"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

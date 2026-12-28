@@ -12,8 +12,8 @@ publicacao: "Diário Oficial da União nº 67, de 09/04/2026, Seção 1, página
 vigencia: "na data da publicação (art. 36); prazos de 6 a 36 meses para atos do MMA e dos órgãos estaduais, contados da entrada em vigor ou de atos anteriores (arts. 11, 14, 15, 17, 18, 19, 20, 21 e 30)"
 ementa: "Reestrutura o Programa Nacional de Controle da Qualidade do Ar."
 situacao: vigente
+nomes_alternativos: ["Programa Nacional de Controle da Qualidade do Ar", "Pronar"]
 natureza: "reestruturação do Pronar (instrumentos, redes de monitoramento, inventários, planos de gestão, licenciamento de fontes de emissão atmosférica); revoga a Resolução CONAMA 5/1989 e, em parte, a 491/2018"
-nomes_alternativos: ["Pronar", "Programa Nacional de Controle da Qualidade do Ar", "CONAMA 513"]
 regulamenta: []
 altera: ["[[resolucao-conama-491-2018]]"]
 alterado_por: []

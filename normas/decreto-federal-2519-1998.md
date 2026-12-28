@@ -8,6 +8,7 @@ ano: 1998
 data_assinatura: 1998-03-16
 ementa: "PROMULGA A CONVENÇÃO SOBRE DIVERSIDADE BIOLOGICA, ASSINADA NO RIO DE JANEIRO, EM 05 DE JUNHO DE 1992."
 situacao: vigente
+nomes_alternativos: ["Convenção sobre Diversidade Biológica", "CDB"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

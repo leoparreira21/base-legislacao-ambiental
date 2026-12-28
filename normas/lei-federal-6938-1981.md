@@ -12,8 +12,8 @@ vigencia: na data da publicação
 orgao: Presidência da República
 ementa: "Dispõe sobre a Política Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Política Nacional do Meio Ambiente", "PNMA"]
 texto: "compilado (atualizado até a Lei nº 15.512/2026, conforme as anotações do Planalto); sem as redações anteriores"
-nomes_alternativos: ["Política Nacional do Meio Ambiente", "PNMA", "Lei da PNMA"]
 regulamenta: ["[[constituicao-federal-1988]]"]
 regulamentado_por: ["[[decreto-federal-99274-1990]]", "[[instrucao-normativa-ibama-12-2021]]", "[[instrucao-normativa-ibama-13-2021]]"]
 altera: []

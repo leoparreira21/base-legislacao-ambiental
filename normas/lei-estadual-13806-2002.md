@@ -12,6 +12,7 @@ publicacao: "Publicado no Diário Oficial no. 6327 de 1 de Outubro de 2002"
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Dispõe sobre as atividades pertinentes ao controle da poluição atmosférica, padrões e gestão da qualidade do ar, conforme especifica e adota outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei Estadual da Qualidade do Ar"]
 texto: "compilado conforme as anotações do portal Legislação Estadual do Paraná; sem as redações anteriores e sem o texto dos dispositivos revogados"
 regulamenta: []
 altera: []

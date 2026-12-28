@@ -12,6 +12,7 @@ publicacao: "Publicado no Diário Oficial no. 6148 de 14 de Janeiro de 2002"
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Dispõe sobre Auditoria Ambiental Compulsória e adota outras providências."
 situacao: revogada
+nomes_alternativos: ["Lei da Auditoria Ambiental Compulsória"]
 regulamenta: []
 regulamentado_por: ["[[decreto-estadual-2076-2003]]"]
 altera: []

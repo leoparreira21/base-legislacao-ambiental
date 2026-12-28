@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 09/12/1977
 vigencia: na data da publicação (art. 20)
 orgao: Presidência da República
 ementa: "Institui a \"Anotação de Responsabilidade Técnica\" na prestação de serviços de engenharia, de arquitetura e agronomia; autoriza a criação, pelo Conselho Federal de Engenharia, Arquitetura e Agronomia - CONFEA, de uma Mútua de Assistência Profissional; e dá outras providências."
-apelido: Lei da ART (Anotação de Responsabilidade Técnica)
 situacao: vigente
+nomes_alternativos: ["Lei da ART (Anotação de Responsabilidade Técnica)"]
 texto: compilado (sem alterações anotadas no corpo)
 regulamenta: []
 regulamentado_por: []

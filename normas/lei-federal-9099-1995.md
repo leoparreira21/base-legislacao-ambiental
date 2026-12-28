@@ -8,6 +8,7 @@ ano: 1995
 data_assinatura: 1995-09-26
 ementa: "Dispõe sobre os Juizados Especiais Cíveis e Criminais e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei dos Juizados Especiais"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

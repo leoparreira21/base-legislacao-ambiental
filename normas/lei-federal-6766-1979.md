@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 20/12/1979
 vigencia: na data da publicação (art. 54)
 orgao: Presidência da República
 ementa: "Dispõe sobre o Parcelamento do Solo Urbano e dá outras Providências."
-apelido: Lei do Parcelamento do Solo Urbano (Lei Lehmann)
 situacao: vigente
+nomes_alternativos: ["Lei do Parcelamento do Solo Urbano", "Lei Lehmann"]
 texto: compilado
 regulamenta: []
 regulamentado_por: []

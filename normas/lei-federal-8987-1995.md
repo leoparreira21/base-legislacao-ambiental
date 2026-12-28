@@ -8,6 +8,7 @@ ano: 1995
 data_assinatura: 1995-02-13
 ementa: "Dispõe sobre o regime de concessão e permissão da prestação de serviços públicos previsto no art. 175 da Constituição Federal, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Concessões"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

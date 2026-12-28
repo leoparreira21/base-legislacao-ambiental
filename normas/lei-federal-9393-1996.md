@@ -8,6 +8,7 @@ ano: 1996
 data_assinatura: 1996-12-19
 ementa: "Dispõe sobre o Imposto sobre a Propriedade Territorial Rural - ITR, sobre pagamento da dívida representada por Títulos da Dívida Agrária e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do ITR"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

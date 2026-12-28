@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 17/03/2015
 vigencia: 1 (um) ano após a publicação (art. 1.045)
 orgao: Presidência da República
 ementa: "Código de Processo Civil."
-apelido: Código de Processo Civil (CPC/2015)
 situacao: vigente
+nomes_alternativos: ["Código de Processo Civil", "CPC/2015"]
 texto: compilado (atualizado até a mais recente alteração anotada no PDF)
 regulamenta: []
 regulamentado_por: []

@@ -12,6 +12,7 @@ publicacao: "Publicado no Diário Oficial Nº 4770 de 03/06/1996"
 orgao: Governo do Estado do Paraná
 ementa: "Institui o Sistema Estadual de Reposição Florestal Obrigatória - SERFLOR."
 situacao: vigente
+nomes_alternativos: ["Sistema Estadual de Reposição Florestal Obrigatória", "SERFLOR"]
 regulamenta: []
 altera: []
 alterado_por: []

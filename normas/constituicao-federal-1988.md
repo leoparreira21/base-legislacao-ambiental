@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 05/10/1988
 vigencia: na data da promulgação
 orgao: Assembleia Nacional Constituinte
 ementa: "Constituição da República Federativa do Brasil (sem ementa no original)."
-apelido: CF/88; Constituição Federal
 situacao: vigente
+nomes_alternativos: ["Constituição Cidadã", "CF/88"]
 texto: compilado (atualizado até a mais recente emenda anotada no PDF)
 regulamenta: []
 regulamentado_por: ["[[lei-complementar-federal-140-2011]]", "[[lei-federal-10257-2001]]", "[[lei-federal-11428-2006]]", "[[lei-federal-15190-2025]]", "[[lei-federal-6938-1981]]", "[[lei-federal-8666-1993]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9985-2000]]"]

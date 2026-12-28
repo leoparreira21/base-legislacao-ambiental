@@ -10,6 +10,7 @@ data_assinatura: 1999-01-22
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "ESTABELECE PRINCÍPIOS, PROCEDIMENTOS, NORMAS E CRITÉRIOS REFERENTES A GERAÇÃO, ACONDICIONAMENTO, ARMAZENAMENTO, COLETA, TRANSPORTE, TRATAMENTO E DESTINAÇÃO FINAL DOS RESÍDUOS SÓLIDOS NO ESTADO DO PARANÁ, VISANDO CONTROLE DA POLUIÇÃO, DA CONTAMINAÇÃO E A MINIMIZAÇÃO DE SEUS IMPACTOS AMBIENTAIS E ADOTA OUTRAS PROVIDÊNCIAS."
 situacao: vigente
+nomes_alternativos: ["Lei Estadual de Resíduos Sólidos"]
 vigencia: "na data da publicação (art. 24)"
 texto: "compilado (atualizado até a Lei Estadual nº 15.862/2008, conforme as anotações do portal LeisEstaduais.com.br); sem as redações anteriores"
 regulamenta: []

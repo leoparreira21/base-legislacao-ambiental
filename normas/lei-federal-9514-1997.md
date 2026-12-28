@@ -8,6 +8,7 @@ ano: 1997
 data_assinatura: 1997-11-20
 ementa: "Dispõe sobre o Sistema de Financiamento Imobiliário, institui a alienação fiduciária de coisa imóvel e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei da Alienação Fiduciária de Imóveis"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

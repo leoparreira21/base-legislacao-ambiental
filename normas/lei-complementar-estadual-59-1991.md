@@ -11,6 +11,7 @@ data_publicacao: 1991-10-01
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Dispõe sobre a repartição do ICMS, a que alude o art. 2º da Lei nº 9.491, de 21 de dezembro de 1990, aos municípios com mananciais de abastecimento e unidades de conservação ambiental."
 situacao: revogada
+nomes_alternativos: ["Lei do ICMS Ecológico"]
 texto: "compilado até a revogação (redações da Lei Complementar 67/1993 e da Lei 20.070/2019); o SIA traz o texto original"
 regulamenta: []
 altera: ["[[lei-estadual-9491-1990]]"]

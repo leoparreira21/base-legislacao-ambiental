@@ -8,6 +8,7 @@ ano: 2000
 data_assinatura: 2000-05-04
 ementa: "Estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Responsabilidade Fiscal", "LRF"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

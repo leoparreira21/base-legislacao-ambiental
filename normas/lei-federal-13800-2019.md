@@ -8,6 +8,7 @@ ano: 2019
 data_assinatura: 2019-01-04
 ementa: "Autoriza a administração pública a firmar instrumentos de parceria e termos de execução de programas, projetos e demais finalidades de interesse público com organizações gestoras de fundos patrimoniais; altera as Leis nºs 9.249 e 9.250, de 26 de dezembro de 1995, 9.532, de 10 de dezembro de 1997, e 12.114 de 9 de dezembro de 2009; e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei dos Fundos Patrimoniais"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

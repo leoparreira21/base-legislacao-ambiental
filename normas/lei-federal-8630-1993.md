@@ -8,6 +8,7 @@ ano: 1993
 data_assinatura: 1993-02-25
 ementa: "Dispõe sobre o regime jurídico da exploração dos portos organizados e das instalações portuárias e dá outras providências."
 situacao: revogada
+nomes_alternativos: ["Antiga Lei dos Portos"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

@@ -12,6 +12,7 @@ publicacao: "Diário Oficial do Estado nº 3919, de 29/12/1992"
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Institui a Taxa Ambiental e adota outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei da Taxa Ambiental"]
 vigencia: "na data da publicação (art. 7º); incisos I e II do art. 4º revogados pela Lei 15.431/2007"
 texto: "compilado (atualizado até a Lei Estadual nº 15.431/2007, conforme as anotações do portal Legislação Estadual do Paraná); sem as redações anteriores e sem o texto dos dispositivos revogados"
 aplicacao: "Lei da Taxa Ambiental do Paraná: fato gerador (poder de polícia ou serviço público prestado pelo IAP), base de cálculo em UPF/PR, momento do pagamento, isenção dos imóveis rurais de até 30 hectares com atividades de pequeno porte e baixo impacto, em todas as modalidades de licença (art. 4º), destino dos recursos ao IAP e Tabelas I a IV (coeficientes das licenças prévia, de instalação e de operação por porte do empreendimento, inspeção florestal por área e distância, fórmula das análises e vistorias de projetos, EIA/RIMA e declarações de impacto, certidão negativa de débitos ambientais e demais atos)."

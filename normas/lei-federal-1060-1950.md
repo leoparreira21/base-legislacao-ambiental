@@ -8,6 +8,7 @@ ano: 1950
 data_assinatura: 1950-02-05
 ementa: "Estabelece normas para a concessão de assistência judiciária aos necessitados."
 situacao: vigente
+nomes_alternativos: ["Lei da Assistência Judiciária Gratuita"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

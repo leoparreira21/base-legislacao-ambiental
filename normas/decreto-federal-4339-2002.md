@@ -8,6 +8,7 @@ ano: 2002
 data_assinatura: 2002-08-22
 ementa: "INSTITUI PRINCIPIOS E DIRETRIZES PARA A IMPLEMENTAÇÃO DA POLITICA NACIONAL DA BIODIVERSIDADE."
 situacao: vigente
+nomes_alternativos: ["Política Nacional da Biodiversidade"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

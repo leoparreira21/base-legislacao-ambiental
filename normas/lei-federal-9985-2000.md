@@ -12,8 +12,8 @@ vigencia: "na data da publicação (art. 60)"
 orgao: Presidência da República
 ementa: "Regulamenta o art. 225, § 1º, incisos I, II, III e VII da Constituição Federal, institui o Sistema Nacional de Unidades de Conservação da Natureza e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Sistema Nacional de Unidades de Conservação", "SNUC", "Lei do SNUC"]
 texto: "compilado (atualizado até a Lei nº 15.190/2025, conforme as anotações do Planalto); sem as redações anteriores"
-nomes_alternativos: ["SNUC", "Lei do SNUC", "Lei 9.985", "Lei 9.985/2000"]
 aplicacao: "Institui o Sistema Nacional de Unidades de Conservação da Natureza (SNUC): definições (art. 2º), objetivos e diretrizes (arts. 4º e 5º), categorias de unidades de conservação de proteção integral e de uso sustentável (arts. 7º a 21), criação, implantação e gestão (arts. 22 a 36, com plano de manejo, zona de amortecimento, corredores ecológicos e compensação ambiental no art. 36), incentivos e penalidades (arts. 37 a 40-A) e reservas da biosfera (arts. 41 a 45). O art. 36 liga o licenciamento de empreendimentos com EIA/Rima à compensação ambiental e às unidades afetadas."
 regulamenta: ["[[constituicao-federal-1988]]"]
 regulamentado_por: []

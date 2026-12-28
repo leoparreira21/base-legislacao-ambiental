@@ -8,6 +8,7 @@ ano: 1940
 data_assinatura: 1940-12-07
 ementa: "Código Penal."
 situacao: vigente
+nomes_alternativos: ["Código Penal"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

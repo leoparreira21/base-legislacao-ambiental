@@ -8,6 +8,7 @@ ano: 1996
 data_assinatura: 1996-09-23
 ementa: "Dispõe sobre a arbitragem."
 situacao: vigente
+nomes_alternativos: ["Lei de Arbitragem"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

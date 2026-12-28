@@ -13,7 +13,6 @@ vigencia: "na data da publicação (art. 12); padrões em etapas (art. 4º): PI-
 ementa: "Estabelece padrões nacionais de qualidade do ar e fornece diretrizes para sua aplicação."
 situacao: vigente
 natureza: "padrões de qualidade do ar ambiente (concentração de poluentes na atmosfera), não limites de emissão de fontes; revoga parcialmente as Resoluções CONAMA 491/2018 e 5/1989 (art. 11)"
-nomes_alternativos: ["Padrões nacionais de qualidade do ar", "CONAMA 506"]
 regulamenta: []
 altera: ["[[resolucao-conama-491-2018]]", "[[resolucao-conama-5-1989]]"]
 alterado_por: []

@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 16/09/1965 (retificado em 28/09/1965)
 vigencia: 120 dias após a publicação (art. 50); revogada pela Lei nº 12.651/2012
 orgao: Presidência da República
 ementa: "Institui o novo Código Florestal."
-apelido: Código Florestal de 1965 (revogado)
 situacao: revogada
+nomes_alternativos: ["Antigo Código Florestal", "Código Florestal de 1965"]
 texto: "compilado até a revogação (última alteração anotada: Lei nº 11.934/2009)"
 regulamenta: []
 regulamentado_por: ["[[resolucao-conama-303-2002]]"]

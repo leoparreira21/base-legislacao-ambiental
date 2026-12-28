@@ -8,6 +8,7 @@ ano: 2021
 data_assinatura: 2021-01-12
 ementa: "Institui o Programa Casa Verde e Amarela; altera as Leis n°s 8.036, de 11 de maio de 1990, 8.100, de 5 de dezembro de 1990, 8.677, de 13 de julho de 1993, 11.124, de 16 de junho de 2005, 11.977, de 7 de julho de 2009, 12.024, de 27 de agosto de 2009, 13.465, de 11 de julho de 2017, e 6.766, de 19 de dezembro de 1979; e revoga a Lei nº 13.439, de 27 de abril de 2017."
 situacao: vigente
+nomes_alternativos: ["Lei do Programa Casa Verde e Amarela"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

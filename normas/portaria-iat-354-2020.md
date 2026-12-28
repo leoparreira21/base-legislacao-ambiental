@@ -12,7 +12,6 @@ ementa: "Normatiza os procedimentos para o cadastramento de agricultores familia
 situacao: vigente
 aplicacao: "Raleio (corte seletivo para ajustar sombreamento e luminosidade) em florestas nativas manejadas para erva-mate e outros PFNM, por agricultor familiar ou comunidade tradicional, com imóvel no CAR: declaração ao IAT por DLAE no SGA, dentro dos limites do art. 3º, e cadastro prévio do silvicultor (arts. 4º a 6º)."
 atividades: [manejo-florestal, erva-mate, pfnm]
-nomes_alternativos: ["Portaria IAT 354/2020", "Cadastro de Silvicultor Familiar de Erva-Mate", "Declaração de Corte e Raleio para Manejo Florestal de Baixo Impacto Ambiental"]
 regulamenta: []
 altera: []
 alterado_por: []

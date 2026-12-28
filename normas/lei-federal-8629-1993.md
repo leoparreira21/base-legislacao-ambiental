@@ -8,6 +8,7 @@ ano: 1993
 data_assinatura: 1993-02-25
 ementa: "Dispõe sobre a regulamentação dos dispositivos constitucionais relativos à reforma agrária, previstos no Capítulo III, Título VII, da Constituição Federal."
 situacao: vigente
+nomes_alternativos: ["Lei da Reforma Agrária"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

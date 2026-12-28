@@ -8,6 +8,7 @@ ano: 1943
 data_assinatura: 1943-05-01
 ementa: "Aprova a Consolidação das Leis do Trabalho."
 situacao: vigente
+nomes_alternativos: ["Consolidação das Leis do Trabalho", "CLT"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

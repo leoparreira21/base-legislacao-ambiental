@@ -8,6 +8,7 @@ ano: 1976
 data_assinatura: 1976-12-07
 ementa: "Dispõe sobre o mercado de valores mobiliários e cria a Comissão de Valores Mobiliários."
 situacao: vigente
+nomes_alternativos: ["Lei da Comissão de Valores Mobiliários"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

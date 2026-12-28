@@ -8,6 +8,7 @@ ano: 2016
 data_assinatura: 2016-05-16
 ementa: "Dispõe sobre os contratos de integração, obrigações e responsabilidades nas relações contratuais entre produtores integrados e integradores, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei da Integração"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

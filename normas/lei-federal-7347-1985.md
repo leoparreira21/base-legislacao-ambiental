@@ -8,6 +8,7 @@ ano: 1985
 data_assinatura: 1985-07-24
 ementa: "Disciplina a ação civil pública de responsabilidade por danos causados ao meio ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico (VETADO) e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei da Ação Civil Pública"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

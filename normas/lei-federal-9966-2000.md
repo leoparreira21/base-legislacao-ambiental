@@ -8,6 +8,7 @@ ano: 2000
 data_assinatura: 2000-04-28
 ementa: "Dispõe sobre a prevenção, o controle e a fiscalização da poluição causada por lançamento de óleo e outras substâncias nocivas ou perigosas em águas sob jurisdição nacional e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do Óleo"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

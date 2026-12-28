@@ -11,6 +11,7 @@ data_assinatura: 2009-12-09
 vigencia: na data da publicação
 ementa: "Aprova o Plano Estadual de Recursos Hídricos e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Plano Estadual de Recursos Hídricos"]
 regulamenta: []
 regulamentado_por: []
 altera: []

@@ -12,8 +12,8 @@ vigencia: "na data da publicação (art. 10)"
 orgao: Presidência da República
 ementa: "Dispõe sobre o licenciamento ambiental especial, para a consecução eficiente e eficaz de atividades e de empreendimentos estratégicos, nos termos que especifica; e altera as Leis nºs 15.190, de 8 de agosto de 2025, e 13.116, de 20 de abril de 2015."
 situacao: vigente
+nomes_alternativos: ["Lei do Licenciamento Ambiental Especial"]
 texto: "texto original publicado (a norma não tem anotações de alteração no PDF)"
-nomes_alternativos: ["Lei do Licenciamento Ambiental Especial", "Lei 15.300", "Lei 15.300/2025"]
 aplicacao: "Licenciamento ambiental especial (LAE) de atividades e empreendimentos estratégicos definidos em decreto: definição da LAE (art. 2º), procedimento e prioridade (arts. 3º e 4º), prazo de 12 meses (art. 5º) e obras estratégicas de reconstrução e repavimentação de rodovias (art. 6º). Altera a Lei 15.190/2025 (arts. 3º, 8º, 22, 33 e 36), revoga o inciso III do art. 22 da Lei 15.190 e acrescenta o § 15 ao art. 7º da Lei 13.116/2015. No Paraná, a LAE do texto federal foi tratada como equivalente provável da Autorização Ambiental (AA), tag #autorizacao-ambiental (ver a seção de correspondência)."
 regulamenta: []
 regulamentado_por: []

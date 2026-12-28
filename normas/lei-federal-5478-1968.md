@@ -8,6 +8,7 @@ ano: 1968
 data_assinatura: 1968-07-25
 ementa: "Dispõe sobre ação de alimentos e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Alimentos"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

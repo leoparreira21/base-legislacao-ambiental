@@ -12,8 +12,8 @@ vigencia: "após decorridos 180 dias da publicação oficial (art. 67); contagem
 orgao: Presidência da República
 ementa: "Dispõe sobre o licenciamento ambiental; regulamenta o inciso IV do § 1º do art. 225 da Constituição Federal; altera as Leis nºs 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais), 9.985, de 18 de julho de 2000, e 6.938, de 31 de agosto de 1981; revoga dispositivos das Leis nºs 7.661, de 16 de maio de 1988, e 11.428, de 22 de dezembro de 2006; e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei Geral do Licenciamento Ambiental", "LGLA"]
 texto: "compilado (atualizado até a Lei nº 15.300/2025, conforme as anotações do Planalto), com o texto das partes vetadas promulgadas em 05/12/2025 aplicado no lugar do texto vetado; sem as redações anteriores"
-nomes_alternativos: ["Lei Geral do Licenciamento Ambiental", "LGLA", "Lei 15.190", "Lei 15.190/2025"]
 aplicacao: "Norma geral e transversal do licenciamento ambiental para todos os entes do Sisnama (observada a LC 140/2011): definições (art. 3º), tipos de licença (LP, LI, LO, LAU, LAC, LOC, LAE) e prazos de validade (arts. 5º a 7º), atividades não sujeitas a licenciamento (arts. 8º a 11), condicionantes (art. 14), procedimentos trifásico, bifásico, em fase única, por adesão e compromisso, especial e corretivo (arts. 18 a 27), EIA/Rima e demais estudos (arts. 28 a 34), informação, publicidade e participação pública (arts. 35 a 41), participação das autoridades envolvidas e anexo de distâncias (arts. 42 a 46), prazos administrativos (arts. 47 a 52) e despesas (art. 53). Altera as Leis 6.938/1981, 9.605/1998 e 9.985/2000. No Paraná: LAU = LAS; LOC = LO-R ou LAS-R; LAE = (provavelmente) Autorização Ambiental, AA, que o Paraná não emite como tal (ver a seção de correspondência)."
 regulamenta: ["[[constituicao-federal-1988]]"]
 regulamentado_por: []
