@@ -8,6 +8,7 @@ ano: 2024
 data_assinatura: 2024-05-02
 ementa: "Institui a Política Nacional de Qualidade do Ar."
 situacao: vigente
+nomes_alternativos: ["Política Nacional de Qualidade do Ar"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

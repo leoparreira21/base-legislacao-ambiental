@@ -8,6 +8,7 @@ ano: 2007
 data_assinatura: 2007-02-07
 ementa: "INSTITUI A POLITICA NACIONAL DE DESENVOLVIMENTO SUSTENTAVEL DOS POVOS E COMUNIDADES TRADICIONAIS."
 situacao: vigente
+nomes_alternativos: ["Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais", "PNPCT"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 01/02/1999 (retificado em 11/03/1999)
 vigencia: na data da publicação (art. 70)
 orgao: Presidência da República
 ementa: "Regula o processo administrativo no âmbito da Administração Pública Federal."
-apelido: Lei do Processo Administrativo Federal
 situacao: vigente
+nomes_alternativos: ["Lei do Processo Administrativo Federal"]
 texto: "compilado (última alteração anotada: Lei nº 14.210/2021)"
 regulamenta: []
 regulamentado_por: []

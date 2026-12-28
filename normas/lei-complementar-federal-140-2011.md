@@ -12,7 +12,7 @@ vigencia: "na data da publicação (art. 22)"
 orgao: Presidência da República
 ementa: "Fixa normas, nos termos dos incisos III, VI e VII do caput e do parágrafo único do art. 23 da Constituição Federal, para a cooperação entre a União, os Estados, o Distrito Federal e os Municípios nas ações administrativas decorrentes do exercício da competência comum relativas à proteção das paisagens naturais notáveis, à proteção do meio ambiente, ao combate à poluição em qualquer de suas formas e à preservação das florestas, da fauna e da flora; e altera a Lei nº 6.938, de 31 de agosto de 1981."
 situacao: vigente
-nomes_alternativos: ["LC 140", "Lei Complementar 140/2011", "Lei de Cooperação Federativa em Matéria Ambiental"]
+nomes_alternativos: ["Lei de Cooperação Federativa em Matéria Ambiental", "LC 140"]
 aplicacao: "Norma transversal de repartição de competências ambientais: define licenciamento ambiental, atuação supletiva e subsidiária (art. 2º), instrumentos de cooperação e delegação (arts. 4º e 5º), as ações administrativas da União (art. 7º), dos Estados (art. 8º), dos Municípios (art. 9º) e do Distrito Federal (art. 10), o licenciamento por um único ente (art. 13), prazos e competência supletiva (arts. 14 e 15) e a atribuição para lavrar auto de infração (art. 17). O art. 20 dá nova redação ao art. 10 da Lei 6.938/1981."
 regulamenta: ["[[constituicao-federal-1988]]"]
 regulamentado_por: ["[[decreto-federal-8437-2015]]"]

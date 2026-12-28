@@ -8,6 +8,7 @@ ano: 2023
 data_assinatura: 2023-12-20
 ementa: "Altera o Sistema Tributário Nacional."
 situacao: vigente
+nomes_alternativos: ["Reforma Tributária"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

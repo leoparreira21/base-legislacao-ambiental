@@ -12,6 +12,7 @@ publicacao: "Publicado no Diário Oficial no. 470 de 19 de Janeiro de 1979"
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Institui o sistema de Proteção do Meio Ambiente e adota outras providências."
 situacao: vigente
+nomes_alternativos: ["Sistema de Proteção do Meio Ambiente"]
 regulamenta: []
 regulamentado_por: ["[[decreto-estadual-857-1979]]"]
 altera: []

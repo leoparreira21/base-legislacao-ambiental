@@ -8,6 +8,7 @@ ano: 1994
 data_assinatura: 1994-11-18
 ementa: "Regulamenta o art. 236 da Constituição Federal, dispondo sobre serviços notariais e de registro."
 situacao: vigente
+nomes_alternativos: ["Lei dos Cartórios"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

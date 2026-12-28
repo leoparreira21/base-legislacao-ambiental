@@ -8,6 +8,7 @@ ano: 1980
 data_assinatura: 1980-09-22
 ementa: "Dispõe sobre a cobrança judicial da Dívida Ativa da Fazenda Pública e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Execução Fiscal", "LEF"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

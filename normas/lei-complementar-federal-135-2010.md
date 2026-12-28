@@ -8,6 +8,7 @@ ano: 2010
 data_assinatura: 2010-06-04
 ementa: "Altera a Lei Complementar n° 64, de 18 de maio de 1990, que estabelece, de acordo com o § 9° do art. 14 da Constituição Federal, casos de inelegibilidade, prazos de cessação e determina outras providências, para incluir hipóteses de inelegibilidade que visam a proteger a probidade administrativa e a moralidade no exercício do mandato."
 situacao: vigente
+nomes_alternativos: ["Lei da Ficha Limpa"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

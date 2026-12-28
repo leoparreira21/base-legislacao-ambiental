@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 11/07/2001 (retificado em 17/07/2001)
 vigencia: noventa dias após a publicação (art. 58)
 orgao: Presidência da República
 ementa: "Regulamenta os arts. 182 e 183 da Constituição Federal, estabelece diretrizes gerais da política urbana e dá outras providências."
-apelido: Estatuto da Cidade
 situacao: vigente
+nomes_alternativos: ["Estatuto da Cidade"]
 texto: "compilado (última alteração anotada: Lei nº 15.333/2026)"
 regulamenta: ["[[constituicao-federal-1988]]"]
 regulamentado_por: []

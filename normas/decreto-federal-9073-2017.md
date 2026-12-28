@@ -8,6 +8,7 @@ ano: 2017
 data_assinatura: 2017-06-05
 ementa: "Promulga o Acordo de Paris sob a Convenção-Quadro das Nações Unidas sobre Mudança do Clima, celebrado em Paris, em 12 de dezembro de 2015, e firmado em Nova Iorque, em 22 de abril de 2016."
 situacao: vigente
+nomes_alternativos: ["Acordo de Paris"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

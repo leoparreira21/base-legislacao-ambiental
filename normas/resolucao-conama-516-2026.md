@@ -13,7 +13,6 @@ vigencia: "na data da publicação (art. 31); concentrações máximas do art. 4
 ementa: "Estabelece restrições ao uso de determinadas substâncias perigosas em equipamentos eletroeletrônicos comercializados no território nacional."
 situacao: vigente
 natureza: "norma de produto: restrição de substâncias perigosas em equipamentos eletroeletrônicos (limites de concentração, isenções temporárias, Cadastro Nacional, autodeclaração de conformidade, obrigações de fabricantes, importadores, distribuidores e comerciantes, fiscalização federal)"
-nomes_alternativos: ["Restrição de substâncias perigosas em equipamentos eletroeletrônicos", "CONAMA 516"]
 regulamenta: []
 altera: []
 alterado_por: []

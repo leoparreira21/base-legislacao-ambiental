@@ -10,6 +10,7 @@ data_assinatura: 1977-07-14
 orgao: Governo do Estado do Paraná
 ementa: "Aprova o Regulamento da Lei Complementar nº 4, de 07 de janeiro de 1975, que dispõe sobre o Código Sanitário do Estado."
 situacao: vigente
+nomes_alternativos: ["Código Sanitário do Estado"]
 texto: "compilado (atualizado até o Decreto Estadual nº 5503/2002)"
 vigencia: "na data da publicação (art. 2º)"
 regulamenta: ["[[lei-complementar-estadual-4-1975]]"]

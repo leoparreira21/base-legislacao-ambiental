@@ -8,6 +8,7 @@ ano: 1989
 data_assinatura: 1989-07-11
 ementa: "Dispõe sobre a pesquisa, a experimentação, a produção, a embalagem e rotulagem, o transporte, o armazenamento, a comercialização, a propaganda comercial, a utilização, a importação, a exportação, destino final dos resíduos e embalagens, o registro, a classificação, o controle, a inspeção e a fiscalização de agrotóxicos, seus componentes e afins, e dá outras providências."
 situacao: revogada
+nomes_alternativos: ["Antiga Lei dos Agrotóxicos"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

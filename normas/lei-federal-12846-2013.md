@@ -8,6 +8,7 @@ ano: 2013
 data_assinatura: 2013-08-01
 ementa: "Dispõe sobre a responsabilização administrativa e civil de pessoas jurídicas pela prática de atos contra a administração pública, nacional ou estrangeira, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei Anticorrupção"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

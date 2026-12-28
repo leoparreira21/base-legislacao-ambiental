@@ -8,6 +8,7 @@ ano: 1977
 data_assinatura: 1977-12-26
 ementa: "Regula os casos de dissolução da sociedade conjugal e do casamento, seus efeitos e respectivos processos, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do Divórcio"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

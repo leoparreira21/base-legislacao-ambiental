@@ -8,6 +8,7 @@ ano: 2009
 data_assinatura: 2009-12-29
 ementa: "Institui a Política Nacional sobre Mudança do Clima - PNMC e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Política Nacional sobre Mudança do Clima", "PNMC"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

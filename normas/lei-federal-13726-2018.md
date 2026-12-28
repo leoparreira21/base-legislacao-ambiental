@@ -8,6 +8,7 @@ ano: 2018
 data_assinatura: 2018-10-08
 ementa: "Racionaliza atos e procedimentos administrativos dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios e institui o Selo de Desburocratização e Simplificação."
 situacao: vigente
+nomes_alternativos: ["Lei da Desburocratização"]
 texto: "original (ctresb-leis: texto da fonte oficial); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

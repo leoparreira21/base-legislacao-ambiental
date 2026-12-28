@@ -8,6 +8,7 @@ ano: 2014
 data_assinatura: 2014-08-08
 ementa: "Dispõe sobre o Estatuto Geral das Guardas Municipais."
 situacao: vigente
+nomes_alternativos: ["Estatuto Geral das Guardas Municipais"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

@@ -8,6 +8,7 @@ ano: 2009
 data_assinatura: 2009-08-07
 ementa: "Disciplina o mandado de segurança individual e coletivo e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do Mandado de Segurança"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

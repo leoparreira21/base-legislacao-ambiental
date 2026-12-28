@@ -8,6 +8,7 @@ ano: 1965
 data_assinatura: 1965-07-15
 ementa: "Institui o Código Eleitoral."
 situacao: vigente
+nomes_alternativos: ["Código Eleitoral"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

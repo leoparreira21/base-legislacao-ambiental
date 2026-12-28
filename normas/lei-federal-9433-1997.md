@@ -12,6 +12,7 @@ vigencia: na data da publicação
 orgao: Presidência da República
 ementa: "Institui a Política Nacional de Recursos Hídricos, cria o Sistema Nacional de Gerenciamento de Recursos Hídricos, regulamenta o inciso XIX do art. 21 da Constituição Federal, e altera o art. 1º da Lei nº 8.001, de 13 de março de 1990, que modificou a Lei nº 7.990, de 28 de dezembro de 1989."
 situacao: vigente
+nomes_alternativos: ["Política Nacional de Recursos Hídricos", "Lei das Águas", "PNRH"]
 texto: compilado (atualizado até a Lei nº 15.269/2025)
 regulamenta: ["[[constituicao-federal-1988]]"]
 regulamentado_por: []

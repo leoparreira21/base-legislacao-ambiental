@@ -8,6 +8,7 @@ ano: 2015
 data_assinatura: 2015-07-06
 ementa: "Institui a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência)."
 situacao: vigente
+nomes_alternativos: ["Estatuto da Pessoa com Deficiência", "Lei Brasileira de Inclusão"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

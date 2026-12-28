@@ -12,8 +12,8 @@ publicacao: Diário Oficial do Estado nº 6118 de 26/11/2001
 vigencia: na data da publicação (art. 89)
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Dispõe sobre organização, regulamentação, fiscalização e controle das ações dos serviços de saúde no Estado do Paraná."
-apelido: Código de Saúde do Estado do Paraná
 situacao: vigente
+nomes_alternativos: ["Código de Saúde do Estado do Paraná"]
 texto: "compilado (atualizado até a Lei 20213 de 18/05/2020)"
 regulamenta: []
 regulamentado_por: []

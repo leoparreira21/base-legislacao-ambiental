@@ -8,6 +8,7 @@ ano: 1988
 data_assinatura: 1988-05-16
 ementa: "Institui o Plano Nacional de Gerenciamento Costeiro e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Plano Nacional de Gerenciamento Costeiro", "PNGC"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

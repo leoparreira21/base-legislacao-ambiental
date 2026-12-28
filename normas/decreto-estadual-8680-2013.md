@@ -12,6 +12,7 @@ publicacao: "Publicado no Diário Oficial nº. 9015 de 8 de Agosto de 2013"
 orgao: Governo do Estado do Paraná
 ementa: "Institui o Sistema de Cadastro Ambiental Rural do Estado do Paraná SICAR-PR e adota demais providências - SEMA."
 situacao: vigente
+nomes_alternativos: ["Sistema de Cadastro Ambiental Rural do Paraná", "SICAR-PR"]
 regulamenta: []
 altera: []
 alterado_por: []

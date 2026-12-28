@@ -12,6 +12,7 @@ publicacao: "Publicado no Diário Oficial nº. 9778 de 6 de Setembro de 2016"
 orgao: Governo do Estado do Paraná
 ementa: "Aprova o Regulamento que define o documento técnico científico Zoneamento Ecológico-Econômico do Litoral Paranaense, ZEE PR – Litoral. REPUBLICADO DIOE 9779 - 12/09/2016"
 situacao: vigente
+nomes_alternativos: ["Zoneamento Ecológico-Econômico do Litoral Paranaense", "ZEE Litoral"]
 regulamenta: []
 altera: []
 alterado_por: ["[[decreto-estadual-5793-2016]]"]

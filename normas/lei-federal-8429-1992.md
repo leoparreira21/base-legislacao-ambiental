@@ -8,6 +8,7 @@ ano: 1992
 data_assinatura: 1992-06-02
 ementa: "Dispõe sobre as sanções aplicáveis em virtude da prática de atos de improbidade administrativa, de que trata o § 4º do art. 37 da Constituição Federal; e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Improbidade Administrativa"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

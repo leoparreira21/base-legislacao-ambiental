@@ -12,6 +12,7 @@ vigencia: na data da publicação (art. 21)
 orgao: Presidência da República
 ementa: "Dispõe sobre normas gerais de contratação de consórcios públicos e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Consórcios Públicos"]
 texto: compilado (atualizado até a Lei nº 14.662/2023, a mais recente anotada no PDF)
 regulamenta: []
 regulamentado_por: ["[[decreto-federal-6017-2007]]"]

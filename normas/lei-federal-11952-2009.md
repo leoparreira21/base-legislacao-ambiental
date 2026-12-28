@@ -8,6 +8,7 @@ ano: 2009
 data_assinatura: 2009-06-25
 ementa: "Dispõe sobre a regularização fundiária das ocupações incidentes em terras situadas em áreas da União, no âmbito da Amazônia Legal; altera as Leis nºs 8.666, de 21 de junho de 1993, e 6.015, de 31 de dezembro de 1973; e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do Programa Terra Legal"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

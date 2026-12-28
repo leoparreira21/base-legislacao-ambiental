@@ -8,6 +8,7 @@ ano: 1964
 data_assinatura: 1964-12-31
 ementa: "Dispõe sôbre a Política e as Instituições Monetárias, Bancárias e Creditícias, cria o Conselho Monetário Nacional e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei da Reforma Bancária"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

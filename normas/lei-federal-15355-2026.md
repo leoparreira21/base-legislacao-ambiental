@@ -8,6 +8,7 @@ ano: 2026
 data_assinatura: 2026-03-11
 ementa: "Institui a Política de Acolhimento e Manejo de Animais Resgatados (Amar); e altera as Leis nºs 9.605, de 12 de fevereiro de 1998, 12.334, de 20 de setembro de 2010, e 12.340, de 1º de dezembro de 2010."
 situacao: vigente
+nomes_alternativos: ["Política de Acolhimento e Manejo de Animais Resgatados", "Amar"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

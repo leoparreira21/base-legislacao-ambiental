@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 17/01/1973 (republicado em 27/07/2006)
 vigencia: 1º de janeiro de 1974 (art. 1.220); revogada pela Lei nº 13.105/2015
 orgao: Presidência da República
 ementa: "Institui o Código de Processo Civil."
-apelido: Código de Processo Civil de 1973 (revogado)
 situacao: revogada
+nomes_alternativos: ["Antigo Código de Processo Civil", "CPC/1973"]
 texto: compilado até a revogação
 regulamenta: []
 regulamentado_por: []

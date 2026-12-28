@@ -12,6 +12,7 @@ publicacao: "Publicado no Diário Oficial no. 4425 de 11 de Janeiro de 1995"
 orgao: Assembleia Legislativa do Estado do Paraná
 ementa: "Dispõe sobre a Lei Florestal do Estado."
 situacao: vigente
+nomes_alternativos: ["Lei Florestal do Paraná"]
 texto: "compilado conforme as anotações do portal Legislação Estadual do Paraná; sem as redações anteriores e sem o texto dos dispositivos revogados"
 regulamenta: []
 altera: []

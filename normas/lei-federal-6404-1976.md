@@ -8,6 +8,7 @@ ano: 1976
 data_assinatura: 1976-12-15
 ementa: "Dispõe sobre as sociedades por ações."
 situacao: vigente
+nomes_alternativos: ["Lei das Sociedades Anônimas", "Lei das S.A."]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

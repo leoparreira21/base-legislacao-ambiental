@@ -14,7 +14,6 @@ ementa: "Dispõe sobre o regime de outorga de direitos de uso de recursos hídri
 situacao: vigente
 vigencia: "na data da publicação (art. 40)"
 texto: "original, sem anotações de alteração (o portal não indica alterações posteriores; não verificado em outras fontes)"
-nomes_alternativos: ["Regulamento de outorga de direitos de uso de recursos hídricos", "Decreto de outorga do Paraná"]
 aplicacao: "Norma transversal do regime de outorga de direitos de uso de recursos hídricos de domínio do Estado do Paraná: usos sujeitos e independentes de outorga (arts. 6º e 7º), outorga prévia e de direito de uso, documentação, prazos e análise técnica (arts. 8º a 25), obrigações do outorgado, vigência, renovação, transferência, suspensão e revogação (arts. 26 a 32) e Manual Técnico de Outorgas (art. 37)."
 regulamenta: ["[[lei-estadual-12726-1999]]"]
 regulamentado_por: []

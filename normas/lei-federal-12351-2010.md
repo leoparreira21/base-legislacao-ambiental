@@ -8,6 +8,7 @@ ano: 2010
 data_assinatura: 2010-12-22
 ementa: "Dispõe sobre a exploração e a produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos, sob o regime de partilha de produção, em áreas do pré-sal e em áreas estratégicas; cria o Fundo Social - FS e dispõe sobre sua estrutura e fontes de recursos; altera dispositivos da Lei nº 9.478, de 6 de agosto de 1997; e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei do Pré-Sal"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

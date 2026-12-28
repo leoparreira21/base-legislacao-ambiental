@@ -8,6 +8,7 @@ ano: 2013
 data_assinatura: 2013-08-02
 ementa: "Define organização criminosa e dispõe sobre a investigação criminal, os meios de obtenção da prova, infrações penais correlatas e o procedimento criminal; altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal); revoga a Lei nº 9.034, de 3 de maio de 1995; e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei das Organizações Criminosas"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

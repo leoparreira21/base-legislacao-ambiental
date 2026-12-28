@@ -8,6 +8,7 @@ ano: 1988
 data_assinatura: 1988-05-18
 ementa: "APROVA O REGULAMENTO PARA O TRANSPORTE RODOVIARIO DE PRODUTOS PERIGOSOS E DA OUTRAS PROVIDENCIAS."
 situacao: vigente
+nomes_alternativos: ["Regulamento do Transporte Rodoviário de Produtos Perigosos", "RTPP"]
 texto: "compilado (atualizado até o Decreto nº 4.097/2002)"
 regulamenta: []
 regulamentado_por: []

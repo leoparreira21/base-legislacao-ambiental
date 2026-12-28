@@ -10,8 +10,8 @@ data_publicacao: 2021-05-07
 publicacao: "Diário Oficial da União, Seção 1, nº 85, de 07/05/2021, p. 127"
 orgao: Ministério da Saúde – Gabinete do Ministro
 ementa: "Altera o Anexo XX da Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017, para dispor sobre os procedimentos de controle e de vigilância da qualidade da água para consumo humano e seu padrão de potabilidade"
-apelido: Portaria de Potabilidade; Portaria 888/2021
 situacao: vigente
+nomes_alternativos: ["Portaria de Potabilidade"]
 vigencia: "na data da publicação (art. 3º); o Anexo XX fixa prazos de adequação de 12 meses para o monitoramento de esporos de bactérias aeróbias (art. 54) e de 24 meses para o novo VMP de dureza (art. 55)"
 texto: original
 aplicacao: "Controle (responsáveis por SAA e SAC) e vigilância (setor saúde) da qualidade da água para consumo humano: padrão de potabilidade (microbiológico, turbidez, desinfecção e tempo de contato, substâncias químicas, cianotoxinas, organoléptico), planos de amostragem, Plano de Segurança da Água, Sisagua e penalidades."

@@ -8,6 +8,7 @@ ano: 2000
 data_assinatura: 2000-09-21
 ementa: "DISPÕE SOBRE A IMPLEMENTAÇÃO DA CONVENÇÃO SOBRE COMERCIO INTERNACIONAL DAS ESPECIES DA FLORA E FAUNA SELVAGENS EM PERIGO DE EXTINÇÃO - CITES, E DA OUTRAS PROVIDENCIAS."
 situacao: vigente
+nomes_alternativos: ["Decreto da CITES"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

@@ -8,6 +8,7 @@ ano: 1996
 data_assinatura: 1996-09-13
 ementa: "Dispõe sobre o imposto dos Estados e do Distrito Federal sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei Kandir"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

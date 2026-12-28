@@ -11,6 +11,7 @@ publicacao: "DOU nº 63, de 2/4/1990, Seção 1, p. 6408"
 vigencia: na data da publicação (art. 4º)
 ementa: "Dispõe sobre o Programa Nacional de Educação e Controle da Poluição Sonora – <<SILÊNCIO>>."
 situacao: vigente
+nomes_alternativos: ["Programa Silêncio"]
 texto: original
 regulamenta: []
 altera: []

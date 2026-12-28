@@ -11,8 +11,8 @@ publicacao: Diário Oficial da União de 25/07/2006
 vigencia: na data da publicação (art. 7º)
 orgao: Presidência da República
 ementa: "Estabelece as diretrizes para a formulação da Política Nacional da Agricultura Familiar e Empreendimentos Familiares Rurais."
-apelido: Lei da Agricultura Familiar
 situacao: vigente
+nomes_alternativos: ["Lei da Agricultura Familiar"]
 texto: compilado (atualizado até a Lei nº 14.828/2024, a mais recente anotada no PDF)
 regulamenta: []
 regulamentado_por: []

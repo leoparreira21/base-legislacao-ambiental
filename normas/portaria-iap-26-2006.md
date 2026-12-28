@@ -12,7 +12,6 @@ ementa: "Aprova e determina o cumprimento da Instrução Normativa 003/2006 – 
 situacao: vigente
 aplicacao: "Licenciamento ambiental de serviços de saúde no Paraná (Certificado de Cadastramento Ambiental para geradores de até 30 L/semana de RSS, LP, LI, LO, renovações e regularização). O texto da IN 003/2006 – DIRAM/IAP é o anexo da Portaria."
 atividades: [servico-saude]
-nomes_alternativos: ["IN 003/2006 – DIRAM/IAP", "Instrução Normativa IAP 003/2006", "Portaria IAP 026/2006"]
 anexos: ["[[portaria-iap-26-2006-anexo2]]", "[[portaria-iap-26-2006-anexo3]]"]
 regulamenta: []
 altera: []

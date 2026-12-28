@@ -8,6 +8,7 @@ ano: 2009
 data_assinatura: 2009-12-10
 ementa: "INSTITUI O PROGRAMA FEDERAL DE APOIO A REGULARIZAÇÃO AMBIENTAL DE IMOVEIS RURAIS, DENOMINADO \"PROGRAMA MAIS AMBIENTE\", E DA OUTRAS PROVIDENCIAS."
 situacao: vigente
+nomes_alternativos: ["Programa Mais Ambiente"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

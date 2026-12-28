@@ -13,7 +13,6 @@ vigencia: "180 dias após a publicação (art. 21): 14/04/2027 (contagem do conv
 ementa: "Dispõe sobre normas e critérios para o licenciamento ambiental da aquicultura."
 situacao: vigente
 natureza: "norma geral nacional do licenciamento ambiental da aquicultura (conceitos, enquadramento por porte e potencial poluidor, modalidades LAC, LAU, bifásica e trifásica, documentos e programa de monitoramento); revoga a Resolução CONAMA 413/2009 (art. 20), com vigência diferida de 180 dias"
-nomes_alternativos: ["Licenciamento ambiental da aquicultura", "CONAMA 517"]
 regulamenta: []
 altera: []
 alterado_por: []

@@ -13,7 +13,6 @@ vigencia: "na data da publicação (art. 37)"
 ementa: "Dispõe sobre a classificação e diretrizes ambientais para o enquadramento das águas subterrâneas e dá outras providências."
 situacao: vigente
 natureza: "padrões de qualidade das águas subterrâneas (VMP por uso preponderante e LQP) e diretrizes de enquadramento; não traz padrões de lançamento"
-nomes_alternativos: ["Enquadramento das águas subterrâneas", "CONAMA 396"]
 regulamenta: []
 altera: []
 alterado_por: []

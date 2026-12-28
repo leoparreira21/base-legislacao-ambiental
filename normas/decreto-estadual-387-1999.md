@@ -12,6 +12,7 @@ publicacao: "publicado no Diário Oficial em 03/03/1999"
 orgao: Governo do Estado do Paraná
 ementa: "Institui o Sistema de Manutenção, Recuperação e Proteção da Reserva Florestal Legal e Áreas de Preservação Permanente"
 situacao: vigente
+nomes_alternativos: ["SISLEG"]
 texto: compilado (atualizado até o Decreto nº 3.320/2004)
 regulamenta: []
 altera: []

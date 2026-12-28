@@ -8,6 +8,7 @@ ano: 1991
 data_assinatura: 1991-10-23
 ementa: "Dispõe sobre a capacitação e competitividade do setor de informática e automação, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Informática"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

@@ -8,6 +8,7 @@ ano: 1980
 data_assinatura: 1980-07-02
 ementa: "Dispõe sobre as diretrizes básicas para o zoneamento industrial nas áreas críticas de poluição, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Zoneamento Industrial"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

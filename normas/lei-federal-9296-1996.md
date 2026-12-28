@@ -8,6 +8,7 @@ ano: 1996
 data_assinatura: 1996-07-24
 ementa: "Regulamenta o inciso XII, parte final, do art. 5° da Constituição Federal."
 situacao: vigente
+nomes_alternativos: ["Lei da Interceptação Telefônica"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

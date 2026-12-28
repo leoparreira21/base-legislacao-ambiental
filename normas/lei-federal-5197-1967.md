@@ -8,6 +8,7 @@ ano: 1967
 data_assinatura: 1967-01-03
 ementa: "Dispõe sôbre a proteção à fauna e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei de Proteção à Fauna", "Código de Caça"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

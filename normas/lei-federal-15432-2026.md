@@ -8,6 +8,7 @@ ano: 2026
 data_assinatura: 2026-06-13
 ementa: "Institui o marco legal do transporte público coletivo urbano; e altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), a Lei nº 10.336, de 19 de dezembro de 2001, a Lei nº 10.636, de 30 de dezembro de 2002, e a Lei nº 12.587, de 3 de janeiro de 2012 (Lei de Mobilidade Urbana)."
 situacao: vigente
+nomes_alternativos: ["Marco Legal do Transporte Público Coletivo Urbano"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

@@ -8,6 +8,7 @@ ano: 2024
 data_assinatura: 2024-12-23
 ementa: "Dispõe sobre a produção, a importação, a exportação, o registro, a comercialização, o uso, a inspeção, a fiscalização, a pesquisa, a experimentação, a embalagem, a rotulagem, a propaganda, o transporte, o armazenamento, as taxas, a prestação de serviços, a destinação de resíduos e embalagens e os incentivos à produção de bioinsumos para uso agrícola, pecuário, aquícola e florestal; e altera as Leis nºs 14.785, de 27 de dezembro de 2023, 10.603, de 17 de dezembro de 2002, e 6.894, de 16 de dezembro de 1980."
 situacao: vigente
+nomes_alternativos: ["Lei dos Bioinsumos"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

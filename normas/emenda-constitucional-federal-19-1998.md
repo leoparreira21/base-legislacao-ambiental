@@ -8,6 +8,7 @@ ano: 1998
 data_assinatura: 1998-06-04
 ementa: "Modifica o regime e dispõe sobre princípio e normas da Administração Pública, Servidores e Agentes políticos, controle de despesas e finanças públicas e custeio de atividades a cargo do Distrito Federal, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Reforma Administrativa"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
 regulamentado_por: []

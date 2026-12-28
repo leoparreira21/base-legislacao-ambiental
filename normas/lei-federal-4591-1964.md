@@ -8,6 +8,7 @@ ano: 1964
 data_assinatura: 1964-12-16
 ementa: "Dispõe sobre o condomínio em edificações e as incorporações imobiliárias."
 situacao: vigente
+nomes_alternativos: ["Lei de Condomínios e Incorporações"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: []

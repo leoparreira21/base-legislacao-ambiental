@@ -8,6 +8,7 @@ ano: 1980
 data_assinatura: 1980-12-16
 ementa: "Dispõe sobre a inspeção e fiscalização da produção e do comércio de fertilizantes, corretivos, inoculantes, estimulantes ou biofertilizantes, destinados à agricultura, e dá outras providências."
 situacao: vigente
+nomes_alternativos: ["Lei dos Fertilizantes"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
 regulamentado_por: ["[[decreto-federal-4954-2004]]"]
