@@ -55,7 +55,9 @@ RESOLVE
 
 ### Termo de Referência — EIA/RIMA para ampliação de aterros sanitários {#anexo1}
 
-**Texto pendente de conferência** #anexo-pendente
+**Íntegra do termo pendente** #anexo-pendente
+
+Nota de transcrição. A [página 21 do DIOE nº 11.448](https://dioe.pr.gov.br/portal/edicoes/download/13875/21) publica os arts. 1º a 3º e a assinatura, seguida pela Portaria 299. Para obter a versão do termo associada à Portaria 298, consultar o protocolo IAT nº 20.481.566-6, indicado no preâmbulo.
 
 ## Relação com outras normas {#relacao-outras-normas}
 

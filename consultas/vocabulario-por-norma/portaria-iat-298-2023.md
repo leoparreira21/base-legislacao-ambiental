@@ -16,7 +16,7 @@ O art. 2º exige cotejar três elementos: ampliação, solução consorciada ou 
 
 **Vigência.** O texto do ato foi confrontado com a fonte institucional. O cadastro o apresenta como vigente. A aplicação ao caso depende da redação e dos atos posteriores na data de referência.
 
-**Anexos e limites de leitura.** Há material complementar indicado como ausente ou incompleto na transcrição. Conferir o original antes de usar limites, tabelas ou polígonos.
+**Anexos e limites de leitura.** O limiar de **mais de 20 t/dia** está expresso no art. 2º. O roteiro técnico do EIA/RIMA é a peça que falta. A referência para recuperá-lo junto ao IAT é o protocolo **20.481.566-6**. Até conferir essa versão, os requisitos detalhados do estudo permanecem em aberto.
 
 A página do Diário Oficial reproduz o recorte do art. 2º. A parte relativa à Portaria 298 não contém a íntegra do termo de referência. Comparar com a [IN IAT 33/2025](../../normas/instrucao-normativa-iat-33-2025.md) para o enquadramento atual de aterros.
 

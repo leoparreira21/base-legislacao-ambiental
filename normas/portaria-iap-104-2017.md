@@ -57,3 +57,9 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Convertido automaticamente pelo `scripts/conversor_sia/sia.py` (sem ementa no texto; ementa do cadastro do SIA).
 - Título no SIA: "PORTARIA IAP Nº 104 DE 27 DE JUNHO DE 2017".
 - Data de publicação não informada no SIA (ou "01/01/1900").
+
+### Mapa do zoneamento referido no art. 1º {#mapa-zoneamento}
+
+![Mapa do zoneamento do reservatório da UHE Taquaruçu em Itaguajé](anexos/imagens/portaria-iap-104-2017-mapa.png)
+
+Prancha de julho de 2016, Itaguajé/PR. Escala 1:50.000, SIRGAS 2000, projeção UTM, zona 22, meridiano central 51° O. A legenda distingue Z3 (desenvolvimento turístico) e Z5 (expansão urbana). O art. 1º especifica a expansão urbana de maior densidade. A prancha não apresenta memorial de vértices da alteração nem identifica lotes cadastrais. [PDF cartográfico do IAT](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2023-03/MAPA_Zoneamento_DukeEnergy_2016.pdf).

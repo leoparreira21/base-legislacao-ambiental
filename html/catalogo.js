@@ -21239,7 +21239,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2023,
 "ementa": "Critérios de enquadramento de infrações e multas por entrega irregular de embalagens de agrotóxicos (ementa descritiva do conversor).",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {}
 },
@@ -21324,7 +21324,7 @@ window.CATALOGO_NORMAS = [
 "orgao": "",
 "ano": 2022,
 "ementa": "Atualiza os prazos máximos do Manual Técnico de Outorgas (ementa descritiva do conversor).",
-"situacao": "vigente",
+"situacao": "revogada",
 "apelidos": [],
 "temas": {
 "efluente": "",
@@ -23931,6 +23931,48 @@ window.CATALOGO_NORMAS = [
 "queima-controlada": "",
 "sucroalcooleira": "",
 "incluido": "art1_par1u"
+}
+},
+{
+"arquivo": "portaria-iat-492-2025",
+"norma": "Portaria IAT nº 492/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Estabelece critérios para multas referentes a logística reversa de embalagens de agrotóxicos",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"agrotoxico": "",
+"auto-infracao": "",
+"embalagem": "",
+"logistica-reversa": "",
+"multa": "",
+"residuo-solido": ""
+}
+},
+{
+"arquivo": "portaria-iat-560-2025",
+"norma": "Portaria IAT nº 560/2025",
+"tipo": "portaria",
+"esfera": "estadual",
+"orgao": "Instituto Água e Terra – IAT",
+"ano": 2025,
+"ementa": "Atualiza o Manual Técnico de Outorgas",
+"situacao": "vigente",
+"apelidos": [],
+"temas": {
+"efluente": "",
+"hidraulica": "",
+"lancamento": "",
+"manual-tecnico": "",
+"modalidade": "",
+"outorga": "",
+"outorga-direito": "",
+"outorga-previa": "",
+"recursos-hidricos": "",
+"validade": ""
 }
 },
 {
