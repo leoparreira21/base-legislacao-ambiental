@@ -73,6 +73,8 @@ const AMBIENTAIS: [string, string, string[]][] = [
   ['amb:portaria-iat', 'Portarias IAT/IAP', ['portaria-iat-', 'portaria-iap-', 'portaria-aguasparana-']],
   ['amb:in-iat', 'Instruções normativas IAT/IAP', ['instrucao-normativa-iat-', 'instrucao-normativa-iap-']],
   ['amb:conjunta', 'Resoluções conjuntas', ['resolucao-conjunta-']],
+  // matéria ambiental de outros órgãos ou tipos (CNRH, ANA, Anvisa, MPs...): "incluir" em normas-ambientais.json
+  ['amb:outras', 'Outras normas ambientais', []],
 ]
 const DICA_CATEGORIA: Record<string, string> = {
   'amb:leis': 'Leis, leis complementares e decretos-leis de matéria ambiental',
@@ -80,6 +82,7 @@ const DICA_CATEGORIA: Record<string, string> = {
   'amb:portaria-iat': 'Inclui as portarias do IAP e do AguasParaná, sucedidos pelo IAT',
   'amb:in-iat': 'Inclui as instruções normativas do IAP, antecessor do IAT',
   'amb:sema': 'Secretaria de Estado do Meio Ambiente, antecessora da SEDEST',
+  'amb:outras': 'Matéria ambiental em normas de outros órgãos (CNRH, ANA, Anvisa...) e medidas provisórias',
   'amb:cerh': 'Conselho Estadual de Recursos Hídricos',
 }
 const ehAmbiental = (c: string) => c.startsWith('amb:')
@@ -88,7 +91,7 @@ const LEIS = ['lei', 'lei-complementar', 'decreto-lei']
 const categoria = (n: { arquivo: string; tipo: string; ambiental?: boolean }) => {
   if (n.ambiental && LEIS.includes(n.tipo)) return 'amb:leis'
   if (n.ambiental && n.tipo === 'decreto') return 'amb:decretos'
-  return AMBIENTAIS.find(([, , ps]) => ps.some((p) => n.arquivo.startsWith(p)))?.[0] ?? n.tipo
+  return AMBIENTAIS.find(([, , ps]) => ps.some((p) => n.arquivo.startsWith(p)))?.[0] ?? (n.ambiental ? 'amb:outras' : n.tipo)
 }
 const nomeCategoria = (c: string) => AMBIENTAIS.find(([k]) => k === c)?.[1] ?? nomeTipo(c)
 const ordemCategoria = (c: string) => {
@@ -724,6 +727,7 @@ export default function App() {
             esferaDe={(s) => normas.find((n) => n.arquivo === s)?.esfera}
             nomeDe={(s) => normas.find((n) => n.arquivo === s)?.norma}
             ementaDe={(s) => normas.find((n) => n.arquivo === s)?.ementa}
+            ambientalDe={(s) => { const n = normas.find((x) => x.arquivo === s); return !!n && ehAmbiental(categoria(n)) }}
             publicarConsulta={setConsulta}
             abrir={abrirDaConsulta}
             aberto={sel}
