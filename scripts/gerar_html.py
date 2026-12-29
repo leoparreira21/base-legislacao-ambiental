@@ -939,8 +939,10 @@ def item_catalogo(arquivo, fm, notas):
 
 def leis_decretos_ambientais(fms):
     """Leis e decretos ambientais (botões "Leis ambientais" e "Decretos ambientais" da biblioteca).
-    Regra em consultas/normas-ambientais.json: termos na norma/ementa/apelidos, ou herança quando
-    todas as normas da base que ela altera ou regulamenta são ambientais; mais incluir/excluir."""
+    Regra em consultas/normas-ambientais.json: termos na norma/ementa/apelidos (sem o trecho final
+    "; altera a Lei nº X (...)", que fala de outra norma), ou herança quando a ementa começa por
+    alterar/regulamentar e todas as normas da base que ela altera ou regulamenta são ambientais;
+    mais incluir (de qualquer tipo) e excluir."""
     import unicodedata
     cfg = json.loads((RAIZ / 'consultas' / 'normas-ambientais.json').read_text(encoding='utf-8'))
     tipos = set(cfg['tipos'])
@@ -951,9 +953,13 @@ def leis_decretos_ambientais(fms):
     pref = ('resolucao-conama-', 'resolucao-cema-', 'resolucao-cerh-', 'resolucao-sedest-', 'resolucao-sema-',
             'resolucao-conjunta-', 'portaria-iat-', 'portaria-iap-', 'portaria-ibama-', 'portaria-mma-',
             'instrucao-normativa-iat-', 'instrucao-normativa-iap-', 'instrucao-normativa-ibama-')
+    # "institui X; e altera a Lei nº Y (Estatuto da Cidade)": o que vem depois de "altera" é assunto de Y
+    objeto = lambda e: re.split(r'[;,] (?:e )?(?:altera|revoga) (?:a|o|as|os|dispositivos)\b', e)[0]
+    so_ajusta = re.compile(r'\W*(?:sumula\W+)?(?:altera|acresce|acrescenta|da nova redacao|regulamenta|modifica|inclui)')
     amb = set()
     for a, fm in alvo.items():
-        txt = sem_acento(' '.join([fm.get('norma', ''), fm.get('ementa', ''), fm.get('nomes_alternativos', '')]))
+        txt = ' '.join([sem_acento(fm.get('norma', '')), objeto(sem_acento(fm.get('ementa', ''))),
+                        sem_acento(fm.get('nomes_alternativos', ''))])
         if any(t.search(txt) for t in termos):
             amb.add(a)
     refs = lambda v: [r for r in re.findall(r'\[\[([^\]|#]+)', v or '') if r in fms]
@@ -961,7 +967,7 @@ def leis_decretos_ambientais(fms):
     while mudou:
         mudou = False
         for a, fm in alvo.items():
-            if a in amb:
+            if a in amb or not so_ajusta.match(sem_acento(fm.get('ementa', ''))):
                 continue
             rs = refs(fm.get('altera')) + refs(fm.get('regulamenta'))
             if rs and all(r in amb or r.startswith(pref) for r in rs):

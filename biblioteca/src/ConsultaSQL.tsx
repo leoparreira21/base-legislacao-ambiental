@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button'
 import { Search, X } from 'lucide-react'
 import type { ReactNode } from 'react'
 import RotuloDispositivo from './RotuloDispositivo'
+import Folhinha from './Folhinha'
 import CalibrarTermos from './CalibrarTermos'
 import { buscarDispositivos, carregarFiltros, parametrosBusca } from './consulta'
 import { acharMarcas, prepararTermos } from './marcas'
@@ -44,6 +45,7 @@ type Props = {
   esferaDe: (slug: string) => string | undefined // undefined: norma fora da biblioteca
   nomeDe: (slug: string) => string | undefined
   ementaDe: (slug: string) => string | undefined
+  ambientalDe: (slug: string) => boolean // leva a folhinha
   publicarConsulta: (consulta: ConsultaPublicada | null) => void
   abrir: (slug: string, ancora: string) => void
   aberto: { arquivo: string; ancora: string }
@@ -114,7 +116,7 @@ function destacar(texto: string, lista: string[]) {
   return partes
 }
 
-export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsulta, abrir, aberto, fechar, destino = null, aoMudarResultados }: Props) {
+export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, publicarConsulta, abrir, aberto, fechar, destino = null, aoMudarResultados }: Props) {
   const [q, setQ] = useState('')
   const [modo, setModo] = useState<ModoFaixa>('simples')
   const [feita, setFeita] = useState<ParametrosConsulta | null>(null)
@@ -431,7 +433,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
                       className={`block w-full px-3 py-1.5 text-left transition-colors ${aberto.arquivo === n.legislacao_slug && !aberto.ancora ? 'bg-accent' : 'hover:bg-muted'}`}
                     >
                       <span className="flex items-start justify-between gap-2">
-                        <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(n.legislacao_slug) ?? n.legislacao_nome}</span>
+                        <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(n.legislacao_slug) ?? n.legislacao_nome}{ambientalDe(n.legislacao_slug) && <Folhinha />}</span>
                         {n.nota !== null && (
                           <span className="shrink-0 rounded-full border border-primary/40 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-primary" title="Semelhança de sentido entre a pergunta e o nome + súmula da norma (0 a 1)">
                             nota {n.nota.toFixed(2)}
@@ -494,7 +496,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
                         className={`block w-full px-3 py-1.5 text-left transition-colors ${ativoEm(x) ? 'bg-accent' : 'hover:bg-muted'}`}
                       >
                         <span className="flex items-start justify-between gap-2">
-                          <span className="serif text-[12px] font-semibold leading-snug">{nomeDe(x.legislacao_slug) ?? x.legislacao_nome}</span>
+                          <span className="serif text-[12px] font-semibold leading-snug">{nomeDe(x.legislacao_slug) ?? x.legislacao_nome}{ambientalDe(x.legislacao_slug) && <Folhinha />}</span>
                           <span className="shrink-0 text-[10px] tabular-nums text-muted-foreground" title="Semelhança de sentido entre a pergunta e o dispositivo (0 a 1)">{x.nota.toFixed(2)}</span>
                         </span>
                         <span className="flex flex-wrap items-center gap-1.5 text-xs">
@@ -521,7 +523,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, publicarConsul
                   className={`block w-full px-4 pb-1.5 pt-2.5 text-left transition-colors ${ativoEm(r) ? 'bg-accent' : 'hover:bg-muted'}`}
                 >
                   <div className="flex items-start justify-between gap-2">
-                    <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(r.legislacao_slug) ?? r.legislacao_nome}</span>
+                    <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(r.legislacao_slug) ?? r.legislacao_nome}{ambientalDe(r.legislacao_slug) && <Folhinha />}</span>
                     <span className="flex shrink-0 flex-col items-end gap-1">
                       {r.faixa && ROTULO_FAIXA[r.faixa] && (
                         <span className="rounded-full border px-2 py-0.5 text-[11px] font-semibold text-primary" title={ROTULO_FAIXA[r.faixa][1]}>

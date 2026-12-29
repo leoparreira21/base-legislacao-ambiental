@@ -9,7 +9,7 @@ Uso:
         # revogados ou alterados da NORMA (ex.: decreto-estadual-9541-2025)
 
 Verificações (erro = código de saída 1):
-  - nenhuma tag temática no corpo (só #revogado, #redacao-alterada, #incluido, #anexo-pendente)
+  - nenhuma tag temática no corpo (só #revogado, #redacao-alterada, #incluido, #inconstitucional, #anexo-pendente)
   - frontmatter com os campos obrigatórios e 'situacao' válida (normas/, normas/anexos/ e normas/comentarios/)
   - consultas/*.json em JSON válido e consultas/uso-normas.csv com uso válido e sem norma repetida
     (aviso: norma sem linha na planilha)
@@ -41,7 +41,7 @@ SITUACOES = {"vigente", "revogada"}
 
 
 # Tags temáticas ficam só no frontmatter; no corpo, só as de controle.
-TAGS_CONTROLE = {"revogado", "redacao-alterada", "incluido", "anexo-pendente"}
+TAGS_CONTROLE = {"revogado", "redacao-alterada", "incluido", "inconstitucional", "anexo-pendente"}
 TAG_CORPO = re.compile(r"(?<![\w/&|#`])#([a-z0-9][a-z0-9-]*)(?![\w-])")
 
 

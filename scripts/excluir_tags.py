@@ -18,7 +18,7 @@ Depois rode `python scripts/validar.py` e `python scripts/gerar_html.py` (html/ 
 Mesclar: cada ORIGEM é trocada por DESTINO no frontmatter (sem repetir) e no corpo; na taxonomia
 os nós das origens saem, os filhos passam para DESTINO e as origens viram aliases de DESTINO.
 DESTINO pode ser uma das tags, outra tag existente ou um nome novo (herda o nó da primeira origem).
-Tags de controle (#revogado, #redacao-alterada, #incluido, #anexo-pendente) não podem ser excluídas.
+Tags de controle (#revogado, #redacao-alterada, #incluido, #inconstitucional, #anexo-pendente) não podem ser excluídas.
 """
 import glob
 import json
@@ -28,7 +28,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CONTROLE = {'revogado', 'redacao-alterada', 'incluido', 'anexo-pendente'}
+CONTROLE = {'revogado', 'redacao-alterada', 'incluido', 'inconstitucional', 'anexo-pendente'}
 TAXONOMIA = ROOT / 'consultas/taxonomia-tags.proposta.json'
 DADOS = ROOT / 'docs/tags-editaveis.json'
 MODELO = ROOT / 'scripts/modelos/exclusao-tags.html'

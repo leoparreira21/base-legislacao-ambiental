@@ -1,6 +1,10 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "lei-estadual-17134-2012": ["pagamento por servicos ambientais", "servicos ambientais", "biocredito"],
+  "decreto-estadual-9958-2014": ["orgao gestor da politica estadual de educacao ambiental", "comissao interinstitucional de educacao ambiental", "politica estadual de educacao ambiental"],
+  "lei-estadual-7827-1983": ["agrotoxico", "agrotoxicos", "biocida", "biocidas", "receituario agronomico", "receita agronomica", "comercio de agrotoxicos"],
+  "lei-complementar-estadual-237-2021": ["microrregiao de agua e esgoto", "microrregioes de saneamento", "saneamento basico", "abastecimento de agua", "esgotamento sanitario", "regionalizacao do saneamento"],
   "resolucao-conama-523-2026": ["proconve", "mar-ii", "maquina agricola", "maquinas agricolas", "maquina rodoviaria", "maquinas rodoviarias", "lcvm", "motor diesel", "ruido veicular"],
   "resolucao-conama-522-2026": ["residuo solido", "residuos solidos", "logistica reversa", "mtr", "manifesto de transporte de residuos", "sinir", "gerenciamento de residuos", "destinacao de residuos", "fiscalizacao de residuos"],
   "portaria-iat-560-2025": ["outorga de direito", "outorga previa", "prazo de outorga", "uso independente de outorga", "intervencao independente de outorga", "anuencia previa para outorga"],
