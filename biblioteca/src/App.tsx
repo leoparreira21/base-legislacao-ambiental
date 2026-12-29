@@ -28,7 +28,7 @@ type Norma = {
 }
 
 declare global {
-  interface Window { CATALOGO_NORMAS?: Norma[] }
+  interface Window { CATALOGO_NORMAS?: Norma[]; AUXILIARES_NORMAS?: Norma[] }
 }
 
 // Pasta das páginas, relativa a esta página: html/ no site publicado e no artefato;
@@ -345,7 +345,10 @@ export default function App() {
       .map(([t, ns]) => [t, ns.sort((a, b) => (b.ano ?? 0) - (a.ano ?? 0) || numero(b) - numero(a))] as const)
   }, [filtradas])
 
-  const atual = normas?.find((n) => n.arquivo === sel.arquivo)
+  // Normas auxiliares (só alteram ou revogam outras): fora da lista e das buscas, mas abrem no
+  // leitor pelo link da diretora ou pelo endereço.
+  const auxiliar = normas ? window.AUXILIARES_NORMAS?.find((n) => n.arquivo === sel.arquivo) : undefined
+  const atual = normas?.find((n) => n.arquivo === sel.arquivo) ?? auxiliar
   // A caixa da consulta no texto fica sempre na coluna da direita. Em tela larga (xl) e sem
   // norma aberta, os resultados dela vão para a área central (portal em `destino`); ao abrir
   // uma norma, voltam para a coluna, abaixo da caixa; ao fechar, voltam ao centro.
@@ -386,7 +389,7 @@ export default function App() {
     document.querySelector('nav a[aria-current="page"]')?.scrollIntoView({ block: 'nearest' })
   }, [sel.arquivo, normas])
 
-  const ehNorma = (arq: string) => !!normas?.some((n) => n.arquivo === arq)
+  const ehNorma = (arq: string) => [normas, window.AUXILIARES_NORMAS].some((l) => l?.some((n) => n.arquivo === arq))
 
   // Liga o documento à biblioteca: esconde "Todas as normas" (a lista é esta), leva à âncora
   // pedida e abre na biblioteca os links para outras normas.
@@ -641,10 +644,10 @@ export default function App() {
               <div className="min-w-0 flex-1">
                 <div className="serif truncate text-sm font-semibold">{atual.norma}</div>
                 <div className="truncate text-xs text-muted-foreground">
-                  {atual.orgao || nomeTipo(atual.tipo)}{atual.situacao === 'revogada' ? ' · revogada' : ''}
+                  {auxiliar ? 'Norma auxiliar · ' : ''}{atual.orgao || nomeTipo(atual.tipo)}{atual.situacao === 'revogada' ? ' · revogada' : ''}
                 </div>
               </div>
-              <MapaTemas key={atual.arquivo} inicial={atual} normas={normas!} abrir={abrirPeloTema} />
+              {!auxiliar && <MapaTemas key={atual.arquivo} inicial={atual} normas={normas!} abrir={abrirPeloTema} />}
               <Button asChild variant="outline" size="sm">
                 <a href={`${PASTA}/${atual.arquivo}.html`} target="_blank" rel="noopener">
                   <ExternalLink className="h-4 w-4" /> <span className="hidden sm:inline">Nova aba</span>
