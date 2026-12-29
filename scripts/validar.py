@@ -109,6 +109,26 @@ def validar_consultas(normas):
         faltam = [n for n in principais if n not in vistos]
         if faltam:
             avisos.append(f"consultas/uso-normas.csv: {len(faltam)} norma(s) sem linha (contam como 'ambos' na busca por sentido): {', '.join(faltam[:10])}")
+    e2, a2 = validar_notas_verdes(normas, os.path.join(pasta, "notas-verdes.json"))
+    return erros + e2, avisos + a2
+
+
+def validar_notas_verdes(normas, caminho):
+    """Expressão em verde sob o título: toda norma vigente (não auxiliar) sem nome popular tem uma."""
+    import json
+    try:
+        with open(caminho, encoding="utf-8") as e:
+            notas = json.load(e)
+    except (OSError, ValueError):
+        return ["consultas/notas-verdes.json ausente ou inválido; o gerar_html.py falha"], []
+    devem = {n for n, d in normas.items() if not d["erro_fm"] and "norma_mae" not in d["fm"] and not d.get("auxiliar")
+             and d["fm"].get("situacao") == "vigente" and not (d["fm"].get("nomes_alternativos") or "").strip("[] ")}
+    erros = [f"consultas/notas-verdes.json: expressão vazia em {n}" for n, x in notas.items() if not str(x).strip()]
+    avisos = []
+    for rotulo, ns in (("sem nome popular nem nota verde", devem - set(notas)),
+                       ("com nota verde sobrando (revogada, auxiliar, com nome popular ou fora da base)", set(notas) - devem)):
+        if ns:
+            avisos.append(f"consultas/notas-verdes.json: {len(ns)} norma(s) {rotulo}: {', '.join(sorted(ns)[:10])}")
     return erros, avisos
 
 EPIGRAFE = re.compile(r"^[\s*_]*(LEI|DECRETO|RESOLU|PORTARIA|INSTRU|MEDIDA|EMENDA|DELIBERA|NORMA|CONSTITUI|ATO|ORDEM|CIRCULAR|DESPACHO|PROVIMENTO)", re.I)

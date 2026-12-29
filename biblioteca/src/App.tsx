@@ -23,6 +23,7 @@ type Norma = {
   situacao: string
   temas?: Record<string, string>
   apelidos: string[]
+  nota?: string
   ambiental?: boolean
 }
 
@@ -108,7 +109,9 @@ function numero(n: Norma) {
 
 // Nomes populares que aparecem em verde: até dois, sem os que só repetem o número do título
 // ("LC 140" na Lei Complementar 140/2011 vale só para a busca)
+// Sem nome popular, aparece a expressão sobre o âmbito da norma (consultas/notas-verdes.json).
 function nomesVisiveis(n: Norma): string[] {
+  if (n.nota) return [n.nota]
   const num = n.arquivo.match(/-(\d+)(?:-\d+)?-\d{4}$/)?.[1]
   return n.apelidos.filter((a) => !num || !normalizar(a).split(/[^a-z0-9]+/).includes(num)).slice(0, 2)
 }
@@ -326,7 +329,7 @@ export default function App() {
       if (situacao !== 'todas' && n.situacao !== situacao) return false
       if (tipos.length && !tipos.includes(categoria(n))) return false
       if (!termos.length) return true
-      const alvo = normalizar([n.norma, n.arquivo, n.ementa, n.orgao, ...n.apelidos].join(' '))
+      const alvo = normalizar([n.norma, n.arquivo, n.ementa, n.orgao, n.nota ?? '', ...n.apelidos].join(' '))
       return termos.every((t) => alvo.includes(t))
     })
   }, [normas, q, esfera, situacao, tipos])
