@@ -387,6 +387,23 @@ class BibliotecaUI(unittest.TestCase):
         self.painel.get_by_role('button', name='Buscar', exact=True).click()
         expect(self.res.get_by_role('region', name='Calibrar termos')).to_contain_text('Qual a relação de cada termo com “transporte”?')
 
+    def test_auxiliar_abre_pelo_link_mas_fica_fora_da_lista(self):
+        self.page.goto(self.url + '/#resolucao-conama-362-2005')
+        leitor = self.page.frame_locator('main iframe')
+        leitor.locator('a[href*="resolucao-conama-450-2012.html"]').first.evaluate('(a) => { setTimeout(() => a.click()) }')  # o clique troca o leitor
+        expect(self.page.locator('main')).to_contain_text('Norma auxiliar')
+        expect(leitor.locator('h1')).to_contain_text('CONAMA nº 450')
+        self.assertIn('#resolucao-conama-450-2012', self.page.url)
+        expect(self.page.locator('nav a[aria-current="page"]')).to_have_count(0)
+        self.page.locator('aside input').first.fill('450/2012')
+        expect(self.page.locator('nav a[href*="resolucao-conama-450-2012"]')).to_have_count(0)
+        self.page.go_back()
+        expect(leitor.locator('h1')).to_contain_text('CONAMA nº 362')
+
+    def test_auxiliar_abre_pelo_endereco(self):
+        self.page.goto(self.url + '/#resolucao-conama-450-2012')
+        expect(self.page.frame_locator('main iframe').locator('h1')).to_contain_text('CONAMA nº 450')
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)

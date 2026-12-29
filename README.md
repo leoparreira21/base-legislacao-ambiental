@@ -220,7 +220,7 @@ Decisão de Leo (17/12/2026). Cada norma tem um papel, dado por `python scripts/
 - **mista**: altera ou revoga outra norma, mas tem ao menos um artigo com conteúdo próprio;
 - **auxiliar**: altera ou revoga outra norma e todos os artigos dela são alteração, revogação, vigência ou veto. Só existe para mudar a diretora, cujo texto compilado já traz a mudança.
 
-As auxiliares ficam em `normas/auxiliares/`, com `papel: auxiliar` e `tags: []`, sem âmbito (`consultas/ambitos.json`) e sem linha na planilha de uso (`consultas/uso-normas.csv`). **Nunca são resultado de busca** (simples, avançada ou por sentido): o Worker as exclui pela lista `auxiliares` de `/sentido/config.json` e a biblioteca as deixa fora do catálogo. A página HTML delas continua existindo, porque a diretora aponta para elas ("Redação dada pela..."). Só as tags das diretoras e das mistas entram em `tags.md`.
+As auxiliares ficam em `normas/auxiliares/`, com `papel: auxiliar` e `tags: []`, sem âmbito (`consultas/ambitos.json`) e sem linha na planilha de uso (`consultas/uso-normas.csv`). **Nunca são resultado de busca** (simples, avançada ou por sentido): o Worker as exclui pela lista `auxiliares` de `/sentido/config.json` e a biblioteca as deixa fora da lista. A página HTML delas continua existindo, porque a diretora aponta para elas ("Redação dada pela..."): o link abre a auxiliar no leitor da biblioteca, com a indicação "Norma auxiliar" (lista `AUXILIARES_NORMAS` de `html/catalogo.js`). Só as tags das diretoras e das mistas entram em `tags.md`.
 
 Norma nova que só altera ou revoga outras: converta normalmente (relações, texto compilado da diretora) e rode `python scripts/classificar_normas.py --aplicar`, que a move para `normas/auxiliares/`, marca `papel: auxiliar`, zera as tags e a tira de `ambitos.json` e `uso-normas.csv`. O `validar.py` avisa quando uma norma em `normas/` parece auxiliar e dá erro se uma auxiliar tiver tags ou não tiver `papel: auxiliar`.
 
@@ -245,6 +245,14 @@ Além disso:
 - Na norma alteradora, cada nova redação aparece em citação (`>`) com ID próprio (`art1_cpt_alt1`) e link para o dispositivo alterado.
 
 Para buscar o texto não revogado segundo o acervo, exclua os **dispositivos** marcados `#revogado` (que não têm mais texto) e eventuais **trechos** tachados remanescentes, preservando a redação atual. Não exclua o artigo inteiro por uma tag agregada nem uma linha inteira que também contenha texto atual. Norma com `situacao: revogada` só entra no modo histórico. Essa filtragem não certifica vigência externa nem resolve transição por data.
+
+## Fórmulas
+
+- Use `$...$` para cálculos em notação matemática: `$\text{CECR} = \left[\frac{\text{vazão do efluente}}{\text{vazão do efluente} + \text{vazão de referência do corpo receptor}}\right] \times 100$`.
+- Preserve números, variáveis, ordem, sinais, agrupamentos e unidades do original. Use `_` e `^` para índices e expoentes (grupos entre chaves), `0{,}20` para vírgula decimal, `\text{...}` para palavras; letras de variáveis em itálico. `<sub>...</sub>` e `<sup>...</sup>` sem atributos podem aparecer no texto.
+- Comandos aceitos: `\frac`, `\sqrt`, `\sum`, `\prod`, `\left`, `\right`, `\times`, `\cdot`, `\div`, `\pm`, `\leq`, `\geq`, `\neq`, `\approx`, `\text`, `\mathrm`, `\log`, `\ln`, `\exp`, `\min`, `\max`, `\lvert`, `\rvert`, `\%`, `\,` e letras gregas. Comando desconhecido é erro de geração; não deduza o cálculo.
+- Pontuação final fora dos cifrões; não use barra vertical `|` em fórmula (separador de tabela). Valores monetários, datas, números de normas e limites simples continuam texto. Compare com o original caso a conversão tenha perdido a estrutura.
+- O HTML gera MathML nativo com texto linear em `alttext`, utilizado pela carga de busca. Não edite o HTML gerado à mão.
 
 ## Validação
 ```

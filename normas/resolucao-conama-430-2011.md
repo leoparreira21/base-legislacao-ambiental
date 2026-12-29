@@ -58,7 +58,7 @@ fonte: "PDF redigitado em Word (11 páginas, sem brasão, sem assinatura), envia
 - **Art. 4º, caput, inciso II** {#art4_cpt_inc2} Concentração de Efeito Não Observado-CENO: maior concentração do efluente que não causa efeito deletério estatisticamente significativo na sobrevivência e reprodução dos organismos, em um determinado tempo de exposição, nas condições de ensaio;
 - **Art. 4º, caput, inciso III** {#art4_cpt_inc3} Concentração do Efluente no Corpo Receptor-CECR, expressa em porcentagem:
   - **Art. 4º, caput, inciso III, alínea "a"** {#art4_cpt_inc3_alia} para corpos receptores confinados por calhas (rio, córregos etc.):
-    CECR = vazão do efluente / (vazão do efluente + vazão de referência do corpo receptor) × 100
+    $\text{CECR} = \frac{\text{vazão do efluente}}{\text{vazão do efluente} + \text{vazão de referência do corpo receptor}} \times 100$
   - **Art. 4º, caput, inciso III, alínea "b"** {#art4_cpt_inc3_alib} para áreas marinhas, estuarinas e lagos a CECR é estabelecida com base em estudo da dispersão física do efluente no corpo hídrico receptor, sendo a CECR limitada pela zona de mistura definida pelo órgão ambiental;
 - **Art. 4º, caput, inciso IV** {#art4_cpt_inc4} Concentração Letal Mediana-CL50 ou Concentração Efetiva Mediana-CE50: é a concentração do efluente que causa efeito agudo (letalidade ou imobilidade) a 50% dos organismos, em de terminado período de exposição, nas condições de ensaio;
 - **Art. 4º, caput, inciso V** {#art4_cpt_inc5} Efluente: é o termo usado para caracterizar os despejos líquidos provenientes de diversas atividades ou processos;
@@ -354,7 +354,7 @@ fonte: "PDF redigitado em Word (11 páginas, sem brasão, sem assinatura), envia
 Fonte: PDF enviado por Leo, redigitado em Word (11 páginas), sem brasão, sem indicação da publicação e sem data, local e assinatura ao final. Os dados de publicação no frontmatter (DOU nº 92, de 16/05/2011, pág. 89) não constam do PDF e vêm da ficha da resolução no portal do CONAMA; conferir se necessário. O texto foi mantido como está no PDF. Os pontos abaixo são do PDF, não erros de transcrição (conferidos nas imagens das páginas):
 
 - Art. 4º, I: "sem com prometer"; IV: "em de terminado período"; XIV: "e de limitada pela superfície" (palavras partidas).
-- Art. 4º, III, "a": a fórmula da CECR aparece como fração (vazão do efluente sobre a soma da vazão do efluente com a vazão de referência do corpo receptor, vezes 100). Foi transcrita em uma linha: `CECR = vazão do efluente / (vazão do efluente + vazão de referência do corpo receptor) × 100`.
+- Art. 4º, III, "a": a fórmula da CECR aparece como fração (vazão do efluente sobre a soma da vazão do efluente com a vazão de referência do corpo receptor, vezes 100). Foi transcrita em notação matemática, sem alteração dos termos ou da operação.
 - Art. 7º, caput: "empreendi mento".
 - Art. 16, I, "a": "pH entre 5 a 9" (no art. 21, I, "a": "pH entre 5 e 9").
 - Art. 16, I, "c" e art. 21, I, "c": "1hora" e "cone Imhof" (a grafia usual é Imhoff); no art. 21, I, "c": "até1 mL/Lem teste".
