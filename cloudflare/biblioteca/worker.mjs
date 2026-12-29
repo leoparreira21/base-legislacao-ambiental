@@ -17,6 +17,8 @@
 // resultados, só fazem subir no rank (BM25) quem traz a expressão inteira ou os termos juntos.
 // ── Consulta avançada: a expressão vai ao FTS5 como foi escrita (AND, OR, NOT, NEAR,
 // "frase", prefixo*, parênteses) ─────────────────────────────────────────────────────────
+import { rotaVetorizada } from './vetorizada.mjs';
+
 const MAPA_ACENTOS = { 'á': 'a', 'à': 'a', 'ã': 'a', 'â': 'a', 'é': 'e', 'ê': 'e', 'í': 'i', 'ó': 'o', 'õ': 'o', 'ô': 'o', 'ú': 'u', 'ç': 'c' };
 const OPERADORES_FTS = new Set(['and', 'or', 'not', 'near']);
 const DISTANCIA_PROXIMIDADE = 5; // NEAR do bônus de proximidade
@@ -1572,6 +1574,11 @@ async function api(request, env, url, ctx) {
     return Response.redirect(`${url.origin}/api/lacunas?token=${encodeURIComponent(token)}&status=${encodeURIComponent(voltarStatus)}&ordem=${encodeURIComponent(voltarOrdem)}`, 303);
   }
 
+  // Busca vetorizada (em análise), com senha e limite diário: vetorizada.mjs
+  if (url.pathname === '/api/vetorizada') {
+    return rotaVetorizada(request, env, { tokenValido, filtrosDaBusca, gerarVetores, notasDeNormas, notasPorSentido, dispositivosPorId, normasPorId, buscarPorNorma, construirConsultaSimples });
+  }
+
   if (url.pathname === '/api' || url.pathname === '/api/') {
     return Response.json({
       servico: 'Biblioteca de Legislação Ambiental',
@@ -1586,6 +1593,7 @@ async function api(request, env, url, ctx) {
         'POST /api/buscar-avancado': 'Consulta avançada (body: q, tipo_norma, esfera, ano, tipo, ocultar_revogados, limit)',
         'GET /api/filtros': 'Valores disponíveis para os filtros (tipo de norma, esfera, ano)',
         'GET /api/especificar?q=termos': 'Termos do vocabulário que casam com o digitado (passo "Especifique:" da busca por sentido)',
+        'POST /api/vetorizada': 'Busca vetorizada, em análise (com senha): normas aplicáveis a um caso',
         'GET /api/legislacao/:slug': 'Dispositivos de uma legislação',
         'GET /api/listar': 'Lista todas as legislações',
         'GET /api/estrutura/:slug': 'Estrutura hierárquica',

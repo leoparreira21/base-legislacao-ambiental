@@ -28,6 +28,11 @@
     { "binding": "VECTORIZE", "index_name": "legislacao-dispositivos" },
     { "binding": "VECTORIZE_NORMAS", "index_name": "legislacao-normas" }
   ],
+  // Busca vetorizada (em análise): no máximo 10 pedidos por minuto por endereço, contra quem tente
+  // adivinhar a senha. A senha é o segredo VETORIZADA_SENHA, criado no painel.
+  "ratelimits": [
+    { "name": "TENTATIVAS_SENHA", "namespace_id": "2901", "simple": { "limit": 10, "period": 60 } }
+  ],
   // O cron mantém os vetores iguais ao D1: reindexa só o que mudou (função scheduled do worker.mjs).
   // A cada 2 min enquanto falta vetor (carga inicial ou recarga do D1); depois só a cada 10 min.
   "triggers": { "crons": ["*/2 * * * *"] },

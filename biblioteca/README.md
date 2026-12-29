@@ -91,6 +91,11 @@ norma, esfera, ano, tipo de dispositivo, ocultar revogados) vão ao D1 como `tip
 `tipo` e `ocultar_revogados`; as opções vêm de `/api/filtros`, com os nomes que estão no D1. O destaque usa
 os `termos` devolvidos pela API. Lista da norma e localizador repetem o mesmo modo e os mesmos filtros.
 
+Busca vetorizada (em análise, 29/12/2026): `BuscaVetorizada.tsx`, aberta pelo botão tracejado abaixo do seletor. Pede a senha
+(guardada em `localStorage`, chave `biblioteca-vetorizada`), manda o caso para `POST /api/vetorizada` e mostra os grupos na
+mesma área dos outros resultados. O último resultado fica só na memória da página, para não gastar outra consulta ao
+abrir uma norma no celular. Regras e custo: README da raiz.
+
 Busca por sentido (28/11/2026; por norma desde 29/11/2026): a terceira opção do seletor, "Por sentido", manda `modo=sentido`
 para `/api/buscar` e recebe `normas` (uma por norma, com `nota` de 0 a 1 da súmula, `ambito_citado` e até 3
 `dispositivos`, cada um com a sua `nota`, mais `total_dispositivos`) e `dispositivos_gerais` (dispositivos das normas

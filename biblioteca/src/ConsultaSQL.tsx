@@ -7,6 +7,7 @@ import type { ReactNode } from 'react'
 import RotuloDispositivo from './RotuloDispositivo'
 import Folhinha from './Folhinha'
 import CalibrarTermos from './CalibrarTermos'
+import BuscaVetorizada from './BuscaVetorizada'
 import { buscarDispositivos, carregarFiltros, parametrosBusca } from './consulta'
 import { acharMarcas, prepararTermos } from './marcas'
 import type { ConsultaPublicada, Filtros, ModoConsulta, ParametrosConsulta, Resultado } from './consulta'
@@ -119,6 +120,9 @@ function destacar(texto: string, lista: string[]) {
 export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, publicarConsulta, abrir, aberto, fechar, destino = null, aoMudarResultados }: Props) {
   const [q, setQ] = useState('')
   const [modo, setModo] = useState<ModoFaixa>('simples')
+  // Busca vetorizada (em análise): tela à parte; as três consultas ficam como estavam
+  const [vetorizada, setVetorizada] = useState(false)
+  const [temVetorizada, setTemVetorizada] = useState(false)
   const [feita, setFeita] = useState<ParametrosConsulta | null>(null)
   const [termos, setTermos] = useState<string[]>([])
   const [esfera, setEsfera] = useState('')
@@ -351,7 +355,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
 
   // Resultados (lista por norma ou sugestões por sentido): na coluna, abaixo da caixa, ou na
   // área central quando a página passa `destino` (sem norma aberta, tela larga).
-  const temResultados = !!res || !!sugestoes || !!especificar
+  const temResultados = vetorizada ? temVetorizada : !!res || !!sugestoes || !!especificar
   useEffect(() => { aoMudarResultados?.(temResultados) }, [temResultados])
   const resultados = (
       <section aria-label="Resultados da consulta" className="min-h-0 flex-1 overflow-y-auto" aria-live="polite">
@@ -579,14 +583,23 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
             <button
               key={m}
               type="button"
-              aria-pressed={modo === m}
-              onClick={() => setModo(m)}
-              className={`rounded px-2.5 py-1 font-medium transition-colors ${modo === m ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground'}`}
+              aria-pressed={!vetorizada && modo === m}
+              onClick={() => { setVetorizada(false); setModo(m) }}
+              className={`rounded px-2.5 py-1 font-medium transition-colors ${!vetorizada && modo === m ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground'}`}
             >
               {m === 'simples' ? 'Simples' : m === 'avancado' ? 'Avançada' : 'Por sentido'}
             </button>
           ))}
         </div>
+        <button
+          type="button"
+          aria-pressed={vetorizada}
+          onClick={() => setVetorizada(true)}
+          className={`block rounded-md border border-dashed px-2.5 py-1 text-xs font-medium transition-colors ${vetorizada ? 'border-primary bg-primary text-primary-foreground' : 'border-primary/50 text-primary hover:bg-primary/10'}`}
+        >
+          Busca vetorizada (em análise)
+        </button>
+        {!vetorizada && <>
         <form noValidate onSubmit={buscar} className="flex gap-1.5" role="search">
           <div className="relative flex-1">
             <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
@@ -659,8 +672,12 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
           )}
         </div>
         <p className="text-[11px] leading-snug text-muted-foreground">{AJUDA[modo]}</p>
+        </>}
       </header>
 
+      <BuscaVetorizada ativa={vetorizada} destino={destino} aoMudarResultados={setTemVetorizada}
+        esferaDe={esferaDe} nomeDe={nomeDe} ementaDe={ementaDe} ambientalDe={ambientalDe} abrir={abrir} aberto={aberto} />
+      {!vetorizada && <>
       {erro && <p className="p-4 text-sm text-destructive">{erro}</p>}
       {!temResultados && !erro && (
         <p className="p-4 text-sm leading-relaxed text-muted-foreground">
@@ -674,6 +691,7 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
         </p>
       )}
       {destino ? temResultados && createPortal(resultados, destino) : resultados}
+      </>}
     </div>
   )
 }
