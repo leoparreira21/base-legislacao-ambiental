@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 7300/1990
+norma: Decreto Estadual nº 7.300/1990
 arquivo: decreto-estadual-7300-1990
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1735); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 7300, de 24 de setembro de 1990 {#decreto-estadual-7300-1990}
+# Decreto Estadual nº 7.300, de 24 de setembro de 1990 {#decreto-estadual-7300-1990}
 
 > **Ementa (cadastro do SIA):** CRIA O PARQUE ESTADUAL PICO DO MORUMBI NA COMARCA DE MORRETES COMO MENCIONADO NESSE DECRETO...
 

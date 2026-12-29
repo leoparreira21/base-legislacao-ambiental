@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 5899/2017
+norma: Decreto Estadual nº 5.899/2017
 arquivo: decreto-estadual-5899-2017
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [empreendimento-rodoviario]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=167287), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 5899, de 9 de janeiro de 2017 {#decreto-estadual-5899-2017}
+# Decreto Estadual nº 5.899, de 9 de janeiro de 2017 {#decreto-estadual-5899-2017}
 
 > **Ementa:** Aprova o Sistema Rodoviário Estadual - 2016 elaborado pela Secretaria de Estado de Infraestrutura e Logística - SEIL.
 

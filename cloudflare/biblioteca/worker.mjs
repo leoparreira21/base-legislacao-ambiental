@@ -237,10 +237,14 @@ async function buscar(env, expressao, filtros, limit = 20) {
 // O termo casa pela palavra inteira, com as mesmas variações de plural da busca no texto.
 // Dentro de cada faixa a ordem continua a do BM25 (melhor dispositivo). Norma da faixa 1 ou 2
 // sem nenhum dispositivo com todos os termos também entra (com 0 ocorrências), no fim da faixa.
+// Para identificar a norma por número no título, 21.023 e 21023 são equivalentes.
+// Não alterar a tokenização FTS5 dos dispositivos.
+const semPontosMilhar = (texto) => String(texto).replace(/\b\d{1,3}(?:\.\d{3})+\b/g, (n) => n.replaceAll('.', ''));
+
 export function faixaDaNorma(grupos, nome, ementa) {
   if (!grupos.length) return 3;
-  const tituloP = new Set(normalizar(nome ?? '').split(' '));
-  const ementaP = new Set(normalizar(ementa ?? '').split(' '));
+  const tituloP = new Set(normalizar(semPontosMilhar(nome ?? '')).split(' '));
+  const ementaP = new Set(normalizar(semPontosMilhar(ementa ?? '')).split(' '));
   const casa = (palavras) => (g) => g.some((t) => palavras.has(t));
   if (grupos.every(casa(tituloP))) return 1;
   if (grupos.every((g) => casa(tituloP)(g) || casa(ementaP)(g))) return 2;
@@ -248,7 +252,7 @@ export function faixaDaNorma(grupos, nome, ementa) {
 }
 
 async function faixasDaConsulta(env, texto, filtros) {
-  const grupos = extrairTermos(texto).map((t) => [t, ...variantesPlural(t)]);
+  const grupos = extrairTermos(semPontosMilhar(texto)).map((t) => [t, ...variantesPlural(t)]);
   if (!grupos.length) return new Map();
   const f = whereFiltrosNorma(filtros);
   const { results } = await env.DB.prepare(`SELECT l.id, l.nome, l.apelido, l.ementa FROM legislacoes l WHERE 1 = 1${f.sql}`)

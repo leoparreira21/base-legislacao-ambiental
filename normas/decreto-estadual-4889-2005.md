@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4889/2005
+norma: Decreto Estadual nº 4.889/2005
 arquivo: decreto-estadual-4889-2005
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [materia-prima-florestal, construcao-civil, licitacao]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=53549), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 4889, de 31 de maio de 2005 {#decreto-estadual-4889-2005}
+# Decreto Estadual nº 4.889, de 31 de maio de 2005 {#decreto-estadual-4889-2005}
 
 > **Ementa:** Estabelece procedimentos de controle ambiental para a utilização de produtos e subprodutos de madeira de origem nativa em obras e serviços de engenharia contratados pelo Estado do Paraná e dá providências correlatas.
 

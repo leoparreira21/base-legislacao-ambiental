@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 11684/2014
+norma: Decreto Estadual nº 11.684/2014
 arquivo: decreto-estadual-11684-2014
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=124926), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 11684, de 18 de julho de 2014 {#decreto-estadual-11684-2014}
+# Decreto Estadual nº 11.684, de 18 de julho de 2014 {#decreto-estadual-11684-2014}
 
 > **Ementa:** Altera e Atualiza o Zoneamento do Uso e Ocupação do Solo da Unidade Territorial de Planejamento do Itaqui, instituído pelo [[decreto-estadual-1454-1999|Decreto Estadual nº 1.454, de 26 de outubro de 1999]].
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1562/2011
+norma: Decreto Estadual nº 1.562/2011
 arquivo: decreto-estadual-1562-2011
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [utilidade-publica, porto, app]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=60549), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 1562, de 31 de maio de 2011 {#decreto-estadual-1562-2011}
+# Decreto Estadual nº 1.562, de 31 de maio de 2011 {#decreto-estadual-1562-2011}
 
 > **Ementa:** Declara de utilidade pública as áreas do Macro Zoneamento da Área do Porto Organizado de Paranaguá configurada como as áreas de expansão, para fins de intervenção em área de Preservação Permanente - APP, onde serão instalados investimentos e obras de interesse público.
 

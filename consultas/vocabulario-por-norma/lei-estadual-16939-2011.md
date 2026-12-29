@@ -1,4 +1,4 @@
-# Lei Estadual nº 16939/2011 — vocabulário de busca
+# Lei Estadual nº 16.939/2011 — vocabulário de busca
 
 **Chave do ato** · Paraná · Assembleia Legislativa do Estado do Paraná · lei · 16939 · 2011
 

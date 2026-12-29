@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 17445/2012
+norma: Lei Estadual nº 17.445/2012
 arquivo: lei-estadual-17445-2012
 tipo: lei
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [empreendimento-rodoviario, fiscalizacao, divida-ativa, processo-administr
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=83933), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 17445, de 27 de dezembro de 2012 {#lei-estadual-17445-2012}
+# Lei Estadual nº 17.445, de 27 de dezembro de 2012 {#lei-estadual-17445-2012}
 
 > **Ementa:** Institui a Taxa de Fiscalização do Uso ou Ocupação da Faixa de Domínio das Rodovias no Estado do Paraná, administradas pelo DER – Departamento de Estradas de Rodagem do Estado do Paraná.
 

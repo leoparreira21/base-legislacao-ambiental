@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4800/1998
+norma: Decreto Estadual nº 4.800/1998
 arquivo: decreto-estadual-4800-1998
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1059); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 4800, de 21 de setembro de 1998 {#decreto-estadual-4800-1998}
+# Decreto Estadual nº 4.800, de 21 de setembro de 1998 {#decreto-estadual-4800-1998}
 
 > **Ementa (cadastro do SIA):** Cria o Parque Estadual das Araucárias.
 

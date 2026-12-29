@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4404/1988
+norma: Decreto Estadual nº 4.404/1988
 arquivo: decreto-estadual-4404-1988
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1729); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 4404, de 14 de dezembro de 1988 {#decreto-estadual-4404-1988}
+# Decreto Estadual nº 4.404, de 14 de dezembro de 1988 {#decreto-estadual-4404-1988}
 
 > **Ementa (cadastro do SIA):** CRIA A FLORESTA ESTADUAL METROPOLITANA, NO MUNICÍPIO E COMARCA DE PIRAQUARA...
 

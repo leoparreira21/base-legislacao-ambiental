@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 5304/2002
+norma: Decreto Estadual nº 5.304/2002
 arquivo: decreto-estadual-5304-2002
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [bacia-hidrografica, recursos-hidricos]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1043); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 5304, de 5 de fevereiro de 2002 {#decreto-estadual-5304-2002}
+# Decreto Estadual nº 5.304, de 5 de fevereiro de 2002 {#decreto-estadual-5304-2002}
 
 > **Ementa (cadastro do SIA):** Institui o Comitê das Bacias do Alto Iguaçu/ Alto Ribeira e designa seus integrantes.
 

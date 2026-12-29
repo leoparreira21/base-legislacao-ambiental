@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 3320/2004
+norma: Decreto Estadual nº 3.320/2004
 arquivo: decreto-estadual-3320-2004
 tipo: decreto
 esfera: estadual
@@ -21,7 +21,7 @@ tags: [app, area-prioritaria, averbacao, biodiversidade, compensacao-reserva-leg
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=63); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 3320, de 12 de julho de 2004 {#decreto-estadual-3320-2004}
+# Decreto Estadual nº 3.320, de 12 de julho de 2004 {#decreto-estadual-3320-2004}
 
 > **Ementa (cadastro do SIA):** Aprova os critérios, normas, procedimentos e conceitos aplicáveis ao SISLEG
 

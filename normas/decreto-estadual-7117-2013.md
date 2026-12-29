@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 7117/2013
+norma: Decreto Estadual nº 7.117/2013
 arquivo: decreto-estadual-7117-2013
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [produto-perigoso, plano-atendimento-emergencia]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=85098), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 7117, de 28 de janeiro de 2013 {#decreto-estadual-7117-2013}
+# Decreto Estadual nº 7.117, de 28 de janeiro de 2013 {#decreto-estadual-7117-2013}
 
 > **Ementa:** Institui a Comissão Estadual de Prevenção, Preparação e Resposta Rápida à Emergências Ambientais que envolvam Produtos Químicos Perigosos e revoga o [[decreto-estadual-4299-2001|Decreto Estadual 4.299, de 21 de junho de 2001]].
 

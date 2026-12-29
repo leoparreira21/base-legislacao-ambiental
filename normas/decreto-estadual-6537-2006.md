@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 6537/2006
+norma: Decreto Estadual nº 6.537/2006
 arquivo: decreto-estadual-6537-2006
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1727); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 6537, de 3 de maio de 2006 {#decreto-estadual-6537-2006}
+# Decreto Estadual nº 6.537, de 3 de maio de 2006 {#decreto-estadual-6537-2006}
 
 > **Ementa (cadastro do SIA):** Cria o PARQUE ESTADUAL DE SANTA CLARA, nos Municípios de Candói, Foz do Jordão e Pinhão...
 

@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 17134/2012
+norma: Lei Estadual nº 17.134/2012
 arquivo: lei-estadual-17134-2012
 tipo: lei
 esfera: estadual
@@ -25,7 +25,7 @@ tags: [biodiversidade, recurso-hidrico, manancial, unidade-conservacao, rppn, ve
 fonte: "Diário Oficial do Estado do Paraná nº 8.700, de 25/04/2012 (PDF enviado por Leo), compilado com os arts. 63 a 66 da Lei nº 18.295/2014, já na base"
 ---
 
-# Lei Estadual nº 17134, de 25 de abril de 2012 {#lei-estadual-17134-2012}
+# Lei Estadual nº 17.134, de 25 de abril de 2012 {#lei-estadual-17134-2012}
 
 > **Ementa:** Institui o Pagamento por Serviços Ambientais, em especial os prestados pela Conservação da Biodiversidade, integrante do Programa Bioclima Paraná, bem como dispõe sobre o Biocrédito.
 

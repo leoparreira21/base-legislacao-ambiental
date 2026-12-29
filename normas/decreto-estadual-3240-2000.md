@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 3240/2000
+norma: Decreto Estadual nº 3.240/2000
 arquivo: decreto-estadual-3240-2000
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [fundo-ambiental]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1044); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 3240, de 8 de dezembro de 2000 {#decreto-estadual-3240-2000}
+# Decreto Estadual nº 3.240, de 8 de dezembro de 2000 {#decreto-estadual-3240-2000}
 
 > **Ementa (cadastro do SIA):** Aprova o Regulamento do Fundo Estadual do Meio Ambiente - FEMA
 

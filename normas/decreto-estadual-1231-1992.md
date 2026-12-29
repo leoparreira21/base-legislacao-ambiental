@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1231/1992
+norma: Decreto Estadual nº 1.231/1992
 arquivo: decreto-estadual-1231-1992
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [apa, unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1741); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1231, de 27 de março de 1992 {#decreto-estadual-1231-1992}
+# Decreto Estadual nº 1.231, de 27 de março de 1992 {#decreto-estadual-1231-1992}
 
 > **Ementa (cadastro do SIA):** DECLARAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL PARA ASSEGURAR A PROTEÇÃO DO LIMITE NATURAL ENTRE OS PLANALTOS PARANAENSE E LOCAIS DE BELEZA CÊNICA E DE VESTÍGIOS ARQUEOLÓGICOS E PRÉ-HISTÓRICOS...
 

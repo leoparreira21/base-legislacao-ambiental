@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 16939/2011
+norma: Lei Estadual nº 16.939/2011
 arquivo: lei-estadual-16939-2011
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [vegetacao-nativa, manejo-florestal, producao-florestal]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=61892), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 16939, de 3 de novembro de 2011 {#lei-estadual-16939-2011}
+# Lei Estadual nº 16.939, de 3 de novembro de 2011 {#lei-estadual-16939-2011}
 
 > **Ementa:** Assegura aos proprietários rurais o direito de explorar economicamente a madeira de árvores nativas vítimas de causas naturais (ventos, tempestades, raios).
 

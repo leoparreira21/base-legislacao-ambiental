@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 22996/2026
+norma: Lei Estadual nº 22.996/2026
 arquivo: lei-estadual-22996-2026
 tipo: lei
 esfera: estadual
@@ -25,7 +25,7 @@ tags: []
 fonte: "Diário Oficial do Estado do Paraná nº 12.095, de 27/02/2026, p. 5 (PDF enviado por Leo)"
 ---
 
-# Lei Estadual nº 22996, de 27 de fevereiro de 2026 {#lei-estadual-22996-2026}
+# Lei Estadual nº 22.996, de 27 de fevereiro de 2026 {#lei-estadual-22996-2026}
 
 > **Ementa:** Altera a [[lei-estadual-17133-2012|Lei nº 17.133, de 25 de abril de 2012]], que institui a Política Estadual sobre Mudança do Clima.
 

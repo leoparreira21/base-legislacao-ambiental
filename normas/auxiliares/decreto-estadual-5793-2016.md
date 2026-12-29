@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 5793/2016
+norma: Decreto Estadual nº 5.793/2016
 arquivo: decreto-estadual-5793-2016
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=166838), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 5793, de 22 de dezembro de 2016 {#decreto-estadual-5793-2016}
+# Decreto Estadual nº 5.793, de 22 de dezembro de 2016 {#decreto-estadual-5793-2016}
 
 > **Ementa:** Altera o Regulamento que define o documento técnico científico Zoneamento Ecológico-Econômico do Litoral Paranaense, ZEE PR – Litoral.
 

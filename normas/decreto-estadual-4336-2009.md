@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4336/2009
+norma: Decreto Estadual nº 4.336/2009
 arquivo: decreto-estadual-4336-2009
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [poder-publico]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=49428), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 4336, de 25 de fevereiro de 2009 {#decreto-estadual-4336-2009}
+# Decreto Estadual nº 4.336, de 25 de fevereiro de 2009 {#decreto-estadual-4336-2009}
 
 > **Ementa:** Os bens móveis e outros classificados como material permanente de propriedade do Estado do Paraná, poderão ser doados, para fins de interesse social.
 

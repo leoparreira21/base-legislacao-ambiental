@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4435/2016
+norma: Decreto Estadual nº 4.435/2016
 arquivo: decreto-estadual-4435-2016
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [manancial, regiao-metropolitana, zoneamento]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=158763), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 4435, de 29 de junho de 2016 {#decreto-estadual-4435-2016}
+# Decreto Estadual nº 4.435, de 29 de junho de 2016 {#decreto-estadual-4435-2016}
 
 > **Ementa:** Declara as Áreas de Interesse de Mananciais de Abastecimento Público da Região Metropolitana de Curitiba e dá outras providências.
 

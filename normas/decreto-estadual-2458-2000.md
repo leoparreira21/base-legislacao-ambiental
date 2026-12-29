@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 2458/2000
+norma: Decreto Estadual nº 2.458/2000
 arquivo: decreto-estadual-2458-2000
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [empreendimento-rodoviario, orgao-gestor]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=34484), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 2458, de 14 de agosto de 2000 {#decreto-estadual-2458-2000}
+# Decreto Estadual nº 2.458, de 14 de agosto de 2000 {#decreto-estadual-2458-2000}
 
 > **Ementa:** Aprovação do Regulamento do Departamento de Estradas de Rodagem - DER.
 

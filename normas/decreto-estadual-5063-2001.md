@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 5063/2001
+norma: Decreto Estadual nº 5.063/2001
 arquivo: decreto-estadual-5063-2001
 tipo: decreto
 esfera: estadual
@@ -21,7 +21,7 @@ tags: [apa, area-urbana, manancial, regiao-metropolitana, unidade-conservacao, u
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1627); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 5063, de 20 de novembro de 2001 {#decreto-estadual-5063-2001}
+# Decreto Estadual nº 5.063, de 20 de novembro de 2001 {#decreto-estadual-5063-2001}
 
 > **Ementa (cadastro do SIA):** Altera e atualiza o Zoneamento Ecológico Econômico da Área de Proteção Ambiental denominada APA Estadual do Passaúna da Secretaria da Estado do Meio Ambiente e Recursos Hídricos - SEMA.
 

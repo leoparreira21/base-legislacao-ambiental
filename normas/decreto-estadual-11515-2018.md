@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 11515/2018
+norma: Decreto Estadual nº 11.515/2018
 arquivo: decreto-estadual-11515-2018
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [pra, car, reserva-legal, app, termo-compromisso, regularizacao, imovel-ru
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=209637), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 11515, de 29 de outubro de 2018 {#decreto-estadual-11515-2018}
+# Decreto Estadual nº 11.515, de 29 de outubro de 2018 {#decreto-estadual-11515-2018}
 
 > **Ementa:** Regulamenta a [[lei-estadual-18295-2014|Lei nº 18.295, de 10 de novembro de 2014]], que dispõe sobre as formas, prazos e procedimentos para a regularização ambiental das propriedades rurais no Estado do Paraná.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 9085/2013
+norma: Decreto Estadual nº 9.085/2013
 arquivo: decreto-estadual-9085-2013
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [mudanca-climatica, gee, inventario-emissoes, compensacao, incentivo, lice
 fonte: "Diário Oficial do Estado do Paraná nº 9.058, de 04/10/2013, pp. 7-8 (PDF enviado por Leo)"
 ---
 
-# Decreto Estadual nº 9085, de 4 de outubro de 2013 {#decreto-estadual-9085-2013}
+# Decreto Estadual nº 9.085, de 4 de outubro de 2013 {#decreto-estadual-9085-2013}
 
 > **Ementa:** Regulamenta a [[lei-estadual-17133-2012|Lei nº 17.133, de 25 de abril de 2012]], que institui a Política Estadual de Mudança do Clima, e dá outras providências.
 
