@@ -222,3 +222,10 @@ test('sem carga registrada, confere com o D1 e recarrega só as diferentes', asy
   assert.deepEqual(r2.plano.carregar, []);
   rmSync(repo, { recursive: true, force: true });
 });
+
+test('MathML usa alttext linear na busca sem colar termos da fração', async () => {
+  const { parseNorma } = await import('../cloudflare/biblioteca/carga/lib/parser.mjs');
+  const html = '<title>Teste</title><main><details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="cpt"><p>Antes <math alttext="CECR = (vazão do efluente) / (vazão de referência) × 100"><mfrac><mi>efluente</mi><mi>vazão</mi></mfrac></math>; outra <math alttext="x &lt; 10"><mi>x</mi><mo>&lt;</mo><mn>10</mn></math>.</p></div></div></details></main>';
+  assert.equal(parseNorma(html, 'teste').dispositivos.find(d => d.id_html === 'art1').texto,
+    'Antes CECR = (vazão do efluente) / (vazão de referência) × 100; outra x < 10.');
+});

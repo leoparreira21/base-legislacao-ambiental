@@ -244,6 +244,14 @@ Além disso:
 
 Para buscar o texto não revogado segundo o acervo, exclua os **dispositivos** marcados `#revogado` (que não têm mais texto) e eventuais **trechos** tachados remanescentes, preservando a redação atual. Não exclua o artigo inteiro por uma tag agregada nem uma linha inteira que também contenha texto atual. Norma com `situacao: revogada` só entra no modo histórico. Essa filtragem não certifica vigência externa nem resolve transição por data.
 
+## Fórmulas
+
+- Use `$...$` para cálculos em notação matemática: `$\text{CECR} = \left[\frac{\text{vazão do efluente}}{\text{vazão do efluente} + \text{vazão de referência do corpo receptor}}\right] \times 100$`.
+- Preserve números, variáveis, ordem, sinais, agrupamentos e unidades do original. Use `_` e `^` para índices e expoentes (grupos entre chaves), `0{,}20` para vírgula decimal, `\text{...}` para palavras; letras de variáveis em itálico. `<sub>...</sub>` e `<sup>...</sup>` sem atributos podem aparecer no texto.
+- Comandos aceitos: `\frac`, `\sqrt`, `\sum`, `\prod`, `\left`, `\right`, `\times`, `\cdot`, `\div`, `\pm`, `\leq`, `\geq`, `\neq`, `\approx`, `\text`, `\mathrm`, `\log`, `\ln`, `\exp`, `\min`, `\max`, `\lvert`, `\rvert`, `\%`, `\,` e letras gregas. Comando desconhecido é erro de geração; não deduza o cálculo.
+- Pontuação final fora dos cifrões; não use barra vertical `|` em fórmula (separador de tabela). Valores monetários, datas, números de normas e limites simples continuam texto. Compare com o original caso a conversão tenha perdido a estrutura.
+- O HTML gera MathML nativo com texto linear em `alttext`, utilizado pela carga de busca. Não edite o HTML gerado à mão.
+
 ## Validação
 ```
 python scripts/validar.py                          # erros bloqueiam o commit
