@@ -38,4 +38,4 @@ publicacao: "DOU nº 238, de 14/12/2015, Seção 1, p. 121; retificação no DOU
 
 ## Notas de transcrição {#notas-transcricao}
 
-Fonte: PDF do CONAMA de 1 página. Dados de publicação e retificação preservados no frontmatter; quadro de correlação do portal retirado do texto normativo. A norma prorroga prazos por cinco anos; não se atribui novo prazo a partir da conversão. Resolução CONAMA 428/2010 fora da base: registrada a relação, sem inventar seu texto ou aplicar alteração em arquivo inexistente.
+Fonte: PDF do CONAMA de 1 página. Dados de publicação e retificação preservados no frontmatter; quadro de correlação do portal retirado do texto normativo. A norma prorroga prazos por cinco anos; não se atribui novo prazo a partir da conversão. A alteração está compilada na [[resolucao-conama-428-2010|Resolução CONAMA nº 428/2010]]; no art. 5º, III, a redação da 473/2015 já foi substituída pela da [[resolucao-conama-508-2025|Resolução CONAMA nº 508/2025]].
