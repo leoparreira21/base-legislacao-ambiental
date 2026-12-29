@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4230/2001
+norma: Decreto Estadual nº 4.230/2001
 arquivo: decreto-estadual-4230-2001
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1050); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 4230, de 5 de junho de 2001 {#decreto-estadual-4230-2001}
+# Decreto Estadual nº 4.230, de 5 de junho de 2001 {#decreto-estadual-4230-2001}
 
 > **Ementa (cadastro do SIA):** Cria a ESTAÇÃO ECOLÓGICA DE FERNANDES PINHEIRO
 

@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 13039/2001
+norma: Lei Estadual nº 13.039/2001
 arquivo: lei-estadual-13039-2001
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [medicamento, residuo-servico-saude, logistica-reversa]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1036); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Lei Estadual nº 13039, de 11 de janeiro de 2001 {#lei-estadual-13039-2001}
+# Lei Estadual nº 13.039, de 11 de janeiro de 2001 {#lei-estadual-13039-2001}
 
 > **Ementa:** Súmula: Dispõe que é de responsabilidade das indústrias farmacêuticas e das empresas de distribuição de medicamentos, dar destinação adequada a medicamentos com prazos de validade vencidos e adota outras providências.
 

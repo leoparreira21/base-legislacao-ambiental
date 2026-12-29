@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 2322/2000
+norma: Decreto Estadual nº 2.322/2000
 arquivo: decreto-estadual-2322-2000
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1054); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 2322, de 19 de julho de 2000 {#decreto-estadual-2322-2000}
+# Decreto Estadual nº 2.322, de 19 de julho de 2000 {#decreto-estadual-2322-2000}
 
 > **Ementa (cadastro do SIA):** Cria o PARQUE ESTADUAL DO RIO GUARANI
 

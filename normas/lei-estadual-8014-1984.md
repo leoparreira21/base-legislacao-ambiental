@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 8014/1984
+norma: Lei Estadual nº 8.014/1984
 arquivo: lei-estadual-8014-1984
 tipo: lei
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [conservacao-solo, erosao, uso-solo, area-prioritaria]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=7677), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 8014, de 14 de dezembro de 1984 {#lei-estadual-8014-1984}
+# Lei Estadual nº 8.014, de 14 de dezembro de 1984 {#lei-estadual-8014-1984}
 
 > **Ementa:** Dispõe sobre a preservação do solo agrícola e adota outras providências.
 

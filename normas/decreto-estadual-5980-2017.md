@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 5980/2017
+norma: Decreto Estadual nº 5.980/2017
 arquivo: decreto-estadual-5980-2017
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [zoneamento, uso-solo, parcelamento-solo]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=167879), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 5980, de 19 de janeiro de 2017 {#decreto-estadual-5980-2017}
+# Decreto Estadual nº 5.980, de 19 de janeiro de 2017 {#decreto-estadual-5980-2017}
 
 > **Ementa:** Estabelece o Zoneamento, Uso e Ocupação do Solo para o Município de Pontal do Paraná, e dá outras providências.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 3256/1997
+norma: Decreto Estadual nº 3.256/1997
 arquivo: decreto-estadual-3256-1997
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1062); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 3256, de 30 de junho de 1997 {#decreto-estadual-3256-1997}
+# Decreto Estadual nº 3.256, de 30 de junho de 1997 {#decreto-estadual-3256-1997}
 
 > **Ementa (cadastro do SIA):** Cria o Parque Estadual do Lago Azul.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1006/1999
+norma: Decreto Estadual nº 1.006/1999
 arquivo: decreto-estadual-1006-1999
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [biodiversidade]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1056); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1006, de 28 de junho de 1999 {#decreto-estadual-1006-1999}
+# Decreto Estadual nº 1.006, de 28 de junho de 1999 {#decreto-estadual-1006-1999}
 
 > **Ementa (cadastro do SIA):** Altera o Decreto nº 951, que institui o Programa Rede da Biodiversidade.
 

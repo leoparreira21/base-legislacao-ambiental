@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1454/1999
+norma: Decreto Estadual nº 1.454/1999
 arquivo: decreto-estadual-1454-1999
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [apa, loteamento, manancial, unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1633); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1454, de 26 de outubro de 1999 {#decreto-estadual-1454-1999}
+# Decreto Estadual nº 1.454, de 26 de outubro de 1999 {#decreto-estadual-1454-1999}
 
 > **Ementa (cadastro do SIA):** Declarada para os fins de que trata o inciso da Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento
 

@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 18189/2014
+norma: Lei Estadual nº 18.189/2014
 arquivo: lei-estadual-18189-2014
 tipo: lei
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=128029), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 18189, de 26 de agosto de 2014 {#lei-estadual-18189-2014}
+# Lei Estadual nº 18.189, de 26 de agosto de 2014 {#lei-estadual-18189-2014}
 
 > **Ementa:** Revoga dispositivos da Lei Florestal do Estado bem como a Lei de auditoria ambiental.
 

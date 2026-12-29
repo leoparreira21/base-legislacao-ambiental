@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1234/1992
+norma: Decreto Estadual nº 1.234/1992
 arquivo: decreto-estadual-1234-1992
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [apa, manancial, mata-atlantica, unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1742); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1234, de 27 de março de 1992 {#decreto-estadual-1234-1992}
+# Decreto Estadual nº 1.234, de 27 de março de 1992 {#decreto-estadual-1234-1992}
 
 > **Ementa (cadastro do SIA):** DECLARAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL - APA DOS MUNIICÍPIOS DESCRITOS PARA COMPATIBILIZAR O USO RACIONAL DOS RECURSOS AMBIENTAIS DA REGIÃO E DISCIPLINAR O USO TURÍSTICO...
 

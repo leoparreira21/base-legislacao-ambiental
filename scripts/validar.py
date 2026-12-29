@@ -26,6 +26,7 @@ Avisos (não bloqueiam):
   - normas citadas que ainda não estão na base (links pendentes)
 """
 import re, sys, glob, os, collections, unicodedata
+from numeracao_titulos import formatar_titulo
 try:
     import yaml  # PyYAML, opcional: confere se o frontmatter é YAML válido (o GitHub recusa o arquivo se não for)
 except ImportError:
@@ -228,6 +229,10 @@ def validar(normas):
         if tematicas:
             erros.append(f"{n}: tags no corpo {tematicas[:5]}; tags temáticas ficam só no frontmatter")
         if not e_anexo and not e_coment:
+            titulo = next((l[2:].split(" {#", 1)[0] for l in corpo.splitlines() if l.startswith("# ")), "")
+            for campo, valor in (("norma", fm.get("norma", "")), ("título", titulo)):
+                if valor != formatar_titulo(valor):
+                    erros.append(f"{n}: numeração de {campo} sem a formatação correta; use {formatar_titulo(valor)!r}")
             for a in cabecalho_repetido(fm, corpo):
                 erros.append(f"{n}: cabeçalho duplicado: {a}")
         dup = [i for i, c in collections.Counter(ids[n]).items() if c > 1]

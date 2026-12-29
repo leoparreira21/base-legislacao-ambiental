@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 2124/1993
+norma: Decreto Estadual nº 2.124/1993
 arquivo: decreto-estadual-2124-1993
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=18706), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 2124, de 25 de fevereiro de 1993 {#decreto-estadual-2124-1993}
+# Decreto Estadual nº 2.124, de 25 de fevereiro de 1993 {#decreto-estadual-2124-1993}
 
 > **Ementa:** DISPÕE SOBRE A INCLUSÃO DA ALINEA AO INCISO II, DO PARAGRÁFO 1º, DO ARTIGO 3º DO [[decreto-estadual-974-1991|DECRETO N° 974 ,DE 09 DE DEZEMBRO DE 1991]] COM A REDAÇÃO MENCIONADA NESSE DECRETO.
 

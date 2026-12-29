@@ -1,4 +1,4 @@
-# Lei Estadual nº 20929/2021 — interpretação para busca
+# Lei Estadual nº 20.929/2021 — interpretação para busca
 
 **Chave do ato** · estadual · PR · Assembleia Legislativa do Estado do Paraná · lei · 20929/2021
 **Lote** · 25/12/2026

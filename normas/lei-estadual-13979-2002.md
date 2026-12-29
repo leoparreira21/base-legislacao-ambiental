@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 13979/2002
+norma: Lei Estadual nº 13.979/2002
 arquivo: lei-estadual-13979-2002
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao, desapropriacao]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=235), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 13979, de 26 de dezembro de 2002 {#lei-estadual-13979-2002}
+# Lei Estadual nº 13.979, de 26 de dezembro de 2002 {#lei-estadual-13979-2002}
 
 > **Ementa:** Redefine, conforme especifica, os limites do Parque Estadual do Boguaçu, no município de Guaratuba, Estado do Paraná.
 

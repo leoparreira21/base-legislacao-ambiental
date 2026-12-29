@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 18295/2014
+norma: Lei Estadual nº 18.295/2014
 arquivo: lei-estadual-18295-2014
 tipo: lei
 esfera: estadual
@@ -24,7 +24,7 @@ tags: [pra, car, reserva-legal, app, termo-compromisso, regularizacao, area-rura
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=132558), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 18295, de 10 de novembro de 2014 {#lei-estadual-18295-2014}
+# Lei Estadual nº 18.295, de 10 de novembro de 2014 {#lei-estadual-18295-2014}
 
 > **Ementa:** Instituição, nos termos do art. 24 da Constituição Federal, do Programa de Regularização Ambiental das propriedades e imóveis rurais, criado pela [[lei-federal-12651-2012|Lei Federal nº 12.651, de 25 de maio de 2012]].
 

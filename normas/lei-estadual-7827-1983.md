@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 7827/1983
+norma: Lei Estadual nº 7.827/1983
 arquivo: lei-estadual-7827-1983
 tipo: lei
 esfera: estadual
@@ -24,7 +24,7 @@ tags: [agrotoxico, comercio, fiscalizacao, laboratorio, seguranca-trabalho]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=9264), versão da ADAPAR e Diário Oficial do Estado nº 1.691, de 30/12/1983 (anexos), PDFs enviados por Leo"
 ---
 
-# Lei Estadual nº 7827, de 29 de dezembro de 1983 {#lei-estadual-7827-1983}
+# Lei Estadual nº 7.827, de 29 de dezembro de 1983 {#lei-estadual-7827-1983}
 
 > **Ementa:** Dispõe que a distribuição e comercialização no território do Estado do Paraná, de produtos agrotóxicos e outros biocidas, ficam condicionados ao prévio cadastramento perante a Secretaria de Agricultura e Secretaria do Interior e adota outras providências.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 11136/2014
+norma: Decreto Estadual nº 11.136/2014
 arquivo: decreto-estadual-11136-2014
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=119779), visualização padrão; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 11136, de 22 de maio de 2014 {#decreto-estadual-11136-2014}
+# Decreto Estadual nº 11.136, de 22 de maio de 2014 {#decreto-estadual-11136-2014}
 
 > **Ementa:** Altera e atualiza o Zoneamento do Uso e Ocupação do Solo da Unidade Territorial de Planejamento do Itaqui, criada pelo [[decreto-estadual-1454-1999|Decreto Estadual nº 1.454, de 26 de outubro de 1999]].
 

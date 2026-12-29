@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 8680/2013
+norma: Decreto Estadual nº 8.680/2013
 arquivo: decreto-estadual-8680-2013
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [car, imovel-rural, reserva-legal, app]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=99476), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 8680, de 6 de agosto de 2013 {#decreto-estadual-8680-2013}
+# Decreto Estadual nº 8.680, de 6 de agosto de 2013 {#decreto-estadual-8680-2013}
 
 > **Ementa:** Institui o Sistema de Cadastro Ambiental Rural do Estado do Paraná SICAR-PR e adota demais providências - SEMA.
 

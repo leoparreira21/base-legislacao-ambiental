@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 9958/2014
+norma: Decreto Estadual nº 9.958/2014
 arquivo: decreto-estadual-9958-2014
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [educacao-ambiental, orgao-gestor, bacia-hidrografica]
 fonte: "Diário Oficial do Estado do Paraná nº 9.131, de 23/01/2014, pp. 38-39 (PDF enviado por Leo)"
 ---
 
-# Decreto Estadual nº 9958, de 23 de janeiro de 2014 {#decreto-estadual-9958-2014}
+# Decreto Estadual nº 9.958, de 23 de janeiro de 2014 {#decreto-estadual-9958-2014}
 
 > **Ementa:** Regulamenta o Art. 7º, 8º e 9º da [[lei-estadual-17505-2013|Lei nº. 17.505, de 11 de Janeiro de 2013]], que institui a Política Estadual de Educação Ambiental
 

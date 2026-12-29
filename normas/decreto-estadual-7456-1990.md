@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 7456/1990
+norma: Decreto Estadual nº 7.456/1990
 arquivo: decreto-estadual-7456-1990
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [arie, unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1733); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 7456, de 27 de novembro de 1990 {#decreto-estadual-7456-1990}
+# Decreto Estadual nº 7.456, de 27 de novembro de 1990 {#decreto-estadual-7456-1990}
 
 > **Ementa (cadastro do SIA):** DECLARAÇÃO DE ÁREAS DE RELEVANTE INTERESSE ECOLÓGICO - ARIES , OS IMÓVEIS INTEGRANTES DO PATRIMÔNIO DO ITCF ...
 

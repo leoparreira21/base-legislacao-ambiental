@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 2200/2000
+norma: Decreto Estadual nº 2.200/2000
 arquivo: decreto-estadual-2200-2000
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [anuencia, apa, area-urbana, loteamento, manancial, unidade-conservacao, z
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1632); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 2200, de 12 de junho de 2000 {#decreto-estadual-2200-2000}
+# Decreto Estadual nº 2.200, de 12 de junho de 2000 {#decreto-estadual-2200-2000}
 
 > **Ementa (cadastro do SIA):** Acresce o nome do município de Campina Grande do Sul na redação, do [[decreto-estadual-1753-1996|Decreto Estadual nº 1753, de 06/05/96]] e aprova o Zoneamento Ecológico - Econômico da Área de Proteção Ambiental do Iraí - APA...
 

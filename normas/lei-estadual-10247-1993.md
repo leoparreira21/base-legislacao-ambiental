@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 10247/1993
+norma: Lei Estadual nº 10.247/1993
 arquivo: lei-estadual-10247-1993
 tipo: lei
 esfera: estadual
@@ -21,7 +21,7 @@ tags: [fauna, fiscalizacao, flora]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1328); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Lei Estadual nº 10247, de 12 de janeiro de 1993 {#lei-estadual-10247-1993}
+# Lei Estadual nº 10.247, de 12 de janeiro de 1993 {#lei-estadual-10247-1993}
 
 > **Ementa (cadastro do SIA):** Dispõe que é competência do IAP, a fiscalização pelo cumprimento de normas de proteção da flora e da fauna no Estado do Paraná.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 5040/1989
+norma: Decreto Estadual nº 5.040/1989
 arquivo: decreto-estadual-5040-1989
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [zoneamento, uso-solo, unidade-conservacao]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=32978), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 5040, de 11 de maio de 1989 {#decreto-estadual-5040-1989}
+# Decreto Estadual nº 5.040, de 11 de maio de 1989 {#decreto-estadual-5040-1989}
 
 > **Ementa:** Aprovação do Regulamento que define o macro-zoneamento da Região do Litoral Paranaense.
 

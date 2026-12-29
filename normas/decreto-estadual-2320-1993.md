@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 2320/1993
+norma: Decreto Estadual nº 2.320/1993
 arquivo: decreto-estadual-2320-1993
 tipo: decreto
 esfera: estadual
@@ -21,7 +21,7 @@ tags: [apreensao, auto-infracao, divida-ativa, fiscalizacao, infracao-ambiental,
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1331); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 2320, de 20 de maio de 1993 {#decreto-estadual-2320-1993}
+# Decreto Estadual nº 2.320, de 20 de maio de 1993 {#decreto-estadual-2320-1993}
 
 > **Ementa:** Incumbe ao Instituto Ambiental do Paraná - IAP, a fiscalização pelo cumprimento das normas federais e estaduais de proteção ambiental, impondo as respectivas sanções administrativas.
 

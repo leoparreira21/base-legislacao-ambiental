@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 15001/2006
+norma: Lei Estadual nº 15.001/2006
 arquivo: lei-estadual-15001-2006
 tipo: lei
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=3909), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 15001, de 26 de janeiro de 2006 {#lei-estadual-15001-2006}
+# Lei Estadual nº 15.001, de 26 de janeiro de 2006 {#lei-estadual-15001-2006}
 
 > **Ementa:** Altera o art. 7º, da [[lei-estadual-11054-1995|Lei nº 11.054, de 14 de janeiro de 1995]], alterada pela [[lei-estadual-14582-2004|Lei nº 14.582, de 28 de dezembro de 2004]]. Lei Florestal do Estado.
 

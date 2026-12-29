@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 12684/1999
+norma: Lei Estadual nº 12.684/1999
 arquivo: lei-estadual-12684-1999
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=1139), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 12684, de 7 de outubro de 1999 {#lei-estadual-12684-1999}
+# Lei Estadual nº 12.684, de 7 de outubro de 1999 {#lei-estadual-12684-1999}
 
 > **Ementa:** Dispõe que a Floresta Estadual Metropolitana, de que trata o [[decreto-estadual-4404-1988|Decreto nº 4.404/98]], passa a ter 409,6587 ha de área, com as delimitações que descreve.
 

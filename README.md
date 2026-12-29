@@ -30,6 +30,8 @@ Exemplos: `lei-estadual-22252-2024`, `decreto-estadual-9541-2025`, `resolucao-ce
 Outros tipos (propostas de 09/11/2026, em uso): `constituicao-federal-1988` (`tipo: constituicao`, `numero: "s/n"`), `emenda-constitucional-federal-N-AAAA`, `emenda-constitucional-revisao-federal-N-AAAA`, `decreto-lei-federal-N-AAAA`, `medida-provisoria-N-AAAA`. Artigo com milhar ("Art. 1.015"): ID `art1015`, rótulo como no original.
 
 ### Frontmatter
+Nos títulos de exibição (`norma` e cabeçalho `#`), separe os milhares do número do ato com ponto: `21.023/2022`, `9.541/2025`. O **ano** continua sem ponto e o número do ato nos campos técnicos (`numero`, `arquivo`, IDs e links) continua sem separadores. Não se altera o texto legal transcrito para aplicar essa regra.
+
 ```yaml
 norma: Decreto Estadual nº 9.541/2025
 arquivo: decreto-estadual-9541-2025      # igual ao nome do arquivo

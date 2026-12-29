@@ -1,4 +1,4 @@
-# Lei Estadual nº 20223/2020 — vocabulário de busca
+# Lei Estadual nº 20.223/2020 — vocabulário de busca
 
 **Chave do ato** · Paraná · Assembleia Legislativa do Estado do Paraná · lei · 20223 · 2020
 

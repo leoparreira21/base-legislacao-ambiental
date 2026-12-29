@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 6390/2006
+norma: Decreto Estadual nº 6.390/2006
 arquivo: decreto-estadual-6390-2006
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [abastecimento, bacia-hidrografica, captacao, karst, manancial, regiao-met
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1630); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 6390, de 5 de abril de 2006 {#decreto-estadual-6390-2006}
+# Decreto Estadual nº 6.390, de 5 de abril de 2006 {#decreto-estadual-6390-2006}
 
 > **Ementa (cadastro do SIA):** Declara as áreas de interesse de Mananciais de Abastecimento Público da Região Metropolitana de Curitiba e dá outras providências
 

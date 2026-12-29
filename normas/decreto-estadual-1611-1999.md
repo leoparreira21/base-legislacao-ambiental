@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1611/1999
+norma: Decreto Estadual nº 1.611/1999
 arquivo: decreto-estadual-1611-1999
 tipo: decreto
 esfera: estadual
@@ -21,7 +21,7 @@ tags: [apa, geotecnia, manancial, unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1628); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1611, de 3 de dezembro de 1999 {#decreto-estadual-1611-1999}
+# Decreto Estadual nº 1.611, de 3 de dezembro de 1999 {#decreto-estadual-1611-1999}
 
 > **Ementa (cadastro do SIA):** Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento
 

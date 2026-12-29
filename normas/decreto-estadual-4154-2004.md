@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4154/2004
+norma: Decreto Estadual nº 4.154/2004
 arquivo: decreto-estadual-4154-2004
 tipo: decreto
 esfera: estadual
@@ -21,7 +21,7 @@ tags: [comercializacao, planta-medicinal]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=405); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 4154, de 28 de dezembro de 2004 {#decreto-estadual-4154-2004}
+# Decreto Estadual nº 4.154, de 28 de dezembro de 2004 {#decreto-estadual-4154-2004}
 
 > **Ementa (cadastro do SIA):** Aprova o Regulamento Técnico para Produção e Comercialização de Matérias-Primas Vegetais
 

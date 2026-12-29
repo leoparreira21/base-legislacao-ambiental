@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 11054/1995
+norma: Lei Estadual nº 11.054/1995
 arquivo: lei-estadual-11054-1995
 tipo: lei
 esfera: estadual
@@ -24,7 +24,7 @@ tags: [reserva-legal, app, manejo-florestal, reposicao-florestal, supressao-vege
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=9371), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 11054, de 11 de janeiro de 1995 {#lei-estadual-11054-1995}
+# Lei Estadual nº 11.054, de 11 de janeiro de 1995 {#lei-estadual-11054-1995}
 
 > **Ementa:** Dispõe sobre a Lei Florestal do Estado.
 

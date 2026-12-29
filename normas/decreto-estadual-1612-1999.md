@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1612/1999
+norma: Decreto Estadual nº 1.612/1999
 arquivo: decreto-estadual-1612-1999
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [apa, manancial, turismo, unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1631); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1612, de 3 de dezembro de 1999 {#decreto-estadual-1612-1999}
+# Decreto Estadual nº 1.612, de 3 de dezembro de 1999 {#decreto-estadual-1612-1999}
 
 > **Ementa (cadastro do SIA):** Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento
 

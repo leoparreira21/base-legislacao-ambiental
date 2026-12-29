@@ -1,4 +1,4 @@
-# Lei Estadual nº 11054/1995 — vocabulário de busca
+# Lei Estadual nº 11.054/1995 — vocabulário de busca
 
 **Chave do ato** · Paraná · Assembleia Legislativa do Estado do Paraná · lei · 11054 · 1995
 

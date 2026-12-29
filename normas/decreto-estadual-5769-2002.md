@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 5769/2002
+norma: Decreto Estadual nº 5.769/2002
 arquivo: decreto-estadual-5769-2002
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1743); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 5769, de 5 de junho de 2002 {#decreto-estadual-5769-2002}
+# Decreto Estadual nº 5.769, de 5 de junho de 2002 {#decreto-estadual-5769-2002}
 
 > **Ementa (cadastro do SIA):** Cria o Parque Estadual Pico Paraná, localizado nos municípios de Campina Grande do Sul e Antonina...
 

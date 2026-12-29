@@ -1,4 +1,4 @@
-# Decreto Estadual nº 4167/2009 — interpretação para busca
+# Decreto Estadual nº 4.167/2009 — interpretação para busca
 
 **Chave do ato** · estadual · PR · Governo do Estado do Paraná · decreto · 4167/2009
 **Lote** · 25/12/2026

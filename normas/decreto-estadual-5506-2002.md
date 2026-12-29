@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 5506/2002
+norma: Decreto Estadual nº 5.506/2002
 arquivo: decreto-estadual-5506-2002
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1049); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 5506, de 21 de março de 2002 {#decreto-estadual-5506-2002}
+# Decreto Estadual nº 5.506, de 21 de março de 2002 {#decreto-estadual-5506-2002}
 
 > **Ementa (cadastro do SIA):** Cria o Parque Estadual da Ilha do Mel, localizado no município de Paranaguá.
 

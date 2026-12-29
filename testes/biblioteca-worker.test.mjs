@@ -980,3 +980,10 @@ test('cargaCompleta: tudo indexado mas com vetor antigo a apagar ainda não est�
 test('cargaCompleta: norma sem vetor não é compensada pelos dispositivos', async () => {
   assert.equal(await cargaCom({ dispositivos: [1], vetores: [1], normas: [7, 8], vetoresNormas: [5, 7] })(), false);
 });
+
+
+test('número com ponto de milhar mantém a norma na faixa de título', () => {
+  assert.equal(faixaDaNorma([['lei'], ['21023'], ['2022']], 'Lei Estadual nº 21.023/2022', ''), 1);
+  assert.equal(faixaDaNorma([['lei'], ['21023'], ['2022']], 'Lei Estadual nº 21023/2022', ''), 1);
+  assert.equal(faixaDaNorma([['21024']], 'Lei Estadual nº 21.023/2022', ''), 3);
+});

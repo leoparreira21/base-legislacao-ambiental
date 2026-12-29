@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 9886/2014
+norma: Decreto Estadual nº 9.886/2014
 arquivo: decreto-estadual-9886-2014
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [utilidade-publica, porto, interesse-social]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=112981), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 9886, de 21 de janeiro de 2014 {#decreto-estadual-9886-2014}
+# Decreto Estadual nº 9.886, de 21 de janeiro de 2014 {#decreto-estadual-9886-2014}
 
 > **Ementa:** Institui e declara como sendo de utilidade pública e interesse social o Eixo Modal de Paranaguá e dá outras providências, da SEIL.
 

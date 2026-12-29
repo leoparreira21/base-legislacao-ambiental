@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 11660/2014
+norma: Decreto Estadual nº 11.660/2014
 arquivo: decreto-estadual-11660-2014
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=124839), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 11660, de 15 de julho de 2014 {#decreto-estadual-11660-2014}
+# Decreto Estadual nº 11.660, de 15 de julho de 2014 {#decreto-estadual-11660-2014}
 
 > **Ementa:** Altera e atualiza o Zoneamento Ecológico-Econômico da APA do Iraí, definido pelo [[decreto-estadual-2200-2000|Decreto Estadual nº 2.200, de 12 de junho de 2000]].
 

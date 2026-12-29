@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4056/1998
+norma: Decreto Estadual nº 4.056/1998
 arquivo: decreto-estadual-4056-1998
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1061); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 4056, de 26 de fevereiro de 1998 {#decreto-estadual-4056-1998}
+# Decreto Estadual nº 4.056, de 26 de fevereiro de 1998 {#decreto-estadual-4056-1998}
 
 > **Ementa (cadastro do SIA):** Cria o Parque Estadual do Boguaçu.
 

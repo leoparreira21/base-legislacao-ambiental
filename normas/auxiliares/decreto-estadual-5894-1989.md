@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 5894/1989
+norma: Decreto Estadual nº 5.894/1989
 arquivo: decreto-estadual-5894-1989
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1731); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 5894, de 10 de outubro de 1989 {#decreto-estadual-5894-1989}
+# Decreto Estadual nº 5.894, de 10 de outubro de 1989 {#decreto-estadual-5894-1989}
 
 > **Ementa (cadastro do SIA):** DISPÕE DE NOVA REDAÇÃO DADA AOS ARTIGOS 1º E 2º DO [[decreto-estadual-729-1979|DECRETO ESTADUAL Nº 729, DE 27 DE JUNHO DE 1979]]...
 

@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 1211/1953
+norma: Lei Estadual nº 1.211/1953
 arquivo: lei-estadual-1211-1953
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [patrimonio-cultural, bem-cultural, multa]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=14834), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 1211, de 16 de setembro de 1953 {#lei-estadual-1211-1953}
+# Lei Estadual nº 1.211, de 16 de setembro de 1953 {#lei-estadual-1211-1953}
 
 > **Ementa:** Dispõe sôbre o patrimônio histórico, artístico e natural do Estado do Paraná.
 

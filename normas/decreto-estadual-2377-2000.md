@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 2377/2000
+norma: Decreto Estadual nº 2.377/2000
 arquivo: decreto-estadual-2377-2000
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [fundo-ambiental, manancial, regiao-metropolitana]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1052); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 2377, de 28 de julho de 2000 {#decreto-estadual-2377-2000}
+# Decreto Estadual nº 2.377, de 28 de julho de 2000 {#decreto-estadual-2377-2000}
 
 > **Ementa (cadastro do SIA):** Aprova o Regulamento do Fundo de Preservação Ambiental da Região Metropolitana de Curitiba - FPA-RMC
 

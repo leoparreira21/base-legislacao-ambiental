@@ -1,4 +1,4 @@
-# Lei Estadual nº 10155/1992 — vocabulário de busca
+# Lei Estadual nº 10.155/1992 — vocabulário de busca
 
 **Chave do ato** · Paraná · Assembleia Legislativa do Estado do Paraná · lei · 10155 · 1992
 

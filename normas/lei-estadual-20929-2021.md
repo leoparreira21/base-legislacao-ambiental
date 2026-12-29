@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 20929/2021
+norma: Lei Estadual nº 20.929/2021
 arquivo: lei-estadual-20929-2021
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [compensacao, impacto-ambiental, licenciamento-ambiental, unidade-conserva
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=257906), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 20929, de 17 de dezembro de 2021 {#lei-estadual-20929-2021}
+# Lei Estadual nº 20.929, de 17 de dezembro de 2021 {#lei-estadual-20929-2021}
 
 > **Ementa:** Torna obrigatória compensação ambiental para empreendimentos geradores de impacto ambiental negativo não mitigável, no âmbito do Estado do Paraná.
 

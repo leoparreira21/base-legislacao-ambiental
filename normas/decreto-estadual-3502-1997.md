@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 3502/1997
+norma: Decreto Estadual nº 3.502/1997
 arquivo: decreto-estadual-3502-1997
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [concessao-uso, ilha-do-mel]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1965); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 3502, de 3 de setembro de 1997 {#decreto-estadual-3502-1997}
+# Decreto Estadual nº 3.502, de 3 de setembro de 1997 {#decreto-estadual-3502-1997}
 
 > **Ementa (cadastro do SIA):** Delegados ao Instituto Ambiental do Paraná - IAP os poderes necessários à fiel execução das atribuições conferidas ao Estado do Paraná da Secretaria Geral do Ministério da Fazenda - SEMA...
 

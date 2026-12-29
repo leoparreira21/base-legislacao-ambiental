@@ -4,6 +4,8 @@ from conv import *
 
 SP = os.environ.get('CONV_TRAB', os.getcwd())   # pasta de trabalho: pdf/, <json>.json, <norma>.log.json
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(REPO, "scripts"))
+from numeracao_titulos import formatar_titulo
 
 def ids_existentes(arq):
     f = f'{REPO}/normas/{arq}.md'
@@ -183,10 +185,10 @@ def build(cfg):
              'revogado_por', 'cita', 'tags', 'fonte']
     lines = ['---']
     for k in order:
-        if k in fmd: lines.append(f'{k}: {fmd[k]}')
+        if k in fmd: lines.append(f"{k}: {formatar_titulo(fmd[k]) if k == 'norma' else fmd[k]}")
     lines.append('---')
     lines.append('')
-    lines.append(f"# {cfg['titulo']} {{#{cfg['arquivo']}}}")
+    lines.append(f"# {formatar_titulo(cfg['titulo'])} {{#{cfg['arquivo']}}}")
     lines.append('')
     lines.append(f"> **Ementa:** {rd.links(cfg['ementa_md'], 'corpo')}")
     lines.append('')

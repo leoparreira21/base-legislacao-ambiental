@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 12248/1998
+norma: Lei Estadual nº 12.248/1998
 arquivo: lei-estadual-12248-1998
 tipo: lei
 esfera: estadual
@@ -24,7 +24,7 @@ tags: [manancial, abastecimento, bacia-hidrografica, regiao-metropolitana, parce
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=8462), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 12248, de 31 de julho de 1998 {#lei-estadual-12248-1998}
+# Lei Estadual nº 12.248, de 31 de julho de 1998 {#lei-estadual-12248-1998}
 
 > **Ementa:** Cria o Sistema Integrado de Gestão e Proteção dos Mananciais da RMC.
 

@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 10671/1993
+norma: Lei Estadual nº 10.671/1993
 arquivo: lei-estadual-10671-1993
 tipo: lei
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=2622), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 10671, de 17 de dezembro de 1993 {#lei-estadual-10671-1993}
+# Lei Estadual nº 10.671, de 17 de dezembro de 1993 {#lei-estadual-10671-1993}
 
 > **Ementa:** Acresce parágrafo ao art. 4º, da [[lei-estadual-10233-1992|Lei 10.233, de 28.12.92]] ( Lei da Taxa Ambiental).
 

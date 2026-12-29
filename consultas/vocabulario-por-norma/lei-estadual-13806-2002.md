@@ -1,4 +1,4 @@
-# Lei Estadual nº 13806/2002 — interpretação para busca
+# Lei Estadual nº 13.806/2002 — interpretação para busca
 
 **Chave do ato** · estadual · PR · Assembleia Legislativa do Estado do Paraná · lei · 13806/2002
 **Lote** · 25/12/2026
