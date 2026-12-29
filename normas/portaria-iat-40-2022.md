@@ -28,11 +28,11 @@ fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5146); texto digitado n
 
 **Preâmbulo** {#preambulo} O Diretor Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-3820-2020|Decreto Estadual nº 3.820, de 10 de janeiro de 2020]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-4696-2016|Decreto Estadual nº 4.696 de 27 de julho de 2016]], e
 
-- **Considerando 1** {#preambulo_cons1}  Considerando a [[lei-federal-9985-2000|Lei Federal nº 9.985, de 18 de julho de 2000]] que institui o Sistema Nacional de Unidades de Conservação;
-- **Considerando 2** {#preambulo_cons2}  Considerando a Informação Técnica nº 68 / Informação DUC nº 61/2022, emitida pela Diretoria do Patrimônio Natural;
-- **Considerando 3** {#preambulo_cons3}  Considerando a necessidade de revisão emergencial do Plano de Manejo do Parque Estadual do Guartelá, uma vez que o mesmo não se adequa as necessidades atuais da Unidade de Conservação;
-- **Considerando 4** {#preambulo_cons4}  Considerando a contratação já licitada e em trâmite, referente à elaboração do novo Plano de Manejo da referida unidade de conservação, conforme o contido no protocolo nº 17.063.961-8;
-- **Considerando 5** {#preambulo_cons5}  Considerando o contido no protocolo nº 18.646.764-7,
+- **Considerando 1** {#preambulo_cons1} Considerando a [[lei-federal-9985-2000|Lei Federal nº 9.985, de 18 de julho de 2000]] que institui o Sistema Nacional de Unidades de Conservação;
+- **Considerando 2** {#preambulo_cons2} Considerando a Informação Técnica nº 68 / Informação DUC nº 61/2022, emitida pela Diretoria do Patrimônio Natural;
+- **Considerando 3** {#preambulo_cons3} Considerando a necessidade de revisão emergencial do Plano de Manejo do Parque Estadual do Guartelá, uma vez que o mesmo não se adequa as necessidades atuais da Unidade de Conservação;
+- **Considerando 4** {#preambulo_cons4} Considerando a contratação já licitada e em trâmite, referente à elaboração do novo Plano de Manejo da referida unidade de conservação, conforme o contido no protocolo nº 17.063.961-8;
+- **Considerando 5** {#preambulo_cons5} Considerando o contido no protocolo nº 18.646.764-7,
 
 RESOLVE
 

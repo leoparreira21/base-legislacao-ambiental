@@ -31,21 +31,14 @@ fonte: "PDF impresso do portal (texto compilado, com a observação \"Este texto
 
 **Preâmbulo** {#preambulo} O Secretário de Estado do Desenvolvimento Sustentável e do Turismo, designado pelo [[decreto-estadual-1440-2019|Decreto Estadual n. º 1440, de 03 de maio de 2019]], no uso das atribuições que lhe são conferidas pela Lei Estadual nº Lei nº 19.848, de 3 de maio de 2019 e Lei n° 10.066, de 27 de julho de 1992,e,
 
-Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente ([[lei-federal-6938-1981#art2|artigo 2o, incisos I, IV e IX da Lei Federal no 6.938, de 31 de agosto de 1981]]) e na Declaração do Rio de Janeiro de 1992 (Princípio no 15);
-
-Considerando o disposto na Resolução do [[resolucao-conama-237-1997|CONAMA no 237, de 19 de dezembro de 1997]];
-
-Considerando a [[resolucao-conama-273-2000|Resolução CONAMA no 273, de 29 de novembro de 2000]], que dispõe sobre procedimentos e critérios para o licenciamento de postos revendedores, postos de abastecimento, instalações de sistemas retalhistas e postos flutuantes de combustíveis;
-
-Considerando o disposto na [[resolucao-conama-362-2005|Resolução CONAMA sob no 362, de 23 de junho de 2005]];
-
-Considerando o disposto na [[resolucao-conama-420-2009|Resolução CONAMA no 420, de 28 de dezembro de 2009]], que dispõe sobre critérios e valores orientadores de qualidade do solo quanto à presença de substâncias químicas, bem como diretrizes para o gerenciamento ambiental de áreas contaminadas por essas substâncias em decorrência de atividades antrópicas;
-
-Considerando a [[lei-estadual-14984-2005|Lei Estadual no 14.984, de 28 de dezembro de 2005]], que dispõe sobre a localização, construção e modificação de postos revendedores, conforme especifica, dependerá de prévia anuência municipal e adota outras providências;
-
-Considerando a [[lei-estadual-16346-2009|Lei Estadual 16.346 de 18 de dezembro de 2009]] que dispõe sobre a obrigatoriedade das empresas potencialmente poluidoras de contratarem responsável técnico pela área ambiental.
-
-Considerando a [[resolucao-cema-105-2019|Resolução CEMA n°105, de 17 de dezembro de 2019]].
+- **Considerando 1** {#preambulo_cons1} Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente ([[lei-federal-6938-1981#art2|artigo 2o, incisos I, IV e IX da Lei Federal no 6.938, de 31 de agosto de 1981]]) e na Declaração do Rio de Janeiro de 1992 (Princípio no 15);
+- **Considerando 2** {#preambulo_cons2} Considerando o disposto na Resolução do [[resolucao-conama-237-1997|CONAMA no 237, de 19 de dezembro de 1997]];
+- **Considerando 3** {#preambulo_cons3} Considerando a [[resolucao-conama-273-2000|Resolução CONAMA no 273, de 29 de novembro de 2000]], que dispõe sobre procedimentos e critérios para o licenciamento de postos revendedores, postos de abastecimento, instalações de sistemas retalhistas e postos flutuantes de combustíveis;
+- **Considerando 4** {#preambulo_cons4} Considerando o disposto na [[resolucao-conama-362-2005|Resolução CONAMA sob no 362, de 23 de junho de 2005]];
+- **Considerando 5** {#preambulo_cons5} Considerando o disposto na [[resolucao-conama-420-2009|Resolução CONAMA no 420, de 28 de dezembro de 2009]], que dispõe sobre critérios e valores orientadores de qualidade do solo quanto à presença de substâncias químicas, bem como diretrizes para o gerenciamento ambiental de áreas contaminadas por essas substâncias em decorrência de atividades antrópicas;
+- **Considerando 6** {#preambulo_cons6} Considerando a [[lei-estadual-14984-2005|Lei Estadual no 14.984, de 28 de dezembro de 2005]], que dispõe sobre a localização, construção e modificação de postos revendedores, conforme especifica, dependerá de prévia anuência municipal e adota outras providências;
+- **Considerando 7** {#preambulo_cons7} Considerando a [[lei-estadual-16346-2009|Lei Estadual 16.346 de 18 de dezembro de 2009]] que dispõe sobre a obrigatoriedade das empresas potencialmente poluidoras de contratarem responsável técnico pela área ambiental.
+- **Considerando 8** {#preambulo_cons8} Considerando a [[resolucao-cema-105-2019|Resolução CEMA n°105, de 17 de dezembro de 2019]].
 
 RESOLVE:
 
@@ -118,7 +111,7 @@ RESOLVE:
 - **Art. 7º, caput, inciso VIII** {#art7_cpt_inc8} Anuência prévia da Coordenação da Região Metropolitana - CRM, no caso do empreendimento estar localizado em áreas das bacias de rios que compõem mananciais e incluem recursos hídricos de interesse especial, conforme legislação em vigor, desde que possuam Câmara Técnica constituída para análise;
 - **Art. 7º, caput, inciso IX** {#art7_cpt_inc9} Anuência prévia da Curadoria do Patrimônio Histórico e Artístico da Secretaria do Estado da Cultura, no caso de Posto Revendedor, Posto de Abastecimento, Instalação de Sistema Retalhista de Combustível – TRR, localizados em áreas de tombamento, discriminadas em Edital publicado no Diário Oficial do Estado nº 2.290, de 05 de junho de 1986, quando for o caso;
 - **Art. 7º, caput, inciso X** {#art7_cpt_inc10} Anuência do Conselho Gestor constituído, no caso de empreendimento localizado em áreas de proteção ambiental (APA’s), no entorno de unidades de conservação de proteção integral ou áreas prioritárias definidas por instrumento legal e/ou infralegal para conservação da natureza, conforme estabelece a constantes do Capítulo II,  Seção V, [[#art44|artigos 44]] a 52 da [[resolucao-cema-105-2019|Resolução CEMA n°105, de 17 de dezembro de 2019]].
-- **Art. 7º, caput, inciso XI** {#art7_cpt_inc11} mapa ou croqui de localização do empreendimento em relação ao município, em escala adequada (1:100 para empreendimentos de até 1000m2 e escala 1:200 para empreendimentos com área >1000m2), apresentando:
+- **Art. 7º, caput, inciso XI** {#art7_cpt_inc11} mapa ou croqui de localização do empreendimento em relação ao município, em escala adequada (1:100 para empreendimentos de até 1000m² e escala 1:200 para empreendimentos com área >1000m²), apresentando:
   - **Art. 7º, caput, inciso XI, alínea "a"** {#art7_cpt_inc11_alia} situação do terreno em relação ao corpo hídrico superficial, vegetação e áreas de conservação, se houver;
   - **Art. 7º, caput, inciso XI, alínea "b"** {#art7_cpt_inc11_alib} coordenadas geográficas, em UTM/Datum, do centro geométrico do empreendimento; e
   - **Art. 7º, caput, inciso XI, alínea "c"** {#art7_cpt_inc11_alic} caracterização das edificações existentes num raio de 100 (cem) metros, com destaque para a existência de escolas, creches, hospitais, sistema viário, residências, estabelecimentos públicos e comerciais com grande fluxo de pessoas, poços tubulares profundos ou poços cacimba e sistemas de captação de água para abastecimento público.
@@ -143,7 +136,7 @@ RESOLVE:
   - **Art. 8º, caput, inciso V, alínea "c"** {#art8_cpt_inc5_alic} tubulações – materiais e diâmetro;
   - **Art. 8º, caput, inciso V, alínea "d"** {#art8_cpt_inc5_alid} demais equipamentos – modelo, características técnicas (capacidade, potência, etc).
 - **Art. 8º, caput, inciso VI** {#art8_cpt_inc6} Certificação da empresa instaladora, conforme Portaria INMETRO nº 009, de 04 de Janeiro de 2011, ou outra que venha a sucedê-la; atendendo as determinações contidas na Resolução nº 273, de 29 de novembro de 2000, e na Resolução nº 319, de 04 de dezembro de 2002;
-- **Art. 8º, caput, inciso VII** {#art8_cpt_inc7} planta baixa em escala adequada (1:100 para empreendimentos de até 1000m2 e escala 1:200 para empreendimentos com área >1000m2), contendo a localização de:
+- **Art. 8º, caput, inciso VII** {#art8_cpt_inc7} planta baixa em escala adequada (1:100 para empreendimentos de até 1000m² e escala 1:200 para empreendimentos com área >1000m²), contendo a localização de:
   - **Art. 8º, caput, inciso VII, alínea "a"** {#art8_cpt_inc7_alia} tanques;
   - **Art. 8º, caput, inciso VII, alínea "b"** {#art8_cpt_inc7_alib} tubulações subterrâneas e áreas (de abastecimento e de exaustão de vapores);
   - **Art. 8º, caput, inciso VII, alínea "c"** {#art8_cpt_inc7_alic} unidades de abastecimento (bombas);
@@ -235,7 +228,7 @@ RESOLVE:
 - **Art. 12, § 2º, inciso II** {#art12_par2_inc2} Matrícula ou Transcrição do Cartório de Registro de Imóveis em nome do requerente com data de no máximo 90 (noventa) dias, e em caso de imóvel locado, nome do locador junto com o contrato de locação ou documento de propriedade, justa posse rural ou conforme exigências constantes do Capítulo II,  Seção V, [[#art44|artigos 44]] a 52 da [[resolucao-cema-105-2019|Resolução CEMA n°105, de 17 de dezembro de 2019]];
 - **Art. 12, § 2º, inciso III** {#art12_par2_inc3} Certificados expedidos pelo Instituto Nacional de Metrologia, Normatização e Qualidade Industrial – INMETRO, ou notas fiscais autenticadas expedidas pelas entidades fabricantes ou prestadoras de serviço por ele credenciado, atestando a conformidade quanto à fabricação, montagem e comissionamento dos equipamentos e sistemas implantados, o serviço deverá ser realizado por empresa certificada pelo INMETRO, conforme Portaria INMETRO n°009, de 04 de Janeiro de 2011, atendendo as determinações contidas na [[resolucao-conama-273-2000|Resolução CONAMA nº 273, de 29 de novembro de 2000]] e na [[resolucao-conama-319-2002|Resolução CONAMA nº 319, de 04 de dezembro de 2002]];
 - **Art. 12, § 2º, inciso IV** {#art12_par2_inc4} Alvará de funcionamento vigente, expedido pela Prefeitura Municipal;
-- **Art. 12, § 2º, inciso V** {#art12_par2_inc5} planta baixa em escala adequada (1:100 para empreendimentos de até 1000m2 e escala 1:200 para empreendimentos com área >1000m2), contendo a localização de:
+- **Art. 12, § 2º, inciso V** {#art12_par2_inc5} planta baixa em escala adequada (1:100 para empreendimentos de até 1000m² e escala 1:200 para empreendimentos com área >1000m²), contendo a localização de:
   - **Art. 12, § 2º, inciso V, alínea "a"** {#art12_par2_inc5_alia} tanques;
   - **Art. 12, § 2º, inciso V, alínea "b"** {#art12_par2_inc5_alib} tubulações subterrâneas e áreas(de abastecimento e de exaustão de vapores);
   - **Art. 12, § 2º, inciso V, alínea "c"** {#art12_par2_inc5_alic} unidades de abastecimento (bombas);
@@ -687,3 +680,5 @@ Diretrizes específicas do IAT para o Plano de Gerenciamento de Resíduos Sólid
 - Anexos: sem o conteúdo (o PDF lista só "anexo230883_53136.pdf"). Os anexos I e XI foram tratados como modelos (nome apenas) e os demais, tipo 2, ficaram pendentes.
 - Assinatura: "Márcio Nunes / Secretário de Estado do Turismo", como impresso.
 - art1: rótulo "Art. 1º" duplicado no original
+
+- Revisão de padronização (29/12/2026): os seis sobrescritos ² nas medidas de área dos arts. 7º, XI, 8º, VII, e 12, § 2º, V, conferidos nas páginas 93, 94 e 97 do DOE nº 10612, foram restituídos.
