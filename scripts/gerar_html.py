@@ -1047,7 +1047,7 @@ def main():
         por_mae.setdefault(mae, []).append((f, corpo))
 
     nomes = {f.stem: ler_frontmatter(f.read_text(encoding='utf-8'))[0].get('norma', f.stem) for f in paginas}
-    itens, catalogo, fms, notas = [], [], {}, notas_verdes()
+    itens, catalogo, auxiliares, fms, notas = [], [], [], {}, notas_verdes()
     for f in paginas:
         fm, corpo = ler_frontmatter(f.read_text(encoding='utf-8'))
         conv = Conversor(existentes, f.stem, f.parent, saida, anexos)
@@ -1062,7 +1062,9 @@ def main():
         (saida / f'{f.stem}.html').write_text(pagina(titulo_html, cabecalho, render(raiz), fm, getattr(raiz, 'id_titulo', None), nomes, existentes, corpo), encoding='utf-8')
         if f.parent.name == 'normas':
             itens.append((f.stem, fm.get('norma') or f.stem, fm.get('ementa', '')))
-        if f.parent.name not in ('comentarios', 'auxiliares'):
+        if f.parent.name == 'auxiliares':
+            auxiliares.append(item_catalogo(f.stem, fm, notas))
+        elif f.parent.name != 'comentarios':
             catalogo.append({**item_catalogo(f.stem, fm, notas), 'temas': temas_norma(fm, corpo)})
             fms[f.stem] = fm
     # apaga páginas que não existem mais (normas que saíram da base, anexos agora dentro da norma)
@@ -1076,8 +1078,9 @@ def main():
     for c in catalogo:
         if c['arquivo'] in ambientais:
             c['ambiental'] = True
-    dados = json.dumps(sorted(catalogo, key=lambda c: c['arquivo']), ensure_ascii=False, indent=0)
-    (saida / 'catalogo.js').write_text(f'window.CATALOGO_NORMAS = {dados};\n', encoding='utf-8')
+    # As auxiliares vão numa lista à parte: a biblioteca só as usa para abrir links até elas.
+    dados, aux = (json.dumps(sorted(c, key=lambda c: c['arquivo']), ensure_ascii=False, indent=0) for c in (catalogo, auxiliares))
+    (saida / 'catalogo.js').write_text(f'window.CATALOGO_NORMAS = {dados};\nwindow.AUXILIARES_NORMAS = {aux};\n', encoding='utf-8')
     (saida / 'catalogo.json').unlink(missing_ok=True)
     print(f'{len(paginas)} páginas em {saida} ({len(anexos)} anexos dentro das normas)')
 
