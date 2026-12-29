@@ -1,0 +1,1391 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "resolucao-cema-129-2023",
+  "norma_sha256": "cba00c01e31c0c0c55c8570138d452d548a11b5b575951e0d89a8ac02b2e3b57",
+  "data_leitura": "2026-12-29",
+  "papel": "exigencia_direta",
+  "resumo": "Aplica-se a atividades e áreas com potencial ou confirmação de contaminação do solo e das águas subterrâneas no Paraná. Exige investigação, monitoramento, intervenção, desativação ou reutilização conforme a classificação de risco.",
+  "territorio": "Paraná",
+  "atividades": [
+    "atividade potencialmente contaminadora",
+    "investigação, remediação ou reutilização de área contaminada"
+  ],
+  "sinais": [
+    "tambor, tanque ou solo com indício de contaminação",
+    "poço de monitoramento ou laudo analítico",
+    "mudança de uso, desativação ou plano de intervenção"
+  ],
+  "aplicacoes": [
+    {
+      "aspecto": "outro",
+      "quando": "Há alteração prejudicial ao solo ou à água subterrânea, atividade potencialmente contaminadora ou processo de área contaminada.",
+      "exige": "Estabelecer conceitos, premissas, requisitos, critérios, diretrizes e procedimentos administrativos a serem cumpridos para a proteção da qualidade do solo e da água subterrânea na hipótese de alterações prejudiciais ao meio ambiente, à saúde humana e a outros bens a serem protegidos, bem como para o",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art1_cpt"
+      ],
+      "trecho": "Estabelecer conceitos, premissas, requisitos, critérios, diretrizes e procedimentos administrativos a serem cumpridos para a proteção da qualidade do solo e da água subterrânea na hipótese de alterações prejudiciais ao m"
+    },
+    {
+      "aspecto": "outro",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 2, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para efeito desta Resolução, adotam-se as definições:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art2_cpt"
+      ],
+      "trecho": "Para efeito desta Resolução, adotam-se as definições:"
+    },
+    {
+      "aspecto": "outro",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 3, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A proteção do solo deve ser preventiva, a fim de garantir a manutenção da sua funcionalidade ou, de maneira corretiva, com a finalidade de restaurar sua qualidade ou recuperá-la de forma compatível com os usos previstos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art3_cpt"
+      ],
+      "trecho": "A proteção do solo deve ser preventiva, a fim de garantir a manutenção da sua funcionalidade ou, de maneira corretiva, com a finalidade de restaurar sua qualidade ou recuperá-la de forma compatível com os usos previstos."
+    },
+    {
+      "aspecto": "outro",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 4, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para a proteção da qualidade do solo, das águas subterrâneas e Gerenciamento de Áreas Contaminadas, são estabelecidos como princípios:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art4_cpt"
+      ],
+      "trecho": "Para a proteção da qualidade do solo, das águas subterrâneas e Gerenciamento de Áreas Contaminadas, são estabelecidos como princípios:"
+    },
+    {
+      "aspecto": "outro",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 5, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "São instrumentos para a proteção da qualidade do solo, das águas subterrâneas e para o Gerenciamento de Áreas Contaminadas, dentre outros:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art5_cpt"
+      ],
+      "trecho": "São instrumentos para a proteção da qualidade do solo, das águas subterrâneas e para o Gerenciamento de Áreas Contaminadas, dentre outros:"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 6, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Qualquer pessoa física ou jurídica que, por ação ou omissão, ocasione ou possa ocasionar a contaminação do solo, deve adotar, da maneira estabelecida no caput do Art. 3º desta Resolução, as providências necessárias para evitar alterações adversas e prejudiciais às funções estabelecidas em seu parágr",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art6_cpt"
+      ],
+      "trecho": "Qualquer pessoa física ou jurídica que, por ação ou omissão, ocasione ou possa ocasionar a contaminação do solo, deve adotar, da maneira estabelecida no caput do Art. 3º desta Resolução, as providências necessárias para"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "O licenciamento ou controle ambiental envolve atividade que pode contaminar solo, água subterrânea ou outro bem protegido.",
+      "exige": "O órgão estadual do meio ambiente, o órgão municipal capacitado, bem como os demais órgãos ou entidades da Administração Pública direta ou indireta, no exercício das atividades de licenciamento e controle, devem exigir medidas dos empreendedores para a atuação de forma preventiva e corretiva, com o",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art7_cpt"
+      ],
+      "trecho": "O órgão estadual do meio ambiente, o órgão municipal capacitado, bem como os demais órgãos ou entidades da Administração Pública direta ou indireta, no exercício das atividades de licenciamento e controle, devem exigir m"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 8, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A avaliação da qualidade do solo e da água subterrânea, quanto a presença de contaminantes deve ser efetuada com base em valores orientadores de referência de qualidade (VRQ), de prevenção (VP), de investigação (VI) ou outros padrões legais aplicáveis e nas concentrações máximas aceitáveis (CMAs), c",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art8_cpt"
+      ],
+      "trecho": "A avaliação da qualidade do solo e da água subterrânea, quanto a presença de contaminantes deve ser efetuada com base em valores orientadores de referência de qualidade (VRQ), de prevenção (VP), de investigação (VI) ou o"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 9, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os valores de referência de qualidade (VRQ) são utilizados para orientar a prevenção e controle das funções do solo e da qualidade da água subterrânea, podendo variar conforme a localização geográfica e o contexto regional.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art9_cpt"
+      ],
+      "trecho": "Os valores de referência de qualidade (VRQ) são utilizados para orientar a prevenção e controle das funções do solo e da qualidade da água subterrânea, podendo variar conforme a localização geográfica e o contexto region"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 10, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os valores de prevenção (VP) são utilizados para o controle e prevenção de introdução de substâncias no solo que possam promover alterações prejudiciais as suas funções e à qualidade da água subterrânea.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art10_cpt"
+      ],
+      "trecho": "Os valores de prevenção (VP) são utilizados para o controle e prevenção de introdução de substâncias no solo que possam promover alterações prejudiciais as suas funções e à qualidade da água subterrânea."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 11, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os valores de investigação são utilizados como referência de concentrações máximas para a introdução de substâncias poluentes no solo e na água.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art11_cpt"
+      ],
+      "trecho": "Os valores de investigação são utilizados como referência de concentrações máximas para a introdução de substâncias poluentes no solo e na água."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "A atividade a licenciar tem potencial de contaminação do solo ou das águas subterrâneas.",
+      "exige": "O órgão ambiental exigirá do responsável legal pela atividade a ser licenciada com potencial de contaminação do solo, das águas subterrâneas e de outros bens a serem protegidos, a apresentação de um programa de monitoramento preventivo da área do empreendimento e de seu entorno, nos casos em que oco",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art12_cpt"
+      ],
+      "trecho": "O órgão ambiental exigirá do responsável legal pela atividade a ser licenciada com potencial de contaminação do solo, das águas subterrâneas e de outros bens a serem protegidos, a apresentação de um programa de monitoram"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 13, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O programa de monitoramento preventivo deverá ser elaborado conforme diretrizes estabelecidas em portaria a ser publicada pelo órgão ambiental competente, observando os procedimentos estabelecidos em normas específicas.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art13_cpt"
+      ],
+      "trecho": "O programa de monitoramento preventivo deverá ser elaborado conforme diretrizes estabelecidas em portaria a ser publicada pelo órgão ambiental competente, observando os procedimentos estabelecidos em normas específicas."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 14, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O Programa de Monitoramento Preventivo deve ser elaborado por responsável técnico devidamente habilitado, cuja execução será por ele acompanhada e independerá de prévia autorização do órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art14_cpt"
+      ],
+      "trecho": "O Programa de Monitoramento Preventivo deve ser elaborado por responsável técnico devidamente habilitado, cuja execução será por ele acompanhada e independerá de prévia autorização do órgão ambiental."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 15, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "As diretrizes para o gerenciamento da contaminação do solo abrangem todos seus componentes sólidos, líquidos e gasosos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art15_cpt"
+      ],
+      "trecho": "As diretrizes para o gerenciamento da contaminação do solo abrangem todos seus componentes sólidos, líquidos e gasosos."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 16, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Quando a contaminação de uma área colocar em perigo a vida ou a integridade de seres vivos, a comunicação ao órgão ambiental e de saúde deve ser imediata, com a adoção, pelo responsável legal, das medidas necessárias de intervenção para sua reabilitação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art16_cpt"
+      ],
+      "trecho": "Quando a contaminação de uma área colocar em perigo a vida ou a integridade de seres vivos, a comunicação ao órgão ambiental e de saúde deve ser imediata, com a adoção, pelo responsável legal, das medidas necessárias de"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 17, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O responsável técnico habilitado será responsabilizado legalmente, em qualquer etapa do Gerenciamento de Áreas Contaminadas, quando apresentar estudo total ou parcialmente falso ou enganoso, inclusive por omissão e podendo suas ações reverterem inclusive, no agravamento da situação ambiental da área",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art17_cpt"
+      ],
+      "trecho": "O responsável técnico habilitado será responsabilizado legalmente, em qualquer etapa do Gerenciamento de Áreas Contaminadas, quando apresentar estudo total ou parcialmente falso ou enganoso, inclusive por omissão e poden"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 18, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O responsável técnico tem o dever de relatar ao órgão ambiental todas as informações relevantes ao Gerenciamento de Áreas Contaminadas em que atua, por meio dos devidos instrumentos previstos na Seção III.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art18_cpt"
+      ],
+      "trecho": "O responsável técnico tem o dever de relatar ao órgão ambiental todas as informações relevantes ao Gerenciamento de Áreas Contaminadas em que atua, por meio dos devidos instrumentos previstos na Seção III."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 19, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O Gerenciamento de Áreas Contaminadas compreende as etapas de identificação, diagnóstico e intervenção, implantadas segundo o nível das informações ou riscos existentes em cada área.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art19_cpt"
+      ],
+      "trecho": "O Gerenciamento de Áreas Contaminadas compreende as etapas de identificação, diagnóstico e intervenção, implantadas segundo o nível das informações ou riscos existentes em cada área."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 20, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "As áreas submetidas ao Gerenciamento de Áreas Contaminadas, classificam-se em:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art20_cpt"
+      ],
+      "trecho": "As áreas submetidas ao Gerenciamento de Áreas Contaminadas, classificam-se em:"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "A vistoria ou estudo identifica características que permitem classificar a área como contaminada sob investigação.",
+      "exige": "O órgão ambiental deverá ser notificado pelo responsável legal e/ou pelo responsável técnico caso sejam identificadas características que permitam classificar determinado local como área contaminada sob investigação (AC), bem como, em quaisquer mudanças de classificação da área a partir da sua ident",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art21_cpt"
+      ],
+      "trecho": "O órgão ambiental deverá ser notificado pelo responsável legal e/ou pelo responsável técnico caso sejam identificadas características que permitam classificar determinado local como área contaminada sob investigação (AC)"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 22, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os responsáveis legais pelas áreas com potencial de contaminação deverão ser demandados pelo órgão ambiental competente a realizar avaliação preliminar destinada à identificação de indícios ou suspeitas de contaminação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art22_cpt"
+      ],
+      "trecho": "Os responsáveis legais pelas áreas com potencial de contaminação deverão ser demandados pelo órgão ambiental competente a realizar avaliação preliminar destinada à identificação de indícios ou suspeitas de contaminação."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Há área suspeita de contaminação e é preciso confirmar ou afastar a contaminação.",
+      "exige": "O responsável legal por uma área suspeita de contaminação (AS), deve realizar investigação confirmatória.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art23_cpt"
+      ],
+      "trecho": "O responsável legal por uma área suspeita de contaminação (AS), deve realizar investigação confirmatória."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 24, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Independente da solicitação do órgão ambiental competente, caso sejam detectados indícios ou suspeitas de que uma área esteja contaminada, o responsável legal, deverá imediatamente comunicar tal fato ao órgão ambiental e realizar a avaliação preliminar e investigação confirmatória.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art24_cpt"
+      ],
+      "trecho": "Independente da solicitação do órgão ambiental competente, caso sejam detectados indícios ou suspeitas de que uma área esteja contaminada, o responsável legal, deverá imediatamente comunicar tal fato ao órgão ambiental e"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 25, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O responsável legal por uma área contaminada sob investigação (AC) deve, obrigatoriamente, realizar a investigação detalhada, independentemente de determinação do órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art25_cpt"
+      ],
+      "trecho": "O responsável legal por uma área contaminada sob investigação (AC) deve, obrigatoriamente, realizar a investigação detalhada, independentemente de determinação do órgão ambiental."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 26, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Quando forem constatadas presença de produtos ou substâncias em fase livre ou ainda em casos em que haja a necessidade de detalhamento da contaminação, o responsável legal deve realizar a investigação detalhada.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art26_cpt"
+      ],
+      "trecho": "Quando forem constatadas presença de produtos ou substâncias em fase livre ou ainda em casos em que haja a necessidade de detalhamento da contaminação, o responsável legal deve realizar a investigação detalhada."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "A investigação detalhada, o cenário de exposição ou o uso do solo foi alterado.",
+      "exige": "O responsável legal deve promover a avaliação de risco ao realizar a investigação detalhada, ou ainda quando forem alterados os cenários de exposição ou do uso e ocupação do solo em áreas afetadas por contaminação no solo e na água subterrânea.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art27_cpt"
+      ],
+      "trecho": "O responsável legal deve promover a avaliação de risco ao realizar a investigação detalhada, ou ainda quando forem alterados os cenários de exposição ou do uso e ocupação do solo em áreas afetadas por contaminação no sol"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 28, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Classificada determinada área como área contaminada com risco confirmado (ACR), o órgão ambiental deve:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art28_cpt"
+      ],
+      "trecho": "Classificada determinada área como área contaminada com risco confirmado (ACR), o órgão ambiental deve:"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 29, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Na área em que foi realizada a investigação detalhada e a avaliação de risco e não tenham sido constatadas quaisquer das situações indicadas no inciso V do Art. 20 dessa Resolução, a área será classificada como área em processo de monitoramento para encerramento (AME) e o responsável legal deverá re",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art29_cpt"
+      ],
+      "trecho": "Na área em que foi realizada a investigação detalhada e a avaliação de risco e não tenham sido constatadas quaisquer das situações indicadas no inciso V do Art. 20 dessa Resolução, a área será classificada como área em p"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 30, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os responsáveis pela execução da avaliação preliminar, investigação confirmatória, investigação detalhada e avaliação de risco devem atender aos procedimentos estabelecidos em portaria própria ou, na sua ausência, devem ser observar as normas da Associação Brasileira de Normas Técnicas - ABNT.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art30_cpt"
+      ],
+      "trecho": "Os responsáveis pela execução da avaliação preliminar, investigação confirmatória, investigação detalhada e avaliação de risco devem atender aos procedimentos estabelecidos em portaria própria ou, na sua ausência, devem"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 31, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A execução da investigação detalhada e avaliação de risco pelo responsável legal independerá da avaliação e aprovação pelo órgão ambiental da investigação confirmatória.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art31_cpt"
+      ],
+      "trecho": "A execução da investigação detalhada e avaliação de risco pelo responsável legal independerá da avaliação e aprovação pelo órgão ambiental da investigação confirmatória."
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 32, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Durante a execução das etapas de avaliação preliminar, investigação confirmatória, investigação detalhada e etapas complementares de investigação, devem ser empregados métodos e equipamentos adequados ao atendimento dos objetivos de cada etapa, compatíveis com os recursos ambientais a serem investig",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art32_cpt"
+      ],
+      "trecho": "Durante a execução das etapas de avaliação preliminar, investigação confirmatória, investigação detalhada e etapas complementares de investigação, devem ser empregados métodos e equipamentos adequados ao atendimento dos"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "A área foi classificada como contaminada com risco confirmado.",
+      "exige": "O responsável legal pela área classificada como área contaminada com risco confirmado (ACR) deve apresentar Plano de Intervenção desenvolvido e executado sob responsabilidade de responsável técnico habilitado com estabelecimento de medidas de remediação para tratamento, para contenção ou isolamento,",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art33_cpt"
+      ],
+      "trecho": "O responsável legal pela área classificada como área contaminada com risco confirmado (ACR) deve apresentar Plano de Intervenção desenvolvido e executado sob responsabilidade de responsável técnico habilitado com estabel"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 34, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A tomada de decisão sobre as medidas de intervenção a serem adotadas em uma área contaminada com risco confirmado (ACR), será subsidiada pela avaliação de risco executada por responsável técnico designado pelo responsável legal, conforme Art. 27.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art34_cpt"
+      ],
+      "trecho": "A tomada de decisão sobre as medidas de intervenção a serem adotadas em uma área contaminada com risco confirmado (ACR), será subsidiada pela avaliação de risco executada por responsável técnico designado pelo responsáve"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 35, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O Plano de Intervenção deve seguir as diretrizes estabelecidas em portaria específica a ser publicada pelo órgão estadual de meio ambiente, contemplando no mínimo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art35_cpt"
+      ],
+      "trecho": "O Plano de Intervenção deve seguir as diretrizes estabelecidas em portaria específica a ser publicada pelo órgão estadual de meio ambiente, contemplando no mínimo:"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 36, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O Plano de Intervenção deve sempre priorizar a adoção de medidas de remediação que promovam a remoção e redução de massa dos contaminantes.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art36_cpt"
+      ],
+      "trecho": "O Plano de Intervenção deve sempre priorizar a adoção de medidas de remediação que promovam a remoção e redução de massa dos contaminantes."
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Está em execução Plano de Intervenção, especialmente em área em processo de reutilização.",
+      "exige": "A implementação do Plano de Intervenção não necessita de aprovação prévia do órgão ambiental, exceto para as áreas contaminadas em processo de reutilização (ACRu).",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art37_cpt"
+      ],
+      "trecho": "A implementação do Plano de Intervenção não necessita de aprovação prévia do órgão ambiental, exceto para as áreas contaminadas em processo de reutilização (ACRu)."
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 38, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Após a execução do Plano de Intervenção, caso tenham sido implantadas e executadas as medidas adequadas e atingidas as metas de remediação, a área será classificada como Área em Processo de Monitoramento para Encerramento (AME).",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art38_cpt"
+      ],
+      "trecho": "Após a execução do Plano de Intervenção, caso tenham sido implantadas e executadas as medidas adequadas e atingidas as metas de remediação, a área será classificada como Área em Processo de Monitoramento para Encerrament"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 39, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Encerrado o período de monitoramento a que se refere o Art. 38 desta Resolução e mantidas as concentrações dos contaminantes abaixo das metas de remediação, a área será classificada como área reabilitada para o uso declarado (AR).",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art39_cpt"
+      ],
+      "trecho": "Encerrado o período de monitoramento a que se refere o Art. 38 desta Resolução e mantidas as concentrações dos contaminantes abaixo das metas de remediação, a área será classificada como área reabilitada para o uso decla"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 40, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Classificada a área como área reabilitada para uso declarado (AR), conforme Art. 20 desta Resolução, o responsável legal deve solicitar ao órgão ambiental a emissão do Termo de Reabilitação para Uso Declarado.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art40_cpt"
+      ],
+      "trecho": "Classificada a área como área reabilitada para uso declarado (AR), conforme Art. 20 desta Resolução, o responsável legal deve solicitar ao órgão ambiental a emissão do Termo de Reabilitação para Uso Declarado."
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 41, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Quando estiverem previstas medidas de restrições de qualquer natureza, compete ao órgão ambiental comunicar o fato ao município e à Secretaria Estadual de Saúde.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art41_cpt"
+      ],
+      "trecho": "Quando estiverem previstas medidas de restrições de qualquer natureza, compete ao órgão ambiental comunicar o fato ao município e à Secretaria Estadual de Saúde."
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 42, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "No caso de estarem previstas medidas de restrição de captação de água superficial ou subterrânea, deverão ser mensurados os impactos financeiros decorrentes das medidas adotadas, através de método de valoração econômica de",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art42_cpt"
+      ],
+      "trecho": "No caso de estarem previstas medidas de restrição de captação de água superficial ou subterrânea, deverão ser mensurados os impactos financeiros decorrentes das medidas adotadas, através de método de valoração econômica"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 43, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O prazo para a conclusão das medidas de restrição para captação de água superficial ou subterrânea é de três anos, podendo ser renovada.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art43_cpt"
+      ],
+      "trecho": "O prazo para a conclusão das medidas de restrição para captação de água superficial ou subterrânea é de três anos, podendo ser renovada."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Uma atividade potencialmente geradora de área contaminada será desativada.",
+      "exige": "Para a desativação de atividades potencialmente geradoras de áreas contaminadas, o responsável legal pelo empreendimento deve solicitar ao órgão ambiental competente, Autorização Ambiental, através de protocolo no sistema informatizado e dirigido ao Diretor Presidente, instruído com os seguintes doc",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art44_cpt"
+      ],
+      "trecho": "Para a desativação de atividades potencialmente geradoras de áreas contaminadas, o responsável legal pelo empreendimento deve solicitar ao órgão ambiental competente, Autorização Ambiental, através de protocolo no sistem"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 45, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Na condição em que a atividade objeto da desativação não tenha sido declarada como área contaminada sob investigação (AC) ou área contaminada com risco confirmado (ACR), analisada a documentação apresentada e aprovado o Plano de Desativação do Empreendimento, o órgão ambiental competente, emitirá Au",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art45_cpt"
+      ],
+      "trecho": "Na condição em que a atividade objeto da desativação não tenha sido declarada como área contaminada sob investigação (AC) ou área contaminada com risco confirmado (ACR), analisada a documentação apresentada e aprovado o"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 46, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Nos casos em que a classificação da área seja área contaminada sob investigação (AC), o órgão ambiental competente pode autorizar a execução do Plano de Desativação do Empreendimento, devendo responsável legal promover a execução das etapas de investigação detalhada e avaliação de risco, conforme es",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art46_cpt"
+      ],
+      "trecho": "Nos casos em que a classificação da área seja área contaminada sob investigação (AC), o órgão ambiental competente pode autorizar a execução do Plano de Desativação do Empreendimento, devendo responsável legal promover a"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 47, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Classificada a área como área contaminada com risco confirmado (ACR), a emissão do Termo de Encerramento fica condicionada à execução dos planos de desativação e de intervenção e à obtenção do Termo de Reabilitação para o Uso Declarado, conforme a Subseção I e II da seção IV, desta Resolução.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art47_cpt"
+      ],
+      "trecho": "Classificada a área como área contaminada com risco confirmado (ACR), a emissão do Termo de Encerramento fica condicionada à execução dos planos de desativação e de intervenção e à obtenção do Termo de Reabilitação para"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 48, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Fica dispensada a apresentação dos estudos de identificação do passivo ambiental que se refere o Art. 44, inciso VII, para áreas com passivo ambiental conhecido, cujo processo de Gerenciamento de Áreas Contaminadas esteja em andamento.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art48_cpt"
+      ],
+      "trecho": "Fica dispensada a apresentação dos estudos de identificação do passivo ambiental que se refere o Art. 44, inciso VII, para áreas com passivo ambiental conhecido, cujo processo de Gerenciamento de Áreas Contaminadas estej"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 49, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A emissão do Termo de Encerramento está condicionada ao término do processo de Gerenciamento de Áreas Contaminadas, com o cumprimento das disposições constantes desta Resolução.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art49_cpt"
+      ],
+      "trecho": "A emissão do Termo de Encerramento está condicionada ao término do processo de Gerenciamento de Áreas Contaminadas, com o cumprimento das disposições constantes desta Resolução."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Pretende-se mudar o uso de área anteriormente ocupada por atividade potencialmente geradora de contaminação.",
+      "exige": "O procedimento de reutilização aplica-se quando há intenção de alterar o uso de uma área anteriormente ocupada ou utilizada por atividades potencialmente geradoras de áreas contaminadas.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art50_cpt"
+      ],
+      "trecho": "O procedimento de reutilização aplica-se quando há intenção de alterar o uso de uma área anteriormente ocupada ou utilizada por atividades potencialmente geradoras de áreas contaminadas."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 51, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para a reutilização de áreas com potencial de contaminação, o responsável legal deve solicitar Autorização Ambiental ao órgão estadual de meio ambiente, com requerimento protocolado no sistema informatizado mediante apresentação dos relatórios de avaliação preliminar e investigação confirmatória, co",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art51_cpt"
+      ],
+      "trecho": "Para a reutilização de áreas com potencial de contaminação, o responsável legal deve solicitar Autorização Ambiental ao órgão estadual de meio ambiente, com requerimento protocolado no sistema informatizado mediante apre"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 52, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para a reutilização das áreas classificadas como área contaminada sob investigação (AC), área contaminada em processo de monitoramento (AME), área contaminada sob processo de intervenção (ACI) ou área contaminada com risco confirmado (ACR), o responsável legal deve requerer Autorização Ambiental ao",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art52_cpt"
+      ],
+      "trecho": "Para a reutilização das áreas classificadas como área contaminada sob investigação (AC), área contaminada em processo de monitoramento (AME), área contaminada sob processo de intervenção (ACI) ou área contaminada com ris"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 53, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para reutilização de uma área classificada como área reabilitada para uso declarado (AR), deve ser efetuada nova avaliação de risco para o uso pretendido, a ser submetida pelo responsável legal à aprovação do órgão ambiental, com a emissão de Autorização Ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art53_cpt"
+      ],
+      "trecho": "Para reutilização de uma área classificada como área reabilitada para uso declarado (AR), deve ser efetuada nova avaliação de risco para o uso pretendido, a ser submetida pelo responsável legal à aprovação do órgão ambie"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 54, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Conforme orientação do órgão ambiental, o responsável legal pelas áreas nas condições abaixo discriminadas, deve proceder a averbação da situação em que os imóveis se encontram nas respectivas matrículas imobiliárias:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art54_cpt"
+      ],
+      "trecho": "Conforme orientação do órgão ambiental, o responsável legal pelas áreas nas condições abaixo discriminadas, deve proceder a averbação da situação em que os imóveis se encontram nas respectivas matrículas imobiliárias:"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 55, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O responsável legal tem um prazo de até 90 (noventa) dias para cumprir as exigências impostas pelo órgão ambiental quando da execução dos procedimentos de averbação junto ao Cartório de Registro de Imóveis da Comarca onde se insere o imóvel, para devida averbação da contaminação na matrícula do imóv",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art55_cpt"
+      ],
+      "trecho": "O responsável legal tem um prazo de até 90 (noventa) dias para cumprir as exigências impostas pelo órgão ambiental quando da execução dos procedimentos de averbação junto ao Cartório de Registro de Imóveis da Comarca ond"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 56, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Em caso da impossibilidade do Cartório de Registro de Imóveis proceder averbação na respectiva matrícula do imóvel, quer por motivos administrativos, judiciais ou extrajudiciais, a documentação pertinente deve ser encaminhada ao órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art56_cpt"
+      ],
+      "trecho": "Em caso da impossibilidade do Cartório de Registro de Imóveis proceder averbação na respectiva matrícula do imóvel, quer por motivos administrativos, judiciais ou extrajudiciais, a documentação pertinente deve ser encami"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 57, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Caberá ao órgão estadual de meio ambiente estabelecer Sistema de Informações sobre Áreas Contaminadas e Reabilitadas do Paraná (SIACR-PR), constituído de informações georreferenciadas que sirvam de amparo à prevenção e controle da contaminação e ao Gerenciamento de Áreas Contaminadas.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art57_cpt"
+      ],
+      "trecho": "Caberá ao órgão estadual de meio ambiente estabelecer Sistema de Informações sobre Áreas Contaminadas e Reabilitadas do Paraná (SIACR-PR), constituído de informações georreferenciadas que sirvam de amparo à prevenção e c"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 58, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O Cadastro de Áreas Contaminadas e Reabilitadas é constituído por informações sobre os empreendimentos e atividades que se enquadram nas classificações previstas na Seção II desta Resolução.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art58_cpt"
+      ],
+      "trecho": "O Cadastro de Áreas Contaminadas e Reabilitadas é constituído por informações sobre os empreendimentos e atividades que se enquadram nas classificações previstas na Seção II desta Resolução."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 59, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O cadastro de áreas contaminadas deve fornecer informações detalhadas que permitam identificar e localizar a área, conhecer a caracterização da contaminação e a etapa do Gerenciamento de Áreas Contaminadas em que se encontra, bem como medidas de intervenção já executadas, que tenham sido propostas o",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art59_cpt"
+      ],
+      "trecho": "O cadastro de áreas contaminadas deve fornecer informações detalhadas que permitam identificar e localizar a área, conhecer a caracterização da contaminação e a etapa do Gerenciamento de Áreas Contaminadas em que se enco"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Um estudo de Gerenciamento de Áreas Contaminadas será protocolado.",
+      "exige": "Todos os estudos ambientais previstos nesta Resolução devem estar acompanhados da devida Anotação de Responsabilidade Técnica - ART, bem como atender aos critérios e procedimentos estabelecidos pelo órgão ambiental estadual em Portarias específicas e normas técnicas vigentes.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art60_cpt"
+      ],
+      "trecho": "Todos os estudos ambientais previstos nesta Resolução devem estar acompanhados da devida Anotação de Responsabilidade Técnica - ART, bem como atender aos critérios e procedimentos estabelecidos pelo órgão ambiental estad"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O licenciamento, a renovação ou uma autorização envolve área potencialmente contaminada.",
+      "exige": "O órgão ambiental pode exigir a apresentação de estudos vinculados ao Gerenciamento de Áreas Contaminadas a qualquer momento, quer por ocasião da obtenção ou renovação de Autorizações Ambientais ou em qualquer das fases de um licenciamento ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art61_cpt"
+      ],
+      "trecho": "O órgão ambiental pode exigir a apresentação de estudos vinculados ao Gerenciamento de Áreas Contaminadas a qualquer momento, quer por ocasião da obtenção ou renovação de Autorizações Ambientais ou em qualquer das fases"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 62, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Estudos ambientais considerados incompletos ou que não atendam as diretrizes especificadas, ou ainda que sejam inadequados, devem ser corrigidos e reapresentados pelo empreendedor, conforme solicitação de complementação e de prazos fixados pelo órgão ambiental competente, de acordo com o Art. 57 da",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art62_cpt"
+      ],
+      "trecho": "Estudos ambientais considerados incompletos ou que não atendam as diretrizes especificadas, ou ainda que sejam inadequados, devem ser corrigidos e reapresentados pelo empreendedor, conforme solicitação de complementação"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 63, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O laboratório responsável pela execução e emissão de laudos referentes aos ensaios físico-químicos e biológicos de amostras retiradas de fontes de poluição ambiental e/ou matrizes ambientais, deve ter o Certificado de Cadastramento de Laboratório (CCL), concedido pelo órgão ambiental, conforme estab",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art63_cpt"
+      ],
+      "trecho": "O laboratório responsável pela execução e emissão de laudos referentes aos ensaios físico-químicos e biológicos de amostras retiradas de fontes de poluição ambiental e/ou matrizes ambientais, deve ter o Certificado de Ca"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 64, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O prazo padrão para apresentação dos estudos previstos nas Seções III e IV pelo responsável legal ao órgão ambiental é de 90 (noventa) dias, a considerar do respectivo recebimento ou ciência da determinação do órgão ou a considerar a partir da constatação da necessidade de execução dos estudos confo",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art64_cpt"
+      ],
+      "trecho": "O prazo padrão para apresentação dos estudos previstos nas Seções III e IV pelo responsável legal ao órgão ambiental é de 90 (noventa) dias, a considerar do respectivo recebimento ou ciência da determinação do órgão ou a"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 65, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Excepcionalmente e a critério do órgão ambiental, dentro das condições técnicas por ele determinadas, pode ser firmado com o responsável legal do empreendimento Termo de Ajustamento de Conduta - TAC, nos termos da legislação vigente.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art65_cpt"
+      ],
+      "trecho": "Excepcionalmente e a critério do órgão ambiental, dentro das condições técnicas por ele determinadas, pode ser firmado com o responsável legal do empreendimento Termo de Ajustamento de Conduta - TAC, nos termos da legisl"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 66, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O não cumprimento do disposto nesta Resolução constitui-se em infração administrativa, nos termos do Art. 70 da Lei Federal nº 9.605, de 12 de fevereiro de 1998, e do seu Decreto Regulamentador n°6.514, de 22 de julho de 2008.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art66_cpt"
+      ],
+      "trecho": "O não cumprimento do disposto nesta Resolução constitui-se em infração administrativa, nos termos do Art. 70 da Lei Federal nº 9.605, de 12 de fevereiro de 1998, e do seu Decreto Regulamentador n°6.514, de 22 de julho de"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 67, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os municípios deverão considerar os termos desta resolução quando da elaboração e aplicação dos seus planos diretores, atentando-se às fragilidades geológicas, geográficas e hidrogeológicas, tais como as áreas aquíferas.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art67_cpt"
+      ],
+      "trecho": "Os municípios deverão considerar os termos desta resolução quando da elaboração e aplicação dos seus planos diretores, atentando-se às fragilidades geológicas, geográficas e hidrogeológicas, tais como as áreas aquíferas."
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Na ficha de resolucao-cema-129-2023, o caso apresenta a situação descrita no art. 68, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Esta Resolução entra em vigor na data de sua publicação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art68_cpt"
+      ],
+      "trecho": "Esta Resolução entra em vigor na data de sua publicação."
+    }
+  ],
+  "nao_se_aplica": [
+    "Área sem atividade potencialmente contaminadora, indício de contaminação ou mudança de uso não aciona o gerenciamento descrito nesta resolução."
+  ],
+  "relacoes": [
+    {
+      "norma": "resolucao-conama-420-2009",
+      "tipo": "complementa",
+      "motivo": "A resolução estadual trata do gerenciamento de áreas contaminadas em conjunto com referências nacionais citadas no texto."
+    },
+    {
+      "norma": "resolucao-cema-107-2020",
+      "tipo": "complementa",
+      "motivo": "A complementação de estudos remete ao procedimento de licenciamento da Resolução CEMA 107/2020."
+    }
+  ],
+  "artigos_sem_efeito_no_caso": [],
+  "duvidas": []
+}

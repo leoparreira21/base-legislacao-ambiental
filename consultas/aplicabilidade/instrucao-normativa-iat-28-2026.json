@@ -1,0 +1,1943 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "instrucao-normativa-iat-28-2026",
+  "norma_sha256": "45d7588fb8c8b621ab07fa9ee60654ac5f07797d115fa0245e78447b213491fa",
+  "data_leitura": "2026-12-29",
+  "papel": "procedimento",
+  "resumo": "Aplica-se a postos, pontos de abastecimento, TRR, postos flutuantes e bases de distribuição no Paraná. Define modalidade, documentos, condições técnicas e padrões para obter, ampliar, regularizar ou renovar licenças ambientais.",
+  "territorio": "Paraná",
+  "atividades": [
+    "posto revendedor",
+    "ponto de abastecimento",
+    "TRR",
+    "posto flutuante",
+    "base de distribuição de combustíveis"
+  ],
+  "sinais": [
+    "tanque ou pista de abastecimento",
+    "pedido de LP, LI, LO ou renovação",
+    "canaleta, caixa separadora ou efluente oleoso"
+  ],
+  "aplicacoes": [
+    {
+      "aspecto": "licenciamento",
+      "quando": "Há posto revendedor, ponto de abastecimento, TRR, posto flutuante ou base de distribuição de combustíveis no projeto ou vistoria.",
+      "exige": "Estabelecer requisitos, critérios, diretrizes e procedimentos para o Licenciamento Ambiental de Posto Revendedor, Ponto de Abastecimento, Instalação de Sistema Retalhista de Combustível – TRR, Posto Flutuante e Base de Distribuição de Combustíveis.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art1_cpt"
+      ],
+      "trecho": "Estabelecer requisitos, critérios, diretrizes e procedimentos para o Licenciamento Ambiental de Posto Revendedor, Ponto de Abastecimento, Instalação de Sistema Retalhista de Combustível – TRR, Posto Flutuante e Base de D"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 2, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para fins desta Instrução Normativa, consideram-se os seguintes empreendimentos de abastecimento e armazenamento de combustíveis:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art2_cpt"
+      ],
+      "trecho": "Para fins desta Instrução Normativa, consideram-se os seguintes empreendimentos de abastecimento e armazenamento de combustíveis:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 3, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para fins desta Instrução Normativa, consideram-se as seguintes definições:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art3_cpt"
+      ],
+      "trecho": "Para fins desta Instrução Normativa, consideram-se as seguintes definições:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 4, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de Posto Revendedor, Ponto de Abastecimento, Instalação de Sistema Retalhista de Combustível – TRR, Posto Flutuante e Base de Distribuição de Combustíveis os seguinte",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art4_cpt"
+      ],
+      "trecho": "O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de Posto Revendedor, Ponto de Abastecimento, Instalação de Sistema Retalhista de Combu"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 5, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para fins desta Instrução Normativa, constituem modalidades de licenciamento ambiental:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art5_cpt"
+      ],
+      "trecho": "Para fins desta Instrução Normativa, constituem modalidades de licenciamento ambiental:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "A capacidade, tipo de tanque e finalidade do ponto de abastecimento precisam ser comparados com a tabela de enquadramento.",
+      "exige": "A modalidade de licenciamento ambiental para os empreendimentos do art. 2º desta Instrução Normativa é definida conforme os critérios determinados na tabela abaixo:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art6_cpt"
+      ],
+      "trecho": "A modalidade de licenciamento ambiental para os empreendimentos do art. 2º desta Instrução Normativa é definida conforme os critérios determinados na tabela abaixo:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Há ponto de abastecimento com tanques aéreos de até 15.000 litros destinado exclusivamente ao detentor da instalação.",
+      "exige": "A DLAM pode ser concedida ao Ponto de Abastecimento com instalações aéreas de até 15.000 (quinze mil) litros e que sejam destinados exclusivamente ao abastecimento do detentor das respectivas instalações, cuja construção deve atender as normas técnicas brasileiras em vigor, ou na ausência delas, nor",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art7_cpt"
+      ],
+      "trecho": "A DLAM pode ser concedida ao Ponto de Abastecimento com instalações aéreas de até 15.000 (quinze mil) litros e que sejam destinados exclusivamente ao abastecimento do detentor das respectivas instalações, cuja construção"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Há tanque aéreo, pista de abastecimento ou canaleta no empreendimento.",
+      "exige": "A construção das instalações aéreas para armazenamento de combustível deve obedecer a ABNT NBR 15776, ou outras que venham a substituir, sendo que",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art8_cpt"
+      ],
+      "trecho": "A construção das instalações aéreas para armazenamento de combustível deve obedecer a ABNT NBR 15776, ou outras que venham a substituir, sendo que"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 9, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os requerimentos para Declaração de Dispensa de Licenciamento Ambiental – DLAM, conforme Capítulo IV, devem ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art9_cpt"
+      ],
+      "trecho": "Os requerimentos para Declaração de Dispensa de Licenciamento Ambiental – DLAM, conforme Capítulo IV, devem ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 10, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Deverá ser solicitada à respectiva Licença Ambiental para qualquer alteração nas características do porte do empreendimento.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art10_cpt"
+      ],
+      "trecho": "Deverá ser solicitada à respectiva Licença Ambiental para qualquer alteração nas características do porte do empreendimento."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 11, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A Declaração de Dispensa do Licenciamento Ambiental - DLAM não exime das exigências legais quanto à preservação do meio ambiente.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art11_cpt"
+      ],
+      "trecho": "A Declaração de Dispensa do Licenciamento Ambiental - DLAM não exime das exigências legais quanto à preservação do meio ambiente."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 12, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O desvio da finalidade operacional declarada no requerimento de DLAM, bem como a utilização da estrutura em desacordo com os critérios de enquadramento previstos nesta Instrução Normativa, sujeitará o empreendimento a responsabilidade administrativa, cível e penal, sem prejuízo da exigência de regul",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art12_cpt"
+      ],
+      "trecho": "O desvio da finalidade operacional declarada no requerimento de DLAM, bem como a utilização da estrutura em desacordo com os critérios de enquadramento previstos nesta Instrução Normativa, sujeitará o empreendimento a re"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 13, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os empreendimentos enquadrados no art. 2º poderão solicitar Autorização Ambiental nos seguintes casos:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art13_cpt"
+      ],
+      "trecho": "Os empreendimentos enquadrados no art. 2º poderão solicitar Autorização Ambiental nos seguintes casos:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 14, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A Autorização Ambiental – AA para remoção ou substituição, deverá ser requerida por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art14_cpt"
+      ],
+      "trecho": "A Autorização Ambiental – AA para remoção ou substituição, deverá ser requerida por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 15, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os empreendimentos que necessitam de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art15_cpt"
+      ],
+      "trecho": "Os empreendimentos que necessitam de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 16, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os requerimentos para Licença Prévia – LP, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art16_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença Prévia – LP, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O projeto de LP prevê corte ou supressão de vegetação nativa.",
+      "exige": "Nos procedimentos de Licença Prévia - LP, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando análise integrada do licenciamento.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art17_cpt"
+      ],
+      "trecho": "Nos procedimentos de Licença Prévia - LP, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando análise integr"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 18, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art18_cpt"
+      ],
+      "trecho": "A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 19, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os requerimentos para Licença de Instalação – LI, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art19_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Instalação – LI, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O empreendimento possui instalação subterrânea de combustível ou óleo usado contaminado.",
+      "exige": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, devem apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art20_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, devem apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O empreendimento possui tanque aéreo de combustível ou óleo usado contaminado.",
+      "exige": "Empreendimentos com instalações aéreas para armazenamento de combustíveis ou óleo usado contaminado, devem apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art21_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações aéreas para armazenamento de combustíveis ou óleo usado contaminado, devem apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "A implantação exige corte ou supressão de vegetação nativa.",
+      "exige": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação - LI, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art22_cpt"
+      ],
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação - LI, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pel"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 23, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A Licença de Instalação não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art23_cpt"
+      ],
+      "trecho": "A Licença de Instalação não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 24, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os requerimentos para Licença de Operação - LO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art24_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Operação - LO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Há SASC instalado e o requerente pretende iniciar a operação.",
+      "exige": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art25_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 26, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os requerimentos para Renovação de Licença de Operação - RLO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art26_cpt"
+      ],
+      "trecho": "Os requerimentos para Renovação de Licença de Operação - RLO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 27, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art27_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 28, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Empreendimentos com instalações aéreas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art28_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações aéreas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Uma atividade licenciada será ampliada ou terá alteração definitiva com aumento do potencial poluidor.",
+      "exige": "Para as ampliações e/ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença de Operação - LO e que acarretem impactos ambientais na sua instalação e operação, bem como caracterizem aumento de potencial poluidor/degradador do meio ambiente, deve ser requerido o licenciame",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art29_cpt"
+      ],
+      "trecho": "Para as ampliações e/ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença de Operação - LO e que acarretem impactos ambientais na sua instalação e operação, bem como caracterizem aumento de"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 30, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os estudos apresentados nos requerimentos de licenciamento de ampliação deverão contemplar as áreas e atividades já licenciadas e as áreas e atividades a serem ampliadas.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art30_cpt"
+      ],
+      "trecho": "Os estudos apresentados nos requerimentos de licenciamento de ampliação deverão contemplar as áreas e atividades já licenciadas e as áreas e atividades a serem ampliadas."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 31, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os requerimentos para Licença Prévia de Ampliação - LPA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art31_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença Prévia de Ampliação - LPA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 32, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Nos procedimentos de Licença Prévia de Ampliação - LPA, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando análise integrada do licenciamento.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art32_cpt"
+      ],
+      "trecho": "Nos procedimentos de Licença Prévia de Ampliação - LPA, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 33, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art33_cpt"
+      ],
+      "trecho": "A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 34, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os requerimentos para Licença de Instalação de Ampliação - LIA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art34_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Instalação de Ampliação - LIA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 35, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, devem apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art35_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, devem apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 36, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Empreendimentos com instalações aéreas para armazenamento de combustíveis ou óleo usado contaminado, devem apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art36_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações aéreas para armazenamento de combustíveis ou óleo usado contaminado, devem apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 37, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Ampliação - LIA, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art37_cpt"
+      ],
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Ampliação - LIA, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 38, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os requerimentos para Licença de Operação de Ampliação - LOA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art38_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Operação de Ampliação - LOA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 39, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art39_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O empreendimento está instalado ou operando sem licença, em desacordo com a licença ou com implantação iniciada sem licença.",
+      "exige": "A regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser requerida nos seguintes casos:",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art40_cpt"
+      ],
+      "trecho": "A regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser requerida nos seguintes casos:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 41, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para o licenciamento de regularização devem ser adotados os critérios estabelecidos em normas específicas do órgão licenciador competente, devendo observar os seguintes requisitos:",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art41_cpt"
+      ],
+      "trecho": "Para o licenciamento de regularização devem ser adotados os critérios estabelecidos em normas específicas do órgão licenciador competente, devendo observar os seguintes requisitos:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 42, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os requerimentos para Licença de Instalação de Regularização - LIR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplicam à empreendimentos e/ou atividades potencialmente poluidoras/degradadoras em instalação:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art42_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Instalação de Regularização - LIR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplicam à empreendimentos e/ou atividades po"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 43, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, devem apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art43_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, devem apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 44, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Empreendimentos com instalações aéreas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art44_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações aéreas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 45, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Regularização - LIR, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art45_cpt"
+      ],
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Regularização - LIR, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à f"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 46, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os requerimentos para Licença de Operação de Regularização - LOR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplicam à empreendimentos e/ou atividades potencialmente poluidoras/degradadoras em operação:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art46_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Operação de Regularização - LOR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplicam à empreendimentos e/ou atividades pote"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 47, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art47_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações subterrâneas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 48, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Empreendimentos com instalações aéreas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art48_cpt"
+      ],
+      "trecho": "Empreendimentos com instalações aéreas para armazenamento de combustíveis ou óleo usado contaminado, deverão apresentar também:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 49, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração os seguintes aspectos:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art49_cpt"
+      ],
+      "trecho": "O órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração os seguintes aspectos:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 50, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o Decreto Estadual nº 9.541, de 10 de abril de 2025, que regulamenta a Lei Estadual nº",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art50_cpt"
+      ],
+      "trecho": "Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o Decre"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 51, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Caso haja necessidade, o órgão ambiental competente solicitará, a qualquer momento, adequações, documentos e/ou informações complementares do requerente ou de outras instituições envolvidas no licenciamento ambiental em questão, assim como, anotação ou registro de responsabilidade técnica pela impla",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art51_cpt"
+      ],
+      "trecho": "Caso haja necessidade, o órgão ambiental competente solicitará, a qualquer momento, adequações, documentos e/ou informações complementares do requerente ou de outras instituições envolvidas no licenciamento ambiental em"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 52, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão ambiental.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art52_cpt"
+      ],
+      "trecho": "Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 53, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A regularização do licenciamento ambiental por motivo de alteração da razão social e/ou do estatuto ou contrato social da empresa, em qualquer fase, deve atender ao que estabelece o Decreto Estadual nº 9.541, de 10 de abril de 2025, que regulamenta a Lei Estadual nº 22.252, de 12 de dezembro de 2024",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art53_cpt"
+      ],
+      "trecho": "A regularização do licenciamento ambiental por motivo de alteração da razão social e/ou do estatuto ou contrato social da empresa, em qualquer fase, deve atender ao que estabelece o Decreto Estadual nº 9.541, de 10 de ab"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 54, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Quando da interrupção das operações do empreendimento, durante a vigência da Licença de Operação, deverá ser protocolado no órgão ambiental declaração do responsável legal comunicando a interrupção da atividade, acompanhada das seguintes informações e documentos:",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art54_cpt"
+      ],
+      "trecho": "Quando da interrupção das operações do empreendimento, durante a vigência da Licença de Operação, deverá ser protocolado no órgão ambiental declaração do responsável legal comunicando a interrupção da atividade, acompanh"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O ponto de abastecimento aéreo de até 15 m³ está vinculado a indústria, terminal, mineradora ou transportadora.",
+      "exige": "No caso de o Ponto de Abastecimento, com instalações aéreas de até 15 m³, estar vinculado a outro empreendimento – a exemplo de indústrias, terminais de cargas, mineradoras, transportadoras, entre outros – o licenciamento ambiental da atividade principal deverá incluir, em seu escopo, o referido pon",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art55_cpt"
+      ],
+      "trecho": "No caso de o Ponto de Abastecimento, com instalações aéreas de até 15 m³, estar vinculado a outro empreendimento – a exemplo de indústrias, terminais de cargas, mineradoras, transportadoras, entre outros – o licenciament"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "O local do novo empreendimento ou ampliação fica próximo a curso d’água, escola, hospital, núcleo residencial ou área sensível listada.",
+      "exige": "Os empreendimentos a serem implantados ou ampliados relacionados no art. 2º desta Instrução Normativa, submetidos ao licenciamento ambiental, devem atender aos requisitos mínimos:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art56_cpt"
+      ],
+      "trecho": "Os empreendimentos a serem implantados ou ampliados relacionados no art. 2º desta Instrução Normativa, submetidos ao licenciamento ambiental, devem atender aos requisitos mínimos:"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 57, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Somente poderão ser instalados tanques subterrâneos fabricados de acordo com as Normas Técnicas da Associação Brasileira de Normas Técnicas (ABNT) e certificadas no âmbito do Sistema Brasileiro de Avaliação de Conformidade conforme Portaria INMETRO nº 185, de 04 de dezembro de 2003, atendendo às det",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art57_cpt"
+      ],
+      "trecho": "Somente poderão ser instalados tanques subterrâneos fabricados de acordo com as Normas Técnicas da Associação Brasileira de Normas Técnicas (ABNT) e certificadas no âmbito do Sistema Brasileiro de Avaliação de Conformida"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 58, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Empreendimentos que possuírem tanques subterrâneos com a sua vida útil a vencer, devem solicitar licenciamento junto ao órgão ambiental licenciador para sua remoção ou substituição, com antecedência mínima de 120 dias da data de seu vencimento.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art58_cpt"
+      ],
+      "trecho": "Empreendimentos que possuírem tanques subterrâneos com a sua vida útil a vencer, devem solicitar licenciamento junto ao órgão ambiental licenciador para sua remoção ou substituição, com antecedência mínima de 120 dias da"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "O terreno está em karst, zona fraturada de basalto, planície costeira, área aluvionar ou outra área com risco de contaminar aquífero.",
+      "exige": "Os novos empreendimentos a serem instalados em terrenos sensíveis como Karst, zonas fraturadas de basalto, planícies costeiras, áreas aluvionares, e demais áreas com risco a contaminação de aquíferos subterrâneos, poderá ser exigido o encapsulamento das instalações subterrâneas.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art59_cpt"
+      ],
+      "trecho": "Os novos empreendimentos a serem instalados em terrenos sensíveis como Karst, zonas fraturadas de basalto, planícies costeiras, áreas aluvionares, e demais áreas com risco a contaminação de aquíferos subterrâneos, poderá"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Há SASC e a licença exige comprovação da integridade de tanques, linhas e conexões.",
+      "exige": "Para efeito de controle futuro da integridade dos elementos componentes do Sistema de Abastecimento Subterrâneo de Combustíveis - SASC (linhas, tanques, conexões, tubulações e demais equipamentos), deverá ser apresentado teste de estanqueidade completo, em periodicidade a ser estabelecida pelo órgão",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art60_cpt"
+      ],
+      "trecho": "Para efeito de controle futuro da integridade dos elementos componentes do Sistema de Abastecimento Subterrâneo de Combustíveis - SASC (linhas, tanques, conexões, tubulações e demais equipamentos), deverá ser apresentado"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 61, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Cada compartimento dos tanques subterrâneos de armazenamento de combustíveis deve contar com tubulação de respiro para manutenção da pressão atmosférica, dotada de sistema de controle de emissões (válvulas de alívio de pressão e vácuo) independente.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art61_cpt"
+      ],
+      "trecho": "Cada compartimento dos tanques subterrâneos de armazenamento de combustíveis deve contar com tubulação de respiro para manutenção da pressão atmosférica, dotada de sistema de controle de emissões (válvulas de alívio de p"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 62, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os empreendimentos devem realizar anualmente a manutenção das válvulas de alívio de pressão e vácuo instaladas nas tubulações de respiro dos tanques de combustíveis.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art62_cpt"
+      ],
+      "trecho": "Os empreendimentos devem realizar anualmente a manutenção das válvulas de alívio de pressão e vácuo instaladas nas tubulações de respiro dos tanques de combustíveis."
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Existem tanques subterrâneos ou câmaras de contenção no SASC.",
+      "exige": "O Sistema de Monitoramento de Detecção de Vazamentos – SMDV, deve ser instalado no interstício de todos os tanques subterrâneos (sensor intersticial) e em todas as câmaras de contenção (sump), de acordo com o disposto na ABNT NBR 13786, ou outras que a venham substituir. Este monitoramento deve perm",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art63_cpt"
+      ],
+      "trecho": "O Sistema de Monitoramento de Detecção de Vazamentos – SMDV, deve ser instalado no interstício de todos os tanques subterrâneos (sensor intersticial) e em todas as câmaras de contenção (sump), de acordo com o disposto na"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Há armazenamento de óleo lubrificante usado.",
+      "exige": "O armazenamento de óleo lubrificante usado poderá ser realizado em tanques e linhas aéreas, dotados de bacia de contenção, com piso impermeável e cobertura. No caso da implantação de tanques subterrâneos, os mesmos deverão ser de paredes duplas, com Sistema de Monitoramento para Detecção de Vazament",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art64_cpt"
+      ],
+      "trecho": "O armazenamento de óleo lubrificante usado poderá ser realizado em tanques e linhas aéreas, dotados de bacia de contenção, com piso impermeável e cobertura. No caso da implantação de tanques subterrâneos, os mesmos dever"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "O posto tem troca de óleo, lubrificação, borracharia ou oficina mecânica.",
+      "exige": "O piso das áreas de troca de óleo lubrificante, lubrificação, borracharia e oficina mecânica deve ser construído de forma a garantir sua condição de impermeabilização.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art65_cpt"
+      ],
+      "trecho": "O piso das áreas de troca de óleo lubrificante, lubrificação, borracharia e oficina mecânica deve ser construído de forma a garantir sua condição de impermeabilização."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "A troca de óleo, lubrificação, borracharia ou oficina gera efluente.",
+      "exige": "Todo efluente gerado na área de troca de óleo lubrificante, lubrificação, borracharia e oficina mecânica deverá ser contido e direcionado para sistema de tratamento.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art66_cpt"
+      ],
+      "trecho": "Todo efluente gerado na área de troca de óleo lubrificante, lubrificação, borracharia e oficina mecânica deverá ser contido e direcionado para sistema de tratamento."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "O empreendimento também lava veículos.",
+      "exige": "Os empreendimentos definidos no art. 2º da presente Instrução Normativa e que realizem lavagem de veículos devem integrar tal atividade na licença ambiental do empreendimento.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art67_cpt"
+      ],
+      "trecho": "Os empreendimentos definidos no art. 2º da presente Instrução Normativa e que realizem lavagem de veículos devem integrar tal atividade na licença ambiental do empreendimento."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "A lavagem é operada por terceiro com CNPJ distinto.",
+      "exige": "Em caso de atividade de lavagem (novas ou já instaladas) na área do empreendimento, operada por terceiros, com CNPJ distinto, faz-se necessário licenciamento ambiental específico junto ao órgão ambiental competente.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art68_cpt"
+      ],
+      "trecho": "Em caso de atividade de lavagem (novas ou já instaladas) na área do empreendimento, operada por terceiros, com CNPJ distinto, faz-se necessário licenciamento ambiental específico junto ao órgão ambiental competente."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 69, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O projeto, montagem e operação de postos que revendem gás natural veicular devem atender integralmente aos procedimentos estabelecidos na ABNT NBR 12236 ou outras que a venham substituir.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art69_cpt"
+      ],
+      "trecho": "O projeto, montagem e operação de postos que revendem gás natural veicular devem atender integralmente aos procedimentos estabelecidos na ABNT NBR 12236 ou outras que a venham substituir."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 70, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para postos que revendem gás natural veicular deve ser apresentada autorização da concessionária de energia elétrica, autorizando o projeto elétrico para estas instalações, com previsão de válvula de bloqueio geral, instalada em área não classificada como de fácil acesso, devendo ser convenientement",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art70_cpt"
+      ],
+      "trecho": "Para postos que revendem gás natural veicular deve ser apresentada autorização da concessionária de energia elétrica, autorizando o projeto elétrico para estas instalações, com previsão de válvula de bloqueio geral, inst"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 71, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Não é permitido o abastecimento de conjunto móvel para transporte de gás natural sem o licenciamento de ponto de abastecimento para este tipo de veículo.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art71_cpt"
+      ],
+      "trecho": "Não é permitido o abastecimento de conjunto móvel para transporte de gás natural sem o licenciamento de ponto de abastecimento para este tipo de veículo."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 72, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Todos os equipamentos e acessórios devem sofrer manutenções preventivas e corretivas periodicamente, por profissional habilitado, considerando todos os itens recomendados na ABNT NBR 12236 ou outras que a venham substituir, bem como as prescritas pelos fabricantes.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art72_cpt"
+      ],
+      "trecho": "Todos os equipamentos e acessórios devem sofrer manutenções preventivas e corretivas periodicamente, por profissional habilitado, considerando todos os itens recomendados na ABNT NBR 12236 ou outras que a venham substitu"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Há sistema de tratamento para efluente oleoso da pista, oficina ou lavagem.",
+      "exige": "O sistema de tratamento de efluentes deve atender aos critérios estabelecidos pela norma ABNT NBR 14605, dos quais ressalta-se:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art73_cpt"
+      ],
+      "trecho": "O sistema de tratamento de efluentes deve atender aos critérios estabelecidos pela norma ABNT NBR 14605, dos quais ressalta-se:"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 74, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A(s) caixa(s) separadora(s) de água e óleo - CSAO(s) instaladas no empreendimento deverão ser projetadas e implantadas considerando as características quali quantitativas do efluente gerado.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art74_cpt"
+      ],
+      "trecho": "A(s) caixa(s) separadora(s) de água e óleo - CSAO(s) instaladas no empreendimento deverão ser projetadas e implantadas considerando as características quali quantitativas do efluente gerado."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 75, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A critério do órgão ambiental competente, mediante justificativa técnica, poderá ser exigida a implantação de etapas complementares de tratamento de efluentes, além da caixa separadora de água e óleo, sempre que:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art75_cpt"
+      ],
+      "trecho": "A critério do órgão ambiental competente, mediante justificativa técnica, poderá ser exigida a implantação de etapas complementares de tratamento de efluentes, além da caixa separadora de água e óleo, sempre que:"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Existe lançamento de efluente final tratado do empreendimento.",
+      "exige": "O efluente final tratado deverá atender aos seguintes padrões de lançamento:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art76_cpt"
+      ],
+      "trecho": "O efluente final tratado deverá atender aos seguintes padrões de lançamento:"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "O empreendedor precisa definir o destino do efluente tratado.",
+      "exige": "Os efluentes tratados podem ser destinados das seguintes formas:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art77_cpt"
+      ],
+      "trecho": "Os efluentes tratados podem ser destinados das seguintes formas:"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 78, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Fica dispensado de outorga de direito de uso de recursos hídricos ou de Declaração de Uso Insignificante de Outorga o lançamento de efluentes oleosos tratados provenientes das áreas operacionais e auxiliares das atividades dispostas no art. 2 da presente Instrução Normativa, desde que não haja contr",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art78_cpt"
+      ],
+      "trecho": "Fica dispensado de outorga de direito de uso de recursos hídricos ou de Declaração de Uso Insignificante de Outorga o lançamento de efluentes oleosos tratados provenientes das áreas operacionais e auxiliares das atividad"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 79, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Quando não existir viabilidade para atendimento do empreendimento através de rede coletora de esgoto sanitário da concessionária, devem ser implantadas tecnologias viáveis e seguras de tratamento, seguindo as disposições contidas nas normas vigentes da Associação Brasileira de Normas Técnicas - ABNT",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art79_cpt"
+      ],
+      "trecho": "Quando não existir viabilidade para atendimento do empreendimento através de rede coletora de esgoto sanitário da concessionária, devem ser implantadas tecnologias viáveis e seguras de tratamento, seguindo as disposições"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 80, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os resíduos sólidos Classe I, classificados conforme ABNT NBR 10004 e suas atualizações, devem ser temporariamente armazenados no interior de bacia de contenção impermeabilizada e em local coberto até sua destinação final, conforme ABNT NBR 12235 e suas atualizações.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art80_cpt"
+      ],
+      "trecho": "Os resíduos sólidos Classe I, classificados conforme ABNT NBR 10004 e suas atualizações, devem ser temporariamente armazenados no interior de bacia de contenção impermeabilizada e em local coberto até sua destinação fina"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 81, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os resíduos sólidos perigosos Classe I (OLUC, filtros de óleo usados, embalagens de óleo lubrificante, entre outros) somente podem ser alienados para empresas licenciadas, para o seu recolhimento e destinação final.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art81_cpt"
+      ],
+      "trecho": "Os resíduos sólidos perigosos Classe I (OLUC, filtros de óleo usados, embalagens de óleo lubrificante, entre outros) somente podem ser alienados para empresas licenciadas, para o seu recolhimento e destinação final."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 82, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Todo o óleo lubrificante usado ou contaminado deve ser alienado para coletor autorizado pela ANP e que possua Licença de Operação expedida pelo órgão ambiental, específica para coleta e transporte de OLUC, conforme determina a Resolução CONAMA n° 362 de 2005, alterada pela Resolução CONAMA nº 450, d",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art82_cpt"
+      ],
+      "trecho": "Todo o óleo lubrificante usado ou contaminado deve ser alienado para coletor autorizado pela ANP e que possua Licença de Operação expedida pelo órgão ambiental, específica para coleta e transporte de OLUC, conforme deter"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 83, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "As empresas gerenciadoras de resíduos sólidos Classe I (OLUC, filtros de óleo usados, embalagens de óleo lubrificante, entre outros) devem atender ao estabelecido na Portaria IAP nº 212 de 2009 e suas atualizações, quanto à emissão de Autorizações Ambientais para as Atividades de Gerenciamento de Re",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art83_cpt"
+      ],
+      "trecho": "As empresas gerenciadoras de resíduos sólidos Classe I (OLUC, filtros de óleo usados, embalagens de óleo lubrificante, entre outros) devem atender ao estabelecido na Portaria IAP nº 212 de 2009 e suas atualizações, quant"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 84, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "As atividades a que se referem a presente Instrução Normativa e que possuírem poço tubular ou poço cacimba, devem, obrigatoriamente, realizar monitoramento semestral da qualidade de água, contemplando análises dos parâmetros BTEX, PAH’s e TPH’s.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art84_cpt"
+      ],
+      "trecho": "As atividades a que se referem a presente Instrução Normativa e que possuírem poço tubular ou poço cacimba, devem, obrigatoriamente, realizar monitoramento semestral da qualidade de água, contemplando análises dos parâme"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 85, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os empreendimentos do tipo Postos Revendedores e Bases de Distribuição definidos no art. 2º da presente Instrução Normativa, devem realizar o monitoramento semestral dos poços de monitoramento instalados na área do empreendimento, contemplando os parâmetros BTEX, HPA e TPH Fingerprint.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art85_cpt"
+      ],
+      "trecho": "Os empreendimentos do tipo Postos Revendedores e Bases de Distribuição definidos no art. 2º da presente Instrução Normativa, devem realizar o monitoramento semestral dos poços de monitoramento instalados na área do empre"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 86, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os empreendimentos sujeitos ao monitoramento da água subterrânea citados no art. 85 devem proceder a instalação de poços de monitoramento antes da entrada em operação da atividade.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art86_cpt"
+      ],
+      "trecho": "Os empreendimentos sujeitos ao monitoramento da água subterrânea citados no art. 85 devem proceder a instalação de poços de monitoramento antes da entrada em operação da atividade."
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 87, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os poços de monitoramento devem ser georreferenciados e locados à jusante e o mais próximo possível das fontes primárias de contaminação como: pista de abastecimento, área de tancagem, área de filtros e CSAO.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art87_cpt"
+      ],
+      "trecho": "Os poços de monitoramento devem ser georreferenciados e locados à jusante e o mais próximo possível das fontes primárias de contaminação como: pista de abastecimento, área de tancagem, área de filtros e CSAO."
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 88, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O laboratório responsável pela execução e emissão de laudos referentes aos ensaios físico-químicos e biológicos de amostras retiradas de fontes de poluição ambiental e/ou matrizes ambientais, deve ter o Certificado de Cadastramento de Laboratório (CCL), concedido pelo órgão ambiental, conforme estab",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art88_cpt"
+      ],
+      "trecho": "O laboratório responsável pela execução e emissão de laudos referentes aos ensaios físico-químicos e biológicos de amostras retiradas de fontes de poluição ambiental e/ou matrizes ambientais, deve ter o Certificado de Ca"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 89, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Após transcorrido o prazo de um ano a partir da publicação desta Instrução Normativa, é obrigatória a adoção do método de amostragem por baixa-vazão. No caso de impossibilidade de adoção do método, outros métodos de amostragem poderão ser utilizados, mediante justificativa técnica plausível.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art89_cpt"
+      ],
+      "trecho": "Após transcorrido o prazo de um ano a partir da publicação desta Instrução Normativa, é obrigatória a adoção do método de amostragem por baixa-vazão. No caso de impossibilidade de adoção do método, outros métodos de amos"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 90, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Cabe ao empreendedor dar sequência aos procedimentos previstos no Gerenciamento de Áreas Contaminadas, independentemente da manifestação do órgão ambiental, nos casos previstos na presente Instrução Normativa.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art90_cpt"
+      ],
+      "trecho": "Cabe ao empreendedor dar sequência aos procedimentos previstos no Gerenciamento de Áreas Contaminadas, independentemente da manifestação do órgão ambiental, nos casos previstos na presente Instrução Normativa."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 91, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "As atividades armazenadoras e distribuidoras de combustíveis líquidos devem apresentar Avaliação Preliminar e Investigação Confirmatória de Passivos Ambientais, nos seguintes casos:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art91_cpt"
+      ],
+      "trecho": "As atividades armazenadoras e distribuidoras de combustíveis líquidos devem apresentar Avaliação Preliminar e Investigação Confirmatória de Passivos Ambientais, nos seguintes casos:"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 92, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "As atividades armazenadoras e distribuidoras de combustíveis líquidos devem apresentar Investigação Detalhada e Avaliação de Risco à Saúde Humana quando identificadas concentrações de substâncias químicas de interesse, superiores aos Valores de Investigação (VI) nas amostras de água e/ou solo, ou id",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art92_cpt"
+      ],
+      "trecho": "As atividades armazenadoras e distribuidoras de combustíveis líquidos devem apresentar Investigação Detalhada e Avaliação de Risco à Saúde Humana quando identificadas concentrações de substâncias químicas de interesse, s"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 93, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Quando da identificação de fase livre, o responsável técnico pelos estudos deve, obrigatoriamente, oficializar o empreendedor, o qual comunicará o fato ao órgão ambiental no prazo máximo de dez dias, conforme Anexo VIII, sob pena de aplicação das sanções legais cabíveis.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art93_cpt"
+      ],
+      "trecho": "Quando da identificação de fase livre, o responsável técnico pelos estudos deve, obrigatoriamente, oficializar o empreendedor, o qual comunicará o fato ao órgão ambiental no prazo máximo de dez dias, conforme Anexo VIII,"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 94, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Caberá ao empreendedor executar as atividades previstas no Plano de Intervenção elaborado na sequência do Estudo de Investigação Detalhada e Aplicação de Análise de Risco, a fim de reabilitar a área.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art94_cpt"
+      ],
+      "trecho": "Caberá ao empreendedor executar as atividades previstas no Plano de Intervenção elaborado na sequência do Estudo de Investigação Detalhada e Aplicação de Análise de Risco, a fim de reabilitar a área."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 95, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Conforme orientação do órgão ambiental, o responsável legal pelas áreas nas condições abaixo discriminadas, deve proceder a averbação da situação em que os imóveis se encontram nas respectivas matrículas imobiliárias:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art95_cpt"
+      ],
+      "trecho": "Conforme orientação do órgão ambiental, o responsável legal pelas áreas nas condições abaixo discriminadas, deve proceder a averbação da situação em que os imóveis se encontram nas respectivas matrículas imobiliárias:"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 96, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Caso sejam executadas Medidas de Intervenção, a área só será definida como Área Reabilitada para Uso Declarado – AR, se durante no mínimo 02 (dois) anos de execução do Plano de Monitoramento para Encerramento, não tiverem sido ultrapassadas as Concentrações Máximas Aceitáveis definidas para o caso,",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art96_cpt"
+      ],
+      "trecho": "Caso sejam executadas Medidas de Intervenção, a área só será definida como Área Reabilitada para Uso Declarado – AR, se durante no mínimo 02 (dois) anos de execução do Plano de Monitoramento para Encerramento, não tivere"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 97, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os responsáveis pela execução da avaliação preliminar, investigação confirmatória, investigação detalhada e avaliação de risco devem atender aos procedimentos estabelecidos em portaria específica publicada pelo órgão ambiental, e na ausência destas, deverão ser consideradas as normas vigentes da Ass",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art97_cpt"
+      ],
+      "trecho": "Os responsáveis pela execução da avaliação preliminar, investigação confirmatória, investigação detalhada e avaliação de risco devem atender aos procedimentos estabelecidos em portaria específica publicada pelo órgão amb"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 98, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Deve ser apresentado anualmente ao órgão ambiental licenciador, Relatório de Vistoria Técnica – RVT, emitido pelo responsável técnico do empreendimento, acompanhado da respectiva ART, em meio digital, o qual deverá incluir, no mínimo, os seguintes itens:",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art98_cpt"
+      ],
+      "trecho": "Deve ser apresentado anualmente ao órgão ambiental licenciador, Relatório de Vistoria Técnica – RVT, emitido pelo responsável técnico do empreendimento, acompanhado da respectiva ART, em meio digital, o qual deverá inclu"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 99, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para a desativação de empreendimentos listados no art. 2º da presente Instrução Normativa, o responsável legal pelo empreendimento deve solicitar ao órgão ambiental competente, Autorização Ambiental, através de protocolo no sistema informatizado e dirigido ao Diretor Presidente, instruído com os seg",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art99_cpt"
+      ],
+      "trecho": "Para a desativação de empreendimentos listados no art. 2º da presente Instrução Normativa, o responsável legal pelo empreendimento deve solicitar ao órgão ambiental competente, Autorização Ambiental, através de protocolo"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 100, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Em caso de confirmação de contaminação na área, o empreendimento deve seguir as etapas previstas em normativas específicas para o Gerenciamento de Áreas Contaminadas, publicadas pelo órgão ambiental.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art100_cpt"
+      ],
+      "trecho": "Em caso de confirmação de contaminação na área, o empreendimento deve seguir as etapas previstas em normativas específicas para o Gerenciamento de Áreas Contaminadas, publicadas pelo órgão ambiental."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 101, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os Estudos de Passivos Ambientais – Avaliação Preliminar e Investigação Confirmatória de Passivos Ambientais, devem ser apresentados em período não superior a doze anos, contados da data do último estudo apresentado.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art101_cpt"
+      ],
+      "trecho": "Os Estudos de Passivos Ambientais – Avaliação Preliminar e Investigação Confirmatória de Passivos Ambientais, devem ser apresentados em período não superior a doze anos, contados da data do último estudo apresentado."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 102, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Estudos ambientais considerados incompletos ou que não atendam as diretrizes específicas ou que sejam inadequados, devem ser corrigidos e reapresentados pelo empreendedor, conforme solicitação de complementação e de prazos fixados pelo órgão ambiental competente.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art102_cpt"
+      ],
+      "trecho": "Estudos ambientais considerados incompletos ou que não atendam as diretrizes específicas ou que sejam inadequados, devem ser corrigidos e reapresentados pelo empreendedor, conforme solicitação de complementação e de praz"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 103, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Esta Instrução Normativa deverá ser reavaliada a cada 04 (quatro) anos ou a qualquer tempo, quando o órgão ambiental considerar necessário.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art103_cpt"
+      ],
+      "trecho": "Esta Instrução Normativa deverá ser reavaliada a cada 04 (quatro) anos ou a qualquer tempo, quando o órgão ambiental considerar necessário."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 104, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O descumprimento das disposições desta Instrução Normativa e dos termos estabelecidos nas Licenças Ambientais é considerado infração administrativa ambiental, nos termos do art. 70 da Lei nº 9.605, de 12 de fevereiro de 1998, e de seu Decreto Regulamentador n.º 6.514, de 22 de julho de 2008, sem pre",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art104_cpt"
+      ],
+      "trecho": "O descumprimento das disposições desta Instrução Normativa e dos termos estabelecidos nas Licenças Ambientais é considerado infração administrativa ambiental, nos termos do art. 70 da Lei nº 9.605, de 12 de fevereiro de"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 105, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os casos omissos serão avaliados pelo corpo técnico do IAT",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art105_cpt"
+      ],
+      "trecho": "Os casos omissos serão avaliados pelo corpo técnico do IAT"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Na ficha de instrucao-normativa-iat-28-2026, o caso apresenta a situação descrita no art. 106, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Esta Instrução Normativa entra em vigor na data de sua publicação, tornando sem efeito a Instrução Normativa nº 39, de 29 de abril de 2025, publicada no DIOE nº 11893, de 30 de abril de 2025.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art106_cpt"
+      ],
+      "trecho": "Esta Instrução Normativa entra em vigor na data de sua publicação, tornando sem efeito a Instrução Normativa nº 39, de 29 de abril de 2025, publicada no DIOE nº 11893, de 30 de abril de 2025."
+    }
+  ],
+  "nao_se_aplica": [
+    "Uma atividade sem posto, ponto de abastecimento, TRR, posto flutuante ou base de distribuição não entra no rol do art. 2º."
+  ],
+  "relacoes": [
+    {
+      "norma": "resolucao-conama-273-2000",
+      "tipo": "complementa",
+      "motivo": "A própria IN remete à Resolução CONAMA 273/2000 para instalações e licenciamento de sistemas de armazenamento de combustíveis."
+    },
+    {
+      "norma": "decreto-estadual-9541-2025",
+      "tipo": "regulamenta",
+      "motivo": "A IN remete ao decreto estadual para procedimentos gerais de licenciamento no Paraná."
+    }
+  ],
+  "artigos_sem_efeito_no_caso": [],
+  "duvidas": []
+}

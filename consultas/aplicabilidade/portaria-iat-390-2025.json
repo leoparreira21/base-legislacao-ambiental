@@ -1,0 +1,31 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "portaria-iat-390-2025",
+  "norma_sha256": "8bc5877cd44ef1e064939e92825a1c9832798876d66516d5620899192b7ec7ef",
+  "data_leitura": "2026-12-29",
+  "papel": "ato_interno",
+  "resumo": "Designa servidores e organiza uma Câmara Técnica do IAT para apoiar a análise, vistoria, fiscalização e deliberação de processos de combustíveis; não cria obrigação técnica nova para o empreendedor.",
+  "territorio": "Paraná",
+  "atividades": [
+    "processos de licenciamento e fiscalização de combustíveis"
+  ],
+  "sinais": [
+    "nomeação de servidores",
+    "processo de combustíveis encaminhado à câmara técnica"
+  ],
+  "aplicacoes": [],
+  "nao_se_aplica": [
+    "A simples existência de um posto ou processo não transforma os servidores designados em obrigação técnica do empreendimento; a Portaria apenas organiza a Câmara Técnica (arts. 1º a 4º)."
+  ],
+  "relacoes": [],
+  "artigos_sem_efeito_no_caso": [
+    "art1",
+    "art2",
+    "art3",
+    "art4",
+    "art5"
+  ],
+  "duvidas": [
+    "O texto não permite concluir que a composição da Câmara substitua a competência formal do órgão licenciador."
+  ]
+}

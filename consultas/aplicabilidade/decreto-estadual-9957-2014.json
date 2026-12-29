@@ -1,0 +1,799 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "decreto-estadual-9957-2014",
+  "norma_sha256": "4b60d56133c79847edf1827b857708c33c68bfad19a5b1904f9460752b66931c",
+  "data_leitura": "2026-12-29",
+  "papel": "procedimento",
+  "resumo": "Aplica-se a usos que derivem, captem, lancem ou alterem recursos hídricos no Paraná. Organiza a outorga, seus documentos, prazos, alterações, fiscalização e sanções para o uso regular da água.",
+  "territorio": "Paraná",
+  "atividades": [
+    "captação, derivação ou lançamento de água",
+    "uso de recursos hídricos"
+  ],
+  "sinais": [
+    "poço, captação, derivação ou lançamento",
+    "requerimento de outorga ou alteração de uso",
+    "medição de vazão ou corpo hídrico"
+  ],
+  "aplicacoes": [
+    {
+      "aspecto": "outorga",
+      "quando": "O empreendimento pretende derivar, captar, lançar efluente ou alterar regime, quantidade ou qualidade de recurso hídrico no Paraná.",
+      "exige": "O presente Decreto disciplina o regime de outorga de direitos de uso de recursos hídricos, de que tratam os artigos 12 a 18 da Lei Estadual nº 12.726, de 26 de novembro de 1999.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art1_cpt"
+      ],
+      "trecho": "O presente Decreto disciplina o regime de outorga de direitos de uso de recursos hídricos, de que tratam os artigos 12 a 18 da Lei Estadual nº 12.726, de 26 de novembro de 1999."
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 2, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A outorga de direitos de uso de recursos hídricos, prevista no inciso IV do art. 6º da Lei Estadual nº 12.726/99, é o ato administrativo que expressa os termos e as condições mediante as quais o Estado do Paraná permite, por prazo determinado, o uso de recursos hídricos",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art2_cpt"
+      ],
+      "trecho": "A outorga de direitos de uso de recursos hídricos, prevista no inciso IV do art. 6º da Lei Estadual nº 12.726/99, é o ato administrativo que expressa os termos e as condições mediante as quais o Estado do Paraná permite,"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "O uso pretendido se enquadra em derivação, captação, lançamento, aproveitamento hidrelétrico ou outro uso sujeito à outorga.",
+      "exige": "A outorga faculta simples direito de uso dos recursos hídricos de domínio do Estado do Paraná.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art3_cpt"
+      ],
+      "trecho": "A outorga faculta simples direito de uso dos recursos hídricos de domínio do Estado do Paraná."
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 4, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Ao Poder Público Estadual compete, por intermédio do AGUASPARANÁ, também referido nesse regulamento como Poder Público Outorgante, nos termos do inciso IX do art. 39-A da Lei Estadual nº 12.726/99, instituir e manter o regime de outorga de direitos de uso de recursos hídricos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art4_cpt"
+      ],
+      "trecho": "Ao Poder Público Estadual compete, por intermédio do AGUASPARANÁ, também referido nesse regulamento como Poder Público Outorgante, nos termos do inciso IX do art. 39-A da Lei Estadual nº 12.726/99, instituir e manter o r"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 5, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A outorga de direitos de uso de recursos hídricos tem como finalidades assegurar o controle quantitativo e qualitativo dos usos da água e disciplinar o exercício dos direitos de acesso à água, vinculando-as aos seguintes objetivos da Política Estadual de Recursos Hídricos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art5_cpt"
+      ],
+      "trecho": "A outorga de direitos de uso de recursos hídricos tem como finalidades assegurar o controle quantitativo e qualitativo dos usos da água e disciplinar o exercício dos direitos de acesso à água, vinculando-as aos seguintes"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 6, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Estão sujeitos à outorga, independentemente da natureza pública ou privada dos usuários, os seguintes usos ou interferências em recursos hídricos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art6_cpt"
+      ],
+      "trecho": "Estão sujeitos à outorga, independentemente da natureza pública ou privada dos usuários, os seguintes usos ou interferências em recursos hídricos:"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "O interessado precisa obter manifestação ou ato de outorga antes de usar o recurso hídrico.",
+      "exige": "Independem de outorga:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art7_cpt"
+      ],
+      "trecho": "Independem de outorga:"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 8, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A outorga prévia é um ato administrativo que consiste em uma manifestação do Poder Público Outorgante, onde não se estabelece nenhuma relação negocial com o requerente, estando, entretanto, seu conteúdo garantido ao requerente, nos termos do § 3º do artigo 3º, sendo este instrumento compatível com a",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art8_cpt"
+      ],
+      "trecho": "A outorga prévia é um ato administrativo que consiste em uma manifestação do Poder Público Outorgante, onde não se estabelece nenhuma relação negocial com o requerente, estando, entretanto, seu conteúdo garantido ao requ"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 9, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A outorga de direito de uso de recursos hídricos, com caráter de autorização é ato discricionário e unilateral que contempla, contudo, um conteúdo tipicamente negocial, de interesse recíproco do Poder Público Outorgante e do requerente, mas subordinando este, incondicionalmente, às condições imposta",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art9_cpt"
+      ],
+      "trecho": "A outorga de direito de uso de recursos hídricos, com caráter de autorização é ato discricionário e unilateral que contempla, contudo, um conteúdo tipicamente negocial, de interesse recíproco do Poder Público Outorgante"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 10, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O processamento dos requerimentos de outorga compreende duas etapas distintas denominadas outorga prévia e outorga de direito de uso de recursos hídricos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art10_cpt"
+      ],
+      "trecho": "O processamento dos requerimentos de outorga compreende duas etapas distintas denominadas outorga prévia e outorga de direito de uso de recursos hídricos."
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 11, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O processamento administrativo dos requerimentos de outorga deverá articular-se com os procedimentos de licenciamentos, concessões, permissões e autorizações relativas a meio ambiente, aproveitamento de recursos naturais, uso do solo, prestação de serviços públicos, usos de bens públicos e a outras",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art11_cpt"
+      ],
+      "trecho": "O processamento administrativo dos requerimentos de outorga deverá articular-se com os procedimentos de licenciamentos, concessões, permissões e autorizações relativas a meio ambiente, aproveitamento de recursos naturais"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 12, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O processamento dos requerimentos de outorga visando a extração de água de aqüífero subterrâneo compreende obrigatoriamente duas etapas distintas, denominadas como anuência para perfuração de poço e outorga de direito de uso, que poderão ser incorporadas em um único processo administrativo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art12_cpt"
+      ],
+      "trecho": "O processamento dos requerimentos de outorga visando a extração de água de aqüífero subterrâneo compreende obrigatoriamente duas etapas distintas, denominadas como anuência para perfuração de poço e outorga de direito de"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 13, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A outorga de direitos de uso de recursos hídricos deverá ser requerida junto ao Poder Público Outor gante, antes do início da operação do empreendimento.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art13_cpt"
+      ],
+      "trecho": "A outorga de direitos de uso de recursos hídricos deverá ser requerida junto ao Poder Público Outor gante, antes do início da operação do empreendimento."
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 14, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Na composição da documentação do processo administrativo devem constar, para a sua abertura, os elementos mencionados nos incisos a seguir, detalhados nos artigos 16 e 17 do presente regulamento a serem encaminhados por escrito ao Poder Público Outorgante, protocolados em sua sede ou nas Gerências d",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art14_cpt"
+      ],
+      "trecho": "Na composição da documentação do processo administrativo devem constar, para a sua abertura, os elementos mencionados nos incisos a seguir, detalhados nos artigos 16 e 17 do presente regulamento a serem encaminhados por"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 15, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Para a instrução do ato administrativo final de outorga de direitos de uso de recursos hídricos, deverão ser anexados ao processo, após a verificação e análise dos documentos juntados em sua abertura, os seguintes elementos, a serem encaminhados ao Poder Público Outorgante, da mesma forma como espec",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art15_cpt"
+      ],
+      "trecho": "Para a instrução do ato administrativo final de outorga de direitos de uso de recursos hídricos, deverão ser anexados ao processo, após a verificação e análise dos documentos juntados em sua abertura, os seguintes elemen"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 16, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os dados gerais de que trata o inciso I do artigo 14 deste regulamento compreendem:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art16_cpt"
+      ],
+      "trecho": "Os dados gerais de que trata o inciso I do artigo 14 deste regulamento compreendem:"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 17, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os estudos e projetos a que se referem o inciso II do artigo 14 e o inciso I do artigo 15 deste regulamento devem ser elaborados sob a responsabilidade de profissionais habilitados, devidamente registrados nos seus respectivos Conselhos, sendo exigido para a composição da documentação do processo ad",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art17_cpt"
+      ],
+      "trecho": "Os estudos e projetos a que se referem o inciso II do artigo 14 e o inciso I do artigo 15 deste regulamento devem ser elaborados sob a responsabilidade de profissionais habilitados, devidamente registrados nos seus respe"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "O usuário pretende renovar, alterar ou transferir uma outorga existente.",
+      "exige": "Os dados e informações constantes de estudos preliminares, de concepção ou de viabilidade, a que se refere o inciso II do artigo 14 deste regulamento, devem conter, no que couber, dados e especificações relativos a:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art18_cpt"
+      ],
+      "trecho": "Os dados e informações constantes de estudos preliminares, de concepção ou de viabilidade, a que se refere o inciso II do artigo 14 deste regulamento, devem conter, no que couber, dados e especificações relativos a:"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 19, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O Poder Público Outorgante analisando, entre outros aspectos, o tipo, o porte e a localização dos usos objeto do requerimento de outorga, poderá reavaliar a conveniência e o propósito dos elementos referidos nos artigos 14 e 15 deste regulamento, o que poderá resultar em tratamento singular do reque",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art19_cpt"
+      ],
+      "trecho": "O Poder Público Outorgante analisando, entre outros aspectos, o tipo, o porte e a localização dos usos objeto do requerimento de outorga, poderá reavaliar a conveniência e o propósito dos elementos referidos nos artigos"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 20, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O Poder Público Outorgante disporá de um prazo máximo de 90 (noventa) dias, contados da data de abertura do processo administrativo, para deliberar sobre o requerimento, ressalvados os casos em que houver necessidade de licenciamento ambiental, quando o prazo máximo para deliberação se estenderá a 6",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art20_cpt"
+      ],
+      "trecho": "O Poder Público Outorgante disporá de um prazo máximo de 90 (noventa) dias, contados da data de abertura do processo administrativo, para deliberar sobre o requerimento, ressalvados os casos em que houver necessidade de"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 21, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A análise técnica dos requerimentos de outorga de direito de uso está condicionada, nos termos do art. 14 da Lei Estadual nº 12.726/99, aos seguintes critérios:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art21_cpt"
+      ],
+      "trecho": "A análise técnica dos requerimentos de outorga de direito de uso está condicionada, nos termos do art. 14 da Lei Estadual nº 12.726/99, aos seguintes critérios:"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 22, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Os procedimentos e demais critérios a serem adotadas na análise técnica dos requerimentos de outorga serão detalhados no Manual Técnico de Outorga constante no artigo 37 deste regulamento.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art22_cpt"
+      ],
+      "trecho": "Os procedimentos e demais critérios a serem adotadas na análise técnica dos requerimentos de outorga serão detalhados no Manual Técnico de Outorga constante no artigo 37 deste regulamento."
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 23, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Cumpridas as formalidades administrativas e concluídas as análises técnicas, ao final de cada etapa, de outorga prévia e de outorga de direitos de uso, componentes do procedimento administrativo, os processos serão submetidos à decisão do Diretor Presidente do Poder Público Outorgante que expedirá,",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art23_cpt"
+      ],
+      "trecho": "Cumpridas as formalidades administrativas e concluídas as análises técnicas, ao final de cada etapa, de outorga prévia e de outorga de direitos de uso, componentes do procedimento administrativo, os processos serão subme"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 24, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Nos atos de outorga de direito e de outorga prévia deverão constar:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art24_cpt"
+      ],
+      "trecho": "Nos atos de outorga de direito e de outorga prévia deverão constar:"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 25, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Nas outorgas de direito de uso, além das informações relacionadas no artigo 24 deste regulamento, deverão constar:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art25_cpt"
+      ],
+      "trecho": "Nas outorgas de direito de uso, além das informações relacionadas no artigo 24 deste regulamento, deverão constar:"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 26, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Obriga-se o outorgado a:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art26_cpt"
+      ],
+      "trecho": "Obriga-se o outorgado a:"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 27, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A vigência da outorga de direito de uso de recursos hídricos será por prazo não superior a 35 (trinta e cinco) anos, renovável, segundo critérios técnicos estabelecidos em ato próprio do Poder Público outorgante.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art27_cpt"
+      ],
+      "trecho": "A vigência da outorga de direito de uso de recursos hídricos será por prazo não superior a 35 (trinta e cinco) anos, renovável, segundo critérios técnicos estabelecidos em ato próprio do Poder Público outorgante."
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Há infração ou uso de recurso hídrico sem outorga, em desacordo ou com informação falsa.",
+      "exige": "O requerimento para renovação de outorga de direito de uso de recursos hídricos deverá ser encaminhado ao Poder Público Outorgante no prazo máximo de até 90 (noventa) dias anteriores à data de expiração da vigência da autorização.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art28_cpt"
+      ],
+      "trecho": "O requerimento para renovação de outorga de direito de uso de recursos hídricos deverá ser encaminhado ao Poder Público Outorgante no prazo máximo de até 90 (noventa) dias anteriores à data de expiração da vigência da au"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 29, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A renovação da outorga de direitos de uso estará condicionada à avaliação das disponibilidades hídricas, verificadas à luz das disposições legais e regulamentares, das prioridades de uso dos recursos hídricos estabelecidas em Planos de Bacia Hidrográfica e nos demais planos setoriais e, ainda, à ava",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art29_cpt"
+      ],
+      "trecho": "A renovação da outorga de direitos de uso estará condicionada à avaliação das disponibilidades hídricas, verificadas à luz das disposições legais e regulamentares, das prioridades de uso dos recursos hídricos estabelecid"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 30, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A transferência de titularidade da outorga deverá conservar as mesmas características e condicionantes, devendo ser objeto de novo ato administrativo indicando novo titular.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art30_cpt"
+      ],
+      "trecho": "A transferência de titularidade da outorga deverá conservar as mesmas características e condicionantes, devendo ser objeto de novo ato administrativo indicando novo titular."
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 31, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A outorga de direito de uso de recursos hídricos poderá ser suspensa pelo Poder Público Outorgante, de forma parcial ou total, por prazo determinado ou indeterminado, sem qualquer direito de indenização ao usuário, nas seguintes circunstâncias:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art31_cpt"
+      ],
+      "trecho": "A outorga de direito de uso de recursos hídricos poderá ser suspensa pelo Poder Público Outorgante, de forma parcial ou total, por prazo determinado ou indeterminado, sem qualquer direito de indenização ao usuário, nas s"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 32, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A outorga de direitos de uso de recursos hídricos poderá ser declarada revogada, pelo Poder Público Outorgante, sem qualquer direito de indenização, nas seguintes circunstâncias:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art32_cpt"
+      ],
+      "trecho": "A outorga de direitos de uso de recursos hídricos poderá ser declarada revogada, pelo Poder Público Outorgante, sem qualquer direito de indenização, nas seguintes circunstâncias:"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 33, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "A administração, manutenção e o desenvolvimento do regime de outorga de direitos de uso compreendem as atividades, desempenhadas pelo Poder Público Outorgante, de controle dos usos de recursos hídricos, de fiscalização, de monitoramento e da preparação e contínuo aprimoramento do Manual Técnico de O",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art33_cpt"
+      ],
+      "trecho": "A administração, manutenção e o desenvolvimento do regime de outorga de direitos de uso compreendem as atividades, desempenhadas pelo Poder Público Outorgante, de controle dos usos de recursos hídricos, de fiscalização,"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 34, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O Poder Público Outorgante manterá, para cada Unidade Hidrográfica de Gerenciamento de Recursos Hídricos, os registros de:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art34_cpt"
+      ],
+      "trecho": "O Poder Público Outorgante manterá, para cada Unidade Hidrográfica de Gerenciamento de Recursos Hídricos, os registros de:"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 35, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O Poder Público Outorgante efetuará o monitoramento, qualitativo e quantitativo, para o acompanhamento e a avaliação dos usos de recursos hídricos, superficiais e subterrâneos, de domínio do Estado do Paraná ou de domínio da União cuja gestão a este tenha sido delegada.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art35_cpt"
+      ],
+      "trecho": "O Poder Público Outorgante efetuará o monitoramento, qualitativo e quantitativo, para o acompanhamento e a avaliação dos usos de recursos hídricos, superficiais e subterrâneos, de domínio do Estado do Paraná ou de domíni"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 36, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O exercício, pelo Poder Público Outorgante, da fiscalização das outorgas de direitos de uso de recursos hídricos, dar-se-á por meio das seguintes atividades:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art36_cpt"
+      ],
+      "trecho": "O exercício, pelo Poder Público Outorgante, da fiscalização das outorgas de direitos de uso de recursos hídricos, dar-se-á por meio das seguintes atividades:"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 37, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O Poder Público Outorgante instituirá e manterá, permanentemente atualizado e aprimorado, o Manual Técnico de Outorgas, relativo ao regime de outorga de direitos de uso de recursos hídricos de que trata este regulamento, do qual constarão, obrigatoriamente, os seguintes elementos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art37_cpt"
+      ],
+      "trecho": "O Poder Público Outorgante instituirá e manterá, permanentemente atualizado e aprimorado, o Manual Técnico de Outorgas, relativo ao regime de outorga de direitos de uso de recursos hídricos de que trata este regulamento,"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 38, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Permanecem válidos os atos de outorga de direitos de uso das águas de domínio do Estado do Paraná, efetuados anteriormente à publicação deste regulamento, observados seus prazos de vigência e demais condições estabelecidas.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art38_cpt"
+      ],
+      "trecho": "Permanecem válidos os atos de outorga de direitos de uso das águas de domínio do Estado do Paraná, efetuados anteriormente à publicação deste regulamento, observados seus prazos de vigência e demais condições estabelecid"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 39, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "O Poder Público Outorgante, no prazo de 360 (trezentos e sessenta) dias, contados a partir da data de publicação deste regulamente, deverá estar apto a proceder a tramitação e a análise dos requerimentos de outorga de acordo com os procedimentos instituídos por este ato.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art39_cpt"
+      ],
+      "trecho": "O Poder Público Outorgante, no prazo de 360 (trezentos e sessenta) dias, contados a partir da data de publicação deste regulamente, deverá estar apto a proceder a tramitação e a análise dos requerimentos de outorga de ac"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 40, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Este decreto entra em vigor na data de sua publicação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art40_cpt"
+      ],
+      "trecho": "Este decreto entra em vigor na data de sua publicação."
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Na ficha de decreto-estadual-9957-2014, o caso apresenta a situação descrita no art. 41, que deve ser conferida na vistoria ou nos documentos.",
+      "exige": "Fica revogado o Decreto nº 4.646, de 31 de agosto de 2001.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "confirmar a situação factual descrita no artigo"
+      ],
+      "dispositivos": [
+        "art41_cpt"
+      ],
+      "trecho": "Fica revogado o Decreto nº 4.646, de 31 de agosto de 2001."
+    }
+  ],
+  "nao_se_aplica": [
+    "O uso que não deriva, capta, lança nem altera recurso hídrico não aciona a outorga descrita nesta norma."
+  ],
+  "relacoes": [],
+  "artigos_sem_efeito_no_caso": [],
+  "duvidas": []
+}
