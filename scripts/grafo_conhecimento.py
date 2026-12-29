@@ -36,7 +36,7 @@ CATEGORIAS = {
 }
 # Controle de redação e marcas estruturais: aparecem em toda norma e não dizem o assunto.
 TAGS_FORA = {
-    "revogado", "redacao-alterada", "incluido", "anexo-pendente",
+    "revogado", "redacao-alterada", "incluido", "inconstitucional", "anexo-pendente",
     "definicao", "vigencia", "revogacao", "alteracao", "ambito-aplicacao",
     "aplicabilidade", "publicacao-dioe",
 }

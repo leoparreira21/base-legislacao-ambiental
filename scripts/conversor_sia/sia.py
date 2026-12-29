@@ -570,7 +570,7 @@ def vocab_tags():
     return out
 
 
-TAGS_NUNCA = {'anexo-pendente', 'revogado', 'redacao-alterada', 'incluido', 'alteracao', 'prazo', 'ana', 'agua',
+TAGS_NUNCA = {'anexo-pendente', 'inconstitucional', 'revogado', 'redacao-alterada', 'incluido', 'alteracao', 'prazo', 'ana', 'agua',
               'municipio', 'publicacao', 'poco', 'solo', 'imovel', 'comercio', 'industria', 'transicao', 'pesquisa',
               'transporte', 'convenio', 'recurso-hidrico', 'geologia', 'pastagem', 'tombamento', 'suderhsa'}
 # temas que o vocabulário de tags.md não pega pela grafia da norma
