@@ -17,7 +17,7 @@ Conferir a área da alteração antes de atribuir o novo uso. A mudança de cate
 
 ### Documentos vinculados ao ato
 
-- [Documento institucional 1](<https://www.iat.pr.gov.br/sites/agua-terra/arquivos_restritos/files/documento/2023-03/MAPA_Zoneamento_DukeEnergy_2016.pdf>) · mapa localizado no portal, delimitação exata pendente.
+- [Mapa do IAT em PDF](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2023-03/MAPA_Zoneamento_DukeEnergy_2016.pdf). Prancha de julho de 2016, Itaguajé/PR. Escala 1:50.000, SIRGAS 2000, projeção UTM, zona 22, meridiano central 51° O. A legenda distingue Z3 (desenvolvimento turístico) e Z5 (expansão urbana). O art. 1º especifica a expansão urbana de maior densidade. A prancha não apresenta memorial de vértices da alteração nem identifica lotes cadastrais. Para enquadrar imóvel situado junto a uma divisa, confrontar o levantamento do imóvel com a delimitação oficial.
 
 ## Vocabulário
 

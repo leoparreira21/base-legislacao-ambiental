@@ -249,3 +249,19 @@ Fonte: PDF da página do DOU (www.in.gov.br) impresso do navegador (Skia/PDF, 11
 Correções de extração: "Técnico-Ambientais" (art. 1º, alteração do art. 8º, IV; o hífen de fim de linha some no `pdftotext`).
 
 Pontos do original (mantidos): "§1º" e "§2º" sem espaço (alteração do art. 24); "Compete as Divisões" e "Caberá a Divisão" sem crase (art. 9º); "a que, a pessoa inscrita ..., esteja sujeita" (art. 46, § 3º); "não implique em alteração" (Anexo III, 1.4.1); títulos dos anexos "ANEXO I(Anexo I da Instrução Normativa ...)" sem espaço antes do parêntese.
+
+- CTF/APP — [Editais de notificação do Ibama](https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf), processo 02001.034763/2026-17, DOU, Seção 3, 08/12/2026, pp. 121–125 e 09/12/2026, p. 164. A alteração do Anexo I pela [[instrucao-normativa-ibama-23-2025]] vigora desde 24/02/2026. Os editais programam o término e, quando indicada, a migração de ofício para 28/12/2026. Conferir o cadastro individual e a FTE vigente antes de concluir pelo enquadramento. A publicação não comprova execução em cada inscrição.
+- Divergências preservadas no registro de evidências. O nº 17 aparece para 17-63 e 17-64 na p. 122. O nº 16 de 09/12 também trata de 17-63. O nº 5 aparece duas vezes para 3-12. O nº 27 não foi localizado no arquivo consultado. Há referências a IN 23 de 2026 no corpo, embora os considerandos indiquem 23/12/2025.
+- Encerramento sem destino automático indicado para 21-27 (porte e uso de motosserra), 21-51 (formulação de biorremediadores), 21-66 (produção de agrotóxicos de agentes biológicos e microbiológicos) e 21-73 (comercialização de motosserra). Verificar outras inscrições e autorizações. O encerramento do código não comprova dispensa ambiental.
+- Migrações previstas, agrupadas por destino no Anexo I da IN 13/2021. Dados para consulta CNAE/FTE em `consultas/ctf-app-eventos-2026-12-28.json`.
+- 1-7 → [[instrucao-normativa-ibama-13-2021#anexo1_tab1_lin4|1-4]].
+- 3-12 → [[instrucao-normativa-ibama-13-2021#anexo1_tab1_lin11|3-3]].
+- 5-4 → [[instrucao-normativa-ibama-13-2021#anexo1_tab1_lin23|5-2]].
+- 15-17, 15-20, 15-21 → [[instrucao-normativa-ibama-13-2021#anexo1_tab1_lin55|15-1]].
+- 15-23 → [[instrucao-normativa-ibama-13-2021#anexo1_tab1_lin56|15-2]].
+- 16-15 → [[instrucao-normativa-ibama-13-2021#anexo1_tab1_lin75|16-2]].
+- 17-58, 17-59, 17-60 → [[instrucao-normativa-ibama-13-2021#anexo1_tab1_lin92|17-57]].
+- 17-62, 17-63, 17-64, 17-65, 17-66 → [[instrucao-normativa-ibama-13-2021#anexo1_tab1_lin96|17-61]].
+- 18-14, 18-74 → [[instrucao-normativa-ibama-13-2021#anexo1_tab1_lin105|18-1]].
+- 18-8, 18-10, 18-13, 18-17, 18-64, 18-66, 18-79, 18-81 → [[instrucao-normativa-ibama-13-2021#anexo1_tab1_lin111|18-7]].
+- 18-80 → [[instrucao-normativa-ibama-13-2021#anexo1_tab1_lin109|18-5]].

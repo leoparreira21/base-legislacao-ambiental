@@ -8,14 +8,14 @@ numero: 116
 ano: 2023
 data_assinatura: 2023-03-10
 ementa: "Critérios de enquadramento de infrações e multas por entrega irregular de embalagens de agrotóxicos (ementa descritiva do conversor)."
-situacao: vigente
+situacao: revogada
 texto: "transcrição do PDF fornecido; relações conferidas no acervo em 2026-11-10"
 regulamenta: []
 regulamentado_por: []
 altera: []
 alterado_por: []
 revoga: ["[[portaria-iap-127-2016]]"]
-revogado_por: []
+revogado_por: ["[[portaria-iat-492-2025]]"]
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-54-2023]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[portaria-iap-127-2016]]", "[[portaria-iat-294-2021]]", "[[resolucao-sema-57-2014]]"]
 tags: ["agrotoxico", "embalagem", "infracao-ambiental", "licenciamento-ambiental", "multa"]
 fonte: "PDF fornecido: portaria IAT 116 2023.pdf; Sistema de Informações Ambientais / portal de legislação do Paraná (não substitui o Diário Oficial)."
@@ -73,3 +73,5 @@ EVERTON LUIZ DA COSTA SOUZA Diretor-Presidente do Instituto Água e Terra
 - Art. 1º: quadro sem título ou número no original, numerado como Tabela 1 pelo conversor. A extração apresenta duas faixas (até 3; acima de 3 embalagens) e uma regra de valor. Conferência visual do quadro pendente: o serviço retornou texto, sem imagem, para a página solicitada.
 
 - Preservadas as grafias ‘pratica’, ‘triplice’ e a construção ‘entrega considerada não tríplice lavadas corretamente’.
+
+- Revogação integral pelo [[portaria-iat-492-2025#art7|art. 7º da Portaria IAT 492/2025]], publicada em 26/08/2025. Para os autos lavrados no período de transição, consultar o [[portaria-iat-492-2025#art6|art. 6º]], inclusive a ressalva de reincidência específica comprovada.

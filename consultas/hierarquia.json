@@ -97,6 +97,10 @@
   "corte de arvores nativas": [
    "corte raso de vegetacao nativa",
    "corte isolado de arvores nativas"
+  ],
+  "area cadastrada no programa voo livre": [
+   "area de reabilitacao de animais silvestres",
+   "area de soltura de animais silvestres"
   ]
  },
  "relacionados": {
@@ -217,6 +221,9 @@
   ],
   "grau de relevancia e importancia ecologica": [
    "grau de degradacao ambiental da paisagem"
+  ],
+  "monitoramento preventivo de aguas subterraneas": [
+   "poco de monitoramento"
   ]
  },
  "excecoes_sobe": {

@@ -1,0 +1,438 @@
+[
+  {
+    "codigo_anterior": "1-7",
+    "codigo_destino": "1-4",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 2/2026, DOU 08/12/2026, p. 122"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin4"
+  },
+  {
+    "codigo_anterior": "3-12",
+    "codigo_destino": "3-3",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 5/2026, DOU 08/12/2026, p. 124",
+      "Edital 5/2026, DOU 08/12/2026, p. 125"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin11"
+  },
+  {
+    "codigo_anterior": "5-4",
+    "codigo_destino": "5-2",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 6/2026, DOU 08/12/2026, p. 125"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin23"
+  },
+  {
+    "codigo_anterior": "15-17",
+    "codigo_destino": "15-1",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 7/2026, DOU 08/12/2026, p. 125"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin55"
+  },
+  {
+    "codigo_anterior": "15-20",
+    "codigo_destino": "15-1",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 8/2026, DOU 08/12/2026, p. 125"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin55"
+  },
+  {
+    "codigo_anterior": "15-21",
+    "codigo_destino": "15-1",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 9/2026, DOU 08/12/2026, p. 125"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin55"
+  },
+  {
+    "codigo_anterior": "15-23",
+    "codigo_destino": "15-2",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 10/2026, DOU 08/12/2026, p. 121"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin56"
+  },
+  {
+    "codigo_anterior": "16-15",
+    "codigo_destino": "16-2",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 11/2026, DOU 08/12/2026, p. 121"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin75"
+  },
+  {
+    "codigo_anterior": "17-58",
+    "codigo_destino": "17-57",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 12/2026, DOU 08/12/2026, p. 121"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin92"
+  },
+  {
+    "codigo_anterior": "17-59",
+    "codigo_destino": "17-57",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 13/2026, DOU 08/12/2026, p. 121"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin92"
+  },
+  {
+    "codigo_anterior": "17-60",
+    "codigo_destino": "17-57",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 14/2026, DOU 08/12/2026, p. 121"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin92"
+  },
+  {
+    "codigo_anterior": "17-62",
+    "codigo_destino": "17-61",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 15/2026, DOU 08/12/2026, p. 122"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin96"
+  },
+  {
+    "codigo_anterior": "17-63",
+    "codigo_destino": "17-61",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 17/2026, DOU 08/12/2026, p. 122",
+      "Edital 16/2026, DOU 09/12/2026, p. 164"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin96"
+  },
+  {
+    "codigo_anterior": "17-64",
+    "codigo_destino": "17-61",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 17/2026, DOU 08/12/2026, p. 122"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin96"
+  },
+  {
+    "codigo_anterior": "17-65",
+    "codigo_destino": "17-61",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 18/2026, DOU 08/12/2026, p. 122"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin96"
+  },
+  {
+    "codigo_anterior": "17-66",
+    "codigo_destino": "17-61",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 19/2026, DOU 08/12/2026, p. 122"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin96"
+  },
+  {
+    "codigo_anterior": "18-14",
+    "codigo_destino": "18-1",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 3/2026, DOU 08/12/2026, p. 124"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin105"
+  },
+  {
+    "codigo_anterior": "18-74",
+    "codigo_destino": "18-1",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 4/2026, DOU 09/12/2026, p. 164"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin105"
+  },
+  {
+    "codigo_anterior": "18-8",
+    "codigo_destino": "18-7",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 20/2026, DOU 08/12/2026, p. 122"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin111"
+  },
+  {
+    "codigo_anterior": "18-10",
+    "codigo_destino": "18-7",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 21/2026, DOU 08/12/2026, p. 123"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin111"
+  },
+  {
+    "codigo_anterior": "18-13",
+    "codigo_destino": "18-7",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 22/2026, DOU 08/12/2026, p. 123"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin111"
+  },
+  {
+    "codigo_anterior": "18-17",
+    "codigo_destino": "18-7",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 23/2026, DOU 08/12/2026, p. 123"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin111"
+  },
+  {
+    "codigo_anterior": "18-64",
+    "codigo_destino": "18-7",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 24/2026, DOU 08/12/2026, p. 123"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin111"
+  },
+  {
+    "codigo_anterior": "18-66",
+    "codigo_destino": "18-7",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 25/2026, DOU 08/12/2026, p. 123"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin111"
+  },
+  {
+    "codigo_anterior": "18-79",
+    "codigo_destino": "18-7",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 26/2026, DOU 08/12/2026, p. 123"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin111"
+  },
+  {
+    "codigo_anterior": "18-81",
+    "codigo_destino": "18-7",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 29/2026, DOU 08/12/2026, p. 124"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin111"
+  },
+  {
+    "codigo_anterior": "18-80",
+    "codigo_destino": "18-5",
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": "2026-12-28",
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Migração de ofício",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 28/2026, DOU 08/12/2026, p. 123"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": "instrucao-normativa-ibama-13-2021#anexo1_tab1_lin109"
+  },
+  {
+    "codigo_anterior": "21-27",
+    "codigo_destino": null,
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": null,
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Encerramento sem destino indicado",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 30/2026, DOU 08/12/2026, p. 124"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": null
+  },
+  {
+    "codigo_anterior": "21-51",
+    "codigo_destino": null,
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": null,
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Encerramento sem destino indicado",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 31/2026, DOU 08/12/2026, p. 124"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": null
+  },
+  {
+    "codigo_anterior": "21-66",
+    "codigo_destino": null,
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": null,
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Encerramento sem destino indicado",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 32/2026, DOU 08/12/2026, p. 124"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": null
+  },
+  {
+    "codigo_anterior": "21-73",
+    "codigo_destino": null,
+    "data_vigencia_normativa": "2026-02-24",
+    "data_migracao_cadastral": null,
+    "data_encerramento_cadastral": "2026-12-28",
+    "tipo_evento": "Encerramento sem destino indicado",
+    "situacao": "previsto no edital",
+    "evidencia": [
+      "Edital 33/2026, DOU 08/12/2026, p. 124"
+    ],
+    "fonte": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/20261218_Editais_de_notificacao_2_a_33_2026_Diqua_Ibama.pdf",
+    "dispositivo_destino": null
+  }
+]

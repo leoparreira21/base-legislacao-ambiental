@@ -8,14 +8,14 @@ numero: 125
 ano: 2022
 data_assinatura: 2022-05-06
 ementa: "Atualiza os prazos máximos do Manual Técnico de Outorgas (ementa descritiva do conversor)."
-situacao: vigente
+situacao: revogada
 regulamenta: []
 regulamentado_por: []
 altera: ["[[portaria-aguasparana-46-2010]]"]
 texto: compilado (atualizado até portaria-iat-226-2022)
 alterado_por: ["[[portaria-iat-226-2022]]"]
 revoga: []
-revogado_por: []
+revogado_por: ["[[portaria-iat-560-2025]]"]
 cita: ["[[decreto-estadual-10700-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-estadual-9957-2014]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-20070-2019]]", "[[portaria-aguasparana-46-2010]]", "[[portaria-iat-226-2022]]"]
 tags: [efluente, licenciamento-ambiental, outorga, prazo, prazo, recurso-hidrico, renovacao]
 fonte: "PDF fornecido: portaria IAT 125 2022.pdf; Sistema de Informações Ambientais / portal de legislação do Paraná (não substitui o Diário Oficial)."
@@ -125,4 +125,4 @@ JOSÉ VOLNEI BISOGNIN Diretor-Presidente do Instituto Água e Terra
 - A atualização refere-se ao capítulo de prazos do Manual Técnico de Outorgas aprovado pela Portaria 46/2010 do Instituto das Águas do Paraná, ausente da base.
 
 - Mantidas as expressões ‘quando à demanda/disponibilidade hídrica’ e ‘Tratar-se se captação emergencial’ no art. 2º.
-- A Portaria 226/2022 foi posteriormente revogada segundo o cadastro do SIA. Conferir a Portaria 560/2025 para determinar os efeitos sobre o manual.
+- O [[portaria-iat-560-2025#art5|art. 5º da Portaria IAT 560/2025]] revogou integralmente as Portarias 125/2022 e 226/2022 em 17/09/2025. Os prazos por modalidade passaram a constar do art. 1º do ato sucessor.
