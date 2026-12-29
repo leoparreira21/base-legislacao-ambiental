@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4996/2016
+norma: Decreto Estadual nº 4.996/2016
 arquivo: decreto-estadual-4996-2016
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [zoneamento, uso-solo]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=161678), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 4996, de 5 de setembro de 2016 {#decreto-estadual-4996-2016}
+# Decreto Estadual nº 4.996, de 5 de setembro de 2016 {#decreto-estadual-4996-2016}
 
 > **Ementa:** Aprova o Regulamento que define o documento técnico científico Zoneamento Ecológico-Econômico do Litoral Paranaense, ZEE PR – Litoral. REPUBLICADO DIOE 9779 - 12/09/2016
 

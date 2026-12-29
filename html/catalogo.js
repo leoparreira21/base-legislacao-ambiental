@@ -43,7 +43,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1006-1999",
-"norma": "Decreto Estadual nº 1006/1999",
+"norma": "Decreto Estadual nº 1.006/1999",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -59,7 +59,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-10266-2014",
-"norma": "Decreto Estadual nº 10266/2014",
+"norma": "Decreto Estadual nº 10.266/2014",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -116,7 +116,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-10499-2022",
-"norma": "Decreto Estadual nº 10499/2022",
+"norma": "Decreto Estadual nº 10.499/2022",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -154,7 +154,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-10855-2014",
-"norma": "Decreto Estadual nº 10855/2014",
+"norma": "Decreto Estadual nº 10.855/2014",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -172,7 +172,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-10856-2014",
-"norma": "Decreto Estadual nº 10856/2014",
+"norma": "Decreto Estadual nº 10.856/2014",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -190,7 +190,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-11515-2018",
-"norma": "Decreto Estadual nº 11515/2018",
+"norma": "Decreto Estadual nº 11.515/2018",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -226,7 +226,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1228-1992",
-"norma": "Decreto Estadual nº 1228/1992",
+"norma": "Decreto Estadual nº 1.228/1992",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -246,7 +246,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1230-1992",
-"norma": "Decreto Estadual nº 1230/1992",
+"norma": "Decreto Estadual nº 1.230/1992",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -263,7 +263,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1231-1992",
-"norma": "Decreto Estadual nº 1231/1992",
+"norma": "Decreto Estadual nº 1.231/1992",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -281,7 +281,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1234-1992",
-"norma": "Decreto Estadual nº 1234/1992",
+"norma": "Decreto Estadual nº 1.234/1992",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -301,7 +301,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1454-1999",
-"norma": "Decreto Estadual nº 1454/1999",
+"norma": "Decreto Estadual nº 1.454/1999",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -323,7 +323,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1502-1992",
-"norma": "Decreto Estadual nº 1502/1992",
+"norma": "Decreto Estadual nº 1.502/1992",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -343,7 +343,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1562-2011",
-"norma": "Decreto Estadual nº 1562/2011",
+"norma": "Decreto Estadual nº 1.562/2011",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -361,7 +361,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1589-2015",
-"norma": "Decreto Estadual nº 1589/2015",
+"norma": "Decreto Estadual nº 1.589/2015",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -380,7 +380,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1591-2015",
-"norma": "Decreto Estadual nº 1591/2015",
+"norma": "Decreto Estadual nº 1.591/2015",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -401,7 +401,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1611-1999",
-"norma": "Decreto Estadual nº 1611/1999",
+"norma": "Decreto Estadual nº 1.611/1999",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -421,7 +421,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1612-1999",
-"norma": "Decreto Estadual nº 1612/1999",
+"norma": "Decreto Estadual nº 1.612/1999",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -441,7 +441,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1752-1996",
-"norma": "Decreto Estadual nº 1752/1996",
+"norma": "Decreto Estadual nº 1.752/1996",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -463,7 +463,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1753-1996",
-"norma": "Decreto Estadual nº 1753/1996",
+"norma": "Decreto Estadual nº 1.753/1996",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -485,7 +485,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1754-1996",
-"norma": "Decreto Estadual nº 1754/1996",
+"norma": "Decreto Estadual nº 1.754/1996",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -507,7 +507,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1940-1996",
-"norma": "Decreto Estadual nº 1940/1996",
+"norma": "Decreto Estadual nº 1.940/1996",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -532,7 +532,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-2076-2003",
-"norma": "Decreto Estadual nº 2076/2003",
+"norma": "Decreto Estadual nº 2.076/2003",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -548,7 +548,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-2139-1996",
-"norma": "Decreto Estadual nº 2139/1996",
+"norma": "Decreto Estadual nº 2.139/1996",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -565,7 +565,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-2200-2000",
-"norma": "Decreto Estadual nº 2200/2000",
+"norma": "Decreto Estadual nº 2.200/2000",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -588,7 +588,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-2320-1993",
-"norma": "Decreto Estadual nº 2320/1993",
+"norma": "Decreto Estadual nº 2.320/1993",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -609,7 +609,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-2322-2000",
-"norma": "Decreto Estadual nº 2322/2000",
+"norma": "Decreto Estadual nº 2.322/2000",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -625,7 +625,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-2375-2000",
-"norma": "Decreto Estadual nº 2375/2000",
+"norma": "Decreto Estadual nº 2.375/2000",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -646,7 +646,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-2377-2000",
-"norma": "Decreto Estadual nº 2377/2000",
+"norma": "Decreto Estadual nº 2.377/2000",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -664,7 +664,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-2458-2000",
-"norma": "Decreto Estadual nº 2458/2000",
+"norma": "Decreto Estadual nº 2.458/2000",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -680,7 +680,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-2791-1996",
-"norma": "Decreto Estadual nº 2791/1996",
+"norma": "Decreto Estadual nº 2.791/1996",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -701,7 +701,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-2924-2004",
-"norma": "Decreto Estadual nº 2924/2004",
+"norma": "Decreto Estadual nº 2.924/2004",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -718,7 +718,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-3240-2000",
-"norma": "Decreto Estadual nº 3240/2000",
+"norma": "Decreto Estadual nº 3.240/2000",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -734,7 +734,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-3256-1997",
-"norma": "Decreto Estadual nº 3256/1997",
+"norma": "Decreto Estadual nº 3.256/1997",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -750,7 +750,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-3320-2004",
-"norma": "Decreto Estadual nº 3320/2004",
+"norma": "Decreto Estadual nº 3.320/2004",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -775,7 +775,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-3446-1997",
-"norma": "Decreto Estadual nº 3446/1997",
+"norma": "Decreto Estadual nº 3.446/1997",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -796,7 +796,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-3502-1997",
-"norma": "Decreto Estadual nº 3502/1997",
+"norma": "Decreto Estadual nº 3.502/1997",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -868,7 +868,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4056-1998",
-"norma": "Decreto Estadual nº 4056/1998",
+"norma": "Decreto Estadual nº 4.056/1998",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -884,7 +884,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4154-2004",
-"norma": "Decreto Estadual nº 4154/2004",
+"norma": "Decreto Estadual nº 4.154/2004",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -900,7 +900,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4167-2009",
-"norma": "Decreto Estadual nº 4167/2009",
+"norma": "Decreto Estadual nº 4.167/2009",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -919,7 +919,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4229-2001",
-"norma": "Decreto Estadual nº 4229/2001",
+"norma": "Decreto Estadual nº 4.229/2001",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -935,7 +935,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4230-2001",
-"norma": "Decreto Estadual nº 4230/2001",
+"norma": "Decreto Estadual nº 4.230/2001",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -951,7 +951,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4333-1988",
-"norma": "Decreto Estadual nº 4333/1988",
+"norma": "Decreto Estadual nº 4.333/1988",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -966,7 +966,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4336-2009",
-"norma": "Decreto Estadual nº 4336/2009",
+"norma": "Decreto Estadual nº 4.336/2009",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -983,7 +983,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4404-1988",
-"norma": "Decreto Estadual nº 4404/1988",
+"norma": "Decreto Estadual nº 4.404/1988",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -999,7 +999,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4435-2016",
-"norma": "Decreto Estadual nº 4435/2016",
+"norma": "Decreto Estadual nº 4.435/2016",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1017,7 +1017,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4466-2001",
-"norma": "Decreto Estadual nº 4466/2001",
+"norma": "Decreto Estadual nº 4.466/2001",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1037,7 +1037,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4493-1998",
-"norma": "Decreto Estadual nº 4493/1998",
+"norma": "Decreto Estadual nº 4.493/1998",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1089,7 +1089,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4800-1998",
-"norma": "Decreto Estadual nº 4800/1998",
+"norma": "Decreto Estadual nº 4.800/1998",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1105,7 +1105,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4889-2005",
-"norma": "Decreto Estadual nº 4889/2005",
+"norma": "Decreto Estadual nº 4.889/2005",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1126,7 +1126,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4996-2016",
-"norma": "Decreto Estadual nº 4996/2016",
+"norma": "Decreto Estadual nº 4.996/2016",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1146,7 +1146,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5040-1989",
-"norma": "Decreto Estadual nº 5040/1989",
+"norma": "Decreto Estadual nº 5.040/1989",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1164,7 +1164,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5063-2001",
-"norma": "Decreto Estadual nº 5063/2001",
+"norma": "Decreto Estadual nº 5.063/2001",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1186,7 +1186,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5150-1989",
-"norma": "Decreto Estadual nº 5150/1989",
+"norma": "Decreto Estadual nº 5.150/1989",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1202,7 +1202,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5304-2002",
-"norma": "Decreto Estadual nº 5304/2002",
+"norma": "Decreto Estadual nº 5.304/2002",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1219,7 +1219,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5506-2002",
-"norma": "Decreto Estadual nº 5506/2002",
+"norma": "Decreto Estadual nº 5.506/2002",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1235,7 +1235,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5765-2002",
-"norma": "Decreto Estadual nº 5765/2002",
+"norma": "Decreto Estadual nº 5.765/2002",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1251,7 +1251,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5767-2002",
-"norma": "Decreto Estadual nº 5767/2002",
+"norma": "Decreto Estadual nº 5.767/2002",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1267,7 +1267,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5768-2002",
-"norma": "Decreto Estadual nº 5768/2002",
+"norma": "Decreto Estadual nº 5.768/2002",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1283,7 +1283,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5769-2002",
-"norma": "Decreto Estadual nº 5769/2002",
+"norma": "Decreto Estadual nº 5.769/2002",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1299,7 +1299,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5899-2017",
-"norma": "Decreto Estadual nº 5899/2017",
+"norma": "Decreto Estadual nº 5.899/2017",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1314,7 +1314,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5980-2017",
-"norma": "Decreto Estadual nº 5980/2017",
+"norma": "Decreto Estadual nº 5.980/2017",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1332,7 +1332,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-6040-2024",
-"norma": "Decreto Estadual nº 6040/2024",
+"norma": "Decreto Estadual nº 6.040/2024",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1350,7 +1350,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-6252-2006",
-"norma": "Decreto Estadual nº 6252/2006",
+"norma": "Decreto Estadual nº 6.252/2006",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1368,7 +1368,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-6390-2006",
-"norma": "Decreto Estadual nº 6390/2006",
+"norma": "Decreto Estadual nº 6.390/2006",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1389,7 +1389,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-6537-2006",
-"norma": "Decreto Estadual nº 6537/2006",
+"norma": "Decreto Estadual nº 6.537/2006",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1405,7 +1405,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-6538-2006",
-"norma": "Decreto Estadual nº 6538/2006",
+"norma": "Decreto Estadual nº 6.538/2006",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1421,7 +1421,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-6594-1990",
-"norma": "Decreto Estadual nº 6594/1990",
+"norma": "Decreto Estadual nº 6.594/1990",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1437,7 +1437,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-6595-1990",
-"norma": "Decreto Estadual nº 6595/1990",
+"norma": "Decreto Estadual nº 6.595/1990",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1522,7 +1522,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-6706-2002",
-"norma": "Decreto Estadual nº 6706/2002",
+"norma": "Decreto Estadual nº 6.706/2002",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1543,7 +1543,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-7117-2013",
-"norma": "Decreto Estadual nº 7117/2013",
+"norma": "Decreto Estadual nº 7.117/2013",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1560,7 +1560,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-7300-1990",
-"norma": "Decreto Estadual nº 7300/1990",
+"norma": "Decreto Estadual nº 7.300/1990",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1576,7 +1576,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-7301-1990",
-"norma": "Decreto Estadual nº 7301/1990",
+"norma": "Decreto Estadual nº 7.301/1990",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1592,7 +1592,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-7302-1990",
-"norma": "Decreto Estadual nº 7302/1990",
+"norma": "Decreto Estadual nº 7.302/1990",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1608,7 +1608,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-7456-1990",
-"norma": "Decreto Estadual nº 7456/1990",
+"norma": "Decreto Estadual nº 7.456/1990",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1625,7 +1625,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-7969-2013",
-"norma": "Decreto Estadual nº 7969/2013",
+"norma": "Decreto Estadual nº 7.969/2013",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1713,7 +1713,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-8680-2013",
-"norma": "Decreto Estadual nº 8680/2013",
+"norma": "Decreto Estadual nº 8.680/2013",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1749,7 +1749,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-9085-2013",
-"norma": "Decreto Estadual nº 9085/2013",
+"norma": "Decreto Estadual nº 9.085/2013",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -1985,7 +1985,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-9886-2014",
-"norma": "Decreto Estadual nº 9886/2014",
+"norma": "Decreto Estadual nº 9.886/2014",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -2039,7 +2039,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-9958-2014",
-"norma": "Decreto Estadual nº 9958/2014",
+"norma": "Decreto Estadual nº 9.958/2014",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -9105,7 +9105,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-10155-1992",
-"norma": "Lei Estadual nº 10155/1992",
+"norma": "Lei Estadual nº 10.155/1992",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9155,7 +9155,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-10247-1993",
-"norma": "Lei Estadual nº 10247/1993",
+"norma": "Lei Estadual nº 10.247/1993",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9173,7 +9173,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-11054-1995",
-"norma": "Lei Estadual nº 11054/1995",
+"norma": "Lei Estadual nº 11.054/1995",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9204,7 +9204,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-11067-1995",
-"norma": "Lei Estadual nº 11067/1995",
+"norma": "Lei Estadual nº 11.067/1995",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9246,7 +9246,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-1211-1953",
-"norma": "Lei Estadual nº 1211/1953",
+"norma": "Lei Estadual nº 1.211/1953",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9264,7 +9264,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-12248-1998",
-"norma": "Lei Estadual nº 12248/1998",
+"norma": "Lei Estadual nº 12.248/1998",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9346,7 +9346,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-12684-1999",
-"norma": "Lei Estadual nº 12684/1999",
+"norma": "Lei Estadual nº 12.684/1999",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9414,7 +9414,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-12945-2000",
-"norma": "Lei Estadual nº 12945/2000",
+"norma": "Lei Estadual nº 12.945/2000",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9436,7 +9436,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-13039-2001",
-"norma": "Lei Estadual nº 13039/2001",
+"norma": "Lei Estadual nº 13.039/2001",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9481,7 +9481,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-13425-2002",
-"norma": "Lei Estadual nº 13425/2002",
+"norma": "Lei Estadual nº 13.425/2002",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9499,7 +9499,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-13448-2002",
-"norma": "Lei Estadual nº 13448/2002",
+"norma": "Lei Estadual nº 13.448/2002",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9519,7 +9519,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-13806-2002",
-"norma": "Lei Estadual nº 13806/2002",
+"norma": "Lei Estadual nº 13.806/2002",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9547,7 +9547,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-13979-2002",
-"norma": "Lei Estadual nº 13979/2002",
+"norma": "Lei Estadual nº 13.979/2002",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9564,7 +9564,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-14703-2005",
-"norma": "Lei Estadual nº 14703/2005",
+"norma": "Lei Estadual nº 14.703/2005",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9647,7 +9647,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-16939-2011",
-"norma": "Lei Estadual nº 16939/2011",
+"norma": "Lei Estadual nº 16.939/2011",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9665,7 +9665,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-17133-2012",
-"norma": "Lei Estadual nº 17133/2012",
+"norma": "Lei Estadual nº 17.133/2012",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9690,7 +9690,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-17134-2012",
-"norma": "Lei Estadual nº 17134/2012",
+"norma": "Lei Estadual nº 17.134/2012",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9719,7 +9719,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-17445-2012",
-"norma": "Lei Estadual nº 17445/2012",
+"norma": "Lei Estadual nº 17.445/2012",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9738,7 +9738,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-17505-2013",
-"norma": "Lei Estadual nº 17505/2013",
+"norma": "Lei Estadual nº 17.505/2013",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9759,7 +9759,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-17722-2013",
-"norma": "Lei Estadual nº 17722/2013",
+"norma": "Lei Estadual nº 17.722/2013",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9777,7 +9777,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-18295-2014",
-"norma": "Lei Estadual nº 18295/2014",
+"norma": "Lei Estadual nº 18.295/2014",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9822,7 +9822,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-19219-2017",
-"norma": "Lei Estadual nº 19219/2017",
+"norma": "Lei Estadual nº 19.219/2017",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9879,7 +9879,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-20223-2020",
-"norma": "Lei Estadual nº 20223/2020",
+"norma": "Lei Estadual nº 20.223/2020",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9967,7 +9967,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-20929-2021",
-"norma": "Lei Estadual nº 20929/2021",
+"norma": "Lei Estadual nº 20.929/2021",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -9987,7 +9987,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-21023-2022",
-"norma": "Lei Estadual nº 21023/2022",
+"norma": "Lei Estadual nº 21.023/2022",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -10156,7 +10156,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-7109-1979",
-"norma": "Lei Estadual nº 7109/1979",
+"norma": "Lei Estadual nº 7.109/1979",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -10177,7 +10177,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-7827-1983",
-"norma": "Lei Estadual nº 7827/1983",
+"norma": "Lei Estadual nº 7.827/1983",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -10200,7 +10200,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-8014-1984",
-"norma": "Lei Estadual nº 8014/1984",
+"norma": "Lei Estadual nº 8.014/1984",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -10267,7 +10267,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-9491-1990",
-"norma": "Lei Estadual nº 9491/1990",
+"norma": "Lei Estadual nº 9.491/1990",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -10283,7 +10283,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-9905-1992",
-"norma": "Lei Estadual nº 9905/1992",
+"norma": "Lei Estadual nº 9.905/1992",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -22770,7 +22770,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "portaria-iat-1056-2026",
-"norma": "Portaria IAT nº 1056/2026",
+"norma": "Portaria IAT nº 1.056/2026",
 "tipo": "portaria",
 "esfera": "estadual",
 "orgao": "Instituto Água e Terra – IAT",
@@ -23005,7 +23005,7 @@ window.CATALOGO_NORMAS = [
 },
 {
 "arquivo": "portaria-iat-1273-2026",
-"norma": "Portaria IAT nº 1273/2026",
+"norma": "Portaria IAT nº 1.273/2026",
 "tipo": "portaria",
 "esfera": "estadual",
 "orgao": "Instituto Água e Terra – IAT",
@@ -32473,7 +32473,7 @@ window.CATALOGO_NORMAS = [
 window.AUXILIARES_NORMAS = [
 {
 "arquivo": "decreto-estadual-11136-2014",
-"norma": "Decreto Estadual nº 11136/2014",
+"norma": "Decreto Estadual nº 11.136/2014",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -32485,7 +32485,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-11660-2014",
-"norma": "Decreto Estadual nº 11660/2014",
+"norma": "Decreto Estadual nº 11.660/2014",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -32497,7 +32497,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-11684-2014",
-"norma": "Decreto Estadual nº 11684/2014",
+"norma": "Decreto Estadual nº 11.684/2014",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -32533,7 +32533,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-1654-1992",
-"norma": "Decreto Estadual nº 1654/1992",
+"norma": "Decreto Estadual nº 1.654/1992",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -32545,7 +32545,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-2124-1993",
-"norma": "Decreto Estadual nº 2124/1993",
+"norma": "Decreto Estadual nº 2.124/1993",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -32557,7 +32557,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-4475-2005",
-"norma": "Decreto Estadual nº 4475/2005",
+"norma": "Decreto Estadual nº 4.475/2005",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -32569,7 +32569,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5793-2016",
-"norma": "Decreto Estadual nº 5793/2016",
+"norma": "Decreto Estadual nº 5.793/2016",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -32581,7 +32581,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-5894-1989",
-"norma": "Decreto Estadual nº 5894/1989",
+"norma": "Decreto Estadual nº 5.894/1989",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -32593,7 +32593,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "decreto-estadual-6314-2006",
-"norma": "Decreto Estadual nº 6314/2006",
+"norma": "Decreto Estadual nº 6.314/2006",
 "tipo": "decreto",
 "esfera": "estadual",
 "orgao": "Governo do Estado do Paraná",
@@ -33745,7 +33745,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-10671-1993",
-"norma": "Lei Estadual nº 10671/1993",
+"norma": "Lei Estadual nº 10.671/1993",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -33757,7 +33757,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-15001-2006",
-"norma": "Lei Estadual nº 15001/2006",
+"norma": "Lei Estadual nº 15.001/2006",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -33769,7 +33769,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-15431-2007",
-"norma": "Lei Estadual nº 15431/2007",
+"norma": "Lei Estadual nº 15.431/2007",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -33781,7 +33781,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-18189-2014",
-"norma": "Lei Estadual nº 18189/2014",
+"norma": "Lei Estadual nº 18.189/2014",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",
@@ -33793,7 +33793,7 @@ window.AUXILIARES_NORMAS = [
 },
 {
 "arquivo": "lei-estadual-22996-2026",
-"norma": "Lei Estadual nº 22996/2026",
+"norma": "Lei Estadual nº 22.996/2026",
 "tipo": "lei",
 "esfera": "estadual",
 "orgao": "Assembleia Legislativa do Estado do Paraná",

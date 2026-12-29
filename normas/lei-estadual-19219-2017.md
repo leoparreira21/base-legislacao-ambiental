@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 19219/2017
+norma: Lei Estadual nº 19.219/2017
 arquivo: lei-estadual-19219-2017
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [empreendimento-rodoviario]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=185251), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 19219, de 14 de novembro de 2017 {#lei-estadual-19219-2017}
+# Lei Estadual nº 19.219, de 14 de novembro de 2017 {#lei-estadual-19219-2017}
 
 > **Ementa:** Dispõe sobre normas de segurança nos entornos das rodovias estaduais do Paraná.
 

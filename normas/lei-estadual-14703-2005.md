@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 14703/2005
+norma: Lei Estadual nº 14.703/2005
 arquivo: lei-estadual-14703-2005
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [regularizacao-fundiaria, imovel-rural]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=3205), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 14703, de 30 de maio de 2005 {#lei-estadual-14703-2005}
+# Lei Estadual nº 14.703, de 30 de maio de 2005 {#lei-estadual-14703-2005}
 
 > **Ementa:** Autoriza o Poder Executivo a promover a regularização dos imóveis rurais e urbanos que especifica, localizados no Município de São Pedro do Paraná.
 

@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 17505/2013
+norma: Lei Estadual nº 17.505/2013
 arquivo: lei-estadual-17505-2013
 tipo: lei
 esfera: estadual
@@ -24,7 +24,7 @@ tags: [educacao-ambiental, orgao-gestor, comunidade-tradicional, comunicacao-amb
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=85172), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 17505, de 11 de janeiro de 2013 {#lei-estadual-17505-2013}
+# Lei Estadual nº 17.505, de 11 de janeiro de 2013 {#lei-estadual-17505-2013}
 
 > **Ementa:** Institui a Política Estadual de Educação Ambiental e o Sistema de Educação Ambiental e adota outras providências.
 

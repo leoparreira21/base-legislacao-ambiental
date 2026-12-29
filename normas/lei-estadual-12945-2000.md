@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 12945/2000
+norma: Lei Estadual nº 12.945/2000
 arquivo: lei-estadual-12945-2000
 tipo: lei
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [fundo-ambiental, multa, educacao-ambiental, unidade-conservacao]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=2702), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 12945, de 5 de setembro de 2000 {#lei-estadual-12945-2000}
+# Lei Estadual nº 12.945, de 5 de setembro de 2000 {#lei-estadual-12945-2000}
 
 > **Ementa:** Institui o Fundo Estadual do Meio Ambiente - FEMA, conforme especifica e adota outras providências.
 

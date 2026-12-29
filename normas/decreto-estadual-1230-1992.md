@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1230/1992
+norma: Decreto Estadual nº 1.230/1992
 arquivo: decreto-estadual-1230-1992
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1739); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1230, de 27 de março de 1992 {#decreto-estadual-1230-1992}
+# Decreto Estadual nº 1.230, de 27 de março de 1992 {#decreto-estadual-1230-1992}
 
 > **Ementa (cadastro do SIA):** CRIA DA ESTAÇÃO ECOLÓGICA DE GUARAGUAÇU, NO MUNICÍPIO DE PARANAGUÁ, COM A FINALIDADE DE PROTEÇÃO MÁXIMA PARA A ÁREA...
 

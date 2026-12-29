@@ -1,4 +1,4 @@
-# Decreto Estadual nº 2076/2003 — vocabulário de busca
+# Decreto Estadual nº 2.076/2003 — vocabulário de busca
 
 24/12/2026 · Paraná · Governo do Estado do Paraná · decreto 2076/2003
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4466/2001
+norma: Decreto Estadual nº 4.466/2001
 arquivo: decreto-estadual-4466-2001
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [manancial, parcelamento-solo, regiao-metropolitana, uso-solo, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1637); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 4466, de 19 de julho de 2001 {#decreto-estadual-4466-2001}
+# Decreto Estadual nº 4.466, de 19 de julho de 2001 {#decreto-estadual-4466-2001}
 
 > **Ementa (cadastro do SIA):** Altera o Zoneamento do Uso e Ocupação do Solo da Unidade Territorial de Planejamento de Pinhais, criada pelo [[decreto-estadual-808-1999|Decreto nº 808, de 31 de maio de 1999]]
 

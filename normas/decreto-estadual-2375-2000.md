@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 2375/2000
+norma: Decreto Estadual nº 2.375/2000
 arquivo: decreto-estadual-2375-2000
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [apa, manancial, regiao-metropolitana, saneamento, unidade-conservacao, zo
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1053); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 2375, de 28 de julho de 2000 {#decreto-estadual-2375-2000}
+# Decreto Estadual nº 2.375, de 28 de julho de 2000 {#decreto-estadual-2375-2000}
 
 > **Ementa (cadastro do SIA):** Institui a Área de Proteção Ambiental do Rio Verde
 

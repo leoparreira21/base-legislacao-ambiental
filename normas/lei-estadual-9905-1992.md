@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 9905/1992
+norma: Lei Estadual nº 9.905/1992
 arquivo: lei-estadual-9905-1992
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [apa, unidade-conservacao]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=7266), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 9905, de 27 de janeiro de 1992 {#lei-estadual-9905-1992}
+# Lei Estadual nº 9.905, de 27 de janeiro de 1992 {#lei-estadual-9905-1992}
 
 > **Ementa:** Cria Área de Proteção Ambiental - APA, na Serra Geral, conhecida como Serra da Esperança, no Estado do Paraná e adota outras providências.
 

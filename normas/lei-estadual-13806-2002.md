@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 13806/2002
+norma: Lei Estadual nº 13.806/2002
 arquivo: lei-estadual-13806-2002
 tipo: lei
 esfera: estadual
@@ -24,7 +24,7 @@ tags: [qualidade-ar, emissao-atmosferica, padrao-emissao, fonte-fixa, fonte-move
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=6422), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 13806, de 30 de setembro de 2002 {#lei-estadual-13806-2002}
+# Lei Estadual nº 13.806, de 30 de setembro de 2002 {#lei-estadual-13806-2002}
 
 > **Ementa:** Dispõe sobre as atividades pertinentes ao controle da poluição atmosférica, padrões e gestão da qualidade do ar, conforme especifica e adota outras providências.
 

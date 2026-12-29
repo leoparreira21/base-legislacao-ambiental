@@ -1,5 +1,5 @@
 ---
-norma: Portaria IAT nº 1273/2026
+norma: Portaria IAT nº 1.273/2026
 arquivo: portaria-iat-1273-2026
 tipo: portaria
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [estagio-probatorio]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=8720); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Portaria IAT nº 1273, de 30 de novembro de 2026 {#portaria-iat-1273-2026}
+# Portaria IAT nº 1.273, de 30 de novembro de 2026 {#portaria-iat-1273-2026}
 
 > **Ementa (síntese editorial):** Regulamenta a Avaliação Especial de Desempenho de Estágio Probatório no IAT.
 

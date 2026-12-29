@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 10856/2014
+norma: Decreto Estadual nº 10.856/2014
 arquivo: decreto-estadual-10856-2014
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [zoneamento, uso-solo, parcelamento-solo]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=117564), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 10856, de 23 de abril de 2014 {#decreto-estadual-10856-2014}
+# Decreto Estadual nº 10.856, de 23 de abril de 2014 {#decreto-estadual-10856-2014}
 
 > **Ementa:** Estabelece o Zoneamento, Uso e Ocupação do Solo para o Município de Matinhos e dá outras providências.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 10499/2022
+norma: Decreto Estadual nº 10.499/2022
 arquivo: decreto-estadual-10499-2022
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [manancial, regiao-metropolitana, parcelamento-solo, zoneamento]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=261545), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 10499, de 14 de março de 2022 {#decreto-estadual-10499-2022}
+# Decreto Estadual nº 10.499, de 14 de março de 2022 {#decreto-estadual-10499-2022}
 
 > **Ementa:** Regulamenta o ordenamento territorial das áreas de mananciais de abastecimento público situadas na Região Metropolitana de Curitiba.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 7301/1990
+norma: Decreto Estadual nº 7.301/1990
 arquivo: decreto-estadual-7301-1990
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1736); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 7301, de 24 de setembro de 1990 {#decreto-estadual-7301-1990}
+# Decreto Estadual nº 7.301, de 24 de setembro de 1990 {#decreto-estadual-7301-1990}
 
 > **Ementa (cadastro do SIA):** CRIA O PARQUE ESTADUAL AGUDO DA COTIA SITUADO NO MUNICÍPIO E COMARCA DE ANTONINA, ESTADO DO PARANÁ...
 

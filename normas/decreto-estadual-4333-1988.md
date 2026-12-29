@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4333/1988
+norma: Decreto Estadual nº 4.333/1988
 arquivo: decreto-estadual-4333-1988
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [empreendimento-rodoviario]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=17102), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 4333, de 7 de dezembro de 1988 {#decreto-estadual-4333-1988}
+# Decreto Estadual nº 4.333, de 7 de dezembro de 1988 {#decreto-estadual-4333-1988}
 
 > **Ementa:** AUTORIZAÇÃO AO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DO PARANÁ - DER/PR A CONCEDER A PARTICULARES PERMISSÃO DE USO DE FAIXAS DE DOMÍNIO DE RODOVIAS ESTADUAIS.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1940/1996
+norma: Decreto Estadual nº 1.940/1996
 arquivo: decreto-estadual-1940-1996
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [floresta-plantada, lenha, manejo-florestal, materia-prima-florestal, repo
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1064); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1940, de 3 de junho de 1996 {#decreto-estadual-1940-1996}
+# Decreto Estadual nº 1.940, de 3 de junho de 1996 {#decreto-estadual-1940-1996}
 
 > **Ementa (cadastro do SIA):** Institui o Sistema Estadual de Reposição Florestal Obrigatória - SERFLOR.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1502/1992
+norma: Decreto Estadual nº 1.502/1992
 arquivo: decreto-estadual-1502-1992
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [fiscalizacao, licenciamento-ambiental, unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1281); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1502, de 4 de agosto de 1992 {#decreto-estadual-1502-1992}
+# Decreto Estadual nº 1.502, de 4 de agosto de 1992 {#decreto-estadual-1502-1992}
 
 > **Ementa (cadastro do SIA):** Fica aprovado o Regulamento do Instituto Ambiental do Paraná - IAP, na forma do Anexo que integra o presente Decreto.
 

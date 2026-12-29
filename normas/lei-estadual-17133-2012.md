@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 17133/2012
+norma: Lei Estadual nº 17.133/2012
 arquivo: lei-estadual-17133-2012
 tipo: lei
 esfera: estadual
@@ -25,7 +25,7 @@ tags: [mudanca-climatica, gee, inventario-emissoes, compensacao, incentivo, moni
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=67271), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 17133, de 25 de abril de 2012 {#lei-estadual-17133-2012}
+# Lei Estadual nº 17.133, de 25 de abril de 2012 {#lei-estadual-17133-2012}
 
 > **Ementa:** Institui a Política Estadual sobre Mudança do Clima.
 

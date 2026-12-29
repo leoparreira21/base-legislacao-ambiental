@@ -1,4 +1,4 @@
-# Lei Estadual nº 12248/1998 — vocabulário de busca
+# Lei Estadual nº 12.248/1998 — vocabulário de busca
 
 **Chave do ato** · Paraná · Assembleia Legislativa do Estado do Paraná · lei · 12248 · 1998
 

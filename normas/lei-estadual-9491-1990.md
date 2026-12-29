@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 9491/1990
+norma: Lei Estadual nº 9.491/1990
 arquivo: lei-estadual-9491-1990
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [icms-ecologico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=445); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Lei Estadual nº 9491, de 21 de dezembro de 1990 {#lei-estadual-9491-1990}
+# Lei Estadual nº 9.491, de 21 de dezembro de 1990 {#lei-estadual-9491-1990}
 
 > **Ementa:** Súmula: Estabelece critérios para fixação dos índices de participação dos municípios no produto da arrecadação do ICMS.
 

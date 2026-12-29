@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 6040/2024
+norma: Decreto Estadual nº 6.040/2024
 arquivo: decreto-estadual-6040-2024
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [fauna, especie-ameacada]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=327739), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 6040, de 5 de junho de 2024 {#decreto-estadual-6040-2024}
+# Decreto Estadual nº 6.040, de 5 de junho de 2024 {#decreto-estadual-6040-2024}
 
 > **Ementa:** Reconhece as espécies da fauna ameaçada de extinção no Estado do Paraná e dá outras providências.
 

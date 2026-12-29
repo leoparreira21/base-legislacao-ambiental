@@ -1,4 +1,4 @@
-# Lei Estadual nº 18295/2014 — vocabulário de busca
+# Lei Estadual nº 18.295/2014 — vocabulário de busca
 
 **Chave do ato** · Paraná · Assembleia Legislativa do Estado do Paraná · lei · 18295 · 2014
 

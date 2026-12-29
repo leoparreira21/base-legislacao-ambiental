@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 6252/2006
+norma: Decreto Estadual nº 6.252/2006
 arquivo: decreto-estadual-6252-2006
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [licitacao, contrato-administrativo, poder-publico]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=41580), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 6252, de 22 de março de 2006 {#decreto-estadual-6252-2006}
+# Decreto Estadual nº 6.252, de 22 de março de 2006 {#decreto-estadual-6252-2006}
 
 > **Ementa:** Dispõe sobre a integração de considerações ambientais nas licitações e nos contratos públicos do Estado do Paraná a serem observadas pelos órgãos da administração direta, autarquias, inclusive as de regime especial, fundações públicas, fundos especiais não personificados, pelo seu gestor, sociedades de economia mista, empresas públicas e demais entidades de direito privado, controladas direta ou indiretamente pelo Estado do Paraná, prestadoras de serviço público.
 

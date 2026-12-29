@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 6706/2002
+norma: Decreto Estadual nº 6.706/2002
 arquivo: decreto-estadual-6706-2002
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [apa, manancial, regiao-metropolitana, unidade-conservacao, uso-solo, zone
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1634); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 6706, de 9 de dezembro de 2002 {#decreto-estadual-6706-2002}
+# Decreto Estadual nº 6.706, de 9 de dezembro de 2002 {#decreto-estadual-6706-2002}
 
 > **Ementa (cadastro do SIA):** Aprova o Zoneamento Ecológico-Econômico da Área de Proteção Ambiental do Piraquara
 

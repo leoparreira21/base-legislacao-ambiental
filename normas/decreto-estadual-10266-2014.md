@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 10266/2014
+norma: Decreto Estadual nº 10.266/2014
 arquivo: decreto-estadual-10266-2014
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [area-umida, app]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=114173), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 10266, de 19 de fevereiro de 2014 {#decreto-estadual-10266-2014}
+# Decreto Estadual nº 10.266, de 19 de fevereiro de 2014 {#decreto-estadual-10266-2014}
 
 > **Ementa:** Define critérios e estabelece as condições necessárias para a inclusão de áreas úmidas como áreas de preservação permanente e para sua utilização.
 

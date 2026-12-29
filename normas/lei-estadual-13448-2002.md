@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 13448/2002
+norma: Lei Estadual nº 13.448/2002
 arquivo: lei-estadual-13448-2002
 tipo: lei
 esfera: estadual
@@ -24,7 +24,7 @@ tags: [auditoria, potencial-poluidor, relatorio]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=4187), texto da visualização \"Original\" (norma revogada por inteiro); o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 13448, de 11 de janeiro de 2002 {#lei-estadual-13448-2002}
+# Lei Estadual nº 13.448, de 11 de janeiro de 2002 {#lei-estadual-13448-2002}
 
 > **Ementa:** Dispõe sobre Auditoria Ambiental Compulsória e adota outras providências.
 

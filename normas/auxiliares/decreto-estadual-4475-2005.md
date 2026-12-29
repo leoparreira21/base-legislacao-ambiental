@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4475/2005
+norma: Decreto Estadual nº 4.475/2005
 arquivo: decreto-estadual-4475-2005
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=48084), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 4475, de 14 de março de 2005 {#decreto-estadual-4475-2005}
+# Decreto Estadual nº 4.475, de 14 de março de 2005 {#decreto-estadual-4475-2005}
 
 > **Ementa:** Inclusões no art. 3º. do Anexo ao [[decreto-estadual-2458-2000|Decreto 2458, de 14 de agosto de 2000]], que aprovou o Regulamento do Departamento de Estradas de Rodagem - DER.
 

@@ -1,4 +1,4 @@
-# Lei Estadual nº 8014/1984 — vocabulário de busca
+# Lei Estadual nº 8.014/1984 — vocabulário de busca
 
 **Chave do ato** · Paraná · Assembleia Legislativa do Estado do Paraná · lei · 8014 · 1984
 

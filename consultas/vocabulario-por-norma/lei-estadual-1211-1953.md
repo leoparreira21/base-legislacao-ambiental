@@ -1,4 +1,4 @@
-# Lei Estadual nº 1211/1953 — vocabulário de busca
+# Lei Estadual nº 1.211/1953 — vocabulário de busca
 
 **Chave do ato** · Paraná · Assembleia Legislativa do Estado do Paraná · lei · 1211 · 1953
 

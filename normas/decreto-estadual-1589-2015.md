@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1589/2015
+norma: Decreto Estadual nº 1.589/2015
 arquivo: decreto-estadual-1589-2015
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [bacia-hidrografica, recursos-hidricos]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=142268), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 1589, de 2 de junho de 2015 {#decreto-estadual-1589-2015}
+# Decreto Estadual nº 1.589, de 2 de junho de 2015 {#decreto-estadual-1589-2015}
 
 > **Ementa:** Cria o Projeto de Revitalização do Rio Iguaçu.
 

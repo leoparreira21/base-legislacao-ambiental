@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 7969/2013
+norma: Decreto Estadual nº 7.969/2013
 arquivo: decreto-estadual-7969-2013
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [empreendimento-rodoviario, fiscalizacao]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=93076), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 7969, de 16 de abril de 2013 {#decreto-estadual-7969-2013}
+# Decreto Estadual nº 7.969, de 16 de abril de 2013 {#decreto-estadual-7969-2013}
 
 > **Ementa:** Regulamenta o disposto no artigo 1º da [[lei-estadual-17445-2012|Lei nº 17.445, de 27 de dezembro de 2012]], que dispõe sobre a Taxa de Fiscalização do Uso ou Ocupação da Faixa de Domínio das Rodovias no Estado do Paraná, administradas pelo DER – Departamento de Estradas de Rodagem do Estado do Paraná.
 

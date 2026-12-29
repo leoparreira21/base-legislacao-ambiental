@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 5768/2002
+norma: Decreto Estadual nº 5.768/2002
 arquivo: decreto-estadual-5768-2002
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1045); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 5768, de 5 de junho de 2002 {#decreto-estadual-5768-2002}
+# Decreto Estadual nº 5.768, de 5 de junho de 2002 {#decreto-estadual-5768-2002}
 
 > **Ementa (cadastro do SIA):** Amplia a área do Parque Estadual de Campinhos.
 

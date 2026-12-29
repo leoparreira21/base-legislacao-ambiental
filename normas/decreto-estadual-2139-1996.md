@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 2139/1996
+norma: Decreto Estadual nº 2.139/1996
 arquivo: decreto-estadual-2139-1996
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [desapropriacao, unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1063); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 2139, de 11 de julho de 1996 {#decreto-estadual-2139-1996}
+# Decreto Estadual nº 2.139, de 11 de julho de 1996 {#decreto-estadual-2139-1996}
 
 > **Ementa (cadastro do SIA):** Cria o Parque Estadual Bosque das Araucárias.
 

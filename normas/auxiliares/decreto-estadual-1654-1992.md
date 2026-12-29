@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1654/1992
+norma: Decreto Estadual nº 1.654/1992
 arquivo: decreto-estadual-1654-1992
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1332); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1654, de 20 de outubro de 1992 {#decreto-estadual-1654-1992}
+# Decreto Estadual nº 1.654, de 20 de outubro de 1992 {#decreto-estadual-1654-1992}
 
 > **Ementa (cadastro do SIA):** Altera [[decreto-estadual-1502-1992|Decreto nº 1.502, de 04 de agosto de 1992]].
 

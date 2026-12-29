@@ -1,4 +1,4 @@
-# Lei Estadual nº 21023/2022 — vocabulário de busca
+# Lei Estadual nº 21.023/2022 — vocabulário de busca
 
 **Chave do ato** · Paraná · Assembleia Legislativa do Estado do Paraná · lei · 21023 · 2022
 

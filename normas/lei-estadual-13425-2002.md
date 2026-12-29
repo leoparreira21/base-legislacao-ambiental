@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 13425/2002
+norma: Lei Estadual nº 13.425/2002
 arquivo: lei-estadual-13425-2002
 tipo: lei
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [laboratorio, orgao-gestor]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=4305), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 13425, de 7 de janeiro de 2002 {#lei-estadual-13425-2002}
+# Lei Estadual nº 13.425, de 7 de janeiro de 2002 {#lei-estadual-13425-2002}
 
 > **Ementa:** Altera os dispositivos que especifica, das Leis nº 10.066/92 e 11.352/96, assim como cria e extingue cargos de provimento em comissão na estrutura do Instituto Ambiental do Paraná – IAP e adota outras providências.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4167/2009
+norma: Decreto Estadual nº 4.167/2009
 arquivo: decreto-estadual-4167-2009
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [coleta-seletiva, residuo-solido]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=50220), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 4167, de 20 de janeiro de 2009 {#decreto-estadual-4167-2009}
+# Decreto Estadual nº 4.167, de 20 de janeiro de 2009 {#decreto-estadual-4167-2009}
 
 > **Ementa:** Dispõe sobre a obrigatoriedade da separação seletiva dos resíduos sólidos recicláveis gerados pelos órgãos e entidades da administração pública estadual direta e indireta.
 

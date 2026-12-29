@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 6314/2006
+norma: Decreto Estadual nº 6.314/2006
 arquivo: decreto-estadual-6314-2006
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1635); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 6314, de 29 de março de 2006 {#decreto-estadual-6314-2006}
+# Decreto Estadual nº 6.314, de 29 de março de 2006 {#decreto-estadual-6314-2006}
 
 > **Ementa (cadastro do SIA):** Dispõe sobre o [[decreto-estadual-809-1999|Decreto Estadual nº809, de 31 de maio de 1999]]
 

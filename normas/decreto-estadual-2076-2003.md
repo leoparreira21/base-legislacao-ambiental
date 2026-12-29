@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 2076/2003
+norma: Decreto Estadual nº 2.076/2003
 arquivo: decreto-estadual-2076-2003
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [auditoria]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=37669), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 2076, de 7 de novembro de 2003 {#decreto-estadual-2076-2003}
+# Decreto Estadual nº 2.076, de 7 de novembro de 2003 {#decreto-estadual-2076-2003}
 
 > **Ementa:** Aprova o Regulamento da [[lei-estadual-13448-2002|Lei nº 13.448, de 2002]], que dispõe sobre Auditoria Ambiental Compulsória e adota outras providências, da Secretaria de Estado do Meio Ambiente e Recursos Hídricos - SEMA.
 

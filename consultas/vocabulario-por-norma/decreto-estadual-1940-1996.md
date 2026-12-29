@@ -1,4 +1,4 @@
-# Decreto Estadual nº 1940/1996 — vocabulário de busca
+# Decreto Estadual nº 1.940/1996 — vocabulário de busca
 
 24/12/2026 · Paraná · Governo do Estado do Paraná · decreto 1940/1996
 

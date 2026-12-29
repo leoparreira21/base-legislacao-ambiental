@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 15431/2007
+norma: Lei Estadual nº 15.431/2007
 arquivo: lei-estadual-15431-2007
 tipo: lei
 esfera: estadual
@@ -23,7 +23,7 @@ tags: []
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=1684), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 15431, de 15 de janeiro de 2007 {#lei-estadual-15431-2007}
+# Lei Estadual nº 15.431, de 15 de janeiro de 2007 {#lei-estadual-15431-2007}
 
 > **Ementa:** Altera o art. 4º da [[lei-estadual-10233-1992|Lei nº 10.233, de 28.12.92]]. (Institui a Taxa Ambiental).
 

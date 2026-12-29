@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 7109/1979
+norma: Lei Estadual nº 7.109/1979
 arquivo: lei-estadual-7109-1979
 tipo: lei
 esfera: estadual
@@ -24,7 +24,7 @@ tags: [poluicao, licenciamento-ambiental, multa, fiscalizacao]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=8790), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 7109, de 17 de janeiro de 1979 {#lei-estadual-7109-1979}
+# Lei Estadual nº 7.109, de 17 de janeiro de 1979 {#lei-estadual-7109-1979}
 
 > **Ementa:** Institui o sistema de Proteção do Meio Ambiente e adota outras providências.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1753/1996
+norma: Decreto Estadual nº 1.753/1996
 arquivo: decreto-estadual-1753-1996
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [apa, bacia-hidrografica, manancial, regiao-metropolitana, saneamento, uni
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1066); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1753, de 6 de maio de 1996 {#decreto-estadual-1753-1996}
+# Decreto Estadual nº 1.753, de 6 de maio de 1996 {#decreto-estadual-1753-1996}
 
 > **Ementa (cadastro do SIA):** Cria a Área de Proteção Ambiental - APA do Irai.
 

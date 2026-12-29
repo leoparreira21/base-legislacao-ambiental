@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 6594/1990
+norma: Decreto Estadual nº 6.594/1990
 arquivo: decreto-estadual-6594-1990
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1734); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 6594, de 22 de fevereiro de 1990 {#decreto-estadual-6594-1990}
+# Decreto Estadual nº 6.594, de 22 de fevereiro de 1990 {#decreto-estadual-6594-1990}
 
 > **Ementa (cadastro do SIA):** CRIA A FLORESTA ESTADUAL DO PASSA DOIS, NO MUNICÍPIO E COMARCA DA LAPA - PR...
 

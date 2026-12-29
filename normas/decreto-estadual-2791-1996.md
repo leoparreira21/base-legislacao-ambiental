@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 2791/1996
+norma: Decreto Estadual nº 2.791/1996
 arquivo: decreto-estadual-2791-1996
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [icms-ecologico, manancial, unidade-conservacao, abastecimento]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=19751), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 2791, de 27 de dezembro de 1996 {#decreto-estadual-2791-1996}
+# Decreto Estadual nº 2.791, de 27 de dezembro de 1996 {#decreto-estadual-2791-1996}
 
 > **Ementa:** Define critérios técnicos de alocação de recursos a que alude o art. 5º da [[lei-complementar-estadual-59-1991|Lei Complementar nº 59, de 01/10/1991]], relativos a mananciais destinados a abastecimento público.
 

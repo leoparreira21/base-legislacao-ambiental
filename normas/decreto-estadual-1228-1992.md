@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1228/1992
+norma: Decreto Estadual nº 1.228/1992
 arquivo: decreto-estadual-1228-1992
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [apa, manancial, mata-atlantica, unidade-conservacao, zoneamento]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1740); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 1228, de 27 de março de 1992 {#decreto-estadual-1228-1992}
+# Decreto Estadual nº 1.228, de 27 de março de 1992 {#decreto-estadual-1228-1992}
 
 > **Ementa (cadastro do SIA):** DECLARAÇÃO DE ÁREA DE PROTEÇÃO AMBIENTAL ESTADUAL, DENOMINADA GUARAQUEÇABA ,LOCALIZADA NO MUNICÍPIO DE GUARAQUEÇABA ,COM O OBJETIVO DE ASSEGURAR A PROTEÇÃO DE ÁREA REPRESENTATIVA DA FLORESTA ATLÂNTICA
 

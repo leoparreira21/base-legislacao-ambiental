@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 4493/1998
+norma: Decreto Estadual nº 4.493/1998
 arquivo: decreto-estadual-4493-1998
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1060); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 4493, de 17 de junho de 1998 {#decreto-estadual-4493-1998}
+# Decreto Estadual nº 4.493, de 17 de junho de 1998 {#decreto-estadual-4493-1998}
 
 > **Ementa (cadastro do SIA):** Cria a Floresta Estadual do Palmito.
 

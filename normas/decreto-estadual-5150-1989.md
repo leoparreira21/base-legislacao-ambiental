@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 5150/1989
+norma: Decreto Estadual nº 5.150/1989
 arquivo: decreto-estadual-5150-1989
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1730); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 5150, de 5 de junho de 1989 {#decreto-estadual-5150-1989}
+# Decreto Estadual nº 5.150, de 5 de junho de 1989 {#decreto-estadual-5150-1989}
 
 > **Ementa (cadastro do SIA):** CRIA DO PARQUE ESTADUAL MATA DOS GODOY...
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 1591/2015
+norma: Decreto Estadual nº 1.591/2015
 arquivo: decreto-estadual-1591-2015
 tipo: decreto
 esfera: estadual
@@ -23,7 +23,7 @@ tags: [incentivo, programa-ambiental, vegetacao-nativa]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=142274), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Decreto Estadual nº 1591, de 2 de junho de 2015 {#decreto-estadual-1591-2015}
+# Decreto Estadual nº 1.591, de 2 de junho de 2015 {#decreto-estadual-1591-2015}
 
 > **Ementa:** Regulamenta as normas da [[lei-estadual-17134-2012|Lei Estadual nº 17.134, de 25 de abril de 2012]], que instituiu o Pagamento por Serviços Ambientais e o Biocrédito no âmbito do Estado do Paraná.
 

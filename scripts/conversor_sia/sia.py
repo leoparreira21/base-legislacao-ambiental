@@ -25,6 +25,8 @@ import csv, html, os, re, sys, collections, unicodedata, urllib.request
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(os.path.dirname(AQUI))
+sys.path.insert(0, os.path.join(RAIZ, 'scripts'))
+from numeracao_titulos import formatar_numero  # noqa: E402
 sys.path.insert(0, os.path.join(RAIZ, 'scripts', 'conversor_planalto'))
 from conv import Parser, Render, split_annot  # noqa: E402
 
@@ -704,7 +706,8 @@ def converter(item, forcar=False):
             notas.append('Data de assinatura extraída do título do ato no SIA.')
     pub = iso(c['data_pub'])
     rot = ROTULO.get(pref, pref)
-    titulo = f'{rot} nº {num}, de {data_extenso(data)}' if data else f'{rot} nº {num}/{ano}'
+    num_titulo = formatar_numero(num)
+    titulo = f'{rot} nº {num_titulo}, de {data_extenso(data)}' if data else f'{rot} nº {num_titulo}/{ano}'
     # ementa: a do texto (linha após o título) ou a do campo Ementa do SIA
     pub_txt = ''
     mpub = re.match(r'^\(?\s*(D\.?\s?O\.?\s?E|DOE|Data\s+DIOE|Publicad|Publicação|Diário Oficial)[^)]*\)?\.?\s*', d['ementa_txt'], re.I)
@@ -845,7 +848,7 @@ def converter(item, forcar=False):
         situacao = 'revogada'
         rev.append('título da ficha marcado como revogado, sem identificação do revogador')
 
-    cabecalho = ['---', f'norma: {rot} nº {num}/{ano}', f'arquivo: {arquivo}', f'tipo: {TIPO.get(pref, "portaria")}',
+    cabecalho = ['---', f'norma: {rot} nº {num_titulo}/{ano}', f'arquivo: {arquivo}', f'tipo: {TIPO.get(pref, "portaria")}',
                  *(['esfera: federal'] if pref in FEDERAL else ['esfera: estadual', 'uf: PR']), f'numero: {num}', f'ano: {ano}']
     if data:
         cabecalho.append(f'data_assinatura: {data}')

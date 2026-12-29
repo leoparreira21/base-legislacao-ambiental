@@ -1,5 +1,5 @@
 ---
-norma: Portaria IAT nº 1056/2026
+norma: Portaria IAT nº 1.056/2026
 arquivo: portaria-iat-1056-2026
 tipo: portaria
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [educacao-ambiental, unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=8611); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Portaria IAT nº 1056, de 12 de novembro de 2026 {#portaria-iat-1056-2026}
+# Portaria IAT nº 1.056, de 12 de novembro de 2026 {#portaria-iat-1056-2026}
 
 > **Ementa (síntese editorial):** Designa pontos focais dos escritórios regionais para atuação junto à Diretoria do Patrimônio Natural e ao Núcleo de Educação Ambiental.
 

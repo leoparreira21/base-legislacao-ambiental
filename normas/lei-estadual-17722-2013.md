@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 17722/2013
+norma: Lei Estadual nº 17.722/2013
 arquivo: lei-estadual-17722-2013
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [asfalto, reciclagem, pneu]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=107218), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 17722, de 15 de outubro de 2013 {#lei-estadual-17722-2013}
+# Lei Estadual nº 17.722, de 15 de outubro de 2013 {#lei-estadual-17722-2013}
 
 > **Ementa:** Dispõe sobre a utilização de massa asfáltica produzida com borracha de pneumáticos inservíveis provenientes de reciclagem.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 2924/2004
+norma: Decreto Estadual nº 2.924/2004
 arquivo: decreto-estadual-2924-2004
 tipo: decreto
 esfera: estadual
@@ -21,7 +21,7 @@ tags: [bacia-hidrografica, recursos-hidricos]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=404); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 2924, de 5 de maio de 2004 {#decreto-estadual-2924-2004}
+# Decreto Estadual nº 2.924, de 5 de maio de 2004 {#decreto-estadual-2924-2004}
 
 > **Ementa (cadastro do SIA):** Institui o Comitê da Bacia do Paraná III e designa seus integrantes.
 

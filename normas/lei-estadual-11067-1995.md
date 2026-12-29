@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 11067/1995
+norma: Lei Estadual nº 11.067/1995
 arquivo: lei-estadual-11067-1995
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [fauna, especie-ameacada]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=5082), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 11067, de 17 de fevereiro de 1995 {#lei-estadual-11067-1995}
+# Lei Estadual nº 11.067, de 17 de fevereiro de 1995 {#lei-estadual-11067-1995}
 
 > **Ementa:** Dispõe que ficam proibidas, no Estado do Paraná, a utilização, perseguição, destruição, caça, apanha, coleta ou captura de exemplares da fauna ameaçada de extinção, bem como a remoção, comércio de espécies, produtos e objetos que impliquem nas atividades proibidas, conforme especifica.
 

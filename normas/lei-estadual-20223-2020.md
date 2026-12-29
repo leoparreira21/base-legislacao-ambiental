@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 20223/2020
+norma: Lei Estadual nº 20.223/2020
 arquivo: lei-estadual-20223-2020
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [mata-atlantica, vegetacao-nativa, manejo-florestal, plantio-florestal, pr
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=234750), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 20223, de 26 de maio de 2020 {#lei-estadual-20223-2020}
+# Lei Estadual nº 20.223, de 26 de maio de 2020 {#lei-estadual-20223-2020}
 
 > **Ementa:** Estabelece regras de estímulo, plantio e exploração da espécie Araucaria angustifolia, e adota demais providências.
 

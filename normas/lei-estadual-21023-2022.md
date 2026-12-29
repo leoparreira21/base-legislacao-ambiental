@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 21023/2022
+norma: Lei Estadual nº 21.023/2022
 arquivo: lei-estadual-21023-2022
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [fundicao, residuo-industrial, gerador, licenciamento-ambiental]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=264046), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 21023, de 2 de maio de 2022 {#lei-estadual-21023-2022}
+# Lei Estadual nº 21.023, de 2 de maio de 2022 {#lei-estadual-21023-2022}
 
 > **Ementa:** Dispõe sobre a utilização de Areia Descartada de Fundição.
 

@@ -1,5 +1,5 @@
 ---
-norma: Decreto Estadual nº 3446/1997
+norma: Decreto Estadual nº 3.446/1997
 arquivo: decreto-estadual-3446-1997
 tipo: decreto
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [comunidade-tradicional, faxinal, unidade-conservacao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=451); texto digitado no sistema, não é a publicação oficial"
 ---
 
-# Decreto Estadual nº 3446, de 25 de julho de 1997 {#decreto-estadual-3446-1997}
+# Decreto Estadual nº 3.446, de 25 de julho de 1997 {#decreto-estadual-3446-1997}
 
 > **Ementa:** SÚMULA: Cria as Áreas Especiais de Uso Regulamentado - ARESUR no Estado do Paraná e dá outras providências.
 

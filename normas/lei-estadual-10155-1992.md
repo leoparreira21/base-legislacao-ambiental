@@ -1,5 +1,5 @@
 ---
-norma: Lei Estadual nº 10155/1992
+norma: Lei Estadual nº 10.155/1992
 arquivo: lei-estadual-10155-1992
 tipo: lei
 esfera: estadual
@@ -22,7 +22,7 @@ tags: [reposicao-florestal, materia-prima-florestal, floresta-plantada]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=6349), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 
-# Lei Estadual nº 10155, de 1º de dezembro de 1992 {#lei-estadual-10155-1992}
+# Lei Estadual nº 10.155, de 1º de dezembro de 1992 {#lei-estadual-10155-1992}
 
 > **Ementa:** Dispõe que as pessoas físicas ou jurídicas que utilizem economicamente matéria-prima florestal nos termos dos arts. 20 e 21 da [[lei-federal-4771-1965|Lei nº 4.771/65]], são obrigadas à sua reposição, conforme especifica e adota outras providências.
 
