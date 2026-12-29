@@ -148,7 +148,7 @@ class Conversor:
 RE_LINHA_TABELA = re.compile(r'_tab\d+(_lin\d+[a-z-]*)$')
 RE_CAB_TABELA = re.compile(r'(_tab\d+)_cab$')
 RE_OBS_TABELA = re.compile(r'(_tab\d+)_obs\d*$')
-RE_CHAVE = re.compile(r'^([^:\[\]]{1,140}?):(?:\s+|(?=$))(.*)$', re.S)
+RE_CHAVE = re.compile(r'^([^:\[\]]{1,256}?):(?:\s+|(?=$))(.*)$', re.S)
 
 
 def dividir_celulas(texto, sep=r' \| '):
@@ -615,7 +615,11 @@ def render_tabela(linhas, prof):
                 tds = ''.join(f'<td{ida}{f" rowspan={chr(34)}{rs}{chr(34)}" if rs > 1 else ""}>{v}</td>'
                               for ida, v, rs in r['celulas'] if rs)
                 linhas_html.append(f'<tr{r["attrs"]}>{tds}</tr>')
-    return f'<div class="tabela"{id_tabela}><table><tbody>' + ''.join(linhas_html) + '</tbody></table></div>' + ''.join(depois)
+    # Cabeçalhos extensos em matrizes de cinco ou mais colunas precisam de largura
+    # legível; o contêiner .tabela mantém a rolagem horizontal em visores estreitos.
+    larga = any(len(b['colunas']) >= 5 and any(len(ch) > 140 for ch in b['colunas']) for b in blocos)
+    estilo = ' style="min-width:960px"' if larga else ''
+    return f'<div class="tabela"{id_tabela}><table{estilo}><tbody>' + ''.join(linhas_html) + '</tbody></table></div>' + ''.join(depois)
 
 
 def render_conteudo_sec(conteudo):
