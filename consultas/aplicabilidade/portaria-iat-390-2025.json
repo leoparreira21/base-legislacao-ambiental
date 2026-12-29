@@ -4,20 +4,33 @@
   "norma_sha256": "8bc5877cd44ef1e064939e92825a1c9832798876d66516d5620899192b7ec7ef",
   "data_leitura": "2026-12-29",
   "papel": "ato_interno",
-  "resumo": "Designa servidores e organiza uma Câmara Técnica do IAT para apoiar a análise, vistoria, fiscalização e deliberação de processos de combustíveis; não cria obrigação técnica nova para o empreendedor.",
+  "resumo": "Ato interno do IAT: designa Câmara Técnica e servidores regionais para regularização, renovação, vistoria e fiscalização de postos, pontos de abastecimento, TRR, postos flutuantes e distribuidoras; estudos de áreas contaminadas avaliados por técnicos designados, com apoio em caso complexo ou falta de habilitação. Não cria exigência técnica do empreendimento.",
   "territorio": "Paraná",
   "atividades": [
-    "processos de licenciamento e fiscalização de combustíveis"
+    "tramitação interna de processos de combustíveis",
+    "avaliação interna de estudos de áreas contaminadas"
   ],
   "sinais": [
-    "nomeação de servidores",
-    "processo de combustíveis encaminhado à câmara técnica"
+    "processo de RLO/LOR ou LAS de combustíveis submetido à regional",
+    "estudo GAC ou pedido de suporte técnico ao coordenador"
   ],
   "aplicacoes": [],
   "nao_se_aplica": [
-    "A simples existência de um posto ou processo não transforma os servidores designados em obrigação técnica do empreendimento; a Portaria apenas organiza a Câmara Técnica (arts. 1º a 4º)."
+    "Mera existência de posto, renovação, tanque, vazamento ou estudo não cria requisito técnico por esta portaria: arts.1–4 distribuem atribuições internas.",
+    "Art.2 parágrafo único: avaliação obrigatória por técnico regional da Câmara de GAC e apoio DIGET/GEGE/DGE se falta de habilitado ou complexidade; não é licença, estudo adicional ou sanção ao empreendedor."
   ],
-  "relacoes": [],
+  "relacoes": [
+    {
+      "norma": "portaria-iat-378-2024",
+      "tipo": "substitui",
+      "motivo": "Revogação expressa art.5."
+    },
+    {
+      "norma": "resolucao-cema-129-2023",
+      "tipo": "complementa",
+      "motivo": "Art.2 III remete a normas do gerenciamento de áreas contaminadas para avaliação técnica interna."
+    }
+  ],
   "artigos_sem_efeito_no_caso": [
     "art1",
     "art2",
@@ -26,6 +39,7 @@
     "art5"
   ],
   "duvidas": [
-    "O texto não permite concluir que a composição da Câmara substitua a competência formal do órgão licenciador."
+    "Art.1 designação da Câmara; art.2 supervisão/avaliação obrigatória interna; art.3 servidores regionais e apoio; art.4 solicitação ao coordenador; art.5 vigência/revogação. Todos sem exigência técnica ao empreendedor.",
+    "O art.2 III menciona SEDEST 003/2020 ou substitutas; base atribui vigência/revogação em norma própria. Não interpretar a Portaria como revalidação de norma revogada, ou mudança da modalidade competente."
   ]
 }

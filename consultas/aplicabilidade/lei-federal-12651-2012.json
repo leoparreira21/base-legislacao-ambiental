@@ -4,178 +4,1059 @@
   "norma_sha256": "17d1925a018e99ea8a58a3c5f8cd67840966f05d58607223f55480cfff33d3e4",
   "data_leitura": "2026-12-29",
   "papel": "exigencia_direta",
-  "resumo": "Aplica-se a imóveis rurais e intervenções em vegetação, APP e Reserva Legal no Paraná. Exige preservar, recompor ou regularizar áreas protegidas, manter CAR e observar autorizações e limites para uso do solo e da vegetação.",
+  "resumo": "Intervenção, obra, supressão, exploração de vegetação nativa ou uso do solo em APP, Reserva Legal e imóvel rural no Paraná. Delimita áreas protegidas, autorizações, manejo e origem florestal, CAR, recomposição/regularização histórica, compensação e regimes especiais urbanos/rurais. APP existe mesmo sem vegetação.",
   "territorio": "Paraná",
   "atividades": [
-    "empreendimento ou intervenção em imóvel rural",
-    "supressão ou uso de vegetação nativa"
+    "obra ou atividade próxima de rio/córrego/lago/nascente, manguezal/restinga/vereda",
+    "supressão de vegetação nativa e uso alternativo do solo",
+    "imóvel rural, parcelamento rural ou expansão urbana",
+    "manejo florestal/indústria de madeira/carvão, transporte/comércio e motosserra",
+    "aquicultura, reservatório energético ou abastecimento público",
+    "Reurb de núcleo urbano informal",
+    "queima de vegetação",
+    "carcinicultura ou salina costeira"
   ],
   "sinais": [
-    "curso d’água, nascente, APP ou Reserva Legal",
-    "CAR, PRA ou pedido de supressão",
-    "imóvel rural com área consolidada"
+    "curso natural perene/intermitente ou efêmero e largura da calha do leito regular",
+    "nascente, olho d'água, lago natural ou reservatório barrado/artificial escavado",
+    "encosta íngreme, topo de morro, vereda, manguezal/restinga",
+    "CAR, mapa RL/APP, módulo fiscal, data ocupação/supressão em 22/07/2008",
+    "autorização florestal/PMFS/DOF/CTF, plano de recomposição",
+    "vegetação nativa, espécie ameaçada/migratória, área abandonada, uso de fogo",
+    "zoneamento municipal, Reurb-S/E e classe de área urbana consolidada"
   ],
   "aplicacoes": [
     {
-      "aspecto": "outro",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 1, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "#incluido Esta Lei estabelece normas gerais sobre a proteção da vegetação, áreas de Preservação Permanente e as áreas de Reserva Legal; a exploração florestal, o suprimento de matéria-prima florestal, o controle da origem dos produtos florestais e o controle e prevenção dos incêndios florestais, e p",
+      "aspecto": "app_vegetacao",
+      "quando": "Compra, transferência de posse ou exploração de imóvel rural com passivo de vegetação",
+      "exige": "Obrigações ambientais de natureza real transmitem-se ao sucessor; uso contrário à lei é irregular e sujeita a responsabilidades/sanções.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [],
       "dispositivos": [
-        "art1-a_cpt"
+        "art2_par2",
+        "art2_par1"
       ],
-      "trecho": "#incluido Esta Lei estabelece normas gerais sobre a proteção da vegetação, áreas de Preservação Permanente e as áreas de Reserva Legal; a exploração florestal, o suprimento de matéria-prima florestal, o controle da orige"
-    },
-    {
-      "aspecto": "outro",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 2, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "As florestas existentes no território nacional e as demais formas de vegetação nativa, reconhecidas de utilidade às terras que revestem, são bens de interesse comum a todos os habitantes do País, exercendo-se os direitos de propriedade com as limitações que a legislação em geral e especialmente esta",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art2_cpt"
-      ],
-      "trecho": "As florestas existentes no território nacional e as demais formas de vegetação nativa, reconhecidas de utilidade às terras que revestem, são bens de interesse comum a todos os habitantes do País, exercendo-se os direitos"
-    },
-    {
-      "aspecto": "outro",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 3, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Para os efeitos desta Lei, entende-se por:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art3_cpt"
-      ],
-      "trecho": "Para os efeitos desta Lei, entende-se por:"
+      "trecho": "As obrigações previstas nesta Lei têm natureza real e são transmitidas ao sucessor, de qualquer natureza, no caso de transferência de domínio ou posse do imóvel rural."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Há curso d’água, nascente, lago, vereda, encosta, restinga, manguezal ou outra feição listada no imóvel.",
-      "exige": "Considera-se Área de Preservação Permanente, em zonas rurais ou urbanas, para os efeitos desta Lei:",
+      "quando": "Imóvel com margem, nascente, Reserva Legal ou alegação de ocupação rural antiga",
+      "exige": "APP pode existir sem vegetação; RL é área dentro de imóvel rural; rural consolidada exige ocupação anterior a 22/07/2008 com edificações/benfeitorias/atividade agrossilvipastoril, inclusive pousio até 5 anos.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Características físicas e prova de data/uso"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc2",
+        "art3_cpt_inc3",
+        "art3_cpt_inc4",
+        "art3_cpt_inc19",
+        "art3_cpt_inc24"
+      ],
+      "trecho": "Área de Preservação Permanente - APP: área protegida, coberta ou não por vegetação nativa, com a função ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica e a biodiversidade, facilitar o fluxo gênico de fauna e flora,"
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Obra em margem urbana onde se alega área urbana consolidada",
+      "exige": "Verificar perímetro/zona urbana por lei, viário implantado, quadras/lotes predominantemente edificados, uso urbano e pelo menos dois equipamentos: drenagem, esgoto, água potável, energia/iluminação ou limpeza/coleta/manejo resíduos.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Plano diretor/lei e infraestrutura efetivamente instalada"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc26_alia",
+        "art3_cpt_inc26_alib",
+        "art3_cpt_inc26_alic",
+        "art3_cpt_inc26_alid",
+        "art3_cpt_inc26_alie",
+        "art3_cpt_inc26_alie_ite1",
+        "art3_cpt_inc26_alie_ite2",
+        "art3_cpt_inc26_alie_ite3",
+        "art3_cpt_inc26_alie_ite4",
+        "art3_cpt_inc26_alie_ite5"
+      ],
+      "trecho": "estar incluída no perímetro urbano ou em zona urbana pelo plano diretor ou por lei municipal específica;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Intervenção em APP alegando utilidade pública por segurança nacional, proteção sanitária, defesa civil ou melhoria comprovada de função ambiental",
+      "exige": "Comprovar hipótese legal; outras atividades similares exigem ato federal, motivação e inexistência de alternativa técnica/locacional. Não presume autorização.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Hipótese, alternativa e autorização"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc8_alia",
+        "art3_cpt_inc8_alic",
+        "art3_cpt_inc8_alid",
+        "art3_cpt_inc8_alie",
+        "art8_cpt"
+      ],
+      "trecho": "as atividades de segurança nacional e proteção sanitária;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Infraestrutura de serviço público de transporte, sistema viário, saneamento, energia, telecomunicações, radiodifusão ou mineração em APP",
+      "exige": "Avaliar utilidade pública do art.3 VIII b; areia, argila, saibro e cascalho excluídos dessa mineração; expressões gestão de resíduos e competições esportivas têm nota de inconstitucionalidade na base.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Natureza da obra, alternativas e autorização"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc8_alib",
+        "art8_cpt"
+      ],
+      "trecho": "as obras de infraestrutura destinadas às concessões e aos serviços públicos de transporte, sistema viário, inclusive aquele necessário aos parcelamentos de solo urbano aprovados pelos Municípios, saneamento,"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Intervenção em APP indispensável à proteção da vegetação nativa, como prevenção/combate de fogo, controle da erosão, invasoras ou proteção de plantio nativo",
+      "exige": "Pode caracterizar interesse social, sujeita à demonstração de imprescindibilidade e autorização quando exigível.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Necessidade e finalidade ambiental"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc9_alia",
+        "art8_cpt"
+      ],
+      "trecho": "as atividades imprescindíveis à proteção da integridade da vegetação nativa, tais como prevenção, combate e controle do fogo, controle da erosão, erradicação de invasoras e proteção de plantios com espécies nativas;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Exploração agroflorestal sustentável em APP de pequena propriedade/posse familiar ou povos/comunidades tradicionais",
+      "exige": "Interesse social somente sem descaracterizar cobertura vegetal nem prejudicar sua função ambiental.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Beneficiário, método e cobertura"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc9_alib",
+        "art8_cpt"
+      ],
+      "trecho": "a exploração agroflorestal sustentável praticada na pequena propriedade ou posse rural familiar ou por povos e comunidades tradicionais, desde que não descaracterize a cobertura vegetal existente e não prejudique a função ambiental da área;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Infraestrutura pública ao ar livre para esporte, lazer, educação ou cultura em APP de área urbana/rural consolidada",
+      "exige": "Pode enquadrar como interesse social observadas condições legais; não equivale a toda instalação esportiva privada.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Caráter público e consolidação"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc9_alic",
+        "art8_cpt"
+      ],
+      "trecho": "a implantação de infraestrutura pública destinada a esportes, lazer e atividades educacionais e culturais ao ar livre em áreas urbanas e rurais consolidadas, observadas as condições estabelecidas nesta Lei;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Regularização fundiária de assentamento urbano consolidado predominantemente de baixa renda em APP",
+      "exige": "Hipótese de interesse social, sujeito às condições legais e Reurb-S aplicável (art.64). Não basta projeto habitacional futuro.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Assentamento, consolidação e baixa renda"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc9_alid",
+        "art64_cpt",
+        "art8_cpt"
+      ],
+      "trecho": "a regularização fundiária de assentamentos humanos ocupados predominantemente por população de baixa renda em áreas urbanas consolidadas, observadas as condições estabelecidas na Lei nº 11.977, de 7 de julho de 2009;"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Instalações em APP de captação e condução de água ou efluentes tratados cujo recurso hídrico é essencial ao projeto",
+      "exige": "Pode caracterizar interesse social; demonstrar essencialidade e autorizações aplicáveis.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Essencialidade e características"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc9_alie",
+        "art8_cpt"
+      ],
+      "trecho": "implantação de instalações necessárias à captação e condução de água e de efluentes tratados para projetos cujos recursos hídricos são partes integrantes e essenciais da atividade;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Pesquisa ou extração de areia, argila, saibro ou cascalho em APP",
+      "exige": "Interesse social se outorgada pela autoridade competente, não hipótese de utilidade pública mineração do inciso VIII b.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Título da autoridade competente e autorização ambiental"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc9_alif",
+        "art8_cpt"
+      ],
+      "trecho": "as atividades de pesquisa e extração de areia, argila, saibro e cascalho, outorgadas pela autoridade competente;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Outra atividade não listada alegadamente similar ao interesse social em APP",
+      "exige": "Exige definição por ato do Executivo federal, caracterização/motivação em procedimento próprio e inexistência de alternativa técnica/locacional.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Ato específico e alternativas"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc9_alig",
+        "art8_cpt"
+      ],
+      "trecho": "outras atividades similares devidamente caracterizadas e motivadas em procedimento administrativo próprio, quando inexistir alternativa técnica e locacional à atividade proposta, definidas em ato do Chefe do Poder Executivo federal;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Pequena via interna, ponte ou pontilhão em APP necessário para atravessar curso de água, acesso a água ou retirada de produtos de manejo agroflorestal sustentável",
+      "exige": "Pode ser baixo impacto apenas na finalidade/escala prevista; verificar autorização ou declaração específica.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Necessidade, porte e finalidade"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc10_alia",
+        "art8_cpt"
+      ],
+      "trecho": "abertura de pequenas vias de acesso interno e suas pontes e pontilhões, quando necessárias à travessia de um curso d'água, ao acesso de pessoas e animais para a obtenção de água ou à retirada de produtos oriundos das atividades de manejo"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Instalação em APP necessária à captação/condução de água ou efluentes tratados",
+      "exige": "Baixo impacto quando comprovada outorga de direito de uso se couber, sem dispensar análise da intervenção.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Outorga quando couber"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc10_alib",
+        "art8_cpt"
+      ],
+      "trecho": "implantação de instalações necessárias à captação e condução de água e efluentes tratados, desde que comprovada a outorga do direito de uso da água, quando couber;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Implantação de trilha para ecoturismo em APP",
+      "exige": "Prevista como baixo impacto; conferir condições ambientais e autorização/declaração aplicável.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Atividade efetiva"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc10_alic",
+        "art8_cpt"
+      ],
+      "trecho": "implantação de trilhas para o desenvolvimento do ecoturismo;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Rampa de lançamento de barcos ou pequeno ancoradouro em APP",
+      "exige": "Previsto baixo impacto; verificar dimensão e autorização/declaração aplicável, não estender a marina de grande porte.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Porte e finalidade"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc10_alid",
+        "art8_cpt"
+      ],
+      "trecho": "construção de rampa de lançamento de barcos e pequeno ancoradouro;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Moradia rural de agricultor familiar, quilombola ou população extrativista/tradicional em APP com água por esforço próprio dos moradores",
+      "exige": "Hipótese de baixo impacto restrita aos beneficiários e condição de abastecimento; verificar autorização/declaração aplicável.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Beneficiário, rural e água"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc10_alie",
+        "art8_cpt"
+      ],
+      "trecho": "construção de moradia de agricultores familiares, remanescentes de comunidades quilombolas e outras populações extrativistas e tradicionais em áreas rurais, onde o abastecimento de água se dê pelo esforço próprio dos moradores;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Construção/manutenção de cerca na propriedade em APP",
+      "exige": "Hipótese de baixo impacto; sujeita à regra de intervenção correspondente.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art3_cpt_inc10_alif",
+        "art8_cpt"
+      ],
+      "trecho": "construção e manutenção de cercas na propriedade;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Pesquisa científica relativa a recursos ambientais em APP",
+      "exige": "Baixo impacto, respeitar demais requisitos legais; art.52 exclui alínea g da declaração simplificada familiar.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Pesquisa e requisitos"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc10_alig",
+        "art8_cpt"
+      ],
+      "trecho": "pesquisa científica relativa a recursos ambientais, respeitados outros requisitos previstos na legislação aplicável;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Coleta de sementes, castanhas, frutos e outros não madeireiros em APP para subsistência/produção de mudas",
+      "exige": "Baixo impacto respeitada legislação de acesso a recursos genéticos.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Finalidade e espécie"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc10_alih",
+        "art8_cpt"
+      ],
+      "trecho": "coleta de produtos não madeireiros para fins de subsistência e produção de mudas, como sementes, castanhas e frutos, respeitada a legislação específica de acesso a recursos genéticos;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Plantio em APP de espécies nativas produtoras de frutos, sementes, castanhas ou outros produtos vegetais",
+      "exige": "Baixo impacto apenas sem suprimir vegetação existente nem prejudicar função ambiental.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Espécies e cobertura existente"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc10_alii",
+        "art8_cpt"
+      ],
+      "trecho": "plantio de espécies nativas produtoras de frutos, sementes, castanhas e outros produtos vegetais, desde que não implique supressão da vegetação existente nem prejudique a função ambiental da área;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Exploração agroflorestal/manejo sustentável comunitário ou familiar em APP, inclusive não madeireiros",
+      "exige": "Baixo impacto se não descaracterizar cobertura nativa nem prejudicar função ambiental.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Beneficiário, práticas e vegetação"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc10_alij",
+        "art8_cpt"
+      ],
+      "trecho": "exploração agroflorestal e manejo florestal sustentável, comunitário e familiar, incluindo a extração de produtos florestais não madeireiros, desde que não descaracterizem a cobertura vegetal nativa existente nem prejudiquem a função ambiental da"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Projeto de recompor nativa no entorno de nascentes ou outras áreas degradadas",
+      "exige": "Atividade de baixo impacto conforme norma expedida por órgão Sisnama.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Norma específica e finalidade de recomposição"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc10_alij-a",
+        "art8_cpt"
+      ],
+      "trecho": "atividades com o objetivo de recompor a vegetação nativa no entorno de nascentes ou outras áreas degradadas, conforme norma expedida pelo órgão competente do Sistema Nacional do Meio Ambiente (Sisnama);"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Outra intervenção não expressamente listada alegada como eventual/baixo impacto em APP",
+      "exige": "Necessita reconhecimento em ato CONAMA ou Conselho Estadual de Meio Ambiente, não presumir pelo tamanho.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Ato de reconhecimento"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc10_alik",
+        "art8_cpt"
+      ],
+      "trecho": "outras ações ou atividades similares, reconhecidas como eventuais e de baixo impacto ambiental em ato do Conselho Nacional do Meio Ambiente - CONAMA ou dos Conselhos Estaduais de Meio Ambiente;"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Imóvel explorado por trabalho pessoal familiar ou imóvel até 4 módulos com atividade agrossilvipastoril, ou terra de povos/comunidades tradicionais em uso coletivo",
+      "exige": "Avaliar regime especial dos imóveis do art.3 V; base anota inconstitucionalidade das expressões demarcadas/tituladas no parágrafo único.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Área, atividade familiar e situação territorial"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc5",
+        "art3_par1u"
+      ],
+      "trecho": "pequena propriedade ou posse rural familiar: aquela explorada mediante o trabalho pessoal do agricultor familiar e empreendedor familiar rural, incluindo os assentamentos e projetos de reforma agrária, e que atenda ao disposto no art."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Rio, córrego ou outro curso d'água natural perene ou intermitente com largura inferior a 10 m, em área rural ou urbana",
+      "exige": "Regra geral APP mínima de 30 m a partir da borda da calha do leito regular; excluído curso efêmero deste inciso. Não confundir com regime consolidado ou faixa municipal do §10.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Natural/perene/intermitente, largura, borda do leito e eventual regime específico"
       ],
       "dispositivos": [
-        "art4_cpt"
+        "art4_cpt_inc1_alia",
+        "art4_cpt_inc1",
+        "art8_cpt"
       ],
-      "trecho": "Considera-se Área de Preservação Permanente, em zonas rurais ou urbanas, para os efeitos desta Lei:"
+      "trecho": "30 (trinta) metros, para os cursos d'água de menos de 10 (dez) metros de largura;"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 5, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "#redacao-alterada Na implantação de reservatório d'água artificial destinado a geração de energia ou abastecimento público, é obrigatória a aquisição, desapropriação ou instituição de servidão administrativa pelo empreendedor das Áreas de Preservação Permanente criadas em seu entorno, conforme estab",
+      "quando": "Curso d'água natural perene/intermitente de 10 a 50 m de largura",
+      "exige": "Regra geral faixa marginal mínima de 50 m da borda da calha do leito regular.",
       "fase": [
         "LP",
         "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Largura e eventual regime específico"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc1_alib",
+        "art4_cpt_inc1",
+        "art8_cpt"
+      ],
+      "trecho": "50 (cinquenta) metros, para os cursos d'água que tenham de 10 (dez) a 50 (cinquenta) metros de largura;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Curso d'água natural perene/intermitente de 50 a 200 m de largura",
+      "exige": "Regra geral faixa marginal mínima de 100 m da borda da calha do leito regular. Limite de 50 m aparece também na alínea b, conferir caso de fronteira.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Largura e regime especial"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc1_alic",
+        "art4_cpt_inc1",
+        "art8_cpt"
+      ],
+      "trecho": "100 (cem) metros, para os cursos d'água que tenham de 50 (cinquenta) a 200 (duzentos) metros de largura;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Curso d'água natural perene/intermitente de 200 a 600 m de largura",
+      "exige": "Regra geral faixa marginal mínima de 200 m, da borda da calha do leito regular. Limite de 200 m aparece também na alínea c.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Largura e regime especial"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc1_alid",
+        "art4_cpt_inc1",
+        "art8_cpt"
+      ],
+      "trecho": "200 (duzentos) metros, para os cursos d'água que tenham de 200 (duzentos) a 600 (seiscentos) metros de largura;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Curso d'água natural perene/intermitente com largura superior a 600 m",
+      "exige": "Regra geral APP mínima de 500 m, da borda da calha do leito regular.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Largura e regime especial"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc1_alie",
+        "art4_cpt_inc1",
+        "art8_cpt"
+      ],
+      "trecho": "500 (quinhentos) metros, para os cursos d'água que tenham largura superior a 600 (seiscentos) metros;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Lago ou lagoa natural com superfície a partir de 1 hectare",
+      "exige": "APP rural 100 m, rural até 20 ha 50 m, urbana 30 m; abaixo de 1 ha há regra específica do §4.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Zona e área superficial"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc2_alia",
+        "art4_cpt_inc2_alib",
+        "art4_par4",
+        "art8_cpt"
+      ],
+      "trecho": "100 (cem) metros, em zonas rurais, exceto para o corpo d'água com até 20 (vinte) hectares de superfície, cuja faixa marginal será de 50 (cinquenta) metros;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Reservatório artificial criado por barramento ou represamento de curso natural",
+      "exige": "APP conforme faixa da licença ambiental, observados arts.5, 62 e §4 quando cabíveis. Reservatório sem barramento/represamento natural não exige APP por este inciso.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Origem do reservatório, área, licença e finalidade/data"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc3",
+        "art4_par1",
+        "art8_cpt"
+      ],
+      "trecho": "as áreas no entorno dos reservatórios d'água artificiais, decorrentes de barramento ou represamento de cursos d'água naturais, na faixa definida na licença ambiental do empreendimento;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Afloramento natural de água: nascente ou olho d'água perene",
+      "exige": "Regra textual de raio mínimo 50 m, qualquer topografia; base remete à ADC/ADI e não resolve interpretação sobre afloramento intermitente. Não dispensar sem verificar.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Perenidade, localização e regime jurídico aplicável"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc4",
+        "art3_cpt_inc17",
+        "art3_cpt_inc18",
+        "art8_cpt"
+      ],
+      "trecho": "as áreas no entorno das nascentes e dos olhos d'água perenes, qualquer que seja sua situação topográfica, no raio mínimo de 50 (cinquenta) metros; (Vide ADC 42/2016 e ADIN nº 4.903/2013)"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Encosta com declividade superior a 45° (maior que 100% na linha de maior declive)",
+      "exige": "Área protegida como APP.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Declividade medida"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc5",
+        "art8_cpt"
+      ],
+      "trecho": "as encostas ou partes destas com declividade superior a 45°, equivalente a 100% (cem por cento) na linha de maior declive;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Restinga fixadora de duna/estabilizadora de mangue ou manguezal no litoral",
+      "exige": "Restinga nessas funções e manguezal em toda extensão são APP.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Fitofisionomia e função"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc6",
+        "art4_cpt_inc7",
+        "art8_cpt"
+      ],
+      "trecho": "as restingas, como fixadoras de dunas ou estabilizadoras de mangues;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Borda de tabuleiro/chapada na ruptura de relevo",
+      "exige": "APP em faixa horizontal mínima de 100 m.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Geomorfologia e linha de ruptura"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc8",
+        "art8_cpt"
+      ],
+      "trecho": "as bordas dos tabuleiros ou chapadas, até a linha de ruptura do relevo, em faixa nunca inferior a 100 (cem) metros em projeções horizontais;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Topo de morro, monte, montanha ou serra com altura mínima 100 m e inclinação média maior que 25°",
+      "exige": "APP a partir da curva de nível de 2/3 da altura mínima em relação à base definida pela planície/espelho adjacente ou ponto de sela mais próximo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Altura, inclinação média, base e curvas"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc9",
+        "art8_cpt"
+      ],
+      "trecho": "no topo de morros, montes, montanhas e serras, com altura mínima de 100 (cem) metros e inclinação média maior que 25°, as áreas delimitadas a partir da curva de nível correspondente a 2/3 (dois terços) da altura mínima da elevação sempre em relação"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Área acima de 1.800 m de altitude",
+      "exige": "APP independentemente da vegetação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Altitude"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc10",
+        "art8_cpt"
+      ],
+      "trecho": "as áreas em altitude superior a 1.800 (mil e oitocentos) metros, qualquer que seja a vegetação;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Vereda com espaço permanentemente brejoso/encharcado",
+      "exige": "Faixa marginal mínima horizontal de 50 m a partir desse espaço.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Identificação da vereda e limite brejoso"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc11",
+        "art8_cpt"
+      ],
+      "trecho": "em veredas, a faixa marginal, em projeção horizontal, com largura mínima de 50 (cinquenta) metros, a partir do espaço permanentemente brejoso e encharcado."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Acumulação natural ou artificial de água com superfície inferior a 1 ha",
+      "exige": "Dispensada faixa prevista nos incisos II e III; nova supressão de vegetação nativa vedada salvo autorização. Não elimina outras APPs.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Área superficial, outras feições e eventual autorização"
+      ],
+      "dispositivos": [
+        "art4_par4"
+      ],
+      "trecho": "Nas acumulações naturais ou artificiais de água com superfície inferior a 1 (um) hectare, fica dispensada a reserva da faixa de proteção prevista nos incisos II e III do caput, vedada nova supressão de áreas de vegetação nativa, salvo autorização do"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Pequena propriedade/posse rural familiar planta cultura temporária e sazonal de vazante de ciclo curto na faixa exposta de rio/lago",
+      "exige": "Admitido sem nova supressão nativa, conservando qualidade da água/solo e protegendo fauna silvestre.",
+      "fase": [
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Finalidade, área familiar e espécie/uso"
+      ],
+      "dispositivos": [
+        "art4_par5"
+      ],
+      "trecho": "É admitido, para a pequena propriedade ou posse rural familiar, de que trata o inciso V do art. 3º desta Lei, o plantio de culturas temporárias e sazonais de vazante de ciclo curto na faixa de terra que fica exposta no período de vazante dos rios ou"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Aquicultura ou infraestrutura diretamente associada em APP marginal de rio ou lago, imóvel rural até 15 módulos fiscais",
+      "exige": "Admitida se práticas sustentáveis de solo/água conforme conselho estadual, plano de bacia/gestão, licença ambiental, CAR e sem nova supressão nativa.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Módulos, CAR, licença e plano"
+      ],
+      "dispositivos": [
+        "art4_par6",
+        "art4_par6_inc1",
+        "art4_par6_inc2",
+        "art4_par6_inc3",
+        "art4_par6_inc4",
+        "art4_par6_inc5"
+      ],
+      "trecho": "Nos imóveis rurais com até 15 (quinze) módulos fiscais, é admitida, nas áreas de que tratam os incisos I e II do caput deste artigo, a prática da aquicultura e a infraestrutura física diretamente a ela associada, desde que:"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Curso natural em área urbana consolidada e invocação de faixa marginal distinta por lei municipal",
+      "exige": "Lei municipal após ouvir conselhos pode fixar faixa diversa, vedando ocupação de áreas de risco, observando planos hídricos/bacia/drenagem/saneamento e hipóteses de intervenção do Código.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Caracterização urbana consolidada, lei local e risco"
+      ],
+      "dispositivos": [
+        "art4_par10",
+        "art4_par10_inc1",
+        "art4_par10_inc2",
+        "art4_par10_inc3"
+      ],
+      "trecho": "Em áreas urbanas consolidadas, ouvidos os conselhos estaduais, municipais ou distrital de meio ambiente, lei municipal ou distrital poderá definir faixas marginais distintas daquelas estabelecidas no inciso I do caput deste artigo, com regras que"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Implantação de reservatório artificial para geração de energia ou abastecimento público",
+      "exige": "Adquirir, desapropriar ou instituir servidão administrativa da APP criada conforme licença; rural 30–100 m, urbana 15–30 m. Ver art.62 para contratos antigos.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Finalidade, zona, datas e licença"
       ],
       "dispositivos": [
         "art5_cpt"
       ],
-      "trecho": "#redacao-alterada Na implantação de reservatório d'água artificial destinado a geração de energia ou abastecimento público, é obrigatória a aquisição, desapropriação ou instituição de servidão administrativa pelo empreen"
+      "trecho": "Na implantação de reservatório d'água artificial destinado a geração de energia ou abastecimento público, é obrigatória a aquisição, desapropriação ou instituição de servidão administrativa pelo empreendedor das Áreas de Preservação Permanente"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 6, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Consideram-se, ainda, de preservação permanente, quando declaradas de interesse social por ato do Chefe do Poder Executivo, as áreas cobertas com florestas ou outras formas de vegetação destinadas a uma ou mais das seguintes finalidades:",
+      "quando": "Empreendimento de reservatório para energia/abastecimento público",
+      "exige": "Elaborar PACUERA segundo TR, uso não superior a 10% da APP; licitado após lei, apresentar junto ao PBA e aprovar até iniciar operação; ausência não impede LI.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Data licitação e área de APP"
+      ],
+      "dispositivos": [
+        "art5_par1",
+        "art5_par2"
+      ],
+      "trecho": "Na implantação de reservatórios d'água artificiais de que trata o caput, o empreendedor, no âmbito do licenciamento ambiental, elaborará Plano Ambiental de Conservação e Uso do Entorno do Reservatório, em conformidade com termo de referência"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Área coberta por vegetação declarada de interesse social por ato do Executivo para erosão, inundação, restinga/vereda, várzea, espécies, sítio relevante, proteção viária, bem-estar ou áreas úmidas",
+      "exige": "Reconhecer APP também por ato declaratório, não apenas pela feição natural.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Ato e finalidade"
       ],
       "dispositivos": [
-        "art6_cpt"
+        "art6_cpt",
+        "art6_cpt_inc1",
+        "art6_cpt_inc2",
+        "art6_cpt_inc3",
+        "art6_cpt_inc4",
+        "art6_cpt_inc5",
+        "art6_cpt_inc6",
+        "art6_cpt_inc7",
+        "art6_cpt_inc9"
       ],
-      "trecho": "Consideram-se, ainda, de preservação permanente, quando declaradas de interesse social por ato do Chefe do Poder Executivo, as áreas cobertas com florestas ou outras formas de vegetação destinadas a uma ou mais das segui"
+      "trecho": "Consideram-se, ainda, de preservação permanente, quando declaradas de interesse social por ato do Chefe do Poder Executivo, as áreas cobertas com florestas ou outras formas de vegetação destinadas a uma ou mais das seguintes finalidades:"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 7, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A vegetação situada em Área de Preservação Permanente deverá ser mantida pelo proprietário da área, possuidor ou ocupante a qualquer título, pessoa física ou jurídica, de direito público ou privado.",
+      "quando": "Proprietário, possuidor ou ocupante de APP com vegetação preservada ou suprimida",
+      "exige": "Manter vegetação e recompor se suprimida, ressalvados usos legalmente autorizados; obrigação real transmitida ao sucessor.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art7_cpt"
+        "art7_cpt",
+        "art7_par1",
+        "art7_par2"
       ],
       "trecho": "A vegetação situada em Área de Preservação Permanente deverá ser mantida pelo proprietário da área, possuidor ou ocupante a qualquer título, pessoa física ou jurídica, de direito público ou privado."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 8, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A intervenção ou a supressão de vegetação nativa em Área de Preservação Permanente somente ocorrerá nas hipóteses de utilidade pública, de interesse social ou de baixo impacto ambiental previstas nesta Lei.",
+      "quando": "Supressão não autorizada de vegetação em APP após 22/07/2008 e recomposição pendente",
+      "exige": "Veda novas autorizações de supressão até cumprir recomposição.",
       "fase": [
         "LP",
         "LI",
-        "LO",
         "fiscalizacao"
       ],
-      "peso": "importante",
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art7_par3"
+      ],
+      "trecho": "No caso de supressão não autorizada de vegetação realizada após 22 de julho de 2008, é vedada a concessão de novas autorizações de supressão de vegetação enquanto não cumpridas as obrigações previstas no § 1º."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Proposta de obra, intervenção ou supressão vegetal em APP",
+      "exige": "Somente utilidade pública, interesse social ou baixo impacto legal; sem direito de regularizar futuras intervenções fora das hipóteses.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Hipótese e autorização"
       ],
       "dispositivos": [
-        "art8_cpt"
+        "art8_cpt",
+        "art8_par4"
       ],
       "trecho": "A intervenção ou a supressão de vegetação nativa em Área de Preservação Permanente somente ocorrerá nas hipóteses de utilidade pública, de interesse social ou de baixo impacto ambiental previstas nesta Lei."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 9, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "É permitido o acesso de pessoas e animais às Áreas de Preservação Permanente para obtenção de água e para realização de atividades de baixo impacto ambiental.",
+      "quando": "Supressão de vegetação nativa protetora de nascente, duna ou restinga",
+      "exige": "Só pode ser autorizada por utilidade pública.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art8_par1"
+      ],
+      "trecho": "A supressão de vegetação nativa protetora de nascentes, dunas e restingas somente poderá ser autorizada em caso de utilidade pública."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Manguezal com função ecológica comprometida e projeto habitacional/urbanização de regularização fundiária de interesse social em área urbana consolidada ocupada por baixa renda",
+      "exige": "Pode haver autorização excepcional de intervenção/supressão nas APPs de restinga/manguezal nas condições do artigo.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Função ecológica, Reurb e ocupação"
+      ],
+      "dispositivos": [
+        "art8_par2"
+      ],
+      "trecho": "A intervenção ou a supressão de vegetação nativa em Área de Preservação Permanente de que tratam os incisos VI e VII do caput do art."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Atividade urgente de segurança nacional ou obra de defesa civil para prevenção/mitigação de acidente em área urbana",
+      "exige": "Dispensa autorização ambiental específica da intervenção prevista no §3.",
+      "fase": [
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Urgência, caráter de defesa civil e localização"
       ],
+      "dispositivos": [
+        "art8_par3"
+      ],
+      "trecho": "É dispensada a autorização do órgão ambiental competente para a execução, em caráter de urgência, de atividades de segurança nacional e obras de interesse da defesa civil destinadas à prevenção e mitigação de acidentes em áreas urbanas."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Acesso de pessoas/animais à APP para obter água ou realizar atividade de baixo impacto",
+      "exige": "Acesso permitido, sem transformar em autorização genérica de supressão.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
       "dispositivos": [
         "art9_cpt"
       ],
@@ -183,170 +1064,320 @@
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 10, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "#redacao-alterada Nos pantanais e planícies pantaneiras, é permitida a exploração ecologicamente sustentável, devendo-se considerar as recomendações técnicas dos órgãos oficiais de pesquisa, ficando novas supressões de vegetação nativa para uso alternativo do solo condicionadas à autorização do órgã",
+      "quando": "Encosta com inclinação entre 25° e 45°",
+      "exige": "Admite manejo sustentável, agrossilvipastoril e manutenção da infraestrutura associada com boas práticas; proibida conversão nova salvo utilidade pública/interesse social.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art10_cpt"
-      ],
-      "trecho": "#redacao-alterada Nos pantanais e planícies pantaneiras, é permitida a exploração ecologicamente sustentável, devendo-se considerar as recomendações técnicas dos órgãos oficiais de pesquisa, ficando novas supressões de v"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 11, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Em áreas de inclinação entre 25° e 45°, serão permitidos o manejo florestal sustentável e o exercício de atividades agrossilvipastoris, bem como a manutenção da infraestrutura física associada ao desenvolvimento das atividades, observadas boas práticas agronômicas, sendo vedada a conversão de novas",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Declividade e existência de nova conversão"
       ],
       "dispositivos": [
         "art11_cpt"
       ],
-      "trecho": "Em áreas de inclinação entre 25° e 45°, serão permitidos o manejo florestal sustentável e o exercício de atividades agrossilvipastoris, bem como a manutenção da infraestrutura física associada ao desenvolvimento das ativ"
+      "trecho": "Em áreas de inclinação entre 25° e 45°, serão permitidos o manejo florestal sustentável e o exercício de atividades agrossilvipastoris, bem como a manutenção da infraestrutura física associada ao desenvolvimento das atividades, observadas boas"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 11, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "#incluido A Zona Costeira é patrimônio nacional, nos termos do § 4º do art. 225 da Constituição Federal, devendo sua ocupação e exploração dar-se de modo ecologicamente sustentável.",
+      "quando": "Carcinicultura ou salina em apicum/salgado no litoral do Paraná",
+      "exige": "Ocupação estadual máxima 35% dessa fitofisionomia (excluídas consolidadas §6), integridade do manguezal, licença estadual, ciência IBAMA, titulação bens União, efluentes/resíduos adequados, qualidade água/solo e atividades tradicionais.",
       "fase": [
         "LP",
         "LI",
+        "LO"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Fitofisionomia, percentual estadual, domínio, ocupação anterior"
+      ],
+      "dispositivos": [
+        "art11-a_par1_inc1",
+        "art11-a_par1_inc2",
+        "art11-a_par1_inc3",
+        "art11-a_par1_inc4",
+        "art11-a_par1_inc5",
+        "art11-a_par1_inc6"
+      ],
+      "trecho": "área total ocupada em cada Estado não superior a 10% (dez por cento) dessa modalidade de fitofisionomia no bioma amazônico e a 35% (trinta e cinco por cento) no restante do País, excluídas as ocupações consolidadas que atendam ao disposto no § 6º"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Licença ambiental de carcinicultura/salina em apicum/salgado chega à renovação",
+      "exige": "Prazo 5 anos; renovação só mediante cumprimento comprovado anualmente, inclusive fotográfico.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art11-a_par2"
+      ],
+      "trecho": "A licença ambiental, na hipótese deste artigo, será de 5 (cinco) anos, renovável apenas se o empreendedor cumprir as exigências da legislação ambiental e do próprio licenciamento, mediante comprovação anual inclusive por mídia fotográfica."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Novo empreendimento de carcinicultura/salina nessa fitofisionomia com >50 ha, até 50 ha causando significativa degradação ou em adensamento com impacto comum",
+      "exige": "Exigir EPIA/RIMA, vedado fragmentar área para esconder porte.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Área total, impacto e adensamento"
+      ],
+      "dispositivos": [
+        "art11-a_par3_inc1",
+        "art11-a_par3_inc2",
+        "art11-a_par3_inc3"
+      ],
+      "trecho": "com área superior a 50 (cinquenta) hectares, vedada a fragmentação do projeto para ocultar ou camuflar seu porte;"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Carcinicultura/salina licenciada descumpre condicionantes, fornece dado falso ou surge informação de risco",
+      "exige": "Órgão pode alterar condicionantes/controle por decisão motivada, sem afastar sanções e recuperação.",
+      "fase": [
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art11-a_cpt"
+        "art11-a_par4_inc1",
+        "art11-a_par4_inc2",
+        "art11-a_par4_inc3"
       ],
-      "trecho": "#incluido A Zona Costeira é patrimônio nacional, nos termos do § 4º do art. 225 da Constituição Federal, devendo sua ocupação e exploração dar-se de modo ecologicamente sustentável."
+      "trecho": "descumprimento ou cumprimento inadequado das condicionantes ou medidas de controle previstas no licenciamento, ou desobediência às normas aplicáveis;"
     },
     {
-      "aspecto": "reserva_legal_car",
-      "quando": "O imóvel rural precisa manter ou recompor Reserva Legal.",
-      "exige": "Todo imóvel rural deve manter área com cobertura de vegetação nativa, a título de Reserva Legal, sem prejuízo da aplicação das normas sobre as Áreas de Preservação Permanente, observados os seguintes percentuais mínimos em relação à área do imóvel:",
+      "aspecto": "app_vegetacao",
+      "quando": "Ampliação ou regularização de carcinicultura/salina em apicum/salgado",
+      "exige": "Ampliação respeita ZEE costeiro; ocupação anterior a 22/07/2008 regularizável com comprovação e compromisso de proteger manguezal; ocupação irregular não pode manter/licenciar/regularizar fora exceções.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Data, ZEE e termo de compromisso"
       ],
       "dispositivos": [
-        "art12_cpt"
+        "art11-a_par5",
+        "art11-a_par6",
+        "art11-a_par7"
       ],
-      "trecho": "Todo imóvel rural deve manter área com cobertura de vegetação nativa, a título de Reserva Legal, sem prejuízo da aplicação das normas sobre as Áreas de Preservação Permanente, observados os seguintes percentuais mínimos"
+      "trecho": "A ampliação da ocupação de apicuns e salgados respeitará o Zoneamento Ecológico-Econômico da Zona Costeira - ZEEZOC, com a individualização das áreas ainda passíveis de uso, em escala mínima de 1:10.000, que deverá ser concluído por cada Estado no"
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 13, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Quando indicado pelo Zoneamento Ecológico-Econômico - ZEE estadual, realizado segundo metodologia unificada, o poder público federal poderá:",
+      "quando": "Imóvel rural no Paraná, inclusive fracionado",
+      "exige": "Reserva Legal em regra 20% da área, considerar área anterior ao fracionamento; verificar arts.15, 66–68 e exceções específicas.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Área original, histórico, regime especial"
       ],
       "dispositivos": [
-        "art13_cpt"
+        "art12_cpt_inc2",
+        "art12_par1"
       ],
-      "trecho": "Quando indicado pelo Zoneamento Ecológico-Econômico - ZEE estadual, realizado segundo metodologia unificada, o poder público federal poderá:"
+      "trecho": "localizado nas demais regiões do País: 20% (vinte por cento)."
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 14, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A localização da área de Reserva Legal no imóvel rural deverá levar em consideração os seguintes estudos e critérios:",
+      "quando": "Pedido de supressão de novas áreas de vegetação nativa em imóvel rural",
+      "exige": "Autorização estadual condicionada à inscrição no CAR, ressalvado art.30.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art12_par3",
+        "art26_cpt"
+      ],
+      "trecho": "Após a implantação do CAR, a supressão de novas áreas de floresta ou outras formas de vegetação nativa apenas será autorizada pelo órgão ambiental estadual integrante do Sisnama se o imóvel estiver inserido no mencionado cadastro, ressalvado o"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Empreendimento de abastecimento público de água ou tratamento de esgoto",
+      "exige": "Não está sujeito à constituição de Reserva Legal por esta hipótese; APP/outros controles não dispensados.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art12_par6"
+      ],
+      "trecho": "Os empreendimentos de abastecimento público de água e tratamento de esgoto não estão sujeitos à constituição de Reserva Legal."
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Área adquirida/desapropriada por concessionário/autorizado de potencial hidráulico para geração, subestação ou linha de transmissão/distribuição elétrica",
+      "exige": "Não exigir constituição de RL relativa a essas áreas específicas.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Titular, aquisição e finalidade"
+      ],
+      "dispositivos": [
+        "art12_par7"
+      ],
+      "trecho": "Não será exigido Reserva Legal relativa às áreas adquiridas ou desapropriadas por detentor de concessão, permissão ou autorização para exploração de potencial de energia hidráulica, nas quais funcionem empreendimentos de geração de energia elétrica,"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Área adquirida/desapropriada para implantar/ampliar capacidade de rodovia ou ferrovia",
+      "exige": "Não exigir RL relativa a essa área específica.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Aquisição e finalidade"
+      ],
+      "dispositivos": [
+        "art12_par8"
+      ],
+      "trecho": "Não será exigido Reserva Legal relativa às áreas adquiridas ou desapropriadas com o objetivo de implantação e ampliação de capacidade de rodovias e ferrovias."
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "ZEE estadual unificado indica ampliação de RL por objetivos nacionais de biodiversidade ou GEE",
+      "exige": "Poder federal pode ampliar até 50% dos percentuais legais, não é automaticamente acréscimo para todo imóvel.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "ZEE e ato federal"
+      ],
+      "dispositivos": [
+        "art13_cpt_inc2"
+      ],
+      "trecho": "ampliar as áreas de Reserva Legal em até 50% (cinquenta por cento) dos percentuais previstos nesta Lei, para cumprimento de metas nacionais de proteção à biodiversidade ou de redução de emissão de gases de efeito estufa."
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Proposta de localização de RL em imóvel rural inscrito no CAR",
+      "exige": "Órgão aprova localização considerando plano de bacia, ZEE/corredores, biodiversidade e fragilidades; protocolada documentação, não imputar sanção só pela não formalização.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "CAR, protocolo e critérios"
       ],
       "dispositivos": [
-        "art14_cpt"
+        "art14_cpt",
+        "art14_cpt_inc1",
+        "art14_cpt_inc2",
+        "art14_cpt_inc3",
+        "art14_cpt_inc4",
+        "art14_cpt_inc5",
+        "art14_par1",
+        "art14_par2"
       ],
       "trecho": "A localização da área de Reserva Legal no imóvel rural deverá levar em consideração os seguintes estudos e critérios:"
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 15, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Será admitido o cômputo das Áreas de Preservação Permanente no cálculo do percentual da Reserva Legal do imóvel, desde que:",
+      "quando": "Proprietário pretende computar APP como RL",
+      "exige": "Admitido se sem nova conversão, APP conservada/em recuperação comprovada e CAR requerido; proteção da APP não se altera; vale regeneração, recomposição e compensação.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "CAR, situação da vegetação e conversão"
       ],
       "dispositivos": [
-        "art15_cpt"
+        "art15_cpt_inc1",
+        "art15_cpt_inc2",
+        "art15_cpt_inc3",
+        "art15_par1",
+        "art15_par3"
       ],
-      "trecho": "Será admitido o cômputo das Áreas de Preservação Permanente no cálculo do percentual da Reserva Legal do imóvel, desde que:"
+      "trecho": "o benefício previsto neste artigo não implique a conversão de novas áreas para o uso alternativo do solo;"
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 16, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "#redacao-alterada Poderá ser instituído Reserva Legal em regime de condomínio ou coletiva entre propriedades rurais, respeitado o percentual previsto no art. 12 em relação a cada imóvel. (Parágrafo com redação dada pela Lei nº 12.727, de 17/10/2012)",
+      "quando": "RL conservada e inscrita no CAR excede mínimo legal",
+      "exige": "Excedente pode constituir servidão ambiental, CRA e congêneres.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "complementar",
+      "depende_de": [],
       "dispositivos": [
-        "art16_cpt"
+        "art15_par2"
       ],
-      "trecho": "#redacao-alterada Poderá ser instituído Reserva Legal em regime de condomínio ou coletiva entre propriedades rurais, respeitado o percentual previsto no art. 12 em relação a cada imóvel. (Parágrafo com redação dada pela"
+      "trecho": "O proprietário ou possuidor de imóvel com Reserva Legal conservada e inscrita no Cadastro Ambiental Rural - CAR de que trata o art."
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 17, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A Reserva Legal deve ser conservada com cobertura de vegetação nativa pelo proprietário do imóvel rural, possuidor ou ocupante a qualquer título, pessoa física ou jurídica, de direito público ou privado.",
+      "quando": "Propriedades rurais em condomínio ou parcelamento rural pretendem agrupar RL",
+      "exige": "Admite RL coletiva/condomínio, respeitando percentual de cada imóvel.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art16_cpt",
+        "art16_par1u"
+      ],
+      "trecho": "Poderá ser instituído Reserva Legal em regime de condomínio ou coletiva entre propriedades rurais, respeitado o percentual previsto no art. 12 em relação a cada imóvel."
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Imóvel rural possui RL",
+      "exige": "Conservar cobertura vegetal nativa; manejo econômico só nas hipóteses e condições legais.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
         "art17_cpt"
       ],
@@ -354,208 +1385,230 @@
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 18, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A área de Reserva Legal deverá ser registrada no órgão ambiental competente por meio de inscrição no CAR de que trata o art. 29, sendo vedada a alteração de sua destinação, nos casos de transmissão, a qualquer título, ou de desmembramento, com as exceções previstas nesta Lei.",
+      "quando": "RL desmatada irregularmente após 22/07/2008",
+      "exige": "Suspensão imediata das atividades e recomposição iniciada até dois anos da publicação, concluída nos prazos do PRA, sem prejuízo de sanções.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
-      "peso": "importante",
+      "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Data e irregularidade",
+        "cronograma PRA"
       ],
       "dispositivos": [
-        "art18_cpt"
+        "art17_par3",
+        "art17_par4"
       ],
-      "trecho": "A área de Reserva Legal deverá ser registrada no órgão ambiental competente por meio de inscrição no CAR de que trata o art. 29, sendo vedada a alteração de sua destinação, nos casos de transmissão, a qualquer título, ou"
+      "trecho": "É obrigatória a suspensão imediata das atividades em Área de Reserva Legal desmatada irregularmente após 22 de julho de 2008."
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 19, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A inserção do imóvel rural em perímetro urbano definido mediante lei municipal não desobriga o proprietário ou posseiro da manutenção da área de Reserva Legal, que só será extinta concomitantemente ao registro do parcelamento do solo para fins urbanos aprovado segundo a legislação específica e conso",
+      "quando": "Registro de RL, transmissão ou desmembramento de imóvel/posse rural",
+      "exige": "Registrar RL no CAR com planta/memorial coordenadas/ponto de amarração; vedada mudança de destinação salvo exceções. Posse exige termo, sucessor assume obrigações; CAR dispensa averbação.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art18_cpt",
+        "art18_par1",
+        "art18_par2",
+        "art18_par3",
+        "art18_par4"
+      ],
+      "trecho": "A área de Reserva Legal deverá ser registrada no órgão ambiental competente por meio de inscrição no CAR de que trata o art."
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Imóvel rural foi incluído em perímetro urbano, mas parcelamento urbano ainda não está registrado",
+      "exige": "Manter RL; extinção só concomitante ao registro do parcelamento aprovado conforme legislação/plano diretor.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Registro do parcelamento e aprovação"
       ],
       "dispositivos": [
         "art19_cpt"
       ],
-      "trecho": "A inserção do imóvel rural em perímetro urbano definido mediante lei municipal não desobriga o proprietário ou posseiro da manutenção da área de Reserva Legal, que só será extinta concomitantemente ao registro do parcela"
+      "trecho": "A inserção do imóvel rural em perímetro urbano definido mediante lei municipal não desobriga o proprietário ou posseiro da manutenção da área de Reserva Legal, que só será extinta concomitantemente ao registro do parcelamento do solo para fins"
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 20, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "No manejo sustentável da vegetação florestal da Reserva Legal, serão adotadas práticas de exploração seletiva nas modalidades de manejo sustentável sem propósito comercial para consumo na propriedade e manejo sustentável para exploração florestal com propósito comercial.",
+      "aspecto": "reserva_legal_car",
+      "quando": "Manejo de vegetação florestal em RL com finalidade comercial ou consumo próprio",
+      "exige": "Exploração seletiva nas duas modalidades; comercial exige autorização; consumo eventual segue exceção art.23.",
       "fase": [
         "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art20_cpt"
+        "art20_cpt",
+        "art17_par1",
+        "art22_cpt"
       ],
-      "trecho": "No manejo sustentável da vegetação florestal da Reserva Legal, serão adotadas práticas de exploração seletiva nas modalidades de manejo sustentável sem propósito comercial para consumo na propriedade e manejo sustentável"
+      "trecho": "No manejo sustentável da vegetação florestal da Reserva Legal, serão adotadas práticas de exploração seletiva nas modalidades de manejo sustentável sem propósito comercial para consumo na propriedade e manejo sustentável para exploração florestal"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 21, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "É livre a coleta de produtos florestais não madeireiros, tais como frutos, cipós, folhas e sementes, devendo-se observar:",
+      "quando": "Coleta de frutos, cipós, sementes, folhas ou outros produtos florestais não madeireiros",
+      "exige": "Livre observando período/volume regulamentado, maturação e técnicas que não arrisquem sobrevivência dos indivíduos/espécie.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art21_cpt"
+        "art21_cpt",
+        "art21_cpt_inc1",
+        "art21_cpt_inc2",
+        "art21_cpt_inc3"
       ],
       "trecho": "É livre a coleta de produtos florestais não madeireiros, tais como frutos, cipós, folhas e sementes, devendo-se observar:"
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 22, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "O manejo florestal sustentável da vegetação da Reserva Legal com propósito comercial depende de autorização do órgão competente e deverá atender as seguintes diretrizes e orientações:",
+      "aspecto": "reserva_legal_car",
+      "quando": "Manejo sustentável comercial da vegetação de RL",
+      "exige": "Autorização; não descaracterizar cobertura/prejudicar conservação, manter diversidade e favorecer regeneração nativa no manejo de exóticas.",
       "fase": [
         "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "decisivo",
+      "depende_de": [],
       "dispositivos": [
+        "art22_cpt_inc1",
+        "art22_cpt_inc2",
+        "art22_cpt_inc3",
         "art22_cpt"
       ],
-      "trecho": "O manejo florestal sustentável da vegetação da Reserva Legal com propósito comercial depende de autorização do órgão competente e deverá atender as seguintes diretrizes e orientações:"
+      "trecho": "não descaracterizar a cobertura vegetal e não prejudicar a conservação da vegetação nativa da área;"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 23, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "O manejo sustentável para exploração florestal eventual sem propósito comercial, para consumo no próprio imóvel, independe de autorização dos órgãos competentes, devendo apenas ser declarados previamente ao órgão ambiental a motivação da exploração e o volume explorado, limitada a exploração anual a",
+      "quando": "Exploração florestal eventual sem comércio para consumo no próprio imóvel",
+      "exige": "Independe de autorização; declarar previamente motivação e volume limitado a 20 m³ por ano. Imóvel familiar tem limites específicos do art.56.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Finalidade e volume"
       ],
       "dispositivos": [
         "art23_cpt"
       ],
-      "trecho": "O manejo sustentável para exploração florestal eventual sem propósito comercial, para consumo no próprio imóvel, independe de autorização dos órgãos competentes, devendo apenas ser declarados previamente ao órgão ambient"
+      "trecho": "O manejo sustentável para exploração florestal eventual sem propósito comercial, para consumo no próprio imóvel, independe de autorização dos órgãos competentes, devendo apenas ser declarados previamente ao órgão ambiental a motivação da exploração"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 24, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "No manejo florestal nas áreas fora de Reserva Legal, aplica-se igualmente o disposto nos arts. 21, 22 e 23.",
+      "quando": "Manejo florestal fora de RL",
+      "exige": "Aplicam-se arts.21–23: coleta, manejo comercial e eventual consumo próprio, nas condições respectivas.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
         "art24_cpt"
       ],
       "trecho": "No manejo florestal nas áreas fora de Reserva Legal, aplica-se igualmente o disposto nos arts. 21, 22 e 23."
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 25, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "O poder público municipal contará, para o estabelecimento de áreas verdes urbanas, com os seguintes instrumentos:",
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Loteamento, comércio/infraestrutura urbana ou transformação de RL na expansão urbana",
+      "exige": "Município dispõe de exigência de áreas verdes, transformação RL, preempção e recursos de compensação; verificar regra municipal.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "complementar",
+      "depende_de": [],
       "dispositivos": [
-        "art25_cpt"
+        "art25_cpt_inc2",
+        "art25_cpt_inc3",
+        "art25_cpt_inc1",
+        "art25_cpt_inc4"
       ],
-      "trecho": "O poder público municipal contará, para o estabelecimento de áreas verdes urbanas, com os seguintes instrumentos:"
+      "trecho": "a transformação das Reservas Legais em áreas verdes nas expansões urbanas;"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 26, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A supressão de vegetação nativa para uso alternativo do solo, tanto de domínio público como de domínio privado, dependerá do cadastramento do imóvel no CAR, de que trata o art. 29, e de prévia autorização do órgão estadual competente do Sisnama.",
+      "quando": "Substituição de vegetação nativa por uso agrícola, industrial, energia, mineração, transporte ou outra cobertura",
+      "exige": "CAR e autorização prévia estadual; requerimento informa localização georreferenciada/imóvel/APP/RL/restrita, reposição/compensação, uso sustentável de áreas convertidas e uso proposto.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "decisivo",
+      "depende_de": [],
       "dispositivos": [
-        "art26_cpt"
+        "art26_cpt",
+        "art26_par4_inc1",
+        "art26_par4_inc2",
+        "art26_par4_inc3",
+        "art26_par4_inc4"
       ],
-      "trecho": "A supressão de vegetação nativa para uso alternativo do solo, tanto de domínio público como de domínio privado, dependerá do cadastramento do imóvel no CAR, de que trata o art. 29, e de prévia autorização do órgão estadu"
+      "trecho": "A supressão de vegetação nativa para uso alternativo do solo, tanto de domínio público como de domínio privado, dependerá do cadastramento do imóvel no CAR, de que trata o art. 29, e de prévia autorização do órgão estadual competente do Sisnama."
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 27, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Nas áreas passíveis de uso alternativo do solo, a supressão de vegetação que abrigue espécie da flora ou da fauna ameaçada de extinção, segundo lista oficial publicada pelos órgãos federal ou estadual ou municipal do Sisnama, ou espécies migratórias, dependerá da adoção de medidas compensatórias e m",
+      "aspecto": "compensacao_taxas",
+      "quando": "Reposição florestal após supressão de vegetação nativa",
+      "exige": "Priorizar projetos de espécies nativas do mesmo bioma e plantio no Estado de origem da matéria-prima.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art26_par3",
+        "art33_par4"
+      ],
+      "trecho": "No caso de reposição florestal, deverão ser priorizados projetos que contemplem a utilização de espécies nativas do mesmo bioma onde ocorreu a supressão."
+    },
+    {
+      "aspecto": "fauna",
+      "quando": "Supressão em área passível de conversão abriga espécie de fauna/flora oficialmente ameaçada ou migratória",
+      "exige": "Condicionada a medidas compensatórias e mitigadoras que assegurem conservação da espécie.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Identificação e lista oficial"
       ],
       "dispositivos": [
         "art27_cpt"
       ],
-      "trecho": "Nas áreas passíveis de uso alternativo do solo, a supressão de vegetação que abrigue espécie da flora ou da fauna ameaçada de extinção, segundo lista oficial publicada pelos órgãos federal ou estadual ou municipal do Sis"
+      "trecho": "Nas áreas passíveis de uso alternativo do solo, a supressão de vegetação que abrigue espécie da flora ou da fauna ameaçada de extinção, segundo lista oficial publicada pelos órgãos federal ou estadual ou municipal do Sisnama, ou espécies"
     },
     {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 28, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Não é permitida a conversão de vegetação nativa para uso alternativo do solo no imóvel rural que possuir área abandonada.",
+      "aspecto": "app_vegetacao",
+      "quando": "Imóvel rural tem área abandonada e pretende nova conversão de vegetação nativa",
+      "exige": "Proibida conversão para uso alternativo do solo enquanto houver área abandonada.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "decisivo",
+      "depende_de": [],
       "dispositivos": [
         "art28_cpt"
       ],
@@ -563,1086 +1616,1509 @@
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Há inscrição, alteração ou análise do Cadastro Ambiental Rural do imóvel.",
-      "exige": "É criado o Cadastro Ambiental Rural - CAR, no âmbito do Sistema Nacional de Informação sobre Meio Ambiente - SINIMA, registro público eletrônico de âmbito nacional, obrigatório para todos os imóveis rurais, com a finalidade de integrar as informações ambientais das propriedades e posses rurais, comp",
+      "quando": "Qualquer propriedade ou posse rural",
+      "exige": "CAR obrigatório por prazo indeterminado: identificação, prova de posse/propriedade, planta/memorial e coordenadas, remanescentes, APP, uso restrito, consolidadas e RL existente. CAR não é título.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art29_cpt",
+        "art29_par1_inc1",
+        "art29_par1_inc2",
+        "art29_par1_inc3",
+        "art29_par2",
+        "art29_par3"
+      ],
+      "trecho": "É criado o Cadastro Ambiental Rural - CAR, no âmbito do Sistema Nacional de Informação sobre Meio Ambiente - SINIMA, registro público eletrônico de âmbito nacional, obrigatório para todos os imóveis rurais, com a finalidade de integrar as"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Imóvel rural pretende adesão ao PRA",
+      "exige": "Texto prevê CAR até 31/12/2023 (>4 módulos) ou 31/12/2025 (até 4 ou agricultor familiar) para direito à adesão; distinguir cadastro sem prazo e elegibilidade PRA.",
+      "fase": [
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Data inscrição, área e regra atual aplicável"
+      ],
+      "dispositivos": [
+        "art29_par4",
+        "art59_par2"
+      ],
+      "trecho": "Terão direito à adesão ao PRA, de que trata o art. 59 desta Lei, os proprietários e possuidores dos imóveis rurais com área acima de 4 (quatro) módulos fiscais que os inscreverem no CAR até o dia 31 de dezembro de 2023, bem como os proprietários e"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Produtor rural apura área tributável para ITR",
+      "exige": "Pode apresentar CAR para apuração conforme legislação mencionada.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art29_par5"
+      ],
+      "trecho": "É o produtor rural autorizado a apresentar o CAR de que trata o caput deste artigo, para fins de apuração da área tributável prevista no inciso II do § 1º do art."
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "RL previamente averbada identificando perímetro/localização",
+      "exige": "Dispensa fornecer informações de RL do art.29 §1 III mediante certidão da matrícula ou termo de compromisso na posse; não dispensa CAR em si.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art30_cpt",
+        "art30_par1u"
+      ],
+      "trecho": "Nos casos em que a Reserva Legal já tenha sido averbada na matrícula do imóvel e em que essa averbação identifique o perímetro e a localização da reserva, o proprietário não será obrigado a fornecer ao órgão ambiental as informações relativas à"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Exploração de floresta nativa/formação sucessora não abrangida pelas exceções",
+      "exige": "Licenciamento por aprovação prévia de PMFS: meio físico/biológico, estoque, intensidade, ciclo, regeneração, sistemas adequados, monitoramento, mitigação. Aprovação do PMFS confere licença do manejo, sem outras etapas.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art31_cpt",
+        "art31_par1_inc1",
+        "art31_par1_inc2",
+        "art31_par1_inc3",
+        "art31_par1_inc4",
+        "art31_par1_inc5",
+        "art31_par1_inc6",
+        "art31_par1_inc7",
+        "art31_par1_inc8",
+        "art31_par1_inc9",
+        "art31_par2"
+      ],
+      "trecho": "A exploração de florestas nativas e formações sucessoras, de domínio público ou privado, ressalvados os casos previstos nos arts."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Detentor de PMFS aprovado em execução",
+      "exige": "Relatório anual de área e atividades; sujeito a vistoria técnica.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art31_par3",
+        "art31_par4"
+      ],
+      "trecho": "O detentor do PMFS encaminhará relatório anual ao órgão ambiental competente com as informações sobre toda a área de manejo florestal sustentável e a descrição das atividades realizadas."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "PMFS empresarial, pequena escala/comunitário, familiar ou floresta pública da União",
+      "exige": "Procedimentos diferenciados/simplificados para familiar; órgão federal aprova PMFS de floresta pública federal.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art31_par5",
+        "art31_par6",
+        "art31_par7"
+      ],
+      "trecho": "Respeitado o disposto neste artigo, serão estabelecidas em ato do Chefe do Poder Executivo disposições diferenciadas sobre os PMFS em escala empresarial, de pequena escala e comunitário."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Supressão para uso alternativo do solo, floresta plantada fora de APP/RL ou exploração não comercial de imóvel familiar/tradicional",
+      "exige": "Isenção de PMFS, não dispensa autorização de supressão/condições legais aplicáveis.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art32_cpt_inc1",
+        "art32_cpt_inc2",
+        "art32_cpt_inc3"
+      ],
+      "trecho": "a supressão de florestas e formações sucessoras para uso alternativo do solo;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Pessoa física/jurídica usa matéria-prima florestal no processo",
+      "exige": "Origem de florestas plantadas, PMFS aprovado, supressão autorizada ou biomassa definida pelo órgão.",
+      "fase": [
+        "LP",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art33_cpt_inc1",
+        "art33_cpt_inc2",
+        "art33_cpt_inc3",
+        "art33_cpt_inc4"
+      ],
+      "trecho": "florestas plantadas;"
+    },
+    {
+      "aspecto": "compensacao_taxas",
+      "quando": "Usa matéria-prima de supressão de vegetação nativa ou detém autorização de supressão",
+      "exige": "Reposição florestal no Estado de origem preferencialmente nativas; isentos resíduos industriais, PMFS, floresta plantada e não madeireira; comprovar origem mesmo isento.",
       "fase": [
         "LP",
         "LI",
         "LO",
         "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Origem do recurso"
+      ],
+      "dispositivos": [
+        "art33_par1",
+        "art33_par2_inc1",
+        "art33_par2_inc2_alia",
+        "art33_par2_inc2_alib",
+        "art33_par2_inc2_alic",
+        "art33_par3",
+        "art33_par4"
+      ],
+      "trecho": "São obrigadas à reposição florestal as pessoas físicas ou jurídicas que utilizam matéria-prima florestal oriunda de supressão de vegetação nativa ou que detenham autorização para supressão de vegetação nativa."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Indústria enquadrada como grande consumidora de matéria-prima florestal",
+      "exige": "Elaborar/implementar PSS aprovado, produção equivalente ao consumo, programação, origem georreferenciada e contratos terceiros quando aplicável.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
       ],
       "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Parâmetro de enquadramento em ato próprio"
       ],
       "dispositivos": [
-        "art29_cpt"
-      ],
-      "trecho": "É criado o Cadastro Ambiental Rural - CAR, no âmbito do Sistema Nacional de Informação sobre Meio Ambiente - SINIMA, registro público eletrônico de âmbito nacional, obrigatório para todos os imóveis rurais, com a finalid"
-    },
-    {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 30, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Nos casos em que a Reserva Legal já tenha sido averbada na matrícula do imóvel e em que essa averbação identifique o perímetro e a localização da reserva, o proprietário não será obrigado a fornecer ao órgão ambiental as informações relativas à Reserva Legal previstas no inciso III do § 1º do art. 2",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art30_cpt"
-      ],
-      "trecho": "Nos casos em que a Reserva Legal já tenha sido averbada na matrícula do imóvel e em que essa averbação identifique o perímetro e a localização da reserva, o proprietário não será obrigado a fornecer ao órgão ambiental as"
-    },
-    {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 31, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A exploração de florestas nativas e formações sucessoras, de domínio público ou privado, ressalvados os casos previstos nos arts. 21, 23 e 24, dependerá de licenciamento pelo órgão competente do Sisnama, mediante aprovação prévia de Plano de Manejo Florestal Sustentável - PMFS que contemple técnicas",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art31_cpt"
-      ],
-      "trecho": "A exploração de florestas nativas e formações sucessoras, de domínio público ou privado, ressalvados os casos previstos nos arts. 21, 23 e 24, dependerá de licenciamento pelo órgão competente do Sisnama, mediante aprovaç"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 32, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "São isentos de PMFS:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art32_cpt"
-      ],
-      "trecho": "São isentos de PMFS:"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 33, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "As pessoas físicas ou jurídicas que utilizam matéria-prima florestal em suas atividades devem suprir-se de recursos oriundos de:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art33_cpt"
-      ],
-      "trecho": "As pessoas físicas ou jurídicas que utilizam matéria-prima florestal em suas atividades devem suprir-se de recursos oriundos de:"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 34, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "As empresas industriais que utilizam grande quantidade de matéria-prima florestal são obrigadas a elaborar e implementar Plano de Suprimento Sustentável - PSS, a ser submetido à aprovação do órgão competente do Sisnama.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art34_cpt"
+        "art34_cpt",
+        "art34_par1",
+        "art34_par2_inc1",
+        "art34_par2_inc2",
+        "art34_par2_inc3",
+        "art34_par5"
       ],
       "trecho": "As empresas industriais que utilizam grande quantidade de matéria-prima florestal são obrigadas a elaborar e implementar Plano de Suprimento Sustentável - PSS, a ser submetido à aprovação do órgão competente do Sisnama."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 35, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "#redacao-alterada O controle da origem da madeira, do carvão e de outros produtos ou subprodutos florestais incluirá sistema nacional que integre os dados dos diferentes entes federativos, coordenado, fiscalizado e regulamentado pelo órgão federal competente do Sisnama. (“Caput” do artigo com redaçã",
+      "quando": "Grande consumidor em fase inicial ou adquire produtos de floresta exótica licenciada",
+      "exige": "Compra de mercado inicial no período do PSS até 10 anos; para floresta exótica comprovação posterior em relatório anual localização/quantidade.",
       "fase": [
-        "LP",
         "LI",
-        "LO",
-        "fiscalizacao"
+        "LO"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Condições do PSS e contratos"
       ],
       "dispositivos": [
-        "art35_cpt"
+        "art34_par3_inc1",
+        "art34_par3_inc2"
       ],
-      "trecho": "#redacao-alterada O controle da origem da madeira, do carvão e de outros produtos ou subprodutos florestais incluirá sistema nacional que integre os dados dos diferentes entes federativos, coordenado, fiscalizado e regul"
+      "trecho": "na fase inicial de instalação da atividade industrial, nas condições e durante o período, não superior a 10 (dez) anos, previstos no PSS, ressalvados os contratos de suprimento mencionados no inciso III do § 2º;"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 36, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "O transporte, por qualquer meio, e o armazenamento de madeira, lenha, carvão e outros produtos ou subprodutos florestais oriundos de florestas de espécies nativas, para fins comerciais ou industriais, requerem licença do órgão competente do Sisnama, observado o disposto no art. 35.",
+      "quando": "Siderurgia, metalurgia ou indústria grande consumidora de carvão vegetal/lenha",
+      "exige": "PSS é parte da licença e estabelece uso exclusivo de floresta plantada ou PMFS.",
       "fase": [
         "LP",
         "LI",
-        "LO",
-        "fiscalizacao"
+        "LO"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "decisivo",
+      "depende_de": [],
       "dispositivos": [
-        "art36_cpt"
+        "art34_par4"
       ],
-      "trecho": "O transporte, por qualquer meio, e o armazenamento de madeira, lenha, carvão e outros produtos ou subprodutos florestais oriundos de florestas de espécies nativas, para fins comerciais ou industriais, requerem licença do"
+      "trecho": "O PSS de empresas siderúrgicas, metalúrgicas ou outras que consumam grandes quantidades de carvão vegetal ou lenha estabelecerá a utilização exclusiva de matéria-prima oriunda de florestas plantadas ou de PMFS e será parte integrante do processo de"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 37, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "O comércio de plantas vivas e outros produtos oriundos da flora nativa dependerá de licença do órgão estadual competente do Sisnama e de registro no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais, previsto no art. 17 da Lei nº 6.938, de 31 de",
+      "quando": "Extração de lenha/produtos de floresta plantada fora APP/RL ou corte de espécie nativa plantada em área de uso alternativo",
+      "exige": "Extração de floresta plantada livre nessa área; nativa plantada sem autorização prévia se previamente cadastrada e exploração declarada, controle de origem.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art37_cpt"
+        "art35_par2",
+        "art35_par3"
       ],
-      "trecho": "O comércio de plantas vivas e outros produtos oriundos da flora nativa dependerá de licença do órgão estadual competente do Sisnama e de registro no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Uti"
+      "trecho": "É livre a extração de lenha e demais produtos de florestas plantadas nas áreas não consideradas Áreas de Preservação Permanente e Reserva Legal."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 38, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "É proibido o uso de fogo na vegetação, exceto nas seguintes situações:",
+      "quando": "Transporte/armazenamento comercial ou industrial de madeira, lenha, carvão ou subprodutos de floresta nativa",
+      "exige": "Licença formalizada por DOF acompanhando até beneficiamento final, especificação, volume, origem/destino; emissor registrado no CTF; verificar dispensas regulamentadas.",
+      "fase": [
+        "LP",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Origem nativa, finalidade e dispensa"
+      ],
+      "dispositivos": [
+        "art36_cpt",
+        "art36_par1",
+        "art36_par2",
+        "art36_par4",
+        "art36_par5"
+      ],
+      "trecho": "O transporte, por qualquer meio, e o armazenamento de madeira, lenha, carvão e outros produtos ou subprodutos florestais oriundos de florestas de espécies nativas, para fins comerciais ou industriais, requerem licença do órgão competente do Sisnama,"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Empreendedor adquire/recebe produto florestal nativo comercial/industrial",
+      "exige": "Exigir DOF e manter via que acompanhe material até beneficiamento final.",
+      "fase": [
+        "LP",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art36_par3"
+      ],
+      "trecho": "Todo aquele que recebe ou adquire, para fins comerciais ou industriais, madeira, lenha, carvão e outros produtos ou subprodutos de florestas de espécies nativas é obrigado a exigir a apresentação do DOF e munir-se da via que deverá acompanhar o"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Comércio de plantas vivas e outros produtos da flora nativa ou exportação da flora",
+      "exige": "Licença estadual e registro CTF para comércio; exportação licença federal, condições do caput.",
+      "fase": [
+        "LP",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art37_cpt",
+        "art37_par1u"
+      ],
+      "trecho": "O comércio de plantas vivas e outros produtos oriundos da flora nativa dependerá de licença do órgão estadual competente do Sisnama e de registro no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Uso de fogo em vegetação para prática agropastoril ou florestal",
+      "exige": "Em regra proibido; exceção se peculiaridade justificar, prévia aprovação órgão estadual e monitoramento/controle. Estudos de licença rural incluem planejamento de fogo/incêndio.",
       "fase": [
         "LP",
         "LI",
         "LO",
         "fiscalizacao"
       ],
-      "peso": "importante",
+      "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Finalidade e autorização"
       ],
       "dispositivos": [
-        "art38_cpt"
+        "art38_cpt",
+        "art38_cpt_inc1",
+        "art38_par1"
       ],
       "trecho": "É proibido o uso de fogo na vegetação, exceto nas seguintes situações:"
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 39, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "#redacao-alterada Os órgãos ambientais do Sisnama, bem como todo e qualquer órgão público ou privado responsável pela gestão de áreas com vegetação nativa ou plantios florestais, deverão elaborar, atualizar e implementar planos de manejo integrado do fogo. (“Caput” do artigo com redação dada pela Le",
+      "aspecto": "risco_acidentes",
+      "quando": "Queima conservacionista em UC ou pesquisa aprovada, prevenção/combate a incêndio ou agricultura de subsistência tradicional/indígena",
+      "exige": "Exceções restritas: plano e aprovação gestor UC; pesquisa instituição reconhecida/projeto e aprovação prévia; prevenção/combate e subsistência tradicional excetuados.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Finalidade e enquadramento"
       ],
+      "dispositivos": [
+        "art38_cpt_inc2",
+        "art38_cpt_inc3",
+        "art38_par2"
+      ],
+      "trecho": "emprego da queima controlada em Unidades de Conservação, em conformidade com o respectivo plano de manejo e mediante prévia aprovação do órgão gestor da Unidade de Conservação, visando ao manejo conservacionista da vegetação nativa, cujas"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Fiscalização de uso irregular de fogo em terra pública/privada",
+      "exige": "Comprovar nexo causal entre ação do proprietário/preposto e dano, não presumir responsabilidade por mera titularidade.",
+      "fase": [
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art38_par3",
+        "art38_par4"
+      ],
+      "trecho": "Na apuração da responsabilidade pelo uso irregular do fogo em terras públicas ou particulares, a autoridade competente para fiscalização e autuação deverá comprovar o nexo de causalidade entre a ação do proprietário ou qualquer preposto e o dano"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Órgão público/privado responsável pela gestão de áreas de vegetação nativa ou plantios florestais",
+      "exige": "Elaborar, atualizar e implementar planos de manejo integrado do fogo.",
+      "fase": [
+        "LP",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
       "dispositivos": [
         "art39_cpt"
       ],
-      "trecho": "#redacao-alterada Os órgãos ambientais do Sisnama, bem como todo e qualquer órgão público ou privado responsável pela gestão de áreas com vegetação nativa ou plantios florestais, deverão elaborar, atualizar e implementar"
+      "trecho": "Os órgãos ambientais do Sisnama, bem como todo e qualquer órgão público ou privado responsável pela gestão de áreas com vegetação nativa ou plantios florestais, deverão elaborar, atualizar e implementar planos de manejo integrado do fogo."
     },
     {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 40, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "O Governo Federal deverá estabelecer uma Política Nacional de Manejo e Controle de Queimadas, Prevenção e Combate aos Incêndios Florestais, que promova a articulação institucional com vistas na substituição do uso do fogo no meio rural, no controle de queimadas, na prevenção e no combate aos incêndi",
+      "aspecto": "risco_acidentes",
+      "quando": "Uso de aeronave para combate a incêndio",
+      "exige": "Atender normas técnicas das autoridades e pilotos devidamente qualificados segundo regulamento.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art39_par2"
+      ],
+      "trecho": "As aeronaves utilizadas para combate a incêndios deverão atender às normas técnicas definidas pelas autoridades competentes do poder público e ser pilotadas por profissionais devidamente qualificados para o desempenho dessa atividade, na forma do"
+    },
+    {
+      "aspecto": "compensacao_taxas",
+      "quando": "Proprietário pretende incentivo por conservação, manutenção APP/RL ou regularização",
+      "exige": "Programa pode prever pagamento/apoio; manutenção elegível e prioridade familiar; inadimplente PRA/termo ou sanção não suspensa excluído de incentivos indicados até extinção.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Programa instituído e regularidade"
       ],
       "dispositivos": [
-        "art40_cpt"
+        "art41_cpt_inc1",
+        "art41_par3",
+        "art41_par4",
+        "art41_par7"
       ],
-      "trecho": "O Governo Federal deverá estabelecer uma Política Nacional de Manejo e Controle de Queimadas, Prevenção e Combate aos Incêndios Florestais, que promova a articulação institucional com vistas na substituição do uso do fog"
+      "trecho": "pagamento ou incentivo a serviços ambientais como retribuição, monetária ou não, às atividades de conservação e melhoria dos ecossistemas e que gerem serviços ambientais, tais como, isolada ou cumulativamente:"
     },
     {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 41, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "#redacao-alterada É o Poder Executivo federal autorizado a instituir, sem prejuízo do cumprimento da legislação ambiental, programa de apoio e incentivo à conservação do meio ambiente, bem como para adoção de tecnologias e boas práticas que conciliem a produtividade agropecuária e florestal, com red",
+      "aspecto": "compensacao_taxas",
+      "quando": "Imóvel localizado em zona de amortecimento de UC de proteção integral",
+      "exige": "Elegível a apoio técnico-financeiro de compensação ambiental para recuperação/manutenção de área prioritária, não concessão automática.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "complementar",
+      "depende_de": [],
       "dispositivos": [
-        "art41_cpt"
+        "art41_par6"
       ],
-      "trecho": "#redacao-alterada É o Poder Executivo federal autorizado a instituir, sem prejuízo do cumprimento da legislação ambiental, programa de apoio e incentivo à conservação do meio ambiente, bem como para adoção de tecnologias"
+      "trecho": "Os proprietários localizados nas zonas de amortecimento de Unidades de Conservação de Proteção Integral são elegíveis para receber apoio técnico-financeiro da compensação prevista no art."
     },
     {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 42, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "#redacao-alterada O Governo Federal implantará programa para conversão da multa prevista no art. 50 do Decreto no 6.514, de 22 de julho de 2008, destinado a imóveis rurais, referente a autuações vinculadas a desmatamentos em áreas onde não era vedada a supressão, que foram promovidos sem autorização",
+      "aspecto": "infracoes_sancoes",
+      "quando": "Multa em imóvel rural por desmatamento anterior a 22/07/2008, área onde supressão não era vedada, sem autorização/licença",
+      "exige": "Previsão de programa federal de conversão de multa do art.50 Decreto 6.514; não equivale a cancelamento automático.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "complementar",
+      "depende_de": [],
       "dispositivos": [
         "art42_cpt"
       ],
-      "trecho": "#redacao-alterada O Governo Federal implantará programa para conversão da multa prevista no art. 50 do Decreto no 6.514, de 22 de julho de 2008, destinado a imóveis rurais, referente a autuações vinculadas a desmatamento"
+      "trecho": "O Governo Federal implantará programa para conversão da multa prevista no art. 50 do Decreto no 6.514, de 22 de julho de 2008, destinado a imóveis rurais, referente a autuações vinculadas a desmatamentos em áreas onde não era vedada a supressão, que"
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 44, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "É instituída a Cota de Reserva Ambiental - CRA, título nominativo representativo de área com vegetação nativa, existente ou em processo de recuperação:",
+      "quando": "Proprietário quer emitir CRA de área nativa existente/em recuperação",
+      "exige": "Admite servidão, RL excedente voluntária, RPPN sem sobreposição à RL ou imóvel em UC pública não desapropriado; CAR e laudo comprobatório; pequena propriedade pode CRA da RL; CRF anterior considerada CRA.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art44_cpt"
+        "art44_cpt_inc1",
+        "art44_cpt_inc2",
+        "art44_cpt_inc3",
+        "art44_cpt_inc4",
+        "art44_par1",
+        "art44_par2",
+        "art44_par3",
+        "art44_par4"
       ],
-      "trecho": "É instituída a Cota de Reserva Ambiental - CRA, título nominativo representativo de área com vegetação nativa, existente ou em processo de recuperação:"
+      "trecho": "sob regime de servidão ambiental, instituída na forma do art. 9º-A da Lei nº 6.938, de 31 de agosto de 1981;"
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 45, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A CRA será emitida pelo órgão competente do Sisnama em favor de proprietário de imóvel incluído no CAR que mantenha área nas condições previstas no art. 44.",
+      "quando": "Proposta de emissão de CRA",
+      "exige": "Matrícula atual, identidade/designação, certidão negativa ITR, memorial e pontos de amarração, área/bioma identificados; averbar vínculo na matrícula.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art45_cpt"
+        "art45_par1_inc1",
+        "art45_par1_inc2",
+        "art45_par1_inc3",
+        "art45_par1_inc4",
+        "art45_par1_inc5",
+        "art45_par2_inc3",
+        "art45_par2_inc4",
+        "art45_par3"
       ],
-      "trecho": "A CRA será emitida pelo órgão competente do Sisnama em favor de proprietário de imóvel incluído no CAR que mantenha área nas condições previstas no art. 44."
+      "trecho": "certidão atualizada da matrícula do imóvel expedida pelo registro de imóveis competente;"
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 46, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Cada CRA corresponderá a 1 (um) hectare:",
+      "quando": "Área oferecida para CRA com vegetação nativa ou recomposição nativa",
+      "exige": "Cada CRA equivale 1 ha; órgão avalia estágio/tempo por declaração e vistoria; inviável/improvável regeneração ou recomposição impede emissão.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art46_cpt"
+        "art46_cpt",
+        "art46_cpt_inc1",
+        "art46_cpt_inc2",
+        "art46_par1",
+        "art46_par2"
       ],
       "trecho": "Cada CRA corresponderá a 1 (um) hectare:"
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 47, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "É obrigatório o registro da CRA pelo órgão emitente, no prazo de 30 (trinta) dias, contado da data da sua emissão, em bolsas de mercadorias de âmbito nacional ou em sistemas de registro e de liquidação financeira de ativos autorizados pelo Banco Central do Brasil.",
+      "quando": "CRA emitida pelo órgão",
+      "exige": "Órgão emitente deve registrar título em 30 dias da emissão nos sistemas previstos.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "complementar",
+      "depende_de": [],
       "dispositivos": [
         "art47_cpt"
       ],
-      "trecho": "É obrigatório o registro da CRA pelo órgão emitente, no prazo de 30 (trinta) dias, contado da data da sua emissão, em bolsas de mercadorias de âmbito nacional ou em sistemas de registro e de liquidação financeira de ativ"
+      "trecho": "É obrigatório o registro da CRA pelo órgão emitente, no prazo de 30 (trinta) dias, contado da data da sua emissão, em bolsas de mercadorias de âmbito nacional ou em sistemas de registro e de liquidação financeira de ativos autorizados pelo Banco"
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 48, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A CRA pode ser transferida, onerosa ou gratuitamente, a pessoa física ou a pessoa jurídica de direito público ou privado, mediante termo assinado pelo titular da CRA e pelo adquirente.",
+      "quando": "Transferência ou uso de CRA para compensar RL",
+      "exige": "Termo assinado, efeito após registro; mesmo bioma e requisitos do art.66 §6, averbação nos dois imóveis. Base remete a decisões judiciais; conferir interpretação.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Registro, bioma e extensão"
       ],
       "dispositivos": [
-        "art48_cpt"
+        "art48_cpt",
+        "art48_par1",
+        "art48_par2",
+        "art48_par3",
+        "art48_par4"
       ],
       "trecho": "A CRA pode ser transferida, onerosa ou gratuitamente, a pessoa física ou a pessoa jurídica de direito público ou privado, mediante termo assinado pelo titular da CRA e pelo adquirente."
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 49, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Cabe ao proprietário do imóvel rural em que se situa a área vinculada à CRA a responsabilidade plena pela manutenção das condições de conservação da vegetação nativa da área que deu origem ao título.",
+      "quando": "Imóvel vinculado à CRA muda proprietário ou tem proposta de exploração",
+      "exige": "Proprietário mantém vegetação; vínculo permanece na transmissão; áreas art.44 I–III podem uso por PMFS.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art49_cpt"
+        "art49_cpt",
+        "art49_par1",
+        "art49_par2"
       ],
       "trecho": "Cabe ao proprietário do imóvel rural em que se situa a área vinculada à CRA a responsabilidade plena pela manutenção das condições de conservação da vegetação nativa da área que deu origem ao título."
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 50, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A CRA somente poderá ser cancelada nos seguintes casos:",
+      "quando": "Cancelamento de CRA por desistência, prazo da servidão encerrado ou degradação que inviabiliza vínculo",
+      "exige": "Somente hipóteses legais; se usada em compensação, assegurar RL beneficiária antes do cancelamento, averbar nos dois imóveis, preservadas sanções.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art50_cpt"
+        "art50_cpt_inc1",
+        "art50_cpt_inc2",
+        "art50_cpt_inc3",
+        "art50_par1",
+        "art50_par2",
+        "art50_par3"
       ],
-      "trecho": "A CRA somente poderá ser cancelada nos seguintes casos:"
+      "trecho": "por solicitação do proprietário rural, em caso de desistência de manter áreas nas condições previstas nos incisos I e II do art. 44;"
     },
     {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 51, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "O órgão ambiental competente, ao tomar conhecimento do desmatamento em desacordo com o disposto nesta Lei, deverá embargar a obra ou atividade que deu causa ao uso alternativo do solo, como medida administrativa voltada a impedir a continuidade do dano ambiental, propiciar a regeneração do meio ambi",
+      "aspecto": "infracoes_sancoes",
+      "quando": "Desmatamento ilegal em obra/atividade que deu causa ao uso alternativo do solo",
+      "exige": "Órgão deve embargar local efetivo do desmatamento, sem alcançar subsistência/demais atividades não ligadas à infração; certidão a pedido.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "decisivo",
+      "depende_de": [],
       "dispositivos": [
-        "art51_cpt"
+        "art51_cpt",
+        "art51_par1",
+        "art51_par3"
       ],
-      "trecho": "O órgão ambiental competente, ao tomar conhecimento do desmatamento em desacordo com o disposto nesta Lei, deverá embargar a obra ou atividade que deu causa ao uso alternativo do solo, como medida administrativa voltada"
+      "trecho": "O órgão ambiental competente, ao tomar conhecimento do desmatamento em desacordo com o disposto nesta Lei, deverá embargar a obra ou atividade que deu causa ao uso alternativo do solo, como medida administrativa voltada a impedir a continuidade do"
     },
     {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 52, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A intervenção e a supressão de vegetação em Áreas de Preservação Permanente e de Reserva Legal para as atividades eventuais ou de baixo impacto ambiental, previstas no inciso X do art. 3º, excetuadas as alíneas b e g, quando desenvolvidas nos imóveis a que se refere o inciso V do art. 3o, dependerão",
+      "aspecto": "app_vegetacao",
+      "quando": "Atividade eventual ou baixo impacto do art.3 X em APP/RL de imóvel art.3 V inscrito no CAR",
+      "exige": "Exige declaração simples, exceto captação/condução (b) e pesquisa científica (g); não regra geral de autorização para todos os imóveis.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
+      "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Imóvel beneficiário, CAR e atividade"
       ],
       "dispositivos": [
         "art52_cpt"
       ],
-      "trecho": "A intervenção e a supressão de vegetação em Áreas de Preservação Permanente e de Reserva Legal para as atividades eventuais ou de baixo impacto ambiental, previstas no inciso X do art. 3º, excetuadas as alíneas b e g, qu"
+      "trecho": "A intervenção e a supressão de vegetação em Áreas de Preservação Permanente e de Reserva Legal para as atividades eventuais ou de baixo impacto ambiental, previstas no inciso X do art."
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 53, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Para o registro no CAR da Reserva Legal, nos imóveis a que se refere o inciso V do art. 3º, o proprietário ou possuidor apresentará os dados identificando a área proposta de Reserva Legal, cabendo aos órgãos competentes integrantes do Sisnama, ou instituição por ele habilitada, realizar a captação d",
+      "quando": "Pequena propriedade ou posse rural familiar vai registrar CAR e RL",
+      "exige": "Procedimento simplificado: identificação e comprovação de propriedade/posse, croqui perímetro/APP/remanescentes RL; órgão capta coordenadas RL, registro gratuito e apoio técnico/jurídico.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art53_cpt"
-      ],
-      "trecho": "Para o registro no CAR da Reserva Legal, nos imóveis a que se refere o inciso V do art. 3º, o proprietário ou possuidor apresentará os dados identificando a área proposta de Reserva Legal, cabendo aos órgãos competentes"
-    },
-    {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 54, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Para cumprimento da manutenção da área de reserva legal nos imóveis a que se refere o inciso V do art. 3º, poderão ser computados os plantios de árvores frutíferas, ornamentais ou industriais, compostos por espécies exóticas, cultivadas em sistema intercalar ou em consórcio com espécies nativas da r",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art54_cpt"
-      ],
-      "trecho": "Para cumprimento da manutenção da área de reserva legal nos imóveis a que se refere o inciso V do art. 3º, poderão ser computados os plantios de árvores frutíferas, ornamentais ou industriais, compostos por espécies exót"
-    },
-    {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 55, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A inscrição no CAR dos imóveis a que se refere o inciso V do art. 3º observará procedimento simplificado no qual será obrigatória apenas a apresentação dos documentos mencionados nos incisos I e II do § 1º do art. 29 e de croqui indicando o perímetro do imóvel, as Áreas de Preservação Permanente e o",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
+        "art53_cpt",
+        "art53_par1u",
         "art55_cpt"
       ],
-      "trecho": "A inscrição no CAR dos imóveis a que se refere o inciso V do art. 3º observará procedimento simplificado no qual será obrigatória apenas a apresentação dos documentos mencionados nos incisos I e II do § 1º do art. 29 e d"
+      "trecho": "Para o registro no CAR da Reserva Legal, nos imóveis a que se refere o inciso V do art. 3º, o proprietário ou possuidor apresentará os dados identificando a área proposta de Reserva Legal, cabendo aos órgãos competentes integrantes do Sisnama, ou"
     },
     {
       "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 56, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "O licenciamento ambiental de PMFS comercial nos imóveis a que se refere o inciso V do art. 3º se beneficiará de procedimento simplificado de licenciamento ambiental.",
+      "quando": "Manutenção de RL em imóvel do art.3 V com cultivo agroflorestal",
+      "exige": "Pode computar frutíferas/ornamentais/industriais exóticas intercaladas/consorciadas com nativas regionais; Estado dá apoio técnico à recomposição.",
       "fase": [
-        "LP",
-        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art54_cpt",
+        "art54_par1u"
+      ],
+      "trecho": "Para cumprimento da manutenção da área de reserva legal nos imóveis a que se refere o inciso V do art."
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Manejo eventual sem finalidade comercial direta/indireta para lenha/madeira de uso próprio em RL de imóvel familiar",
+      "exige": "Independe de autorização; retirada anual até 2 m³/ha, não comprometer >15% da biomassa nem exceder 15 m³ lenha/ano por imóvel (posse coletiva por unidade familiar); dispensa reposição para consumo próprio.",
+      "fase": [
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Área RL, biomassa e volumes"
       ],
       "dispositivos": [
-        "art56_cpt"
+        "art56_par1",
+        "art56_par2",
+        "art56_par3",
+        "art56_par4",
+        "art56_par5"
+      ],
+      "trecho": "O manejo sustentável da Reserva Legal para exploração florestal eventual, sem propósito comercial direto ou indireto, para consumo no próprio imóvel a que se refere o inciso V do art."
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Manejo madeireiro sustentável comercial de RL de pequeno imóvel familiar",
+      "exige": "Licenciamento/autorização simplificados, identificação titular, matrícula/posse, croqui/área de manejo, volume, destino e cronograma.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art56_cpt",
+        "art57_cpt",
+        "art57_cpt_inc1",
+        "art57_cpt_inc2",
+        "art57_cpt_inc3"
       ],
       "trecho": "O licenciamento ambiental de PMFS comercial nos imóveis a que se refere o inciso V do art. 3º se beneficiará de procedimento simplificado de licenciamento ambiental."
     },
     {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 57, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Nos imóveis a que se refere o inciso V do art. 3º, o manejo florestal madeireiro sustentável da Reserva Legal com propósito comercial direto ou indireto depende de autorização simplificada do órgão ambiental competente, devendo o interessado apresentar, no mínimo, as seguintes informações:",
+      "aspecto": "compensacao_taxas",
+      "quando": "Pequeno imóvel familiar desenvolve conservação extra, recuperação, agrofloresta, mudas ou serviços ambientais",
+      "exige": "Poder público pode apoiar técnica/financeiramente, mantendo controle e obrigações, sem garantia automática de incentivo.",
       "fase": [
-        "LP",
-        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art58_cpt",
+        "art58_cpt_inc1",
+        "art58_cpt_inc2",
+        "art58_cpt_inc3",
+        "art58_cpt_inc4",
+        "art58_cpt_inc5",
+        "art58_cpt_inc6",
+        "art58_cpt_inc7",
+        "art58_cpt_inc8"
+      ],
+      "trecho": "Assegurado o controle e a fiscalização dos órgãos ambientais competentes dos respectivos planos ou projetos, assim como as obrigações do detentor do imóvel, o Poder Público poderá instituir programa de apoio técnico e incentivos financeiros, podendo"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Proprietário/possuidor notificado após validação CAR e identificação de passivos para adesão PRA",
+      "exige": "Requerer PRA em um ano da notificação, condicionada inscrição CAR e art.29 §4; assinar termo convocado, título executivo extrajudicial.",
+      "fase": [
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Data ciência, CAR, elegibilidade"
+      ],
+      "dispositivos": [
+        "art59_par2",
+        "art59_par3"
+      ],
+      "trecho": "A inscrição do imóvel rural no CAR é condição obrigatória para a adesão ao PRA, que será requerida pelo proprietário ou possuidor do imóvel rural no prazo de 1 (um) ano, contado da notificação pelo órgão competente, que realizará previamente a"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Infração por supressão irregular pré-22/07/2008 em APP, RL ou uso restrito e processo PRA/termo em cumprimento",
+      "exige": "Restrições à autuação no período legal; sanções suspensas após assinatura; multas convertidas em serviços se obrigações cumpridas. Não abrange supressão posterior.",
+      "fase": [
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Data infração, prazo PRA e cumprimento"
+      ],
+      "dispositivos": [
+        "art59_par4",
+        "art59_par5"
+      ],
+      "trecho": "No período entre a publicação desta Lei e o vencimento do prazo de adesão do interessado ao PRA, e enquanto estiver sendo cumprido o termo de compromisso, o proprietário ou possuidor não poderá ser autuado por infrações cometidas antes de 22 de"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Estado não implantou PRA no prazo de 31/12/2020 ou imóvel está cumprindo termo de compromisso PRA",
+      "exige": "Texto permite adesão ao PRA federal no caso previsto; durante cumprimento termo, não negar financiamento por descumprimentos indicados na lei, com dados oficiais.",
+      "fase": [
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Disponibilidade PRA e termo em cumprimento"
+      ],
+      "dispositivos": [
+        "art59_par7",
+        "art59_par8"
+      ],
+      "trecho": "Caso os Estados e o Distrito Federal não implantem o PRA até 31 de dezembro de 2020, o proprietário ou possuidor de imóvel rural poderá aderir ao PRA implantado pela União, observado o disposto no § 2º deste artigo."
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Termo de compromisso de regularização rural assinado e cumprido",
+      "exige": "Suspende punibilidade dos crimes dos arts.38,39,48 Lei 9.605, prescrição interrompida; extingue punibilidade com efetiva regularização.",
+      "fase": [
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art60_cpt",
+        "art60_par1",
+        "art60_par2"
+      ],
+      "trecho": "A assinatura de termo de compromisso para regularização de imóvel ou posse rural perante o órgão ambiental competente, mencionado no art. 59, suspenderá a punibilidade dos crimes previstos nos arts."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Atividade agrossilvipastoril, ecoturismo ou turismo rural preexistente em APP rural consolidada até 22/07/2008",
+      "exige": "Somente continuidade dessas atividades; informar CAR, adotar práticas conservação solo/água e critérios PRA; vedada nova conversão. Considerar área do imóvel detida naquela data.",
+      "fase": [
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Prova ocupação/data, uso e área original"
       ],
       "dispositivos": [
-        "art57_cpt"
+        "art61-a_cpt",
+        "art61-a_par8",
+        "art61-a_par9",
+        "art61-a_par10",
+        "art61-a_par11",
+        "art61-a_par15"
       ],
-      "trecho": "Nos imóveis a que se refere o inciso V do art. 3º, o manejo florestal madeireiro sustentável da Reserva Legal com propósito comercial direto ou indireto depende de autorização simplificada do órgão ambiental competente,"
+      "trecho": "Nas Áreas de Preservação Permanente, é autorizada, exclusivamente, a continuidade das atividades agrossilvipastoris, de ecoturismo e de turismo rural em áreas rurais consolidadas até 22 de julho de 2008."
     },
     {
-      "aspecto": "reserva_legal_car",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 58, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "#redacao-alterada Assegurado o controle e a fiscalização dos órgãos ambientais competentes dos respectivos planos ou projetos, assim como as obrigações do detentor do imóvel, o Poder Público poderá instituir programa de apoio técnico e incentivos financeiros, podendo incluir medidas indutoras e linh",
+      "aspecto": "app_vegetacao",
+      "quando": "APP consolidada rural junto a curso natural, imóvel com até 1 módulo fiscal em 22/07/2008",
+      "exige": "Recompor 5 m desde borda da calha do leito regular, independentemente da largura do curso; regra de recomposição, não APP geral de obra nova.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Área histórica e ocupação consolidada"
       ],
       "dispositivos": [
-        "art58_cpt"
+        "art61-a_par1",
+        "art61-a_par8"
       ],
-      "trecho": "#redacao-alterada Assegurado o controle e a fiscalização dos órgãos ambientais competentes dos respectivos planos ou projetos, assim como as obrigações do detentor do imóvel, o Poder Público poderá instituir programa de"
-    },
-    {
-      "aspecto": "reserva_legal_car",
-      "quando": "A propriedade ou posse rural precisa aderir ao Programa de Regularização Ambiental.",
-      "exige": "#redacao-alterada A União, os Estados e o Distrito Federal deverão implantar Programas de Regularização Ambiental (PRAs) de posses e propriedades rurais, com o objetivo de adequá-las aos termos deste Capítulo. (“Caput” do artigo com redação dada pela Lei nº 13.887, de 17/10/2019)",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "decisivo",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art59_cpt"
-      ],
-      "trecho": "#redacao-alterada A União, os Estados e o Distrito Federal deverão implantar Programas de Regularização Ambiental (PRAs) de posses e propriedades rurais, com o objetivo de adequá-las aos termos deste Capítulo. (“Caput” d"
+      "trecho": "Para os imóveis rurais com área de até 1 (um) módulo fiscal que possuam áreas consolidadas em Áreas de Preservação Permanente ao longo de cursos d'água naturais, será obrigatória a recomposição das respectivas faixas marginais em 5 (cinco) metros,"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 60, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A assinatura de termo de compromisso para regularização de imóvel ou posse rural perante o órgão ambiental competente, mencionado no art. 59, suspenderá a punibilidade dos crimes previstos nos arts. 38, 39 e 48 da Lei nº 9.605, de 12 de fevereiro de 1998, enquanto o termo estiver sendo cumprido.",
+      "quando": "APP rural consolidada ao longo de curso natural, imóvel >1 até 2 módulos fiscais em 22/07/2008",
+      "exige": "Recompor 8 m da borda da calha do leito regular independentemente da largura.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Área histórica e ocupação"
       ],
       "dispositivos": [
-        "art60_cpt"
+        "art61-a_par2",
+        "art61-a_par8"
       ],
-      "trecho": "A assinatura de termo de compromisso para regularização de imóvel ou posse rural perante o órgão ambiental competente, mencionado no art. 59, suspenderá a punibilidade dos crimes previstos nos arts. 38, 39 e 48 da Lei nº"
+      "trecho": "Para os imóveis rurais com área superior a 1 (um) módulo fiscal e de até 2 (dois) módulos fiscais que possuam áreas consolidadas em Áreas de Preservação Permanente ao longo de cursos d'água naturais, será obrigatória a recomposição das respectivas"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "A vistoria encontra área rural consolidada, ocupação antiga ou passivo em APP/Reserva Legal.",
-      "exige": "#incluido Nas Áreas de Preservação Permanente, é autorizada, exclusivamente, a continuidade das atividades agrossilvipastoris, de ecoturismo e de turismo rural em áreas rurais consolidadas até 22 de julho de 2008. (“Caput” do artigo acrescido pela Medida Provisória nº 571, de 25/5/2012, convertida n",
+      "quando": "APP rural consolidada ao longo de curso natural, imóvel >2 até 4 módulos fiscais em 22/07/2008",
+      "exige": "Recompor 15 m da borda da calha do leito regular independentemente da largura.",
       "fase": [
-        "LP",
-        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Área histórica e ocupação"
+      ],
+      "dispositivos": [
+        "art61-a_par3",
+        "art61-a_par8"
+      ],
+      "trecho": "Para os imóveis rurais com área superior a 2 (dois) módulos fiscais e de até 4 (quatro) módulos fiscais que possuam áreas consolidadas em Áreas de Preservação Permanente ao longo de cursos d'água naturais, será obrigatória a recomposição das"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "APP rural consolidada junto a curso natural, imóvel >4 módulos fiscais em 22/07/2008",
+      "exige": "Recompor faixa definida no PRA entre 20 m e 100 m da borda da calha do leito regular.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Área histórica e determinação PRA"
+      ],
+      "dispositivos": [
+        "art61-a_par4_inc2",
+        "art61-a_par4",
+        "art61-a_par8"
+      ],
+      "trecho": "nos demais casos, conforme determinação do PRA, observado o mínimo de 20 (vinte) e o máximo de 100 (cem) metros, contados da borda da calha do leito regular."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Atividade rural consolidada no entorno de nascente/olho d'água perene até 22/07/2008",
+      "exige": "Recompor raio mínimo de 15 m, manutenção de atividades do caput admitida nas condições.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Prova consolidação e perenidade"
+      ],
+      "dispositivos": [
+        "art61-a_par5"
+      ],
+      "trecho": "Nos casos de áreas rurais consolidadas em Áreas de Preservação Permanente no entorno de nascentes e olhos d'água perenes, será admitida a manutenção de atividades agrossilvipastoris, de ecoturismo ou de turismo rural, sendo obrigatória a"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "APP rural consolidada no entorno de lago/lagoa natural até 22/07/2008",
+      "exige": "Recompor faixa mínima conforme área histórica: até 1 módulo 5 m; >1 até 2, 8 m; >2 até 4, 15 m; >4, 30 m.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Módulos em 22/07/2008"
+      ],
+      "dispositivos": [
+        "art61-a_par6_inc1",
+        "art61-a_par6_inc2",
+        "art61-a_par6_inc3",
+        "art61-a_par6_inc4",
+        "art61-a_par6",
+        "art61-a_par8"
+      ],
+      "trecho": "5 (cinco) metros, para imóveis rurais com área de até 1 (um) módulo fiscal;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Vereda com área rural consolidada até 22/07/2008",
+      "exige": "Recompor faixa horizontal desde espaço brejoso/encharcado: até 4 módulos 30 m; acima 50 m.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Área histórica e identificação da vereda"
+      ],
+      "dispositivos": [
+        "art61-a_par7_inc1",
+        "art61-a_par7_inc2",
+        "art61-a_par7",
+        "art61-a_par8"
+      ],
+      "trecho": "30 (trinta) metros, para imóveis rurais com área de até 4 (quatro) módulos fiscais; e"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Residência, acesso ou infraestrutura associada à atividade consolidada do caput em APP",
+      "exige": "Manutenção admitida se não oferecer risco à vida/integridade física.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Risco e associação à atividade consolidada"
+      ],
+      "dispositivos": [
+        "art61-a_par12"
+      ],
+      "trecho": "Será admitida a manutenção de residências e da infraestrutura associada às atividades agrossilvipastoris, de ecoturismo e de turismo rural, inclusive o acesso a essas atividades, independentemente das determinações contidas no caput e nos §§ 1º a"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Recomposição de APP nos termos art.61-A",
+      "exige": "Regeneração natural, plantio nativo ou combinação; imóvel art.3 V pode intercalar exóticas lenhosas/perenes/ciclo longo com nativas regionais até 50% da área recomposta.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art61-a_par13_inc1",
+        "art61-a_par13_inc2",
+        "art61-a_par13_inc3",
+        "art61-a_par13_inc4"
+      ],
+      "trecho": "condução de regeneração natural de espécies nativas;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "APP consolidada com risco de erosão/inundação ou situada em bacia declarada crítica",
+      "exige": "Poder público determina mitigação para estabilidade/qualidade água após deliberação; em bacia crítica pode fixar metas superiores por ato próprio.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Risco, ato e deliberação"
+      ],
+      "dispositivos": [
+        "art61-a_par14",
+        "art61-a_par17"
+      ],
+      "trecho": "Em todos os casos previstos neste artigo, o Poder Público, verificada a existência de risco de agravamento de processos erosivos ou de inundações, determinará a adoção de medidas mitigadoras que garantam a estabilidade das margens e a qualidade da"
+    },
+    {
+      "aspecto": "unidade_conservacao",
+      "quando": "APP em imóvel dentro de UC de proteção integral criada até publicação da lei",
+      "exige": "Não reconhecer consolidação dos §§1–15, ressalvado plano de manejo aprovado; cumprir medidas indicadas.",
+      "fase": [
         "LO",
         "fiscalizacao"
       ],
       "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Data criação, limites e plano"
       ],
       "dispositivos": [
-        "art61-a_cpt"
+        "art61-a_par16"
       ],
-      "trecho": "#incluido Nas Áreas de Preservação Permanente, é autorizada, exclusivamente, a continuidade das atividades agrossilvipastoris, de ecoturismo e de turismo rural em áreas rurais consolidadas até 22 de julho de 2008. (“Capu"
+      "trecho": "As Áreas de Preservação Permanente localizadas em imóveis inseridos nos limites de Unidades de Conservação de Proteção Integral criadas por ato do Poder Público até a data de publicação desta Lei não são passíveis de ter quaisquer atividades"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "A vistoria encontra área rural consolidada, ocupação antiga ou passivo em APP/Reserva Legal.",
-      "exige": "#incluido #redacao-alterada Aos proprietários e possuidores dos imóveis rurais que, em 22 de julho de 2008, detinham até 10 (dez) módulos fiscais e desenvolviam atividades agrossilvipastoris nas áreas consolidadas em Áreas de Preservação Permanente, é garantido que a exigência de recomposição, nos t",
+      "quando": "Imóvel detido em 22/07/2008 com área até 4 módulos e agrossilvipastoril em APP consolidada",
+      "exige": "Soma da exigência de recomposição APP não ultrapassa 10% área total (até 2 módulos) ou 20% (>2 até 4); caput menciona até 10, sem percentual para >4 no texto lido.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
-      "peso": "decisivo",
+      "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Área histórica, usos e percentual"
       ],
       "dispositivos": [
+        "art61-b_cpt_inc1",
+        "art61-b_cpt_inc2",
         "art61-b_cpt"
       ],
-      "trecho": "#incluido #redacao-alterada Aos proprietários e possuidores dos imóveis rurais que, em 22 de julho de 2008, detinham até 10 (dez) módulos fiscais e desenvolviam atividades agrossilvipastoris nas áreas consolidadas em Áre"
+      "trecho": "10% (dez por cento) da área total do imóvel, para imóveis rurais com área de até 2 (dois) módulos fiscais; e"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "A vistoria encontra área rural consolidada, ocupação antiga ou passivo em APP/Reserva Legal.",
-      "exige": "#incluido Para os assentamentos do Programa de Reforma Agrária a recomposição de áreas consolidadas em Áreas de Preservação Permanente ao longo ou no entorno de cursos d'água, lagos e lagoas naturais observará as exigências estabelecidas no art. 61-A, observados os limites de cada área demarcada ind",
+      "quando": "Assentamento do Programa de Reforma Agrária com APP consolidada junto/entorno de curso natural ou lago natural",
+      "exige": "Recomposição art.61-A conforme limites de cada área individual demarcada em concessão de uso até titulação INCRA.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
-      "peso": "decisivo",
+      "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Demarcação e contrato"
       ],
       "dispositivos": [
         "art61-c_cpt"
       ],
-      "trecho": "#incluido Para os assentamentos do Programa de Reforma Agrária a recomposição de áreas consolidadas em Áreas de Preservação Permanente ao longo ou no entorno de cursos d'água, lagos e lagoas naturais observará as exigênc"
+      "trecho": "Para os assentamentos do Programa de Reforma Agrária a recomposição de áreas consolidadas em Áreas de Preservação Permanente ao longo ou no entorno de cursos d'água, lagos e lagoas naturais observará as exigências estabelecidas no art."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 62, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Para os reservatórios artificiais de água destinados a geração de energia ou abastecimento público que foram registrados ou tiveram seus contratos de concessão ou autorização assinados anteriormente à Medida Provisória nº 2.166-67, de 24 de agosto de 2001, a faixa da Área de Preservação Permanente s",
+      "quando": "Reservatório artificial energia/abastecimento público registrado ou contrato de concessão/autorização antes da MP 2.166-67 de 24/08/2001",
+      "exige": "APP corresponde à distância entre nível máximo operativo normal e cota máxima maximorum, regime especial não faixa geral do art.5.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Data do contrato/registro e cotas"
       ],
       "dispositivos": [
         "art62_cpt"
       ],
-      "trecho": "Para os reservatórios artificiais de água destinados a geração de energia ou abastecimento público que foram registrados ou tiveram seus contratos de concessão ou autorização assinados anteriormente à Medida Provisória n"
+      "trecho": "Para os reservatórios artificiais de água destinados a geração de energia ou abastecimento público que foram registrados ou tiveram seus contratos de concessão ou autorização assinados anteriormente à Medida Provisória nº 2.166-67, de 24 de agosto"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 63, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Nas áreas rurais consolidadas nos locais de que tratam os incisos V, VIII, IX e X do art. 4º, será admitida a manutenção de atividades florestais, culturas de espécies lenhosas, perenes ou de ciclo longo, bem como da infraestrutura física associada ao desenvolvimento de atividades agrossilvipastoris",
+      "quando": "Área rural consolidada em encosta >45°, borda de chapada, topo morro ou altitude >1800 m",
+      "exige": "Manter atividade florestal, culturas lenhosas/perenes/ciclo longo e infraestrutura agrossilvipastoril, sem nova conversão; pastoreio extensivo apenas em campo natural/já convertido, boas práticas conservação.",
       "fase": [
-        "LP",
-        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art63_cpt",
+        "art63_par1",
+        "art63_par2"
+      ],
+      "trecho": "Nas áreas rurais consolidadas nos locais de que tratam os incisos V, VIII, IX e X do art. 4º, será admitida a manutenção de atividades florestais, culturas de espécies lenhosas, perenes ou de ciclo longo, bem como da infraestrutura física associada"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Borda de tabuleiro/chapada em imóvel rural até 4 módulos, outras atividades consolidadas, dentro PRA",
+      "exige": "Pode admitir consolidação de outras agrossilvipastoris com boas práticas e deliberação conselho, salvo risco de vida.",
+      "fase": [
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "PRA, deliberação, área e risco"
       ],
       "dispositivos": [
-        "art63_cpt"
+        "art63_par3"
       ],
-      "trecho": "Nas áreas rurais consolidadas nos locais de que tratam os incisos V, VIII, IX e X do art. 4º, será admitida a manutenção de atividades florestais, culturas de espécies lenhosas, perenes ou de ciclo longo, bem como da inf"
+      "trecho": "Admite-se, nas Áreas de Preservação Permanente, previstas no inciso VIII do art. 4º, dos imóveis rurais de até 4 (quatro) módulos fiscais, no âmbito do PRA, a partir de boas práticas agronômicas e de conservação do solo e da água, mediante"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Há pedido de regularização de imóvel rural com APP consolidada e curso d’água de largura enquadrável na tabela.",
-      "exige": "#redacao-alterada Na Reurb-S dos núcleos urbanos informais que ocupam Áreas de Preservação Permanente, a regularização fundiária será admitida por meio da aprovação do projeto de regularização fundiária, na forma da lei específica de regularização fundiária urbana. (“Caput” do artigo com redação dad",
+      "quando": "Núcleo urbano informal em APP submetido a Reurb-S",
+      "exige": "Aprovação de projeto de regularização com estudo técnico de melhoria ambiental, situação, saneamento, riscos/inundação, recuperação, sustentabilidade/habitabilidade, proteção UC e acesso público à água. Não é obra nova de habitação de interesse social por si.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Natureza Reurb-S e estudo"
       ],
       "dispositivos": [
-        "art64_cpt"
+        "art64_cpt",
+        "art64_par1",
+        "art64_par2_inc1",
+        "art64_par2_inc2",
+        "art64_par2_inc3",
+        "art64_par2_inc4",
+        "art64_par2_inc5",
+        "art64_par2_inc6",
+        "art64_par2_inc7"
       ],
-      "trecho": "#redacao-alterada Na Reurb-S dos núcleos urbanos informais que ocupam Áreas de Preservação Permanente, a regularização fundiária será admitida por meio da aprovação do projeto de regularização fundiária, na forma da lei"
+      "trecho": "Na Reurb-S dos núcleos urbanos informais que ocupam Áreas de Preservação Permanente, a regularização fundiária será admitida por meio da aprovação do projeto de regularização fundiária, na forma da lei específica de regularização fundiária urbana."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Há regularização de ocupação em APP consolidada em torno de nascente, olho d’água, lago ou lagoa natural.",
-      "exige": "#redacao-alterada Na Reurb-E dos núcleos urbanos informais que ocupam Áreas de Preservação Permanente não identificadas como áreas de risco, a regularização fundiária será admitida por meio da aprovação do projeto de regularização fundiária, na forma da lei específica de regularização fundiária urba",
+      "quando": "Reurb-E de núcleo urbano informal em APP não identificada como área de risco",
+      "exige": "Aprovar projeto com estudo de melhoria ambiental, caracterização, passivos, infraestrutura, UC/mananciais, ocupação, riscos, faixas a resguardar/recuperar, sustentabilidade/habitabilidade e acesso a águas quando couber.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Reurb-E, identificação de risco"
       ],
       "dispositivos": [
-        "art65_cpt"
+        "art65_cpt",
+        "art65_par1",
+        "art65_par1_inc1",
+        "art65_par1_inc2",
+        "art65_par1_inc3",
+        "art65_par1_inc4",
+        "art65_par1_inc5",
+        "art65_par1_inc6",
+        "art65_par1_inc7",
+        "art65_par1_inc8",
+        "art65_par1_inc9",
+        "art65_par1_inc10"
       ],
-      "trecho": "#redacao-alterada Na Reurb-E dos núcleos urbanos informais que ocupam Áreas de Preservação Permanente não identificadas como áreas de risco, a regularização fundiária será admitida por meio da aprovação do projeto de reg"
+      "trecho": "Na Reurb-E dos núcleos urbanos informais que ocupam Áreas de Preservação Permanente não identificadas como áreas de risco, a regularização fundiária será admitida por meio da aprovação do projeto de regularização fundiária, na forma da lei"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Há regularização de área rural consolidada no entorno de vereda.",
-      "exige": "O proprietário ou possuidor de imóvel rural que detinha, em 22 de julho de 2008, área de Reserva Legal em extensão inferior ao estabelecido no art. 12, poderá regularizar sua situação, independentemente da adesão ao PRA, adotando as seguintes alternativas, isolada ou conjuntamente:",
+      "quando": "Reurb-E em APP ao longo de rio ou outro curso d'água",
+      "exige": "Faixa não edificável mínima 15 m de cada lado; em área urbana tombada pode redefinir pelos parâmetros do tombamento. Não regra geral de APP para loteamento novo.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "decisivo",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Enquadramento Reurb-E e tombamento"
       ],
       "dispositivos": [
+        "art65_par2",
+        "art65_par3"
+      ],
+      "trecho": "Para fins da regularização ambiental prevista no caput, ao longo dos rios ou de qualquer curso d'água, será mantida faixa não edificável com largura mínima de 15 (quinze) metros de cada lado."
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Imóvel rural em 22/07/2008 tinha RL inferior ao art.12",
+      "exige": "Regularizar independentemente PRA por recomposição, regeneração ou compensação isoladas/conjuntas; obrigação real ao sucessor.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art66_cpt_inc1",
+        "art66_cpt_inc2",
+        "art66_cpt_inc3",
+        "art66_par1",
         "art66_cpt"
       ],
-      "trecho": "O proprietário ou possuidor de imóvel rural que detinha, em 22 de julho de 2008, área de Reserva Legal em extensão inferior ao estabelecido no art. 12, poderá regularizar sua situação, independentemente da adesão ao PRA,"
+      "trecho": "recompor a Reserva Legal;"
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "Há regularização de área rural consolidada em encosta, borda de tabuleiro ou chapada.",
-      "exige": "Nos imóveis rurais que detinham, em 22 de julho de 2008, área de até 4 (quatro) módulos fiscais e que possuam remanescente de vegetação nativa em percentuais inferiores ao previsto no art. 12, a Reserva Legal será constituída com a área ocupada com a vegetação nativa existente em 22 de julho de 2008",
+      "aspecto": "reserva_legal_car",
+      "quando": "Optou por recomposição de déficit histórico de RL",
+      "exige": "Concluir até 20 anos, pelo menos 1/10 da área necessária a cada dois; intercalar exóticas/frutíferas com nativas regionais até 50% área recomposta; direito à exploração econômica nos termos da lei.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
-      "peso": "decisivo",
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art66_par2",
+        "art66_par3_inc1",
+        "art66_par3_inc2",
+        "art66_par4"
+      ],
+      "trecho": "A recomposição de que trata o inciso I do caput deverá atender os critérios estipulados pelo órgão competente do Sisnama e ser concluída em até 20 (vinte) anos, abrangendo, a cada 2 (dois) anos, no mínimo 1/10 (um décimo) da área total necessária à"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Pretende compensar déficit histórico de RL",
+      "exige": "CAR prévio, CRA, arrendamento servidão/RL, doação UC pública pendente fundiária ou outra área equivalente excedente com vegetação. Extensão equivalente, mesmo bioma, fora Estado áreas prioritárias, não viabiliza conversão nova.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "CAR, localização, extensão, bioma e prioridade"
+      ],
+      "dispositivos": [
+        "art66_par5_inc1",
+        "art66_par5_inc2",
+        "art66_par5_inc3",
+        "art66_par5_inc4",
+        "art66_par6_inc1",
+        "art66_par6_inc2",
+        "art66_par6_inc3",
+        "art66_par9"
+      ],
+      "trecho": "aquisição de Cota de Reserva Ambiental - CRA;"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Pessoa jurídica de direito público possui imóvel rural com déficit RL e área em UC pública a criar/pendente regularização",
+      "exige": "Compensação pode via concessão de direito real de uso ou doação ao órgão da UC.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art66_par8"
+      ],
+      "trecho": "Quando se tratar de imóveis públicos, a compensação de que trata o inciso III do caput poderá ser feita mediante concessão de direito real de uso ou doação, por parte da pessoa jurídica de direito público proprietária de imóvel rural que não detém"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Imóvel rural em 22/07/2008 até 4 módulos com remanescente inferior ao art.12",
+      "exige": "RL constituída pela vegetação nativa existente naquela data; vedadas novas conversões.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Área e remanescente histórico"
       ],
       "dispositivos": [
         "art67_cpt"
       ],
-      "trecho": "Nos imóveis rurais que detinham, em 22 de julho de 2008, área de até 4 (quatro) módulos fiscais e que possuam remanescente de vegetação nativa em percentuais inferiores ao previsto no art. 12, a Reserva Legal será consti"
+      "trecho": "Nos imóveis rurais que detinham, em 22 de julho de 2008, área de até 4 (quatro) módulos fiscais e que possuam remanescente de vegetação nativa em percentuais inferiores ao previsto no art."
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Supressão antiga de nativa respeitou percentual RL da legislação vigente à época",
+      "exige": "Dispensa recompor/compensar/regenerar para percentual atual, mediante prova histórica admissível.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Data, lei à época e prova"
+      ],
+      "dispositivos": [
+        "art68_cpt",
+        "art68_par1"
+      ],
+      "trecho": "Os proprietários ou possuidores de imóveis rurais que realizaram supressão de vegetação nativa respeitando os percentuais de Reserva Legal previstos pela legislação em vigor à época em que ocorreu a supressão são dispensados de promover a"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 68, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Os proprietários ou possuidores de imóveis rurais que realizaram supressão de vegetação nativa respeitando os percentuais de Reserva Legal previstos pela legislação em vigor à época em que ocorreu a supressão são dispensados de promover a recomposição, compensação ou regeneração para os percentuais",
+      "quando": "Comercializa ou adquire motosserras, usa/porta equipamento ou fabrica",
+      "exige": "Registro órgão federal, licença porte/uso renovada a cada dois anos; fabricante imprime número visível, encaminha sequência e inclui em nota fiscal.",
       "fase": [
         "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art68_cpt"
-      ],
-      "trecho": "Os proprietários ou possuidores de imóveis rurais que realizaram supressão de vegetação nativa respeitando os percentuais de Reserva Legal previstos pela legislação em vigor à época em que ocorreu a supressão são dispens"
-    },
-    {
-      "aspecto": "infracoes_sancoes",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 69, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "São obrigados a registro no órgão federal competente do Sisnama os estabelecimentos comerciais responsáveis pela comercialização de motosserras, bem como aqueles que as adquirirem.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art69_cpt"
+        "art69_cpt",
+        "art69_par1",
+        "art69_par2"
       ],
       "trecho": "São obrigados a registro no órgão federal competente do Sisnama os estabelecimentos comerciais responsáveis pela comercialização de motosserras, bem como aqueles que as adquirirem."
     },
     {
-      "aspecto": "infracoes_sancoes",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 70, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Além do disposto nesta Lei e sem prejuízo da criação de unidades de conservação da natureza, na forma da Lei nº 9.985, de 18 de julho de 2000, e de outras ações cabíveis voltadas à proteção das florestas e outras formas de vegetação, o poder público federal, estadual ou municipal poderá:",
+      "aspecto": "app_vegetacao",
+      "quando": "Corte de espécie rara/endêmica/ameaçada/subsistência tradicional, árvore imune de corte ou atividade de extração/indústria/comércio florestal",
+      "exige": "Verificar proibições/limitações e autorização prévia da área, ato de imunidade e exigências administrativas de registro/controle editadas pelo poder competente.",
       "fase": [
         "LP",
         "LI",
         "LO",
+        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Ato específico e espécie/localização"
       ],
       "dispositivos": [
-        "art70_cpt"
+        "art70_cpt_inc1",
+        "art70_cpt_inc2",
+        "art70_cpt_inc3"
       ],
-      "trecho": "Além do disposto nesta Lei e sem prejuízo da criação de unidades de conservação da natureza, na forma da Lei nº 9.985, de 18 de julho de 2000, e de outras ações cabíveis voltadas à proteção das florestas e outras formas"
+      "trecho": "proibir ou limitar o corte das espécies da flora raras, endêmicas, em perigo ou ameaçadas de extinção, bem como das espécies necessárias à subsistência das populações tradicionais, delimitando as áreas compreendidas no ato, fazendo depender de"
     },
     {
-      "aspecto": "infracoes_sancoes",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 71, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A União, em conjunto com os Estados, o Distrito Federal e os Municípios, realizará o Inventário Florestal Nacional, para subsidiar a análise da existência e qualidade das florestas do País, em imóveis privados e terras públicas.",
+      "aspecto": "licenciamento",
+      "quando": "Silvicultura em área apta para uso alternativo do solo",
+      "exige": "Equiparada à agricultura para efeitos desta Lei, não dispensa licenciamento por outras normas.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
+        "LP"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art71_cpt"
-      ],
-      "trecho": "A União, em conjunto com os Estados, o Distrito Federal e os Municípios, realizará o Inventário Florestal Nacional, para subsidiar a análise da existência e qualidade das florestas do País, em imóveis privados e terras p"
-    },
-    {
-      "aspecto": "infracoes_sancoes",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 72, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Para efeitos desta Lei, a atividade de silvicultura, quando realizada em área apta ao uso alternativo do solo, é equiparada à atividade agrícola, nos termos da Lei nº 8.171, de 17 de janeiro de 1991, que \"dispõe sobre a política agrícola\".",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "complementar",
+      "depende_de": [],
       "dispositivos": [
         "art72_cpt"
       ],
-      "trecho": "Para efeitos desta Lei, a atividade de silvicultura, quando realizada em área apta ao uso alternativo do solo, é equiparada à atividade agrícola, nos termos da Lei nº 8.171, de 17 de janeiro de 1991, que \"dispõe sobre a"
+      "trecho": "Para efeitos desta Lei, a atividade de silvicultura, quando realizada em área apta ao uso alternativo do solo, é equiparada à atividade agrícola, nos termos da Lei nº 8.171, de 17 de janeiro de 1991, que \"dispõe sobre a política agrícola\"."
     },
     {
-      "aspecto": "infracoes_sancoes",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 73, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Os órgãos centrais e executores do Sisnama criarão e implementarão, com a participação dos órgãos estaduais, indicadores de sustentabilidade, a serem publicados semestralmente, com vistas em aferir a evolução dos componentes do sistema abrangidos por disposições desta Lei.",
+      "aspecto": "reserva_legal_car",
+      "quando": "Instituição de servidão ambiental voluntária para conservação ou compensação de RL",
+      "exige": "Regra incorporada à Lei 6.938 art.9-A: instrumento com memorial georreferenciado, objeto, deveres/prazo, não APP/RL mínima, restrição ao menos equivalente à RL, averbação e vedação de mudar destinação durante prazo.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art73_cpt"
+        "art78_cpt_alt1",
+        "art78_cpt_alt2",
+        "art78_cpt_alt3",
+        "art78_cpt_alt4",
+        "art78_cpt_alt5",
+        "art78_cpt_alt6",
+        "art78_cpt_alt7",
+        "art78_cpt_alt8",
+        "art78_cpt_alt9",
+        "art78_cpt_alt10",
+        "art78_cpt_alt11",
+        "art78_cpt_alt12",
+        "art78_cpt_alt13"
       ],
-      "trecho": "Os órgãos centrais e executores do Sisnama criarão e implementarão, com a participação dos órgãos estaduais, indicadores de sustentabilidade, a serem publicados semestralmente, com vistas em aferir a evolução dos compone"
+      "trecho": "> \"Art. 9º-A O proprietário ou possuidor de imóvel, pessoa natural ou jurídica, pode, por instrumento público ou particular ou por termo administrativo firmado perante órgão integrante do Sisnama, limitar o uso de toda a sua propriedade ou de parte"
     },
     {
-      "aspecto": "infracoes_sancoes",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 74, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A Câmara de Comércio Exterior - CAMEX, de que trata o art. 20-B da Lei nº 9.649, de 27 de maio de 1998, com a redação dada pela Medida Provisória nº 2.216-37, de 31 de agosto de 2001, é autorizada a adotar medidas de restrição às importações de bens de origem agropecuária ou florestal produzidos em",
+      "aspecto": "reserva_legal_car",
+      "quando": "Proprietário solicita crédito agrícola",
+      "exige": "Texto condiciona concessão a CAR após 31/12/2017 e prevê prorrogação ligada ao art.29 §3; base mostra redações, verificar prazo aplicável e exceção art.59 §8.",
       "fase": [
-        "LP",
-        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "CAR e regra financeira vigente"
+      ],
+      "dispositivos": [
+        "art78-a_cpt",
+        "art78-a_par1u"
+      ],
+      "trecho": "Após 31 de dezembro de 2017, as instituições financeiras só concederão crédito agrícola, em qualquer de suas modalidades, para proprietários de imóveis rurais que estejam inscritos no CAR."
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "Servidão ambiental temporária ou transferência/cessão/alienação",
+      "exige": "Regra inserida Lei 6.938 arts.9-B/C: prazo temporário mínimo 15 anos, averbar contrato com delimitação/objeto/deveres/benefícios/garantia; dono mantém e permite inspeção, detentor documenta/monitora/presta informações.",
+      "fase": [
         "LO",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "depende_de": [],
       "dispositivos": [
-        "art74_cpt"
+        "art79_cpt_alt1",
+        "art79_cpt_alt2",
+        "art79_cpt_alt5",
+        "art79_cpt_alt6",
+        "art79_cpt_alt7",
+        "art79_cpt_alt8",
+        "art79_cpt_alt9",
+        "art79_cpt_alt10",
+        "art79_cpt_alt11",
+        "art79_cpt_alt12",
+        "art79_cpt_alt14",
+        "art79_cpt_alt15",
+        "art79_cpt_alt16",
+        "art79_cpt_alt19",
+        "art79_cpt_alt20",
+        "art79_cpt_alt21",
+        "art79_cpt_alt22"
       ],
-      "trecho": "A Câmara de Comércio Exterior - CAMEX, de que trata o art. 20-B da Lei nº 9.649, de 27 de maio de 1998, com a redação dada pela Medida Provisória nº 2.216-37, de 31 de agosto de 2001, é autorizada a adotar medidas de res"
+      "trecho": "> \"Art. 9º-B A servidão ambiental poderá ser onerosa ou gratuita, temporária ou perpétua."
     },
     {
-      "aspecto": "infracoes_sancoes",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 75, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Os PRAs instituídos pela União, Estados e Distrito Federal deverão incluir mecanismo que permita o acompanhamento de sua implementação, considerando os objetivos e metas nacionais para florestas, especialmente a implementação dos instrumentos previstos nesta Lei, a adesão cadastral dos proprietários",
+      "aspecto": "reserva_legal_car",
+      "quando": "Apuração de ITR com área sob servidão ambiental",
+      "exige": "Lei alterou art.10 §1 II d da Lei 9.393 para contemplar servidão ambiental; consultar texto compilado tributário.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
+      "peso": "complementar",
+      "depende_de": [],
       "dispositivos": [
-        "art75_cpt"
+        "art80_cpt_alt6"
       ],
-      "trecho": "Os PRAs instituídos pela União, Estados e Distrito Federal deverão incluir mecanismo que permita o acompanhamento de sua implementação, considerando os objetivos e metas nacionais para florestas, especialmente a implemen"
+      "trecho": "> d) sob regime de servidão ambiental;"
     },
     {
-      "aspecto": "infracoes_sancoes",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 78, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "O art. 9º-A da Lei nº 6.938, de 31 de agosto de 1981, passa a vigorar com a seguinte redação:",
+      "aspecto": "reserva_legal_car",
+      "quando": "Imóvel rural/urbano conserva vegetação Mata Atlântica sujeita a restrição legal",
+      "exige": "Alteração Lei 11.428 art.35 permite a critério do proprietário cômputo para RL e excedente compensação ambiental/CRA, sem liberar supressão.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "fiscalizacao"
       ],
-      "peso": "importante",
+      "peso": "complementar",
       "depende_de": [
-        "confirmar a situação factual descrita no artigo"
+        "Restrições, regime e existência de excedente"
       ],
       "dispositivos": [
-        "art78_cpt"
+        "art81_cpt_alt1"
       ],
-      "trecho": "O art. 9º-A da Lei nº 6.938, de 31 de agosto de 1981, passa a vigorar com a seguinte redação:"
-    },
-    {
-      "aspecto": "infracoes_sancoes",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 78, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "#incluido #redacao-alterada Após 31 de dezembro de 2017, as instituições financeiras só concederão crédito agrícola, em qualquer de suas modalidades, para proprietários de imóveis rurais que estejam inscritos no CAR. (“Caput” do artigo acrescido pela Medida Provisória nº 571, de 25/5/2012, convertid",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art78-a_cpt"
-      ],
-      "trecho": "#incluido #redacao-alterada Após 31 de dezembro de 2017, as instituições financeiras só concederão crédito agrícola, em qualquer de suas modalidades, para proprietários de imóveis rurais que estejam inscritos no CAR. (“C"
-    },
-    {
-      "aspecto": "infracoes_sancoes",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 79, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A Lei nº 6.938, de 31 de agosto de 1981, passa a vigorar acrescida dos seguintes arts. 9º-B e 9º-C:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art79_cpt"
-      ],
-      "trecho": "A Lei nº 6.938, de 31 de agosto de 1981, passa a vigorar acrescida dos seguintes arts. 9º-B e 9º-C:"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 80, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "A alínea d do inciso II do § 1º do art. 10 da Lei nº 9.393, de 19 de dezembro de 1996, passa a vigorar com a seguinte redação:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art80_cpt"
-      ],
-      "trecho": "A alínea d do inciso II do § 1º do art. 10 da Lei nº 9.393, de 19 de dezembro de 1996, passa a vigorar com a seguinte redação:"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 81, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "O caput do art. 35 da Lei nº 11.428, de 22 de dezembro de 2006, passa a vigorar com a seguinte redação:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art81_cpt"
-      ],
-      "trecho": "O caput do art. 35 da Lei nº 11.428, de 22 de dezembro de 2006, passa a vigorar com a seguinte redação:"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 82, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "São a União, os Estados, o Distrito Federal e os Municípios autorizados a instituir, adaptar ou reformular, no prazo de 6 (seis) meses, no âmbito do Sisnama, instituições florestais ou afins, devidamente aparelhadas para assegurar a plena consecução desta Lei.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art82_cpt"
-      ],
-      "trecho": "São a União, os Estados, o Distrito Federal e os Municípios autorizados a instituir, adaptar ou reformular, no prazo de 6 (seis) meses, no âmbito do Sisnama, instituições florestais ou afins, devidamente aparelhadas para"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 83, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Revogam-se as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, e suas alterações posteriores, e a Medida Provisória nº 2.166-67, de 24 de agosto de 2001.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art83_cpt"
-      ],
-      "trecho": "Revogam-se as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, e suas alterações posteriores, e a Medida Provisória nº 2.166-67, de 24 de agosto de 2001."
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "Na ficha de lei-federal-12651-2012, o caso apresenta a situação descrita no art. 84, que deve ser conferida na vistoria ou nos documentos.",
-      "exige": "Esta Lei entra em vigor na data de sua publicação.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [
-        "confirmar a situação factual descrita no artigo"
-      ],
-      "dispositivos": [
-        "art84_cpt"
-      ],
-      "trecho": "Esta Lei entra em vigor na data de sua publicação."
+      "trecho": "> \"Art. 35. A conservação, em imóvel rural ou urbano, da vegetação primária ou da vegetação secundária em qualquer estágio de regeneração do Bioma Mata Atlântica cumpre função social e é de interesse público, podendo, a critério do proprietário, as"
     }
   ],
   "nao_se_aplica": [
-    "Um imóvel ou obra sem APP, Reserva Legal, vegetação nativa ou outra situação prevista na lei não aciona, por si só, as aplicações destacadas."
+    "Curso d'água efêmero é excluído apenas da faixa do art.4 I; podem existir outras APPs ou restrições.",
+    "Reservatório artificial sem barramento/represamento de curso natural não exige a APP específica do art.4 III (§1).",
+    "Acumulação com superfície inferior a 1 ha dispensa faixa dos incisos II/III, não nova supressão nativa sem autorização (§4).",
+    "A faixa reduzida de recomposição do art.61-A não vale para obra nova ou ocupação posterior a 22/07/2008, nem automaticamente para UC proteção integral (§16).",
+    "Faixa urbana municipal distinta só nas condições art.4 §10; não presume que uma área urbana seja consolidada.",
+    "Percentuais de RL/reduções específicas da Amazônia Legal não se aplicam a imóvel no Paraná (arts.12/13); consultar regra 20% e regimes históricos.",
+    "Art.12 §§6–8 dispensam RL para áreas específicas de saneamento público, infraestrutura elétrica e rodovias/ferrovias nas condições citadas, não APP.",
+    "Pantanais e planícies pantaneiras do art.10 não são o enquadramento territorial ordinário no Paraná.",
+    "Reurb-E art.65 não abrange implantação de loteamento novo nem núcleo em área de risco."
   ],
   "relacoes": [
     {
       "norma": "decreto-federal-7830-2012",
-      "tipo": "regulamenta",
-      "motivo": "O decreto regulamenta instrumentos de proteção da vegetação nativa e regularização ambiental rural quando citado ou aplicado junto à lei."
+      "tipo": "complementa",
+      "motivo": "Instrumentos de regularização rural e CAR/PRA; aplicar texto e atos específicos, não trocar critérios."
+    },
+    {
+      "norma": "lei-federal-11428-2006",
+      "tipo": "complementa",
+      "motivo": "Art.81 modifica art.35 da lei da Mata Atlântica; proteção adicional do bioma."
+    },
+    {
+      "norma": "lei-federal-6938-1981",
+      "tipo": "complementa",
+      "motivo": "Arts.78–79 alteram servidão ambiental na Política Nacional do Meio Ambiente."
     }
   ],
   "artigos_sem_efeito_no_caso": [
     "art1",
+    "art1-a",
+    "art10",
+    "art40",
     "art43",
     "art61",
+    "art71",
+    "art73",
+    "art74",
+    "art75",
     "art76",
     "art77",
-    "art78-b"
+    "art78-b",
+    "art82",
+    "art83",
+    "art84"
   ],
-  "duvidas": []
+  "duvidas": [
+    "Base anota ADC/ADI nos arts.3 VIII/IX, 4 IV, 48 §2 e 59 §5; não resolver alcance de decisões nem retirar expressões do texto legal. Art.3 VIII b anota inconstitucionalidade de gestão de resíduos e instalações de competições; parágrafo único anota demarcadas/tituladas.",
+    "Sobreposição literal de larguras nas alíneas b/c (50 m) e c/d (200 m); encaminhar ao órgão em caso de fronteira. Nascente/olho d'água intermitente exige revisão do alcance da decisão anotada, não declarar ausência de APP.",
+    "Para PRA e crédito os prazos citados são os da redação da base; conferir versão atual antes de decisão e não confundir com inscrição CAR por prazo indeterminado.",
+    "Art.61-B caput menciona até 10 módulos, mas os incisos lidos dão percentuais somente até 4; não inferir teto para >4.",
+    "Sem efeito direto de triagem: art.1,43,61,76,77 e78-B vetados; art.1-A,40,71,73–75,82–84 princípios/políticas/inventário/indicadores/competência/transição. Art.10 pantanal, fora escopo territorial de rotina."
+  ]
 }
