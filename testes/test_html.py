@@ -159,6 +159,27 @@ class TestTabelas(unittest.TestCase):
             [('Máquina', 'Pulverizador'), ('EPC', 'X'), ('Cinto', ''), ('Faróis', '')],
         )
 
+    def test_tabelas_conama_520(self):
+        # Regressão da publicação: título longo flutuante deixava o quadro sem
+        # largura em celular; cabeçalho longo era confundido com texto livre.
+        caminho = Path(__file__).resolve().parent.parent / 'normas/resolucao-conama-520-2026.md'
+        _, corpo = g.ler_frontmatter(caminho.read_text(encoding='utf-8'))
+        conv = g.Conversor(set(), caminho.stem, Path('.'), Path('.'))
+        _, _, raiz = g.montar(corpo, conv)
+        h = g.render(raiz)
+        for num, quant, ncol in [(1, 9, 5), (2, 32, 2)]:
+            ident = f'anexo1_tab{num}'
+            self.assertRegex(h, rf'<details class="sec [^"]+" id="{ident}"><summary>')
+            rows = re.findall(rf'<tr id="{ident}_lin(\d+)"[^>]*>(.*?)</tr>', h, flags=re.S)
+            self.assertEqual([int(i) for i, _ in rows], list(range(1, quant + 1)))
+            self.assertTrue(all(row.count('<td') == ncol for _, row in rows))
+        self.assertIn('populacional igual ou superior a 10 mil e inferior a 100 mil habitantes</th>', h)
+        self.assertIn('<table style="min-width:960px">', h)
+        self.assertIn('id="anexo1_tab1_obs"', h)
+        self.assertIn('máximo de 30 mg/L ou eficiência de remoção mínima de 40%', h)
+        self.assertIn('<td>0,01 mg/L Hg</td>', h)
+        self.assertIn('<td>1,6 mg/L</td>', h)
+
     def test_linha_de_anexo_comum_nao_vira_tabela(self):
         conv = g.Conversor(set(), 'x', Path('.'), Path('.'))
         _, _, raiz = g.montar('### ANEXO I {#anexo1}\n\n- **Anexo I, linha 1** {#anexo1_lin1} Nome: Fulano | Cargo: X\n', conv)
