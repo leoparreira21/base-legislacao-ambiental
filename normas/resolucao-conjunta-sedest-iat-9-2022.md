@@ -13,14 +13,14 @@ publicacao: "Diário Oficial nº 11189, de 02/06/2022"
 ementa: "Dispõe sobre incentivos ao aproveitamento energético de resíduos sólidos por rotas biológicas ou térmicas, buscando priorizar a hierarquia apresentada na PNRS de não-geração, redução, reutilização e reciclagem, bem como incentivos e apoio à pesquisa, desenvolvimento e inovação realizados por órgãos públicos, pela academia e sociedade civil organizada em temas relacionados a rotas tecnológicas de tratamento."
 situacao: vigente
 atividades: [residuo-solido-tecnologia]
-anexos: "tipo 2 (diretrizes de estudo): Apêndices I, II e III, ausentes do PDF (o portal lista o arquivo anexo265727_62949.docx)"
+anexos: "tipo 2 (diretrizes de estudo): Apêndices I, II e III, em normas/anexos/"
 regulamenta: []
 altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-10613-2022]]", "[[decreto-estadual-10700-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-federal-10936-2022]]", "[[decreto-federal-7404-2010]]", "[[decreto-federal-9283-2018]]", "[[lei-complementar-federal-123-2006]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-10233-1992]]", "[[lei-estadual-12493-1999]]", "[[lei-estadual-19261-2017]]", "[[lei-estadual-19848-2019]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-20541-2021]]", "[[lei-estadual-20607-2021]]", "[[lei-federal-10406-2002]]", "[[lei-federal-10973-2004]]", "[[lei-federal-11107-2005]]", "[[lei-federal-12305-2010]]", "[[lei-federal-14133-2021]]", "[[lei-federal-8666-1993]]", "[[resolucao-cema-107-2020]]"]
-tags: [anexo-pendente, autorizacao-ambiental, casos-omissos, impedimento-suspeicao, incentivo, licenciamento-ambiental, plano-estadual-residuos-solidos, redacao-alterada, residuo-solido, tecnologia-inovacao, validade]
+tags: [autorizacao-ambiental, casos-omissos, impedimento-suspeicao, incentivo, licenciamento-ambiental, plano-estadual-residuos-solidos, redacao-alterada, residuo-solido, tecnologia-inovacao, validade]
 fonte: "Portal da legislação estadual (AEN, \"Este texto não substitui o publicado no Diário Oficial do Estado\"), PDF de 5 páginas enviado por Leo. O PDF mostra a redação original do art. 5º, I tachada."
 ---
 
@@ -191,20 +191,25 @@ fonte: "Portal da legislação estadual (AEN, \"Este texto não substitui o publ
 
 ---
 
+## Anexos
+
 ### APÊNDICE I {#apendice1}
 
-Diretrizes do Memorial Descritivo (art. 8º, III). *(Tipo 2: diretriz de estudo; ausente do PDF enviado.)*
-Tags: #anexo-pendente
+#### MEMORIAL DESCRITIVO DA ATIVIDADE {#anexo1}
+
+[[resolucao-conjunta-sedest-iat-9-2022-anexo1|Texto e síntese do Apêndice I]]
 
 ### APÊNDICE II {#apendice2}
 
-Diretrizes do Plano de Teste de Queima (art. 8º, V). *(Tipo 2: diretriz de estudo; ausente do PDF enviado.)*
-Tags: #anexo-pendente
+#### PLANO DE TESTE DE QUEIMA {#anexo2}
+
+[[resolucao-conjunta-sedest-iat-9-2022-anexo2|Texto e síntese do Apêndice II]]
 
 ### APÊNDICE III {#apendice3}
 
-Diretrizes do Relatório de Teste de Tecnologia – RTT (art. 8º, IX). *(Tipo 2: diretriz de estudo; ausente do PDF enviado.)*
-Tags: #anexo-pendente
+#### RELATÓRIO DE TESTE DE TECNOLOGIA {#anexo3}
+
+[[resolucao-conjunta-sedest-iat-9-2022-anexo3|Texto e síntese do Apêndice III]]
 
 
 ## Notas de transcrição {#notas-transcricao}
@@ -219,6 +224,6 @@ O texto foi mantido exatamente como publicado. Os pontos abaixo são do original
 - Art. 4º, § 1º e § 2º grafados "§1º" e "§2º" (sem espaço); art. 4º, § 1º: "Decreto 3513/2916" (ano do original; o Decreto 3.513 é de 2016); art. 4º, XI: "inciso XXXI do Art. 24" sem "o", "de Estaduais de Ensino Superior" (redação do original); art. 8º, VIII: "Lei Estadual nº.10.233/1992".
 - Art. 9º grafado "Art. 9o" (o no lugar de º). Art. 13: "Esta Lei entra em vigor" (o ato é uma Resolução Conjunta; texto do original).
 - Os considerandos e os arts. 2º, 4º, 8º e 12 citam normas fora da base (Lei 20.541/2021, Lei 20.607/2021, Lei 10.973/2004, Decreto 9.283/2018 e outras): links pendentes.
-- Apêndices I, II e III (memorial descritivo, plano de teste de queima e relatório de teste de tecnologia): remetidos pelos arts. 8º, III, V e IX. O PDF não os traz (o portal lista o arquivo "anexo265727_62949.docx"). Classificados como diretrizes de estudo (tipo 2) e marcados `#anexo-pendente`; quando o arquivo chegar, criar `normas/anexos/resolucao-conjunta-sedest-iat-9-2022-apendiceN.md`.
+- Apêndices I, II e III (memorial descritivo, plano de teste de queima e relatório de teste de tecnologia): remetidos pelo art. 8º, III, V e IX; recuperados integralmente do [arquivo DOCX oficial do portal estadual](https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=abrirAnexo&codArquivoAnexado=62949), listado como anexo265727_62949.docx, acesso em 29/12/2026. Respectivamente 10, 28 e 10 registros do texto (48 no total); nenhum quadro ou tabela. Numeração original preservada, IDs apendice1–3 preservados e IDs anexo1–3 acrescentados para encaixe na consulta HTML. A síntese está separada do texto normativo em cada arquivo.
 - Art. 9º remete à Resolução CEMA 107/2020, que consta como revogada pelo Decreto Estadual 9.541/2025; esta Resolução Conjunta não consta da lista de revogações do Decreto (ponto para decisão humana: remissão a norma revogada).
 
