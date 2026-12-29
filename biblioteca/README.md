@@ -50,6 +50,9 @@ Resoluções, portarias e INs ambientais vêm do início do nome do arquivo (`re
 órgão ambiental novo exige acrescentar o prefixo em `AMBIENTAIS` e recompilar. Leis (com leis complementares e
 decretos-leis) e decretos ambientais vêm do campo `ambiental` do catálogo, gravado por `gerar_html.py` pela regra de
 `consultas/normas-ambientais.json` (termos na ementa, herança de `altera`/`regulamenta`, listas `incluir`/`excluir`).
+"Outras normas ambientais" reúne as de outros órgãos ou tipos (CNRH, ANA, Anvisa, medidas provisórias) postas em
+`incluir`. Nos resultados da consulta (os três modos), toda norma do quadro verde leva a folhinha (`src/Folhinha.tsx`)
+ao lado do título; a lista de normas da esquerda não leva (decisão de Leo, 29/12/2026).
 As contagens seguem a esfera e a situação escolhidas: botão sem norma some (no filtro Estadual, CONAMA, IBAMA e MMA
 desaparecem), e uma categoria marcada cujo botão sumiu deixa de filtrar. Ao recolher "Outras normas", a seleção
 feita ali é desfeita. Os botões entram e saem com animação do Motion (`motion/react`, por `LazyMotion` +

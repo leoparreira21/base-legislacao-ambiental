@@ -8625,7 +8625,8 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Procedimentos do SICAR e do CAR",
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "instrucao-normativa-mma-3-2014",
@@ -8638,7 +8639,8 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Segurança da informação do SICAR",
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-complementar-estadual-59-1991",
@@ -10927,8 +10929,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Parcelamento de débitos tributários federais",
 "temas": {
 "revogado": "art74_cpt"
-},
-"ambiental": true
+}
 },
 {
 "arquivo": "lei-federal-11943-2009",
@@ -11738,8 +11739,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Cargos de Analista Ambiental",
 "temas": {
 "revogado": "art2_cpt"
-},
-"ambiental": true
+}
 },
 {
 "arquivo": "lei-federal-12858-2013",
@@ -12245,8 +12245,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Organização da Presidência e dos Ministérios",
 "temas": {
 "revogado": "art3_cpt_inc1_alib"
-},
-"ambiental": true
+}
 },
 {
 "arquivo": "lei-federal-13874-2019",
@@ -12986,8 +12985,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Modernização do setor elétrico",
-"temas": {},
-"ambiental": true
+"temas": {}
 },
 {
 "arquivo": "lei-federal-15300-2025",
@@ -13066,8 +13064,7 @@ window.CATALOGO_NORMAS = [
 "transição energética do transporte público coletivo": "art6_cpt_inc19",
 "retorno social do transporte público coletivo": "art6_cpt_inc20",
 "transporte de média e alta capacidade": "art6_cpt_inc21"
-},
-"ambiental": true
+}
 },
 {
 "arquivo": "lei-federal-15471-2026",
@@ -13416,8 +13413,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Sistema Nacional de Cadastro Rural",
-"temas": {},
-"ambiental": true
+"temas": {}
 },
 {
 "arquivo": "lei-federal-5869-1973",
@@ -13482,8 +13478,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Energia nuclear e atribuições da CNEN",
 "temas": {
 "revogado": "art2_cpt_inc4_alid"
-},
-"ambiental": true
+}
 },
 {
 "arquivo": "lei-federal-6246-1975",
@@ -14129,8 +14124,7 @@ window.CATALOGO_NORMAS = [
 "nota": "",
 "temas": {
 "revogado": "art14_cpt"
-},
-"ambiental": true
+}
 },
 {
 "arquivo": "lei-federal-8036-1990",
@@ -15143,8 +15137,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Classificação de produtos vegetais",
 "temas": {
 "revogado": "art9_cpt"
-},
-"ambiental": true
+}
 },
 {
 "arquivo": "lei-federal-9974-2000",
@@ -15292,7 +15285,8 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Cobrança de créditos do Ibama",
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "medida-provisoria-2166-67-2001",
@@ -15305,7 +15299,8 @@ window.CATALOGO_NORMAS = [
 "situacao": "revogada",
 "apelidos": [],
 "nota": "",
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "medida-provisoria-2180-35-2001",
@@ -15344,7 +15339,8 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Limitação administrativa provisória para criar unidades de conservação",
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "medida-provisoria-399-1993",
@@ -15571,7 +15567,8 @@ window.CATALOGO_NORMAS = [
 "seguranca-instalacao": "",
 "transporte": "",
 "tratamento-residuo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "norma-regulamentadora-federal-1-1978",
@@ -16250,7 +16247,8 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Comitê de Compensação Ambiental Federal",
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "portaria-der-62-2016",
@@ -16267,7 +16265,8 @@ window.CATALOGO_NORMAS = [
 "empreendimento-rodoviario": "",
 "supressao-vegetacao": "",
 "doacao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "portaria-iap-1-2003",
@@ -25717,7 +25716,8 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Funai, Palmares, Iphan e Saúde no licenciamento federal",
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "portaria-iphan-271-2025",
@@ -25863,7 +25863,8 @@ window.CATALOGO_NORMAS = [
 "garantia da qualidade": "art5_cpt_inc17",
 "recoleta": "art5_cpt_inc18",
 "passagem de fronteira terrestre": "art5_cpt_inc19"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "portaria-ms-888-2021",
@@ -25889,7 +25890,8 @@ window.CATALOGO_NORMAS = [
 "monitoramento": "",
 "manancial": "",
 "plano-seguranca-agua": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "portaria-suderhsa-44-1996",
@@ -25908,7 +25910,8 @@ window.CATALOGO_NORMAS = [
 "manancial": "",
 "qualidade-da-agua": "",
 "incluido": "art1_par1u"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "rdc-anvisa-222-2018",
@@ -26033,7 +26036,8 @@ window.CATALOGO_NORMAS = [
 "transporte interno": "art3_cpt_inc62",
 "tratamento": "art3_cpt_inc63",
 "unidade geradora de resíduos de serviço de saúde": "art3_cpt_inc64"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "rdc-anvisa-306-2004",
@@ -26084,7 +26088,8 @@ window.CATALOGO_NORMAS = [
 "situacao-emergencia": "",
 "transporte": "",
 "tratamento-residuo": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "rdc-anvisa-622-2022",
@@ -26123,7 +26128,8 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Reúso não potável de água de esgoto tratado",
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "resolucao-anp-939-2023",
@@ -26987,7 +26993,8 @@ window.CATALOGO_NORMAS = [
 "unidade-conservacao": "",
 "manejo-florestal": "",
 "alteracao": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "resolucao-cnrh-121-2010",
@@ -27000,7 +27007,8 @@ window.CATALOGO_NORMAS = [
 "situacao": "revogada",
 "apelidos": [],
 "nota": "",
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "resolucao-cnrh-54-2005",
@@ -27021,7 +27029,8 @@ window.CATALOGO_NORMAS = [
 "produtor de água de reúso": "art2_cpt_inc5",
 "distribuidor de água de reúso": "art2_cpt_inc6",
 "usuário de água de reúso": "art2_cpt_inc7"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "resolucao-conama-1-1985",
@@ -32293,6 +32302,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Garantia dos contratos de concessão florestal",
-"temas": {}
+"temas": {},
+"ambiental": true
 }
 ];
