@@ -9595,7 +9595,8 @@ window.CATALOGO_NORMAS = [
 "embargo": "",
 "loteamento": "",
 "nascente": ""
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-16242-2009",
@@ -12277,7 +12278,8 @@ window.CATALOGO_NORMAS = [
 "legitimação fundiária": "art11_cpt_inc7",
 "ocupante": "art11_cpt_inc8",
 "revogado": "art33_par1_inc1_alia"
-}
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-13575-2017",
@@ -12290,8 +12292,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Criação da Agência Nacional de Mineração",
-"temas": {},
-"ambiental": true
+"temas": {}
 },
 {
 "arquivo": "lei-federal-13590-2018",
@@ -13783,8 +13784,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Regime de licenciamento mineral",
 "temas": {
 "revogado": "art12_cpt"
-},
-"ambiental": true
+}
 },
 {
 "arquivo": "lei-federal-6746-1979",
@@ -14223,8 +14223,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Compensação financeira pela exploração de recursos naturais",
 "temas": {
 "revogado": "art2_cpt"
-},
-"ambiental": true
+}
 },
 {
 "arquivo": "lei-federal-8001-1990",
@@ -14239,8 +14238,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Distribuição da compensação financeira mineral e hídrica",
 "temas": {
 "revogado": "art2_par1"
-},
-"ambiental": true
+}
 },
 {
 "arquivo": "lei-federal-8005-1990",
@@ -14835,8 +14833,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Autorização de pesquisa e regimes de mineração",
-"temas": {},
-"ambiental": true
+"temas": {}
 },
 {
 "arquivo": "lei-federal-9393-1996",
@@ -15186,8 +15183,7 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Extração mineral por órgãos públicos para obras próprias",
-"temas": {},
-"ambiental": true
+"temas": {}
 },
 {
 "arquivo": "lei-federal-9841-1999",
@@ -15608,7 +15604,8 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Regularização fundiária rural e urbana",
-"temas": {}
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "medida-provisoria-870-2019",
