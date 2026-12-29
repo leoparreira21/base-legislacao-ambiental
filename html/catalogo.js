@@ -9,6 +9,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Organização do Estado do Paraná",
 "temas": {
 "redacao-alterada": "art1_cpt_inc3",
 "incluido": "art8_cpt_inc4",
@@ -28,6 +29,7 @@ window.CATALOGO_NORMAS = [
 "Constituição Cidadã",
 "CF/88"
 ],
+"nota": "",
 "temas": {
 "estudo-impacto-ambiental": "",
 "incluido": "art5_cpt_inc78",
@@ -49,6 +51,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Decreto nº 951, que institui o Programa Rede da Biodiversidade.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Programa Rede da Biodiversidade",
 "temas": {
 "biodiversidade": ""
 },
@@ -64,6 +67,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define critérios e estabelece as condições necessárias para a inclusão de áreas úmidas como áreas de preservação permanente e para sua utilização.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Áreas úmidas como áreas de preservação permanente",
 "temas": {
 "area-umida": "",
 "app": ""
@@ -80,6 +84,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os procedimentos do Poder Executivo, que garante o acesso à informação, nos termos da legislação vigente.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Acesso à informação no Poder Executivo estadual",
 "temas": {
 "informacao-pessoal": "",
 "pedido-informacao": "",
@@ -119,6 +124,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o ordenamento territorial das áreas de mananciais de abastecimento público situadas na Região Metropolitana de Curitiba.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ordenamento territorial dos mananciais da Região Metropolitana de Curitiba",
 "temas": {
 "manancial": "",
 "regiao-metropolitana": "",
@@ -156,6 +162,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece o Zoneamento, Uso e Ocupação do Solo para o Município de Guaratuba, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento, uso e ocupação do solo de Guaratuba",
 "temas": {
 "zoneamento": "",
 "uso-solo": "",
@@ -173,6 +180,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece o Zoneamento, Uso e Ocupação do Solo para o Município de Matinhos e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento, uso e ocupação do solo de Matinhos",
 "temas": {
 "zoneamento": "",
 "uso-solo": "",
@@ -190,6 +198,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Lei nº 18.295, de 10 de novembro de 2014, que dispõe sobre as formas, prazos e procedimentos para a regularização ambiental das propriedades rurais no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regularização ambiental de propriedades rurais no Paraná",
 "temas": {
 "pra": "",
 "car": "",
@@ -225,6 +234,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DECLARAÇÃO DE ÁREA DE PROTEÇÃO AMBIENTAL ESTADUAL, DENOMINADA GUARAQUEÇABA ,LOCALIZADA NO MUNICÍPIO DE GUARAQUEÇABA ,COM O OBJETIVO DE ASSEGURAR A PROTEÇÃO DE ÁREA REPRESENTATIVA DA FLORESTA ATLÂNTICA",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "APA Estadual de Guaraqueçaba",
 "temas": {
 "apa": "",
 "manancial": "",
@@ -244,6 +254,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CRIA DA ESTAÇÃO ECOLÓGICA DE GUARAGUAÇU, NO MUNICÍPIO DE PARANAGUÁ, COM A FINALIDADE DE PROTEÇÃO MÁXIMA PARA A ÁREA...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estação Ecológica do Guaraguaçu",
 "temas": {
 "unidade-conservacao": "",
 "zoneamento": ""
@@ -260,6 +271,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DECLARAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL PARA ASSEGURAR A PROTEÇÃO DO LIMITE NATURAL ENTRE OS PLANALTOS PARANAENSE E LOCAIS DE BELEZA CÊNICA E DE VESTÍGIOS ARQUEOLÓGICOS E PRÉ-HISTÓRICOS...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "APA Estadual da Escarpa Devoniana",
 "temas": {
 "apa": "",
 "unidade-conservacao": "",
@@ -277,6 +289,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DECLARAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL - APA DOS MUNIICÍPIOS DESCRITOS PARA COMPATIBILIZAR O USO RACIONAL DOS RECURSOS AMBIENTAIS DA REGIÃO E DISCIPLINAR O USO TURÍSTICO...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "APA Estadual de Guaratuba",
 "temas": {
 "apa": "",
 "manancial": "",
@@ -296,6 +309,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declarada para os fins de que trata o inciso da Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Unidade Territorial de Planejamento do Itaqui",
 "temas": {
 "apa": "",
 "loteamento": "",
@@ -317,6 +331,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fica aprovado o Regulamento do Instituto Ambiental do Paraná - IAP, na forma do Anexo que integra o presente Decreto.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento do Instituto Ambiental do Paraná",
 "temas": {
 "fiscalizacao": "",
 "licenciamento-ambiental": "",
@@ -336,6 +351,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara de utilidade pública as áreas do Macro Zoneamento da Área do Porto Organizado de Paranaguá configurada como as áreas de expansão, para fins de intervenção em área de Preservação Permanente - APP, onde serão instalados investimentos e obras de interesse público.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Utilidade pública das áreas de expansão do Porto de Paranaguá",
 "temas": {
 "utilidade-publica": "",
 "porto": "",
@@ -353,6 +369,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Projeto de Revitalização do Rio Iguaçu.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Revitalização do Rio Iguaçu",
 "temas": {
 "bacia-hidrografica": "",
 "recursos-hidricos": "",
@@ -371,6 +388,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta as normas da Lei Estadual nº 17.134, de 25 de abril de 2012, que instituiu o Pagamento por Serviços Ambientais e o Biocrédito no âmbito do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Pagamento por serviços ambientais e biocrédito",
 "temas": {
 "incentivo": "",
 "programa-ambiental": "",
@@ -391,6 +409,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Unidade Territorial de Planejamento de Campo Magro",
 "temas": {
 "apa": "",
 "geotecnia": "",
@@ -410,6 +429,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC, como Unidade Territorial de Planejamento",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Unidade Territorial de Planejamento de Quatro Barras",
 "temas": {
 "apa": "",
 "manancial": "",
@@ -429,6 +449,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria a Área de Proteção Ambiental - APA do Pequeno.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "APA Estadual do Pequeno",
 "temas": {
 "apa": "",
 "bacia-hidrografica": "",
@@ -450,6 +471,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria a Área de Proteção Ambiental - APA do Irai.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "APA Estadual do Iraí",
 "temas": {
 "apa": "",
 "bacia-hidrografica": "",
@@ -471,6 +493,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria a Área de Proteção Ambiental - APA de Piraquara",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "APA Estadual do Piraquara",
 "temas": {
 "apa": "",
 "bacia-hidrografica": "",
@@ -495,6 +518,7 @@ window.CATALOGO_NORMAS = [
 "Sistema Estadual de Reposição Florestal Obrigatória",
 "SERFLOR"
 ],
+"nota": "",
 "temas": {
 "floresta-plantada": "",
 "lenha": "",
@@ -516,6 +540,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Regulamento da Lei nº 13.448, de 2002, que dispõe sobre Auditoria Ambiental Compulsória e adota outras providências, da Secretaria de Estado do Meio Ambiente e Recursos Hídricos - SEMA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Auditoria ambiental compulsória",
 "temas": {
 "auditoria": ""
 },
@@ -531,6 +556,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Parque Estadual Bosque das Araucárias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual Bosque das Araucárias",
 "temas": {
 "desapropriacao": "",
 "unidade-conservacao": ""
@@ -547,6 +573,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acresce o nome do município de Campina Grande do Sul na redação, do Decreto Estadual nº 1753, de 06/05/96 e aprova o Zoneamento Ecológico - Econômico da Área de Proteção Ambiental do Iraí - APA...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento ecológico-econômico da APA do Iraí",
 "temas": {
 "anuencia": "",
 "apa": "",
@@ -569,6 +596,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Incumbe ao Instituto Ambiental do Paraná - IAP, a fiscalização pelo cumprimento das normas federais e estaduais de proteção ambiental, impondo as respectivas sanções administrativas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fiscalização ambiental pelo IAP",
 "temas": {
 "apreensao": "",
 "auto-infracao": "",
@@ -589,6 +617,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o PARQUE ESTADUAL DO RIO GUARANI",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual do Rio Guarani",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -604,6 +633,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Área de Proteção Ambiental do Rio Verde",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "APA Estadual do Rio Verde",
 "temas": {
 "apa": "",
 "manancial": "",
@@ -624,6 +654,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Regulamento do Fundo de Preservação Ambiental da Região Metropolitana de Curitiba - FPA-RMC",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundo de Preservação Ambiental da Região Metropolitana de Curitiba",
 "temas": {
 "fundo-ambiental": "",
 "manancial": "",
@@ -641,6 +672,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovação do Regulamento do Departamento de Estradas de Rodagem - DER.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento do Departamento de Estradas de Rodagem",
 "temas": {
 "empreendimento-rodoviario": "",
 "orgao-gestor": ""
@@ -656,6 +688,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define critérios técnicos de alocação de recursos a que alude o art. 5º da Lei Complementar nº 59, de 01/10/1991, relativos a mananciais destinados a abastecimento público.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "ICMS Ecológico por mananciais de abastecimento",
 "temas": {
 "icms-ecologico": "",
 "manancial": "",
@@ -676,6 +709,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Comitê da Bacia do Paraná III e designa seus integrantes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Comitê da Bacia do Paraná III",
 "temas": {
 "bacia-hidrografica": "",
 "recursos-hidricos": ""
@@ -692,6 +726,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Regulamento do Fundo Estadual do Meio Ambiente - FEMA",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento do Fundo Estadual do Meio Ambiente",
 "temas": {
 "fundo-ambiental": ""
 },
@@ -707,6 +742,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Parque Estadual do Lago Azul.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual do Lago Azul",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -722,6 +758,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova os critérios, normas, procedimentos e conceitos aplicáveis ao SISLEG",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Sistema de Manutenção, Recuperação e Proteção da Reserva Legal",
 "temas": {
 "app": "",
 "area-prioritaria": "",
@@ -749,6 +786,7 @@ window.CATALOGO_NORMAS = [
 "Áreas Especiais de Uso Regulamentado",
 "ARESUR"
 ],
+"nota": "",
 "temas": {
 "comunidade-tradicional": "",
 "faxinal": "",
@@ -766,6 +804,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Delegados ao Instituto Ambiental do Paraná - IAP os poderes necessários à fiel execução das atribuições conferidas ao Estado do Paraná da Secretaria Geral do Ministério da Fazenda - SEMA...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Delegação ao IAP sobre terrenos cedidos pela União",
 "temas": {
 "concessao-uso": "",
 "ilha-do-mel": ""
@@ -784,6 +823,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Código Sanitário do Estado"
 ],
+"nota": "",
 "temas": {
 "saneamento": "",
 "abastecimento": "",
@@ -815,6 +855,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "SISLEG"
 ],
+"nota": "",
 "temas": {
 "app": "",
 "biodiversidade": "",
@@ -835,6 +876,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Parque Estadual do Boguaçu.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual do Boguaçu",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -850,6 +892,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Regulamento Técnico para Produção e Comercialização de Matérias-Primas Vegetais",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Produção e comércio de matérias-primas vegetais",
 "temas": {
 "comercializacao": "",
 "planta-medicinal": ""
@@ -865,6 +908,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a obrigatoriedade da separação seletiva dos resíduos sólidos recicláveis gerados pelos órgãos e entidades da administração pública estadual direta e indireta.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Separação seletiva de recicláveis em órgãos públicos estaduais",
 "temas": {
 "coleta-seletiva": "",
 "residuo-solido": "",
@@ -883,6 +927,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria a ESTAÇÃO ECOLÓGICA DO RIO DOS TOUROS",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estação Ecológica do Rio dos Touros",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -898,6 +943,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria a ESTAÇÃO ECOLÓGICA DE FERNANDES PINHEIRO",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estação Ecológica de Fernandes Pinheiro",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -913,6 +959,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "AUTORIZAÇÃO AO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DO PARANÁ - DER/PR A CONCEDER A PARTICULARES PERMISSÃO DE USO DE FAIXAS DE DOMÍNIO DE RODOVIAS ESTADUAIS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso das faixas de domínio de rodovias estaduais",
 "temas": {
 "empreendimento-rodoviario": ""
 }
@@ -927,6 +974,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Os bens móveis e outros classificados como material permanente de propriedade do Estado do Paraná, poderão ser doados, para fins de interesse social.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Doação de bens móveis do Estado",
 "temas": {
 "poder-publico": "",
 "redacao-alterada": "art1_cpt",
@@ -943,6 +991,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CRIA A FLORESTA ESTADUAL METROPOLITANA, NO MUNICÍPIO E COMARCA DE PIRAQUARA...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Floresta Estadual Metropolitana",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -958,6 +1007,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara as Áreas de Interesse de Mananciais de Abastecimento Público da Região Metropolitana de Curitiba e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Mananciais de abastecimento da Região Metropolitana de Curitiba",
 "temas": {
 "manancial": "",
 "regiao-metropolitana": "",
@@ -975,6 +1025,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Zoneamento do Uso e Ocupação do Solo da Unidade Territorial de Planejamento de Pinhais, criada pelo Decreto nº 808, de 31 de maio de 1999",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento da Unidade Territorial de Pinhais",
 "temas": {
 "manancial": "",
 "parcelamento-solo": "",
@@ -994,6 +1045,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria a Floresta Estadual do Palmito.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Floresta Estadual do Palmito",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1009,6 +1061,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CRIA O PARQUE ESTADUAL DO PENHASCO VERDE NO MUNICÍPIO E COMARCA DA SÃO JERÔNIMO DA SERRA ESTADO DO PARANÁ...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual do Penhasco Verde",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1024,6 +1077,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÔE SOBRE A CRIAÇÃO DA ÁREA DE PROTEÇÃO AMBIENTAL LOCALIZADA NOS MUNICÍPIOS DE ALMIRANTE TAMANDARÉ, ARAUCÁRIA, CAMPO LARGO E CURITIBA",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "APA Estadual do Passaúna",
 "temas": {
 "apa": "",
 "manancial": "",
@@ -1043,6 +1097,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Parque Estadual das Araucárias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual das Araucárias",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1058,6 +1113,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos de controle ambiental para a utilização de produtos e subprodutos de madeira de origem nativa em obras e serviços de engenharia contratados pelo Estado do Paraná e dá providências correlatas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Madeira nativa em obras públicas estaduais",
 "temas": {
 "materia-prima-florestal": "",
 "construcao-civil": "",
@@ -1081,6 +1137,7 @@ window.CATALOGO_NORMAS = [
 "Zoneamento Ecológico-Econômico do Litoral Paranaense",
 "ZEE Litoral"
 ],
+"nota": "",
 "temas": {
 "zoneamento": "",
 "uso-solo": ""
@@ -1097,6 +1154,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovação do Regulamento que define o macro-zoneamento da Região do Litoral Paranaense.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "zoneamento": "",
 "uso-solo": "",
@@ -1114,6 +1172,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera e atualiza o Zoneamento Ecológico Econômico da Área de Proteção Ambiental denominada APA Estadual do Passaúna da Secretaria da Estado do Meio Ambiente e Recursos Hídricos - SEMA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento ecológico-econômico da APA do Passaúna",
 "temas": {
 "apa": "",
 "area-urbana": "",
@@ -1135,6 +1194,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CRIA DO PARQUE ESTADUAL MATA DOS GODOY...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual Mata dos Godoy",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1150,6 +1210,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Comitê das Bacias do Alto Iguaçu/ Alto Ribeira e designa seus integrantes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Comitê das Bacias do Alto Iguaçu e Alto Ribeira",
 "temas": {
 "bacia-hidrografica": "",
 "recursos-hidricos": ""
@@ -1166,6 +1227,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Parque Estadual da Ilha do Mel, localizado no município de Paranaguá.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual da Ilha do Mel",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1181,6 +1243,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Parque Estadual da Serra da Baitaca, localizado nos municípios de Quatro Barras e Piraquara.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual da Serra da Baitaca",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1196,6 +1259,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Amplia a área do Parque Estadual de Vila Velha.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ampliação do Parque Estadual de Vila Velha",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1211,6 +1275,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Amplia a área do Parque Estadual de Campinhos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ampliação do Parque Estadual de Campinhos",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1226,6 +1291,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Parque Estadual Pico Paraná, localizado nos municípios de Campina Grande do Sul e Antonina...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual Pico Paraná",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1241,6 +1307,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Sistema Rodoviário Estadual - 2016 elaborado pela Secretaria de Estado de Infraestrutura e Logística - SEIL.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Sistema Rodoviário Estadual",
 "temas": {
 "empreendimento-rodoviario": ""
 }
@@ -1255,6 +1322,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece o Zoneamento, Uso e Ocupação do Solo para o Município de Pontal do Paraná, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento, uso e ocupação do solo de Pontal do Paraná",
 "temas": {
 "zoneamento": "",
 "uso-solo": "",
@@ -1272,6 +1340,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Reconhece as espécies da fauna ameaçada de extinção no Estado do Paraná e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fauna ameaçada de extinção no Paraná",
 "temas": {
 "fauna": "",
 "especie-ameacada": "",
@@ -1289,6 +1358,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a integração de considerações ambientais nas licitações e nos contratos públicos do Estado do Paraná a serem observadas pelos órgãos da administração direta, autarquias, inclusive as de regime especial, fundações públicas, fundos especiais não personificados, pelo seu gestor, sociedades de economia mista, empresas públicas e demais entidades de direito privado, controladas direta ou indiretamente pelo Estado do Paraná, prestadoras de serviço público.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Critérios ambientais em licitações e contratos estaduais",
 "temas": {
 "licitacao": "",
 "contrato-administrativo": "",
@@ -1306,6 +1376,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara as áreas de interesse de Mananciais de Abastecimento Público da Região Metropolitana de Curitiba e dá outras providências",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Mananciais de abastecimento da Região Metropolitana de Curitiba",
 "temas": {
 "abastecimento": "",
 "bacia-hidrografica": "",
@@ -1326,6 +1397,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o PARQUE ESTADUAL DE SANTA CLARA, nos Municípios de Candói, Foz do Jordão e Pinhão...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual de Santa Clara",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1341,6 +1413,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Monumento Natural Gruta da Lancinha, no Município de Rio Branco do Sul.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Monumento Natural Gruta da Lancinha",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1356,6 +1429,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CRIA A FLORESTA ESTADUAL DO PASSA DOIS, NO MUNICÍPIO E COMARCA DA LAPA - PR...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Floresta Estadual do Passa Dois",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1371,6 +1445,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CRIA A RESERVA BIOLÓGICA DE SÃO CAMILO,DO IMÓVEL RIO AZUL - PIQUEROBY, MUNICÍPIO DE PALOTINA - PR...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reserva Biológica de São Camilo",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1386,6 +1461,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Regulamento da Lei n0 12.493, de 1999, que dispõe sobre princípios, procedimentos, normas e critérios referentes à geração, acondicionamento, armazenamento, coleta, transporte, tratamento e destinação final dos Resíduos Sólidos no Estado do Paraná, visando o controle da poluição, da contaminação e a minimização de seus impactos ambientais e adota outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento da gestão de resíduos sólidos no Paraná",
 "temas": {
 "armazenamento-residuo": "",
 "aeroporto": "",
@@ -1439,6 +1515,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Revoga e tornado sem efeito o Decreto nº 4.799, de 21 de setembro de 1998.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Desistência de desapropriação em Palmas",
 "temas": {
 "desapropriacao": ""
 }
@@ -1453,6 +1530,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Zoneamento Ecológico-Econômico da Área de Proteção Ambiental do Piraquara",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento ecológico-econômico da APA do Piraquara",
 "temas": {
 "apa": "",
 "manancial": "",
@@ -1473,6 +1551,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Comissão Estadual de Prevenção, Preparação e Resposta Rápida à Emergências Ambientais que envolvam Produtos Químicos Perigosos e revoga o Decreto Estadual 4.299, de 21 de junho de 2001.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emergências ambientais com produtos químicos perigosos",
 "temas": {
 "produto-perigoso": "",
 "plano-atendimento-emergencia": ""
@@ -1489,6 +1568,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CRIA O PARQUE ESTADUAL PICO DO MORUMBI NA COMARCA DE MORRETES COMO MENCIONADO NESSE DECRETO...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual Pico do Marumbi",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1504,6 +1584,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CRIA O PARQUE ESTADUAL AGUDO DA COTIA SITUADO NO MUNICÍPIO E COMARCA DE ANTONINA, ESTADO DO PARANÁ...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual Agudo da Cotia",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1519,6 +1600,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CRIA O PARQUE ESTADUAL DA GRACIOSA SITUADO NO MUNICÍPIO E COMARCA DE MORRETES, NO ESTADO DO PARANÁ...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parque Estadual da Graciosa",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -1534,6 +1616,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DECLARAÇÃO DE ÁREAS DE RELEVANTE INTERESSE ECOLÓGICO - ARIES , OS IMÓVEIS INTEGRANTES DO PATRIMÔNIO DO ITCF ...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Áreas de Relevante Interesse Ecológico em imóveis do ITCF",
 "temas": {
 "arie": "",
 "unidade-conservacao": ""
@@ -1550,6 +1633,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o disposto no artigo 1º da Lei nº 17.445, de 27 de dezembro de 2012, que dispõe sobre a Taxa de Fiscalização do Uso ou Ocupação da Faixa de Domínio das Rodovias no Estado do Paraná, administradas pelo DER – Departamento de Estradas de Rodagem do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Taxa de uso da faixa de domínio de rodovias estaduais",
 "temas": {
 "empreendimento-rodoviario": "",
 "fiscalizacao": "",
@@ -1567,6 +1651,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Unidade Territorial de Planejamento de Pinhais",
 "temas": {
 "manancial": "",
 "parcelamento-solo": "",
@@ -1587,6 +1672,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara para os fins de que trata a Lei Especial de Proteção dos Mananciais da RMC",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Unidade Territorial de Planejamento do Guarituba",
 "temas": {
 "manancial": "",
 "parcelamento-solo": "",
@@ -1608,6 +1694,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Lei nº 7.109, de 17 de janeiro de 1979, que institui o Sistema de Proteção do Meio Ambiente.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento do Sistema de Proteção do Meio Ambiente",
 "temas": {
 "poluicao": "",
 "licenciamento-ambiental": "",
@@ -1637,6 +1724,7 @@ window.CATALOGO_NORMAS = [
 "Sistema de Cadastro Ambiental Rural do Paraná",
 "SICAR-PR"
 ],
+"nota": "",
 "temas": {
 "car": "",
 "imovel-rural": "",
@@ -1655,6 +1743,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera denominação Diretorias do Instituto Ambiental do Paraná",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Diretorias do Instituto Ambiental do Paraná",
 "temas": {},
 "ambiental": true
 },
@@ -1668,6 +1757,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Unidade de Gerenciamento do Programa Rede da Biodiversidade.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Unidade de gerenciamento do Programa Rede da Biodiversidade",
 "temas": {
 "biodiversidade": ""
 },
@@ -1683,6 +1773,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Lei nº 22.252, de 12 de dezembro de 2024, que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento do licenciamento ambiental no Paraná",
 "temas": {
 "agricultura-familiar": "",
 "alteracao": "",
@@ -1861,6 +1952,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Os critérios técnicos de alocação de recursos a que alude o art. 5º da Lei Complementar nº 59, de 01 de outubro de 1991, relativos a mananciais destinados a abastecimento público, ...",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "icms-ecologico": "",
 "manancial": "",
@@ -1879,6 +1971,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui e declara como sendo de utilidade pública e interesse social o Eixo Modal de Paranaguá e dá outras providências, da SEIL.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Utilidade pública do Eixo Modal de Paranaguá",
 "temas": {
 "utilidade-publica": "",
 "porto": "",
@@ -1895,6 +1988,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o regime de outorga de direitos de uso de recursos hídricos e adota outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Outorga de uso de recursos hídricos",
 "temas": {
 "agua-subterranea": "",
 "auto-infracao": "",
@@ -1931,6 +2025,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a revisão e a consolidação dos atos normativos inferiores a decreto.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Revisão e consolidação de atos normativos",
 "temas": {}
 },
 {
@@ -1943,6 +2038,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta dispositivos da Lei nº 13.874, de 20 de setembro de 2019, para dispor sobre os critérios e os procedimentos para a classificação de risco de atividade econômica e para fixar o prazo para aprovação tácita e altera o Decreto nº 9.094, de 17 de julho de 2017, para incluir elementos na Carta de Serviços ao Usuário.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Classificação de risco de atividade econômica e aprovação tácita",
 "temas": {}
 },
 {
@@ -1955,6 +2051,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração dessas infrações.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -1968,6 +2065,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o inciso VI do caput do art. 33 e o art. 56 da Lei nº 12.305, de 2 de agosto de 2010, e complementa o Decreto nº 9.177, de 23 de outubro de 2017, quanto à implementação de sistema de logística reversa de produtos eletroeletrônicos e seus componentes de uso doméstico.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Logística reversa de eletroeletrônicos domésticos",
 "temas": {},
 "ambiental": true
 },
@@ -1981,6 +2079,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o § 1º do caput do art. 33 da Lei nº 12.305, de 2 de agosto de 2010, e institui o sistema de logística reversa de medicamentos domiciliares vencidos ou em desuso, de uso humano, industrializados e manipulados, e de suas embalagens após o descarte pelos consumidores.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Logística reversa de medicamentos domiciliares",
 "temas": {
 "logistica-reversa": "",
 "medicamento": "",
@@ -2007,6 +2106,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA O REAJUSTE DE PREçOS NOS CONTRATOS DA ADMINISTRAçÃO FEDERAL DIRETA E INDIRETA, E DÁ OUTRAS PROVIDÊNCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reajuste de preços em contratos federais",
 "temas": {}
 },
 {
@@ -2019,6 +2119,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a cessão de uso de espaços físicos em corpos d'água de domínio da União para a prática da aquicultura.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aquicultura em águas da União",
 "temas": {},
 "ambiental": true
 },
@@ -2032,6 +2133,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Lei nº 10.711, de 5 de agosto de 2003, que dispõe sobre o Sistema Nacional de Sementes e Mudas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento do Sistema Nacional de Sementes e Mudas",
 "temas": {}
 },
 {
@@ -2044,6 +2146,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Decreto nº 9.637, de 26 de dezembro de 2018, que institui a Política Nacional de Segurança da Informação, dispõe sobre a governança da segurança da informação, e altera o Decreto nº 2.295, de 4 de agosto de 1997, que regulamenta o disposto no art. 24, caput, inciso IX, da Lei nº 8.666, de 21 de junho de 1993, e dispõe sobre a dispensa de licitação nos casos que possam comprometer a segurança nacional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Governança da segurança da informação",
 "temas": {}
 },
 {
@@ -2056,6 +2159,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a proteção das cavidades naturais subterrâneas existentes no território nacional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proteção de cavidades naturais subterrâneas",
 "temas": {},
 "ambiental": true
 },
@@ -2069,6 +2173,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Lei nº 12.305, de 2 de agosto de 2010, que institui a Política Nacional de Resíduos Sólidos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento da Política Nacional de Resíduos Sólidos",
 "temas": {
 "agrotoxico": "",
 "area-contaminada": "",
@@ -2131,6 +2236,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Certificado de Crédito de Reciclagem de Logística Reversa, o Certificado de Estruturação e Reciclagem de Embalagens em Geral e o Certificado de Crédito de Massa Futura, no âmbito dos sistemas de logística reversa de que trata o art. 33 da Lei nº 12.305, de 2 de agosto de 2010.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Certificados de crédito de reciclagem e logística reversa",
 "temas": {},
 "ambiental": true
 },
@@ -2146,6 +2252,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Programa Pró-Catadoras e Pró-Catadores"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2159,6 +2266,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Lei nº 14.133, de 1º de abril de 2021, para dispor sobre a exigência, em contratações públicas, de percentual mínimo de mão de obra constituída por mulheres vítimas de violência doméstica e sobre a utilização do desenvolvimento, pelo licitante, de ações de equidade entre mulheres e homens no ambiente de trabalho como critério de desempate em licitações, no âmbito da administração pública federal direta, autárquica e fundacional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Mulheres vítimas de violência em contratações públicas",
 "temas": {}
 },
 {
@@ -2171,6 +2279,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis, e remaneja e transforma cargos em comissão e funções de confiança.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estrutura regimental do Ibama",
 "temas": {},
 "ambiental": true
 },
@@ -2184,6 +2293,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre as garantias trabalhistas a serem observadas na execução dos contratos administrativos no âmbito da administração pública federal direta, autárquica e fundacional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Garantias trabalhistas em contratos administrativos",
 "temas": {}
 },
 {
@@ -2196,6 +2306,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Atualiza os valores estabelecidos na Lei nº 14.133, de 1º de abril de 2021.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Valores atualizados da Lei de Licitações",
 "temas": {}
 },
 {
@@ -2208,6 +2319,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o art. 32, § 1º, e o art. 33, § 1º, da Lei nº 12.305, de 2 de agosto de 2010, e institui o sistema de logística reversa de embalagens de plástico.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Logística reversa de embalagens de plástico",
 "temas": {
 "agrotoxico": "",
 "auditoria": "",
@@ -2259,6 +2371,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Atualiza os valores estabelecidos na Lei nº 14.133, de 1º de abril de 2021.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Valores atualizados da Lei de Licitações",
 "temas": {}
 },
 {
@@ -2271,6 +2384,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o procedimento administrativo de demarcação das terras indígenas e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Demarcação de terras indígenas",
 "temas": {}
 },
 {
@@ -2283,6 +2397,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE O RECONHECIMENTO DAS RESERVAS PARTICULARES DO PATRIMONIO NATURAL, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reconhecimento de Reservas Particulares do Patrimônio Natural",
 "temas": {},
 "ambiental": true
 },
@@ -2299,6 +2414,7 @@ window.CATALOGO_NORMAS = [
 "Convenção sobre Diversidade Biológica",
 "CDB"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2315,6 +2431,7 @@ window.CATALOGO_NORMAS = [
 "Convenção-Quadro das Nações Unidas sobre Mudança do Clima",
 "Convenção do Clima"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2330,6 +2447,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Convenção 170 da OIT"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -2342,6 +2460,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "APROVA O REGULAMENTO DA AGENCIA NACIONAL DE VIGILANCIA SANITARIA, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento da Anvisa",
 "temas": {}
 },
 {
@@ -2354,6 +2473,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2367,6 +2487,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA O DISPOSTO NA LEI 9.827, DE 27 DE AGOSTO DE 1999, QUE \\\"ACRESCENTA PARAGRAFO UNICO AO ARTIGO 2 DO DECRETO-LEI 227, DE 28 DE FEVEREIRO DE 1967, COM A REDAÇÃO DADA PELA LEI 9.314, DE 14 DE NOVEMBRO DE 1996\\\".",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Extração mineral por órgãos públicos para obras próprias",
 "temas": {},
 "ambiental": true
 },
@@ -2380,6 +2501,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "INSTITUI O REGISTRO DE BENS CULTURAIS DE NATUREZA IMATERIAL QUE CONSTITUEM PATRIMONIO CULTURAL BRASILEIRO, CRIA O PROGRAMA NACIONAL DO PATRIMONIO IMATERIAL E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Registro do patrimônio cultural imaterial",
 "temas": {}
 },
 {
@@ -2394,6 +2516,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Decreto da CITES"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2407,6 +2530,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ACRESCENTA ARTIGO AO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2420,6 +2544,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Lei nº 7802, de 11 de julho de 1989, que dispõe sobre a pesquisa, a experimentação, a produção, a embalagem e rotulagem, o transporte, o armazenamento, a comercialização, a propaganda comercial, a utilização, a importação, a exportação, o destino final dos resíduos e embalagens, o registro, a classificação, o controle, a inspeção e a fiscalização de agrotóxicos, seus componentes e afins, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento de agrotóxicos",
 "temas": {},
 "ambiental": true
 },
@@ -2433,6 +2558,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A LEI 9.795, DE 27 DE ABRIL DE 1999, QUE INSTITUI A POLITICA NACIONAL DE EDUCAÇÃO AMBIENTAL, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento da Política Nacional de Educação Ambiental",
 "temas": {},
 "ambiental": true
 },
@@ -2448,6 +2574,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Política Nacional da Biodiversidade"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2461,6 +2588,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA ARTIGOS DA LEI 9.985, DE 18 DE JULHO DE 2000, QUE DISPÕE SOBRE O SISTEMA NACIONAL DE UNIDADES DE CONSERVAÇÃO DA NATUREZA- SNUC, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento do Sistema Nacional de Unidades de Conservação",
 "temas": {},
 "ambiental": true
 },
@@ -2474,6 +2602,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE A DELIMITAÇÃO DAS AREAS DOS PORTOS ORGANIZADOS DE PARANAGUA E ANTONINA, NO ESTADO DO PARANA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área dos portos organizados de Paranaguá e Antonina",
 "temas": {}
 },
 {
@@ -2486,6 +2615,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ACRESCE PARAGRAFO AO ARTIGO 47-A DO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2499,6 +2629,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE A AUTORIZAÇÃO DE USO DE ESPAÇOS FISICOS DE CORPOS D'AGUA DE DOMINIO DA UNIÃO PARA FINS DE AQUICULTURA, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aquicultura em águas da União",
 "temas": {},
 "ambiental": true
 },
@@ -2512,6 +2643,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "APROVA O REGULAMENTO DA LEI 6.894, DE 16 DE DEZEMBRO DE 1980, QUE DISPÕE SOBRE A INSPEÇÃO E FISCALIZAÇÃO DA PRODUÇÃO E DO COMERCIO DE FERTILIZANTES, CORRETIVOS, INOCULANTES OU BIOFERTILIZANTES DESTINADOS A AGRICULTURA, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento de fertilizantes, corretivos e inoculantes",
 "temas": {}
 },
 {
@@ -2524,6 +2656,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A LEI 7.661, DE 16 DE MAIO DE 1988, QUE INSTITUI O PLANO NACIONAL DE GERENCIAMENTO COSTEIRO - PNGC, DISPÕE SOBRE REGRAS DE USO E OCUPAÇÃO DA ZONA COSTEIRA E ESTABELECE CRITERIOS DE GESTÃO DA ORLA MARITIMA, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Gerenciamento costeiro e gestão da orla marítima",
 "temas": {
 "colegiado estadual": "art2_cpt_inc1",
 "colegiado municipal": "art2_cpt_inc2",
@@ -2553,6 +2686,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ALTERA E ACRESCE DISPOSITIVOS AO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2566,6 +2700,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "INSTITUI A SEPARAÇÃO DOS RESIDUOS RECICLAVEIS DESCARTADOS PELOS ORGÃOS E ENTIDADES DA ADMINISTRAÇÃO PUBLICA FEDERAL DIRETA E INDIRETA, NA FONTE GERADORA, E A SUA DESTINÇÃO AS ASSOCIAÇÕES E COOPERATIVAS DOS CATADORES DE MATERIAIS RECICLAVEIS, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "coleta seletiva solidária": "art2_cpt_inc1",
 "resíduos recicláveis descartados": "art2_cpt_inc2"
@@ -2582,6 +2717,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA OS ARTIGOS 12, PARTE FINAL, 15, 16, 19, 20 E 21 DA LEI 4.771, DE 15 DE SETEMBRO DE 1965, O ARTIGO 4, INCISO III, DA LEI 6.938, DE 31 DE AGOSTO DE 1981, O ARTIGO 2 DA LEI 10.650, DE 16 DE ABRIL DE 2003, ALTERA E ACRESCENTA DISPOSITIVOS AOS DECRETOS 3.179, DE 21 DE SETEMBRO DE 1999, E 3.420, DE 20 DE ABRIL DE 2000, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Exploração florestal, reposição e transporte de produtos florestais",
 "temas": {},
 "ambiental": true
 },
@@ -2595,6 +2731,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A ARRECADAÇÃO, A FISCALIZAÇÃO E A COBRANÇA DA CONTRIBUIÇÃO SOCIAL DO SALARIO-EDUCAÇÃO, A QUE SE REFEREM O ARTIGO 212, PARAGRAFO 5, DA CONSTITUIÇÃO, E AS LEIS 9.424, DE 24 DE DEZEMBRO DE 1996, E 9.766, DE 18 DE DEZEMBRO DE 1998, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contribuição do salário-educação",
 "temas": {}
 },
 {
@@ -2607,6 +2744,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A LEI 11.107, DE 6 DE ABRIL DE 2005, QUE DISPÕE SOBRE NORMAS GERAIS DE CONTRATAÇÃO DE CONSORCIOS PUBLICOS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento dos consórcios públicos",
 "temas": {
 "consórcio público": "art2_cpt_inc1",
 "área de atuação do consórcio público": "art2_cpt_inc2",
@@ -2641,6 +2779,7 @@ window.CATALOGO_NORMAS = [
 "Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais",
 "PNPCT"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2654,6 +2793,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "APROVA A ESTRUTURA REGIMENTAL E O QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS - IBAMA, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estrutura regimental do Ibama",
 "temas": {},
 "ambiental": true
 },
@@ -2667,6 +2807,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE AÇÕES RELATIVAS A PREVENÇÃO, MONITORAMENTO E CONTROLE DE DESMATAMENTO NO BIOMA AMAZONIA, BEM COMO ALTERA E ACRESCE DISPOSITIVOS AO DECRETO 3.179, DE 21 DE SETEMBRO DE 1999, QUE DISPÕE SOBRE A ESPECIFICAÇÃO DAS SANÇÕES APLICAVEIS AS CONDUTAS E ATIVIDADES LESIVAS AO MEIO AMBIENTE, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prevenção e controle do desmatamento na Amazônia",
 "temas": {},
 "ambiental": true
 },
@@ -2682,6 +2823,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Decreto de infrações e sanções ambientais"
 ],
+"nota": "",
 "temas": {
 "advertencia": "",
 "app": "",
@@ -2719,6 +2861,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE A EXECUÇÃO DO SEXAGESIMO QUARTO PROTOCOLO ADICIONAL AO ACORDO DE COMPLEMENTAÇÃO ECONOMICA 18, ASSINADO ENTRE OS GOVERNOS DA REPUBLICA ARGENTINA, DA REPUBLICA FEDERATIVA DO BRASIL, DA REPUBLICA DO PARAGUAI E DA REPUBLICA ORIENTAL DO URUGUAI, ESTADOS PARTES DO MERCOSUL, DE 21 DE MAIO DE 2008.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Acordo de Complementação Econômica do Mercosul",
 "temas": {}
 },
 {
@@ -2731,6 +2874,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DA NOVA REDAÇÃO AOS ARTIGOS 1, 2, 3, 4 E 5 E ACRESCENTA OS ARTIGOS 5-A E 5-B AO DECRETO 99.556, DE 1 DE OUTUBRO DE 1990, QUE DISPÕE SOBRE A PROTEÇÃO DAS CAVIDADES NATURAIS SUBTERRANEAS EXISTENTES NO TERRITORIO NACIONAL.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proteção de cavidades naturais subterrâneas",
 "temas": {},
 "ambiental": true
 },
@@ -2744,6 +2888,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA DISPOSITIVOS DA LEI 11.428, DE 22 DE DEZEMBRO DE 2006, QUE DISPÕE SOBRE A UTILIZAÇÃO E PROTEÇÃO DA VEGETAÇÃO NATIVA DO BIOMA MATA ATLANTICA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento da Lei da Mata Atlântica",
 "temas": {},
 "ambiental": true
 },
@@ -2759,6 +2904,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Política Nacional de Aviação Civil"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -2771,6 +2917,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ALTERA E ACRESCENTA DISPOSITIVOS AO DECRETO 4.340, DE 22 DE AGOSTO DE 2002, PARA REGULAMENTAR A COMPENSAÇÃO AMBIENTAL.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compensação ambiental em unidades de conservação",
 "temas": {},
 "ambiental": true
 },
@@ -2786,6 +2933,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Programa Mais Ambiente"
 ],
+"nota": "",
 "temas": {
 "regularização ambiental": "art2_cpt_inc1",
 "adesão": "art2_cpt_inc2",
@@ -2804,6 +2952,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A CONTRATAÇÃO DE BENS E SERVIÇOS DE INFORMATICA E AUTOMAÇÃO PELA ADMINISTRAÇÃO PUBLICA FEDERAL, DIRETA OU INDIRETA, PELAS FUNDAÇÕES INSTITUIDAS OU MANTIDAS PELO PODER PUBLICO E PELAS DEMAIS ORGANIZAÇÕES SOB O CONTROLE DIRETO OU INDIRETO DA UNIÃO.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contratação de bens e serviços de informática",
 "temas": {}
 },
 {
@@ -2816,6 +2965,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A LEI 11.445, DE 5 DE JANEIRO DE 2007, QUE ESTABELECE DIRETRIZES NACIONAIS PARA O SANEAMENTO BASICO, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento do saneamento básico",
 "temas": {
 "planejamento": "art2_cpt_inc1",
 "regulação": "art2_cpt_inc2",
@@ -2859,6 +3009,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "INSTITUI O PROGRAMA PRO-CATADOR, DENOMINA COMITE INTERMINISTERIAL PARA INCLUSÃO SOCIAL  E ECONOMICA DOS CATADORES DE MATERIAIS  REUTILIZAVEIS E RECICLAVEIS O COMITE  INTERMINISTERIAL DA INCLUSÃO SOCIAL DE CATADORES  DE LIXO CRIADO PELO DECRETO DE 11  DE SETEMBRO DE 2003, DISPÕE SOBRE SUA ORGANIZAÇÃO E FUNCIONAMENTO, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2872,6 +3023,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DA NOVA REDAÇÃO AO ARTIGO 152 DO DECRETO  6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO AMBIENTE E  ESTABELECE O PROCESSO ADMINISTRATIVO FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2885,6 +3037,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA O DISPOSTO NOS PARAGRAFOS 5 A 12 DO ARTIGO 3 DA LEI  8.666, DE 21 DE JUNHO DE 1993, E INSTITUI A COMISSÃO INTERMINISTERIAL DE COMPRAS PUBLICAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Margem de preferência em compras públicas",
 "temas": {}
 },
 {
@@ -2897,6 +3050,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE AS MEDIDAS DE PREVENÇÃO E CONTROLE DA POLUIÇÃO INDUSTRIAL, DE QUE TRATA O DECRETO LEI 1.413, DE 14 DE AGOSTO DE 1975, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prevenção e controle da poluição industrial",
 "temas": {},
 "ambiental": true
 },
@@ -2910,6 +3064,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ALTERA O ARTIGO 152 DO DECRETO  6.514, DE 22 DE JULHO DE 2008, QUE DISPÕE SOBRE AS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS AO MEIO  AMBIENTE E ESTABELECE O PROCESSO ADMINISTRATIVO  FEDERAL PARA APURAÇÃO DESTAS INFRAÇÕES.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -2923,6 +3078,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Programa Nacional de Conservação dos Solos - P.N.C.S., e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Programa Nacional de Conservação dos Solos",
 "temas": {},
 "ambiental": true
 },
@@ -2936,6 +3092,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ESTABELECE A APLICAÇÃO DE MARGEM DE PREFERENCIA NAS LICITAÇÕES REALIZADAS NO AMBITO  DA ADMINISTRAÇÃO PUBLICA FEDERAL PARA  AQUISIÇÃO DE RETROESCAVADEIRAS E MOTONIVELADORAS  DESCRITAS  ANEXO I, PARA FINS DO DISPOSTO NO ARTIGO 3 DA LEI  8.666, DE 21 DE JUNHO DE 1993.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -2948,6 +3105,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ESTABELECE A APLICAÇÃO DE MARGEM DE PREFERENCIA NAS LICITAÇÕES REALIZADAS NO AMBITO DA ADMINISTRAÇÃO PUBLICA FEDERAL PARA AQUISIÇÃO DE FARMACOS E MEDICAMENTOS DESCRITOS NO ANEXO I, PARA FINS DO DISPOSTO NO ARTIGO 3 DA LEI  8.666, DE 21 DE JUNHO DE 1993.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -2960,6 +3118,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA O ARTIGO 3 DA LEI  8.666, DE 21 DE JUNHO DE 1993, PARA ESTABELECER CRITERIOS, PRATICAS E DIRETRIZES PARA A PROMOÇÃO  DO DESENVOLVIMENTO NACIONAL SUSTENTAVEL  NAS CONTRATAÇÕES REALIZADAS PELA ADMINISTRAÇÃO  PUBLICA FEDERAL, E INSTITUI A COMISSÃO INTERMINISTERIAL DE SUSTENTABILIDADE NA ADMINISTRAÇÃO  PUBLICA - CISAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contratações públicas sustentáveis",
 "temas": {},
 "ambiental": true
 },
@@ -2973,6 +3132,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ESTABELECE A APLICAÇÃO DE MARGEM DE PREFERENCIA EM LICITAÇÕES REALIZADAS NO ÂMBITO DA ADMINISTRAÇÃO PUBLICA FEDERAL PARA AQUISIÇÃO DE PRODUTOS DE CONFECÇÕES, CALÇADOS E ARTEFATOS, PARA FINS DO DISPOSTO NO ARTIGO 3 DA LEI 8.666, DE 21 DE JUNHO DE 1993.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -2985,6 +3145,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Sistema de Cadastro Ambiental Rural, o Cadastro Ambiental Rural, estabelece normas de caráter geral aos Programas de Regularização Ambiental, de que trata a Lei nº 12.651, de 25 de maio de 2012, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro Ambiental Rural e regularização ambiental",
 "temas": {},
 "ambiental": true
 },
@@ -2998,6 +3159,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA PROCEDIMENTOS PARA CREDENCIAMENTO DE SEGURANÇA E TRATAMENTO DE INFORMAÇÃO  CLASSIFICADA EM QUALQUER GRAU DE  SIGILO, E DISPÕE SOBRE O NUCLEO DE SEGURANÇA E CREDENCIAMENTO.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Tratamento de informação classificada em sigilo",
 "temas": {}
 },
 {
@@ -3010,6 +3172,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ESTABELECE NORMAS GERAIS COMPLEMENTARES AOS PROGRAMAS DE REGULARIZAÇÃO AMBIENTAL DOS ESTADOS E DO DISTRITO FEDERAL, DE QUE TRATA O DECRETO  7.830, DE 17 DE OUTUBRO DE 2012, INSTITUI O PROGRAMA MAIS AMBIENTE BRASIL, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Programa Mais Ambiente Brasil",
 "temas": {},
 "ambiental": true
 },
@@ -3023,6 +3186,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA O DISPOSTO NO ART. 7º, CAPUT, INCISO XIV, ALÍNEA \\\"H\\\", E PARÁGRAFO ÚNICO, DA LEI COMPLEMENTAR Nº 140, DE 8 DE DEZEMBRO DE 2011, PARA ESTABELECER AS TIPOLOGIAS DE EMPREENDIMENTOS E ATIVIDADES CUJO LICENCIAMENTO AMBIENTAL SERÁ DE COMPETÊNCIA DA UNIÃO.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Tipologias de licenciamento ambiental da União",
 "temas": {},
 "ambiental": true
 },
@@ -3036,6 +3200,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A LEI 6.994, DE 26 DE MAIO DE 1982, QUE DISPÕE SOBRE A FIXAÇÃO DO VALOR DAS ANUIDADES E TAXAS DEVIDAS AOS ORGÃOS FISCALIZADORES DO EXERCICIO PROFISSIONAL E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Anuidades de conselhos profissionais",
 "temas": {}
 },
 {
@@ -3048,6 +3213,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A LEI 6.938, DE 31 DE AGOSTO DE 1981, E A LEI 6.902, DE 27 DE ABRIL DE 1981, QUE DISPÕEM, RESPECTIVAMENTE, SOBRE A POLITICA NACIONAL DO MEIO AMBIENTE E SOBRE A CRIAÇÃO DE ESTAÇÕES ECOLOGICAS E AREAS DE PROTEÇÃO AMBIENTAL, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -3061,6 +3227,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "APROVA O REGULAMENTO PARA A EXECUÇÃO DO SERVIÇO DE TRANSPORTE RODOVIARIO DE CARGAS OU PRODUTOS PERIGOSOS, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Transporte rodoviário de produtos perigosos",
 "temas": {},
 "ambiental": true
 },
@@ -3074,6 +3241,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "APROVA A ESTRUTURA REGIMENTAL E O QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - IBAMA, REMANEJA CARGOS EM COMISSÃO E SUBSTITUI CARGOS EM COMISSÃO DO GRUPO-DIREÇÃO E ASSESSORAMENTO SUPERIORES - DAS POR FUNÇÕES COMISSIONADAS DO PODER EXECUTIVO - FCPE.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -3089,6 +3257,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Acordo de Paris"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -3102,6 +3271,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a simplificação do atendimento prestado aos usuários dos serviços públicos, ratifica a dispensa do reconhecimento de firma e da autenticação em documentos produzidos no País e institui a Carta de Serviços ao Usuário.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Simplificação do atendimento ao usuário de serviços públicos",
 "temas": {}
 },
 {
@@ -3114,6 +3284,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE A EXECUÇÃO FINANCEIRA DO FUNDO DE INVESTIMENTO SOCIAL FINSOCIAL E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Execução financeira do Finsocial",
 "temas": {}
 },
 {
@@ -3126,6 +3297,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ALTERA DISPOSITIVOS DO REGULAMENTO DO CONSELHO NACIONAL DO MEIO AMBIENTE (CONAMA).",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -3139,6 +3311,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o art. 33 da Lei nº 12.305, de 2 de agosto de 2010, que institui a Política Nacional de Resíduos Sólidos, e complementa os art. 16 e art. 17 do Decreto nº 7.404, de 23 de dezembro de 2010 e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -3152,6 +3325,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Decreto nº 6.514, de 22 de julho de 2008, que dispõe sobre as infrações e sanções administrativas ao meio ambiente e estabelece o processo administrativo federal para apuração destas infrações, para dispor sobre conversão de multas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conversão de multas ambientais",
 "temas": {},
 "ambiental": true
 },
@@ -3165,6 +3339,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Lei nº 10.973, de 2 de dezembro de 2004, a Lei nº 13.243, de 11 de janeiro de 2016, o art. 24, § 3º, e o art. 32, § 7º, da Lei nº 8.666, de 21 de junho de 1993, o art. 1º da Lei nº 8.010, de 29 de março de 1990, e o art. 2º, caput, inciso I, alínea \\\"g\\\", da Lei nº 8.032, de 12 de abril de 1990, e altera o Decreto nº 6.759, de 5 de fevereiro de 2009, para estabelecer medidas de incentivo à inovação e à pesquisa científica e tecnológica no ambiente produtivo, com vistas à capacitação tecnológica, ao alcance da autonomia tecnológica e ao desenvolvimento do sistema produtivo nacional e regional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Incentivos à inovação e à pesquisa científica",
 "temas": {}
 },
 {
@@ -3177,6 +3352,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o Decreto-Lei nº 227, de 28 de fevereiro de 1967, a Lei nº 6.567, de 24 de setembro de 1978, a Lei nº 7.805, de 18 de julho de 1989, e a Lei nº 13.575, de 26 de dezembro de 2017.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento do Código de Mineração",
 "temas": {},
 "ambiental": true
 },
@@ -3190,6 +3366,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Programa Nacional de Microbacias Hidrográficas e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Programa Nacional de Microbacias Hidrográficas",
 "temas": {},
 "ambiental": true
 },
@@ -3203,6 +3380,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Atualiza os valores das modalidades de licitação de que trata o art. 23 da Lei nº 8.666, de 21 de junho de 1993.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Valores das modalidades de licitação",
 "temas": {}
 },
 {
@@ -3217,6 +3395,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Convenção de Minamata sobre Mercúrio"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -3233,6 +3412,7 @@ window.CATALOGO_NORMAS = [
 "Regulamento do Transporte Rodoviário de Produtos Perigosos",
 "RTPP"
 ],
+"nota": "",
 "temas": {
 "produto-perigoso": "",
 "transporte": "",
@@ -3256,6 +3436,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério do Meio Ambiente, remaneja cargos em comissão e funções de confiança e substitui cargos em comissão do Grupo-Direção e Assessoramento Superiores - DAS por Funções Comissionadas do Poder Executivo - FCPE.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -3269,6 +3450,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE A REGULAMENTAÇÃO DO ARTIGO 2, INCISO VIII, DA LEI 6.938, DE 31 DE AGOSTO DE 1981, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Recuperação de áreas degradadas pela mineração",
 "temas": {},
 "ambiental": true
 },
@@ -3282,6 +3464,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA A LEI 7.805, DE 18 DE JULHO DE 1989, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Permissão de lavra garimpeira",
 "temas": {},
 "ambiental": true
 },
@@ -3295,6 +3478,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Lei nº 6.902, de 27 de abril de 1981, e a Lei nº 6.938, de 31 de agosto de 1981, que dispõem, respectivamente sobre a criação de Estações Ecológicas e Áreas de Proteção Ambiental e sobre a Política Nacional do Meio Ambiente, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamento da Política Nacional do Meio Ambiente",
 "temas": {
 "sisnama": "",
 "pnma": "",
@@ -3328,6 +3512,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DISPÕE SOBRE A PROTEÇÃO DAS CAVIDADES NATURAIS SUBTERRANEAS EXISTENTES NO TERRITORIO NACIONAL, E DA OUTRAS PROVIDENCIAS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proteção de cavidades naturais subterrâneas",
 "temas": {
 "patrimônio espeleológico": "art5_cpt_inc1",
 "áreas de potencial espeleológico": "art5_cpt_inc2",
@@ -3345,6 +3530,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "REGULAMENTA, NO AMBITO DA ADMINISTRAÇÃO PUBLICA FEDERAL, O REAPROVEITAMENTO, A MOVIMENTAÇÃO, A ALIENAÇÃO E OUTRAS FORMAS DE DESFAZIMENTO DE MATERIAL.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Desfazimento de material da administração federal",
 "temas": {}
 },
 {
@@ -3357,6 +3543,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CONCEDE ANISTIA AOS QUE COMETERAM CRIMES DEFINIDOS COMO CRIME QUE MENCIONA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Anistia política",
 "temas": {}
 },
 {
@@ -3369,6 +3556,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "RATIFICA, NOS TERMOS DO ARTIGO 36 DO ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITORIAS, OS FUNDOS QUE MENCIONA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ratificação de fundos federais",
 "temas": {}
 },
 {
@@ -3381,6 +3569,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara extinta a participação de servidores públicos na cobrança da   Dívida Ativa da União e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cobrança da Dívida Ativa da União",
 "temas": {}
 },
 {
@@ -3393,6 +3582,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre enquadramento e contribuição sindical rural.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Enquadramento e contribuição sindical rural",
 "temas": {
 "revogado": "art2_cpt"
 }
@@ -3407,6 +3597,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o controle da poluição do meio ambiente provocada por   atividades industriais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle da poluição industrial",
 "temas": {},
 "ambiental": true
 },
@@ -3420,6 +3611,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dá nova lei orgânica à Procuradoria Geral da Fazenda Nacional (P.G.F.N.)",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Lei orgânica da Procuradoria-Geral da Fazenda Nacional",
 "temas": {
 "revogado": "art33_cpt"
 }
@@ -3434,6 +3626,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a proibição de greve nos serviços públicos e em atividades   essenciais de interesse da segurança nacional.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -3446,6 +3639,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina os depósitos de interesse da administração pública efetuados na   Caixa Econômica Federal.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -3458,6 +3652,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Classificação da Receita e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Classificação da receita pública",
 "temas": {}
 },
 {
@@ -3470,6 +3665,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui contribuição social, cria o Fundo de Investimento Social (   FINSOCIAL ) e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contribuição social do Finsocial",
 "temas": {}
 },
 {
@@ -3482,6 +3678,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre contribuição devida ao Instituto   Nacional de Colonização e Reforma Agrária - INCRA e cálculo referente à taxa   prevista no Decreto-lei n. 57, de 18 de novembro de 1966, e dá outras   providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contribuição devida ao Incra",
 "temas": {}
 },
 {
@@ -3494,6 +3691,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre as contribuições para o FINSOCIAL, sua cobrança, fiscalização, processo administrativo e de consulta, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cobrança e fiscalização do Finsocial",
 "temas": {
 "revogado": "art10_cpt"
 }
@@ -3511,6 +3709,7 @@ window.CATALOGO_NORMAS = [
 "Código de Mineração",
 "Código de Minas"
 ],
+"nota": "",
 "temas": {
 "revogado": "art5_cpt"
 },
@@ -3528,6 +3727,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Tombamento"
 ],
+"nota": "",
 "temas": {
 "revogado": "art22_cpt"
 }
@@ -3542,6 +3742,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sôbre loteamento urbano, responsabilidade do loteador, concessão de uso e espaço aéreo e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Loteamento urbano e concessão de uso",
 "temas": {}
 },
 {
@@ -3556,6 +3757,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Código Penal"
 ],
+"nota": "",
 "temas": {
 "revogado": "art51_par1"
 }
@@ -3572,6 +3774,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Código Brasileiro do Ar"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -3586,6 +3789,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Desapropriação"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -3598,6 +3802,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas gerais de direito financeiro, aplicáveis aos impostos sobre operações relativas à circulação de mercadorias e sobre serviços de qualquer natureza, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Normas gerais do ICM e do ISS",
 "temas": {
 "revogado": "art8_cpt"
 }
@@ -3615,6 +3820,7 @@ window.CATALOGO_NORMAS = [
 "Lei de Introdução às Normas do Direito Brasileiro",
 "LINDB"
 ],
+"nota": "",
 "temas": {
 "revogado": "art1_par2"
 }
@@ -3632,6 +3838,7 @@ window.CATALOGO_NORMAS = [
 "Consolidação das Leis do Trabalho",
 "CLT"
 ],
+"nota": "",
 "temas": {
 "revogado": "anexo1_art17_cpt"
 }
@@ -3646,6 +3853,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera dispositivos sobre lançamento e cobrança do Imposto sobre a   Propriedade Territorial Rural, institui normas sobre arrecadação da Dívida Ativa   correspondente, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Imposto territorial rural e dívida ativa",
 "temas": {}
 },
 {
@@ -3658,6 +3866,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o artigo 2º do Decreto-Legislativo nº 18, de 15 de dezembro de   1961, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Efeitos da anistia política",
 "temas": {}
 },
 {
@@ -3670,6 +3879,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os bens imóveis da União dá outras providêncais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Bens imóveis da União",
 "temas": {
 "revogado": "art12_par1u"
 }
@@ -3684,6 +3894,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autoriza a elaboração de um plano para a assistência aos trabalhadores da   borracha.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Assistência aos trabalhadores da borracha",
 "temas": {}
 },
 {
@@ -3696,6 +3907,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Edita o novo texto da Constituição Federal de 24 de janeiro de 1967.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Texto da Constituição de 1967 reformada",
 "temas": {}
 },
 {
@@ -3708,6 +3920,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 165 e 166 da Constituição Federal para tornar obrigatória a execução da programação orçamentária proveniente de emendas de bancada de parlamentares de Estado ou do Distrito Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emendas parlamentares de bancada",
 "temas": {}
 },
 {
@@ -3722,6 +3935,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Reforma da Previdência"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -3734,6 +3948,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o inciso XIV do caput do art. 21, o § 4º do art. 32 e o art. 144 da Constituição Federal, para criar as polícias penais federal, estaduais e distrital.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Polícias penais",
 "temas": {}
 },
 {
@@ -3746,6 +3961,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta o art. 166-A à Constituição Federal, para autorizar a transferência de recursos federais a Estados, ao Distrito Federal e a Municípios mediante emendas ao projeto de lei orçamentária anual.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Transferências por emendas parlamentares individuais",
 "temas": {}
 },
 {
@@ -3758,6 +3974,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui regime extraordinário fiscal, financeiro e de contratações para enfrentamento de calamidade pública nacional decorrente de pandemia.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regime fiscal extraordinário da pandemia",
 "temas": {}
 },
 {
@@ -3770,6 +3987,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Adia, em razão da pandemia da Covid-19, as eleições municipais de outubro de 2020 e os prazos eleitorais respectivos",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Adiamento das eleições municipais de 2020",
 "temas": {}
 },
 {
@@ -3782,6 +4000,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Constituição Federal para estabelecer critérios de distribuição da cota municipal do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS), para disciplinar a disponibilização de dados contábeis pelos entes federados, para tratar do planejamento na ordem social e para dispor sobre o Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb); altera o Ato das Disposições Constitucionais Transitórias; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundeb e cota municipal do ICMS",
 "temas": {}
 },
 {
@@ -3794,6 +4013,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 29-A, 37, 49, 84, 163, 165, 167, 168 e 169 da Constituição Federal e os arts. 101 e 109 do Ato das Disposições Constitucionais Transitórias; acrescenta à Constituição Federal os arts. 164-A, 167-A, 167-B, 167-C, 167-D, 167-E, 167-F e 167-G; revoga dispositivos do Ato das Disposições Constitucionais Transitórias e institui regras transitórias sobre redução de benefícios tributários; desvincula parcialmente o superávit financeiro de fundos públicos; e suspende condicionalidades para realização de despesas com concessão de auxílio emergencial residual para enfrentar as consequências sociais e econômicas da pandemia da Covid-19.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Auxílio emergencial e ajuste fiscal",
 "temas": {}
 },
 {
@@ -3806,6 +4026,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Constituição Federal para disciplinar a realização de consultas populares concomitantes às eleições municipais, dispor sobre o instituto da fidelidade partidária, alterar a data de posse de Governadores e do Presidente da República e estabelecer regras transitórias para distribuição entre os partidos políticos dos recursos do fundo partidário e do Fundo Especial de Financiamento de Campanha (FEFC) e para o funcionamento dos partidos políticos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Consultas populares e fidelidade partidária",
 "temas": {}
 },
 {
@@ -3818,6 +4039,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundo de Participação dos Municípios",
 "temas": {}
 },
 {
@@ -3830,6 +4052,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Constituição Federal e o Ato das Disposições Constitucionais Transitórias para estabelecer o novo regime de pagamentos de precatórios, modificar normas relativas ao Novo Regime Fiscal e autorizar o parcelamento de débitos previdenciários dos Municípios; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regime de pagamento de precatórios",
 "temas": {}
 },
 {
@@ -3842,6 +4065,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Constituição Federal e o Ato das Disposições Constitucionais Transitórias para estabelecer o novo regime de pagamentos de precatórios, modificar normas relativas ao Novo Regime Fiscal e autorizar o parcelamento de débitos previdenciários dos Municípios; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regime de pagamento de precatórios",
 "temas": {}
 },
 {
@@ -3854,6 +4078,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 17 da Constituição Federal para impor aos partidos políticos a aplicação de recursos do fundo partidário na promoção e difusão da participação política das mulheres, bem como a aplicação de recursos desse fundo e do Fundo Especial de Financiamento de Campanha e a divisão do tempo de propaganda gratuita no rádio e na televisão no percentual mínimo de 30% (trinta por cento) para candidaturas femininas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Participação política das mulheres",
 "temas": {}
 },
 {
@@ -3866,6 +4091,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Ato das Disposições Constitucionais Transitórias para determinar a impossibilidade de responsabilização dos Estados, do Distrito Federal, dos Municípios e dos agentes públicos desses entes federados pelo descumprimento, nos exercícios financeiros de 2020 e 2021, do disposto no caput do art. 212 da Constituição Federal; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aplicação mínima em educação na pandemia",
 "temas": {}
 },
 {
@@ -3878,6 +4104,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 225 da Constituição Federal para estabelecer diferencial de competitividade para os biocombustíveis; inclui o art. 120 no Ato das Disposições Constitucionais Transitórias para reconhecer o estado de emergência decorrente da elevação extraordinária e imprevisível dos preços do petróleo, combustíveis e seus derivados e dos impactos sociais dela decorrentes; autoriza a União a entregar auxílio financeiro aos Estados e ao Distrito Federal que outorgarem créditos tributários do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS) aos produtores e distribuidores de etanol hidratado; expande o auxílio Gás dos Brasileiros, de que trata a Lei nº 14.237, de 19 de novembro de 2021; institui auxílio para caminhoneiros autônomos; expande o Programa Auxílio Brasil, de que trata a Lei nº 14.284, de 29 de dezembro de 2021; e institui auxílio para entes da Federação financiarem a gratuidade do transporte público.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Competitividade dos biocombustíveis",
 "temas": {}
 },
 {
@@ -3890,6 +4117,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Constituição Federal, para dispor sobre as emendas individuais ao projeto de lei orçamentária, e o Ato das Disposições Constitucionais Transitórias para excluir despesas dos limites previstos no art. 107; define regras para a transição da Presidência da República aplicáveis à Lei Orçamentária de 2023; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emendas orçamentárias e teto de gastos",
 "temas": {}
 },
 {
@@ -3904,6 +4132,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Reforma Tributária"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -3916,6 +4145,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Impõe aos partidos políticos a obrigatoriedade da aplicação de recursos financeiros para candidaturas de pessoas pretas e pardas; estabelece parâmetros e condições para regularização e refinanciamento de débitos de partidos políticos; e reforça a imunidade tributária dos partidos políticos conforme prevista na Constituição Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Recursos partidários para candidaturas de pessoas negras",
 "temas": {}
 },
 {
@@ -3928,6 +4158,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 37, 163, 165, 212-A e 239 da Constituição Federal e o Ato das Disposições Constitucionais Transitórias (ADC T).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contenção de despesas públicas",
 "temas": {}
 },
 {
@@ -3940,6 +4171,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Constituição Federal, o Ato das Disposições Constitucionais Transitórias e a Emenda Constitucional nº 113, de 8 de dezembro de 2021, a fim de instituir limite para o pagamento de precatórios pelos Estados, pelo Distrito Federal e pelos Municípios e de estipular novo prazo de parcelamento especial de débitos dos Estados, dos Municípios e do Distrito Federal com seus regimes próprios de previdência social e dos Municípios com o Regime Geral de Previdência Social; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Limite de pagamento de precatórios",
 "temas": {}
 },
 {
@@ -3952,6 +4184,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dá nova redação ao § 4° do art. 18 da Constituição Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação e fusão de municípios",
 "temas": {}
 },
 {
@@ -3964,6 +4197,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera dispositivos dos arts. 71 e 72 do Ato das Disposições Constitucionais Transitórias, introduzidos pela Emenda Constitucional de Revisão n. 1, de 1994.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundo de Estabilização Fiscal",
 "temas": {}
 },
 {
@@ -3978,6 +4212,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Reforma Administrativa"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -3990,6 +4225,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Modifica o sistema de previdência social, estabelece normas de transição e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reforma da Previdência de 1998",
 "temas": {}
 },
 {
@@ -4002,6 +4238,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera dispositivos da Constituição Federal pertinentes à representação classista na Justiça do Trabalho.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fim dos juízes classistas na Justiça do Trabalho",
 "temas": {}
 },
 {
@@ -4014,6 +4251,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 40, 42, 102, 103, 150, 155, 156, 160, 167 da Constituição Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reforma tributária e previdenciária de 1993",
 "temas": {}
 },
 {
@@ -4026,6 +4264,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera dispositivos dos arts. 48, 57, 61, 62, 64, 66, 84, 88 e 246 da Constituição Federal, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Limites das medidas provisórias",
 "temas": {}
 },
 {
@@ -4038,6 +4277,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Modifica os arts. 37, 40, 42, 48, 96, 149 e 201 da Constituição Federal, revoga o inciso IX do § 3º do art. 142 da Constituição Federal e dispositivos da Emenda Constitucional nº 20, de 15 de dezembro de 1998, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reforma da previdência dos servidores",
 "temas": {}
 },
 {
@@ -4050,6 +4290,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Sistema Tributário Nacional e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reforma tributária de 2003",
 "temas": {}
 },
 {
@@ -4064,6 +4305,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Reforma do Judiciário"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -4076,6 +4318,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 37, 40, 195 e 201 da Constituição Federal, para dispor sobre a previdência social, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regras de transição da previdência",
 "temas": {}
 },
 {
@@ -4088,6 +4331,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta os §§ 4º, 5º e 6º ao art. 198 da Constituição Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Agentes comunitários de saúde e de combate às endemias",
 "temas": {}
 },
 {
@@ -4100,6 +4344,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 159 da Constituição Federal, aumentando a entrega de recursos pela União ao Fundo de Participação dos Municípios.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundo de Participação dos Municípios",
 "temas": {}
 },
 {
@@ -4112,6 +4357,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta § 3º ao art. 76 do Ato das Disposições Constitucionais Transitórias para reduzir, anualmente, a partir do exercício de 2009, o percentual da Desvinculação das Receitas da União incidente sobre os recursos destinados à manutenção e desenvolvimento do ensino de que trata o art. 212 da Constituição Federal, dá nova redação aos incisos I e VII do art. 208, de forma a prever a obrigatoriedade do ensino de quatro a dezessete anos e ampliar a abrangência dos programas suplementares para todas as etapas da educação básica, e dá nova redação ao § 4º do art. 211 e ao § 3º do art. 212 e ao caput do art. 214, com a inserção neste dispositivo de inciso VI.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Desvinculação de receitas da educação",
 "temas": {}
 },
 {
@@ -4124,6 +4370,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 100 da Constituição Federal e acrescenta o art. 97 ao Ato das Disposições Constitucionais Transitórias, instituindo regime especial de pagamento de precatórios pelos Estados, Distrito Federal e Municípios.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regime especial de precatórios",
 "temas": {}
 },
 {
@@ -4136,6 +4383,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Prorroga, por tempo indeterminado, o prazo de vigência do Fundo de Combate e Erradicação da Pobreza.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundo de Combate e Erradicação da Pobreza",
 "temas": {}
 },
 {
@@ -4148,6 +4396,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 21, 22 e 48 da Constituição Federal, para transferir da União para o Distrito Federal as atribuições de organizar e manter a Defensoria Pública do Distrito Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defensoria Pública do Distrito Federal",
 "temas": {}
 },
 {
@@ -4160,6 +4409,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Incorpora ao texto da Constituição Federal disposições relativas ao Poder Judiciário.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reforma do Poder Judiciário de 1977",
 "temas": {}
 },
 {
@@ -4172,6 +4422,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria os Tribunais Regionais Federais da 6ª, 7ª, 8ª e 9ª Regiões.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação de Tribunais Regionais Federais",
 "temas": {}
 },
 {
@@ -4184,6 +4435,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o inciso XI e a alínea \\\"a\\\" do inciso XII do art. 21 da Constituição Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Abertura das telecomunicações",
 "temas": {}
 },
 {
@@ -4196,6 +4448,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 165, 166 e 198 da Constituição Federal, para tornar obrigatória a execução da programação orçamentária que especifica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emendas parlamentares individuais impositivas",
 "temas": {}
 },
 {
@@ -4208,6 +4461,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dá nova redação ao art. 177, da Constituição Federal, alterando e inserindo parágrafos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Flexibilização do monopólio do petróleo",
 "temas": {}
 },
 {
@@ -4220,6 +4474,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Constituição Federal para estabelecer a possibilidade, excepcional e em período determinado, de desfiliação partidária, sem prejuízo do mandato.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Janela de desfiliação partidária",
 "temas": {}
 },
 {
@@ -4232,6 +4487,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Constituição Federal para vedar as coligações partidárias nas eleições proporcionais, estabelecer normas sobre acesso dos partidos políticos aos recursos do fundo partidário e ao tempo de propaganda gratuito no rádio e na televisão e dispor sobre regras de transição.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Coligações partidárias e cláusula de desempenho",
 "temas": {}
 },
 {
@@ -4244,6 +4500,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos administrativos para a lavratura e a tramitação de Autos de Infração Ambiental no sistema e-Protocolo.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autos de infração ambiental no e-Protocolo",
 "temas": {
 "auto-infracao": "",
 "defesa-administrativa": "",
@@ -4265,6 +4522,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre procedimentos e critérios técnicos para compensação, realocação, readequação e retificação de Reserva Legal.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "car": "",
 "compensacao-reserva-legal": "",
@@ -4284,6 +4542,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece parâmetros para classificação das atividades econômicas consideradas de Baixo Risco Ambiental, associado aos atos administrativos expedidos para o licenciamento ambiental no Estado do Paraná e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atividades de baixo risco ambiental",
 "temas": {
 "agropecuaria": "",
 "agua-subterranea": "",
@@ -4396,6 +4655,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Isenta a matéria-prima florestal exótica da obrigatoriedade de reposição florestal e da prévia aprovação para exploração e transporte, regulamenta o corte de espécies exóticas arbóreas em perímetro urbano e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corte e transporte de espécies florestais exóticas",
 "temas": {
 "app": "",
 "arborizacao-urbana": "",
@@ -4420,6 +4680,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para a exigência de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA) nos licenciamentos ambientais de projetos agropecuários e plantios florestais de espécies exóticas que contemplem áreas incultas, nos termos que especifica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "EIA/RIMA para projetos agropecuários e plantios florestais",
 "temas": {
 "anuencia": "",
 "area-prioritaria": "",
@@ -4442,6 +4703,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Estações Comerciais Emissoras de Campos Eletromagnéticos no território do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de estações emissoras de campos eletromagnéticos",
 "temas": {
 "autorizacao-ambiental": "",
 "car": "",
@@ -4470,6 +4732,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos administrativos para retirada de Espécies Exóticas em Áreas de Preservação Permanente - APP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Retirada de espécies exóticas em APP",
 "temas": {
 "car": "",
 "condicionante": "",
@@ -4492,6 +4755,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Unidade de Gerenciamento de Lodo (UGL) e para o uso agrícola de lodo de esgoto higienizado e produtos derivados processados no estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Unidades de gerenciamento e uso agrícola de lodo de esgoto",
 "temas": {
 "app": "",
 "autorizacao-ambiental": "",
@@ -4566,6 +4830,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e procedimentos para elaboração, análise, aprovação emonitoramento do Plano de Resgate da Flora – PRF, decorrentes de autorização de supressão de vegetação nativa no estado do Paraná, nos termos que especifica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de resgate da flora",
 "temas": {
 "app": "",
 "autorizacao-ambiental": "",
@@ -4613,6 +4878,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece as diretrizes para compensação ambiental, no cumprimento do disposto no art. 17 da Lei Federal nº 11.428, de 22 de dezembro de 2006, regulamentada pelo Decreto nº 6.660, de 21 de novembro de 2008, decorrente de supressão de vegetação nativa pertencente ao Bioma Mata Atlântica e seus ecossistemas associados, no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compensação ambiental pelo corte de Mata Atlântica",
 "temas": {
 "app": "",
 "car": "",
@@ -4644,6 +4910,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de empreendimentos habitacionais de interesse social em área urbana, executados por companhias municipais ou estaduais no território paranaense.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de habitação de interesse social",
 "temas": {
 "agua-subterranea": "",
 "app": "",
@@ -4691,6 +4958,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Sistemas de Distribuição de Gás Canalizado e Sistemas de Transporte de Gás Canalizado, no âmbito do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de distribuição e transporte de gás canalizado",
 "temas": {
 "autorizacao-ambiental": "",
 "car": "",
@@ -4734,6 +5002,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e procedimentos para instalações necessárias à drenagem de água pluvial em Áreas de Preservação Permanente, no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Drenagem de água pluvial em APP",
 "temas": {
 "app": "",
 "sistema-drenagem": "",
@@ -4760,6 +5029,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina regras e procedimentos para o trâmite dos processos administrativos de Auto de Infração Ambiental no âmbito do Instituto Água e Terra",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Processo administrativo de auto de infração ambiental",
 "temas": {
 "app": "",
 "autorizacao-ambiental": "",
@@ -4785,6 +5055,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta procedimentos para conversão de multas ambientais no Estado do Paraná, aplicadas pelo Instituto Água e Terra.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conversão de multas ambientais",
 "temas": {
 "fauna": "",
 "flora": "",
@@ -4803,6 +5074,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de empreendimentos de geração de energia elétrica a partir de fonte solar, no âmbito do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de energia solar",
 "temas": {
 "autorizacao-ambiental": "",
 "car": "",
@@ -4862,6 +5134,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de empreendimentos imobiliários urbanos no território paranaense.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de empreendimentos imobiliários urbanos",
 "temas": {
 "licenca-ampliacao": "",
 "anexo-pendente": "",
@@ -4957,6 +5230,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de empreendimentos de geração de energia elétrica a partir de fonte eólica, no âmbito do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de energia eólica",
 "temas": {
 "autorizacao-ambiental": "",
 "car": "",
@@ -4993,6 +5267,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos aplicáveis ao licenciamento ambiental de empreendimentos de irrigação no âmbito do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de irrigação",
 "temas": {
 "licenca-ampliacao": "",
 "app": "",
@@ -5088,6 +5363,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de aeroportos e aeródromos públicos e privados, civis ou militares.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de aeroportos e aeródromos",
 "temas": {
 "app": "",
 "autorizacao-ambiental": "",
@@ -5152,6 +5428,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de empreendimentos de Bovinocultura no estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de bovinocultura",
 "temas": {
 "licenca-ampliacao": "",
 "app": "",
@@ -5236,6 +5513,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para licenciamento ambiental de biodigestores com aproveitamento energético de biogás no âmbito do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de biodigestores e biogás",
 "temas": {
 "autorizacao-ambiental": "",
 "car": "",
@@ -5284,6 +5562,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de empreendimentos de suinocultura no estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de suinocultura",
 "temas": {
 "agricultura-familiar": "",
 "licenca-ampliacao": "",
@@ -5395,6 +5674,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Pátio/Estacionamento de Caminhões e/ou Pátio de Containers.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de pátios de caminhões e contêineres",
 "temas": {
 "armazenamento-residuo": "",
 "sistema-drenagem": "",
@@ -5512,6 +5792,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de empreendimentos de avicultura no estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de avicultura",
 "temas": {
 "avicultura": "",
 "licenciamento-ambiental": "",
@@ -5552,6 +5833,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece rol de empreendimentos e/ou atividades agrícolas enquadrados como inexigíveis de licenciamento ambiental no território do Estado do Paraná",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atividades agrícolas inexigíveis de licenciamento",
 "temas": {
 "agropecuaria": "",
 "agrotoxico": "",
@@ -5609,6 +5891,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e os procedimentos para o uso de serraria móvel no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso de serraria móvel",
 "temas": {
 "autorizacao-ambiental": "",
 "car": "",
@@ -5636,6 +5919,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas, critérios e diretrizes para o licenciamento ambiental e a outorga de uso de recursos hídricos de empreendimentos e atividades de aquicultura e maricultura.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento e outorga de aquicultura e maricultura",
 "temas": {
 "abastecimento": "",
 "agricultura-familiar": "",
@@ -5717,6 +6001,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas e critérios para o licenciamento ambiental de Armazenadores de Produtos Agrotóxicos, seus componentes e afins, tais como Centros de Distribuição, Armazéns Comerciais em Distribuidores ou Cooperativas, Estabelecimentos Comerciais sem armazenamento, Estabelecimentos Comerciais com armazenamento, Depósitos para uso final, Armazéns para tratamento de semente com fins comerciais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de armazenadores de agrotóxicos",
 "temas": {
 "agropecuaria": "",
 "agrotoxico": "",
@@ -5889,6 +6174,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Posto Revendedor, Ponto de Abastecimento, Instalação de Sistema Retalhista de Combustível – TRR, Posto Flutuante, Base de Distribuição de Combustíveis.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de postos e bases de combustíveis",
 "temas": {
 "area-contaminada": "",
 "app": "",
@@ -5935,6 +6221,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e os procedimentos para controle e requerimentos de supressão de espécies nativas plantadas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Supressão de espécies nativas plantadas",
 "temas": {
 "car": "",
 "condicionante": "",
@@ -5960,6 +6247,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para a proteção de bacias mananciais destinadas ao abastecimento público e para análise de atividades e empreendimentos sujeitos ao licenciamento ambiental e à outorga de direitos de uso de recursos hídricos, nos termos da Lei Estadual nº 8.935, de 7 de março de 1989.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proteção de bacias mananciais de abastecimento",
 "temas": {
 "abastecimento": "",
 "agrotoxico": "",
@@ -6020,6 +6308,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre procedimentos e critérios técnicos para restauração de Reserva Legal, Área de Preservação Permanente e Áreas de Uso Restrito no âmbito do Programa de Regularização Ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Restauração de Reserva Legal, APP e áreas de uso restrito",
 "temas": {
 "app": "",
 "car": "",
@@ -6042,6 +6331,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os procedimentos a serem observados pelas Gerências Regionais de Bacia Hidrográfica/Núcleos Locais do Instituto Água e Terra-IAT, acerca das anuências de atividades agropecuárias nas Áreas de Proteção Ambiental - APAs Estaduais, para fins de financiamento rural.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Anuência de atividades agropecuárias em APAs",
 "temas": {
 "car": "",
 "unidade-conservacao": "",
@@ -6058,6 +6348,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de Unidades de Transbordo de Resíduos Sólidos Urbanos no estado Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de transbordo de resíduos sólidos urbanos",
 "temas": {
 "sistema-drenagem": "",
 "agua-subterranea": "",
@@ -6136,6 +6427,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de empreendimentos náuticos e de estruturas náuticas isoladas localizados nas margens e nas águas interiores e costeira do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de empreendimentos e estruturas náuticas",
 "temas": {
 "app": "",
 "autorizacao-ambiental": "",
@@ -6178,6 +6470,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de Unidades de triagem de resíduos sólidos reutilizáveis ou recicláveis no estado Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de triagem de recicláveis",
 "temas": {
 "sistema-drenagem": "",
 "agua-subterranea": "",
@@ -6257,6 +6550,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de empreendimento de armazenamento temporário de resíduos no estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de armazenamento temporário de resíduos",
 "temas": {
 "armazenamento-residuo": "",
 "sistema-drenagem": "",
@@ -6355,6 +6649,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de Aterros Sanitários no estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de aterros sanitários",
 "temas": {
 "aeroporto": "",
 "sistema-drenagem": "",
@@ -6455,6 +6750,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de empreendimentos minerários.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de mineração",
 "temas": {
 "app": "",
 "autorizacao-ambiental": "",
@@ -6576,6 +6872,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de sistemas de transmissão, distribuição e subestação de energia elétrica, no âmbito do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de transmissão e distribuição de energia elétrica",
 "temas": {
 "autorizacao-ambiental": "",
 "car": "",
@@ -6645,6 +6942,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina os procedimentos administrativos e os critérios técnicos para o licenciamento ambiental, a outorga de intervenção em recursos hídricos e a definição da Faixa Marginal Não Edificável de Drenagem (FNED), aplicáveis às intervenções de canalização de cursos d'água, cuja autorização é admitida exclusivamente em caráter excepcional, em Áreas Urbanas Consolidadas (AUC) no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Canalização de cursos d'água em área urbana consolidada",
 "temas": {
 "app": "",
 "autorizacao-ambiental": "",
@@ -6678,6 +6976,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e procedimentos relativos à Reserva Legal, à sua transformação em Área Verde Urbana e às hipóteses de regularização e compensação para imóveis localizados em área urbana ou de expansão urbana.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reserva Legal em área urbana",
 "temas": {
 "car": "",
 "compensacao": "",
@@ -6706,6 +7005,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de Sistemas de Esgotamento Sanitário (SES) e Sistemas de Abastecimento de Água (SAA) no âmbito do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de sistemas de água e esgoto",
 "temas": {
 "saneamento": "",
 "licenciamento-ambiental": "",
@@ -6733,6 +7033,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamentar as especificidades dos projetos de loteamentos licenciados pelo poder público, considerando a Lei Estadual n° 15.616 de 04 de setembro de 2007.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Projetos de loteamentos licenciados",
 "temas": {
 "loteamento": "art2_cpt_inc4",
 "parcelamento-solo": "",
@@ -6759,6 +7060,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Unidade de Gerenciamento de Lodo (UGL) e para o uso agrícola de lodo de esgoto higienizado e produtos derivados processados no estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenca-ampliacao": "",
 "app": "",
@@ -6853,6 +7155,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os critérios e procedimentos administrativos para a análise perimetral dos imóveis rurais de assentamentos de reforma agrária inseridos no Sistema Nacional de Cadastro Ambiental Rural- SICAR.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Análise do CAR em assentamentos de reforma agrária",
 "temas": {
 "car": "",
 "compensacao": "",
@@ -6873,6 +7176,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos de licenciamento ambiental para movimentação de solo no território do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de movimentação de solo",
 "temas": {
 "autorizacao-ambiental": "",
 "car": "",
@@ -6914,6 +7218,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os procedimentos para Autorização de Exploração na modalidade Corte de Árvore Isolada no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corte de árvores isoladas",
 "temas": {
 "arvore-isolada": "",
 "autorizacao-florestal": "",
@@ -6946,6 +7251,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas e procedimentos para o manejo florestal sustentável praticado pelos agricultores familiares, povos e comunidades tradicionais no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manejo florestal por agricultores familiares e comunidades tradicionais",
 "temas": {
 "manejo-florestal": "",
 "agricultura-familiar": "",
@@ -6964,6 +7270,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de compostagem de resíduos sólidos e o uso do produto gerado.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de compostagem",
 "temas": {
 "sistema-drenagem": "",
 "agua-subterranea": "",
@@ -7089,6 +7396,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e procedimentos para o licenciamento ambiental das atividades de manejo sustentável relacionadas aos Produtos Florestais Não Madeireiros – PFNMs.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manejo de produtos florestais não madeireiros",
 "temas": {
 "produto-florestal-nao-madeireiro": "",
 "manejo-florestal": "",
@@ -7107,6 +7415,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de empreendimentos de portos públicos e terminais, públicos ou privados, no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de portos e terminais",
 "temas": {
 "agua-subterranea": "",
 "app": "",
@@ -7174,6 +7483,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Empreendimentos com fundição de chumbo.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de fundição de chumbo",
 "temas": {
 "agua-subterranea": "",
 "autorizacao-ambiental": "",
@@ -7227,6 +7537,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os critérios e procedimentos administrativos para a análise individualizada e validação dos cadastros inseridos no Sistema Nacional de Cadastro Ambiental Rural-SICAR.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Análise e validação do CAR",
 "temas": {
 "car": "",
 "compensacao": "",
@@ -7247,6 +7558,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos do Instituto Água e Terra - IAT para análise de projetos de Regularização Fundiária Urbana, localizados parcial ou integralmente em Área de Preservação Permanente.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regularização fundiária urbana em APP",
 "temas": {
 "app": "",
 "sistema-drenagem": "",
@@ -7268,6 +7580,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e procedimentos para autorização de supressão de vegetação nativa no Estado do Paraná, nos termos que especifica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorização de supressão de vegetação nativa",
 "temas": {
 "supressao-vegetacao": "",
 "uso-alternativo-solo": "",
@@ -7290,6 +7603,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece regras e procedimentos para o trâmite dos processos administrativos de infrações, condutas e atividades lesivas ao meio ambiente no âmbito do Instituto Água e Terra.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Processo administrativo de infrações ambientais",
 "temas": {
 "autorizacao-ambiental": "",
 "car": "",
@@ -7319,6 +7633,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, requisitos, critérios, diretrizes e procedimentos para o Licenciamento Ambiental de empreendimentos viários rurais no território do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de obras viárias rurais",
 "temas": {
 "autorizacao-ambiental": "",
 "condicionante": "",
@@ -7363,6 +7678,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre procedimentos e critérios técnicos a serem adotados para a compensação de Reserva Legal nas modalidades de Servidão Ambiental, Cadastramento de Área Equivalente, e doação de área no interior de Unidade de Conservação Estadual.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compensação de Reserva Legal",
 "temas": {
 "car": "",
 "compensacao": "",
@@ -7386,6 +7702,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre procedimentos e critérios técnicos a serem adotados para realocação de Reserva Legal, para fins de licenciamento ambiental de empreendimentos de utilidade pública e/ou interesse social.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Realocação de Reserva Legal",
 "temas": {
 "car": "",
 "compensacao": "",
@@ -7411,6 +7728,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios e parâmetros para Usos Insignificantes de Outorga, Intervenções Insignificantes e Usos e Intervenções Não Outorgáveis, com obrigatoriedade de cadastramento ou não.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Usos insignificantes e não outorgáveis de água",
 "temas": {
 "sistema-drenagem": "",
 "efluente": "",
@@ -7429,6 +7747,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios, procedimentos, trâmites administrativos e premissas para o Licenciamento Ambiental de mantenedores, criadouros científicos, criadouros conservacionistas, jardins zoológicos, Centro de Apoio à Fauna Silvestre – CAFS, Centro de Triagem e Reabilitação de Animais Silvestres – CETAS ou CETRAS, e Centro de Reabilitação de Animais Silvestres – CRAS, de fauna silvestre nativa e/ou exótica em condição ex situ.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de criadouros, zoológicos e mantenedores de fauna",
 "temas": {
 "autorizacao-ambiental": "",
 "car": "",
@@ -7460,6 +7779,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece requisitos, critérios, diretrizes e procedimentos para dispensa de Licenciamento Ambiental para pavimentação urbana no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Dispensa de licenciamento para pavimentação urbana",
 "temas": {
 "anuencia": "",
 "app": "",
@@ -7532,6 +7852,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de empreendimentos e atividades de ensino no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de atividades de ensino",
 "temas": {
 "app": "",
 "autorizacao-ambiental": "",
@@ -7571,6 +7892,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os procedimentos para o cancelamento administrativo do Cadastro Ambiental Rural – CAR.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cancelamento administrativo do CAR",
 "temas": {
 "car": "",
 "sistema-drenagem": "",
@@ -7594,6 +7916,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece condições mínimas, modelos apropriados e procedimentos para a instalação e a operação de equipamentos medidores de vazões e volumes de água captados/derivados e lançados, relacionados com outorgas de direito de uso de recursos hídricos ou declaração de uso insignificante de domínio do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Medidores de vazão e volume de água outorgada",
 "temas": {
 "condicionante": "",
 "sistema-drenagem": "",
@@ -7615,6 +7938,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de intervenções de baixo impacto ambiental em Áreas de Preservação Permanente (APPs), nos entornos de reservatórios artificiais destinados à geração de energia ou abastecimento público, decorrentes de barramento ou represamento de cursos d’água naturais, e; regulamenta a elaboração do Plano Ambiental de Conservação e Uso do Entorno de Reservatórios Artificiais (PACUERA).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Intervenções de baixo impacto em APP de reservatórios artificiais",
 "temas": {
 "app": "",
 "autorizacao-ambiental": "",
@@ -7647,6 +7971,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de Empreendimentos Industriais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de empreendimentos industriais",
 "temas": {
 "alteracao": "",
 "licenca-ampliacao": "",
@@ -7816,6 +8141,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispensa do licenciamento e autorização ambiental as atividades de coleta, transporte e armazenamento temporário de saneantes desinfestantes domissanitários vencidos ou não utilizados, de uso restrito e de suas embalagens pós-consumo, destinados ao combate, à prevenção e ao controle de vetores transmissores de doenças de relevância para a saúde pública.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Dispensa de licenciamento para saneantes desinfestantes vencidos",
 "temas": {
 "autorizacao-ambiental": "",
 "licenciamento-ambiental": "",
@@ -7844,6 +8170,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, restrições e procedimentos para Desmembramento e/ou Parcelamento de Imóvel Rural no território paranaense.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Desmembramento e parcelamento de imóvel rural",
 "temas": {
 "desmembramento": "",
 "parcelamento-solo": "",
@@ -7865,6 +8192,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e procedimentos para disciplinar e padronizar os procedimentos sobre a reposição florestal e o consumo de matéria-prima florestal, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reposição florestal e consumo de matéria-prima florestal",
 "temas": {
 "dof": "",
 "reposicao-florestal": "",
@@ -7882,6 +8210,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos, para o licenciamento ambiental de unidades de geração de energia elétrica a partir de potencial hidráulico, no âmbito do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de geração hidrelétrica",
 "temas": {
 "app": "",
 "autorizacao-ambiental": "",
@@ -7937,6 +8266,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para a integração entre procedimentos de licenciamento ambiental e de Outorga para de captação subterrânea no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Integração entre licenciamento e outorga de poços",
 "temas": {
 "abastecimento": "",
 "agua-subterranea": "",
@@ -7981,6 +8311,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Medidas de restrição e liberação de acesso no Módulo DOF (bloqueio gerencial, suspensão e liberação de usuários, empreendimentos, ofertas e unidades transportadoras).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Restrição de acesso ao Documento de Origem Florestal",
 "temas": {}
 },
 {
@@ -7993,6 +8324,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece regras para o combate à bioinvasão, em todo o litoral brasileiro de peixes marinhos exóticos invasores nocivos, fomentando o seu controle e erradicação populacional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Combate a peixes marinhos exóticos invasores",
 "temas": {
 "especie-exotica": "",
 "fauna": "",
@@ -8021,6 +8353,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a obrigação de inscrição no Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental, revoga os atos normativos consolidados, em atendimento ao Decreto nº 10.139, de 28 de novembro de 2019, e atualiza o rol de ocupações, considerando os profissionais sob fiscalização do Conselho Federal dos Técnicos Agrícolas e do Conselho Federal dos Técnicos Industriais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro Técnico Federal de instrumentos de defesa ambiental",
 "temas": {
 "ctf": "",
 "redacao-alterada": "art7_cpt",
@@ -8037,6 +8370,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Publica a Lista Brasileira de Resíduos Sólidos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Lista Brasileira de Resíduos Sólidos",
 "temas": {
 "agrotoxico": "",
 "classificacao-residuo": "",
@@ -8086,6 +8420,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a obrigação de inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais e revoga os atos normativos consolidados, em atendimento ao Decreto nº 10.139, de 28 de novembro de 2019.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro Técnico Federal de atividades potencialmente poluidoras",
 "temas": {
 "area-contaminada": "",
 "area-degradada": "",
@@ -8149,6 +8484,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para procedimentos relativos ao manejo de fauna silvestre (levantamento, monitoramento, salvamento, resgate e destinação) em áreas de influência de empreendimentos e atividades sujeitas ao licenciamento ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manejo de fauna silvestre no licenciamento",
 "temas": {}
 },
 {
@@ -8161,6 +8497,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os procedimentos para a regularização e o licenciamento ambientais, junto ao Ibama, de empreendimentos e atividades que procedam o Uso ou Manuseio de Radioisótopos (UMR).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento do uso de radioisótopos",
 "temas": {
 "alteracao": "",
 "audiencia-publica": "",
@@ -8201,6 +8538,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Sistema Nacional de Controle da Origem dos Produtos Florestais – Sinaflor, em observância ao disposto no art. 35 da Lei nº 12.651, de 2012, com a finalidade de controlar a origem da madeira, do carvão e de outros produtos e subprodutos florestais e integrar os respectivos dados dos diferentes entes federativos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle da origem de produtos florestais",
 "temas": {
 "incluido": "art20-a_cpt",
 "redacao-alterada": "art31_cpt",
@@ -8217,6 +8555,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os procedimentos relativos às atividades de Manejo Florestal Sustentável das espécies listadas no Anexo II da Convenção sobre o Comércio Internacional das Espécies da Flora e Fauna Selvagens em Perigo de Extinção - CITES, dos gêneros Handroanthus, Tabebuia, Dipteryx e Cedrela, por recomendação do Parecer de Extração Não Prejudicial; e as regras de transição para autorização de exportação de produtos e subprodutos madeireiros desses gêneros oriundos de florestas nativas do bioma amazônico.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manejo florestal de espécies da CITES",
 "temas": {
 "manejo-florestal": "",
 "especie-ameacada": "",
@@ -8244,6 +8583,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o procedimento transitório de autorização ambiental para o exercício da atividade de transporte marítimo e interestadual, terrestre e fluvial, de produtos perigosos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorização para transporte interestadual de produtos perigosos",
 "temas": {}
 },
 {
@@ -8256,6 +8596,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina os procedimentos relativos às autorizações de supressão de vegetação (ASV) e de utilização de matéria-prima florestal (AUMPF) nos empreendimentos licenciados pela Diretoria de Licenciamento Ambiental do Ibama.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Supressão de vegetação em empreendimentos licenciados pelo Ibama",
 "temas": {}
 },
 {
@@ -8268,6 +8609,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta, no âmbito do IBAMA, o procedimento da Compensação Ambiental, conforme disposto nos Decretos nº 4.340, de 22 de agosto de 2002, com as alterações introduzidas pelo Decreto 6.848, de 14 de maio de 2009.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compensação ambiental no Ibama",
 "temas": {
 "redacao-alterada": "art9_par1"
 }
@@ -8282,6 +8624,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os procedimentos para a integração, execução e compatibilização do Sistema de Cadastro Ambiental Rural-SICAR e define os procedimentos gerais do Cadastro Ambiental Rural-CAR.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Procedimentos do SICAR e do CAR",
 "temas": {}
 },
 {
@@ -8294,6 +8637,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Política de Integração e Segurança da Informação do Sistema de Cadastro Ambiental Rural e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança da informação do SICAR",
 "temas": {}
 },
 {
@@ -8308,6 +8652,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do ICMS Ecológico"
 ],
+"nota": "",
 "temas": {
 "icms-ecologico": "",
 "manancial": "",
@@ -8329,6 +8674,7 @@ window.CATALOGO_NORMAS = [
 "Lei de Responsabilidade Fiscal",
 "LRF"
 ],
+"nota": "",
 "temas": {
 "dívida pública consolidada ou fundada": "art29_cpt_inc1",
 "dívida pública mobiliária": "art29_cpt_inc2",
@@ -8350,6 +8696,7 @@ window.CATALOGO_NORMAS = [
 "Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte",
 "Lei Geral da Micro e Pequena Empresa"
 ],
+"nota": "",
 "temas": {
 "revogado": "art4_par1_inc2",
 "inovação": "art64_cpt_inc1",
@@ -8370,6 +8717,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Sistema Nacional de Crédito Cooperativo e revoga dispositivos das Leis nºs 4.595, de 31 de dezembro de 1964, e 5.764, de 16 de dezembro de 1971. ;",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Sistema Nacional de Crédito Cooperativo",
 "temas": {
 "revogado": "art13_par1u"
 }
@@ -8386,6 +8734,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Ficha Limpa"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -8401,6 +8750,7 @@ window.CATALOGO_NORMAS = [
 "Lei de Cooperação Federativa em Matéria Ambiental",
 "LC 140"
 ],
+"nota": "",
 "temas": {
 "apa": "",
 "atuacao-supletiva": "",
@@ -8448,6 +8798,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estende a estabilidade provisória prevista na alínea b do inciso II do art. 10 do Ato das Disposições Constitucionais Transitórias à trabalhadora gestante, nos casos de morte desta, a quem detiver a guarda de seu filho.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estabilidade provisória após a morte da gestante",
 "temas": {}
 },
 {
@@ -8460,6 +8811,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, e as Leis nºs 5.889, de 8 de junho de 1973, 11.101, de 9 de fevereiro de 2005, 9.099, de 26 de setembro de 1995, 11.598, de 3 de dezembro de 2007, 8.934, de 18 de novembro de 1994, 10.406, de 10 de janeiro de 2002, e 8.666, de 21 de junho de 1993; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Simples Nacional e tratamento da microempresa",
 "temas": {}
 },
 {
@@ -8472,6 +8824,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a aposentadoria compulsória por idade, com proventos proporcionais, nos termos do inciso II do § 1º do art. 40 da Constituição Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aposentadoria compulsória aos 75 anos",
 "temas": {}
 },
 {
@@ -8484,6 +8837,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre convênio que permite aos Estados e ao Distrito Federal deliberar sobre a remissão dos créditos tributários, constituídos ou não, decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais instituídos em desacordo com o disposto na alínea \\\"g\\\" do inciso XII do § 2º do art. 155 da Constituição Federal e a reinstituição das respectivas isenções, incentivos e benefícios fiscais ou financeiro-fiscais; e altera a Lei nº 12.973, de 13 de maio de 2014.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Convalidação de benefícios fiscais do ICMS",
 "temas": {}
 },
 {
@@ -8496,6 +8850,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei Complementar nº 91, de 22 de dezembro de 1997, para manter os coeficientes do Fundo de Participação dos Municípios (FPM) de Municípios com redução populacional aferida em censo demográfico, aplicando redutor financeiro sobre eventuais ganhos, na forma e no prazo que especifica; e altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Coeficientes do Fundo de Participação dos Municípios",
 "temas": {}
 },
 {
@@ -8508,6 +8863,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre normas gerais aplicáveis ao desmembramento de parte de um Município para incorporação a outro, limítrofe, nos termos do § 4º do art. 18 da Constituição Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Desmembramento e incorporação entre municípios",
 "temas": {}
 },
 {
@@ -8520,6 +8876,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os convênios para a concessão de isenções do imposto sobre operações relativas à circulação de mercadorias, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Convênios de isenção do ICMS",
 "temas": {}
 },
 {
@@ -8532,6 +8889,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Estado de Rondônia e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação do Estado de Rondônia",
 "temas": {}
 },
 {
@@ -8544,6 +8902,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas sobre o cálculo, a entrega e o controle das liberações dos recursos dos Fundos de Participação e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cálculo e liberação dos Fundos de Participação",
 "temas": {
 "revogado": "art3_par1u"
 }
@@ -8560,6 +8919,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei das Inelegibilidades"
 ],
+"nota": "",
 "temas": {
 "revogado": "art22_cpt_inc15"
 }
@@ -8576,6 +8936,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do PIS"
 ],
+"nota": "",
 "temas": {
 "revogado": "art8_cpt"
 }
@@ -8590,6 +8951,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a fixação do número de Deputados, nos termos do art. 45, § 1º da Constituição Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Número de deputados por estado",
 "temas": {}
 },
 {
@@ -8604,6 +8966,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Pasep"
 ],
+"nota": "",
 "temas": {
 "revogado": "art5_par2"
 }
@@ -8620,6 +8983,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei Kandir"
 ],
+"nota": "",
 "temas": {
 "revogado": "art11_cpt_inc2_alic"
 }
@@ -8634,6 +8998,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre as normas gerais para a organização, o preparo e o emprego das Forças Armadas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Organização e emprego das Forças Armadas",
 "temas": {
 "revogado": "art10_cpt"
 }
@@ -8648,6 +9013,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria a Secretaria de Estado do Meio Ambiente - SEMA, a entidade autárquica Instituto Ambiental do Paraná - IAP e adota outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação da SEMA e do IAP",
 "temas": {
 "licenciamento-ambiental": "",
 "monitoramento-ambiental": "",
@@ -8679,6 +9045,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe que as pessoas físicas ou jurídicas que utilizem economicamente matéria-prima florestal nos termos dos arts. 20 e 21 da Lei nº 4.771/65, são obrigadas à sua reposição, conforme especifica e adota outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reposição florestal obrigatória",
 "temas": {
 "reposicao-florestal": "",
 "materia-prima-florestal": "",
@@ -8698,6 +9065,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Taxa Ambiental"
 ],
+"nota": "",
 "temas": {
 "taxa-ambiental": "",
 "licenciamento-ambiental": "",
@@ -8727,6 +9095,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe que é competência do IAP, a fiscalização pelo cumprimento de normas de proteção da flora e da fauna no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fiscalização da flora e da fauna pelo IAP",
 "temas": {
 "fauna": "",
 "fiscalizacao": "",
@@ -8746,6 +9115,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei Florestal do Paraná"
 ],
+"nota": "",
 "temas": {
 "reserva-legal": "",
 "app": "",
@@ -8774,6 +9144,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe que ficam proibidas, no Estado do Paraná, a utilização, perseguição, destruição, caça, apanha, coleta ou captura de exemplares da fauna ameaçada de extinção, bem como a remoção, comércio de espécies, produtos e objetos que impliquem nas atividades proibidas, conforme especifica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proteção da fauna ameaçada de extinção",
 "temas": {
 "fauna": "",
 "especie-ameacada": ""
@@ -8790,6 +9161,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Não consta da impressão. A lei altera a redação dos arts. 1º, 6º e 10 da Lei nº 10.066, de 27 de julho de 1992 (cria a SEMA e define os objetivos do IAP) e reorganiza competências, órgãos e cargos do meio ambiente e dos recursos hídricos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reorganização da SEMA e do IAP",
 "temas": {
 "agrotoxico": "",
 "monitoramento-ambiental": "",
@@ -8814,6 +9186,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sôbre o patrimônio histórico, artístico e natural do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Patrimônio histórico, artístico e natural do Paraná",
 "temas": {
 "patrimonio-cultural": "",
 "bem-cultural": "",
@@ -8833,6 +9206,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei dos Mananciais da RMC"
 ],
+"nota": "",
 "temas": {
 "manancial": "",
 "abastecimento": "",
@@ -8859,6 +9233,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei Estadual de Resíduos Sólidos"
 ],
+"nota": "",
 "temas": {
 "armazenamento-residuo": "",
 "agrotoxico": "",
@@ -8911,6 +9286,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe que a Floresta Estadual Metropolitana, de que trata o Decreto nº 4.404/98, passa a ter 409,6587 ha de área, com as delimitações que descreve.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área da Floresta Estadual Metropolitana",
 "temas": {
 "unidade-conservacao": ""
 },
@@ -8930,6 +9306,7 @@ window.CATALOGO_NORMAS = [
 "PERH",
 "SEGRH/PR"
 ],
+"nota": "",
 "temas": {
 "abastecimento": "",
 "agropecuaria": "",
@@ -8977,6 +9354,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Fundo Estadual do Meio Ambiente - FEMA, conforme especifica e adota outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundo Estadual do Meio Ambiente",
 "temas": {
 "fundo-ambiental": "",
 "multa": "",
@@ -8998,6 +9376,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Dispõe que é de responsabilidade das indústrias farmacêuticas e das empresas de distribuição de medicamentos, dar destinação adequada a medicamentos com prazos de validade vencidos e adota outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "medicamento": "",
 "residuo-servico-saude": "",
@@ -9017,6 +9396,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Código de Saúde do Estado do Paraná"
 ],
+"nota": "",
 "temas": {
 "saneamento": "",
 "residuo-servico-saude": "",
@@ -9041,6 +9421,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os dispositivos que especifica, das Leis nº 10.066/92 e 11.352/96, assim como cria e extingue cargos de provimento em comissão na estrutura do Instituto Ambiental do Paraná – IAP e adota outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cargos em comissão do IAP",
 "temas": {
 "laboratorio": "",
 "orgao-gestor": "",
@@ -9060,6 +9441,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Auditoria Ambiental Compulsória"
 ],
+"nota": "",
 "temas": {
 "auditoria": "",
 "potencial-poluidor": "",
@@ -9079,6 +9461,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei Estadual da Qualidade do Ar"
 ],
+"nota": "",
 "temas": {
 "qualidade-ar": "",
 "emissao-atmosferica": "",
@@ -9104,6 +9487,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Redefine, conforme especifica, os limites do Parque Estadual do Boguaçu, no município de Guaratuba, Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Limites do Parque Estadual do Boguaçu",
 "temas": {
 "unidade-conservacao": "",
 "desapropriacao": ""
@@ -9120,6 +9504,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autoriza o Poder Executivo a promover a regularização dos imóveis rurais e urbanos que especifica, localizados no Município de São Pedro do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regularização de imóveis em São Pedro do Paraná",
 "temas": {
 "regularizacao-fundiaria": "",
 "imovel-rural": ""
@@ -9135,6 +9520,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe que os loteamentos licenciados pelo Poder Público devem ser projetados conforme especifica e adota outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Projetos de loteamentos licenciados",
 "temas": {
 "app": "",
 "corpo-hidrico": "",
@@ -9153,6 +9539,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Instituto das Águas do Paraná, conforme especifica e adota outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação do Instituto das Águas do Paraná",
 "temas": {
 "redacao-alterada": "art1_cpt",
 "revogado": "art1_cpt",
@@ -9170,6 +9557,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a obrigatoriedade das empresas potencialmente poluidoras de contratarem responsável técnico em meio ambiente.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Responsável técnico ambiental em empresas poluidoras",
 "temas": {
 "advertencia": "",
 "auto-infracao": "",
@@ -9199,6 +9587,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Assegura aos proprietários rurais o direito de explorar economicamente a madeira de árvores nativas vítimas de causas naturais (ventos, tempestades, raios).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aproveitamento de árvores nativas caídas",
 "temas": {
 "vegetacao-nativa": "",
 "manejo-florestal": "",
@@ -9216,6 +9605,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Taxa de Fiscalização do Uso ou Ocupação da Faixa de Domínio das Rodovias no Estado do Paraná, administradas pelo DER – Departamento de Estradas de Rodagem do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Taxa de uso da faixa de domínio de rodovias estaduais",
 "temas": {
 "empreendimento-rodoviario": "",
 "fiscalizacao": "",
@@ -9234,6 +9624,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a utilização de massa asfáltica produzida com borracha de pneumáticos inservíveis provenientes de reciclagem.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Asfalto com borracha de pneus inservíveis",
 "temas": {
 "asfalto": "",
 "reciclagem": "",
@@ -9254,6 +9645,7 @@ window.CATALOGO_NORMAS = [
 "Programa de Regularização Ambiental do Paraná",
 "PRA/PR"
 ],
+"nota": "",
 "temas": {
 "pra": "",
 "car": "",
@@ -9281,6 +9673,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a obrigatoriedade de instalação de cisternas em todos os estabelecimentos que especifica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Instalação obrigatória de cisternas",
 "temas": {},
 "ambiental": true
 },
@@ -9294,6 +9687,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre normas de segurança nos entornos das rodovias estaduais do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança no entorno de rodovias estaduais",
 "temas": {
 "empreendimento-rodoviario": ""
 }
@@ -9308,6 +9702,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autoriza a incorporação do Instituto de Terras, Cartografia e Geologia do Paraná e do Instituto das Águas do Paraná, pelo Instituto Ambiental do Paraná, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação do Instituto Água e Terra",
 "temas": {
 "licenciamento-ambiental": "",
 "outorga": "",
@@ -9349,6 +9744,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece regras de estímulo, plantio e exploração da espécie Araucaria angustifolia, e adota demais providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plantio e exploração da araucária",
 "temas": {
 "mata-atlantica": "",
 "vegetacao-nativa": "",
@@ -9373,6 +9769,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o uso responsável de água no Estado do Paraná e dá outras providências",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso responsável da água",
 "temas": {
 "agua-reuso": "",
 "captacao": "",
@@ -9394,6 +9791,7 @@ window.CATALOGO_NORMAS = [
 "Plano Estadual de Resíduos Sólidos",
 "PERS/PR"
 ],
+"nota": "",
 "temas": {
 "area-degradada": "",
 "catador": "",
@@ -9434,6 +9832,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Torna obrigatória compensação ambiental para empreendimentos geradores de impacto ambiental negativo não mitigável, no âmbito do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compensação ambiental por impactos não mitigáveis",
 "temas": {
 "compensacao": "",
 "impacto-ambiental": "",
@@ -9453,6 +9852,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a utilização de Areia Descartada de Fundição.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso de areia descartada de fundição",
 "temas": {
 "fundicao": "",
 "residuo-industrial": "",
@@ -9473,6 +9873,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei Estadual do Licenciamento Ambiental"
 ],
+"nota": "",
 "temas": {
 "aeroporto": "",
 "amep": "",
@@ -9603,6 +10004,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a promoção do direito a cidades limpas, saudáveis e sustentáveis, livres de poluição sonora, e institui o Dia Estadual do Silêncio a ser comemorado anualmente em 7 de maio.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Combate à poluição sonora",
 "temas": {
 "poluicao-sonora": "",
 "educacao-ambiental": ""
@@ -9621,6 +10023,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Sistema de Proteção do Meio Ambiente"
 ],
+"nota": "",
 "temas": {
 "poluicao": "",
 "licenciamento-ambiental": "",
@@ -9641,6 +10044,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei Estadual de Uso do Solo Agrícola"
 ],
+"nota": "",
 "temas": {
 "conservacao-solo": "",
 "erosao": "",
@@ -9659,6 +10063,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre requisitos mínimos para as águas provenientes de bacias mananciais destinadas a abastecimento público e adota outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Qualidade da água de bacias mananciais",
 "temas": {
 "manancial": "",
 "abastecimento": "",
@@ -9704,6 +10109,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Estabelece critérios para fixação dos índices de participação dos municípios no produto da arrecadação do ICMS.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "icms-ecologico": "",
 "redacao-alterada": "art1_cpt_inc1"
@@ -9719,6 +10125,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria Área de Proteção Ambiental - APA, na Serra Geral, conhecida como Serra da Esperança, no Estado do Paraná e adota outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "APA da Serra da Esperança",
 "temas": {
 "apa": "",
 "unidade-conservacao": ""
@@ -9735,6 +10142,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 8.248, de 23 de outubro de 1991, a Lei nº 8.387, de 30 de dezembro de 1991, e o Decreto-Lei nº 288, de 28 de fevereiro de 1967, dispondo sobre a capacitação e competitividade do setor de tecnologia da informação.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Incentivos ao setor de tecnologia da informação",
 "temas": {
 "revogado": "art11_cpt"
 }
@@ -9749,6 +10157,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Programa de Arrendamento Residencial, institui o arrendamento residencial com opção de compra e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Programa de Arrendamento Residencial",
 "temas": {
 "revogado": "art2_par5"
 }
@@ -9763,6 +10172,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a atuação das câmaras e dos prestadores de serviços de compensação e de liquidação, no âmbito do sistema de pagamentos brasileiro, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compensação e liquidação no sistema de pagamentos",
 "temas": {
 "revogado": "art9_cpt_inc1"
 }
@@ -9779,6 +10189,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Estatuto da Cidade"
 ],
+"nota": "",
 "temas": {
 "area-risco": "",
 "estudo-impacto-ambiental": "",
@@ -9814,6 +10225,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Georreferenciamento"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -9828,6 +10240,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Código Civil"
 ],
+"nota": "",
 "temas": {
 "revogado": "art3_cpt_inc1"
 }
@@ -9842,6 +10255,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Tutela antecipada e execução no Código de Processo Civil",
 "temas": {}
 },
 {
@@ -9856,6 +10270,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Pregão"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -9870,6 +10285,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Assistência Judiciária Gratuita"
 ],
+"nota": "",
 "temas": {
 "revogado": "art2_cpt"
 }
@@ -9884,6 +10300,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a proteção de informação não divulgada submetida para aprovação da comercialização de produtos e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proteção de dados de registro de produtos",
 "temas": {}
 },
 {
@@ -9896,6 +10313,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a não-cumulatividade na cobrança da contribuição para os Programas de Integração Social (PIS) e de Formação do Patrimônio do Servidor Público (Pasep), nos casos que especifica; sobre o pagamento e o parcelamento de débitos tributários federais, a compensação de créditos fiscais, a declaração de inaptidão de inscrição de pessoas jurídicas, a legislação aduaneira, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "PIS/Pasep não cumulativo",
 "temas": {
 "revogado": "art2_par1_inc7"
 }
@@ -9910,6 +10328,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a organização da Presidência da República e dos Ministérios, e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "revogado": "art1_par1_inc8"
 }
@@ -9926,6 +10345,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Sementes e Mudas"
 ],
+"nota": "",
 "temas": {
 "revogado": "art42_cpt"
 }
@@ -9940,6 +10360,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Legislação Tributária Federal e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cofins não cumulativa",
 "temas": {
 "revogado": "art1_par3_inc4"
 }
@@ -9954,6 +10375,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os contratos de gestão entre a Agência Nacional de Águas e entidades delegatárias das funções de Agências de Águas relativas à gestão de recursos hídricos de domínio da União e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contratos de gestão com agências de água",
 "temas": {},
 "ambiental": true
 },
@@ -9969,6 +10391,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Inovação"
 ],
+"nota": "",
 "temas": {
 "agência de fomento": "art2_cpt_inc1",
 "criação": "art2_cpt_inc2",
@@ -9997,6 +10420,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Abre ao Orçamento Fiscal da União, em favor da Presidência da República, crédito suplementar no valor de R$ 30.701.152,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Crédito suplementar da Presidência da República",
 "temas": {}
 },
 {
@@ -10012,6 +10436,7 @@ window.CATALOGO_NORMAS = [
 "Lei das Parcerias Público-Privadas",
 "Lei das PPPs"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -10026,6 +10451,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Biossegurança"
 ],
+"nota": "",
 "temas": {
 "organismo": "art3_cpt_inc1",
 "ácido desoxirribonucléico - adn, ácido ribonucléico - arn": "art3_cpt_inc2",
@@ -10053,6 +10479,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Consórcios Públicos"
 ],
+"nota": "",
 "temas": {
 "alteracao": "",
 "consorcio-publico": "",
@@ -10077,6 +10504,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria a Agência Nacional de Aviação Civil - ANAC, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação da Agência Nacional de Aviação Civil",
 "temas": {
 "revogado": "art3_cpt_inc3"
 }
@@ -10093,6 +10521,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Bem"
 ],
+"nota": "",
 "temas": {
 "revogado": "art2_par2"
 }
@@ -10109,6 +10538,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Gestão de Florestas Públicas"
 ],
+"nota": "",
 "temas": {
 "florestas públicas": "art3_cpt_inc1",
 "recursos florestais": "art3_cpt_inc2",
@@ -10141,6 +10571,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Agricultura Familiar"
 ],
+"nota": "",
 "temas": {
 "agricultura-familiar": "",
 "incluido": "art3_par2_inc5",
@@ -10159,6 +10590,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei Maria da Penha"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -10171,6 +10603,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o parágrafo único do art. 541 do Código de Processo Civil - Lei nº 5.869, de 11 de janeiro de 1973, para admitir as decisões disponíveis em mídia eletrônica, inclusive na Internet, entre as suscetíveis de prova de divergência jurisprudencial.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prova de divergência em recursos por mídia eletrônica",
 "temas": {}
 },
 {
@@ -10183,6 +10616,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o art. 103-A da Constituição Federal e altera a Lei nº 9.784, de 29 de janeiro de 1999, disciplinando a edição, a revisão e o cancelamento de enunciado de súmula vinculante pelo Supremo Tribunal Federal, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Súmula vinculante",
 "temas": {}
 },
 {
@@ -10195,6 +10629,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta à Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, dispositivos que regulamentam o § 3º do art. 102 da Constituição Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Repercussão geral no recurso extraordinário",
 "temas": {}
 },
 {
@@ -10209,6 +10644,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Processo Eletrônico"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -10223,6 +10659,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Mata Atlântica"
 ],
+"nota": "",
 "temas": {
 "agricultura-familiar": "",
 "area-urbana": "",
@@ -10264,6 +10701,7 @@ window.CATALOGO_NORMAS = [
 "Lei do Saneamento Básico",
 "Marco Legal do Saneamento"
 ],
+"nota": "",
 "temas": {
 "abastecimento": "",
 "sistema-drenagem": "",
@@ -10366,6 +10804,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o plantio de organismos geneticamente modificados em unidades de conservação; acrescenta dispositivos à Lei nº 9.985, de 18 de julho de 2000, e à Lei nº 11.105, de 24 de março de 2005; revoga dispositivo da Lei nº 10.814, de 15 de dezembro de 2003; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Transgênicos em unidades de conservação",
 "temas": {},
 "ambiental": true
 },
@@ -10379,6 +10818,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dá nova redação a dispositivos das Leis nºs 9.636, de 15 de maio de 1998, 8.666, de 21 de junho de 1993, 11.124, de 16 de junho de 2005, 10.406, de 10 de janeiro de 2002 - Código Civil, 9.514, de 20 de novembro de 1997, e 6.015, de 31 de dezembro de 1973, e dos Decretos-Leis nºs 9.760, de 5 de setembro de 1946, 271, de 28 de fevereiro de 1967, 1.876, de 15 de julho de 1981, e 2.398, de 21 de dezembro de 1987; prevê medidas voltadas à regularização fundiária de interesse social em imóveis da União; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regularização fundiária em imóveis da União",
 "temas": {
 "revogado": "art14_cpt"
 }
@@ -10393,6 +10833,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a revitalização do setor ferroviário, altera dispositivos da Lei nº 10.233, de 5 de junho de 2001, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Revitalização do setor ferroviário",
 "temas": {
 "revogado": "art5_cpt"
 }
@@ -10407,6 +10848,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os incentivos às indústrias de equipamentos para TV Digital e de componentes eletrônicos semicondutores e sobre a proteção à propriedade intelectual das topografias de circuitos integrados, instituindo o Programa de Apoio ao Desenvolvimento Tecnológico da Indústria de Semicondutores - PADIS e o Programa de Apoio ao Desenvolvimento Tecnológico da Indústria de Equipamentos para a TV Digital - PATVD; altera a Lei nº 8.666, de 21 de junho de 1993; e revoga o art. 26 da Lei nº 11.196, de 21 de novembro de 2005.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Incentivos a semicondutores e TV digital",
 "temas": {
 "revogado": "art2_par1_inc1"
 }
@@ -10421,6 +10863,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a criação do Instituto Chico Mendes de Conservação da Biodiversidade - Instituto Chico Mendes; altera as Leis nºs 7.735, de 22 de fevereiro de 1989, 11.284, de 2 de março de 2006, 9.985, de 18 de julho de 2000, 10.410, de 11 de janeiro de 2002, 11.156, de 29 de julho de 2005, 11.357, de 19 de outubro de 2006, e 7.957, de 20 de dezembro de 1989; revoga dispositivos da Lei nº 8.028, de 12 de abril de 1990, e da Medida Provisória nº 2.216-37, de 31 de agosto de 2001; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação do Instituto Chico Mendes",
 "temas": {},
 "ambiental": true
 },
@@ -10436,6 +10879,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Redesim"
 ],
+"nota": "",
 "temas": {
 "revogado": "art4_par1"
 }
@@ -10450,6 +10894,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre limites à exposição humana a campos elétricos, magnéticos e eletromagnéticos; altera a Lei nº 4.771, de 15 de setembro de 1965; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Exposição humana a campos eletromagnéticos",
 "temas": {
 "área crítica": "art3_cpt_inc1",
 "campos elétricos e magnéticos": "art3_cpt_inc2",
@@ -10479,6 +10924,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a legislação tributária federal relativa ao parcelamento ordinário de débitos tributários; concede remissão nos casos em que especifica; institui regime tributário de transição, alterando o Decreto nº 70.235, de 6 de março de 1972, as Leis nºs 8.212, de 24 de julho de 1991, 8.213, de 24 de julho de 1991, 8.218, de 29 de agosto de 1991, 9.249, de 26 de dezembro de 1995, 9.430, de 27 de dezembro de 1996, 9.469, de 10 de julho de 1997, 9.532, de 10 de dezembro de 1997, 10.426, de 24 de abril de 2002, 10.480, de 2 de julho de 2002, 10.522, de 19 de julho de 2002, 10.887, de 18 de junho de 2004, e 6.404, de 15 de dezembro de 1976, o Decreto-Lei nº 1.598, de 26 de dezembro de 1977, e as Leis nºs 8.981, de 20 de janeiro de 1995, 10.925, de 23 de julho de 2004, 10.637, de 30 de dezembro de 2002, 10.833, de 29 de dezembro de 2003, 11.116, de 18 de maio de 2005, 11.732, de 30 de junho de 2008, 10.260, de 12 de julho de 2001, 9.873, de 23 de novembro de 1999, 11.171, de 2 de setembro de 2005, 11.345, de 14 de setembro de 2006; prorroga a vigência da Lei nº 8.989, de 24 de fevereiro de 1995; revoga dispositivos das Leis nºs 8.383, de 30 de dezembro de 1991, e 8.620, de 5 de janeiro de 1993, do Decreto-Lei nº 73, de 21 de novembro de 1966, das Leis nºs 10.190, de 14 de fevereiro de 2001, 9.718, de 27 de novembro de 1998, e 6.938, de 31 de agosto de 1981, 9.964, de 10 de abril de 2000, e, a partir da instalação do Conselho Administrativo de Recursos Fiscais, os Decretos nºs 83.304, de 28 de março de 1979, e 89.892, de 2 de julho de 1984, e o art. 112 da Lei nº 11.196, de 21 de novembro de 2005; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parcelamento de débitos tributários federais",
 "temas": {
 "revogado": "art74_cpt"
 },
@@ -10494,6 +10940,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autoriza a União a participar de Fundo de Garantia a Empreendimentos de Energia Elétrica - FGEE; altera o § 4º do art. 1º da Lei nº 11.805, de 6 de novembro de 2008; dispõe sobre a utilização do excesso de arrecadação e do superávit financeiro das fontes de recursos existentes no Tesouro Nacional; altera o art. 1º da Lei nº 10.841, de 18 de fevereiro de 2004, as Leis nºs 9.074, de 7 de julho de 1995, 9.427, de 26 de dezembro de 1996, 10.848, de 15 de março de 2004, 3.890-A, de 25 de abril de 1961, 10.847, de 15 de março de 2004, e 10.438, de 26 de abril de 2002; e autoriza a União a repassar ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES recursos captados junto ao Banco Internacional para a Reconstrução e o Desenvolvimento - BIRD.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Garantia a empreendimentos de energia elétrica",
 "temas": {}
 },
 {
@@ -10508,6 +10955,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Programa Terra Legal"
 ],
+"nota": "",
 "temas": {
 "revogado": "art5_par2"
 }
@@ -10522,6 +10970,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dá nova redação aos arts. 982 e 1.124-A da Lei nº 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Inventário, partilha e divórcio em cartório",
 "temas": {}
 },
 {
@@ -10534,6 +10983,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a redação do § 2º do art. 40 da Lei nº 5.869, de 11 de janeiro de 1973, que institui o Código de Processo Civil.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Carga rápida de autos em prazo comum",
 "temas": {}
 },
 {
@@ -10548,6 +10998,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Programa Minha Casa, Minha Vida"
 ],
+"nota": "",
 "temas": {
 "incluido": "art1_par1",
 "redacao-alterada": "art1_cpt",
@@ -10566,6 +11017,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Mandado de Segurança"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -10578,6 +11030,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Ato Olímpico, no âmbito da administração pública federal, com a finalidade de assegurar garantias à candidatura da cidade do Rio de Janeiro a sede dos Jogos Olímpicos e Paraolímpicos de 2016 e de estabelecer regras especiais para a sua realização, condicionada a aplicação desta Lei à confirmação da escolha da referida cidade pelo Comitê Olímpico Internacional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ato Olímpico Rio 2016",
 "temas": {
 "revogado": "art6_cpt"
 }
@@ -10592,6 +11045,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a prestação de apoio financeiro pela União aos entes federados que recebem recursos do Fundo de Participação dos Municípios - FPM, no exercício de 2009, com o objetivo de superar dificuldades financeiras emergenciais; altera as Leis nºs 11.786, de 25 de setembro de 2008, 9.503, de 23 de setembro de 1997, 11.882, de 23 de dezembro de 2008, 10.836, de 9 de janeiro de 2004, 11.314, de 3 de julho de 2006, 11.941, de 27 de maio de 2009, 10.925, de 23 de julho de 2004, 9.636, de 15 de maio de 1998, 8.036, de 11 de maio de 1990, 8.212, de 24 de julho de 1991, 10.893, de 13 de julho de 2004, 9.454, de 7 de abril de 1997, 11.945, de 4 de junho de 2009, 11.775, de 17 de setembro de 2008, 11.326, de 24 de julho de 2006, 8.427, de 27 de maio de 1992, 8.171, de 17 de janeiro de 1991, 5.917, de 10 de setembro de 1973, 11.977, de 7 de julho de 2009, 11.196, de 21 de novembro de 2005, 9.703, de 17 de novembro de 1998, 10.865, de 30 de abril de 2004, 9.984, de 17 de julho de 2000, e 11.772, de 17 de setembro de 2008, a Medida Provisória nº 2.197-43, de 24 de agosto de 2001, e o Decreto-Lei nº 1.455, de 7 de abril de 1976; revoga a Lei nº 5.969, de 11 de dezembro de 1973, e o art. 13 da Lei nº 11.322, de 13 de julho de 2006; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Apoio financeiro da União aos municípios",
 "temas": {
 "revogado": "art32_cpt_inc2"
 }
@@ -10606,6 +11060,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta parágrafo ao art. 1.050 da Lei nº 5.869, de 11 de janeiro de 1973 (Código de Processo Civil), para dispensar, nos embargos de terceiro, a citação pessoal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Citação nos embargos de terceiro",
 "temas": {}
 },
 {
@@ -10621,6 +11076,7 @@ window.CATALOGO_NORMAS = [
 "Política Nacional sobre Mudança do Clima",
 "PNMC"
 ],
+"nota": "",
 "temas": {
 "revogado": "art9_cpt"
 },
@@ -10636,6 +11092,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre as normas gerais para licitação e contratação pela administração pública de serviços de publicidade prestados por intermédio de agências de propaganda e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licitação de serviços de publicidade",
 "temas": {}
 },
 {
@@ -10648,6 +11105,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Regime Especial de Incentivos para o Desenvolvimento de Infraestrutura da Indústria Petrolífera nas Regiões Norte, Nordeste e Centro-Oeste - REPENEC; cria o Programa Um Computador por Aluno - PROUCA e institui o Regime Especial de Aquisição de Computadores para Uso Educacional - RECOMPE; prorroga benefícios fiscais; constitui fonte de recursos adicional aos agentes financeiros do Fundo da Marinha Mercante - FMM para financiamentos de projetos aprovados pelo Conselho Diretor do Fundo da Marinha Mercante - CDFMM; institui o Regime Especial para a Indústria Aeronáutica Brasileira - RETAERO; dispõe sobre a Letra Financeira e o Certificado de Operações Estruturadas; ajusta o Programa Minha Casa Minha Vida - PMCMV; altera as Leis nºs 8.248, de 23 de outubro de 1991, 8.387, de 30 de dezembro de 1991, 11.196, de 21 de novembro de 2005, 10.865, de 30 de abril de 2004, 11.484, de 31 de maio de 2007, 11.488, de 15 de junho de 2007, 9.718, de 27 de novembro de 1998, 9.430, de 27 de dezembro de 1996, 11.948, de 16 de junho de 2009, 11.977, de 7 de julho de 2009, 11.326, de 24 de julho de 2006, 11.941, de 27 de maio de 2009, 5.615, de 13 de outubro de 1970, 9.126, de 10 de novembro de 1995, 11.110, de 25 de abril de 2005, 7.940, de 20 de dezembro de 1989, 9.469, de 10 de julho de 1997, 12.029, de 15 de setembro de 2009, 12.189, de 12 de janeiro de 2010, 11.442, de 5 de janeiro de 2007, 11.775, de 17 de setembro de 2008, os Decretos-Leis nºs 9.295, de 27 de maio de 1946, 1.040, de 21 de outubro de 1969, e a Medida Provisória nº 2.158-35, de 24 de agosto de 2001; revoga as Leis nºs 7.944, de 20 de dezembro de 1989, 10.829, de 23 de dezembro de 2003, o Decreto-Lei nº 423, de 21 de janeiro de 1969; revoga dispositivos das Leis nºs 8.003, de 14 de março de 1990, 8.981, de 20 de janeiro de 1995, 5.025, de 10 de junho de 1966, 6.704, de 26 de outubro de 1979, 9.503, de 23 de setembro de 1997; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Incentivos à infraestrutura petrolífera",
 "temas": {
 "revogado": "art51_par2"
 }
@@ -10665,6 +11123,7 @@ window.CATALOGO_NORMAS = [
 "Política Nacional de Resíduos Sólidos",
 "PNRS"
 ],
+"nota": "",
 "temas": {
 "agrotoxico": "",
 "area-contaminada": "",
@@ -10758,6 +11217,7 @@ window.CATALOGO_NORMAS = [
 "Política Nacional de Segurança de Barragens",
 "PNSB"
 ],
+"nota": "",
 "temas": {
 "barragem": "art2_cpt_inc1",
 "reservatório": "art2_cpt_inc2",
@@ -10787,6 +11247,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre as transferências de recursos da União aos órgãos e entidades dos Estados, Distrito Federal e Municípios para a execução de ações de prevenção em áreas de risco de desastres e de resposta e de recuperação em áreas atingidas por desastres e sobre o Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Recursos para prevenção e resposta a desastres",
 "temas": {
 "revogado": "art1_cpt"
 }
@@ -10801,6 +11262,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera as Leis nºs 8.666, de 21 de junho de 1993, 8.958, de 20 de dezembro de 1994, e 10.973, de 2 de dezembro de 2004; e revoga o § 1º do art. 2º da Lei nº 11.273, de 6 de fevereiro de 2006.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Margem de preferência nas licitações",
 "temas": {}
 },
 {
@@ -10815,6 +11277,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Pré-Sal"
 ],
+"nota": "",
 "temas": {
 "partilha de produção": "art2_cpt_inc1",
 "custo em óleo": "art2_cpt_inc2",
@@ -10842,6 +11305,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a participação de empregados nos conselhos de administração das empresas públicas e sociedades de economia mista, suas subsidiárias e controladas e demais empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Empregados em conselhos de administração de estatais",
 "temas": {}
 },
 {
@@ -10854,6 +11318,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o exercício da Arquitetura e Urbanismo; cria o Conselho de Arquitetura e Urbanismo do Brasil - CAU/BR e os Conselhos de Arquitetura e Urbanismo dos Estados e do Distrito Federal - CAUs; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Exercício da Arquitetura e Urbanismo",
 "temas": {}
 },
 {
@@ -10866,6 +11331,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 65 da Lei nº 9.605, de 12 de fevereiro de 1998, para descriminalizar o ato de grafitar, e dispõe sobre a proibição de comercialização de tintas em embalagens do tipo aerossol a menores de 18 (dezoito) anos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Grafite e venda de tinta em aerossol",
 "temas": {},
 "ambiental": true
 },
@@ -10879,6 +11345,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.977, de 7 de julho de 2009, que dispõe sobre o Programa Minha Casa, Minha Vida - PMCMV e a regularização fundiária de assentamentos localizados em áreas urbanas, as Leis nºs 10.188, de 12 de fevereiro de 2001, 6.015, de 31 de dezembro de 1973, 6.766, de 19 de dezembro de 1979, 4.591, de 16 de dezembro de 1964, 8.212, de 24 de julho de 1991, e 10.406, de 10 de janeiro de 2002 - Código Civil; revoga dispositivos da Medida Provisória nº 2.197-43, de 24 de agosto de 2001; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Minha Casa, Minha Vida e regularização fundiária urbana",
 "temas": {}
 },
 {
@@ -10891,6 +11358,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Constitui fonte de recursos adicional ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES; altera as Leis nºs 12.096, de 24 de novembro de 2009; 12.409, de 25 de maio de 2011, 10.841, de 18 de fevereiro de 2004, e 12.101, de 27 de novembro de 2009; dispõe sobre medidas de suspensão temporária de exigências de regularidade fiscal; revoga dispositivo da Lei nº 12.385, de 3 de março de 2011; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Recursos adicionais para o BNDES",
 "temas": {}
 },
 {
@@ -10905,6 +11373,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Regime Diferenciado de Contratações"
 ],
+"nota": "",
 "temas": {
 "revogado": "art34_cpt"
 }
@@ -10921,6 +11390,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Bolsa Verde"
 ],
+"nota": "",
 "temas": {
 "revogado": "art4_cpt_inc1"
 },
@@ -10939,6 +11409,7 @@ window.CATALOGO_NORMAS = [
 "Lei de Acesso à Informação",
 "LAI"
 ],
+"nota": "",
 "temas": {
 "informação": "art4_cpt_inc1",
 "documento": "art4_cpt_inc2",
@@ -10963,6 +11434,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Defesa da Concorrência"
 ],
+"nota": "",
 "temas": {
 "revogado": "art98_par4"
 }
@@ -10977,6 +11449,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas especiais para as compras, as contratações e o desenvolvimento de produtos e de sistemas de defesa; dispõe sobre regras de incentivo à área estratégica de defesa; altera a Lei nº 12.249, de 11 de junho de 2010; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compras e contratações de defesa",
 "temas": {}
 },
 {
@@ -10992,6 +11465,7 @@ window.CATALOGO_NORMAS = [
 "Política Nacional de Proteção e Defesa Civil",
 "PNPDEC"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11006,6 +11480,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Novo Código Florestal"
 ],
+"nota": "",
 "temas": {
 "agricultura-familiar": "",
 "agropecuaria": "",
@@ -11090,6 +11565,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei das Cooperativas de Trabalho"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11102,6 +11578,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a alíquota das contribuições previdenciárias sobre a folha de salários devidas pelas empresas que especifica; institui o Programa de Incentivo à Inovação Tecnológica e Adensamento da Cadeia Produtiva de Veículos Automotores, o Regime Especial de Tributação do Programa Nacional de Banda Larga para Implantação de Redes de Telecomunicações, o Regime Especial de Incentivo a Computadores para Uso Educacional, o Programa Nacional de Apoio à Atenção Oncológica e o Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência; restabelece o Programa Um Computador por Aluno; altera o Programa de Apoio ao Desenvolvimento Tecnológico da Indústria de Semicondutores, instituído pela Lei nº 11.484, de 31 de maio de 2007; altera as Leis nºs 9.250, de 26 de dezembro de 1995, 11.033, de 21 de dezembro de 2004, 9.430, de 27 de dezembro de 1996, 10.865, de 30 de abril de 2004, 11.774, de 17 de setembro de 2008, 12.546, de 14 de dezembro de 2011, 11.484, de 31 de maio de 2007, 10.637, de 30 de dezembro de 2002, 11.196, de 21 de novembro de 2005, 10.406, de 10 de janeiro de 2002, 9.532, de 10 de dezembro de 1997, 12.431, de 24 de junho de 2011, 12.414, de 9 de junho de 2011, 8.666, de 21 de junho de 1993, 10.925, de 23 de julho de 2004, os Decretos-Leis nºs 1.455, de 7 de abril de 1976, 1.593, de 21 de dezembro de 1977, e a Medida Provisória nº 2.199-14, de 24 de agosto de 2001; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Desoneração da folha e incentivo ao setor automotivo",
 "temas": {
 "revogado": "art38_par1u"
 }
@@ -11116,6 +11593,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera as Leis nºs 10.836, de 9 de janeiro de 2004, 12.462, de 4 de agosto de 2011, e 11.977, de 7 de julho de 2009; dispõe sobre o apoio financeiro da União aos Municípios e ao Distrito Federal para ampliação da oferta da educação infantil; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Apoio à ampliação da educação infantil",
 "temas": {
 "revogado": "art4_cpt"
 }
@@ -11130,6 +11608,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o controle da fauna nas imediações de aeródromos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle da fauna perto de aeródromos",
 "temas": {
 "abate": "art2_cpt_inc1",
 "aeródromo": "art2_cpt_inc2",
@@ -11168,6 +11647,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Política Nacional de Irrigação"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -11181,6 +11661,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o parcelamento de débitos com a Fazenda Nacional relativos às contribuições previdenciárias de responsabilidade dos Estados, do Distrito Federal e dos Municípios; altera as Leis nºs 8.212, de 24 de julho de 1991, 9.715, de 25 de novembro de 1998, 11.828, de 20 de novembro de 2008, 10.522, de 19 de julho de 2002, 10.222, de 9 de maio de 2001, 12.249, de 11 de junho de 2010, 11.110, de 25 de abril de 2005, 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, 6.404, de 15 de dezembro de 1976, 6.385, de 7 de dezembro de 1976, 6.015, de 31 de dezembro de 1973, e 9.514, de 20 de novembro de 1997; e revoga dispositivo da Lei no 12.703, de 7 de agosto de 2012.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parcelamento de dívidas previdenciárias dos entes federados",
 "temas": {
 "revogado": "art19_cpt"
 }
@@ -11197,6 +11678,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Nova Lei dos Portos"
 ],
+"nota": "",
 "temas": {
 "porto organizado": "art2_cpt_inc1",
 "área do porto organizado": "art2_cpt_inc2",
@@ -11225,6 +11707,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei Anticorrupção"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11239,6 +11722,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei das Organizações Criminosas"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11251,6 +11735,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Transforma cargos vagos da Carreira da Previdência, da Saúde e do Trabalho, estruturada pela Lei nº 11.355, de 19 de outubro de 2006, em cargos de Analista Ambiental, da Carreira de Especialista em Meio Ambiente, de que trata a Lei nº 10.410, de 11 de janeiro de 2002; estende a indenização, de que trata o art. 16 da Lei nº 8.216, de 13 de agosto de 1991, aos titulares de cargos de Analista Ambiental e de Técnico Ambiental da Carreira de Especialista em Meio Ambiente e aos titulares dos cargos integrantes do Plano Especial de Cargos do Ministério do Meio Ambiente e do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA - PECMA, de que trata a Lei nº 11.357, de 19 de outubro de 2006, integrantes dos Quadros de Pessoal do Ibama e do Instituto Chico Mendes, nas condições que menciona; altera a Lei nº 10.410, de 11 de janeiro de 2002, que cria e disciplina a Carreira de Especialista em Meio Ambiente, e a Lei nº 6.938, de 31 de agosto de 1981, que dispõe sobre a Política Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cargos de Analista Ambiental",
 "temas": {
 "revogado": "art2_cpt"
 },
@@ -11266,6 +11751,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a destinação para as áreas de educação e saúde de parcela da participação no resultado ou da compensação financeira pela exploração de petróleo e gás natural, com a finalidade de cumprimento da meta prevista no inciso VI do caput do art. 214 e no art. 196 da Constituição Federal; altera a Lei nº 7.990, de 28 de dezembro de 1989; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Royalties do petróleo para educação e saúde",
 "temas": {}
 },
 {
@@ -11278,6 +11764,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autoriza a Companhia Nacional de Abastecimento a utilizar o Regime Diferenciado de Contratações Públicas - RDC, instituído pela Lei nº 12.462, de 4 de agosto de 2011, para a contratação de todas as ações relacionadas à reforma, modernização, ampliação ou construção de unidades armazenadoras próprias destinadas às atividades de guarda e conservação de produtos agropecuários em ambiente natural; altera as Leis nºs 8.212, de 24 de julho de 1991, e 8.213, de 24 de julho de 1991, o Decreto- Lei nº 5.452, de 1o de maio de 1942 - Consolidação das Leis do Trabalho, as Leis nºs 11.491, de 20 de junho de 2007, e 12.512, de 14 de outubro de 2011; dispõe sobre os contratos de financiamento do Fundo de Terras e da Reforma Agrária, de que trata a Lei Complementar nº 93, de 4 de fevereiro de 1998; autoriza a inclusão de despesas acessórias relativas à aquisição de imóvel rural nos financiamentos de que trata a Lei Complementar nº 93, de 4 de fevereiro de 1998; institui o Programa Nacional de Apoio à Captação de Água de Chuva e Outras Tecnologias Sociais de Acesso à Água - Programa Cisternas; altera a Lei nº 8.666, de 21 de junho de 1993, o Decreto-Lei nº 167, de 14 de fevereiro de 1967, as Leis nºs 10.406, de 10 de janeiro de 2002 - Código Civil, 9.718, de 27 de novembro de 1998, e 12.546, de 14 de setembro de 2011; autoriza a União a conceder subvenção econômica, referente à safra 2011/2012, para produtores independentes de cana-de-açúcar que desenvolvem suas atividades no Estado do Rio de Janeiro; altera a Lei nº 11.101, de 9 de fevereiro de 2005; institui o Programa de Fortalecimento das Entidades Privadas Filantrópicas e das Entidades sem Fins Lucrativos que Atuam na Área da Saúde e que Participam de Forma Complementar do Sistema Único de Saúde - PROSUS; dispõe sobre a utilização pelos Estados, Distrito Federal e Municípios dos registros de preços realizados pelo Ministério da Saúde; autoriza a União, por intermédio do Ministério do Planejamento, Orçamento e Gestão, a conceder o uso de bens públicos imobiliários dominicais, mediante emissão de Certificado de Direito de Uso de Bem Público Imobiliário - CEDUPI; altera o Decreto- Lei nº 3.365, de 21 de junho de 1941; dispõe sobre as dívidas originárias de perdas constatadas nas armazenagens de produtos vinculados à Política de Garantia de Preços Mínimos - PGPM e Estoques Reguladores do Governo Federal, depositados em armazéns de terceiros, anteriores a 31 de dezembro de 2011; altera a Lei nº 10.438, de 26 de abril de 2002; autoriza o Poder Executivo a declarar estado de emergência fitossanitária ou zoossanitária, quando for constatada situação epidemiológica que indique risco iminente de introdução de doença exótica ou praga quarentenária ausente no País, ou haja risco de surto ou epidemia de doença ou praga já existente; altera a Lei nº 9.430, de 27 de dezembro de 1996; dispõe sobre o repasse pelas entidades privadas filantrópicas e entidades sem fins lucrativos às suas mantenedoras de recursos financeiros recebidos dos entes públicos; altera a Medida Provisória nº 2.158- 35, de 24 de agosto de 2001, as Leis nºs 10.848, de 15 de março de 2004, 12.350, de 20 de dezembro de 2010, 12.096, de 24 de novembro de 2009, 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, 12.087, de 11 de novembro de 2009, e 10.260, de 12 de julho de 2001; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contratações da Conab",
 "temas": {}
 },
 {
@@ -11292,6 +11779,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Estatuto Geral das Guardas Municipais"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11304,6 +11792,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os fundos de índice de renda fixa, sobre a responsabilidade tributária na integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros, sobre a tributação das operações de empréstimos de ativos financeiros e sobre a isenção de imposto sobre a renda na alienação de ações de empresas pequenas e médias; prorroga o prazo de que trata a Lei nº 12.431, de 24 de junho de 2011; altera as Leis nºs 10.179, de 6 de fevereiro de 2001, 12.431, de 24 de junho de 2011, 9.718, de 27 de novembro de 1998, 10.637, de 30 de dezembro de 2002, 10.833, de 29 de dezembro de 2003, 12.996, de 18 de junho de 2014, 11.941, de 27 de maio de 2009, 12.249, de 11 de junho de 2010, 10.522, de 19 de julho de 2002, 12.546, de 14 de dezembro de 2011, 11.774, de 17 de setembro de 2008, 12.350, de 20 de dezembro de 2010, 9.430, de 27 de dezembro de 1996, 11.977, de 7 de julho de 2009, 12.409, de 25 de maio de 2011, 5.895, de 19 de junho de 1973, 11.948, de 16 de junho de 2009, 12.380, de 10 de janeiro de 2011, 12.087, de 11 de novembro de 2009, 12.712, de 30 de agosto de 2012, 12.096, de 24 de novembro de 2009, 11.079, de 30 de dezembro de 2004, 11.488, de 15 de junho de 2007, 6.830, de 22 de setembro de 1980, 9.532, de 10 de dezembro de 1997, 11.196, de 21 de novembro de 2005, 10.147, de 21 de dezembro de 2000, 12.860, de 11 de setembro de 2013, 9.393, de 19 de dezembro de 1996, 9.250, de 26 de dezembro de 1995, 12.598, de 21 de março de 2012, 12.715, de 17 de setembro de 2012, 11.371, de 28 de novembro de 2006, 9.481, de 13 de agosto de 1997, 12.688, de 18 de julho de 2012, 12.101, de 27 de novembro de 2009, 11.438, de 29 de dezembro de 2006, 11.478, de 29 de maio de 2007, 12.973, de 13 de maio de 2014, 11.033, de 21 de dezembro de 2004, 9.782, de 26 de janeiro de 1999, 11.972, de 6 de julho de 2009, 5.991, de 17 de dezembro de 1973, 10.406, de 10 de janeiro de 2002, 9.514, de 20 de novembro de 1997, 11.775, de 17 de setembro de 2008, 10.150, de 21 de dezembro de 2000, e 10.865, de 30 de abril de 2004, e o Decreto-Lei nº 911, de 1º de outubro de 1969; revoga dispositivos do Decreto-Lei nº 1.569, de 8 de agosto de 1977, das Leis nºs 5.010, de 30 de maio de 1966, e 8.666, de 21 de junho de 1993, da Medida Provisória nº 2.158-35, de 24 de agosto de 2001, e do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Tributação de fundos de investimento",
 "temas": {
 "revogado": "art2_cpt_inc1"
 }
@@ -11318,6 +11807,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 25 da Lei nº 9.605, de 12 de fevereiro de 1998, que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente e dá outras providências, para determinar que animais apreendidos sejam libertados prioritariamente em seu habitat e estabelecer condições necessárias ao bem-estar desses animais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Bem-estar de animais apreendidos",
 "temas": {},
 "ambiental": true
 },
@@ -11333,6 +11823,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Estatuto da Metrópole"
 ],
+"nota": "",
 "temas": {
 "aglomeração urbana": "art2_cpt_inc1",
 "função pública de interesse comum": "art2_cpt_inc2",
@@ -11356,6 +11847,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Reduz a zero as alíquotas da Contribuição para o PIS/PASEP, da COFINS, da Contribuição para o PIS/Pasep-Importação e da Cofins-Importação incidentes sobre a receita de vendas e na importação de partes utilizadas em aerogeradores; prorroga os benefícios previstos nas Leis nºs 9.250, de 26 de dezembro de 1995, 9.440, de 14 de março de 1997, 10.931, de 2 de agosto de 2004, 11.196, de 21 de novembro de 2005, 12.024, de 27 de agosto de 2009, e 12.375, de 30 de dezembro de 2010; altera o art. 46 da Lei nº 12.715, de 17 de setembro de 2012, que dispõe sobre a devolução ao exterior ou a destruição de mercadoria estrangeira cuja importação não seja autorizada; altera as Leis nºs 9.430, de 27 de dezembro de 1996, 12.546, de 14 de dezembro de 2011, 12.973, de 13 de maio de 2014, 9.826, de 23 de agosto de 1999, 10.833, de 29 de dezembro de 2003, 10.865, de 30 de abril de 2004, 11.051, de 29 de dezembro de 2004, 11.774, de 17 de setembro de 2008, 10.637, de 30 de dezembro de 2002, 12.249, de 11 de junho de 2010, 10.522, de 19 de julho de 2002, 12.865, de 9 de outubro de 2013, 10.820, de 17 de dezembro de 2003, 6.634, de 2 de maio de 1979, 7.433, de 18 de dezembro de 1985, 11.977, de 7 de julho de 2009, 10.931, de 2 de agosto de 2004, 11.076, de 30 de dezembro de 2004, 9.514, de 20 de novembro de 1997, 9.427, de 26 de dezembro de 1996, 9.074, de 7 de julho de 1995, 12.783, de 11 de janeiro de 2013, 11.943, de 28 de maio de 2009, 10.848, de 15 de março de 2004, 7.565, de 19 de dezembro de 1986, 12.462, de 4 de agosto de 2011, 9.503, de 23 de setembro de 1997, 11.442, de 5 de janeiro de 2007, 8.666, de 21 de junho de 1993, 9.782, de 26 de janeiro de 1999, 6.360, de 23 de setembro de 1976, 5.991, de 17 de dezembro de 1973, 12.850, de 2 de agosto de 2013, 5.070, de 7 de julho de 1966, 9.472, de 16 de julho de 1997, 10.480, de 2 de julho de 2002, 8.112, de 11 de dezembro de 1990, 6.530, de 12 de maio de 1978, 5.764, de 16 de dezembro de 1971, 8.080, de 19 de setembro de 1990, 11.079, de 30 de dezembro de 2004, 13.043, de 13 de novembro de 2014, 8.987, de 13 de fevereiro de 1995, 10.925, de 23 de julho de 2004, 12.096, de 24 de novembro de 2009, 11.482, de 31 de maio de 2007, 7.713, de 22 de dezembro de 1988, a Lei Complementar no 123, de 14 de dezembro de 2006, o Decreto-Lei nº 745, de 7 de agosto de 1969, e o Decreto nº 70.235, de 6 de março de 1972; revoga dispositivos das Leis nºs 4.380, de 21 de agosto de 1964, 6.360, de 23 de setembro de 1976, 7.789, de 23 de novembro de 1989, 8.666, de 21 de junho de 1993, 9.782, de 26 de janeiro de 1999, 10.150, de 21 de dezembro de 2000, 9.430, de 27 de dezembro de 1996, 12.973, de 13 de maio de 2014, 8.177, de 1º de março de 1991, 10.637, de 30 de dezembro de 2002, 10.833, de 29 de dezembro de 2003, 10.865, de 30 de abril de 2004, 11.051, de 29 de dezembro de 2004 e 9.514, de 20 de novembro de 1997, e do Decreto-Lei nº 3.365, de 21 de junho de 1941; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Desoneração de aerogeradores e outras medidas tributárias",
 "temas": {
 "aeroporto regional": "art115_cpt_inc1",
 "rotas regionais": "art115_cpt_inc2",
@@ -11375,6 +11867,7 @@ window.CATALOGO_NORMAS = [
 "Código de Processo Civil",
 "CPC/2015"
 ],
+"nota": "",
 "temas": {
 "incluido": "art53_cpt_inc1_alid",
 "redacao-alterada": "art12_cpt",
@@ -11393,6 +11886,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei Geral das Antenas"
 ],
+"nota": "",
 "temas": {
 "capacidade excedente": "art3_cpt_inc1",
 "compartilhamento de infraestrutura": "art3_cpt_inc2",
@@ -11419,6 +11913,7 @@ window.CATALOGO_NORMAS = [
 "Estatuto da Pessoa com Deficiência",
 "Lei Brasileira de Inclusão"
 ],
+"nota": "",
 "temas": {
 "acessibilidade": "art3_cpt_inc1",
 "desenho universal": "art3_cpt_inc2",
@@ -11448,6 +11943,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera as Leis nºs 12.546, de 14 de dezembro de 2011, quanto à contribuição previdenciária sobre a receita bruta, 12.780, de 9 de janeiro de 2013, que dispõe sobre medidas tributárias referentes à realização, no Brasil, dos Jogos Olímpicos de 2016 e dos Jogos Paraolímpicos de 2016, 11.977, de 7 de julho de 2009, e 12.035, de 1º de outubro de 2009; e revoga dispositivos da Lei nº 11.196, de 21 de novembro de 2005, quanto à tributação de bebidas frias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contribuição previdenciária sobre a receita bruta",
 "temas": {}
 },
 {
@@ -11460,6 +11956,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre autorização para a realização de obras e serviços necessários ao fornecimento de energia elétrica temporária para os Jogos Rio 2016; altera as Leis nºs 11.473, de 10 de maio de 2007, que dispõe sobre cooperação federativa no âmbito da segurança pública, 11.977, de 7 de julho de 2009, que dispõe sobre o Programa Minha Casa, Minha Vida e a regularização fundiária de assentamentos em áreas urbanas, 12.035, de 1º de outubro de 2009, que institui o Ato Olímpico, e 12.462, de 4 de agosto de 2011, que institui o Regime Diferenciado de Contratações Públicas (RDC); e revoga o art. 5º-A da Lei nº 12.035, de 1º de outubro de 2009.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Energia elétrica temporária para os Jogos Rio 2016",
 "temas": {}
 },
 {
@@ -11472,6 +11969,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Medida Provisória no 2.228-1, de 6 de setembro de 2001, para dispor sobre a Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine) e prorrogar a vigência de incentivo fiscal no âmbito dos Fundos de Financiamento da Indústria Cinematográfica Nacional (Funcines), e a Lei nº 12.529, de 30 de novembro de 2011, para dispor sobre as taxas processuais sobre os processos de competência do Conselho Administrativo de Defesa Econômica (Cade); autoriza o Poder Executivo federal a atualizar monetariamente o valor dos preços dos serviços e produtos e da taxa estabelecidos pela Lei nº 6.938, de 31 de agosto de 1981; e prorroga a vigência de incentivos fiscais previstos na Lei nº 8.685, de 20 de julho de 1993.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contribuição da indústria cinematográfica",
 "temas": {}
 },
 {
@@ -11484,6 +11982,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 13.019, de 31 de julho de 2014, \\\"que estabelece o regime jurídico das parcerias voluntárias, envolvendo ou não transferências de recursos financeiros, entre a administração pública e as organizações da sociedade civil, em regime de mútua cooperação, para a consecução de finalidades de interesse público; define diretrizes para a política de fomento e de colaboração com organizações da sociedade civil; institui o termo de colaboração e o termo de fomento; e altera as Leis nºs 8.429, de 2 de junho de 1992, e 9.790, de 23 de março de 1999\\\"; altera as Leis nºs 8.429, de 2 de junho de 1992, 9.790, de 23 de março de 1999, 9.249, de 26 de dezembro de 1995, 9.532, de 10 de dezembro de 1997, 12.101, de 27 de novembro de 2009, e 8.666, de 21 de junho de 1993; e revoga a Lei nº 91, de 28 de agosto de 1935.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Parcerias com organizações da sociedade civil",
 "temas": {}
 },
 {
@@ -11498,6 +11997,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Marco Legal da Ciência, Tecnologia e Inovação"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11512,6 +12012,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Integração"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11526,6 +12027,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei das Estatais"
 ],
+"nota": "",
 "temas": {
 "contrato-administrativo": "",
 "dispensa-licitacao": "",
@@ -11558,6 +12060,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui, nos termos do caput do art. 182 da Constituição Federal, normas gerais para a ocupação e utilização de área pública urbana por equipamentos urbanos do tipo quiosque, trailer, feira e banca de venda de jornais e de revistas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ocupação de área pública por quiosques, feiras e bancas",
 "temas": {}
 },
 {
@@ -11570,6 +12073,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, que estabelece diretrizes nacionais para o saneamento básico, para tornar obrigatória a medição individualizada do consumo hídrico nas novas edificações condominiais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Medição individualizada de água em condomínios",
 "temas": {},
 "ambiental": true
 },
@@ -11583,6 +12087,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.350, de 5 de outubro de 2006, para dispor sobre a formação profissional e sobre benefícios trabalhistas e previdenciários dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, e a Lei nº 11.977, de 7 de julho de 2009, para dispor sobre a prioridade de atendimento desses agentes no Programa Minha Casa, Minha Vida (PMCMV).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Direitos dos agentes comunitários de saúde",
 "temas": {}
 },
 {
@@ -11597,6 +12102,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Reurb"
 ],
+"nota": "",
 "temas": {
 "núcleo urbano": "art11_cpt_inc1",
 "núcleo urbano informal": "art11_cpt_inc2",
@@ -11619,6 +12125,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria a Agência Nacional de Mineração (ANM); extingue o Departamento Nacional de Produção Mineral (DNPM); altera as Leis nºs 11.046, de 27 de dezembro de 2004, e 10.826, de 22 de dezembro de 2003; e revoga a Lei nº 8.876, de 2 de maio de 1994, e dispositivos do Decreto-Lei nº 227, de 28 de fevereiro de 1967 (Código de Mineração).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação da Agência Nacional de Mineração",
 "temas": {},
 "ambiental": true
 },
@@ -11632,6 +12139,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autoriza o Fundo de Garantia do Tempo de Serviço (FGTS) a adquirir da Caixa Econômica Federal instrumento de dívida para enquadramento no nível 1 do Patrimônio de Referência; acrescenta inciso XIV ao art. 5º da Lei nº 8.036, de 11 de maio de 1990, para atribuir ao Conselho Curador do FGTS competência para autorizar e definir as condições financeiras e contratuais a serem observadas na aplicação de recursos do FGTS em instrumentos de dívida emitidos pela Caixa Econômica Federal; e altera o § 5º do art. 3º da Lei nº 11.977, de 7 de julho de 2009, para atribuir à Caixa Econômica Federal a corresponsabilidade pela execução do trabalho técnico e social pós-ocupação dos empreendimentos implantados no âmbito do Programa Minha Casa, Minha Vida (PMCMV).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aplicação do FGTS em instrumento de dívida da Caixa",
 "temas": {}
 },
 {
@@ -11646,6 +12154,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Susp"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11661,6 +12170,7 @@ window.CATALOGO_NORMAS = [
 "Lei Geral de Proteção de Dados Pessoais",
 "LGPD"
 ],
+"nota": "",
 "temas": {
 "dado pessoal": "art5_cpt_inc1",
 "dado pessoal sensível": "art5_cpt_inc2",
@@ -11696,6 +12206,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Desburocratização"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11710,6 +12221,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei dos Fundos Patrimoniais"
 ],
+"nota": "",
 "temas": {
 "instituição apoiada": "art2_cpt_inc1",
 "organização gestora de fundo patrimonial": "art2_cpt_inc2",
@@ -11730,6 +12242,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece a organização básica dos órgãos da Presidência da República e dos Ministérios; altera as Leis nos 13.334, de 13 de setembro de 2016, 9.069, de 29 de junho de 1995, 11.457, de 16 de março de 2007, 9.984, de 17 de julho de 2000, 9.433, de 8 de janeiro de 1997, 8.001, de 13 de março de 1990, 11.952, de 25 de junho de 2009, 10.559, de 13 de novembro de 2002, 11.440, de 29 de dezembro de 2006, 9.613, de 3 de março de 1998, 11.473, de 10 de maio de 2007, e 13.346, de 10 de outubro de 2016; e revoga dispositivos das Leis nos 10.233, de 5 de junho de 2001, e 11.284, de 2 de março de 2006, e a Lei nº 13.502, de 1º de novembro de 2017.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Organização da Presidência e dos Ministérios",
 "temas": {
 "revogado": "art3_cpt_inc1_alib"
 },
@@ -11747,6 +12260,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Liberdade Econômica"
 ],
+"nota": "",
 "temas": {
 "revogado": "art3_par4"
 }
@@ -11763,6 +12277,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Novo Marco Legal do Saneamento"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -11778,6 +12293,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei das Assinaturas Eletrônicas"
 ],
+"nota": "",
 "temas": {
 "autenticação": "art3_cpt_inc1",
 "assinatura eletrônica": "art3_cpt_inc2",
@@ -11797,6 +12313,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Programa Casa Verde e Amarela"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11811,6 +12328,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Nova Lei de Licitações"
 ],
+"nota": "",
 "temas": {
 "contrato-administrativo": "",
 "desapropriacao": "",
@@ -11900,6 +12418,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Ambiente de Negócios"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11914,6 +12433,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei das Ferrovias"
 ],
+"nota": "",
 "temas": {
 "agente transportador ferroviário": "art3_cpt_inc1",
 "autorregulador ferroviário": "art3_cpt_inc2",
@@ -11951,6 +12471,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a Associação de Representação de Municípios; e altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Associações de representação de municípios",
 "temas": {}
 },
 {
@@ -11963,6 +12484,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera as Leis nºs 6.009, de 26 de dezembro de 1973, 7.565, de 19 de dezembro de 1986 (Código Brasileiro de Aeronáutica), 13.448, de 5 de junho de 2017, 11.182, de 27 de setembro de 2005, 9.826, de 23 de agosto de 1999, 10.833, de 29 de dezembro de 2003, e 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre o transporte aéreo; e revoga dispositivos das Leis nºs 5.862, de 12 de dezembro de 1972, e 8.666, de 21 de junho de 1993.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Modernização do transporte aéreo",
 "temas": {}
 },
 {
@@ -11977,6 +12499,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Serp"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -11989,6 +12512,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 9.795, de 27 de abril de 1999, que dispõe sobre a Política Nacional de Educação Ambiental, para instituir a Campanha Junho Verde.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Campanha Junho Verde",
 "temas": {},
 "ambiental": true
 },
@@ -12002,6 +12526,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera as Leis nºs 11.977, de 7 de julho de 2009, 14.118, de 12 de janeiro de 2021, 12.087, de 11 de novembro de 2009, e 14.042, de 19 de agosto de 2020, que dispõem sobre o Fundo Garantidor da Habitação Popular (FGHab), a participação da União em fundos garantidores de risco de crédito para microempresas e pequenas e médias empresas e o Programa Emergencial de Acesso a Crédito (Peac); e revoga dispositivos das Leis nºs 12.424, de 16 de junho de 2011, e 13.043, de 13 de novembro de 2014.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundos garantidores de habitação e de crédito",
 "temas": {}
 },
 {
@@ -12016,6 +12541,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Bolsa Família"
 ],
+"nota": "",
 "temas": {
 "família": "art4_cpt_inc1",
 "renda familiar mensal": "art4_cpt_inc2",
@@ -12035,6 +12561,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Novo Minha Casa, Minha Vida"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -12050,6 +12577,7 @@ window.CATALOGO_NORMAS = [
 "Programa de Aquisição de Alimentos",
 "PAA"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -12062,6 +12590,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.107, de 6 de abril de 2005, para determinar que a alteração de contrato de consórcio público dependerá de ratificação mediante leis aprovadas pela maioria dos entes federativos consorciados.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Alteração de contratos de consórcio público",
 "temas": {}
 },
 {
@@ -12076,6 +12605,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Marco Legal das Garantias"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -12088,6 +12618,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece diretrizes para a valorização dos profissionais da educação escolar básica pública.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Valorização dos profissionais da educação básica",
 "temas": {}
 },
 {
@@ -12102,6 +12633,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Política Nacional de Qualidade do Ar"
 ],
+"nota": "",
 "temas": {
 "gestão da qualidade do ar": "art2_cpt_inc1",
 "padrão de qualidade do ar": "art2_cpt_inc2",
@@ -12134,6 +12666,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece diretrizes para a elaboração de planos de adaptação aÌ mudança do clima; altera a Lei nº 12.114, de 9 de dezembro de 2009; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Planos de adaptação à mudança do clima",
 "temas": {},
 "ambiental": true
 },
@@ -12149,6 +12682,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Política Nacional de Manejo Integrado do Fogo"
 ],
+"nota": "",
 "temas": {
 "incêndio florestal": "art2_cpt_inc1",
 "queima controlada": "art2_cpt_inc2",
@@ -12175,6 +12709,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece o Inventário Nacional de Substâncias Químicas e a avaliação e o controle de risco das substâncias químicas utilizadas, produzidas ou importadas, no território nacional, com o objetivo de minimizar os impactos adversos à saúde e ao meio ambiente; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Inventário Nacional de Substâncias Químicas",
 "temas": {
 "adquirente de mercadoria importada": "art2_cpt_inc1",
 "artigo": "art2_cpt_inc2",
@@ -12210,6 +12745,7 @@ window.CATALOGO_NORMAS = [
 "Lei do Mercado de Carbono",
 "SBCE"
 ],
+"nota": "",
 "temas": {
 "atividade": "art2_cpt_inc1",
 "cancelamento": "art2_cpt_inc2",
@@ -12259,6 +12795,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei dos Bioinsumos"
 ],
+"nota": "",
 "temas": {
 "biofábrica": "art2_cpt_inc1",
 "bioinsumo": "art2_cpt_inc2",
@@ -12289,6 +12826,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para prever a possibilidade de emprego de recursos públicos em serviços de drenagem e manejo de águas urbanas em condições emergenciais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Recursos emergenciais para drenagem urbana",
 "temas": {},
 "ambiental": true
 },
@@ -12302,6 +12840,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, que \\\"dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente\\\", para proibir a realização de tatuagens e a colocação de piercings em cães e gatos, com fins estéticos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de tatuagem e piercing em animais",
 "temas": {},
 "ambiental": true
 },
@@ -12315,6 +12854,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 12.351, de 22 de dezembro de 2010, a fim de aperfeiçoar os mecanismos disponíveis ao Fundo Social (FS) para enfrentamento dos desafios socioeconômicos do País; autoriza a União a alienar seus direitos e obrigações decorrentes de acordos de individualização da produção em áreas não concedidas ou não partilhadas na área do pré-sal e em áreas estratégicas; e altera as Leis nºs 14.620, de 13 de julho de 2023, e 11.977, de 7 de julho de 2009.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Destinação do Fundo Social do pré-sal",
 "temas": {}
 },
 {
@@ -12327,6 +12867,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece a obrigatoriedade de reserva mínima de participação de mulheres em conselhos de administração das sociedades empresárias que especifica; e altera a Lei nº 6.404, de 15 de dezembro de 1976 (Lei das Sociedades Anônimas), e a Lei nº 13.303, de 30 de junho de 2016 (Lei de Responsabilidade das Estatais).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Mulheres em conselhos de administração",
 "temas": {}
 },
 {
@@ -12342,6 +12883,7 @@ window.CATALOGO_NORMAS = [
 "Lei Geral do Licenciamento Ambiental",
 "LGLA"
 ],
+"nota": "",
 "temas": {
 "abastecimento": "",
 "agropecuaria": "",
@@ -12443,6 +12985,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Moderniza o marco regulatório do setor elétrico para promover a modicidade tarifária e a segurança energética, estabelece as diretrizes para a regulamentação da atividade de armazenamento de energia elétrica, prevê medidas para facilitar a comercialização do gás natural da União, cria incentivo para sistemas de armazenamento de energia em baterias, altera a Lei nº 8.429, de 2 de junho de 1992, a Lei nº 9.074, de 7 de julho de 1995, a Lei nº 9.427, de 26 de dezembro de 1996, a Lei nº 9.433, de 8 de janeiro de 1997, a Lei nº 9.478, de 6 de agosto de 1997, a Lei nº 9.648, de 27 de maio de 1998, a Lei nº 9.991, de 24 de julho de 2000, a Lei nº 10.438, de 26 de abril de 2002, a Lei nº 10.847, de 15 de março de 2004, a Lei nº 10.848, de 15 de março de 2004, a Lei nº 11.488, de 15 de junho de 2007, a Lei nº 12.111, de 9 de dezembro de 2009, a Lei nº 12.304, de 2 de agosto de 2010, a Lei nº 12.351, de 22 de dezembro de 2010, a Lei nº 12.783, de 11 de janeiro de 2013, a Lei nº 13.203, de 8 de dezembro de 2015, a Lei nº 14.182, de 12 de julho de 2021, a Lei nº 14.300, de 6 de janeiro de 2022, a Lei nº 14.990, de 27 de setembro de 2024, a Lei nº 15.190, de 8 de agosto de 2025, e a Lei nº 15.235, de 8 de outubro de 2025, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Modernização do setor elétrico",
 "temas": {},
 "ambiental": true
 },
@@ -12458,6 +13001,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Licenciamento Ambiental Especial"
 ],
+"nota": "",
 "temas": {
 "audiencia-publica": "",
 "autorizacao-ambiental": "",
@@ -12483,6 +13027,7 @@ window.CATALOGO_NORMAS = [
 "Política de Acolhimento e Manejo de Animais Resgatados",
 "Amar"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -12498,6 +13043,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Marco Legal do Transporte Público Coletivo Urbano"
 ],
+"nota": "",
 "temas": {
 "transporte público coletivo": "art6_cpt_inc1",
 "transporte público coletivo urbano": "art6_cpt_inc2",
@@ -12533,6 +13079,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde (Ensceis); e altera a Lei nº 6.360, de 23 de setembro de 1976, a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), e a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estratégia do Complexo Econômico-Industrial da Saúde",
 "temas": {
 "produto estratégico de saúde (pes)": "art2_cpt_inc1",
 "componente tecnológico crítico (ctc)": "art2_cpt_inc2",
@@ -12561,6 +13108,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para dispor sobre a transferência automática do montante da prestação alimentícia.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Transferência automática de pensão alimentícia",
 "temas": {}
 },
 {
@@ -12573,6 +13121,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o regime de relevância das questões de direito federal infraconstitucional para admissão dos recursos especiais no Superior Tribunal de Justiça e altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Relevância no recurso especial",
 "temas": {}
 },
 {
@@ -12585,6 +13134,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre princípios e diretrizes para a formulação e a implementação de políticas públicas para a efetivação, com absoluta prioridade, do direito da criança e do adolescente à natureza; e altera a Lei nº 6.938, de 31 de agosto de 1981, a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 12.187, de 29 de dezembro de 2009.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Direito da criança e do adolescente à natureza",
 "temas": {},
 "ambiental": true
 },
@@ -12598,6 +13148,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sôbre a Política Nacional do Petróleo e define as atribuições do Conselho Nacional do Petróleo, institui a Sociedade por ações Petróleo Brasileiro Sociedade Anônima, e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -12612,6 +13163,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Arqueologia"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -12624,6 +13176,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a legislação sobre o Fundo Federal de Eletrificação e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundo Federal de Eletrificação",
 "temas": {
 "revogado": "art1_par2"
 }
@@ -12638,6 +13191,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estatui Normas Gerais de Direito Financeiro para elaboração e contrôle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Orçamentos e balanços públicos",
 "temas": {}
 },
 {
@@ -12652,6 +13206,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Sistema Financeiro da Habitação"
 ],
+"nota": "",
 "temas": {
 "revogado": "art6_cpt_alia"
 }
@@ -12668,6 +13223,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Condomínios e Incorporações"
 ],
+"nota": "",
 "temas": {
 "revogado": "art32_cpt_alio"
 }
@@ -12684,6 +13240,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Reforma Bancária"
 ],
+"nota": "",
 "temas": {
 "revogado": "art3_cpt_inc1"
 }
@@ -12700,6 +13257,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Código Eleitoral"
 ],
+"nota": "",
 "temas": {
 "revogado": "art7_par1_inc4"
 }
@@ -12717,6 +13275,7 @@ window.CATALOGO_NORMAS = [
 "Antigo Código Florestal",
 "Código Florestal de 1965"
 ],
+"nota": "",
 "temas": {
 "incluido": "art1_par2",
 "redacao-alterada": "art1_par2_inc4_alib",
@@ -12734,6 +13293,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixa normas de Direito Agrário, dispõe sôbre o sistema de organização e funcionamento do Instituto Brasileiro de Reforma Agrária, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Normas de Direito Agrário",
 "temas": {
 "revogado": "art5_par3"
 }
@@ -12748,6 +13308,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Fundo de Garantia do Tempo de Serviço e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -12760,6 +13321,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regula o exercício das profissões de Engenharia, Arquiteto e Engenheiro-Agrônomo, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Exercício da Engenharia e da Agronomia",
 "temas": {
 "revogado": "art54_cpt"
 }
@@ -12777,6 +13339,7 @@ window.CATALOGO_NORMAS = [
 "Lei de Proteção à Fauna",
 "Código de Caça"
 ],
+"nota": "",
 "temas": {
 "revogado": "art5_cpt"
 },
@@ -12792,6 +13355,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o art. 178 da Constituição do Brasil, que dispõe sobre os ex-combatentes da 2ª Guerra Mundial.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Direitos dos ex-combatentes",
 "temas": {}
 },
 {
@@ -12804,6 +13368,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece penalidades para embarcações e terminais marítimos ou fluviais que lançarem detritos ou óleo em águas brasileiras, e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -12819,6 +13384,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Alimentos"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -12834,6 +13400,7 @@ window.CATALOGO_NORMAS = [
 "Lei do Cooperativismo",
 "Política Nacional de Cooperativismo"
 ],
+"nota": "",
 "temas": {
 "revogado": "art10_par3"
 }
@@ -12848,6 +13415,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Sistema Nacional de Cadastro Rural e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Sistema Nacional de Cadastro Rural",
 "temas": {},
 "ambiental": true
 },
@@ -12864,6 +13432,7 @@ window.CATALOGO_NORMAS = [
 "Antigo Código de Processo Civil",
 "CPC/1973"
 ],
+"nota": "",
 "temas": {
 "incluido": "art10_par2",
 "redacao-alterada": "art5_cpt",
@@ -12880,6 +13449,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Retifica dispositivos da Lei nº 5.869, de 11 de janeiro de 1973, que instituiu o Código de Processo Civil.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ajustes ao Código de Processo Civil de 1973",
 "temas": {}
 },
 {
@@ -12894,6 +13464,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Registros Públicos"
 ],
+"nota": "",
 "temas": {
 "revogado": "art46_par2"
 }
@@ -12908,6 +13479,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 4.118, de 27 de agosto de 1962, e a Lei n. 5740, de 1º de dezembro de 1971, que criaram, respectivamente, a comissão Nacional de Energia Nuclear - CNEN e a Companhia Brasileira de Tecnologia Nuclear - CBTN, que passa a denominar-se Empresas Nucleares Brasileiras Sociedade Anônima - NUCLEBRÁS, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Energia nuclear e atribuições da CNEN",
 "temas": {
 "revogado": "art2_cpt_inc4_alid"
 },
@@ -12923,6 +13495,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a vigência do artigo 1.215 do Código de Processo Civil.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Eliminação de autos judiciais",
 "temas": {}
 },
 {
@@ -12935,6 +13508,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o processo discriminatório de terras devolutas da União, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Processo discriminatório de terras devolutas",
 "temas": {}
 },
 {
@@ -12949,6 +13523,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Comissão de Valores Mobiliários"
 ],
+"nota": "",
 "temas": {
 "revogado": "art11_cpt_inc3"
 }
@@ -12966,6 +13541,7 @@ window.CATALOGO_NORMAS = [
 "Lei das Sociedades Anônimas",
 "Lei das S.A."
 ],
+"nota": "",
 "temas": {
 "revogado": "art32_cpt"
 }
@@ -12980,6 +13556,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Configura infrações à legislação sanitária federal, estabelece as sanções respectivas, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Infrações à legislação sanitária federal",
 "temas": {}
 },
 {
@@ -12994,6 +13571,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da ART (Anotação de Responsabilidade Técnica)"
 ],
+"nota": "",
 "temas": {
 "fiscalizacao": "",
 "obra-engenharia": "",
@@ -13014,6 +13592,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Divórcio"
 ],
+"nota": "",
 "temas": {
 "revogado": "art38_cpt"
 }
@@ -13028,6 +13607,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre as tarifas dos serviços públicos de saneamento básico, e dá   outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -13041,6 +13621,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre regime especial para exploração e o aproveitamento das substâncias minerais que especifica e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regime de licenciamento mineral",
 "temas": {
 "revogado": "art12_cpt"
 },
@@ -13056,6 +13637,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o disposto nos arts. 49 e 50 da Lei n. 4504, de 30 de novembro de 1964 (Estatuto da Terra), e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cálculo do imposto territorial rural",
 "temas": {}
 },
 {
@@ -13071,6 +13653,7 @@ window.CATALOGO_NORMAS = [
 "Lei do Parcelamento do Solo Urbano",
 "Lei Lehmann"
 ],
+"nota": "",
 "temas": {
 "abastecimento": "",
 "app": "",
@@ -13098,6 +13681,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Introduz alterações no art. 17 do Código de Processo Civil.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Litigância de má-fé",
 "temas": {}
 },
 {
@@ -13112,6 +13696,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Zoneamento Industrial"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -13128,6 +13713,7 @@ window.CATALOGO_NORMAS = [
 "Lei de Execução Fiscal",
 "LEF"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -13140,6 +13726,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o pagamento, aos dependentes ou sucessores, de valores não recebidos em vida pelos respectivos titulares.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Valores não recebidos em vida pelo titular",
 "temas": {}
 },
 {
@@ -13154,6 +13741,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei dos Fertilizantes"
 ],
+"nota": "",
 "temas": {
 "revogado": "art3_cpt_alic"
 }
@@ -13168,6 +13756,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a criação de Estações Ecológicas, Áreas de Proteção Ambiental e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estações Ecológicas e Áreas de Proteção Ambiental",
 "temas": {},
 "ambiental": true
 },
@@ -13184,6 +13773,7 @@ window.CATALOGO_NORMAS = [
 "Política Nacional do Meio Ambiente",
 "PNMA"
 ],
+"nota": "",
 "temas": {
 "app": "",
 "comunidade-tradicional": "",
@@ -13251,6 +13841,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a fixação do valor das anuidades e taxas   devidas aos órgãos fiscalizadores do exercício profissional, e dá outras   providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -13263,6 +13854,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre prova documental nos casos que indica e dá outras   providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prova documental por declaração",
 "temas": {}
 },
 {
@@ -13277,6 +13869,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Ação Civil Pública"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -13290,6 +13883,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a pesquisa, exploração, remoção e demolição de coisas ou bens afundados, submersos, encalhados e perdidos em águas sob jurisdição nacional, em terreno de marinha e seus acrescidos e em terrenos marginais, em decorrência de sinistro, alijamento ou fortuna do mar, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Bens afundados, submersos e encalhados",
 "temas": {}
 },
 {
@@ -13305,6 +13899,7 @@ window.CATALOGO_NORMAS = [
 "Código Brasileiro de Aeronáutica",
 "CBA"
 ],
+"nota": "",
 "temas": {
 "revogado": "art14_par2"
 }
@@ -13319,6 +13914,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 1º, 3º (Vetado) do Decreto-Lei nº 1.940, de 25 de maio de   1982, que institui contribuição social, cria o Fundo de Investimento Social -   FINSOCIAL e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contribuição social do Finsocial",
 "temas": {}
 },
 {
@@ -13334,6 +13930,7 @@ window.CATALOGO_NORMAS = [
 "Plano Nacional de Gerenciamento Costeiro",
 "PNGC"
 ],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -13347,6 +13944,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui contribuição social sobre o lucro das pessoas jurídicas e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contribuição social sobre o lucro líquido",
 "temas": {}
 },
 {
@@ -13359,6 +13957,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a legislação do imposto de renda e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Imposto de renda da pessoa física",
 "temas": {
 "revogado": "art7_par2"
 }
@@ -13373,6 +13972,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a extinção de órgão e de entidade autárquica, cria o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação do Ibama",
 "temas": {},
 "ambiental": true
 },
@@ -13386,6 +13986,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece medidas para proteção das florestas existentes nas nascentes dos rios e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -13399,6 +14000,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Fundo Nacional de Meio Ambiente e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundo Nacional do Meio Ambiente",
 "temas": {
 "revogado": "art2_par1u"
 },
@@ -13416,6 +14018,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Antiga Lei dos Agrotóxicos"
 ],
+"nota": "",
 "temas": {
 "componentes": "art2_cpt_inc2"
 },
@@ -13431,6 +14034,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a redação da Lei nº 4.771, de 15 de setembro de 1965, e revoga as Leis nºs 6.535, de 15 de junho de 1978, e 7.511, de 7 de julho de 1986.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Faixas de preservação e reserva legal no antigo Código Florestal",
 "temas": {},
 "ambiental": true
 },
@@ -13444,6 +14048,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina o inciso LXXVI do art. 5° da Constituição da República Federativa do Brasil, alterando a redação do art. 30 da Lei n° 6.015, de 31 de dezembro de 1973.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Gratuidade do registro civil",
 "temas": {}
 },
 {
@@ -13456,6 +14061,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui, para os Estados, Distrito Federal e Municípios, compensação financeira pelo resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica, de recursos minerais em seus respectivos territórios, plataforma continental, mar territorial ou zona econômica exclusiva, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compensação financeira pela exploração de recursos naturais",
 "temas": {
 "revogado": "art2_cpt"
 },
@@ -13471,6 +14077,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define os percentuais da distribuição da compensação financeira de que trata a Lei nº 7.990, de 28 de dezembro de 1989, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Distribuição da compensação financeira mineral e hídrica",
 "temas": {
 "revogado": "art2_par1"
 },
@@ -13486,6 +14093,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a cobrança e a atualização dos créditos do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cobrança de créditos do Ibama",
 "temas": {
 "auto-infracao": "",
 "divida-ativa": "",
@@ -13505,6 +14113,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o sistema de administração das receitas federais, e dá outras   providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Administração das receitas federais",
 "temas": {}
 },
 {
@@ -13517,6 +14126,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a organização da Presidência da República e dos Ministérios e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "revogado": "art14_cpt"
 },
@@ -13534,6 +14144,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do FGTS"
 ],
+"nota": "",
 "temas": {
 "revogado": "art3_par2"
 }
@@ -13548,6 +14159,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui normas procedimentais para processos que especifica, perante o Superior Tribunal de Justiça e o Supremo Tribunal Federal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Processos no STJ e no STF",
 "temas": {
 "revogado": "art38_cpt"
 }
@@ -13562,6 +14174,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a organização e o funcionamento do Conselho da República.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselho da República",
 "temas": {}
 },
 {
@@ -13577,6 +14190,7 @@ window.CATALOGO_NORMAS = [
 "Estatuto da Criança e do Adolescente",
 "ECA"
 ],
+"nota": "",
 "temas": {
 "revogado": "art51_par4"
 }
@@ -13594,6 +14208,7 @@ window.CATALOGO_NORMAS = [
 "Código de Defesa do Consumidor",
 "CDC"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -13609,6 +14224,7 @@ window.CATALOGO_NORMAS = [
 "Lei Orgânica da Saúde",
 "Lei do SUS"
 ],
+"nota": "",
 "temas": {
 "revogado": "art35_par1"
 }
@@ -13626,6 +14242,7 @@ window.CATALOGO_NORMAS = [
 "Estatuto dos Servidores Públicos Federais",
 "Regime Jurídico Único"
 ],
+"nota": "",
 "temas": {
 "revogado": "art8_cpt_inc3"
 }
@@ -13642,6 +14259,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Política Agrícola"
 ],
+"nota": "",
 "temas": {
 "revogado": "art82_cpt_inc4"
 }
@@ -13656,6 +14274,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a organização e o funcionamento do Conselho de Defesa Nacional e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselho de Defesa Nacional",
 "temas": {}
 },
 {
@@ -13671,6 +14290,7 @@ window.CATALOGO_NORMAS = [
 "Lei Orgânica da Seguridade Social",
 "Lei do Plano de Custeio"
 ],
+"nota": "",
 "temas": {
 "revogado": "art6_cpt"
 }
@@ -13687,6 +14307,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Benefícios da Previdência Social"
 ],
+"nota": "",
 "temas": {
 "revogado": "art3_par5"
 }
@@ -13701,6 +14322,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a obrigatoriedade de abertura de concurso   de projetos arquitetônicos para edifícios públicos do governo federal e dá   outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -13715,6 +14337,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Informática"
 ],
+"nota": "",
 "temas": {
 "revogado": "art1_cpt"
 }
@@ -13729,6 +14352,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a criação do Serviço Nacional de Aprendizagem Rural - SENAR nos termos do art. 62 do Ato das Disposições Constitucionais Transitórias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação do Senar",
 "temas": {}
 },
 {
@@ -13741,6 +14365,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Prorroga o prazo a que se refere o art. 1° das Leis n°s 8.056, de 28 de junho de 1990, 8.127, de 20 de dezembro de 1990 e 8.201, de 29 de junho de 1991.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prorrogação de prazos do sistema financeiro",
 "temas": {}
 },
 {
@@ -13755,6 +14380,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Improbidade Administrativa"
 ],
+"nota": "",
 "temas": {
 "revogado": "art1_par1u"
 }
@@ -13769,6 +14395,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a concessão de medidas cautelares contra atos do Poder Público e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Medidas cautelares contra o Poder Público",
 "temas": {}
 },
 {
@@ -13783,6 +14410,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Reforma Agrária"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -13797,6 +14425,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Antiga Lei dos Portos"
 ],
+"nota": "",
 "temas": {
 "revogado": "art36_cpt_inc6"
 }
@@ -13813,6 +14442,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Antiga Lei de Licitações"
 ],
+"nota": "",
 "temas": {
 "contrato-administrativo": "",
 "dispensa-licitacao": "",
@@ -13836,6 +14466,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Fundo de Desenvolvimento Social, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundo de Desenvolvimento Social",
 "temas": {
 "revogado": "art3_par1u_alia"
 }
@@ -13850,6 +14481,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Imposto sobre a Propriedade Territorial Rural (ITR) e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Imposto territorial rural",
 "temas": {
 "revogado": "art1_cpt"
 }
@@ -13864,6 +14496,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos e Valores Mobiliários, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Imposto sobre operações financeiras",
 "temas": {}
 },
 {
@@ -13878,6 +14511,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei dos Cartórios"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -13890,6 +14524,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera dispositivos do Código de Processo Civil, relativos aos recursos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Recursos no Código de Processo Civil",
 "temas": {}
 },
 {
@@ -13904,6 +14539,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Concessões"
 ],
+"nota": "",
 "temas": {
 "poder concedente": "art2_cpt_inc1",
 "concessão de serviço público": "art2_cpt_inc2",
@@ -13922,6 +14558,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o valor do salário mínimo, altera dispositivos das Leis nº 8.212 e nº 8.213, ambas de 24 de julho de 1991, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Salário mínimo e benefícios previdenciários",
 "temas": {
 "revogado": "art1_cpt"
 }
@@ -13936,6 +14573,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a expedição de certidões para a defesa de direitos e esclarecimentos de situações.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Expedição de certidões pelo poder público",
 "temas": {}
 },
 {
@@ -13950,6 +14588,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei dos Partidos Políticos"
 ],
+"nota": "",
 "temas": {
 "revogado": "art18_cpt"
 }
@@ -13966,6 +14605,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei dos Juizados Especiais"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -13978,6 +14618,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre as custas devidas a União, na Justiça Federal de primeiro e segundo graus e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Custas na Justiça Federal",
 "temas": {}
 },
 {
@@ -13992,6 +14633,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Interceptação Telefônica"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -14006,6 +14648,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei de Arbitragem"
 ],
+"nota": "",
 "temas": {
 "revogado": "art22_par4"
 }
@@ -14020,6 +14663,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira (CPMF), e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação da CPMF",
 "temas": {}
 },
 {
@@ -14032,6 +14676,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera dispositivos do Decreto-lei n° 227, de 28 de fevereiro de 1967, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorização de pesquisa e regimes de mineração",
 "temas": {},
 "ambiental": true
 },
@@ -14047,6 +14692,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do ITR"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -14063,6 +14709,7 @@ window.CATALOGO_NORMAS = [
 "Lei das Águas",
 "PNRH"
 ],
+"nota": "",
 "temas": {
 "sistema-drenagem": "",
 "agua-subterranea": "",
@@ -14117,6 +14764,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o disposto no inciso VI do art. 4º da Lei Complementar nº 73, de 10 de fevereiro de 1993; dispõe sobre a intervenção da União nas causas em que figurarem, como autores ou réus, entes da administração indireta; regula os pagamentos devidos pela Fazenda Pública em virtude de sentença judiciária; revoga a Lei nº 8.197, de 27 de junho de 1991, e a Lei nº 9.081, de 19 de julho de 1995, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Acordos e intervenção da União em causas judiciais",
 "temas": {
 "revogado": "art1_par2"
 }
@@ -14133,6 +14781,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Petróleo"
 ],
+"nota": "",
 "temas": {
 "petróleo": "art6_cpt_inc1",
 "gás natural ou gás": "art6_cpt_inc2",
@@ -14182,6 +14831,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a aplicação da tutela antecipada contra a Fazenda Pública, altera a Lei nº 7.347, de 24 de julho de 1985, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Tutela antecipada contra a Fazenda Pública",
 "temas": {}
 },
 {
@@ -14196,6 +14846,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da Alienação Fiduciária de Imóveis"
 ],
+"nota": "",
 "temas": {
 "revogado": "art3_par1u"
 }
@@ -14210,6 +14861,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira - CPMF.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Vigência da CPMF",
 "temas": {}
 },
 {
@@ -14225,6 +14877,7 @@ window.CATALOGO_NORMAS = [
 "Lei de Crimes Ambientais",
 "Lei dos Crimes Ambientais"
 ],
+"nota": "",
 "temas": {
 "advertencia": "",
 "apreensao": "",
@@ -14268,6 +14921,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera dispositivos das Leis nº 3.890-A, de 25 de abril de 1961, nº 8.666, de 21 de junho de 1993, nº 8.987, de 13 de fevereiro de 1995, nº 9.074, de 7 de julho de 1995, nº 9.427, de 26 de dezembro de 1996, e autoriza o Poder Executivo a promover a reestruturação da Centrais Elétricas Brasileiras - ELETROBRÁS e de suas subsidiárias e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reestruturação do setor elétrico",
 "temas": {
 "revogado": "art5_cpt"
 }
@@ -14282,6 +14936,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a organização da Presidência da República e dos Ministérios, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Organização da Presidência e dos Ministérios",
 "temas": {
 "revogado": "art7_par3"
 }
@@ -14296,6 +14951,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define o Sistema Nacional de Vigilância Sanitária, cria a Agência Nacional de Vigilância Sanitária, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação da Anvisa",
 "temas": {
 "revogado": "art5_par1u"
 }
@@ -14312,6 +14968,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Processo Administrativo Federal"
 ],
+"nota": "",
 "temas": {
 "delegacao-competencia": "",
 "impedimento-suspeicao": "",
@@ -14339,6 +14996,7 @@ window.CATALOGO_NORMAS = [
 "Política Nacional de Educação Ambiental",
 "PNEA"
 ],
+"nota": "",
 "temas": {
 "biodiversidade": "",
 "comunidade-tradicional": "",
@@ -14369,6 +15027,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta parágrafo único ao art. 2º do Decreto-Lei nº 227, de 28 de fevereiro de 1967, com a redação dada pela Lei nº 9.314, de 14 de novembro de 1996.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Extração mineral por órgãos públicos para obras próprias",
 "temas": {},
 "ambiental": true
 },
@@ -14384,6 +15043,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Antigo Estatuto da Microempresa"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -14396,6 +15056,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera dispositivos da Lei n. 8666, de 21 de junho de 1993, que regula o art 37, inciso XXI, da Constituição Federal, institui normas para licitações e contratos da Administração Pública e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de trabalho infantil em licitações",
 "temas": {}
 },
 {
@@ -14410,6 +15071,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei da ADI e da ADC"
 ],
+"nota": "",
 "temas": {}
 },
 {
@@ -14422,6 +15084,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece prazo de prescrição para o exercício de ação punitiva pela Administração Pública Federal, direta e indireta, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prescrição da ação punitiva federal",
 "temas": {
 "revogado": "art3_cpt_inc2"
 }
@@ -14438,6 +15101,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Lei do Óleo"
 ],
+"nota": "",
 "temas": {
 "marpol 73/78": "art2_cpt_inc1",
 "clc/69": "art2_cpt_inc2",
@@ -14476,6 +15140,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a classificação de produtos vegetais, subprodutos e resíduos de valor econômico, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Classificação de produtos vegetais",
 "temas": {
 "revogado": "art9_cpt"
 },
@@ -14491,6 +15156,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 7.802, de 11 de julho de 1989, que dispõe sobre a pesquisa, a experimentação, a produção, a embalagem e rotulagem, o transporte, o armazenamento, a comercialização, a propaganda comercial, a utilização, a importação, a exportação, o destino final dos resíduos e embalagens, o registro, a classificação, o controle, a inspeção e a fiscalização de agrotóxicos, seus componentes e afins, e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {},
 "ambiental": true
 },
@@ -14504,6 +15170,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a criação da Agência Nacional de Águas e Saneamento Básico (ANA), entidade federal de implementação da Política Nacional de Recursos Hídricos, integrante do Sistema Nacional de Gerenciamento de Recursos Hídricos (Singreh) e responsável pela instituição de normas de referência para a regulação dos serviços públicos de saneamento básico.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação da Agência Nacional de Águas e Saneamento Básico",
 "temas": {
 "revogado": "art4_par2"
 },
@@ -14523,6 +15190,7 @@ window.CATALOGO_NORMAS = [
 "SNUC",
 "Lei do SNUC"
 ],
+"nota": "",
 "temas": {
 "biodiversidade": "",
 "compensacao": "",
@@ -14558,6 +15226,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Programa Nacional de Apoio à Aquisição de Habitação para Profissionais da Segurança Pública - Programa Habite Seguro.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Habitação para profissionais da segurança pública",
 "temas": {}
 },
 {
@@ -14570,6 +15239,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Sistema Eletrônico dos Registros Públicos - SERP, de que trata o art. 37 da Lei nº 11.977, de 7 de julho de 2009, e altera a Lei nº 4.591, de 16 de dezembro de 1964, a Lei nº 6.015, de 31 de dezembro de 1973, a Lei nº 6.766, de 19 de dezembro de 1979, a Lei nº 8.935, de 18 de novembro de 1994, a Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, a Lei nº 11.977, de 2009, a Lei nº 13.097, de 19 de janeiro de 2015, e a Lei nº 13.465, de 11 de julho de 2017.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Sistema Eletrônico dos Registros Públicos",
 "temas": {}
 },
 {
@@ -14582,6 +15252,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Lei nº 11.977, de 7 de julho de 2009, a Lei nº 14.118, de 12 de janeiro de 2021, a Lei nº 12.087, de 11 de novembro de 2009, e a Lei nº 14.042, de 19 de agosto de 2020, que dispõem sobre o Fundo Garantidor de Habitação Popular, a participação da União em fundos garantidores de risco de crédito para micro, pequenas e médias empresas, e o Programa Emergencial de Acesso a Crédito.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fundos garantidores de habitação e de crédito",
 "temas": {}
 },
 {
@@ -14594,6 +15265,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece a organização básica dos órgãos da Presidência da República e dos Ministérios.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Organização da Presidência e dos Ministérios",
 "temas": {}
 },
 {
@@ -14606,6 +15278,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Programa Minha Casa, Minha Vida, altera a Lei nº 6.015, de 31 de dezembro de 1973, a Lei nº 8.677, de 13 de julho de 1993, a Lei nº 9.514, de 20 de novembro de 1997, a Lei nº 10.188, de 12 de fevereiro de 2001, a Lei nº 11.977, de 7 de julho de 2009, a Lei nº 14.063, de 23 de setembro de 2020, e a Lei nº 14.382, de 27 de junho de 2022.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Programa Minha Casa, Minha Vida",
 "temas": {}
 },
 {
@@ -14618,6 +15291,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a cobrança e a atualização dos créditos do Instituto   Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis IBAMA e dá outras   providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cobrança de créditos do Ibama",
 "temas": {}
 },
 {
@@ -14630,6 +15304,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os arts. 1º, 4º, 14, 16 e 44, e acresce dispositivos à Lei nº 4.771, de 15 de setembro de 1965, que institui o Código Florestal, bem como altera o art. 10 da Lei nº 9.393, de 19 de dezembro de 1996, que dispõe sobre o Imposto sobre a Propriedade Territorial Rural - ITR, e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -14642,6 +15317,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acresce e altera dispositivos das Leis nºs 8.437, de 30 de junho de 1992, 9.028, de 12 de abril de 1995, 9.494, de 10 de setembro de 1997, 7.347, de 24 de julho de 1985, 8.429, de 2 de junho de 1992, 9.704, de 17 de novembro de 1998, do Decreto-Lei nº 5.452, de 1º de maio de 1943, das Leis nºs 5.869, de 11 de janeiro de 1973, e 4.348, de 26 de junho de 1964, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ações judiciais contra a Fazenda Pública",
 "temas": {}
 },
 {
@@ -14654,6 +15330,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a concessão de uso especial de que trata o § 1º do art. 183 da Constituição, cria o Conselho Nacional de Desenvolvimento Urbano - CNDU e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Concessão de uso especial para moradia",
 "temas": {}
 },
 {
@@ -14666,6 +15343,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta artigo à Lei nº 9.985, de 18 de julho de 2000, que regulamenta o art. 225,§ 1º, incisos I, II, III e VII da ConstituiçãoFederal e institui o Sistema Nacional de Unidades de Conservação da Natureza.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Limitação administrativa provisória para criar unidades de conservação",
 "temas": {}
 },
 {
@@ -14678,6 +15356,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Imposto sobre a Propriedade Territorial Rural - ITR e dá   outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Imposto territorial rural",
 "temas": {}
 },
 {
@@ -14690,6 +15369,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Constitui fonte de recursos adicional ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES, altera o art. 1º da Lei nº 12.096, de 24 de novembro de 2009, dispõe sobre medidas de suspensão temporária de exigências de regularidade fiscal, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Recursos adicionais para o BNDES",
 "temas": {}
 },
 {
@@ -14702,6 +15382,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas especiais para as compras, as contratações de produtos, de sistemas de defesa, e de desenvolvimento de produtos e de sistemas de defesa, e dispõe sobre regras de incentivo à área estratégica de defesa e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compras e contratações de defesa",
 "temas": {}
 },
 {
@@ -14714,6 +15395,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os fundos de índice de renda fixa, sob a responsabilidade tributária na integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros; sobre a tributação das operações de empréstimos de ativos financeiros; sobre a isenção de imposto sobre a renda na alienação de ações de empresas pequenas e médias; prorroga o prazo de que trata a Lei nº 12.431, de 24 de junho de 2011; e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Tributação de fundos de investimento",
 "temas": {}
 },
 {
@@ -14726,6 +15408,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Reduz a zero as alíquotas da Contribuição para o PIS/PASEP, da COFINS, da Contribuição para o PIS/Pasep-Importação e da Cofins-Importação incidentes sobre a receita de vendas e na importação de partes utilizadas em aerogeradores, prorroga benefícios, altera o art. 46 da Lei nº 12.715, de 17 de setembro de 2012, que dispõe sobre a devolução ao exterior ou a destruição de mercadoria estrangeira cuja importação não seja autorizada, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Desoneração de aerogeradores e outras medidas tributárias",
 "temas": {}
 },
 {
@@ -14738,6 +15421,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre autorização para a realização de obras e serviços necessários ao fornecimento de energia elétrica temporária para os Jogos Olímpicos e Paraolímpicos de 2016, de que trata a Lei nº 12.035, de 1º de outubro de 2009, e altera a Lei nº 11.977, de 7 de julho de 2009, que dispõe sobre o Programa Minha Casa Minha Vida e sobre a regularização fundiária de assentamentos localizados em áreas urbanas, a Lei nº 12.035, de 2009, que institui o Ato Olímpico, e a Lei nº 11.473, de 10 de maio de 2007, que dispõe sobre cooperação federativa no âmbito da segurança pública.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Energia elétrica temporária para os Jogos Rio 2016",
 "temas": {}
 },
 {
@@ -14750,6 +15434,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, para dispor sobre a Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional - Condecine, e a Lei nº 12.529, de 30 de novembro de 2011, para dispor sobre as taxas processuais sobre os processos de competência do Conselho Administrativo de Defesa Econômica - Cade, e autoriza o Poder Executivo federal a atualizar monetariamente o valor das taxas e dos preços estabelecidos pela Lei nº 6.938, de 31 de agosto de 1981.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contribuição da indústria cinematográfica",
 "temas": {}
 },
 {
@@ -14762,6 +15447,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a regularização fundiária rural e urbana, sobre a liquidação de créditos concedidos aos assentados da reforma agrária e sobre a regularização fundiária no âmbito da Amazônia Legal, institui mecanismos para aprimorar a eficiência dos procedimentos de alienação de imóveis da União, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regularização fundiária rural e urbana",
 "temas": {}
 },
 {
@@ -14774,6 +15460,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece a organização básica dos órgãos da Presidência da República e dos Ministérios.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Organização da Presidência e dos Ministérios",
 "temas": {
 "revogado": "art36_cpt_inc6"
 }
@@ -14788,6 +15475,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Programa Casa Verde e Amarela.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Programa Casa Verde e Amarela",
 "temas": {}
 },
 {
@@ -14800,6 +15488,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento de instalações radiativas que utilizam fontes seladas, fontes não-seladas, equipamentos geradores de radiação ionizante e instalações radiativas para produção de radioisótopos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de instalações radiativas",
 "temas": {
 "advertencia": "",
 "classificacao-instalacao-radiativa": "",
@@ -14843,6 +15532,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios gerais e requisitos básicos de segurança e proteção radiológica relativos à gerência de rejeitos radioativos de baixo e médio níveis de radiação, bem como de rejeitos radioativos de meia-vida muito curta.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Gerência de rejeitos radioativos",
 "temas": {
 "armazenamento-residuo": "",
 "classificacao-residuo": "",
@@ -14893,6 +15583,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disposições gerais e gerenciamento de riscos ocupacionais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Disposições gerais e gerenciamento de riscos ocupacionais",
 "temas": {
 "avaliacao-risco": "",
 "microempresa": "",
@@ -14914,6 +15605,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Segurança em instalações e serviços em eletricidade.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança em instalações elétricas",
 "temas": {
 "instalacao-eletrica": "",
 "redacao-alterada": "ite10-5-1_alie",
@@ -14932,6 +15624,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Transporte, movimentação, armazenagem e manuseio de materiais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Transporte, movimentação e armazenagem de materiais",
 "temas": {
 "armazenamento": "",
 "minerais-nao-metalicos": "",
@@ -14952,6 +15645,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Segurança no Trabalho em Máquinas e Equipamentos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança em máquinas e equipamentos",
 "temas": {
 "inspecao-seguranca": "",
 "manutencao-reparacao": "",
@@ -14973,6 +15667,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Caldeiras, vasos de pressão, tubulações e tanques metálicos de armazenamento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Caldeiras, vasos de pressão, tubulações e tanques",
 "temas": {
 "caldeira": "",
 "inspecao-seguranca": "",
@@ -14994,6 +15689,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fornos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança em fornos",
 "temas": {
 "chamine": "",
 "combustivel": "",
@@ -15011,6 +15707,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Atividades e operações insalubres.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atividades e operações insalubres",
 "temas": {
 "revogado": "ite15-1-2",
 "incluido": "ite15-4-1-3",
@@ -15027,6 +15724,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Atividades e operações perigosas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atividades e operações perigosas",
 "temas": {
 "incluido": "ite16-3-1",
 "redacao-alterada": "ite16-6-1-1"
@@ -15042,6 +15740,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Ergonomia.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ergonomia",
 "temas": {
 "redacao-alterada": "anexo1_ite7-6_mrc1"
 }
@@ -15056,6 +15755,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Segurança e Saúde no Trabalho na Indústria da Construção.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança e saúde na indústria da construção",
 "temas": {
 "construcao-civil": "",
 "demolicao": "",
@@ -15081,6 +15781,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Explosivos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança com explosivos",
 "temas": {
 "redacao-alterada": "anexo1_ite5-6-1-1"
 }
@@ -15095,6 +15796,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Segurança e saúde no trabalho com inflamáveis e combustíveis.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança com inflamáveis e combustíveis",
 "temas": {
 "redacao-alterada": "anexo2_ite1"
 }
@@ -15109,6 +15811,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Trabalhos a céu aberto.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Trabalho a céu aberto",
 "temas": {}
 },
 {
@@ -15121,6 +15824,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Segurança e saúde ocupacional na mineração.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança e saúde na mineração",
 "temas": {
 "revogado": "ite22-7-15",
 "redacao-alterada": "ite22-7-20_alid",
@@ -15137,6 +15841,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proteção contra incêndios.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proteção contra incêndios",
 "temas": {
 "seguranca-trabalho": "",
 "prevencao-incendio": "",
@@ -15153,6 +15858,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Condições sanitárias e de conforto nos locais de trabalho.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Condições sanitárias e de conforto no trabalho",
 "temas": {
 "seguranca-trabalho": "",
 "instalacao-sanitaria": "",
@@ -15172,6 +15878,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Resíduos industriais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Resíduos industriais",
 "temas": {
 "seguranca-trabalho": "",
 "residuo-industrial": "",
@@ -15188,6 +15895,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Sinalização de segurança.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Sinalização de segurança",
 "temas": {
 "seguranca-trabalho": "",
 "fispq": "",
@@ -15206,6 +15914,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fiscalização e penalidades.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fiscalização e penalidades trabalhistas",
 "temas": {
 "seguranca-trabalho": "",
 "fiscalizacao": "",
@@ -15228,6 +15937,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Segurança e saúde no trabalho portuário.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança e saúde no trabalho portuário",
 "temas": {
 "seguranca-trabalho": "",
 "porto": "",
@@ -15246,6 +15956,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Embargo e interdição.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Embargo e interdição",
 "temas": {
 "avaliacao-risco": "",
 "embargo": "",
@@ -15264,6 +15975,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Segurança e saúde no trabalho aquaviário.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança e saúde no trabalho aquaviário",
 "temas": {
 "seguranca-trabalho": "",
 "trabalho-aquaviario": "",
@@ -15282,6 +15994,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Segurança e saúde no trabalho na agricultura, pecuária, silvicultura, exploração florestal e aquicultura.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança e saúde no trabalho rural",
 "temas": {
 "agropecuaria": "",
 "agrotoxico": "",
@@ -15304,6 +16017,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Segurança e saúde no trabalho em serviços de saúde.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança e saúde em serviços de saúde",
 "temas": {
 "plano-gerenciamento-residuos-solidos": "",
 "manutencao-reparacao": "",
@@ -15329,6 +16043,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Segurança e saúde nos trabalhos em espaços confinados.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Trabalho em espaços confinados",
 "temas": {
 "seguranca-trabalho": "",
 "espaco-confinado": "",
@@ -15345,6 +16060,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Condições e meio ambiente de trabalho na indústria da construção, reparação e desmonte naval.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Trabalho na indústria naval",
 "temas": {
 "seguranca-trabalho": "",
 "industria-naval": "",
@@ -15365,6 +16081,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Trabalho em altura.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Trabalho em altura",
 "temas": {
 "seguranca-trabalho": "",
 "trabalho-altura": "",
@@ -15383,6 +16100,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Segurança e Saúde no Trabalho nas Organizações de Abate e Processamento de Carnes e Derivados.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança e saúde em abate e processamento de carnes",
 "temas": {
 "avaliacao-risco": "",
 "ergonomia": "",
@@ -15407,6 +16125,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Serviços Especializados em Segurança e em Medicina do Trabalho.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Serviços especializados em segurança e medicina do trabalho",
 "temas": {
 "redacao-alterada": "ite4-3-1_alif"
 }
@@ -15421,6 +16140,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Comissão Interna de Prevenção de Acidentes e de Assédio - CIPA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Comissão Interna de Prevenção de Acidentes e de Assédio",
 "temas": {
 "cipa": "",
 "construcao-civil": "",
@@ -15440,6 +16160,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Equipamentos de proteção individual - EPI.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Equipamentos de proteção individual",
 "temas": {
 "saude-ocupacional": "",
 "seguranca-trabalho": "",
@@ -15457,6 +16178,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Programa de Controle Médico de Saúde Ocupacional - PCMSO.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Programa de Controle Médico de Saúde Ocupacional",
 "temas": {
 "redacao-alterada": "anexo1",
 "incluido": "anexo3_ite2-17"
@@ -15472,6 +16194,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Edificações.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Segurança em edificações",
 "temas": {
 "edificacao": "",
 "seguranca-trabalho": ""
@@ -15487,6 +16210,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Avaliação e controle das exposições ocupacionais a agentes físicos, químicos e biológicos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Exposição ocupacional a agentes físicos, químicos e biológicos",
 "temas": {
 "avaliacao-risco": "",
 "incluido": "anexo1",
@@ -15508,6 +16232,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fica dispensado de procedimento de Outorga, o Lançamento Concentrado de Águas Pluviais previsto no Manual Técnico de Outorga, aprovado pela Portaria nº 46/2010 do Instituto das Águas do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Dispensa de outorga para lançamento de águas pluviais",
 "temas": {
 "outorga": "",
 "recursos-hidricos": "",
@@ -15524,6 +16249,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria, no âmbito do IBAMA, o Comitê de Compensação Ambiental Federal - CCAF (composição, presidência, atribuições e apoio técnico-administrativo).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Comitê de Compensação Ambiental Federal",
 "temas": {}
 },
 {
@@ -15536,6 +16262,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Padronizar os procedimentos para o corte, retirada e doação das árvores contidas na faixa de domínio das rodovias estaduais e federais delegadas e concedidas",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corte de árvores em faixas de domínio de rodovias",
 "temas": {
 "empreendimento-rodoviario": "",
 "supressao-vegetacao": "",
@@ -15552,6 +16279,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Portaria IAP nº 131, de 22 de agosto de 2003 - revoga Portaria IAP nº 001/2003, que proíbe atividades no Reservatório de Alagados, Municípios de Ponta Grossa e Carambeí.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "balneabilidade": "",
 "pesca": ""
@@ -15567,6 +16295,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova e determina o cumprimento da Instrução Normativa nº 01/2008 DEPAM/IAP, com as diretrizes para apresentação de relatórios de automonitoramento de emissões atmosféricas (ementa do conversor; a Portaria não tem ementa própria).",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "automonitoramento": "",
 "emissao-atmosferica": "",
@@ -15583,6 +16312,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera valores das taxas de ingresso para visitação no Parque Estadual de Vila Velha e revoga Portaria nº 015/2004/IAP/GP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Taxas de visitação do Parque Estadual de Vila Velha",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -15597,6 +16327,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fica prorrogado em 01 (um) ano a eficácia do item \\\"g\\\" do art. 12, pela Portaria IAP nº 209, de 16 de dezembro de 1999 (D.O.E.PR. de 22/12/1999), vigência a partir de 22 de dezembro de 1999.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "app": "",
 "reserva-legal": ""
@@ -15612,6 +16343,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Salto Osório no território do Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": "",
 "zoneamento": ""
@@ -15627,6 +16359,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Altera os prazos para a realização de Auditoria Ambiental Compulsória, definidos na Portaria IAP 049/2005, de 10 de março de 2005.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prazos da auditoria ambiental compulsória",
 "temas": {
 "auditoria": ""
 }
@@ -15641,6 +16374,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Manejo do Parque Estadual de Vila Rica do Espírito Santo.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo do Parque Estadual de Vila Rica do Espírito Santo",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -15655,6 +16389,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critério técnico para aplicação do Decreto Estadual nº 9886 de 21 de janeiro de 2014.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Imóveis abrangidos pelo Eixo Modal de Paranaguá",
 "temas": {
 "compensacao-reserva-legal": "",
 "licenciamento-ambiental": ""
@@ -15670,6 +16405,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Manejo da Estação Ecológica do Guaraguaçú.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo da Estação Ecológica do Guaraguaçu",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -15684,6 +16420,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Manejo da APA de Guaratuba.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo da APA de Guaratuba",
 "temas": {
 "apa": "",
 "unidade-conservacao": ""
@@ -15699,6 +16436,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova a alteração de zoneamento do Reservatório de Taquaruçu",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Taquaruçu",
 "temas": {
 "zoneamento": ""
 }
@@ -15713,6 +16451,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Normatiza os instrumentos de compensação da Reserva Legal relativos à servidão florestal e às Reservas Coletivas no Estado do Paraná e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compensação de Reserva Legal por servidão florestal",
 "temas": {
 "compensacao-reserva-legal": ""
 }
@@ -15727,6 +16466,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui no âmbito do SERFLOR, procedimentos para apresentação de Projetos Técnicos de Reflorestamento – PTR e/ou Levantamento Circunstanciado – LC para fins da Conciliação de Área de Reflorestamento nos casos de processos de replantios de áreas de corte de pinus com populus.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Projetos de reflorestamento no SERFLOR",
 "temas": {
 "reposicao-florestal": ""
 }
@@ -15741,6 +16481,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os procedimentos administrativos para o Manejo da Bracatinga (Mimosa Scabrella) na Região de ocorrência da espécie no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manejo da bracatinga",
 "temas": {
 "autorizacao-florestal": ""
 }
@@ -15755,6 +16496,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Siutação sanitária e ambiental em Londrina em função do depósito municipal de Resíduos Sólidos Urbanos",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Depósito de resíduos sólidos urbanos de Londrina",
 "temas": {
 "residuo-solido": ""
 }
@@ -15769,6 +16511,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece conceitos para algumas categorias de manejo de unidades de conservação conforme estipulado pela Lei Federal n 9958/2000",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -15783,6 +16526,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DETERMINAR a suspensão da Licença de Operação",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "interdicao": "",
 "licenca-operacao": "",
@@ -15800,6 +16544,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir o exercício da pesca com o emprego de redes de quaisquer tipos, na Baía de Guaratuba.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "fauna": "",
 "pesca": ""
@@ -15815,6 +16560,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define critérios administrativos para Renovações de Licenciamentos Ambientais",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Renovação automática de licenças por consultores habilitados",
 "temas": {
 "auditoria": "",
 "licenciamento-ambiental": "",
@@ -15831,6 +16577,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui Comissão Técnica Multidisciplinar para análise dos EIA’, RIMA’s das Usinas UHE Mauá, UHE Telêmaco Borba, UHE Salto Grande, UHE Baixo Iguaçu.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Análise de EIA/RIMA de usinas hidrelétricas",
 "temas": {
 "estudo-impacto-ambiental": ""
 }
@@ -15845,6 +16592,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define critérios administrativos para Renovações de Licenciamentos Ambientais",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Renovação automática de licenças por consultores habilitados",
 "temas": {
 "auditoria": "",
 "licenciamento-ambiental": "",
@@ -15861,6 +16609,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cancelar a pedido da empresa a Licença de Operação",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "cancelamento-licenca": "",
 "licenca-operacao": ""
@@ -15876,6 +16625,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os procedimentos para licenciamento ambiental em Projetos de Aqüicultura em tanques-rede e outras modalidades de cultivo que utilizem os espaços físicos de corpos de água de Domínio do Estado e em seus limítrofes",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de aquicultura em tanques-rede",
 "temas": {
 "aquicultura": "",
 "licenciamento-ambiental": "",
@@ -15893,6 +16643,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Avocar para o Diretor Presidente do IAP a anuencia prévia das emissões de autorizações ambientais em empreendimentos de CGH",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Anuência prévia para centrais geradoras hidrelétricas",
 "temas": {
 "anuencia": ""
 }
@@ -15907,6 +16658,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o formulário “B”, para apresentação da PROPOSTA TÉCNICA DE REFLORESTAMENTO junto ao SERFLOR, a ser utilizado para o “Crédito Antecipado” a que se refere o Decreto nº 1.940/96.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proposta técnica de reflorestamento no SERFLOR",
 "temas": {
 "reposicao-florestal": "",
 "serflor": ""
@@ -15922,6 +16674,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o formulário “C” destinado à apresentação ao IAP de projetos técnicos de reflorestamento ou de levantamento circunstanciado de reflorestamento realizado, com a finalidade de vinculação de reflorestamento junto ao SERFLOR, para fins de lançamento de créditos em árvores nas contas do declarante.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Vinculação de reflorestamento ao SERFLOR",
 "temas": {
 "reposicao-florestal": "",
 "serflor": ""
@@ -15937,6 +16690,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre faixa de preservação permanente das margens dos cursos hídricos, em áreas urbanas, rurais e região litorânea.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Faixas de preservação permanente nas margens de rios",
 "temas": {
 "app": "",
 "autorizacao-florestal": "",
@@ -15953,6 +16707,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o formulário “E”, destinado à apresentação ao IAP de Planos de Corte para desbaste ou corte raso de empreendimentos florestais vinculados ao SERFLOR pela reposição florestal obrigatória ou incentivos fiscais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Planos de corte de florestas vinculadas ao SERFLOR",
 "temas": {
 "reposicao-florestal": "",
 "serflor": ""
@@ -15968,6 +16723,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir o exercício da pesca com o emprego de redes de quaisquer tipos, na Baía de Guaratuba, no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de pesca com redes na Baía de Guaratuba",
 "temas": {
 "pesca": ""
 }
@@ -15982,6 +16738,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a “Informação de Corte com Declaração de Origem” e a “Informação de Desbaste com Declaração de origem”, destinadas a dar origem à matéria de origem à matéria prima florestal proveniente de florestas plantadas nativas ou exóticas e/ou de árvores isoladas de essências florestais exóticas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Informação de corte e desbaste com declaração de origem",
 "temas": {
 "arvore-isolada": "",
 "floresta-plantada": "",
@@ -15998,6 +16755,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina e uniformiza procedimentos de análise de projetos ambientais e de análise de riscos e, de concessão de Licença e Monitoramento, institui Câmara Técnica de Postos de Combustíveis.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": "",
 "posto-combustivel": ""
@@ -16013,6 +16771,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas e procedimentos para a proteção, o plantio e o corte de palmito e institui formulários do SERFLOR.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proteção, plantio e corte de palmito",
 "temas": {
 "autorizacao-florestal": "",
 "reposicao-florestal": "",
@@ -16029,6 +16788,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o formulário “F”, destinado ao registro junto ao SERFLOR das autorizações de corte de essências florestais nativas concedidas pela DIRAM/IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Registro de autorizações de corte de nativas no SERFLOR",
 "temas": {
 "reposicao-florestal": "",
 "serflor": ""
@@ -16044,6 +16804,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a concessão de autorizações florestais para Plano de Manejo Florestal em Rendimento Sustentado, Corte Raso em áreas superiores a 15 hectares, Sistemas Silviculturais Sustentáveis Econômicos (raleamento florestal), Aproveitamento de Material Lenhoso de Espécies Ameaçadas de Extinção acima de 100,00m³, e outras autorizações; e, revoga a Portaria IAP nº 130/2002.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorizações florestais de manejo e corte raso",
 "temas": {
 "autorizacao-florestal": "",
 "especie-ameacada": "",
@@ -16060,6 +16821,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designar a servidora RITA DE CASSIA LOPES DA SILVA,",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -16072,6 +16834,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o formulário “H”, destinado ao registro junto ao SERFLOR de Laudo de Vistoria Técnica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Laudo de vistoria técnica no SERFLOR",
 "temas": {
 "laudo-tecnico": "",
 "reposicao-florestal": "",
@@ -16089,6 +16852,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instituir o modelo de REQUERIMENTO DE CANCELAMENTO DO CAR.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "sicar": ""
 }
@@ -16103,6 +16867,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o formulário “I” para a vinculação junto ao IAP de reflorestamentos vinculados anteriormente ao IBAMA, servindo o mesmo como “Declaração Autorizatória do IBAMA/SUPES/PR.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Vinculação ao IAP de reflorestamentos do Ibama",
 "temas": {
 "reposicao-florestal": "",
 "serflor": ""
@@ -16118,6 +16883,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe durante o período de 25/07/03 até 01/08/03 qualquer atividade de pesca, coleta de organismos aquáticos, uso de água ou práticas desportivas que impliquem em banho ou contato com a água, dos Rios da Santa e São João.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição temporária de pesca e uso da água em rios",
 "temas": {
 "pesca": ""
 }
@@ -16132,6 +16898,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Condiciona o licenciamento ambiental atinentes aos empreendimentos de Geração de Energia Hidrelétrica do Estado do Paraná, a realização de avaliação ambiental estratégica relativas às Bacias Hidrográficas.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "avaliacao-ambiental-estrategica": "",
 "licenciamento-ambiental": ""
@@ -16147,6 +16914,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o corte de espécies florestais exóticas arbóreas em perímetro urbano.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corte de árvores exóticas em perímetro urbano",
 "temas": {
 "arborizacao-urbana": "",
 "especie-exotica": "",
@@ -16163,6 +16931,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Inclui membro na Câmara Técnica referente à Ilha do Mel, instituída pela Portaria IAP nº 72/2017.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara Técnica da Ilha do Mel",
 "temas": {}
 },
 {
@@ -16175,6 +16944,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autoriza excepcionalmente a destinação final de resíduos sólidos urbanos da Região Metropolitana de Curitiba, condicionada aos requisitos que estabelece.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Destinação de resíduos urbanos da Região Metropolitana de Curitiba",
 "temas": {
 "aterro-sanitario": "",
 "residuo-solido": ""
@@ -16190,6 +16960,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designar o servidor JOSÉ PEREIRA PADILHA,",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -16202,6 +16973,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe por tempo indeterminado, a pesca amadora e subsistência no Arroio Saldanha desde sua nascente até sua foz no Rio Barigui, vazamento óleo PETROBRÁS.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de pesca no Arroio Saldanha",
 "temas": {
 "pesca": ""
 }
@@ -16216,6 +16988,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina que a concessão de Licença Ambiental de Postos e/ou Sistemas Retalhistas de Combustíveis, fica condicionado ao atendimento à Resolução CONAMA nº 273, de 29/11/2000 e Instrução Normativa DIRAM nº 105.008 e revoga Portaria IAP nº 117/2003, tendo seus efeitos cessados a partir de 01 de janeiro de 2004.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de postos e retalhistas de combustíveis",
 "temas": {
 "licenciamento-ambiental": "",
 "posto-combustivel": ""
@@ -16231,6 +17004,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios para exigência de anuencia junto a estabelecimentos creditícios.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Anuência de credor hipotecário no licenciamento",
 "temas": {
 "anuencia": "",
 "licenciamento-ambiental": ""
@@ -16246,6 +17020,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Proíbe queimadas e uso de fogo, mesmo que controlado, em todo o território paranaense.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de queimadas e uso do fogo",
 "temas": {
 "queimada": ""
 }
@@ -16260,6 +17035,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe queima de fogos de artifício, bombas, foguetes, busca-pés, morteiros e outros fogos explosivos, perigosos ou ruidosos no território da Ilha do Mel e adota outras providências",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de fogos de artifício na Ilha do Mel",
 "temas": {}
 },
 {
@@ -16272,6 +17048,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Designa a servidor Álvaro Cesar de Goes, para exercer as funções de Diretor Presidente do Instituto Ambiental do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Designação da presidência do IAP",
 "temas": {}
 },
 {
@@ -16284,6 +17061,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Delega ao coordenador da Ilha do Mel, designado pela Portaria IAP n° 178/2003 os poderes necessários à decisão administrativa relativa ao fiel cumprimento do Plano de Uso da Ilha do Mel.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Delegação de decisões na Ilha do Mel",
 "temas": {}
 },
 {
@@ -16296,6 +17074,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do Reservatório da Usina Hidrelétrica Salto Osório.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Salto Osório",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
@@ -16312,6 +17091,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria, organiza e atualiza o Cadastro Estadual de Unidades de Conservação e Áreas Protegidas (CEUC); define conceitos, parâmetros e procedimentos para o cálculo dos Coeficientes de Conservação da Biodiversidade e dos Índices Ambientais dos Municípios por Unidades de Conservação, bem como fixa procedimentos para publicação, democratização de informações, planejamento, gestão, avaliação e capacitação, normatizando o cumprimento das Leis Complementares Estadual nº 059/91 e nº 067/93.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro de unidades de conservação e ICMS Ecológico",
 "temas": {
 "biodiversidade": "",
 "icms-ecologico": "",
@@ -16328,6 +17108,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do Reservatório da Usina Hidrelétrica Salto Santiago.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Salto Santiago",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
@@ -16344,6 +17125,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Revoga art. 7° da Portaria IAP n° 207/2002, SISLEG, ficando revogada a Portaria IAP n° 128/2003.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "app": "",
 "reserva-legal": ""
@@ -16359,6 +17141,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas e procedimentos administrativos a serem observados para a emissão de Guia de Recolhimento Bancário para pagamento de Multas Ambientais através da internet.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "divida-ativa": "",
 "multa": ""
@@ -16374,6 +17157,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios para exigência de Auditoria Ambiental Compensatória, das tipologias listadas na Lei n°13.448/02 e Decreto n°2.076/03",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Critérios da auditoria ambiental compulsória",
 "temas": {
 "auditoria": ""
 }
@@ -16388,6 +17172,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a emissão de Licenças Ambientais para as atividades de Armazenamento Temporário e de Transbordo de Resíduos e da outras Providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "armazenamento-temporario": "",
 "transbordo-residuos": ""
@@ -16403,6 +17188,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o depósito e a guarda provisórios de animais silvestres apreendidos ou resgatados pelo Instituto Ambiental do Paraná,como também oriundos de entrega voluntária, quando houver justificada impossibilidade das destinações previstas no §1o do art. 25, da Lei no 9.605, de 12 de fevereiro de 1998 e estabelece condições, procedimentos para a manutenção de animais silvestres nativos em cativeiros domésticos e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Guarda provisória de animais silvestres apreendidos",
 "temas": {
 "apreensao": "",
 "fauna": "",
@@ -16428,6 +17214,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende por 60 dias a Portaria IAP nº 108/2014 e a concessão de novas autorizações florestais nas hipóteses previstas nos arts. 2º e 3º.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão temporária de autorizações florestais",
 "temas": {
 "autorizacao-florestal": "",
 "especie-ameacada": "",
@@ -16444,6 +17231,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Determina prioridade nas vistorias e licenciamentos ambientais para fins de implementação do Programa de Irrigação Noturna - PIN",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prioridade ao Programa de Irrigação Noturna",
 "temas": {
 "irrigacao": "",
 "licenciamento-ambiental": "",
@@ -16460,6 +17248,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aterro Sanitário para Resíduos Sólidos Urbanos no Município de Ponta Grossa, compõe grupo de análise, avaliação, monitoramento e fiscalização dos procedimentos técnicos e administrativos relacionados aos Processos de Licenciamento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aterro sanitário de Ponta Grossa",
 "temas": {
 "aterro-sanitario": "",
 "residuo-solido-urbano": ""
@@ -16475,6 +17264,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aterro Sanitário para Resíduos Sólidos Urbanos no Município de Londrina, compõe grupo de análise, avaliação, monitoramento e fiscalização dos procedimentos técnicos e administrativos relacionados aos Processos de Licenciamento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aterro sanitário de Londrina",
 "temas": {
 "aterro-sanitario": "",
 "residuo-solido-urbano": ""
@@ -16490,6 +17280,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Estabelece os critérios para exigência de Auditoria Ambiental Compulsória, das tipologias listadas na Lei nº 13.448/02 e Decreto nº 2.076/03.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Critérios da auditoria ambiental compulsória",
 "temas": {
 "auditoria": ""
 }
@@ -16504,6 +17295,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova os Procedimentos Operacionais Padrão relativos aos fluxos de procedimentos administrativos de licenciamento e fiscalização ambiental em âmbito da Diretoria de Controle de Recursos Ambientais e nos Escritórios Regionais do IAP, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Procedimentos padrão de licenciamento e fiscalização",
 "temas": {
 "fiscalizacao": "",
 "licenciamento-ambiental": ""
@@ -16519,6 +17311,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cancela a Portaria IAP nº 17, de 2 de fevereiro de 2015, após a emissão de licença de operação de regularização.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cancelamento de portaria após regularização de licença",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -16533,6 +17326,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Determina prioridade nas vistorias e licenciamentos ambientais para fins de implementação do Programa de Irrigação Noturna - PIN.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prioridade ao Programa de Irrigação Noturna",
 "temas": {
 "irrigacao": "",
 "licenciamento-ambiental": "",
@@ -16549,6 +17343,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Ilha do Mel, suspende pelo prazo de 180 dias a concessão de autorizações para novas obras de construções.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -16561,6 +17356,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios para classificação e descredenciamento de auditores para a realização de Auditoria Ambiental Compulsória, os critérios para a análise dos Relatórios de Auditorias Ambientais e Planos de Correção de Não Conformidades, em cumprimento a Lei Estadual nº 13.448/02, Decreto Estadual nº 2.076/03 e Portaria IAP nº 049/2005",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Classificação e descredenciamento de auditores ambientais",
 "temas": {
 "auditoria": ""
 }
@@ -16575,6 +17371,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proceder o cancelamento da Dispensa de Licenciamento Ambiental Estadual",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cancelamento de dispensa de licenciamento",
 "temas": {
 "dispensa-licenciamento": ""
 }
@@ -16589,6 +17386,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova Manual de Fiscalização Ambiental elaborado pela equipe designada através da Portaria IAP n° 043/2003.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manual de Fiscalização Ambiental",
 "temas": {
 "fiscalizacao": ""
 }
@@ -16603,6 +17401,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE de Salto Caxias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Salto Caxias",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
@@ -16619,6 +17418,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a LO 9336 SPIELMANN E SPIELMANN LTDA",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de licença de operação",
 "temas": {
 "licenca-operacao": ""
 }
@@ -16633,6 +17433,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fica instituído no âmbito do Gabinete da Presidência do IAP a Coordenação de Representação dos Escritórios Regionais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Coordenação dos escritórios regionais do IAP",
 "temas": {}
 },
 {
@@ -16645,6 +17446,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui e Estabelece valores para a taxa de renovação do cadastro no SISPASS – Sistema de Gestão dos Criadores Amadoristas de Passeriformes Silvestres Nativos, no IAP. .",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Taxa de cadastro de criadores de passeriformes",
 "temas": {
 "fauna": "",
 "taxa-ambiental": ""
@@ -16660,6 +17462,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos internos para solicitações de viagem, comprovação de deslocamento, relatórios técnicos e prestação de contas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Viagens e prestação de contas no IAP",
 "temas": {}
 },
 {
@@ -16672,6 +17475,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Possibilitar a análise de licenciamento ambiental de Pequenas Centrais Hidrelétricas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de pequenas centrais hidrelétricas",
 "temas": {
 "avaliacao-ambiental-estrategica": "",
 "licenciamento-ambiental": ""
@@ -16687,6 +17491,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Manejo da Reserva Florestal do Pinhão.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo da Reserva Florestal do Pinhão",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -16702,6 +17507,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Revoga Portaria IAP nº 036/2002 e demais disposições em contrário.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Revogação da Portaria IAP de 2002",
 "temas": {
 "balneabilidade": ""
 }
@@ -16716,6 +17522,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Manejo da Reserva Biológica de São Camilo .",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo da Reserva Biológica de São Camilo",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -16731,6 +17538,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a execução do licenciamento ambiental pelos municípios aprovados pelo Conselho Estadual do Meio Ambiente e o apoio do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento ambiental pelos municípios",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -16745,6 +17553,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Manejo da Área de Relevante Interesse Ecológico da Cabeça do Cachorro.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo da ARIE da Cabeça do Cachorro",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -16760,6 +17569,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Loteamentos e Condomínios nas Áreas de Entorno de Reservatórios de Hidrelétricas, Concessão de Licenciamento Ambiental em consonância com os Planos de Uso e Ocupação Aprovados e derroga a Portaria IAP nº 072/2003.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "condominio": "",
 "licenciamento-ambiental": "",
@@ -16777,6 +17587,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Manejo da Estação Ecológica do Rio dos Touros.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo da Estação Ecológica do Rio dos Touros",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -16792,6 +17603,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspender as Licenças e Autorizações Ambientais",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "destinacao-final": "",
 "residuo-industrial": "",
@@ -16810,6 +17622,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Institui a Zona de Amortecimento do Parque Estadual São Camilo.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zona de amortecimento do Parque Estadual São Camilo",
 "temas": {
 "unidade-conservacao": "",
 "zona-amortecimento": ""
@@ -16825,6 +17638,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria e estabelece diretrizes para o Licenciamento Ambiental para obras e serviços de conservação, manutenção, restauração e melhorias permanentes em Rodovias Estaduais e vias Municipais e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de obras em rodovias e vias municipais",
 "temas": {
 "autorizacao-florestal": "",
 "empreendimento-rodoviario": "",
@@ -16841,6 +17655,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "que dispõe sobre competências para decisão administrativa sobre procedimentos administrativos de Licenciamento Ambiental, Autorização Ambiental, Autorização Florestal, Anuência Prévia para Desmembramento e/ou Parcelamento de Gleba Rural e, Fiscalização Ambiental ...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Competências para decidir licenças e autorizações ambientais",
 "temas": {
 "anuencia": "",
 "autorizacao-ambiental": "",
@@ -16860,6 +17675,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixa período de 15/11/2003 a 29/02/2004 como defeso da piracema nos rios de Domínio do Estado existentes no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defeso da piracema 2003/2004",
 "temas": {
 "defeso": "",
 "pesca": "",
@@ -16876,6 +17692,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Normatiza o uso de espécies arbóreas exóticas na Reserva Legal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Espécies exóticas na Reserva Legal",
 "temas": {
 "especie-exotica": "",
 "reserva-legal": ""
@@ -16891,6 +17708,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Procedimento administrativo de apuração dos autos de infração ambientais lavrados (ementa do conversor; a Portaria não tem ementa própria).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Processo administrativo de auto de infração ambiental",
 "temas": {
 "auto-infracao": "",
 "conversao-multa": "",
@@ -16912,6 +17730,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova a Matriz de Impactos Ambientais Provocáveis por Empreendimentos/ Atividades potencial ou efetivamente impactantes, respectivos Termos de Referência Padrão e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Matriz de impactos ambientais e termos de referência",
 "temas": {
 "estudo-ambiental": "",
 "impacto-ambiental": "",
@@ -16928,6 +17747,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e procedimentos para a apresentação de Programa de Gerenciamento de Riscos – PGR em processos de licenciamento ambiental de atividades consideradas de risco.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Programa de Gerenciamento de Riscos no licenciamento",
 "temas": {
 "auditoria": "",
 "condicionante": "",
@@ -16957,6 +17777,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Afastar a servidora [nome omitido].",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -16969,6 +17790,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Resolução SEMA/PR nº 51/2008 quanto aos procedimentos para despalha da cana-de-açúcar no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Queima controlada para despalha da cana-de-açúcar",
 "temas": {
 "cana-de-acucar": ""
 }
@@ -16983,6 +17805,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer o valor da contribuição do ingresso/taxa de visitação na Unidade de Conservação, para a caminhada noturna",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ingresso para caminhada noturna em unidade de conservação",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -16997,6 +17820,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designar o servidor RENE GUGELMIN JUNIOR.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -17009,6 +17833,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designar o servidor JOSMARI MULLER BERALDO.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -17021,6 +17846,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspender a Licença de Operação",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "interdicao": "",
 "licenca-operacao": "",
@@ -17037,6 +17863,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios normativos para emissão de autorização florestal - modalidade estágio sucessional inicial e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corte de vegetação em estágio inicial de regeneração",
 "temas": {
 "autorizacao-florestal": "",
 "vegetacao-nativa": ""
@@ -17052,6 +17879,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece conceitos e critérios para o trâmite de processos administrativos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Trâmite de processos administrativos no IAP",
 "temas": {
 "processo-administrativo": ""
 }
@@ -17066,6 +17894,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Plano de Manejo da Escarpa Devoniana",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo da APA da Escarpa Devoniana",
 "temas": {
 "apa": "",
 "ogm": "",
@@ -17082,6 +17911,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para o licenciamento ambiental simplificado de empreendimentos habitacionais de interesse social.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de habitação de interesse social",
 "temas": {
 "habitacao": "",
 "licenciamento-ambiental": ""
@@ -17097,6 +17927,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre conceitos e a documentação necessária para instrução dos procedimentos administrativos das diversas modalidades de licenciamentos ambientais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Documentação para o licenciamento ambiental",
 "temas": {
 "autorizacao-ambiental": "",
 "autorizacao-florestal": "",
@@ -17116,6 +17947,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Barracões para Triagem de Resíduos Sólidos Urbanos Não Perigosos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de barracões de triagem de resíduos",
 "temas": {
 "licenciamento-ambiental": "",
 "residuo-solido-urbano": "",
@@ -17136,6 +17968,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe pesca, coleta, práticas desportivas e outros usos da água nos trechos de rios que especifica.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -17150,6 +17983,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Normatiza o desenvolvimento de pesquisa científica em Unidades de Conservação Estaduais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Pesquisa científica em unidades de conservação",
 "temas": {
 "pesquisa-cientifica": "",
 "unidade-conservacao": ""
@@ -17165,6 +17999,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibe a entrada de animais domésticos não cadastrados, na Ilha do Mel.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Animais domésticos na Ilha do Mel",
 "temas": {
 "fauna": ""
 }
@@ -17179,6 +18014,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento ambiental para o uso e ocupação do solo da área de entorno dos reservatórios das Usinas Hidrelétricas Canoas I e II.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno dos reservatórios de Canoas I e II",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
@@ -17196,6 +18032,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe por tempo indeterminado a pesca, a coleta e outros usos da água em trecho do rio Pai João.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de pesca e uso da água no Rio Pai João",
 "temas": {
 "pesca": ""
 }
@@ -17210,6 +18047,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define as siglas das unidades da estrutura organizacional básica do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Siglas das unidades do IAP",
 "temas": {
 "revogado": "anexo1_lin7"
 }
@@ -17224,6 +18062,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "O Conselho Consultivo do Parque Estadual Mata dos Godoy passa a ter a seguinte composição:",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselho Consultivo do Parque Estadual Mata dos Godoy",
 "temas": {
 "conselho-consultivo": "",
 "unidade-conservacao": ""
@@ -17239,6 +18078,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa servidor para acompanhar e fiscalizar a locação do imóvel do Escritório Regional do IAP em Irati.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fiscalização de contrato de locação do IAP em Irati",
 "temas": {}
 },
 {
@@ -17251,6 +18091,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixa o defeso da piracema nas águas de domínio estadual e disciplina exceções e tamanhos mínimos de captura.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defeso da piracema e tamanhos mínimos de captura",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -17266,6 +18107,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir queimadas e uso de fogo, mesmo que controlado, em todo o território paranaense.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de queimadas e uso do fogo",
 "temas": {
 "incendio-florestal": "",
 "queima-ceu-aberto": ""
@@ -17281,6 +18123,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o zoneamento ambiental e define critérios de licenciamento no entorno do reservatório da UHE Taquaruçu.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Taquaruçu",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
@@ -17298,6 +18141,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a interdição da indústria Carti Fios Ltda.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de interdição de indústria",
 "temas": {
 "fiscalizacao": ""
 }
@@ -17312,6 +18156,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibe a venda de qualquer tipo de produtos e serviços, sem a regulamentação do IAP, a turistas nos espaços públicos da Ilha do Mel/Paranaguá.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Comércio e serviços na Ilha do Mel",
 "temas": {}
 },
 {
@@ -17324,6 +18169,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe, em qualquer época do ano, a captura, a manutenção em cativeiro, o transporte, o beneficiamento, a industrialização e o armazenamento de fêmeas de qualquer tamanho e dos machos cuja largura ...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proteção do caranguejo-uçá",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -17339,6 +18185,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa chefia temporária do Escritório Regional de Umuarama.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Chefia do Escritório Regional de Umuarama",
 "temas": {}
 },
 {
@@ -17351,6 +18198,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece Comissão para realização de procedimentos de seleção para compras na modalidade “shopping” para aquisições do Projeto Paraná Biodiversidade.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compras do Projeto Paraná Biodiversidade",
 "temas": {
 "biodiversidade": ""
 }
@@ -17365,6 +18213,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cancela autorizações ambientais identificadas por número e protocolo no art. 1º.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cancelamento de autorizações ambientais",
 "temas": {
 "autorizacao-ambiental": ""
 }
@@ -17379,6 +18228,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Câmara Técnica Florestal e adota outras providencias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara Técnica Florestal",
 "temas": {
 "autorizacao-florestal": "",
 "supressao-vegetacao": ""
@@ -17394,6 +18244,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a proibição de queimadas e de uso de fogo, mesmo que controlado, em todo o território paranaense.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de queimadas e uso do fogo",
 "temas": {
 "cana-de-acucar": "",
 "incendio-florestal": "",
@@ -17410,6 +18261,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe a pesca com redes na Baía de Guaratuba e estabelece exceção para a pesca profissional de caceio.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -17424,6 +18276,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer o Conselho Consultivo do Parque Estadual Mata São Francisco.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselho Consultivo do Parque Estadual Mata São Francisco",
 "temas": {
 "conselho-consultivo": "",
 "unidade-conservacao": ""
@@ -17439,6 +18292,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para exigências de medidas mitigadoras, compensação ambiental por impactos de empreendimentos impactantes e compensação ambiental por utilização de recursos ambientais.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "compensacao-ambiental": "",
 "licenciamento-ambiental": ""
@@ -17454,6 +18308,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece condicionantes para autorização de destinação de risiduos solidos na região de Curitiba",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Destinação de resíduos sólidos na região de Curitiba",
 "temas": {
 "aterro-sanitario": "",
 "residuo-solido-urbano": ""
@@ -17469,6 +18324,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Unidades de Transbordo de Resíduos Sólidos Urbanos Não Perigosos.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "destinacao-final": "",
 "licenca-instalacao": "",
@@ -17494,6 +18350,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o encaminhamento de boletins de ocorrência de dano ambiental segundo a competência dos órgãos ambientais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Encaminhamento de boletins de ocorrência ambiental",
 "temas": {
 "fiscalizacao": ""
 }
@@ -17508,6 +18365,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para corte de vegetação nativa em estágio inicial de regeneração e corte isolado de árvores nativas em imóveis rurais do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corte de vegetação inicial e de árvores nativas isoladas",
 "temas": {
 "autorizacao-florestal": "",
 "supressao-vegetacao": ""
@@ -17523,6 +18381,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para participação e representação em reuniões, seminários e eventos de discussões de temas afetos às políticas gerais do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Representação do IAP em eventos",
 "temas": {}
 },
 {
@@ -17535,6 +18394,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios para produção e transporte de cavacos de origem vegetal por Empresas de Geração, Transmissão e Distribuição de Energia.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Produção e transporte de cavacos por empresas de energia",
 "temas": {
 "autorizacao-florestal": ""
 }
@@ -17549,6 +18409,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Interdita a empresa CENTRO NORTE SOLUÇÕES AMBIENTAIS LTDA, situada no município de Jardim Alegre/PR.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "interdicao": ""
 }
@@ -17563,6 +18424,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe a pesca com redes na Baía de Guaratuba e estabelece exceção para a pesca profissional de caceio.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Pesca com redes na Baía de Guaratuba",
 "temas": {
 "pesca": ""
 }
@@ -17577,6 +18439,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixa o defeso da piracema de 1º de novembro de 2008 a 28 de fevereiro de 2009 nas águas de domínio estadual e disciplina as exceções.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defeso da piracema 2008/2009",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -17592,6 +18455,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa a Câmara Técnica Multidisciplinar para analisar processos de licenciamento ambiental do litoral do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": "",
 "supressao-vegetacao": ""
@@ -17607,6 +18471,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Normatiza o processo de eliminação e controle de espécies vegetais exóticas invasoras em Unidades de Conservação de Proteção Integral sob administração do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle de plantas exóticas invasoras em unidades de conservação",
 "temas": {
 "especie-exotica": "",
 "unidade-conservacao": ""
@@ -17622,6 +18487,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Licença ou Autorização Ambiental, atinentes as obras de LICENCIAMENTO ESTRATÉGICO, sujeitas a EIA / RIMA necessitam de análise e apreciação da Procuradoria Jurídica do IAP .",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Análise jurídica do licenciamento estratégico",
 "temas": {
 "estudo-impacto-ambiental": "",
 "licenciamento-ambiental": ""
@@ -17637,6 +18503,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para corte de vegetação nativa em Estágio Inicial de Regeneração, Corte Isolado de Árvores Nativas e Aproveitamento de Material Lenhoso em Ambientes Florestais e Agropastoris nos imóveis rurais do Estado do Paraná",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corte de vegetação inicial e de árvores nativas isoladas",
 "temas": {
 "autorizacao-florestal": "",
 "especie-ameacada": "",
@@ -17654,6 +18521,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o treinamento e cadastro de filiados do CREA-PR visando habilitação junto ao IAP/SISLEG, na forma do TERMO DE COOPERAÇÃO TÉCNICA em vigor.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro de profissionais do CREA no SISLEG",
 "temas": {
 "reserva-legal": ""
 }
@@ -17668,6 +18536,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas e procedimentos administrativos a serem observados para inscrição em Dívida Ativa e Cobrança Judicial dos créditos do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Dívida ativa e cobrança judicial do IAP",
 "temas": {
 "divida-ativa": "",
 "multa": ""
@@ -17683,6 +18552,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Chavantes.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
@@ -17699,6 +18569,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a concessão de Autorizações Florestais para Plano de Manejo Florestal em Regime de Rendimento Sustentado, Corte Raso em áreas superiores a 10 hectares, Corte Isolado em Ambientes Florestais e Ambientes Agropastoris conforme Art. 7º da Portaria nº 193/06, de 27/10/2006, Informação de Corte de Manejo de Bracatinga (Formulário D1) em áreas acima de 10 hectares por ano e outras autorizações;",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-florestal": "",
 "manejo-florestal": "",
@@ -17715,6 +18586,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende autorizações de transporte de resíduos e anula licenças relacionadas à área de ampliação da Essencis.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de autorizações para transporte de resíduos",
 "temas": {
 "transporte-residuos": ""
 }
@@ -17729,6 +18601,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina o licenciamento do armazenamento temporário e do transporte de BHC e de outros agrotóxicos proibidos no âmbito do termo de cooperação.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Armazenamento e transporte de BHC e agrotóxicos proibidos",
 "temas": {
 "agrotoxico": "",
 "armazenamento-temporario": "",
@@ -17746,6 +18619,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os procedimentos administrativos para o Manejo da Bracatinga (Mimosa scabrella) na Região de ocorrência da espécie no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manejo da bracatinga",
 "temas": {
 "autorizacao-florestal": "",
 "manejo-florestal": ""
@@ -17761,6 +18635,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa chefia temporária do Escritório Regional de Cianorte.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Chefia do Escritório Regional de Cianorte",
 "temas": {}
 },
 {
@@ -17773,6 +18648,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera Portaria IAP nº 132/2000, que designa e constitui Comissão para revisão e elaboração de Normas do Licenciamento Ambiental do IAP, considerando o Memorando nº 198/2000/DIRAM.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Comissão de normas do licenciamento ambiental",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -17787,6 +18663,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Torna sem efeito a Portaria IAP n° 029, de 13 de fevereiro de 1995.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Anulação de licença especial de servidor",
 "temas": {}
 },
 {
@@ -17799,6 +18676,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a concessão de Autorizações Florestais para Plano de Manejo Florestal em Regime de Rendimento Sustentado, Corte Raso em áreas superiores a 10 hectares, Corte Isolado em Ambientes Florestais e Ambientes Agropastoris conforme Art. 7º da Portaria nº 193/06, de 26/10/2006, Informação de Corte de Manejo de Bracatinga (Formulário D1) em áreas acima de 10 hectares por ano e outras autorizações; e, revoga a Portaria IAP nº 097/06.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorizações florestais de manejo e corte",
 "temas": {
 "autorizacao-florestal": "",
 "manejo-florestal": "",
@@ -17815,6 +18693,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Referente necessidade disciplinar de venda, doação e transferência de mudas e sementes florestais nativas dos viveiros do IAP",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Venda e doação de mudas e sementes nativas",
 "temas": {
 "semente": "",
 "viveiro": ""
@@ -17830,6 +18709,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE de Salto Caxias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Salto Caxias",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
@@ -17846,6 +18726,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina a proibição de expedição de licenciamentos para serrarias móveis.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -17860,6 +18741,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Vincula a Coordenadoria Estadual de Acidentes Ambientais ao Departamento de Fiscalização Ambiental do IAP e determina a atualização de seus procedimentos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atendimento a acidentes ambientais",
 "temas": {
 "fiscalizacao": ""
 }
@@ -17874,6 +18756,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui grupo de trabalho para analisar o plano de conservação e uso do entorno do reservatório da UHE Governador Pedro Viriato Parigot de Souza.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Entorno do reservatório da UHE Parigot de Souza",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": ""
@@ -17889,6 +18772,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a utilização da Informação de Corte com Declaração de Origem, Formulário D para corte de essência florestal nativa, por prazo indeterminado.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão da informação de corte de nativas",
 "temas": {
 "autorizacao-florestal": ""
 }
@@ -17903,6 +18787,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe banho e pesca em 19 locais considerados impróprios no Boletim de Balneabilidade nº 005 de 2002/2003.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de banho e pesca em locais impróprios",
 "temas": {
 "balneabilidade": "",
 "pesca": ""
@@ -17918,6 +18803,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Plano de Manejo da Unidade de Conservação denominada Parque Estadual de Campinhos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo do Parque Estadual de Campinhos",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -17933,6 +18819,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Normatiza o gerenciamento do Setor de Recepção e trâmite administrativo dos processos nos Escritórios Regionais do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Recepção e trâmite de processos nos escritórios regionais",
 "temas": {
 "processo-administrativo": ""
 }
@@ -17947,6 +18834,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixa o período de defeso da piracema nas águas de domínio estadual e disciplina a pesca e suas exceções.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defeso da piracema",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -17962,6 +18850,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Revoga Portaria IAP nº 169, de 13 de agosto de 2004 e proíbe por tempo indeterminado uso da água do Rio São João",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "abastecimento": "",
 "acidente-ambiental": "",
@@ -17981,6 +18870,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixa o defeso da piracema de 1º de novembro de 2006 a 28 de fevereiro de 2007 nos rios de domínio estadual.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defeso da piracema 2006/2007",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -17996,6 +18886,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios para exigência e emissão de autorizações ambientais para as atividades de Gerenciamento de Resíduos Sólidos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorização ambiental para gerenciamento de resíduos",
 "temas": {
 "autorizacao-ambiental": "",
 "residuo-solido": ""
@@ -18011,6 +18902,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos de monitoramento e fiscalização ambiental do tratamento e da destinação final de resíduos sólidos urbanos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Monitoramento da destinação de resíduos urbanos",
 "temas": {
 "fiscalizacao": "",
 "residuo-solido-urbano": ""
@@ -18026,6 +18918,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designar os servidores abaixo relacionados para comporem a Câmara Técnica Multidisciplinar CTM.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara Técnica Multidisciplinar do IAP",
 "temas": {
 "autorizacao-florestal": "",
 "licenciamento-ambiental": ""
@@ -18041,6 +18934,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Exige anuência da Secretaria de Estado de Cultura no licenciamento de empreendimentos que afetem bens tombados, em processo de tombamento ou seu entorno.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Anuência da Cultura para empreendimentos em bens tombados",
 "temas": {
 "anuencia": "",
 "licenciamento-ambiental": "",
@@ -18057,6 +18951,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas para a pesca durante o defeso da piracema nas águas de domínio estadual.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defeso da piracema",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -18072,6 +18967,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui Sistema de Manutenção, Recuperação e Proteção da Reserva Legal e Áreas de Preservação Permanente que passa a ser denominado SISLEG.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "app": "",
 "reserva-legal": ""
@@ -18087,6 +18983,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o encaminhamento de processos administrativos de empreendimentos estratégicos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Processos de empreendimentos estratégicos",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -18101,6 +18998,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autoriza a destinação final de residuos solidos em Ponta Grossa.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Destinação de resíduos sólidos em Ponta Grossa",
 "temas": {
 "aterro-sanitario": "",
 "residuo-solido-urbano": ""
@@ -18116,6 +19014,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixa o defeso da piracema de 1º de novembro de 2009 a 28 de fevereiro de 2010 na rede hidrográfica de domínio estadual.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defeso da piracema 2009/2010",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -18131,6 +19030,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios para o licenciamento ambiental das atividades de movimentação, transporte e armazenamento temporário de resíduos de BHC e de outros agrotóxicos proibidos por lei no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Armazenamento e transporte de BHC e agrotóxicos proibidos",
 "temas": {
 "agrotoxico": "",
 "armazenamento-temporario": "",
@@ -18147,6 +19047,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Submete à deliberação da Presidência do IAP o licenciamento ambiental na área do litoral delimitada pelo decreto citado.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento no litoral sob decisão da presidência do IAP",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -18161,6 +19062,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o processo administrativo de apuração de infrações administrativas ambientais no âmbito do Instituto Ambiental do Paraná e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "fiscalizacao": "",
 "multa": "",
@@ -18177,6 +19079,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios de compensação pela supressão florestal nos termos do art. 17 da Lei da Mata Atlântica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compensação florestal na Mata Atlântica",
 "temas": {
 "autorizacao-florestal": "",
 "compensacao": "",
@@ -18195,6 +19098,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Manejo da Escarpa Devoniana.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo da APA da Escarpa Devoniana",
 "temas": {
 "apa": "",
 "plano-manejo": ""
@@ -18210,6 +19114,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui procedimentos para a aplicação da conversão de multa administrativa imposta antes da entrada em vigor da Portaria nº 210/2008 em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, a ser formalizada mediante celebração de Termo de Compromisso, e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "conversao-multa": "",
 "multa": ""
@@ -18225,6 +19130,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autoriza excepcionalmente a destinação final de resíduos sólidos urbanos gerados no Município de Maringá, sob as condições que estabelece.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Destinação de resíduos urbanos de Maringá",
 "temas": {
 "aterro-sanitario": "",
 "residuo-solido-urbano": ""
@@ -18240,6 +19146,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas e define os locais, formas e quantidades de captura de peixes oriundos da pesca amadora e profissional nas bacias hidrográficas dos Rios Paraná, Paranapanema, Iguaçu e seus afluentes.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -18254,6 +19161,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a entrada de materiais de construção na Ilha do Mel.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Materiais de construção na Ilha do Mel",
 "temas": {}
 },
 {
@@ -18266,6 +19174,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui e designa Comissão de Controle de Legalidade da Inscrição em Dívida Ativa e revoga Portaria IAP nº 057/2004",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle de legalidade da dívida ativa",
 "temas": {
 "divida-ativa": ""
 }
@@ -18280,6 +19189,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui os Colegiados de Julgamento de Infrações Administrativas Ambientais, a Câmara de Avaliação de Projetos e Planos de Aplicação de Conversão de Multa e dá outras providências",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "auto-infracao": "",
 "conversao-multa": "",
@@ -18297,6 +19207,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Alterar a distribuição das atividades entre as Diretorias do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atividades das diretorias do IAP",
 "temas": {
 "fiscalizacao": "",
 "licenciamento-ambiental": ""
@@ -18312,6 +19223,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas e define os locais, formas e quantidades de captura de peixes oriundos da pesca amadora e profissional na bacia hidrográfica do rio Ivaí.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -18326,6 +19238,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios para emissão de Autorizações Ambientais para o Gerenciamento de Resíduos Sólidos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorização ambiental para gerenciamento de resíduos",
 "temas": {
 "autorizacao-ambiental": "",
 "residuo-solido": "",
@@ -18387,6 +19300,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Altera os prazos para a realização de Auditoria Ambiental Compulsória, definidos na Portaria IAP nº 100/2005, de 16 de junho de 2005, exclusivamente para as empresas e empreendimentos sucroalcoleiros, em virtude de Mandato de Segurança.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prazos de auditoria ambiental para o setor sucroalcooleiro",
 "temas": {
 "auditoria": ""
 }
@@ -18401,6 +19315,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui planos de manejo de unidades de conservação estaduais, entre elas os parques do Guartelá, das Lauráceas, do Cerrado, do Monge e do Rio Guarani.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Planos de manejo de parques estaduais",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -18416,6 +19331,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a protocolização e a análise de solicitações de licença prévia para pequenas centrais hidrelétricas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licença prévia de pequenas centrais hidrelétricas",
 "temas": {
 "licenca-previa": "",
 "licenciamento-ambiental": ""
@@ -18431,6 +19347,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixa o período de 01 de novembro de 2004 a 28 de fevereiro de 2005 o defeso da piracema nos rios de Domínio do Estado",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defeso da piracema 2004/2005",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -18446,6 +19363,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir o exercício da pesca com o emprego de redes de quaisquer tipos, na baía de Guaratuba, no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de pesca com redes na Baía de Guaratuba",
 "temas": {
 "pesca": ""
 }
@@ -18460,6 +19378,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece o Conselho Consultivo da Unidade de Conservação Estadual Estação Ecológica do Caiuá, Municipio de Diamante do Norte",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselho Consultivo da Estação Ecológica do Caiuá",
 "temas": {
 "conselho-consultivo": "",
 "unidade-conservacao": ""
@@ -18475,6 +19394,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Baixa normas para exercício da pesca profissional em águas do território paranaense",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -18489,6 +19409,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixar o período da piracema ano de 2010/2011",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defeso da piracema 2010/2011",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -18504,6 +19425,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Baixar as normas para exercício da pesca profissional e amoadora em águas do território paranaense.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -18518,6 +19440,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os procedimentos administrativos para a Substituição de Florestas Homogêneas com Espécies Exóticas por Florestas Heterogêneas com Espécies Nativas em Áreas de Preservação Permanente.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Substituição de florestas exóticas por nativas em APP",
 "temas": {
 "app": "",
 "autorizacao-ambiental": "",
@@ -18535,6 +19458,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Complementa a Portaria IAP nº 225/2011 com quadro de exigências de publicação e certidão em áreas urbanas e rurais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Exigências de publicação para autorizações florestais",
 "temas": {
 "area-urbana": "",
 "autorizacao-florestal": "",
@@ -18551,6 +19475,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designar o servidor ERIBERTO ANSELMO KAGHOFER",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -18563,6 +19488,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Programa de Voluntariado em Unidades de Conservação do Instituto Ambiental do Paraná - IAP",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Voluntariado em unidades de conservação",
 "temas": {
 "unidade-conservacao": "",
 "voluntariado": ""
@@ -18578,6 +19504,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios para exigência e emissão de Autorizações Ambientais para as Atividades de Gerenciamento de Resíduos Sólidos.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -18590,6 +19517,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a concessão de autorizações florestais para supressão de vegetação – corte raso solicitadas ao IAP relacionadas ou não a atividades e empreendimentos licenciados pelo IAP.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "anuencia": "",
 "autorizacao-florestal": "",
@@ -18609,6 +19537,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Ref. as autorizações florestais, nas modalidades de cortes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Documentação para autorizações de corte florestal",
 "temas": {
 "area-urbana": "",
 "autorizacao-florestal": "",
@@ -18625,6 +19554,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecem critérios para exigências de medidas compensatórias por impactos de empreendimentos impactantes e compensação ambiental por utilização de recursos ambientais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Medidas compensatórias por impactos ambientais",
 "temas": {
 "compensacao-ambiental": "",
 "licenciamento-ambiental": ""
@@ -18640,6 +19570,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende por seis meses a cobrança de compensação ambiental e cria grupo de trabalho para propor regulamentação estadual.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão da cobrança de compensação ambiental",
 "temas": {
 "compensacao": "",
 "impacto-ambiental": "",
@@ -18657,6 +19588,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o zoneamento ambiental da área de entorno do reservatório de Rosana, aprovado pela Portaria IAP nº 80/2005.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Rosana",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
@@ -18673,6 +19605,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui grupo de trabalho para revisar e atualizar o Manual de Fiscalização do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Revisão do Manual de Fiscalização Ambiental",
 "temas": {
 "fiscalizacao": ""
 }
@@ -18687,6 +19620,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe a entrada de Animais Domésticos, no imóvel Ilha do Mel, a fim de controlar problemas relacionados a Zoonóses",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Animais domésticos na Ilha do Mel",
 "temas": {
 "fauna": ""
 }
@@ -18701,6 +19635,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece exceções à Resolução SEMA nº 57/2008 para a destinação de pneumáticos inservíveis.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Destinação de pneus inservíveis",
 "temas": {
 "pneu": "",
 "residuo-solido": ""
@@ -18716,6 +19651,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer a taxa ambiental para desarquivamento de processos de licenciamento ambiental",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Taxa de desarquivamento de processos de licenciamento",
 "temas": {
 "licenciamento-ambiental": "",
 "taxa-ambiental": ""
@@ -18731,6 +19667,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Zoneamento Ambiental e define normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Chavantes",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
@@ -18749,6 +19686,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina o reconhecimento de Reserva Particular do Patrimônio Natural – RPPN no Estado do Paraná (ementa do conversor; a Portaria não tem ementa própria).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reserva Particular do Patrimônio Natural no Paraná",
 "temas": {
 "assentamento": "",
 "averbacao": "",
@@ -18777,6 +19715,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova os mecanismos de operacionalização aplicáveis ao SISLEG, no âmbito do IAP, para o Estado do Paraná e, revoga as Portarias IAP nº 100, de 26 de julho de 1999, nº 207, de 29 de novembro de 2002, nº 054, de 17 de abril de 2003, nº 128, de 14 de agosto de 2003 e nº 135, de 27 de agosto de 2003.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Operacionalização do SISLEG",
 "temas": {
 "app": "",
 "reserva-legal": "",
@@ -18793,6 +19732,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir por tempo indeterminado, o banho, qualquer atividade de pesca, e outras atividades em toda a área do Reservatório da Usina Hidrelétrica de Foz do Arei",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de banho e pesca no reservatório de Foz do Areia",
 "temas": {
 "balneabilidade": "",
 "cianobacteria": "",
@@ -18809,6 +19749,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir a entrada de animais domésticos não cadastrados, na Ilha do Mel.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Animais domésticos na Ilha do Mel",
 "temas": {
 "fauna": ""
 }
@@ -18823,6 +19764,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar a Revisão do Plano de Manejo da Estação Ecologica do Caiua",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo da Estação Ecológica do Caiuá",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -18838,6 +19780,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a dispensa de Autorização Ambiental para o uso agrícola de resíduos gerados pelas usinas de beneficiamento de cana-de-açúcar para produção de etanol, açúcar e energia elétrica e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso agrícola de resíduos de usinas de cana-de-açúcar",
 "temas": {
 "autorizacao-ambiental": "",
 "cana-de-acucar": ""
@@ -18853,6 +19796,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "PORTARIA GABINETE",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "estudo-impacto-ambiental": "",
 "licenciamento-ambiental": "",
@@ -18869,6 +19813,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina o encaminhamento de cópias de solicitações e respostas à Diretoria Jurídica e disciplina o controle do atendimento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle jurídico de solicitações ao IAP",
 "temas": {
 "processo-administrativo": ""
 }
@@ -18883,6 +19828,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios, prazos e procedimentos para a impermeabilização das lagoas de armazenamento e canais mestres ou primários para transporte da vinhaça, gerada pelas usinas de beneficiamento de cana-de-açúcar para produção de etanol, açúcar e energia elétrica no Estado do Paraná e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Impermeabilização de lagoas e canais de vinhaça",
 "temas": {
 "cana-de-acucar": "",
 "vinhaca": "",
@@ -18900,6 +19846,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina que nenhuma Licença ou Autorização Ambiental, de obras de significativos Impactos Ambientais, sejam emitidas sem análise e apreciação da Procuradoria Jurídica (sede Curitiba).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Análise jurídica de obras de significativo impacto",
 "temas": {
 "estudo-impacto-ambiental": "",
 "licenciamento-ambiental": ""
@@ -18915,6 +19862,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Redefine zona de amortecimento do Parque Estadual Lago Azul",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zona de amortecimento do Parque Estadual Lago Azul",
 "temas": {
 "unidade-conservacao": "",
 "zona-amortecimento": ""
@@ -18930,6 +19878,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Programa de Voluntariado em Unidades de Conservação do Instituto Ambiental do Paraná – IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Voluntariado em unidades de conservação",
 "temas": {
 "unidade-conservacao": "",
 "voluntariado": ""
@@ -18945,6 +19894,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Portaria de pesca - piracema",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -18960,6 +19910,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Grupo de Trabalho em Cavernas para apoiar o licenciamento e revoga a Portaria IAP nº 186/2013.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -18974,6 +19925,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Documentação complementar para requerimento de Dispensa do Licenciamento Ambiental Estadual – DLAE (ementa descritiva do conversor).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Documentação para dispensa de licenciamento",
 "temas": {
 "dispensa": "",
 "licenciamento-ambiental": ""
@@ -18989,6 +19941,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Retifica a Portaria IAP nº 206/2015 quanto ao requerente e à composição da equipe.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Errata de portaria sobre análise de licenciamento",
 "temas": {}
 },
 {
@@ -19001,6 +19954,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece índices de conversão dos volumes de matéria-prima florestal de palmáceas para lançamento de débitos em árvores.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conversão de volume de palmáceas em árvores",
 "temas": {
 "reposicao-florestal": "",
 "serflor": ""
@@ -19016,6 +19970,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe banho e pesca em toda a àrea do Reservatório da Usina Hidrelétrica de Foz do Areia.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de banho e pesca no reservatório de Foz do Areia",
 "temas": {
 "balneabilidade": "",
 "pesca": ""
@@ -19031,6 +19986,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Torna sem efeito a Portaria IAP nº 222/2015.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Anulação de portaria e designação de servidora",
 "temas": {}
 },
 {
@@ -19043,6 +19999,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Lacre de Controle de Qualidade Ambiental para controle da origem do palmito comercializado in natura.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-florestal": "",
 "serflor": ""
@@ -19058,6 +20015,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Manual de Fiscalização ambiental - versão 2011",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manual de Fiscalização Ambiental",
 "temas": {
 "fiscalizacao": ""
 }
@@ -19072,6 +20030,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a LO 2737 - Calcário Calponta Ltda - Municipio de Ponta Grossa",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de licença de mineração de calcário",
 "temas": {
 "licenca-operacao": ""
 }
@@ -19086,6 +20045,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Definir orientações técnico-jurídicas para os procedimentos do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Orientações para licenciamento até a implantação do CAR",
 "temas": {
 "app": "",
 "licenciamento-ambiental": "",
@@ -19103,6 +20063,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina o licenciamento do acondicionamento, da movimentação, do transporte e do armazenamento temporário de BHC e de outros agrotóxicos proibidos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Armazenamento e transporte de BHC e agrotóxicos proibidos",
 "temas": {
 "agrotoxico": "",
 "armazenamento-temporario": "",
@@ -19119,6 +20080,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibição da pesca no Rio Piquiri.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de pesca no Rio Piquiri",
 "temas": {
 "pesca": ""
 }
@@ -19133,6 +20095,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios para armazenamento de fertilizantes na área dos Portos organizados do Paraná, abrangendo os municípios de Paranaguá e Antonina.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Armazenamento de fertilizantes em áreas portuárias",
 "temas": {
 "fertilizante": "",
 "licenciamento-ambiental": ""
@@ -19148,6 +20111,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe que o detentor de Plano de Manejo Florestal terá adiantamento do crédito de árvore relativo à reposição florestal obrigatória e institui formulário S.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Crédito de reposição por plano de manejo florestal",
 "temas": {
 "manejo-florestal": "",
 "reposicao-florestal": "",
@@ -19164,6 +20128,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os procedimentos administrativos para o Corte de espécies nativas plantadas com recursos próprios.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corte de espécies nativas plantadas",
 "temas": {
 "autorizacao-florestal": "",
 "condicionante": "",
@@ -19187,6 +20152,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova e estabelece os critérios e exigências para a apresentação da DECLARAÇÃO DE CARGA POLUIDORA, através do SISTEMA DE AUTOMONITORAMENTO de Atividades Poluidoras no Paraná e determina seu cumprimento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Declaração de carga poluidora",
 "temas": {
 "automonitoramento": "",
 "carga-poluidora": "",
@@ -19209,6 +20175,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Reestrutura a Comissão de Controle de Legalidade da Inscrição em Dívida Ativa.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle de legalidade da dívida ativa",
 "temas": {
 "divida-ativa": ""
 }
@@ -19223,6 +20190,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determinar que todos os Autos e Multas oriundas de Infrações Ambientais serão pagos através de Guia de Recolhimento Bancário.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Pagamento de multas ambientais",
 "temas": {
 "divida-ativa": "",
 "multa": ""
@@ -19238,6 +20206,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre utilização dos selos de transporte de matéria prima de origem florestal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Selos de transporte de matéria-prima florestal",
 "temas": {
 "materia-prima-florestal": "",
 "reposicao-florestal": ""
@@ -19253,6 +20222,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ESTABELECE OS PROCEDIMENTOS PARA LICENCIAMENTO AMBIENTAL EM PROJETOS DE AQÜICULTURA EM SISTEMAS DE PRODUÇÃO EM TANQUES-REDE QUE UTILIZEM OS ESPAÇOS FÍSICOS DE CORPOS DE ÁGUAS CONTINENTAIS NO ESTADO DO PARANÁ.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de aquicultura em tanques-rede",
 "temas": {
 "aquicultura": "",
 "licenciamento-ambiental": "",
@@ -19269,6 +20239,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o procedimento denominado ORDEM DE DÉBITO, a ser efetivado através do formulário P, destinado a efetivar o cumprimento da reposição florestal obrigatória determinada pelo Decreto Estadual ...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ordem de débito da reposição florestal",
 "temas": {
 "reposicao-florestal": "",
 "serflor": ""
@@ -19284,6 +20255,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova e estabelece os critérios e exigências para a apresentação do AUTOMONITORAMENTO AMBIENTAL DE ATERROS SANITÁRIOS no Paraná e determina seu cumprimento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Automonitoramento de aterros sanitários",
 "temas": {
 "aterro-sanitario": "",
 "automonitoramento": ""
@@ -19299,6 +20271,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova e determina o cumprimento da Instrução Normativa 003/2006 – DIRAM/IAP, que estabelece critérios, procedimentos, trâmite administrativo, níveis de competência e premissas para o licenciamento ambiental de empreendimentos de serviços de saúde (ementa do conversor, montada com o art. 1º e a ementa da IN; a Portaria não tem ementa própria).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de serviços de saúde",
 "temas": {
 "automonitoramento": "",
 "casos-omissos": "",
@@ -19343,6 +20316,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define os documentos, projetos e estudos ambientais, exigidos nas etapas de licenciamento ambiental de aterros sanitários no Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "anexo-pendente": "anexo1",
 "aterro-sanitario": "",
@@ -19378,6 +20352,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designar os servidores abaixo, sob a coordenação do primeiro, para compor Comissão Técnica Multidisciplinar com objetivo de análise do Estudo e respectivo Relatório de Impacto Ambiental-EIA/RIMA",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "estudo-impacto-ambiental": "",
 "licenciamento-ambiental": "",
@@ -19394,6 +20369,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria, organiza e atualiza o Cadastro Estadual de Unidades de Conservação e Áreas Protegidas (CEUC); define conceitos, parâmetros e procedimentos para o cálculo dos Coeficientes de Conservação da Biodiversidade e dos Índices Ambientais dos Municípios por Unidades de Conservação, bem como fixa procedimentos para publicação, democratização de informações, planejamento, gestão, avaliação e capacitação, normatizando o cumprimento das Leis Complementares Estadual nº 059/91 e nº 067/93.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "icms-ecologico": "",
 "unidade-conservacao": "",
@@ -19412,6 +20388,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspender a emissão de autorizações ambientais na regional de Pato Branco",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de autorizações florestais em Pato Branco",
 "temas": {
 "autorizacao-ambiental": ""
 }
@@ -19426,6 +20403,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para a obtenção do Certificado de Cadastramento de Laboratório de Ensaios Ambientais - CCL.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastramento de laboratórios de ensaios ambientais",
 "temas": {
 "laboratorio": ""
 }
@@ -19440,6 +20418,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece regras para doação de mudas produzidas nos viveiros florestais do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Doação de mudas dos viveiros do IAP",
 "temas": {
 "semente": "",
 "viveiro": ""
@@ -19455,6 +20434,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa gerentes para as unidades de conservação administradas pelo IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Gerentes das unidades de conservação",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -19469,6 +20449,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determinar a criação da Câmara Técnica.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -19483,6 +20464,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a emissão de LI e LO para PCH pelo IAP.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -19497,6 +20479,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios para armazenamento de fertilizantes na área dos Portos organizados do Paraná, abrangendo os municípios de Paranaguá e Antonina.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Armazenamento de fertilizantes em áreas portuárias",
 "temas": {
 "fertilizante": "",
 "licenciamento-ambiental": ""
@@ -19512,6 +20495,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir por tempo indeterminado, o banho, qualquer modalidade de pesca, e outras atividades de contato direto da água com o corpo, em toda a área do Reservatório de Alagados.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de banho e pesca no reservatório de Alagados",
 "temas": {
 "balneabilidade": "",
 "pesca": ""
@@ -19527,6 +20511,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre licenciamento ambiental, estabelece condições e procedimentos e dá outras providências, para empreendimentos de que fazem uso e manejo de fauna silvestre nativa e exótica em cativeiro.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento do manejo de fauna em cativeiro",
 "temas": {
 "fauna": "",
 "licenciamento-ambiental": ""
@@ -19542,6 +20527,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para licenciamento ambiental em Projetos de Maricultura – Aqüicultura, nas diversas modalidades de cultivo que utilizem águas Marinhas e Estuarinas de Domínio do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de maricultura",
 "temas": {
 "licenciamento-ambiental": "",
 "maricultura": ""
@@ -19557,6 +20543,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para a exploração de árvores de crescimento espontâneo ocorrentes em áreas de plantios florestais de exóticas com aproveitamento para produção de cavaco e dá outras providencias",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aproveitamento de árvores espontâneas em plantios de exóticas",
 "temas": {
 "plantio-florestal": ""
 }
@@ -19571,6 +20558,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer a doação das mudas produzidas pelo IAP.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "educacao-ambiental": "",
 "restauracao-ecologica": "",
@@ -19588,6 +20576,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina as atribuições das diretorias e chefias regionais nos processos de licenciamento ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atribuições no processo de licenciamento",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -19602,6 +20591,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispensa do licenciamento ambiental estadual as atividades listadas no art. 1º (ementa descritiva do conversor).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atividades dispensadas de licenciamento",
 "temas": {}
 },
 {
@@ -19614,6 +20604,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "PORTARIA GABINETE",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "apa": "",
 "conselho-consultivo": "",
@@ -19630,6 +20621,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta os horários e as condições de emissão sonora na Ilha do Mel.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissão sonora na Ilha do Mel",
 "temas": {
 "poluicao-sonora": ""
 }
@@ -19644,6 +20636,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre concessão de Licenciamento Ambiental de Loteamentos e Condomínios nas áreas de entorno de Reservatórios de Hidrelétricas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Loteamentos no entorno de reservatórios",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": ""
@@ -19659,6 +20652,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Empreendimentos de Avicultura.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "avicultura": "",
 "licenciamento-ambiental": ""
@@ -19674,6 +20668,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Selo Amigo da Fauna, e estabelece seus critérios de recebimento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Selo Amigo da Fauna",
 "temas": {
 "fauna": ""
 }
@@ -19688,6 +20683,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a Reserva Legal de imóveis rurais inseridos em perímetro urbano ou de expansão urbana.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reserva Legal em perímetro urbano",
 "temas": {
 "area-verde-urbana": "",
 "expansao-urbana": "",
@@ -19704,6 +20700,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Plano de Manejo do Parque Estadual da Ilha do Mel e o Plano de Manejo da Estação Ecológica da Ilha do Mel",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Planos de manejo das unidades da Ilha do Mel",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -19719,6 +20716,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Manejo do Parque Estadual Lago Azul.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo do Parque Estadual Lago Azul",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -19734,6 +20732,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Também são considerados faxinalenses aqueles que vivem em criadouros comunitários, segundo as mesmas características do sistema Faxinal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reconhecimento de faxinalenses",
 "temas": {
 "faxinal": ""
 }
@@ -19748,6 +20747,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a autorização de consumo de bebidas alcoólicas e os horários de funcionamento em unidades de conservação.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Bebidas alcoólicas em unidades de conservação",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -19762,6 +20762,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Cadastro Voluntário de Consultores Ambientais e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro voluntário de consultores ambientais",
 "temas": {
 "estudo-ambiental": "",
 "responsavel-tecnico": ""
@@ -19777,6 +20778,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Permitir à partir da data de publicação desta Portaria, a emissão de Licença de Operação e renovação de Licença de Operação.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "armazenamento-temporario": "",
 "licenciamento-ambiental": "",
@@ -19793,6 +20795,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o LCQA IN NATURA Lacre de Controle de Qualidade Ambiental destinado a garantir a origem legal do Palmito e revoga Portaria IAP nº 245/98.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Lacre de origem do palmito",
 "temas": {
 "reposicao-florestal": "",
 "serflor": ""
@@ -19808,6 +20811,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios de composição e qualificação das equipes responsáveis por EPIA e RIMA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Equipes responsáveis por EIA/RIMA",
 "temas": {
 "estudo-impacto-ambiental": "",
 "licenciamento-ambiental": "",
@@ -19824,6 +20828,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Para a emissão de declaração/informação deverá ser protocolado requerimento junto aos setores de protocolo do IAP",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissão de declarações e informações pelo IAP",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -19838,6 +20843,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Atualiza o cadastramento de turistas, visitantes e usuários da Ilha do Mel e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro de visitantes da Ilha do Mel",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -19852,6 +20858,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a manifestação técnica, jurídica e/ou administrativa do IAP nos casos de ligações de energia elétrica, água e esgotos domiciliares em áreas urbanas municipais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ligações de energia, água e esgoto em áreas urbanas",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -19866,6 +20873,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define critérios administrativos para o licenciamento ambiental de atividades de mineração no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de mineração",
 "temas": {
 "infracao-ambiental": "",
 "licenciamento-ambiental": "",
@@ -19885,6 +20893,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria o Conselho Consultivo do Parque Estadual de Vila Velha e revoga a Portaria IAP n° 038/2004. PORTARIA IAP Nº 178, DE 31 DE AGOSTO DE 2004 - Altera a Portaria IAP n° 041/04, incluindo a MINEROPAR no Conselho Consultivo do Parque Estadual de Vila Velha.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselho Consultivo do Parque Estadual de Vila Velha",
 "temas": {
 "conselho-consultivo": "",
 "unidade-conservacao": "",
@@ -19901,6 +20910,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Corredor Ferroviário Oeste de Curitiba, projeto do Ministério dos Transportes e IPPUC, Processo de Licenciamento, designa grupo de análise, avaliação, monitoramento e fiscalização dos procedimentos...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento do Corredor Ferroviário Oeste de Curitiba",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -19915,6 +20925,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Manual de Fiscalização Ambiental e dos procedimentos de fiscalização ambiental, designa grupo de revisão.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Revisão do Manual de Fiscalização Ambiental",
 "temas": {
 "fiscalizacao": ""
 }
@@ -19929,6 +20940,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle da exploração do pinhão",
 "temas": {
 "produto-florestal-nao-madeireiro": ""
 }
@@ -19943,6 +20955,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a cobrança de créditos em dívida ativa pelo IAP e os casos de dispensa de execução fiscal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Dívida ativa e dispensa de execução fiscal",
 "temas": {
 "divida-ativa": "",
 "multa": ""
@@ -19958,6 +20971,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Restringe a pesca, as queimadas, o lazer aquático e a captação de água na área atingida pelo vazamento do oleoduto OLAPA.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -19972,6 +20986,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acidente ecológico causado pelo vazamento de óleo pela PETROBRÁS, no oleoduto OLAPA, estabelece Comissão Técnica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Vazamento de óleo no oleoduto Olapa",
 "temas": {
 "impacto-ambiental": ""
 }
@@ -19986,6 +21001,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamentar e determinar o cumprimento de procedimentos internos relativos a Solicitação, Recebimento e uso de bens de consumo e permanentes por parte do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso de bens de consumo e permanentes do IAP",
 "temas": {}
 },
 {
@@ -19998,6 +21014,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui os procedimentos para controle da exploração do Pinhão e define outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle da exploração do pinhão",
 "temas": {
 "produto-florestal-nao-madeireiro": ""
 }
@@ -20012,6 +21029,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspender a emissão de Autorizações Florestais, emitidas pelo Escritório Regional de Pato Branco, por um prazo indeterminado.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de autorizações florestais em Pato Branco",
 "temas": {
 "autorizacao-florestal": ""
 }
@@ -20026,6 +21044,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle da exploração do pinhão",
 "temas": {
 "produto-florestal-nao-madeireiro": ""
 }
@@ -20040,6 +21059,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Concede a MAURO SCHARNIK, LICENÇA SEM VENCIMENTO, pelo período de 01 (um) ano, a contar de 15 de abril de 2002.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -20052,6 +21072,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe prazo indeterminado, concessão de autorização para novas construções na Ilha do Mel; permitir-se-á somente reforma das edificações nas ocupações regulares e fica revogada Portaria IAP n° 145/2003.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de novas construções na Ilha do Mel",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -20066,6 +21087,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle da exploração do pinhão",
 "temas": {
 "especie-ameacada": "",
 "semente": ""
@@ -20081,6 +21103,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Procedimentos para pedido de informação de corte e informação de desbaste, para imóveis rurais nos municípios de Tijucas do Sul, Itaperuçu, Cerro Azul, Tunas do Paraná, Adrianópolis, Rio Branco do Sul, e Dr. Ulisses.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Informação de corte em municípios com conflito de domínio",
 "temas": {
 "autorizacao-florestal": ""
 }
@@ -20095,6 +21118,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Determina a realização de Auditoria Ambiental Compulsória, até 30 de junho de 2005, pelas empresas e empreendimentos enquadrados nas tipologias listadas no Anexo I, em cumprimento a Lei No. 13. 448/02 e Decreto No. 2.076/03.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Exigência de auditoria ambiental compulsória",
 "temas": {
 "auditoria": ""
 }
@@ -20109,6 +21133,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cancela licença de operação para atividade de logística e armazenamento de fertilizantes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cancelamento de licença de armazenamento de fertilizantes",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -20123,6 +21148,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui zoneamento ambiental e define diretrizes normas e critérios de licenciamento para uso e ocupação do solo da área de entorno do reservatório da UHE Capivara.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Capivara",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
@@ -20139,6 +21165,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspender de imediato a emissão de licenças para aproveitamento de material lenhoso.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão do aproveitamento de madeira de espécies ameaçadas",
 "temas": {
 "autorizacao-florestal": "",
 "lenha": ""
@@ -20154,6 +21181,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir terminantemente o abate de Pinheiros adultos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição do abate de araucárias adultas",
 "temas": {
 "produto-florestal-nao-madeireiro": ""
 }
@@ -20168,6 +21196,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa Jean Carlos Helferich, para a Comissão De Avaliação e Inservibilidade dos veículos do IAP, substituindo Natalício Erminio Rosa, conforme Portaria IAP nº 064/1999.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -20180,6 +21209,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define critérios administrativos para Renovações de Licenciamentos Ambientais",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Renovação automática de licenças por consultores habilitados",
 "temas": {
 "auditoria": "",
 "fiscalizacao": "",
@@ -20200,6 +21230,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Concede a Alaor Gomes Pinheiro, Licença sem Vencimento, pelo período de 03 (três) meses, a contar de 01 de abril de 2002 a 29 de junho de 2002.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -20212,6 +21243,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a emissão de Licença Ambiental Prévia (LP), de Instalação (LI) e de Operação (LO) pelo IAP, inclusive Escritórios Regionais, por prazo indeterminado, e, revoga Portaria IAP nº 028/2003.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -20226,6 +21258,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspender por prazo indeterminado e emissão de Licenças Ambientais de Corte.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de licenças de corte acima de 10 hectares",
 "temas": {
 "autorizacao-florestal": ""
 }
@@ -20240,6 +21273,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instaurar Sindicância para averiguar se ocorreram irregularidades nas autorizações emitidas, constantes no referido relatório, que será parte integrante desta sindicância.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Sindicância sobre autorizações florestais",
 "temas": {
 "autorizacao-florestal": ""
 }
@@ -20254,6 +21288,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle da exploração do pinhão",
 "temas": {
 "produto-florestal-nao-madeireiro": ""
 }
@@ -20268,6 +21303,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Manejo da APA Estadual da Serra da Esperança.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo da APA da Serra da Esperança",
 "temas": {
 "apa": "",
 "plano-manejo": "",
@@ -20284,6 +21320,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Zoneamento Ambiental Minerário.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento ambiental minerário",
 "temas": {
 "mineracao": "",
 "zoneamento": ""
@@ -20299,6 +21336,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece o período de Piracema até 31 de março de 2004, nos rios de domínio Estadual e mantém demais condicionantes da Portaria IAP n° 157/2003.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prorrogação do defeso da piracema em 2004",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -20314,6 +21352,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece e define o mapeamento das Áreas Prioritárias para a Conservação e para a Recuperação da Biodiversidade no Estado do Paraná e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Áreas prioritárias para a biodiversidade",
 "temas": {
 "biodiversidade": ""
 }
@@ -20328,6 +21367,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para retificação, readequação e realocação de Reserva Legal averbada.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Retificação e realocação de Reserva Legal averbada",
 "temas": {
 "area-verde-urbana": "",
 "reserva-legal": "",
@@ -20344,6 +21384,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Empreendimentos de Avicultura.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de avicultura",
 "temas": {
 "avicultura": "",
 "licenciamento-ambiental": ""
@@ -20359,6 +21400,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a interdição da POUSADA PLANCTON, situada na Ilha do Mel, no município de Paranaguá.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de interdição de pousada na Ilha do Mel",
 "temas": {
 "fiscalizacao": ""
 }
@@ -20373,6 +21415,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Reconhece a Lista Oficial de Espécies Exóticas Invasoras para o Estado do Paraná, estabelece normas de controle e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Espécies exóticas invasoras no Paraná",
 "temas": {
 "anexo-pendente": "anexo1",
 "educacao-ambiental": "",
@@ -20398,6 +21441,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a criação, o manejo, o cadastro, a fiscalização e o transporte de abelhas sociais nativas no Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Criação de abelhas nativas sem ferrão",
 "temas": {
 "fauna": "",
 "meliponicultura": ""
@@ -20413,6 +21457,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o artigo 6º da Resolução Conjunta IBAMA/SEMA/IAP nº 05 de 28 de março de 2008, que define critérios para avaliação das áreas úmidas e seus entornos protetivos, normatiza sua conservação e estabelece condicionantes para o licenciamento das atividades neles permissíveis no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proteção e uso de áreas úmidas",
 "temas": {
 "area-umida": ""
 }
@@ -20427,6 +21472,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Prazo de 15 dias para protocolar licenciamentos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prazo de protocolo de licenciamentos",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -20441,6 +21487,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a divulgação dos termos de compromisso firmados e cumpridos perante o IAP.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "termo-compromisso": ""
 }
@@ -20455,6 +21502,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Submete a emissão de licenças e autorizações de obras de significativo impacto à Diretoria competente e à assinatura da Presidência.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-ambiental": "",
 "impacto-ambiental": "",
@@ -20471,6 +21519,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir o abate de pinheiros adultos nativos (Araucária angustifólia), portadores de pinhas nos meses de abril, maio, junho e julho.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição do abate de araucárias com pinhas",
 "temas": {
 "produto-florestal-nao-madeireiro": ""
 }
@@ -20485,6 +21534,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Amplia o objeto da sindicância instituída pela Portaria IAP nº 53/2006 e prorroga o prazo para o relatório final.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Sindicância sobre autorizações florestais",
 "temas": {}
 },
 {
@@ -20497,6 +21547,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspender os efeitos da Licença Prévia",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-florestal": "",
 "licenca-instalacao": "",
@@ -20514,6 +21565,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina a identificação e vistoria técnica das maiores indústrias da área de cada Escritório Regional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Vistoria das maiores indústrias",
 "temas": {
 "fiscalizacao": ""
 }
@@ -20528,6 +21580,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece restrições para a emissão de informação de Corte com Declaração de Origem (Formulário D) para o corte de Araucária angustifólia (Pinheiro do Paraná), plantados.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corte de araucária plantada",
 "temas": {
 "autorizacao-florestal": "",
 "especie-ameacada": "",
@@ -20544,6 +21597,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixar o período de 05 de abril a 20 de maio de 2007, como defeso á migração realizada por peixes jovens nos Rios de Domínio Existentes no Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defeso da migração de peixes jovens",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -20559,6 +21613,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a publicação dos termos de compromisso firmados e cumpridos com o IAP e revoga a Portaria IAP nº 61/2015.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Publicação de termos de compromisso",
 "temas": {
 "fiscalizacao": "",
 "termo-compromisso": ""
@@ -20574,6 +21629,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina o consumo de bebidas alcoólicas, os horários e o comércio de alimentos em unidades de conservação.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Bebidas e comércio em unidades de conservação",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -20588,6 +21644,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece prazos para o cadastro e a apresentação de proposta de readequação dos revendedores de combustíveis.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Readequação de revendedores de combustíveis",
 "temas": {
 "licenciamento-ambiental": "",
 "posto-combustivel": ""
@@ -20603,6 +21660,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a Dispensa de Licenciamento Ambiental Estadual nº 002719.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de dispensa de licenciamento",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -20617,6 +21675,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Definição de Conceitos, Parâmetros e Procedimentos para o Calculo do Coeficiente de Restrição Territorial e dos Índices de Compensação Fiscal por Conservação Ambiental, Originadas pela Existência de Unidades de Conservação, em Território Municipal, bem assim, fixa Procedimentos de Publicação, Comunicação, Avaliação, Planejamento e Capacitação.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cálculo do ICMS Ecológico por unidades de conservação",
 "temas": {
 "icms-ecologico": "",
 "unidade-conservacao": ""
@@ -20632,6 +21691,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende o licenciamento e as licenças de centrais hidrelétricas, com ressalva para renovação de licenças de operação, e revoga as Portarias 28/2003 e 52/2003.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -20646,6 +21706,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Identifica a lotação e o local de exercício das funções profissionais, dos advogados abaixos identificados.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Lotação dos advogados do IAP",
 "temas": {}
 },
 {
@@ -20658,6 +21719,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera zonas do entorno do reservatório de Capivara em Sertaneja, Rancho Alegre e Leópolis.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Capivara",
 "temas": {
 "reservatorio": "",
 "zoneamento": ""
@@ -20673,6 +21735,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui os procedimentos para aproveitamento de material lenhoso proveniente das enxurradas e inundações do litoral paranaense.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aproveitamento de madeira de enxurradas no litoral",
 "temas": {
 "lenha": ""
 }
@@ -20687,6 +21750,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Adota a metodologia de Dias para a delimitação de APP de reservatórios de geração hidrelétrica no licenciamento ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Delimitação de APP de reservatórios hidrelétricos",
 "temas": {
 "app": "",
 "licenciamento-ambiental": "",
@@ -20703,6 +21767,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fixa taxas de alteração ou atualização do Cadastro Ambiental de Agrotóxicos e outros Biocidas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Taxas do cadastro ambiental de agrotóxicos",
 "temas": {
 "agrotoxico": "",
 "taxa-ambiental": ""
@@ -20718,6 +21783,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o perímetro da zona de amortecimento do Parque Florestal de Ibiporã.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zona de amortecimento do Parque Florestal de Ibiporã",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": "",
@@ -20734,6 +21800,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a concessão de Licenciamento Ambiental de Loteamentos e Condomínios nas áreas de entorno de Reservatórios de Hidrelétricas, e adota outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Loteamentos no entorno de reservatórios",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": ""
@@ -20749,6 +21816,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui Câmara Técnica Setorial e define procedimentos relativos à realocação, retificação e readequação de Reserva Legal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara técnica de realocação de Reserva Legal",
 "temas": {
 "reserva-legal": ""
 }
@@ -20763,6 +21831,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe por 90 dias, qualquer atividade de pesca, coleta de organismos aquáticos, uso de água ou práticas desportivas que impliquem em banho ou contato com a água, desde o local do acidente (Km 5 da ferrovia Morretes – Curitiba) até a cidade de Morretes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de pesca e uso da água após acidente ferroviário",
 "temas": {
 "pesca": ""
 }
@@ -20777,6 +21846,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Restringe a pesca, as queimadas, o lazer aquático e a captação de água na área atingida pelo derramamento de óleo em Morretes.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -20791,6 +21861,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Súmula: Normatiza a doação de material lenhoso apreendido pela Fiscalização Ambiental e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Doação de madeira apreendida",
 "temas": {
 "fiscalizacao": "",
 "lenha": ""
@@ -20806,6 +21877,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "INTERDITAR a atividade da empresa MM CONSULTORIA CONSTRUÇÕES E SERVIÇOS LTDA.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "interdicao": "",
 "lavagem-veiculo": ""
@@ -20821,6 +21893,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Concede licença especial a servidores do Instituto Ambiental do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licença especial de servidores do IAP",
 "temas": {}
 },
 {
@@ -20833,6 +21906,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende as Licenças Prévias (LP), de Instalação (LI) e de Operação (LO), de todas as centrais hidroelétricas no Estado do Paraná e revoga Portaria IAP nº 067/2003.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "geracao-energia": "",
 "licenca-instalacao": "",
@@ -20851,6 +21925,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a emissão de Autorizações Florestais, pelo ERPAB, por um prazo de 120 (cento e vinte) dias e determina que os processos deverão ser encaminhados ao DLR/DIRAM.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão temporária de autorizações florestais",
 "temas": {
 "autorizacao-florestal": ""
 }
@@ -20865,6 +21940,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui os procedimentos para controle da exploração do PINHÃO e define outras providencias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle da exploração do pinhão",
 "temas": {
 "produto-florestal-nao-madeireiro": ""
 }
@@ -20879,6 +21955,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a averbação da Reserva Legal nos procedimentos de licenciamento ambiental de competência do IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Averbação da Reserva Legal no licenciamento",
 "temas": {
 "licenciamento-ambiental": "",
 "reserva-legal": ""
@@ -20894,6 +21971,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a exigência do Cadastro Ambiental Rural no licenciamento ambiental disciplinado pela Portaria IAP nº 97/2014.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Exigência do CAR no licenciamento",
 "temas": {
 "licenciamento-ambiental": "",
 "sicar": ""
@@ -20909,6 +21987,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define critérios para uso e regularização de áreas úmidas rurais não consolidadas e de seus entornos protetivos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso e regularização de áreas úmidas rurais",
 "temas": {
 "area-umida": "",
 "regularizacao": "",
@@ -20925,6 +22004,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para licenciamento de pequenas cascalheiras de interesse de Prefeituras Municipais e Departamento de Estradas de Rodagem – DER.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de pequenas cascalheiras públicas",
 "temas": {
 "empreendimento-rodoviario": "",
 "licenciamento-ambiental": "",
@@ -20941,6 +22021,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Exonerar o servidor JOSÉ LUIZ BOLICENHA.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -20953,6 +22034,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cessa os efeitos da interdição aplicada à Fabril Indústria e Comércio de Farinha Ltda. em Toledo.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fim de interdição de indústria de farinha",
 "temas": {
 "fiscalizacao": ""
 }
@@ -20967,6 +22049,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define critérios para o agravamento de penalidades por reincidência em infrações ambientais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reincidência em infrações ambientais",
 "temas": {
 "fiscalizacao": "",
 "multa": "",
@@ -20983,6 +22066,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Re-ratificar a Portaria.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": "",
 "reservatorio": ""
@@ -20998,6 +22082,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define critérios administrativos para Renovações de Licenciamentos Ambientais",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Renovação automática de licenças por consultores habilitados",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -21012,6 +22097,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a normatização e padronização de procedimentos para desenvolvimento, divulgação e utilização de resultados das pesquisas científicas em Unidades de Conservação Estaduais e promoção e apoio às pesquisas científicas que contribuam de forma efetiva para o manejo da unidade.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesquisa-cientifica": "",
 "unidade-conservacao": ""
@@ -21027,6 +22113,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir a colocação de redes de espera partindo da praia que seja no sentido longitudinal ou perpendicular a esta.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Redes de espera a partir da praia",
 "temas": {
 "pesca": ""
 }
@@ -21041,6 +22128,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Exige encaminhamento à FUNAI de solicitações de licenciamento na Bacia do Tibagi nas hipóteses do art. 1º.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Consulta à Funai no licenciamento da Bacia do Tibagi",
 "temas": {
 "anuencia": "",
 "estudo-impacto-ambiental": "",
@@ -21057,6 +22145,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre uso e ocupação das águas e do entorno do Reservatório Salto Caxias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso das águas e do entorno do reservatório de Salto Caxias",
 "temas": {
 "reservatorio": "",
 "zoneamento": ""
@@ -21072,6 +22161,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Manejo do Horto Florestal de Jacarezinho.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo do Horto Florestal de Jacarezinho",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -21087,6 +22177,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina que nenhuma Licença ou Autorização Ambiental, atinentes as obras de licenciamento estratégico (EIA - RIMA - RAP), sejam emitidas sem análise e apreciação da Procuradora Jurídica (Sede Curitiba) e revoga Portaria IAP n° 062/2003.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "impacto-ambiental": "",
 "licenciamento-ambiental": ""
@@ -21102,6 +22193,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece Conselho Consultivo do Parque Estadual do Monge, contribuir para o planejamento e implementação de ações do Plano de Manejo da Unidade de Conservação e desenvolvimento sustentável no seu entorno.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselho Consultivo do Parque Estadual do Monge",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -21116,6 +22208,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera Portaria IAP n° 018/2003, com as complementações abaixo, que institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para uso e ocupação do solo da área de entorno do reservatório da UHE Taquaruçu.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Taquaruçu",
 "temas": {
 "licenciamento-ambiental": "",
 "reservatorio": "",
@@ -21132,6 +22225,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina o licenciamento de empreendimentos de armazenamento temporário e transbordo de resíduos sólidos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de armazenamento e transbordo de resíduos",
 "temas": {
 "armazenamento-temporario": "",
 "licenciamento-ambiental": "",
@@ -21148,6 +22242,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Comitê Técnico de Gestão do SiCAR - Sistema de Cadastramento Ambiental Rural do Paraná – SICAR/PR, instituído pelo Decreto Estadual 8680/2013 de 06 de agosto de 2013.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Comitê Técnico de Gestão do SICAR",
 "temas": {
 "sicar": ""
 }
@@ -21162,6 +22257,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta usos permitidos ao zoneamento do entorno do reservatório da UHE Chavantes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Chavantes",
 "temas": {
 "reservatorio": "",
 "zoneamento": ""
@@ -21177,6 +22273,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a análise de processos de licenciamento ambiental e identifica os técnicos habilitados no IAP.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-florestal": "",
 "licenciamento-ambiental": "",
@@ -21193,6 +22290,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas e define os locais, formas e quantidades de captura de peixes oriundos da pesca amadora e profissional na bacia hidrográfica do rio Ivaí e outras providências para as águas interiores ao Estado do Paraná, componentes da bacia hidrográfica do Rio Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -21207,6 +22305,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a representação do IAP prevista no art. 2º, inciso I, da Portaria IAP nº 63/2015.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Representação do IAP em colegiado",
 "temas": {}
 },
 {
@@ -21219,6 +22318,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui formulário \\\"A\\\" - FORMULARIO DE CADASTRAMENTO DE CONSUMIDORES DE MATERIA PRIMA DE ORIGEM FLORESTAL.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro de consumidores de matéria-prima florestal",
 "temas": {
 "serflor": "",
 "revogado": "anexo2_lin19"
@@ -21234,6 +22334,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Isenta a matéria prima florestal exótica da obrigatoriedade de reposição florestal, da prévia aprovação para exploração e transporte e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "app": "",
 "dispensa": "",
@@ -21258,6 +22359,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designar o servidor FELIPE FURQUIM DE OLIVEIRA para acompanhamento e a fiscalização do convênio e dos recursos repassados, bem como a forma do acompanhamento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fiscalização de convênio do IAP",
 "temas": {
 "redacao-alterada": "preambulo_cons2"
 }
@@ -21272,6 +22374,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Salto Caxias no território do Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "condominio": "",
 "parcelamento-solo": "",
@@ -21291,6 +22394,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe que os produtores de palmeira real e pupunha, em sistema de cultivo agrícola deverão providenciar “Informação de Corte” perante o IAP.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corte de palmeira-real e pupunha cultivadas",
 "temas": {
 "autorizacao-florestal": ""
 }
@@ -21305,6 +22409,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre conceito, documentação necessária e instrução para procedimentos administrativos de Autorizações Ambientais para Manejo de Fauna em processos de Licenciamento Ambiental",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-ambiental": "",
 "fauna": "",
@@ -21322,6 +22427,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define procedimentos do IAP para o Cadastro Ambiental Rural, a Reserva Legal e o licenciamento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "CAR, Reserva Legal e licenciamento",
 "temas": {
 "licenciamento-ambiental": "",
 "reserva-legal": "",
@@ -21339,6 +22445,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Foz do Areia no território do Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "condominio": "",
 "parcelamento-solo": "",
@@ -21358,6 +22465,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina o controle do porco-feral no Parque Estadual de Vila Velha e no entorno.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle do porco-feral no Parque Estadual de Vila Velha",
 "temas": {
 "especie-exotica-invasora": "",
 "fauna": ""
@@ -21373,6 +22481,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o zoneamento de área do reservatório da UHE Canoas I em Itambaracá.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Zoneamento do entorno do reservatório de Canoas I",
 "temas": {
 "reservatorio": "",
 "zoneamento": ""
@@ -21388,6 +22497,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o zoneamento ambiental e define diretrizes normas e critérios de licenciamento para o uso e ocupação do solo da área de entorno do reservatório da UHE Salto Santiago no território do Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "condominio": "",
 "parcelamento-solo": "",
@@ -21407,6 +22517,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instituir Grupo de Trabalho Multidisciplinar para análise da proposta de PLANO DE ENCERRAMENTO DO ATERRO SANITÁRIO DE CURITIBA (CAXIMBA)",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Encerramento do aterro da Caximba",
 "temas": {
 "aterro-sanitario": "",
 "plano-encerramento": "",
@@ -21423,6 +22534,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara os municípios de Cafelândia, Nova Aurora, Jesuítas, Iracema do Oeste e Formosa do Oeste como áreas críticas quanto ao uso de recursos hídricos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos em Cafelândia e região",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -21438,6 +22550,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina a instauração de PAD, com a finalidade de apurar os fatos que referenciam a ocorrência e indícios de irregularidade administrativa e funcional, do ex bolsista V.B.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Processo administrativo disciplinar",
 "temas": {
 "processo-administrativo": ""
 }
@@ -21452,6 +22565,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e procedimentos para requerer autorização florestal na modalidade Uso Alternativo do Solo.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorização para uso alternativo do solo",
 "temas": {
 "autorizacao-florestal": "",
 "supressao-vegetacao": "",
@@ -21485,6 +22599,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece o Conselho Consultivo do Parque Estadual do Monge contribuir para o planejamento e implementação de ações do Plano de Manejo da Unidade de Conservação e Desenvolvimento Sustentável.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselho Consultivo do Parque Estadual do Monge",
 "temas": {
 "conselho-consultivo": "",
 "unidade-conservacao": ""
@@ -21500,6 +22615,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa pontos focais dos escritórios regionais para atuação junto à Diretoria do Patrimônio Natural e ao Núcleo de Educação Ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Pontos focais de educação ambiental e patrimônio natural",
 "temas": {
 "educacao-ambiental": "",
 "unidade-conservacao": ""
@@ -21515,6 +22631,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende temporariamente o licenciamento ambiental de novas construções e ampliações na Ilha do Mel.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de novas construções na Ilha do Mel",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -21529,6 +22646,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instituir procedimentos para o apoio aos Viveiros e Laboratórios de Sementes, no âmbito do Programa Paraná Mais Verde.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "restauracao-ecologica": "",
 "semente": "",
@@ -21545,6 +22663,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende temporariamente os processos de licenciamento e de autorização ambiental de novas construções e ampliações na Ilha do Mel.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de novas construções na Ilha do Mel",
 "temas": {
 "autorizacao-ambiental": "",
 "licenciamento-ambiental": ""
@@ -21560,6 +22679,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instituir a Política de Privacidade de Dados Pessoais-PPD no âmbito do Instituto Água e Terra.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "protecao-dados": ""
 }
@@ -21574,6 +22694,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui comissão de verificação preliminar e fixa prazo para conclusão dos trabalhos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Apuração de desaparecimento de bens do IAT",
 "temas": {
 "processo-administrativo": ""
 }
@@ -21588,6 +22709,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa grupo de trabalho para analisar condomínio de lotes em Ortigueira.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Análise de condomínio de lotes em Ortigueira",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -21602,6 +22724,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Critérios de enquadramento de infrações e multas por entrega irregular de embalagens de agrotóxicos (ementa descritiva do conversor).",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -21614,6 +22737,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa servidor do IAT para exercer suas atividades junto à Secretaria do Turismo.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cessão de servidor à Secretaria do Turismo",
 "temas": {}
 },
 {
@@ -21626,6 +22750,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa servidores para gestão e fiscalização de contratos das unidades de conservação.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -21640,6 +22765,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina os estudos de fauna no licenciamento ambiental estadual.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estudos de fauna no licenciamento",
 "temas": {
 "estudo-ambiental": "",
 "fauna": "",
@@ -21672,6 +22798,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa comissão de declaração de inservibilidade e desnecessidade de bens e disciplina suas atribuições.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Declaração de bens inservíveis",
 "temas": {
 "inservíveis/desnecessários": "art2_cpt_inc1",
 "desnecessário": "art2_cpt_inc2"
@@ -21687,6 +22814,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Atualiza os prazos máximos do Manual Técnico de Outorgas (ementa descritiva do conversor).",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "efluente": "",
 "licenciamento-ambiental": "",
@@ -21707,6 +22835,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Reabrir o Caminho do Itupava com a adoção de algumas determinações.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reabertura do Caminho do Itupava",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -21721,6 +22850,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a Avaliação Especial de Desempenho de Estágio Probatório no IAT.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Avaliação de desempenho em estágio probatório",
 "temas": {
 "estagio-probatorio": ""
 }
@@ -21735,6 +22865,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer a metodologia de avaliação dos requerimentos para obtenção do Certificado de Cadastramento de Laboratório de Ensaios Ambientais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Avaliação de laboratórios de ensaios ambientais",
 "temas": {
 "laboratorio": ""
 }
@@ -21749,6 +22880,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer que, a partir de 15 de maio de 2021 todos os requerimentos de Outorga deverão ser solicitados através do SIGARH.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Requerimento de outorga pelo SIGARH",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -21764,6 +22896,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define usos de recursos hídricos considerados insignificantes e dispensados de outorga (ementa descritiva do conversor).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Usos insignificantes de água dispensados de outorga",
 "temas": {}
 },
 {
@@ -21776,6 +22909,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "GT licenciamento empreendimento Masterplan Fazenda Regina",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": "",
 "loteamento": "",
@@ -21792,6 +22926,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para o processamento eletrônico dos requerimentos de declarações de usos insignificantes de recursos hídricos e de anuência prévia para perfuração de poços (ementa descritiva do conversor).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Processamento eletrônico de uso insignificante e anuência de poços",
 "temas": {
 "agua-subterranea": "",
 "anuencia": "",
@@ -21812,6 +22947,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa responsáveis e disciplina a realização da consulta pública sobre o PACUERA da UHE Governador Parigot de Souza.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Consulta pública do entorno da UHE Parigot de Souza",
 "temas": {
 "pacuera": ""
 }
@@ -21826,6 +22962,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instituir o regulamento do processo de Avaliação Especial de Desempenho de Estágio Probatório-AEDEP",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "estagio-probatorio": ""
 }
@@ -21840,6 +22977,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova Plano de Manejo do Parque Estadual de Santa Clara",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo do Parque Estadual de Santa Clara",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -21855,6 +22993,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer que somente poderão adentrar na Ilha do Mel, materiais de construção com o devido Termo de Anuência emitido pela unidade administrativa do Escritório Local da Ilha do Mel.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -21869,6 +23008,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece o Sistema de Cadastramento de Empresas e de Profissionais Autônomos que atuam na área de hidrogeologia e da construção de poços tubulares (ementa do conversor).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro de empresas e profissionais de poços tubulares",
 "temas": {
 "agua-subterranea": "",
 "fiscalizacao": "",
@@ -21890,6 +23030,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Priorização de processos de Licenciamento Ambiental originários de Municípios com IDH baixo ou muito baixo",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prioridade de licenciamento para municípios de baixo IDH",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -21904,6 +23045,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declarar Área crítica quanto ao uso de recursos hídricos a porção hidrográfica do Ribeirão Hong Kong, no município de Nova Aurora.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Ribeirão Hong Kong",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -21919,6 +23061,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declarar Área crítica quanto ao uso de recursos hídricos a porção hidrográfica do Córrego Pinhalzinho Segundo, no município de Umuarama.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Córrego Pinhalzinho Segundo",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -21934,6 +23077,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Os proprietários e possuidores de imóveis rurais que realizaram a inscrição no CAR até 31 de dezembro de 2020, poderão aderir ao PRA (Programa de Regularização Ambiental) em até 2 (dois) anos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prazo de adesão ao Programa de Regularização Ambiental",
 "temas": {
 "pra": "",
 "sicar": ""
@@ -21949,6 +23093,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa servidora do IAT para exercer suas atividades na Secretaria de Estado do Turismo.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cessão de servidora à Secretaria do Turismo",
 "temas": {}
 },
 {
@@ -21961,6 +23106,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova Plano de Manejo do Parque Estadual Salto São Francisco da Esperança",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo do Parque Estadual Salto São Francisco da Esperança",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": ""
@@ -21976,6 +23122,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece regras temporárias para o uso de veículos elétricos na Ilha do Mel.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Veículos elétricos na Ilha do Mel",
 "temas": {
 "fiscalizacao": ""
 }
@@ -21990,6 +23137,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir por tempo indeterminado o uso das águas da bacia do Rio Despique.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição do uso da água na bacia do Rio Despique",
 "temas": {
 "captacao": "",
 "pesca": "",
@@ -22006,6 +23154,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determinar a análise dos Termos de Compromisso não cumpridos sob abrangência da Gerencia Regional de Bacia Hidrográfica-Escritório de Curitiba.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Análise de termos de compromisso não cumpridos",
 "temas": {
 "recursos-hidricos": "",
 "termo-compromisso": ""
@@ -22021,6 +23170,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir a pesca nas diferentes modalidades em águas continentais sob competência do Estado do Paraná até que os rios tenham seus níveis, suas cotas hídricas e volumes normalizados.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": "",
 "recursos-hidricos": ""
@@ -22036,6 +23186,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa servidores para acompanhar e fiscalizar contrato e identifica os setores receptores.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fiscalização de contrato do IAT",
 "temas": {}
 },
 {
@@ -22048,6 +23199,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a autorização de eventos comerciais nas unidades de conservação estaduais administradas pelo IAT.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Eventos comerciais em unidades de conservação",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -22062,6 +23214,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa servidor do IAT para exercer atividades na Secretaria de Estado do Turismo em Umuarama.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cessão de servidor à Secretaria do Turismo",
 "temas": {}
 },
 {
@@ -22074,6 +23227,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Deverão ser fornecidas todas e quaisquer informações solicitadas por particulares para a defesa de direitos e esclarecimentos de situações, devidamente registradas por meio de certidões.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fornecimento de informações e certidões",
 "temas": {}
 },
 {
@@ -22086,6 +23240,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara área crítica quanto ao uso dos recursos hídricos na porção hidrográfica do Córrego Acero.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Córrego Acero",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22101,6 +23256,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara área crítica quanto ao uso dos recursos hídricos em trecho do Rio Ligeiro.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22116,6 +23272,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina o uso de aeronaves não tripuladas em unidades de conservação estaduais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso de drones em unidades de conservação",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -22130,6 +23287,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer procedimentos para elaboração, análise, aprovação, execução e monitoramento de Projetos de Recuperação de Áreas Degradadas ou Alteradas - PRADs em ecossistemas terrestres.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Projetos de recuperação de áreas degradadas",
 "temas": {}
 },
 {
@@ -22142,6 +23300,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declarar Situação Crítica de Escassez Hídrica Superficial na porção hidrográfica, abrangendo a região à montante da Captação Miringuava SANEPAR.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Escassez hídrica na bacia do Miringuava",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22157,6 +23316,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece requisitos, critérios, diretrizes e procedimentos para impermeabilização de lagoas de tratamento, em empreendimentos novos ou em operação localizados no Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "efluente": "",
 "impermeabilizacao": "",
@@ -22177,6 +23337,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe a pesca nas diferentes modalidades em águas continentais públicas sob competência do Estado do Paraná, até que os rios tenham seus níveis, suas cotas hídricas e volumes normalizados.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição da pesca durante a estiagem",
 "temas": {
 "pesca": "",
 "recursos-hidricos": ""
@@ -22192,6 +23353,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas e delimita locais, formas e quantidade para captura e estoque de peixes oriundos da pesca amadora e profissional nas Bacias Hidrográficas interiores do Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -22206,6 +23368,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispensa autorização para supressão de exemplares exóticos nas condições de controle do greening em APP e Reserva Legal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Supressão de plantas exóticas para controle do greening",
 "temas": {
 "app": "",
 "especie-exotica-invasora": "",
@@ -22222,6 +23385,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autorizar a pesca no Rio Ivaí e no Rio Piquiri.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -22236,6 +23400,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Edital de Cadastramento para empresas de turismo de aventura atuarem e UCs.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "turismo": "",
 "unidade-conservacao": ""
@@ -22251,6 +23416,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova a atualização do Plano de Trabalho da Ouvidoria e de Transparência do IAT",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de trabalho da ouvidoria e transparência",
 "temas": {}
 },
 {
@@ -22263,6 +23429,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Publicar Edital de Cadastramento tendo como objeto determinar especificações básicas a serem seguidas pelos profissionais condutores de visitantes nas Unidades de Conservação Estaduais.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "turismo": "",
 "unidade-conservacao": ""
@@ -22278,6 +23445,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Revoga Portarias referentes a mineração na APA da Escarpa Devoniana",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de mineração na APA da Escarpa Devoniana",
 "temas": {
 "apa": "",
 "mineracao": "",
@@ -22294,6 +23462,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Trabalho da Unidade de Transparência, na forma do Anexo Único da presente Portaria, cuja execução ficará a cargo do Agente de Ouvidoria e de Transparência no âmbito desta autarquia.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de trabalho da transparência",
 "temas": {}
 },
 {
@@ -22306,6 +23475,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina o cálculo da compensação ambiental de empreendimentos de significativo impacto ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cálculo da compensação ambiental",
 "temas": {
 "compensacao": "",
 "impacto-ambiental": "",
@@ -22322,6 +23492,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autorizar a pesca nos Rios Ivaí, Piquiri, Cinzas, Tibagi, Pirapó, São Francisco Falso, São Francisco Verdadeiro, Laranjinha e Jordão.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Liberação da pesca em rios após a estiagem",
 "temas": {
 "pesca": ""
 }
@@ -22336,6 +23507,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina exigências ambientais para atividades do programa Asfalto Novo, Vida Nova.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Exigências ambientais do programa Asfalto Novo, Vida Nova",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -22350,6 +23522,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Alterar dispositivos da Portaria IAP 071/2018, publicada em 04 de fevereiro de 2018.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Alteração de regras da Portaria IAP 71/2018",
 "temas": {
 "pacuera": "",
 "reservatorio": "",
@@ -22366,6 +23539,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instituir a Frente de Especialistas em Reconhecimento de Animais Silvestres.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reconhecimento de animais silvestres",
 "temas": {
 "fauna": "",
 "animal silvestre": "art2_cpt_inc1",
@@ -22385,6 +23559,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas e procedimentos para licenciamento ambiental para produção e transporte de carvão vegetal de origem de espécies nativas e exóticas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Produção e transporte de carvão vegetal",
 "temas": {
 "app": "",
 "area-urbana": "",
@@ -22425,6 +23600,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa servidora do IAT para exercer atividades na Secretaria de Estado do Turismo.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cessão de servidora à Secretaria do Turismo",
 "temas": {}
 },
 {
@@ -22437,6 +23613,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fica criado, com base no disposto na Lei Federal nº 9.608, de 18 de fevereiro de 1998, o Programa Voluntariado nos Viveiros e Laboratórios de Sementes do Instituto Água e Terra.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Voluntariado em viveiros e laboratórios de sementes",
 "temas": {
 "semente": "",
 "viveiro": ""
@@ -22452,6 +23629,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui verificação preliminar de indícios de irregularidades em processo de licenciamento ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Apuração de irregularidades em licenciamento",
 "temas": {
 "processo-administrativo": ""
 }
@@ -22466,6 +23644,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina a instauração de Comissão de Auditoria, com a finalidade de apuração de indícios de irregularidades ante ao contido no protocolo nº 18.328.797-4.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Auditoria sobre prescrição de autos de infração",
 "temas": {
 "auditoria": "",
 "processo-administrativo": ""
@@ -22481,6 +23660,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer um prazo de 90 dias para apresentação de documentos pelos estabelecimentos e atividades que operem com o óleo lubrificante usado ou contaminado.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Documentação de atividades com óleo lubrificante usado",
 "temas": {
 "oleo-lubrificante": "",
 "residuo-perigoso": "",
@@ -22500,6 +23680,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspensão da Licença Ambiental Prévia n 33.133",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenca-previa": "",
 "suspensao-licenca": ""
@@ -22515,6 +23696,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara área crítica quanto ao uso de recursos hídricos e estabelece critérios temporários de outorga.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22530,6 +23712,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspensão da Licença Prévia Ambiental n 21.484.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenca-instalacao": "",
 "suspensao-licenca": ""
@@ -22545,6 +23728,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspender, pelo período mínimo de 30 (trinta) dias, a prática da queima controlada como método para a despalha de cana de açúcar no Estado do Paraná;",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão da queima da palha da cana-de-açúcar",
 "temas": {
 "queima-controlada": "",
 "redacao-alterada": "art3_cpt"
@@ -22560,6 +23744,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa servidores para fiscalização",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "fiscalizacao": ""
 }
@@ -22574,6 +23759,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a constituição do Centro Interativo de Informação e Memória do IAT.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Centro de Informação e Memória do IAT",
 "temas": {}
 },
 {
@@ -22586,6 +23772,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas e delimita locais, formas e quantidade para captura e estoque de peixes oriundos da pesca amadora e profissional nas Bacias Hidrográficas interiores do Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -22600,6 +23787,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Exige relatório de auditoria específica do Programa de Gerenciamento de Riscos – PGR (ementa descritiva do conversor).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Auditoria do Programa de Gerenciamento de Riscos",
 "temas": {}
 },
 {
@@ -22612,6 +23800,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Afastamento para concorrer ao pleito eleitoral.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Afastamento de servidor para concorrer a eleição",
 "temas": {}
 },
 {
@@ -22624,6 +23813,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fica declarada Área crítica quanto ao uso de recursos hídricos porção do Rio Pioneiro.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Rio Pioneiro",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22639,6 +23829,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Nova chefia do Parque Estadual do Monge.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -22653,6 +23844,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer critérios e procedimentos para a coleta de sementes florestais nativas oriundas de Unidades de Conservação no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Coleta de sementes nativas em unidades de conservação",
 "temas": {
 "semente": "art2_cpt_inc1",
 "unidade-conservacao": "",
@@ -22673,6 +23865,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para o cancelamento administrativo do CAR visando correções junto ao Sistema SICAR.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cancelamento administrativo do CAR",
 "temas": {
 "sicar": ""
 }
@@ -22687,6 +23880,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa responsáveis pela fiscalização do contrato de gestão do Projeto VRS — Parques Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fiscalização do contrato do Projeto VRS Parques Paraná",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -22701,6 +23895,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Rio Isolina.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Rio Isolina",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22716,6 +23911,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a composição da Câmara Técnica de Cavernas e revoga a Portaria IAT nº 22/2023.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara Técnica de Cavernas",
 "temas": {
 "cavidade-natural": ""
 }
@@ -22730,6 +23926,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano de Trabalho Anual elaborado pelo Agente de Compliance.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de trabalho de compliance",
 "temas": {}
 },
 {
@@ -22742,6 +23939,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a devolução, a vistoria e o registro das embalagens de agrotóxicos e afins.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Devolução de embalagens de agrotóxicos",
 "temas": {
 "agrotoxico": "",
 "logistica-reversa": ""
@@ -22757,6 +23955,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Afastamento para concorrer ás eleições 2024.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Afastamento de servidor para concorrer a eleição",
 "temas": {}
 },
 {
@@ -22769,6 +23968,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer procedimentos administrativos para autorização de atividades condicionadas ao controle do poder público e não sujeitas ao licenciamento ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorização de atividades não sujeitas a licenciamento",
 "temas": {
 "autorizacao-ambiental": ""
 }
@@ -22783,6 +23983,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a composição e as atribuições da Câmara Técnica de Combustíveis.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": "",
 "posto-combustivel": ""
@@ -22798,6 +23999,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamentar o manejo sustentável dos Produtos Florestais Não Madeireiros (PFNM) no Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "produto-florestal-nao-madeireiro": "",
 "agricultor familiar e empreendedor familiar": "art2_cpt_inc1",
@@ -22820,6 +24022,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Córrego Três Angicos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Córrego Três Angicos",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22835,6 +24038,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir a pesca em todas as suas modalidades na Bacia Hidrográfica do Rio das Cinzas e de seus afluentes, assim como a posse e o transporte de pescados, sem devida comprovação de origem.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição da pesca na bacia do Rio das Cinzas",
 "temas": {
 "pesca": ""
 }
@@ -22849,6 +24053,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Rio Vinte e Três.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Rio Vinte e Três",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22864,6 +24069,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Rio Passa Dois.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Rio Passa Dois",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22879,6 +24085,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer critérios para adesão ao Programa de Conversão de Multas Ambientais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Adesão ao Programa de Conversão de Multas Ambientais",
 "temas": {
 "conversao-multa": "",
 "multa": ""
@@ -22894,6 +24101,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a observação de aves em unidades de conservação estaduais no âmbito do Projeto Passarinhar Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Observação de aves em unidades de conservação",
 "temas": {
 "fauna": "",
 "unidade-conservacao": ""
@@ -22909,6 +24117,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fica declarada Área crítica quanto ao uso de recursos hídricos no Rio da Divisa em Laranjeiras.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Rio da Divisa",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22924,6 +24133,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instalar Câmara de Compensação Ambiental CCA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara de Compensação Ambiental",
 "temas": {
 "compensacao": "",
 "unidade-conservacao": ""
@@ -22939,6 +24149,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece especificações para sacos de resgate fornecidos por lojas e/ou comercio de agrotóxicos",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Sacos de resgate para embalagens de agrotóxicos",
 "temas": {
 "agrotoxico": "",
 "logistica-reversa": ""
@@ -22954,6 +24165,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara área crítica quanto ao uso de recursos hídricos na porção hidrográfica do Arroio Jaguarandi.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Arroio Jaguarandi",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22969,6 +24181,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fica declarada Área crítica quanto ao uso de recursos hídricos no Rio Açu em Palotina.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Rio Açu",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -22984,6 +24197,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui critérios para Conselhos Consultivos e Deliberativos de Unidades de Conservação Estaduais",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselhos de unidades de conservação",
 "temas": {
 "conselho-consultivo": "",
 "unidade-conservacao": ""
@@ -22999,6 +24213,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina as autorizações para pesquisas científicas e aulas práticas nas unidades de conservação do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Pesquisas e aulas práticas em unidades de conservação",
 "temas": {
 "pesquisa-cientifica": "",
 "unidade-conservacao": ""
@@ -23014,6 +24229,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para o cultivo e o controle de dispersão de Pinus no Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cultivo e controle da dispersão de Pinus",
 "temas": {
 "especie-exotica-invasora": "",
 "silvicultura": ""
@@ -23029,6 +24245,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece condições de uso e controle de gramíneas exóticas invasoras da categoria II.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle de gramíneas exóticas invasoras",
 "temas": {
 "especie-exotica-invasora": ""
 }
@@ -23043,6 +24260,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para o plantio de árvores frutíferas, plantas ornamentais e para sombreamento e de Acacia mearnsii",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plantio de frutíferas, ornamentais e acácia-negra",
 "temas": {
 "especie-exotica-invasora": ""
 }
@@ -23057,6 +24275,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Plano Ambiental de Conservação e Uso do Entorno do Reservatório Artificial - PACUERA da PCH Bela Vista",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Entorno do reservatório da PCH Bela Vista",
 "temas": {
 "pacuera": "",
 "reservatorio": "",
@@ -23073,6 +24292,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Plano Ambiental de Conservação e Uso do Entorno do Reservatório Artificial - PACUERA da UHE Santa Clara.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Entorno do reservatório da UHE Santa Clara",
 "temas": {
 "pacuera": "",
 "reservatorio": "",
@@ -23089,6 +24309,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autoriza as ligações de energia elétrica nas áreas urbanas do Município de Jaguariaíva",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ligações de energia elétrica em Jaguariaíva",
 "temas": {
 "apa": "",
 "area-urbana": ""
@@ -23104,6 +24325,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para instalações necessárias à drenagem de água pluvial em APP",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "app": "",
 "drenagem": "",
@@ -23124,6 +24346,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Alterar os dispositivos da Portaria nº 324, de 26 de setembro de 2022, que institui a Central Gerenciadora de Receitas e a integra à estrutura organizacional do Instituto Água e Terra-IAT.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Central Gerenciadora de Receitas do IAT",
 "temas": {
 "divida-ativa": ""
 }
@@ -23138,6 +24361,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa ponto focal do patrimônio natural",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -23152,6 +24376,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa ponto focal do patrimônio natural",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -23166,6 +24391,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova critérios de seleção de municípios para convênios com recursos do Fundo Estadual do Meio Ambiente.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Seleção de municípios para recursos do FEMA",
 "temas": {
 "recursos-hidricos": "",
 "saneamento": ""
@@ -23181,6 +24407,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina o monitoramento preventivo de águas subterrâneas em áreas com atividades potencialmente geradoras de contaminação.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Monitoramento preventivo de águas subterrâneas",
 "temas": {
 "agua-subterranea": "",
 "area-contaminada": "",
@@ -23205,6 +24432,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a conversão em advertência de autos de infração lavrados na operação Água Controlada.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conversão de autos da operação Água Controlada em advertência",
 "temas": {
 "auto-infracao": "",
 "fiscalizacao": "",
@@ -23221,6 +24449,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o PACUERA da Usina Hidrelétrica Baixo Iguaçu e disciplina o uso do entorno do reservatório.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Entorno do reservatório da UHE Baixo Iguaçu",
 "temas": {
 "pacuera": "",
 "reservatorio": "",
@@ -23237,6 +24466,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para a autorização ambiental de estudos de fauna silvestre no licenciamento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorização de estudos de fauna silvestre",
 "temas": {
 "autorizacao-ambiental": "",
 "fauna": "",
@@ -23253,6 +24483,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Alterar o Manual Técnico de Outorgas",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manual Técnico de Outorgas",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -23268,6 +24499,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o PACUERA da Usina Hidrelétrica Governador Parigot de Souza e disciplina o uso do entorno do reservatório.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Entorno do reservatório da UHE Parigot de Souza",
 "temas": {
 "pacuera": "",
 "reservatorio": "",
@@ -23284,6 +24516,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina prazos para a frequência de envio de determinadas condicionantes nas Portarias e Declarações de Uso de Recursos Hídricos",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prazos de envio de condicionantes de outorga",
 "temas": {
 "condicionante": "",
 "outorga": "",
@@ -23300,6 +24533,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamentar normas e procedimentos para cadastramento e autorização de empresas prestadoras de serviços de atividades de turismo de aventura e ecoturismo nas unidades de conservação estaduais do IAT",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "turismo": "",
 "unidade-conservacao": ""
@@ -23315,6 +24549,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para avaliar a relevância ecológica da fauna e o grau de degradação ambiental da paisagem.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Relevância da fauna e degradação da paisagem",
 "temas": {
 "estudo-ambiental": "",
 "fauna": "",
@@ -23331,6 +24566,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o cronograma do Plano de Ação para procedimentos contábeis patrimoniais no IAT.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Procedimentos contábeis patrimoniais do IAT",
 "temas": {}
 },
 {
@@ -23343,6 +24579,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa ponto focal",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -23357,6 +24594,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declara área crítica quanto ao uso de águas subterrâneas em Engenheiro Beltrão.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de águas subterrâneas em Engenheiro Beltrão",
 "temas": {
 "agua-subterranea": "",
 "area-contaminada": "",
@@ -23374,6 +24612,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para doação e transferência de sementes e mudas",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Doação e transferência de sementes e mudas",
 "temas": {
 "restauracao-ecologica": "",
 "vegetacao-nativa": ""
@@ -23389,6 +24628,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Manual de Fiscalização Ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manual de Fiscalização Ambiental",
 "temas": {
 "fiscalizacao": ""
 }
@@ -23403,6 +24643,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa os integrantes e o apoio técnico da Câmara Técnica de Gerenciamento de Áreas Contaminadas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara Técnica de Áreas Contaminadas",
 "temas": {
 "area-contaminada": ""
 }
@@ -23417,6 +24658,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Encerramento da ação discriminatória administrativa Imóvel Campo Alto.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ação discriminatória do Imóvel Campo Alto",
 "temas": {
 "regularizacao-fundiaria": ""
 }
@@ -23431,6 +24673,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e procedimentos para o requerimento de Uso Alternativo do Solo",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorização para uso alternativo do solo",
 "temas": {
 "inventario-florestal": "",
 "supressao-vegetacao": "",
@@ -23447,6 +24690,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Encerramento da Ação Discriminatória Administrativa Imóvel Gleba Javacaem.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ação discriminatória da Gleba Javacaem",
 "temas": {
 "regularizacao-fundiaria": ""
 }
@@ -23461,6 +24705,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece no âmbito da Operação Percola a inclusão do EIA/RIMA para ampliação de Aterros Sanitários",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "EIA/RIMA para ampliação de aterros sanitários",
 "temas": {
 "aterro-sanitario": "",
 "eia-rima": "",
@@ -23477,6 +24722,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Encerramento Ação Discriminatória Administrativa Imóvel Poço Grande.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ação discriminatória do Imóvel Poço Grande",
 "temas": {
 "regularizacao-fundiaria": ""
 }
@@ -23491,6 +24737,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Relatório de Cálculo de Área dos Municípios do Estado do Paraná",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cálculo de área dos municípios do Paraná",
 "temas": {}
 },
 {
@@ -23503,6 +24750,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a autorização para supressão de vegetação nativa e o resgate de flora.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Supressão de vegetação nativa e resgate de flora",
 "temas": {
 "autorizacao-florestal": "",
 "flora": "",
@@ -23519,6 +24767,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Fica instituída a Câmara Técnica de Resíduos, vinculada à Divisão de Licenciamento de Atividades Poluidoras.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara Técnica de Resíduos",
 "temas": {
 "autorizacao-ambiental": "",
 "residuo-solido": ""
@@ -23534,6 +24783,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declarar como Área Crítica quanto a uso de recursos hídricos porção de córrego no município de Três Barras.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos em Três Barras do Paraná",
 "temas": {
 "efluente": "",
 "outorga": "",
@@ -23550,6 +24800,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Declarar Área crítica quanto ao uso de recursos hídricos a porção hidrográfica localizada no Córrego Gavião, nos municípios de Toledo-PR e Nova Santa Rosa -PR.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Área crítica de recursos hídricos no Córrego Gavião",
 "temas": {
 "efluente": "",
 "outorga": "",
@@ -23566,6 +24817,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o Relatório de Cálculo de Área dos Municípios do Estado do Paraná",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cálculo de área dos municípios do Paraná",
 "temas": {}
 },
 {
@@ -23578,6 +24830,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece o enquadramento transitório para fins de outorga de trechos do Rio Ligeiro e do Lajeado Passo das Pedras.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Enquadramento transitório do Rio Ligeiro",
 "temas": {
 "outorga": "",
 "recursos-hidricos": ""
@@ -23593,6 +24846,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a proibição temporária da pesca, do consumo de pescado e do uso da água na Represa do Capivari, no município de Campina Grande do Sul – PR.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de pesca e uso da água na Represa do Capivari",
 "temas": {
 "pesca": "",
 "recursos-hidricos": ""
@@ -23608,6 +24862,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Manual de Procedimentos Administrativos do IAT.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manual de procedimentos administrativos do IAT",
 "temas": {
 "licitacao": ""
 }
@@ -23622,6 +24877,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe a disposição de resíduos inflamáveis em aterros industriais e estabelece transição para recuperação energética (ementa descritiva do conversor).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Resíduos inflamáveis em aterros industriais",
 "temas": {
 "licenciamento-ambiental": "",
 "prazo": "",
@@ -23638,6 +24894,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o aproveitamento de material lenhoso de espécies nativas dos biomas Mata Atlântica e Cerrado.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aproveitamento de madeira nativa da Mata Atlântica e do Cerrado",
 "temas": {
 "autorizacao-florestal": "",
 "lenha": "",
@@ -23654,6 +24911,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispor acerca dos critérios para conversão de multas para autuados considerados como economicamente carentes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conversão de multas para autuados carentes",
 "temas": {
 "conversao-multa": "",
 "fiscalizacao": "",
@@ -23670,6 +24928,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a prática da queima controlada como método para a despalha de cana de açúcar",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão da queima da palha da cana-de-açúcar",
 "temas": {
 "cana-de-acucar": "",
 "queima-controlada": ""
@@ -23685,6 +24944,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina o uso de drones nas unidades de conservação de proteção integral administradas pelo IAT.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso de drones em unidades de proteção integral",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -23699,6 +24959,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa servidores para fiscalização",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "fiscalizacao": ""
 }
@@ -23713,6 +24974,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece a Plataforma AECR como ferramenta de Conservação e Restauração da Biodiversidade no Paraná",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "biodiversidade": "",
 "restauracao-ecologica": "",
@@ -23729,6 +24991,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas de pesca para o defeso de 2021–2022 nas bacias dos rios Paraná e Iguaçu no Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -23744,6 +25007,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece a metodologia da matriz para a valoração dos impactos negativos e não mitigáveis sobre o meio ambiente",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Valoração de impactos ambientais não mitigáveis",
 "temas": {
 "compensacao-ambiental": "",
 "licenciamento-ambiental": ""
@@ -23759,6 +25023,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece proibição temporária de pesca nas bacias dos rios das Cinzas, Ivaí, Piquiri e Tibagi.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "pesca": ""
 }
@@ -23773,6 +25038,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Anular o PAD instaurado pela Portaria IAT nº 359/2021.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Anulação de processo administrativo disciplinar",
 "temas": {}
 },
 {
@@ -23785,6 +25051,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende a Autorização Ambiental nº 57952, na área de atuação do Escritório Regional de Paranaguá.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de autorização ambiental em Paranaguá",
 "temas": {
 "autorizacao-ambiental": "",
 "suspensao-licenca": ""
@@ -23800,6 +25067,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Normatiza os procedimentos para o cadastramento de agricultores familiares e de membros de povos e comunidades tradicionais produtores de Produtos Florestais Não Madeireiros (PFNM), em especial de erva-mate, e a declaração de raleio por meio de DLAE (ementa do conversor, montada com os arts. 1º e 3º; o texto do SIA não traz ementa).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro de produtores tradicionais de erva-mate",
 "temas": {
 "agricultura-familiar": "",
 "app": "",
@@ -23835,6 +25103,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer critérios para a análise técnica de requerimentos de Outorga para empreendimentos localizados na subbacia hidrográfica do rio Azul.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Análise de outorga na sub-bacia do Rio Azul",
 "temas": {
 "outorga": "",
 "recursos-hidricos": "",
@@ -23851,6 +25120,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Retificar a Portaria IAT número 99/2020.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -23863,6 +25133,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Orientação aos proprietários ou possuidores de imóveis rurais atingidos por incêndios florestais",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Imóveis rurais atingidos por incêndios florestais",
 "temas": {
 "dano-ambiental": "",
 "incendio-florestal": "",
@@ -23879,6 +25150,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instaura processo de verificação preliminar",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Apuração sobre veículos inservíveis do IAT",
 "temas": {}
 },
 {
@@ -23891,6 +25163,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o Plano de Manejo da APA da Serra da Esperança - utilização de Organismos Geneticamente Modificados",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Transgênicos na APA da Serra da Esperança",
 "temas": {
 "apa": "",
 "plano-manejo": "",
@@ -23907,6 +25180,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a análise de pedidos de municípios para exercer o licenciamento ambiental de impacto local.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de impacto local pelos municípios",
 "temas": {
 "licenciamento-ambiental": "",
 "licenciamento-municipal": ""
@@ -23922,6 +25196,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Suspende os efeitos do art. 16 da Portaria IAP nº 212/2019 e a obrigatoriedade do uso da plataforma SGA-MR, e exige Relatório de Recebimento de Resíduos e MTRs do SINIR (ementa descritiva do conversor).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Comprovação do recebimento de resíduos por MTR",
 "temas": {
 "residuo-solido": "",
 "mtr": "",
@@ -23940,6 +25215,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instituir o Roteiro Metodológico único para elaboração de Planos de Manejo de Reservas Particulares do Patrimônio Natural no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Planos de manejo de RPPN",
 "temas": {
 "plano-manejo": "",
 "rppn": "",
@@ -23956,6 +25232,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o modelo de Documento de Oficialização da Demanda para contratações de sistemas de informação finalísticos no IAT.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Contratação de sistemas de informação do IAT",
 "temas": {
 "licitacao": ""
 }
@@ -23970,6 +25247,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas de pesca para a piracema de 2022–2023 e revoga a Portaria IAT nº 345/2021.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Defeso da piracema 2022/2023",
 "temas": {
 "defeso": "",
 "pesca": ""
@@ -23985,6 +25263,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Câmara Técnica de Gerenciamento de áreas Contaminadas",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara Técnica de Áreas Contaminadas",
 "temas": {
 "area-contaminada": ""
 }
@@ -23999,6 +25278,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Critérios para delegação do licenciamento, monitoramento e fiscalização ambiental aos municípios (ementa descritiva do conversor).",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Delegação do licenciamento e da fiscalização aos municípios",
 "temas": {
 "delegacao-competencia": "",
 "fiscalizacao": "",
@@ -24016,6 +25296,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Publicar o Termo de Ajustamento de Gestão-TAG nº 21/21.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Termo de Ajustamento de Gestão com o Tribunal de Contas",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -24030,6 +25311,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proíbe temporariamente a pesca nas bacias dos rios das Cinzas, Ivaí, Itararé, Paranapanema 4, Piquiri, Pirapó e Tibagi.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição temporária da pesca em bacias do Paraná",
 "temas": {
 "pesca": ""
 }
@@ -24044,6 +25326,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Subcomissão Permanente de Avaliação de Documentos/Gestão Hídrica",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Avaliação de documentos da gestão hídrica",
 "temas": {
 "recursos-hidricos": ""
 }
@@ -24058,6 +25341,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer procedimento para Requerimento Ambiental para Reforma Simples - RARS em residências localizadas nas Áreas de Vila e da Área da Ponta Oeste, na Ilha do Mel.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reforma simples de residências na Ilha do Mel",
 "temas": {
 "anuencia": "",
 "unidade-conservacao": "",
@@ -24074,6 +25358,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer até o dia 31 de julho de 2022 a validade para as Declarações de Uso Insignificante emitidas sem vencimento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Validade das declarações de uso insignificante",
 "temas": {
 "recursos-hidricos": "",
 "uso-insignificante": ""
@@ -24089,6 +25374,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Normativas referentes à doação de mudas nativas proveniente dos viveiros do Instituto Água e Terra priorizando atendimento ao Programa de Regularização Ambiental e ao Paraná Mais Verde.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "restauracao-ecologica": "",
 "semente": "",
@@ -24105,6 +25391,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa a Câmara Técnica de apoio ao licenciamento e à fiscalização de empreendimentos de combustíveis.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara Técnica de Combustíveis",
 "temas": {
 "area-contaminada": "",
 "licenciamento-ambiental": "",
@@ -24121,6 +25408,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Atualizar a Política de Privacidade de Dados Pessoais (PPD)",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Política de privacidade de dados pessoais",
 "temas": {
 "protecao-dados": ""
 }
@@ -24135,6 +25423,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova relatório de Cálculo de Área dos Municípios do Estado 2026",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cálculo de área dos municípios do Paraná",
 "temas": {}
 },
 {
@@ -24147,6 +25436,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprovar o Plano Ambiental de Conservação e Uso do Entorno do Reservatório Artificial-PACUERA da UHE Tibagi Montante.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Entorno do reservatório da UHE Tibagi Montante",
 "temas": {
 "pacuera": "",
 "reservatorio": "",
@@ -24163,6 +25453,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Extinguir pelo término do prazo contratual, os Contratos por Prazo Determinado em Regime Especial.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Extinção de contratos temporários do IAT",
 "temas": {}
 },
 {
@@ -24175,6 +25466,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o Cadastro Estadual de Unidades de Conservação e Áreas Especialmente Protegidas - CEUC",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro Estadual de Unidades de Conservação",
 "temas": {
 "icms-ecologico": "",
 "unidade-conservacao": "",
@@ -24191,6 +25483,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Alterar o Plano de Manejo do Parque Estadual do Guartelá.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de manejo do Parque Estadual do Guartelá",
 "temas": {
 "plano-manejo": "",
 "unidade-conservacao": "",
@@ -24207,6 +25500,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a doação de imóveis no interior de unidades de conservação estaduais para compensação de Reserva Legal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Doação de imóveis em unidades de conservação para Reserva Legal",
 "temas": {
 "compensacao-reserva-legal": "",
 "regularizacao-fundiaria": "",
@@ -24223,6 +25517,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Disciplina a impermeabilização de lagoas de tratamento e a dispensa condicionada para agroindústrias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Impermeabilização de lagoas de tratamento de agroindústrias",
 "temas": {
 "agua-subterranea": "",
 "efluente": "",
@@ -24244,6 +25539,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina Suspensão da LI e Portaria de Outorga Prévia",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de licença e outorga por decisão judicial",
 "temas": {
 "licenca-instalacao": "",
 "outorga-previa": "",
@@ -24260,6 +25556,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece a inclusão do Diagnóstico Climático no Estudo de Impacto Ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Diagnóstico climático no EIA",
 "temas": {
 "estudo-impacto-ambiental": "",
 "inventario-emissoes": "",
@@ -24282,6 +25579,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determinar que as usinas sucroalcooleiras deverão apresentar anualmente o Plano de Ação.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de ação para queima controlada em usinas",
 "temas": {
 "cana-de-acucar": "",
 "plano-acao": "",
@@ -24300,6 +25598,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para multas referentes a logística reversa de embalagens de agrotóxicos",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Multas da logística reversa de embalagens de agrotóxicos",
 "temas": {
 "agrotoxico": "",
 "auto-infracao": "",
@@ -24319,6 +25618,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Atualiza o Manual Técnico de Outorgas",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manual Técnico de Outorgas",
 "temas": {
 "efluente": "",
 "hidraulica": "",
@@ -24342,6 +25642,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Interdição de atividades no Rio São João devido a acidente ambiental.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "acidente-ambiental": "",
 "interdicao": "",
@@ -24358,6 +25659,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instituir procedimentos para o apoio as Unidades de Conservação do Paraná, por meio de doações de pessoas jurídicas de direito privado - INVESTE PARQUES.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Doações privadas para unidades de conservação",
 "temas": {
 "doacao": "",
 "unidade-conservacao": ""
@@ -24373,6 +25675,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o uso de drones e similares em unidades de conservação estaduais (ementa descritiva do conversor).",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -24385,6 +25688,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designar as servidoras CINTIA FURQUIN GARCIA KNOB e CRISTIANE MACIEL ABRHAMS, para responderem pela Gestão dos Convênios com repasses financeiros.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "redacao-alterada": "art1_cpt"
 }
@@ -24399,6 +25703,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova Regimento Interno do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama e seu respectivo Quadro Demonstrativo Detalhado dos Cargos Comissionados Executivos - CCE e das Funções Comissionadas Executivas - FCE",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regimento interno do Ibama",
 "temas": {}
 },
 {
@@ -24411,6 +25716,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos administrativos que disciplinam a atuação dos órgãos e entidades da administração pública federal em processos de licenciamento ambiental de competência do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Funai, Palmares, Iphan e Saúde no licenciamento federal",
 "temas": {}
 },
 {
@@ -24423,6 +25729,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os requisitos para aptidão e cadastro de Instituições de Guarda e Pesquisa de Bens Arqueológicos, seus deveres e as normas para emissão de Declaração de Endosso Institucional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Guarda e pesquisa de bens arqueológicos",
 "temas": {}
 },
 {
@@ -24435,6 +25742,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a periodicidade da disponibilização pública dos dados do módulo do Manifesto de Transporte de Resíduos do Sistema Nacional de Informações sobre a Gestão de Resíduos Sólidos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Divulgação de dados do Manifesto de Transporte de Resíduos",
 "temas": {}
 },
 {
@@ -24447,6 +25755,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta os arts. 56 e 76 do Decreto nº 7.404, de 23 de dezembro de 2010, e o art. 8º do Decreto nº 10.388, de 5 de junho de 2020, institui o Manifesto de Transporte de Resíduos - MTR nacional, como ferramenta de gestão e documento declaratório de implantação e operacionalização do plano de gerenciamento de resíduos, dispõe sobre o Inventário Nacional de Resíduos Sólidos e complementa a Portaria nº 412, de 25 de junho de 2019.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Manifesto de Transporte de Resíduos nacional",
 "temas": {
 "armazenamento-residuo": "",
 "destinacao-final": "",
@@ -24511,6 +25820,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre procedimentos para o licenciamento ambiental federal de atividades e empreendimentos de exploração e produção de petróleo e gás natural no ambiente marinho e em zona de transição terra-mar.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de petróleo e gás no mar",
 "temas": {}
 },
 {
@@ -24523,6 +25833,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os procedimentos de controle e de vigilância da qualidade da água para consumo humano e seu padrão de potabilidade.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "potabilidade": "",
 "padrao-qualidade": "",
@@ -24566,6 +25877,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Portaria de Potabilidade"
 ],
+"nota": "",
 "temas": {
 "potabilidade": "",
 "padrao-qualidade": "",
@@ -24589,6 +25901,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "SÚMULA - estabelece conceitos , parâmetros , procedimentos e critérios técnicos para cálculo do fator ambiental relativo aos municípios contemplados pela existência de mananciais de abastecimento público, bem assim, institui o extrato municipal.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "ICMS Ecológico por mananciais de abastecimento",
 "temas": {
 "abastecimento": "",
 "icms-ecologico": "",
@@ -24607,6 +25920,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta as Boas Práticas de Gerenciamento dos Resíduos de Serviços de Saúde e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Resíduos de serviços de saúde",
 "temas": {
 "armazenamento-residuo": "",
 "aterro-residuos-perigosos": "",
@@ -24731,6 +26045,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Regulamento Técnico para o gerenciamento de resíduos de serviços de saúde.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "armazenamento-residuo": "",
 "aterro-residuos-perigosos": "",
@@ -24781,6 +26096,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o funcionamento de empresas especializadas na prestação de serviço de controle de vetores e pragas urbanas e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle de vetores e pragas urbanas",
 "temas": {
 "boas práticas operacionais": "art3_cpt_inc1",
 "controle de vetores e pragas urbanas": "art3_cpt_inc2",
@@ -24806,6 +26122,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova a Norma de Referência nº 17/2026, que dispõe sobre diretrizes para o reúso não potável de água proveniente de efluentes da prestação de serviços públicos de esgotamento sanitário.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reúso não potável de água de esgoto tratado",
 "temas": {}
 },
 {
@@ -24818,6 +26135,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a autorização para a operação de ponto de abastecimento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Pontos de abastecimento de combustíveis",
 "temas": {
 "ponto-abastecimento": "",
 "combustivel": "",
@@ -24842,6 +26160,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para o cadastramento de Laboratórios de Ensaios Ambientais e de equipamentos para medições ambientais e revoga a Resolução CEMA nº 095/2014.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastramento de laboratórios de ensaios ambientais",
 "temas": {
 "laboratorio": ""
 }
@@ -24856,6 +26175,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento ambiental, estabelece critérios e procedimentos a serem adotados para as atividades poluidoras, degradadoras e/ou modificadoras do meio ambiente e adota outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenca-ampliacao": "",
 "autorizacao-ambiental": "",
@@ -24913,6 +26233,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os critérios e procedimentos para o Gerenciamento de Resíduos Sólidos no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Gerenciamento de resíduos sólidos no Paraná",
 "temas": {
 "armazenamento-temporario": "",
 "aterro-sanitario": "",
@@ -24941,6 +26262,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios, procedimentos e tipologias de atividades, empreendimentos e obras que causem ou possam causar impacto ambiental de âmbito local.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atividades de impacto ambiental local",
 "temas": {
 "consorcio-publico": "",
 "impacto-local": "",
@@ -24969,6 +26291,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Defere o licenciamento, monitoramento e fiscalização ambiental para o Município de Londrina, com todas as tipologias constantes no Anexo I da Resolução CEMA 110/2021.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento ambiental pelo Município de Londrina",
 "temas": {
 "licenciamento-municipal": "",
 "londrina": "",
@@ -24987,6 +26310,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece limites para o parâmetro Escherichia coli, em águas naturais, no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Limites de Escherichia coli em águas naturais",
 "temas": {
 "agua-doce": "",
 "agua-salina": "",
@@ -25017,6 +26341,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre procedimentos para Proteção da Qualidade do Solo e das Águas Subterrâneas e sobre o Gerenciamento de Áreas Contaminadas no Estado do Paraná, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Qualidade do solo e gerenciamento de áreas contaminadas",
 "temas": {
 "agua-subterranea": "",
 "area-contaminada": "",
@@ -25098,6 +26423,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Obriga as empresas com atividade na área de manipulação de chumbo e seus derivados localizadas no Paraná a realizar auditoria ambiental independente em suas instalações industriais, e aprova as diretrizes para essas auditorias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Auditoria ambiental em empresas de chumbo",
 "temas": {
 "auditoria": "",
 "pilha-bateria": "",
@@ -25119,6 +26445,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento ambiental, estabelece critérios e procedimentos a serem adotados para as atividades poluidoras, degradadoras e/ou modificadoras do meio ambiente e adota outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-ambiental": "",
 "certidao-municipal": "",
@@ -25157,6 +26484,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Obriga as empresas com atividade na área de petróleo e derivados localizadas no Paraná a realizar auditoria ambiental independente em suas instalações industriais, marítimas e terrestres, e aprova as diretrizes para essas auditorias.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Auditoria ambiental em empresas de petróleo",
 "temas": {
 "armazenamento": "",
 "auditoria": "",
@@ -25179,6 +26507,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento ambiental, estabelece condições e critérios e dá outras providências, para Empreendimentos Industriais.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "industria": "",
 "licenciamento-ambiental": "",
@@ -25219,6 +26548,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece a exigência e os critérios na solicitação e emissão de Autorizações Ambientais para coprocessamento de resíduos em fornos de cimento, com fins de substituição de matéria prima ou aproveitamento energético.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Coprocessamento de resíduos em fornos de cimento",
 "temas": {
 "automonitoramento": "",
 "autorizacao-ambiental": "",
@@ -25249,6 +26579,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre Critérios e Padrões de ecotoxicidade para o Controle de Efluentes Líquidos lançados em águas superficiais no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ecotoxicidade de efluentes líquidos",
 "temas": {
 "agua-doce": "",
 "agua-salobra": "",
@@ -25273,6 +26604,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios, procedimentos e tipologias para o licenciamento ambiental municipal de atividades, obras e empreendimentos que causem ou possam causar impacto de âmbito local e determina outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "consorcio-publico": "",
 "impacto-local": "",
@@ -25299,6 +26631,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece prazos de validade, diferenciados para o Licenciamento Ambiental de Empreendimentos Rodoviários considerados de utilidade pública, objetivando compatibilizar a natureza dos mesmos aos prazos de execução.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "empreendimento-rodoviario": "",
 "licenca-instalacao": "",
@@ -25318,6 +26651,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece condições, critérios e dá outras providências, para empreendimentos de compostagem de resíduos sólidos de origem urbana e de grandes geradores e para o uso do composto gerado.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "compostagem": "",
 "residuo-solido-urbano": "",
@@ -25340,6 +26674,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece diretrizes e critérios orientadores para o licenciamento e outorga, projeto, implantação, operação e encerramento de aterros sanitários, visando o controle da poluição, da contaminação e a minimização de seus impactos ambientais e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "disposicao-final": "",
 "aterro-sanitario": "",
@@ -25371,6 +26706,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a obrigatoriedade de diagnóstico, monitoramento e mitigação dos atropelamentos de animais silvestres nas estradas, rodovias e ferrovias do estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atropelamento de animais silvestres em rodovias e ferrovias",
 "temas": {
 "fauna": "",
 "empreendimento-rodoviario": "",
@@ -25387,6 +26723,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o enquadramento dos corpos de água superficiais na área de abrangência do Comitê da Bacia do Rio Tibagi, em classes, de acordo com os usos preponderantes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Enquadramento dos rios da Bacia do Tibagi",
 "temas": {
 "bacia-tibagi": "",
 "classificacao-corpo-agua": ""
@@ -25402,6 +26739,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o enquadramento dos corpos de água superficiais na área de abrangência do Comitê das Bacias dos rios Cinzas, Itararé, Paranapanema 1 e 2, em classes, de acordo com os usos preponderantes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Enquadramento dos rios Cinzas, Itararé e Paranapanema 1 e 2",
 "temas": {
 "classificacao-corpo-agua": ""
 }
@@ -25416,6 +26754,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece diretrizes e critérios gerais para reuso de água no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reúso de água no Paraná",
 "temas": {
 "agua-subterranea": "",
 "app": "",
@@ -25486,6 +26825,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o enquadramento dos corpos de água superficiais na área de abrangência do Comitê da Bacia Piraponema, em classes, de acordo com os usos preponderantes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Enquadramento dos rios da Bacia do Piraponema",
 "temas": {
 "classificacao-corpo-agua": "",
 "bacia-pirapo": ""
@@ -25501,6 +26841,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o enquadramento dos corpos de água superficiais na área de abrangência do Comitê da Bacia do Paraná 3, em classes, de acordo com os usos preponderantes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Enquadramento dos rios da Bacia do Paraná 3",
 "temas": {
 "bacia-hidrografica": "",
 "classificacao-corpo-agua": "",
@@ -25518,6 +26859,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova o reenquadramento dos corpos de água superficiais na área de abrangência do Comitê da Bacia Hidrográfica do Paraná 3, em classes, de acordo com os usos preponderantes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reenquadramento dos rios da Bacia do Paraná 3",
 "temas": {
 "bacia-hidrografica": "",
 "classificacao-corpo-agua": "",
@@ -25535,6 +26877,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a instituição de Regiões Hidrográficas, Bacias Hidrográficas e Unidades Hidrográficas de Gerenciamento de Recursos Hídricos do Estado do Paraná",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Divisão hidrográfica do Paraná",
 "temas": {
 "bacia-hidrografica": "",
 "recurso-hidrico": ""
@@ -25550,6 +26893,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre critérios e normas gerais sobre a cobrança pelo direito de uso de recursos hídricos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cobrança pelo uso de recursos hídricos",
 "temas": {
 "abastecimento": "",
 "sistema-drenagem": "",
@@ -25582,6 +26926,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Plano Estadual de Recursos Hídricos"
 ],
+"nota": "",
 "temas": {
 "evento-hidrologico-critico": "",
 "monitoramento": "",
@@ -25600,6 +26945,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece diretrizes e critérios gerais para a definição de áreas críticas quanto ao uso de águas superficiais e subterrâneas de domínio do Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Definição de áreas críticas de uso da água",
 "temas": {
 "abastecimento": "",
 "agua-subterranea": "",
@@ -25633,6 +26979,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Propõe as Metas do Plano Nacional de Desenvolvimento da Bioeconomia, com a finalidade de nortear as ações do Estado Brasileiro em favor do desenvolvimento da Bioeconomia no País; e aprova os Capítulos referentes ao Sistema de Salvaguardas, ao Sistema Nacional de Informações e Conhecimento sobre a Bioeconomia, ao Financiamento, aos Impactos e à Ciência, Tecnologia e Inovação, do Plano Nacional de Desenvolvimento da Bioeconomia.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Metas do Plano Nacional da Bioeconomia",
 "temas": {
 "bioeconomia": "",
 "biodiversidade": "",
@@ -25652,6 +26999,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece diretrizes e critérios para a prática de reúso direto não potável de água na modalidade agrícola e florestal, definida na Resolução CNRH nº 54, de 28 de novembro de 2005.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -25664,6 +27012,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece modalidades, diretrizes e critérios gerais para a prática de reúso direto não potável de água, e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "água residuária": "art2_cpt_inc1",
 "reúso de água": "art2_cpt_inc2",
@@ -25684,6 +27033,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a suspensão da concessão de licença para a implantação de novas destilarias de álcool nas bacias hidrográficas localizadas no Pantanal Matogrossense.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de destilarias de álcool no Pantanal",
 "temas": {}
 },
 {
@@ -25696,6 +27046,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre critérios básicos e diretrizes gerais para a avaliação de impacto ambiental",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Avaliação de impacto ambiental e EIA/RIMA",
 "temas": {
 "aeroporto": "",
 "app": "",
@@ -25725,6 +27076,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Cadastro Técnico Federal de atividades e instrumentos de defesa ambiental",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro Técnico Federal de instrumentos de defesa ambiental",
 "temas": {
 "ctf": "",
 "prazo": "",
@@ -25741,6 +27093,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre critérios de padrões de emissão de ruídos decorrentes de quaisquer atividades industriais, comerciais, sociais ou recreativas, inclusive as de propaganda política.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissão de ruídos por atividades em geral",
 "temas": {
 "poluicao-sonora": "",
 "ruido": "",
@@ -25757,6 +27110,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre normas específicas para o licenciamento ambiental de extração mineral, classe II.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de extração mineral classe II",
 "temas": {}
 },
 {
@@ -25769,6 +27123,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os parâmetros básicos para análise dos estágios de sucessão de Mata Atlântica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estágios de sucessão da Mata Atlântica",
 "temas": {}
 },
 {
@@ -25781,6 +27136,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta o licenciamento ambiental em praias onde ocorre a desova de tartarugas marinhas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento em praias de desova de tartarugas marinhas",
 "temas": {}
 },
 {
@@ -25793,6 +27149,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a execução de procedimentos administrativos visando a implantação das Áreas de Relevante Interesse Ecológico - Mata de Santa Genebra/SP, Ilha do Pinheirinho/ PR, llhas Queimada Pequena e Queimada Grande/SP e Ilha do Ameixal/SP",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "ARIEs Mata de Santa Genebra e Ilha do Pinheirinho",
 "temas": {}
 },
 {
@@ -25805,6 +27162,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a criação da Área de Relevante Interesse Ecológico dos Arquipélagos das Cagarras/RJ",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "ARIE do Arquipélago das Cagarras",
 "temas": {}
 },
 {
@@ -25817,6 +27175,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a revisão e elaboração de planos de manejo e licenciamento ambiental da Mata Atlântica",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -25829,6 +27188,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a proibição de atividades em Área de Relevante Interesse Ecológico que afetem o ecossistema.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atividades proibidas em Áreas de Relevante Interesse Ecológico",
 "temas": {}
 },
 {
@@ -25841,6 +27201,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a execução de procedimentos administrativos visando a implementação da Áreas de Relevante Interesse Ecológico – Capetinga-Taquara/DF",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "ARIE Capetinga-Taquara",
 "temas": {}
 },
 {
@@ -25853,6 +27214,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o referendo à Resolução no 5/85.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -25865,6 +27227,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece prazo para os fabricantes de veículos automotores leves de passageiros equipados com motor de ciclo Otto apresentarem ao IBAMA um programa trienal para a execução de ensaios de durabilidade por agrupamento de motores.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Ensaios de durabilidade de emissões de veículos leves",
 "temas": {
 "incluido": "art2_par1"
 }
@@ -25879,6 +27242,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a nova classificação dos veículos automotores para o controle da emissão veicular de gases, material particulado e evaporativo, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Classificação de veículos para controle de emissões",
 "temas": {
 "incluido": "art1-a_cpt",
 "redacao-alterada": "art5_par2"
@@ -25894,6 +27258,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a obrigatoriedade de licenciamento ambiental para as especificações, fabricação, comercialização, e distribuição de novos combustíveis, e da outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de novos combustíveis",
 "temas": {}
 },
 {
@@ -25906,6 +27271,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os limites máximos de emissão de poluentes para os motores destinados a veículos pesados novos, nacionais e importados, e determina a homologação e certificação de veículos novos do ciclo Diesel quanto ao índice de fumaça em aceleração livre.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissão de poluentes por motores de veículos pesados",
 "temas": {}
 },
 {
@@ -25918,6 +27284,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a execução de procedimentos administrativos visando a implantação da Áreas de Relevante Interesse Ecológico – Vale dos Dinossauros e Manguezais da Foz de Rio Mamanguape/PB",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "ARIEs Vale dos Dinossauros e Foz do Mamanguape",
 "temas": {}
 },
 {
@@ -25930,6 +27297,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a destinação de produtos e subprodutos não comestíveis de animais silvestres apreendidos pelo IBAMA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Destinação de produtos de animais silvestres apreendidos",
 "temas": {}
 },
 {
@@ -25942,6 +27310,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os limites máximos de ruído para veículos de passageiros ou modificados.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Limites de ruído de veículos de passageiros",
 "temas": {}
 },
 {
@@ -25954,6 +27323,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre advertência nas peças que contêm amianto.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Advertência em peças com amianto",
 "temas": {}
 },
 {
@@ -25966,6 +27336,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o transporte de produtos perigosos em território nacional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Transporte de produtos perigosos",
 "temas": {}
 },
 {
@@ -25980,6 +27351,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [
 "Programa Silêncio"
 ],
+"nota": "",
 "temas": {
 "poluicao-sonora": "",
 "educacao-ambiental": ""
@@ -25995,6 +27367,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define formações vegetais primárias e estágios sucessionais de vegetação secundária, com finalidade de orientar os procedimentos de licenciamento de exploração da vegetação nativa no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estágios sucessionais da vegetação no Paraná",
 "temas": {}
 },
 {
@@ -26007,6 +27380,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui procedimentos específicos para o licenciamento de atividades relacionadas à exploração e lavra de jazidas de combustíveis líquidos e gás natural.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de exploração de petróleo e gás natural",
 "temas": {}
 },
 {
@@ -26019,6 +27393,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a revisão e complementação dos procedimentos e critérios utilizados para o licenciamento ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Procedimentos e critérios do licenciamento ambiental",
 "temas": {
 "agropecuaria": "",
 "app": "",
@@ -26091,6 +27466,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Exige anuência prévia da CNEN – Comissão Nacional de Energia Nuclear, para toda importação ou exportação de material radioativo, sob qualquer forma e composição química, em qualquer quantidade.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Importação e exportação de material radioativo",
 "temas": {
 "rejeito-radioativo": "",
 "material-radioativo": "",
@@ -26108,6 +27484,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina a suspensão das atividades madeireiras na Mata Atlântica do Estado da Bahia.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão da atividade madeireira na Mata Atlântica da Bahia",
 "temas": {}
 },
 {
@@ -26120,6 +27497,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os prazos para o cumprimento das exigências relativas ao PROCONVE para os veículos importados.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prazos do Proconve para veículos importados",
 "temas": {}
 },
 {
@@ -26132,6 +27510,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre limites de emissão de material particulado para veículo leve comercial e limite máximo de ruído emitido por veículos com características especiais para uso fora de estradas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissão de partículas e ruído de veículos comerciais leves",
 "temas": {}
 },
 {
@@ -26144,6 +27523,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina o Manejo florestal sustentável, Licenciamento Ambiental e Controle e Monitoramento dos empreendimentos de base florestal, na Mata Atlântica no Sul da Bahia",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": "",
 "manejo-florestal": "",
@@ -26160,6 +27540,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece diretrizes para o licenciamento ambiental de postos de combustíveis e serviços e dispõe sobre a prevenção e controle da poluição.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de postos de combustíveis",
 "temas": {
 "licenca-ampliacao": "",
 "condicionante": "",
@@ -26195,6 +27576,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para o licenciamento ambiental simplificado de empreendimentos elétricos com pequeno potencial de impacto ambiental",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento simplificado de empreendimentos elétricos",
 "temas": {
 "geracao-energia": "",
 "licenca-instalacao": "",
@@ -26223,6 +27605,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre modelos de publicação de pedidos de licenciamento",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Modelos de publicação de pedidos de licenciamento",
 "temas": {}
 },
 {
@@ -26235,6 +27618,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento ambiental de empreendimentos nas regiões endêmicas de malária.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento em regiões endêmicas de malária",
 "temas": {}
 },
 {
@@ -26247,6 +27631,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os limites para emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissão de gases por motociclos e ciclomotores",
 "temas": {
 "revogado": "art10_cpt"
 }
@@ -26261,6 +27646,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a constituição de mutirões ambientais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Mutirões ambientais",
 "temas": {}
 },
 {
@@ -26273,6 +27659,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define vegetação remanescente de Mata Atlântica, com vistas à aplicação de Decreto nº 750, de 10 de fevereiro de 1993.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Vegetação remanescente de Mata Atlântica",
 "temas": {}
 },
 {
@@ -26285,6 +27672,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Complementa os casos passíveis de autorização de corte previstos no art. 2º da Resolução nº 278, de 24 de maio de 2001.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corte de espécies nativas ameaçadas de extinção",
 "temas": {}
 },
 {
@@ -26297,6 +27685,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os parâmetros, definições e limites de Áreas de Preservação Permanente de reservatórios artificiais e o regime de uso do entorno.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "APP de reservatórios artificiais",
 "temas": {
 "app": "",
 "area-urbana-consolidada": "",
@@ -26322,6 +27711,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre parâmetros, definições e limites de Áreas de Preservação Permanente.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Limites de Áreas de Preservação Permanente",
 "temas": {
 "app": "",
 "efluente": "",
@@ -26356,6 +27746,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre Licenciamento Ambiental, Estudo de Impacto Ambiental e Relatório de Impacto no Meio Ambiente de atividades e empreendimentos com Organismos Geneticamente Modificados e seus derivados.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de organismos geneticamente modificados",
 "temas": {}
 },
 {
@@ -26368,6 +27759,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os requisitos mínimos e o termo de referência para realização de auditorias ambientais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Requisitos de auditorias ambientais",
 "temas": {
 "redacao-alterada": "art4_cpt"
 }
@@ -26382,6 +27774,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece diretrizes, critérios e procedimentos para a gestão dos resíduos da construção civil.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Gestão de resíduos da construção civil",
 "temas": {
 "armazenamento-residuo": "",
 "transbordo-residuos": "",
@@ -26435,6 +27828,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento ambiental dos empreendimentos de carcinicultura na zona costeira.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de carcinicultura na zona costeira",
 "temas": {}
 },
 {
@@ -26447,6 +27841,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Inventário Nacional de Resíduos Sólidos Industriais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Inventário Nacional de Resíduos Sólidos Industriais",
 "temas": {
 "armazenamento-residuo": "",
 "aterro-residuos-perigosos": "",
@@ -26472,6 +27867,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a nova etapa do Programa de Controle de Emissões Veiculares – PROCONVE.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Novas etapas do Proconve",
 "temas": {
 "revogado": "art23_cpt"
 }
@@ -26486,6 +27882,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre procedimentos e critérios para o funcionamento de sistemas de tratamento térmico de resíduos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Tratamento térmico de resíduos",
 "temas": {
 "redacao-alterada": "art18_cpt"
 }
@@ -26500,6 +27897,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento ambiental de cemitérios.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de cemitérios",
 "temas": {
 "agua-subterranea": "",
 "cemiterio": "",
@@ -26534,6 +27932,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre critérios para a caracterização de atividades ou empreendimentos turísticos sustentáveis como de interesse social para fins de ocupação de dunas originalmente desprovidas de vegetação, na Zona Costeira.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "app": "",
 "interesse-social": "",
@@ -26551,6 +27950,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a classificação dos corpos de água e diretrizes ambientais para o seu enquadramento, bem como estabelece as condições e padrões de lançamento de efluentes, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Classificação e enquadramento dos corpos de água",
 "temas": {
 "abastecimento": "",
 "agua-doce": "",
@@ -26644,6 +28044,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o tratamento e a disposição final dos resíduos dos serviços de saúde e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Tratamento e disposição de resíduos de serviços de saúde",
 "temas": {
 "armazenamento-residuo": "",
 "sistema-drenagem": "",
@@ -26737,6 +28138,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o recolhimento, coleta e destinação final de óleo lubrificante usado ou contaminado.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Coleta e destinação de óleo lubrificante usado",
 "temas": {
 "oleo-lubrificante": "",
 "residuo-perigoso": "",
@@ -26782,6 +28184,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera dispositivos da Resolução n o 335, de 3 de abril de 2003, que dispõe sobre o licenciamento ambiental de cemitérios.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de cemitérios",
 "temas": {
 "agua-subterranea": "",
 "cemiterio": "",
@@ -26800,6 +28203,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define critérios e procedimentos, para o uso agrícola de lodos de esgoto gerados em estações de tratamento de esgoto sanitário e seus produtos derivados, e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "lodo-esgoto": "",
 "uso-agricola": "",
@@ -26838,6 +28242,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre licenciamento ambiental simplificado de Sistemas de Esgotamento Sanitário.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento simplificado de esgotamento sanitário",
 "temas": {
 "efluente": "",
 "esgotamento-sanitario": "",
@@ -26866,6 +28271,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define os empreendimentos potencialmente causadores de impacto ambiental nacional ou regional para fins do disposto no inciso III, § 1o, art. 19 da Lei no 4.771, de 15 de setembro de 1965, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Exploração florestal de impacto nacional ou regional",
 "temas": {
 "cooperacao-institucional": "",
 "georreferenciamento": "",
@@ -26889,6 +28295,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os limites máximos de emissão de poluentes atmosféricos para fontes fixas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissão de poluentes atmosféricos por fontes fixas",
 "temas": {
 "bagaco-cana": "",
 "caldeira": "",
@@ -26942,6 +28349,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos a serem adotados para o licenciamento ambiental de agroindústrias de pequeno porte e baixo potencial de impacto ambiental",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de agroindústrias de pequeno porte",
 "temas": {
 "agroindustria": "",
 "industria-alimenticia": "",
@@ -26965,6 +28373,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a convalidação das resoluções que definem a vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica para fins do disposto no art. 4o § 1o da Lei no 11.428, de 22 de dezembro de 2006.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Convalidação dos estágios de regeneração da Mata Atlântica",
 "temas": {}
 },
 {
@@ -26977,6 +28386,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o descarte contínuo de água de processo ou de produção em plataformas marítimas de petróleo e gás natural, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Descarte de água de produção em plataformas de petróleo",
 "temas": {
 "água de processo ou de produção ou água produzida": "art2_cpt_inc1",
 "área ecologicamente sensível": "art2_cpt_inc2",
@@ -26999,6 +28409,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a classificação e diretrizes ambientais para o enquadramento das águas subterrâneas e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Enquadramento das águas subterrâneas",
 "temas": {
 "agua-subterranea": "",
 "area-protecao-aquifero": "",
@@ -27054,6 +28465,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o inciso II do § 4º e a Tabela X do § 5º, ambos do art. 34 da Resolução do Conselho Nacional do Meio Ambiente- CONAMA nº 357, de 2005, que dispõe sobre a classificação dos corpos de água e diretrizes ambientais para o seu enquadramento, bem como estabelece as condições e padrões de lançamento de efluentes.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Padrões de lançamento de efluentes",
 "temas": {}
 },
 {
@@ -27066,6 +28478,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o conteúdo mínimo do Plano de Emergência Individual para incidentes de poluição por óleo em águas sob jurisdição nacional, originados em portos organizados, instalações portuárias, terminais, dutos, sondas terrestres, plataformas e suas instalações de apoio, refinarias, estaleiros, marinas, clubes náuticos e instalações similares, e orienta a sua elaboração.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de emergência para poluição por óleo",
 "temas": {
 "ações suplementares": "art2_cpt_inc1",
 "áreas ecologicamente sensíveis": "art2_cpt_inc2",
@@ -27106,6 +28519,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a obrigatoriedade do licenciamento ambiental para as atividades, obras, planos e projetos a serem instalados nas áreas de restinga.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento em áreas de restinga",
 "temas": {}
 },
 {
@@ -27118,6 +28532,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "São consideradas Área de Segurança Aeroportuária - ASA as áreas abrangidas por um determinado raio a partir do centro geométrico do aeródromo,",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "aeroporto": ""
 }
@@ -27132,6 +28547,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Câmara Técnica Recursal de Infrações Ambientais, define sua finalidade, composição e competência.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "infracao-ambiental": "",
 "processo-administrativo": ""
@@ -27147,6 +28563,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os limites máximos de chumbo, cádmio e mercúrio para pilhas e baterias comercializadas no território nacional e os critérios e padrões para o seu gerenciamento ambientalmente adequado, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Limites de metais pesados em pilhas e baterias",
 "temas": {
 "pilha-bateria": "",
 "logistica-reversa": "",
@@ -27195,6 +28612,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a nova fase de exigência do Programa de Controle da Poluição do Ar por Veículos Automotores-PROCONVE para veículos pesados novos (Fase P-7) e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissões de veículos pesados, fase P-7 do Proconve",
 "temas": {}
 },
 {
@@ -27207,6 +28625,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e diretrizes para o licenciamento ambiental de aterro sanitário de pequeno porte de resíduos sólidos urbanos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de aterros sanitários de pequeno porte",
 "temas": {
 "aterro-sanitario": "",
 "residuo-solido-urbano": "",
@@ -27223,6 +28642,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Inclui a queima controlada de palha de cana-de-açúcar como atividade poluidora sujeita a prévio Estudo de Impacto Ambiental, por força da ordem judicial liminar proferida pelo Juízo da 2ª Vara da Subseção Federal de Umuarama, no Estado do Paraná, no Processo nº 2009.70.04.000528-2.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "cana-de-acucar": "",
 "queima-controlada": "",
@@ -27239,6 +28659,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos florestais madeireiros brutos e processados de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Inspeção de indústrias madeireiras",
 "temas": {
 "carvao-vegetal": "",
 "cooperacao-institucional": "",
@@ -27269,6 +28690,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e diretrizes para o licenciamento ambiental de novos empreendimentos destinados à construção de habitações de Interesse Social.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de habitação de interesse social",
 "temas": {
 "licenciamento-monofasico": "",
 "uso-habitacional": "",
@@ -27292,6 +28714,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento ambiental da aquicultura, e dá outras providências",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de aquicultura",
 "temas": {
 "incluido": "art6_par5",
 "redacao-alterada": "art10_cpt_inc2"
@@ -27307,6 +28730,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Resolução Conama nº 18, de 06 de maio de 1986, e reestrutura a Comissão de Acompanhamento e Avaliação do PROCONVE – CAP, em seus objetivos, competência, composição e funcionamento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Comissão de acompanhamento do Proconve",
 "temas": {}
 },
 {
@@ -27319,6 +28743,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre nova fase (PROCONVE L6) de exigências do Programa de Controle da Poluição do Ar por Veículos Automotores-PROCONVE para veículos automotores leves novos de uso rodoviário e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissões de veículos leves, fase L-6 do Proconve",
 "temas": {}
 },
 {
@@ -27331,6 +28756,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a prevenção à degradação ambiental causada por pneus inservíveis e sua destinação ambientalmente adequada, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Destinação de pneus inservíveis",
 "temas": {
 "armazenamento-residuo": "",
 "ctf": "",
@@ -27366,6 +28792,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre parâmetros básicos para definição de vegetação primária e dos estágios sucessionais secundários da vegetação de Restinga na Mata Atlântica e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Estágios sucessionais da vegetação de restinga",
 "temas": {}
 },
 {
@@ -27378,6 +28805,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre critérios para a elaboração de Planos de Controle de Poluição Veicular - PCPV e para a implantação de Programas de Inspeção e Manutenção de Veículos em Uso - I/M pelos órgãos estaduais e municipais de meio ambiente e determina novos limites de emissão e procedimentos para a avaliação do estado de manutenção de veículos em uso",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle de poluição e inspeção de veículos em uso",
 "temas": {
 "motociclo": "art2_cpt_inc1",
 "órgão responsável": "art2_cpt_inc2",
@@ -27398,6 +28826,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre critérios e valores orientadores de qualidade do solo quanto à presença de substâncias químicas e estabelece diretrizes para o gerenciamento ambiental de áreas contaminadas por essas substâncias em decorrência de atividades antrópicas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Qualidade do solo e gerenciamento de áreas contaminadas",
 "temas": {
 "agua-subterranea": "",
 "anexo-pendente": "anexo3",
@@ -27441,6 +28870,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre revisão e atualização da Resolução CONA- MA nº 344, de 25 de março de 2004.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -27453,6 +28883,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece diretrizes para as campanhas, ações e projetos de Educação Ambiental, conforme Lei nº 9.795, de 27 de abril de 1999, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Campanhas e projetos de educação ambiental",
 "temas": {}
 },
 {
@@ -27465,6 +28896,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre critérios para a caracterização de atividades e empreendimentos agropecuários sustentáveis do agricultor familiar, empreendedor rural familiar, e dos povos e comunidades tradicionais como de interesse social para fins de produção, intervenção e recuperação de Áreas de Preservação Permanente e outras de uso limitado.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Agricultura familiar consolidada em APP",
 "temas": {}
 },
 {
@@ -27477,6 +28909,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o art. 5º e o art. 12 da Resolução CONAMA nº 418, de 2009, estabelecendo novos prazos para o Plano de Controle da Poluição Veicular e o Programa de Inspeção e Manutenção de Veículos em Uso.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prazos do plano de controle da poluição veicular",
 "temas": {}
 },
 {
@@ -27489,6 +28922,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe, no âmbito do licenciamento ambiental sobre a autorização do órgão responsável pela administração da Unidade de Conservação (UC), de que trata o § 3º do artigo 36 da Lei nº 9.985 de 18 de julho de 2000, bem como sobre a ciência do órgão responsável pela administração da UC no caso de licenciamento ambiental de empreendimentos não sujeitos a EIA-RIMA e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorização de unidades de conservação no licenciamento",
 "temas": {
 "redacao-alterada": "art1_par2"
 }
@@ -27503,6 +28937,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a metodologia de recuperação das Áreas de Preservação Permanente - APPs.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Recuperação de Áreas de Preservação Permanente",
 "temas": {
 "espécie exótica": "art2_cpt_inc1",
 "espécie exótica invasora": "art2_cpt_inc2",
@@ -27520,6 +28955,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre as condições e padrões de lançamento de efluentes, complementa e altera a Resolução nº 357, de 17 de março de 2005, do Conselho Nacional do Meio Ambiente-CONAMA.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "abastecimento": "",
 "automonitoramento": "",
@@ -27580,6 +29016,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece novas fases de controle de emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Novas fases de emissão de motociclos e ciclomotores",
 "temas": {
 "redacao-alterada": "art11_par1"
 }
@@ -27594,6 +29031,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a inclusão no Programa de Controle da Poluição do Ar por Veículos Automotores-PROCONVE e estabelece limites máximos de emissão de ruídos para máquinas agrícolas e rodoviárias novas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissão e ruído de máquinas agrícolas e rodoviárias",
 "temas": {
 "configuração de motor": "art2_cpt_inc1",
 "família de motores": "art2_cpt_inc2",
@@ -27613,6 +29051,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a redação do art. 20 e do art. 33 da Resolução nº 418, de 25 de novembro de 2009, alterada pela Resolução nº 426, de 14 de dezembro de 2010, e regulamenta a entrada em vigor nos estados e nos municípios dos programas de inspeção e manutenção dos motociclos e veículos similares com motor do ciclo Otto de 4 tempos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prazos dos programas de inspeção veicular",
 "temas": {}
 },
 {
@@ -27625,6 +29064,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Complementa as Resoluções nº 05/1989 e nº 382/2006. Estabelece os limites máximos de emissão de poluentes atmosféricos para fontes fixas instaladas ou com pedido de licença de instalação anteriores a 02 de janeiro de 2007.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissão de poluentes por fontes fixas antigas",
 "temas": {}
 },
 {
@@ -27637,6 +29077,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Aprova a lista de espécies indicadoras dos estágios sucessionais de vegetação de restinga para o Estado do Paraná, de acordo com a Resolução nº 417, de 23 de novembro de 2009.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Espécies indicadoras da vegetação de restinga no Paraná",
 "temas": {}
 },
 {
@@ -27649,6 +29090,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera os limites de emissão da tabela 3 do Anexo I da Resolução nº 418, de 25 de novembro de 2009, que dispõe sobre critérios para a elaboração de Planos de Controle de Poluição Veicular-PCPV e para a implantação de Programas de Inspeção e Manutenção de Veículos em Uso-I/M pelos órgãos estaduais e municipais de meio ambiente.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Limites de emissão na inspeção de motociclos",
 "temas": {}
 },
 {
@@ -27661,6 +29103,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os procedimentos de controle da importação de resíduos, conforme as normas adotadas pela Convenção da Basiléia sobre o Controle de Movimentos Transfronteiriços de Resíduos Perigosos e seu Depósito.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Importação de resíduos",
 "temas": {
 "resíduos perigosos - classe i": "art2_cpt_inc1",
 "resíduos não inertes - classe iia": "art2_cpt_inc2",
@@ -27683,6 +29126,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece as diretrizes gerais e os procedimentos referenciais para o gerenciamento do material a ser dragado em águas sob jurisdição nacional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Gerenciamento de material dragado",
 "temas": {
 "águas sob jurisdição nacional": "art2_cpt_inc1",
 "área de disposição do material dragado": "art2_cpt_inc2",
@@ -27712,6 +29156,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para o licenciamento ambiental em assentamento de reforma agrária, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento em assentamentos de reforma agrária",
 "temas": {
 "agropecuaria": "",
 "assentamento": "",
@@ -27738,6 +29183,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para o licenciamento ambiental de empreendimentos de geração de energia elétrica a partir de fonte eólica em superfície terrestre, altera o art. 1º da Resolução CONAMA n.º 279, de 27 de julho de 2001, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de energia eólica em terra",
 "temas": {
 "empreendimento eólico": "art2_cpt_inc1",
 "microgerador eólico": "art2_cpt_inc2",
@@ -27754,6 +29200,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o controle ambiental de produtos destinados à remediação.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Produtos para remediação ambiental",
 "temas": {}
 },
 {
@@ -27766,6 +29213,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre os requisitos e critérios técnicos mínimos necessários para o licenciamento ambiental de estabelecimentos destinados ao recebimento de embalagens de agrotóxicos e afins, vazias ou contendo resíduos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Recebimento de embalagens de agrotóxicos",
 "temas": {
 "posto": "art2_cpt_inc1",
 "central": "art2_cpt_inc2",
@@ -27783,6 +29231,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre critérios para a autorização de uso de produtos ou de agentes de processos físicos, químicos ou biológicos para o controle de organismos ou contaminantes em corpos hídricos superficiais e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle de organismos e contaminantes em corpos hídricos",
 "temas": {}
 },
 {
@@ -27795,6 +29244,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e diretrizes para o licenciamento ambiental dos aeroportos regionais.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de aeroportos regionais",
 "temas": {
 "aeroporto regional": "art2_cpt_inc1",
 "sítio aeroportuário": "art2_cpt_inc2",
@@ -27816,6 +29266,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o uso de dispersantes químicos em incidentes de poluição por óleo no mar.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Dispersantes químicos em vazamentos de óleo no mar",
 "temas": {
 "aplicação subaquática": "art2_cpt_inc1",
 "aplicação prolongada de dispersante": "art2_cpt_inc2",
@@ -27843,6 +29294,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Resolução nº 411, de 6 de maio de 2009, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Inspeção de indústrias madeireiras",
 "temas": {
 "incluido": "art6_par1"
 }
@@ -27857,6 +29309,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e procedimentos para garantir o controle e a qualidade ambiental do processo de compostagem de resíduos orgânicos, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compostagem de resíduos orgânicos",
 "temas": {
 "compostagem": "art2_cpt_inc3",
 "residuo-solido": "",
@@ -27886,6 +29339,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a utilização da técnica de queima controlada emergencial como ação de resposta a incidentes de poluição por óleo no mar.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Queima controlada de óleo no mar",
 "temas": {
 "ação de resposta": "art2_cpt_inc1",
 "áreas ambientalmente sensíveis": "art2_cpt_inc2",
@@ -27917,6 +29371,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece a Fase PROCONVE P8 de exigências do Programa de Controle da Poluição do Ar por Veículos Automotores – PROCONVE para o controle das emissões de gases poluentes e de ruído para veículos automotores pesados novos de uso rodoviário e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissões de veículos pesados, fase P-8 do Proconve",
 "temas": {}
 },
 {
@@ -27929,6 +29384,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre padrões de qualidade do ar.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Padrões de qualidade do ar",
 "temas": {
 "revogado": "art1_cpt"
 }
@@ -27943,6 +29399,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece as Fases PROCONVE L7 e PROCONVE L8 de exigências do Programa de Controle da Poluição do Ar por Veículos Automotores – PROCONVE para veículos automotores leves novos de uso rodoviário, altera a Resolução CONAMA nº 15/1995 e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissões de veículos leves, fases L-7 e L-8 do Proconve",
 "temas": {}
 },
 {
@@ -27955,6 +29412,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece a Fase PROMOT M5 de exigências do Programa de Controle da Poluição do Ar por Motociclos e Veículos similares – PROMOT para controle de emissões de gases poluentes e de ruído por ciclomotores, motociclos e veículos similares novos, altera as Resoluções CONAMA nºs 297/2002 e 432/2011, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissões de motociclos, fase M-5 do Promot",
 "temas": {}
 },
 {
@@ -27967,6 +29425,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a Resolução nº 411, de 6 de maio de 2009, que dispõe sobre procedimentos para inspeção de indústrias consumidoras ou transformadoras de produtos e subprodutos florestais madeireiros de origem nativa, bem como os respectivos padrões de nomenclatura e coeficientes de rendimento volumétricos, inclusive carvão vegetal e resíduos de serraria.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Inspeção de indústrias madeireiras",
 "temas": {}
 },
 {
@@ -27979,6 +29438,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define critérios e procedimentos para produção e aplicação de biossólido em solos, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Produção e aplicação de biossólido em solos",
 "temas": {
 "lodo-esgoto": "",
 "uso-agricola": "",
@@ -28028,6 +29488,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento da atividade de coprocessamento de resíduos em fornos rotativos de produção de clínquer.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento do coprocessamento de resíduos em fornos de clínquer",
 "temas": {
 "clínquer": "art4_cpt_inc1",
 "combustível alternativo": "art4_cpt_inc2",
@@ -28065,6 +29526,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento das atividades de transporte, estocagem e uso de pentaclorofenol e pentaclorofenato de sódio",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -28077,6 +29539,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento ambiental de obras de saneamento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de obras de saneamento",
 "temas": {
 "saneamento": "",
 "abastecimento": "",
@@ -28095,6 +29558,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o gerenciamento de resíduos sólidos gerados nos portos, aeroportos, terminais ferroviários e rodoviários e estabelecimentos prestadores de serviços de saúde.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Resíduos de portos, aeroportos e serviços de saúde",
 "temas": {
 "revogado": "art2_cpt"
 }
@@ -28109,6 +29573,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece padrões nacionais de qualidade do ar e fornece diretrizes para sua aplicação.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Padrões nacionais de qualidade do ar",
 "temas": {
 "episodio-critico": "",
 "guia-tecnico": "",
@@ -28144,6 +29609,7 @@ window.CATALOGO_NORMAS = [
 "Programa Nacional de Controle da Qualidade do Ar",
 "Pronar"
 ],
+"nota": "",
 "temas": {
 "emissao-atmosferica": "",
 "episodio-critico": "",
@@ -28189,6 +29655,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece restrições ao uso de determinadas substâncias perigosas em equipamentos eletroeletrônicos comercializados no território nacional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Restrição de substâncias perigosas em equipamentos eletroeletrônicos",
 "temas": {
 "chumbo": "",
 "eletroeletronico": "",
@@ -28232,6 +29699,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre normas e critérios para o licenciamento ambiental da aquicultura.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento ambiental da aquicultura",
 "temas": {
 "aquicultura": "",
 "dominio-uniao": "",
@@ -28259,6 +29727,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre condições, parâmetros, padrões e diretrizes para a gestão do lançamento de efluentes em corpos de água receptores; altera a Resolução nº 357, de 17 de março de 2005, e revoga a Resolução Conama nº 430, de 13 de maio de 2011.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Padrões de lançamento de efluentes",
 "temas": {
 "agua-reuso": "",
 "automonitoramento": "",
@@ -28325,6 +29794,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a atuação dos órgãos do Sistema Nacional do Meio Ambiente na fiscalização da gestão e do gerenciamento de resíduos sólidos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fiscalização da gestão de resíduos sólidos",
 "temas": {}
 },
 {
@@ -28337,6 +29807,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Fase Mar-II do Programa de Controle da Poluição do Ar Por Veículos Automotores - PROCONVE, para o controle das emissões de gases poluentes por máquinas agrícolas e rodoviárias novas e das emissões de ruído por máquinas rodoviárias novas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissões de máquinas agrícolas e rodoviárias, fase MAR-II",
 "temas": {
 "configuração de motor": "art2_cpt_inc1",
 "família de motores": "art2_cpt_inc2",
@@ -28357,6 +29828,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a aprovação de modelos para publicação de pedidos de licenciamento",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Modelos de publicação de pedidos de licenciamento",
 "temas": {}
 },
 {
@@ -28369,6 +29841,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento ambiental de obras do setor de geração de energia elétrica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de obras de geração de energia elétrica",
 "temas": {}
 },
 {
@@ -28381,6 +29854,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o tratamento de resíduos sólidos provenientes de estabelecimentos de saúde, portos e aeroportos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Tratamento de resíduos de saúde, portos e aeroportos",
 "temas": {}
 },
 {
@@ -28393,6 +29867,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a regulamentação do uso de amianto (asbestos) no Brasil.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso de amianto no Brasil",
 "temas": {
 "redacao-alterada": "art6_cpt"
 }
@@ -28407,6 +29882,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o estabelecimento de limites máximos de emissão de poluentes no ar para processos de combustão externa de fontes fixas de poluição.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissão de poluentes por combustão em fontes fixas",
 "temas": {}
 },
 {
@@ -28419,6 +29895,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a vedação da entrada no país de materiais residuais destinados à disposição final e incineração no Brasil.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {}
 },
 {
@@ -28431,6 +29908,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a realização de Audiências Públicas no processo de licenciamento ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Audiências públicas no licenciamento",
 "temas": {}
 },
 {
@@ -28443,6 +29921,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre normas específicas para o licenciamento ambiental de extração mineral, classes I, III a IX.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de extração mineral, exceto classe II",
 "temas": {}
 },
 {
@@ -28455,6 +29934,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define “corredor de vegetação entre remanescentes” como área de trânsito para a fauna.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Corredores de vegetação entre remanescentes",
 "temas": {}
 },
 {
@@ -28467,6 +29947,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece modalidades, diretrizes, critérios gerais e parâmetros mínimos de qualidade para a prática de reúso direto não potável de água proveniente de efluente sanitário tratado em estações de tratamento de esgoto de sistemas públicos de esgotamento sanitário.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reúso não potável de esgoto sanitário tratado",
 "temas": {
 "água de reúso": "art2_cpt_inc1",
 "barreira ou medida de prevenção": "art2_cpt_inc2",
@@ -28492,6 +29973,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Regulamenta a exploração eventual de espécies arbóreas nativas em remanescentes de vegetação nativa do Bioma Mata Atlântica, em ambientes agropastoril e em áreas urbanas.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Exploração eventual de árvores nativas na Mata Atlântica",
 "temas": {
 "mata-atlantica": "",
 "supressao-vegetacao": "",
@@ -28517,6 +29999,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o Programa Voo Livre que cria o cadastro de Áreas de Reabilitação de Animais Silvestres (ARAS) e de Áreas de Soltura de Animais Silvestres (ASAS) e estabelece outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reabilitação e soltura de animais silvestres",
 "temas": {
 "fauna": "",
 "programa-ambiental": "",
@@ -28544,6 +30027,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria a categoria de manejo de fauna Centro de Apoio à Fauna Silvestres (CAFS), e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Centros de Apoio à Fauna Silvestre",
 "temas": {
 "fauna": ""
 }
@@ -28558,6 +30042,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui a Unidade de Gerenciamento de Projeto de Pagamento por Serviços Ambientais UGP/PSA Monos de Castro.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Pagamento por serviços ambientais Monos de Castro",
 "temas": {}
 },
 {
@@ -28570,6 +30055,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre incentivos ao aproveitamento energético de resíduos sólidos por rotas biológicas ou térmicas, buscando priorizar a hierarquia apresentada na PNRS de não-geração, redução, reutilização e reciclagem, bem como incentivos e apoio à pesquisa, desenvolvimento e inovação realizados por órgãos públicos, pela academia e sociedade civil organizada em temas relacionados a rotas tecnológicas de tratamento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Aproveitamento energético de resíduos sólidos",
 "temas": {
 "anexo-pendente": "apendice1",
 "autorizacao-ambiental": "",
@@ -28594,6 +30080,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a metodologia para a gradação de impacto ambiental visando estabelecer critérios de valoração da compensação referente a unidades de proteção integral em licenciamentos ambientais e os procedimentos para a sua aplicação.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "compensacao": "",
 "unidade-conservacao": "",
@@ -28611,6 +30098,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui Câmara Técnica Florestal para análise e parecer técnico em procedimentos de licenciamento ambiental que envolva a supressão de vegetação, no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara Técnica Florestal",
 "temas": {
 "licenciamento-ambiental": "",
 "supressao-vegetacao": "",
@@ -28628,6 +30116,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre procedimentos operacionais do SISTEMA DE CADASTRO AMBIENTAL RURAL, SICAR Paraná, no âmbito do Programa de Regularização Ambiental no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Procedimentos do CAR no Paraná",
 "temas": {
 "sicar": "",
 "car": "",
@@ -28646,6 +30135,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece diretrizes para a elaboração do Plano de Gerenciamento de Resíduos de Serviços de Saúde (PGRSS), simplificado para geradores de até 30 litros por semana e completo para os demais, e o trâmite do PGRSS no licenciamento ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Plano de gerenciamento de resíduos de serviços de saúde",
 "temas": {
 "gerador": "",
 "licenciamento-ambiental": "",
@@ -28665,6 +30155,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para o licenciamento ambiental de empreendimentos de COGERAÇÃO DE ENERGIA no Estado do Paraná e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-ambiental": "",
 "certidao-municipal": "",
@@ -28707,6 +30198,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para licenciamento de empreendimentos de geração de energia elétrica a partir de fonte solar, no âmbito do Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-ambiental": "",
 "casos-omissos": "",
@@ -28748,6 +30240,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o Licenciamento Ambiental de Sistemas de Distribuição de Gás Canalizado e Sistemas de Transporte de Gás Canalizado, no âmbito do Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "anuencia": "",
 "autorizacao-ambiental": "",
@@ -28813,6 +30306,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes procedimentos para o licenciamento ambiental de sistemas de transmissão, distribuição e subestação de energia elétrica, no âmbito do Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "anexo-pendente": "anexo3",
 "anuencia": "",
@@ -28859,6 +30353,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece condições e critérios e adota outras providencias, para o licenciamento ambiental de Empreendimentos de Suinocultura no Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenca-ampliacao": "",
 "anexo-pendente": "anexo2",
@@ -28912,6 +30407,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera o porte micro e mínimo de empreendimentos de bovinocultura constante no Art. 5º e 7º da Resolução SEDEST 055/2019.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "bovinocultura": "",
 "dispensa": "",
@@ -28930,6 +30426,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para baixa da averbação dos Termos de Compromisso de acordo com as disposições da Lei Estadual nº 18.295/2014.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Baixa de termos de compromisso de Reserva Legal",
 "temas": {
 "app": "",
 "averbacao": "",
@@ -28953,6 +30450,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece requisitos, definições, critérios, diretrizes e procedimentos referentes ao licenciamento ambiental de empreendimentos minerários.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenca-ampliacao": "",
 "anexo-pendente": "anexo1",
@@ -29038,6 +30536,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Definir critérios para o Controle da Qualidade do Ar como um dos instrumentos básicos da gestão ambiental para proteção da saúde e bem estar da população e melhoria da qualidade de vida, com o objetivo de permitir o desenvolvimento econômico e social do Estado do Paraná de forma ambientalmente segura.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle da qualidade do ar",
 "temas": {
 "armazenamento-graos": "",
 "asfalto": "",
@@ -29172,6 +30671,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos administrativos para retirada de Espécies Exóticas em Áreas de Preservação Permanente.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Retirada de espécies exóticas em APP",
 "temas": {
 "especie-exotica": "",
 "app": ""
@@ -29187,6 +30687,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o Licenciamento Ambiental, estabelece condições e critérios para Posto Revendedor, Posto de Abastecimento, Instalação de Sistema Retalhista de Combustível – TRR, Posto Flutuante, Base de Distribuição de Combustíveis e dá outras providências.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenca-ampliacao": "",
 "anexo-pendente": "anexo2",
@@ -29237,6 +30738,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de empreendimentos imobiliários urbanos no território paranaense.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de empreendimentos imobiliários urbanos",
 "temas": {
 "licenca-ampliacao": "",
 "anexo-pendente": "anexo2",
@@ -29300,6 +30802,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos para a integração entre procedimentos de licenciamento ambiental e de Outorga para uso de recursos hídricos no território paranaense.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "agua-subterranea": "",
 "anuencia": "",
@@ -29331,6 +30834,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Acrescenta ao art.4º. da Resolução SEDEST n.º 018/2020, documentação complementar para a baixa da averbação dos Termos de Compromissos de Reserva Legal de imóveis abaixo de 04 módulos fiscais, junto ao cartório de registro de móveis.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Baixa de termos de compromisso de Reserva Legal",
 "temas": {
 "averbacao": "",
 "car": "",
@@ -29348,6 +30852,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Autoriza o IAT a expedir certidão atestando que está em análise técnica a solicitação de renovação da licença ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Certidão de renovação de licença em análise",
 "temas": {
 "licenciamento-ambiental": "",
 "certidao": "",
@@ -29364,6 +30869,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Pátio/Estacionamento de Caminhões e /ou Pátio de Containers.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "sistema-drenagem": "",
 "licenca-ampliacao": "",
@@ -29463,6 +30969,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os requisitos para revisão dos Termos de Compromisso de imóveis com área acima de 4 (quatro) módulos fiscais, seguindo os parâmetros da Lei Federal 12.651/2012 e Lei Estadual nº 18.295/2014.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Revisão de termos de compromisso de Reserva Legal",
 "temas": {
 "app": "",
 "averbacao": "",
@@ -29488,6 +30995,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas, critérios e diretrizes para o licenciamento ambiental e a outorga de uso de recursos hídricos de empreendimentos e atividades de aquicultura e maricultura.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenca-ampliacao": "",
 "anexo-pendente": "anexo1",
@@ -29535,6 +31043,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece normas, critérios e diretrizes para o licenciamento ambiental e a outorga de uso de recursos hídricos de empreendimentos e atividades de aquicultura e maricultura.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "abastecimento": "",
 "agricultura-familiar": "",
@@ -29607,6 +31116,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece condições e critérios e dá outras providências, para o licenciamento ambiental de Empreendimentos de Bovinocultura no Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenca-ampliacao": "",
 "anexo-pendente": "anexo2",
@@ -29667,6 +31177,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a dispensa de licenciamento e autorização ambiental às atividades de coleta, transporte e armazenamento temporário de saneantes desinfestantes domissanitários vencidos ou não utilizados, de uso restrito e de suas embalagens pós-consumo, destinados ao combate, à prevenção e ao controle vetores transmissores de doenças de relevância para a saúde pública, tais como dengue, chikungunya, zika, febre amarela urbana, doença de chagas, malária e leishmanioses, dentre outras.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "armazenamento-residuo": "",
 "autorizacao-ambiental": "",
@@ -29691,6 +31202,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes e procedimentos para licenciamento de empreendimentos de geração de energia elétrica a partir de fonte eólica, no âmbito do Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-ambiental": "",
 "casos-omissos": "",
@@ -29737,6 +31249,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios e procedimentos para o licenciamento ambiental simplificado de usinas termelétricas a gás natural para geração de energia através de geradores modulares.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "anexo-pendente": "anexo2",
 "app": "",
@@ -29776,6 +31289,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece definições, critérios, diretrizes procedimentos para licenciamento de unidades de geração de energia elétrica a partir de potencial hidráulico, no âmbito do Estado do Paraná.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenca-ampliacao": "",
 "anuencia": "",
@@ -29820,6 +31334,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Instituir Grupo de Trabalho destinado a levantar e avaliar todos os Contratos e Convênios firmados por esta Secretaria de Estado do Meio Ambiente e Recursos Hídricos",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Avaliação de contratos e convênios da SEMA",
 "temas": {
 "recursos-hidricos": ""
 }
@@ -29834,6 +31349,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre licenciamento ambiental, estabelece condições e padrões ambientais e dá outras providências, para empreendimentos de saneamento.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de empreendimentos de saneamento",
 "temas": {
 "esgoto-sanitario": "",
 "lodo-esgoto": "",
@@ -29850,6 +31366,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "os servidores abaixo nominados, para nas funções correlacionadas, constituir o Núcleo Gerencial do Programa Mata Ciliar no âmbito do Sistema SEMA",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Núcleo Gerencial do Programa Mata Ciliar",
 "temas": {
 "restauracao-ecologica": ""
 }
@@ -29864,6 +31381,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui grupo de trabalho para estruturar o Fórum Permanente de Licenciamento Ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Fórum Permanente de Licenciamento Ambiental",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -29878,6 +31396,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui grupo de trabalho para investigar a empresa Vega do Sul S.A. e produzir relatório.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Investigação da empresa Vega do Sul",
 "temas": {
 "fiscalizacao": ""
 }
@@ -29892,6 +31411,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre a composição do Conselho de Chefias da SEMA e grupos de trabalho.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselho de Chefias da SEMA",
 "temas": {
 "recursos-hidricos": ""
 }
@@ -29906,6 +31426,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece critérios para a qualificação de laboratórios ambientais.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "laboratorio": "",
 "qualificação de laboratórios": "art1_cpt_inc1",
@@ -29924,6 +31445,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer os critérios para solicitações de viagens dos servidores desta Secretaria de Estado do Meio Ambiente e Recursos Hídricos",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Viagens de servidores da SEMA",
 "temas": {
 "fiscalizacao": ""
 }
@@ -29938,6 +31460,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Concede prazo para a comprovação dos padrões de emissão em atividades de geração de calor e energia por combustão de biomassa.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "biomassa": "",
 "emissao-atmosferica": ""
@@ -29953,6 +31476,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "TRANSFERIR o Servidor Saulo Cavalli Gaspar",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Transferência de servidor da SEMA",
 "temas": {}
 },
 {
@@ -29965,6 +31489,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria grupo de trabalho para propor regimento e indicadores de desempenho ambiental por bacia hidrográfica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Indicadores ambientais por bacia hidrográfica",
 "temas": {
 "recursos-hidricos": ""
 }
@@ -29979,6 +31504,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer os prazos de validade de cada tipo de licença, autorização ambiental ou autorização florestal",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prazos de validade de licenças e autorizações",
 "temas": {
 "licenciamento-ambiental": "",
 "validade": ""
@@ -29994,6 +31520,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer requisitos e condições técnicas para o recebimento, manuseio e transporte de embalagens vazias de agrotóxicos",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Recebimento e transporte de embalagens de agrotóxicos",
 "temas": {
 "agrotoxico": "",
 "residuo-solido": ""
@@ -30009,6 +31536,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer requisitos e condições técnicas para a implantação de cemitérios",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Implantação de cemitérios",
 "temas": {
 "cemiterio": "",
 "licenciamento-ambiental": "",
@@ -30042,6 +31570,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Concede prazo para a comprovação dos padrões de emissão em atividades de recebimento, beneficiamento e secagem de grãos.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Emissões do beneficiamento e secagem de grãos",
 "temas": {
 "emissao-atmosferica": ""
 }
@@ -30056,6 +31585,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Ficam suspensos os pagamentos de parcelas oriundas de Contratos e Convênios firmados por esta SEMA e suas Autarquias vinculadas, pelo prazo de 30dias",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Suspensão de pagamentos de contratos e convênios",
 "temas": {}
 },
 {
@@ -30068,6 +31598,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "A servidora CARMEN TEREZINHA LEAL, em substituição a JOSÉ ÁLVARO CARNEIRO, Secretário Executivo do Conselho de Desenvolvimento Territorial do Litoral Paranaense",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselho de Desenvolvimento do Litoral Paranaense",
 "temas": {}
 },
 {
@@ -30080,6 +31611,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DETERMINA a todos os setores desta Secretaria de Estado, bem como às suas autarquias vinculadas Instituto Ambiental do Paraná - IAP e Superintendência de Desenvolvimento de Recursos Hídricos e ...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Atendimento de solicitações internas da SEMA",
 "temas": {
 "licenciamento-ambiental": ""
 }
@@ -30094,6 +31626,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer os critérios adotados para a QUALIFICAÇÃO DE LABORATÓRIOS, visando o atendimento aos programas de Automonitoramento e de Gestão de Recursos Hídricos dos Órgãos Ambientais do Estado ...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Qualificação de laboratórios para automonitoramento",
 "temas": {
 "laboratorio": "",
 "qualificação de laboratórios": "art1_cpt_inc1",
@@ -30112,6 +31645,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CRIAR Grupo de Trabalho com a finalidade de definir e conduzir propostas e mecanismos de seleção de candidatos para o remanejamento de pessoal para atender o acordo com o Banco Alemão KFW,...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Seleção de pessoal para o acordo com o banco KfW",
 "temas": {}
 },
 {
@@ -30124,6 +31658,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Concede prazo até 29 de abril de 2007 para o atendimento das exigências relativas aos resíduos dos serviços de saúde.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Prazo para resíduos de serviços de saúde",
 "temas": {
 "residuo-servico-saude": ""
 }
@@ -30138,6 +31673,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui o formulário D de Informação de Corte com Declaração de Origem para Manejo Florestal de Bracatinga.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Informação de corte para manejo da bracatinga",
 "temas": {
 "autorizacao-florestal": "",
 "supressao-vegetacao": ""
@@ -30153,6 +31689,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina o cadastramento das zonas de risco ambiental pelas regionais da SEMA, do IAP e da SUDERHSA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro de zonas de risco ambiental",
 "temas": {
 "risco-ambiental": ""
 }
@@ -30167,6 +31704,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Define a composição e o prazo do grupo de trabalho sobre a empresa Vega do Sul S.A.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Investigação da empresa Vega do Sul",
 "temas": {
 "fiscalizacao": "",
 "redacao-alterada": "disposicao4"
@@ -30182,6 +31720,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui as diretrizes para a gestão de Bacias Hidrográficas",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Gestão de bacias hidrográficas",
 "temas": {
 "bacia-hidrografica": "",
 "recursos-hidricos": ""
@@ -30197,6 +31736,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "O servidor Paulo Roberto Castella RG 2.078.220-0/PR, para responder pela Coordenadoria de Biodiversidade e Florestas",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Coordenação de Biodiversidade e Florestas",
 "temas": {}
 },
 {
@@ -30209,6 +31749,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria grupo de trabalho para implementar o Conselho Estadual de Proteção à Fauna.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conselho Estadual de Proteção à Fauna",
 "temas": {
 "fauna": ""
 }
@@ -30223,6 +31764,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "CRIAR o Grupo de Trabalho do Portal do Meio Ambiente, abaixo discriminado, que será composto por representantes do Sistema SEMA, em conjunto com a CELEPAR",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Portal do Meio Ambiente",
 "temas": {
 "publicidade": ""
 }
@@ -30237,6 +31779,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "A alteração do valor anual de doação de tubos de concreto, por Município, para atendimento às suas necessidades prioritárias, mediante solicitação escrita e protocolada do Prefeito em exercício...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Doação de tubos de concreto aos municípios",
 "temas": {
 "drenagem": ""
 }
@@ -30251,6 +31794,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre critérios e procedimentos para composição de Equipe Técnica Multidisciplinar, Consultores e Empresas de Consultoria Ambiental para elaboração de Estudo de Impacto Ambiental – EIA.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Equipe técnica para elaboração de EIA",
 "temas": {
 "estudo-impacto-ambiental": "",
 "estudo-ambiental": ""
@@ -30266,6 +31810,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Implementa, no Estado do Paraná, o Programa de Substituição de Florestas Homogêneas com Espécies Exóticas localizadas às margens de rios e cursos d`água, por Florestas Heterogêneas com Espécies Nativas, apropriadas ao desempenho da função de preservação permanente.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "app": "",
 "especie-exotica": "",
@@ -30282,6 +31827,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Proibir expressamente a entrada de visitantes nas dependências do Parque Estadual de Vila Velha",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proibição de visitas ao Parque Estadual de Vila Velha",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -30296,6 +31842,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui grupo de trabalho para acompanhar a elaboração do PROÁGUA Nacional.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Acompanhamento do Proágua Nacional",
 "temas": {
 "bacia-hidrografica": "",
 "recursos-hidricos": ""
@@ -30311,6 +31858,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determinar o trâmite dos procedimentos administrativos protocolados pelos Municípios que informarem documentalmente o cumprimento do disposto no Artigo 3º da Resolução CEMA n.º 088/2013, demonstrando estarem capacitados para exercer as competências administrativas de licenciamento, controle e fiscalização ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Habilitação de municípios para o licenciamento",
 "temas": {
 "municipio-capacitado": "",
 "licenciamento-municipal": "",
@@ -30327,6 +31875,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui grupo de trabalho para propor o Sistema Estadual de Unidades de Conservação.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Proposta do Sistema Estadual de Unidades de Conservação",
 "temas": {
 "unidade-conservacao": ""
 }
@@ -30341,6 +31890,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Procedimentos para compensação ambiental em supressão de vegetação do Bioma Mata Atlântica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Compensação por supressão de Mata Atlântica",
 "temas": {
 "mata-atlantica": "",
 "supressao-vegetacao": "",
@@ -30357,6 +31907,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Cria Câmara Técnica para propor a regulamentação da Auditoria Ambiental Compulsória.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Regulamentação da auditoria ambiental compulsória",
 "temas": {
 "auditoria": "",
 "redacao-alterada": "disposicao6",
@@ -30373,6 +31924,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece procedimentos a serem adotados para o pleito de 2006.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Conduta institucional nas eleições de 2006",
 "temas": {
 "fiscalizacao": ""
 }
@@ -30387,6 +31939,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Dispõe sobre o licenciamento ambiental, autorização ambiental, autorização florestal e anuência prévia para desmembramento e parcelamento de gleba rural.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "licenciamento-ambiental": "",
 "autorizacao-ambiental": "",
@@ -30426,6 +31979,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina que as autorizações florestais devam estar em consonância com o Decreto Federal 750/93 e os demais atos normativos de proteção aplicados ao Bioma Mata Atlântica.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-florestal": "",
 "mata-atlantica": ""
@@ -30441,6 +31995,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina o aprofundamento do cadastro de zonas de risco ambiental.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Cadastro de zonas de risco ambiental",
 "temas": {
 "risco-ambiental": ""
 }
@@ -30455,6 +32010,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui Grupo de Trabalho para efetuar o levantamento, tabulação e formatação das informações sócio-econômicas dos municípios do litoral paranaense.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Dados socioeconômicos dos municípios do litoral",
 "temas": {
 "zona-costeira": ""
 }
@@ -30469,6 +32025,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Determina o estreito cumprimento dos critérios de caracterização de vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica.",
 "situacao": "revogada",
 "apelidos": [],
+"nota": "",
 "temas": {
 "autorizacao-florestal": "",
 "mata-atlantica": ""
@@ -30484,6 +32041,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui grupo de trabalho para propor política estadual de produção sustentada de palmito nativo.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Política de produção de palmito nativo",
 "temas": {
 "mata-atlantica": ""
 }
@@ -30498,6 +32056,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece requisitos e condições técnicas para a concessão de Licenciamento Ambiental de Armazenadoras de Produtos Agrotóxicos, seus componentes e afins",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de armazenadores de agrotóxicos",
 "temas": {
 "agrotoxico": "",
 "licenciamento-ambiental": ""
@@ -30513,6 +32072,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Corrige o nome de representante da SEAB na Câmara de regulamentação da Auditoria Ambiental Compulsória.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Câmara de regulamentação da auditoria ambiental",
 "temas": {
 "auditoria": ""
 }
@@ -30527,6 +32087,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Designa o Diretor-Geral, ALLAN JONES DOS SANTOS, para responder pelo Instituto Ambiental do Paraná",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Direção interina do IAP",
 "temas": {}
 },
 {
@@ -30539,6 +32100,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "A Servidora Angela Maria de Oliveira Carvalho - RG 12.828.799, Chefe do Escritório Regional de Londrina e Coordenadora da Região de Londrina - SEMA do Núcleo Gerencial do Programa Mata Ciliar para res",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Programa Mata Ciliar em Londrina",
 "temas": {
 "restauracao-ecologica": ""
 }
@@ -30553,6 +32115,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "SÚMULA: Regulamenta o Decreto Estadual nº 4.262 de 21 de novembro de 1994 e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Reserva Particular do Patrimônio Natural Estadual",
 "temas": {
 "rppn": "",
 "unidade-conservacao": ""
@@ -30568,6 +32131,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "desmembramento, unificação e fusão de propriedade rural com",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Desmembramento e unificação de imóveis com Reserva Legal",
 "temas": {
 "desmembramento": "",
 "imovel-rural": "",
@@ -30584,6 +32148,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "ÂNGELA MARIA DE OLIVEIRA CARVALHO, RG. 1.282.879-9 para exercer a função de Chefe do Escritório Regional da SEMA, em Londrina",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Chefia do escritório regional da SEMA em Londrina",
 "temas": {}
 },
 {
@@ -30596,6 +32161,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Altera a composição do Comitê Estadual da Reserva da Biosfera da Mata Atlântica.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Comitê da Reserva da Biosfera da Mata Atlântica",
 "temas": {
 "mata-atlantica": "",
 "unidade-conservacao": ""
@@ -30611,6 +32177,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Que o uso de telefone, fax, computadores, impressoras, serviço de reprografia, veículos e demais equipamentos patrimoniados desta Secretaria, seja efetuado exclusivamente quando em serviço, ficando",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Uso de equipamentos e veículos da SEMA",
 "temas": {}
 },
 {
@@ -30623,6 +32190,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "O servidor JOSÉ ROSA DE OLIVEIRA, RG nº 2.245.919-8, Técnico em Recursos Naturais Renováveis do Instituto Ambiental do Paraná, para responder pelas funções de Chefe do Escritório Regional desta Secret",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Chefia de escritório regional da SEMA",
 "temas": {}
 },
 {
@@ -30635,6 +32203,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelecer requisitos, definições, critérios, diretrizes e procedimentos administrativos referentes ao Licenciamento Ambiental e Regularização Ambiental de empreendimentos viários terrestres, públicos e privados, a serem cumpridos no território do Estado do Paraná, na forma da presente Resolução.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Licenciamento de empreendimentos viários terrestres",
 "temas": {
 "licenciamento-ambiental": "",
 "empreendimento-rodoviario": ""
@@ -30650,6 +32219,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "O Servidor LAERTY DUDAS, RG nº 1.614.324-3, para responder pelas funções de Coordenador de Resíduos Sólidos desta Secretaria, a partir de 18 de novembro de 2003.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Coordenação de Resíduos Sólidos da SEMA",
 "temas": {
 "residuo-solido": ""
 }
@@ -30664,6 +32234,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "DETERMINAR a todos os Coordenadores, Chefes de Grupos, Conselhos, Assessorias e Encarregados de Setores o rigoroso cumprimento de horário de trabalho de seus subordinados, adotando sistema próprio de",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Controle de horário de trabalho na SEMA",
 "temas": {}
 },
 {
@@ -30676,6 +32247,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "SUBSTITUIR os membros do CREA/PR, anteriormente designados pela [[resolucao-sema-3-2006|Resolução nº 003/2006-SEMA]]",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Representantes do CREA em grupo da SEMA",
 "temas": {
 "zona-costeira": ""
 }
@@ -30690,6 +32262,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Institui diretrizes e normas para a execução de projetos de Pagamento por Serviços Ambientais destinados às Reservas Particulares do Patrimônio Natural (RPPN) no Estado do Paraná.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Pagamento por serviços ambientais para RPPN",
 "temas": {
 "unidade-conservacao": "",
 "incentivo": "",
@@ -30706,6 +32279,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Os deslocamentos fora da região de jurisdição de trabalho, inclusive por Servidores de Unidades Regionais, sejam previamente submetidos à apreciação do Gabinete Secretarial, ainda que as despesas...",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Autorização de deslocamento de servidores",
 "temas": {}
 },
 {
@@ -30718,6 +32292,7 @@ window.CATALOGO_NORMAS = [
 "ementa": "Estabelece os parâmetros para a fixação do valor da garantia dos contratos de concessão florestal federais, as hipóteses e formas de sua atualização, execução e recomposição, revoga as Resoluções nº 06, de 06 de dezembro de 2011, e nº 09, de 31 de janeiro de 2012, e dá outras providências.",
 "situacao": "vigente",
 "apelidos": [],
+"nota": "Garantia dos contratos de concessão florestal",
 "temas": {}
 }
 ];

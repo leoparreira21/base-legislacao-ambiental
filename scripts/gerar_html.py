@@ -922,13 +922,19 @@ def temas_norma(fm, corpo):
     return temas
 
 
-def item_catalogo(arquivo, fm):
+def notas_verdes():
+    """Expressão única sobre o âmbito da norma, mostrada em verde sob o título quando ela não tem nome popular."""
+    return json.loads((RAIZ / 'consultas' / 'notas-verdes.json').read_text(encoding='utf-8'))
+
+
+def item_catalogo(arquivo, fm, notas):
     apelidos = re.findall(r'"([^"]+)"', fm.get('nomes_alternativos', ''))
     ano = fm.get('ano', '')
     return {'arquivo': arquivo, 'norma': fm.get('norma') or arquivo, 'tipo': fm.get('tipo', ''),
             'esfera': fm.get('esfera', ''), 'orgao': fm.get('orgao', ''),
             'ano': int(ano) if ano.isdigit() else None, 'ementa': fm.get('ementa', ''),
-            'situacao': fm.get('situacao', ''), 'apelidos': apelidos}
+            'situacao': fm.get('situacao', ''), 'apelidos': apelidos,
+            'nota': '' if apelidos else notas.get(arquivo, '')}
 
 
 def leis_decretos_ambientais(fms):
@@ -1035,7 +1041,7 @@ def main():
         por_mae.setdefault(mae, []).append((f, corpo))
 
     nomes = {f.stem: ler_frontmatter(f.read_text(encoding='utf-8'))[0].get('norma', f.stem) for f in paginas}
-    itens, catalogo, fms = [], [], {}
+    itens, catalogo, fms, notas = [], [], {}, notas_verdes()
     for f in paginas:
         fm, corpo = ler_frontmatter(f.read_text(encoding='utf-8'))
         conv = Conversor(existentes, f.stem, f.parent, saida, anexos)
@@ -1051,7 +1057,7 @@ def main():
         if f.parent.name == 'normas':
             itens.append((f.stem, fm.get('norma') or f.stem, fm.get('ementa', '')))
         if f.parent.name not in ('comentarios', 'auxiliares'):
-            catalogo.append({**item_catalogo(f.stem, fm), 'temas': temas_norma(fm, corpo)})
+            catalogo.append({**item_catalogo(f.stem, fm, notas), 'temas': temas_norma(fm, corpo)})
             fms[f.stem] = fm
     # apaga páginas que não existem mais (normas que saíram da base, anexos agora dentro da norma)
     for velho in saida.glob('*.html'):
