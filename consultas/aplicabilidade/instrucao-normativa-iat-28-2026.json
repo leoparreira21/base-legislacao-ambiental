@@ -1,0 +1,3831 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "instrucao-normativa-iat-28-2026",
+  "norma_sha256": "45d7588fb8c8b621ab07fa9ee60654ac5f07797d115fa0245e78447b213491fa",
+  "data_leitura": "2026-12-29",
+  "papel": "procedimento",
+  "resumo": "Posto revendedor, ponto de abastecimento próprio, TRR, posto flutuante ou base de distribuição de combustíveis no Paraná. Enquadra dispensa ou LP/LI/LO, ampliação, regularização e desativação; exige controles de tanques, vazamentos, efluentes, resíduos, poços, passivos e vistoria periódica conforme modalidade e instalações.",
+  "territorio": "Paraná",
+  "atividades": [
+    "posto revendedor varejista",
+    "ponto de abastecimento próprio ou grupo fechado",
+    "instalação ISR/TRR",
+    "posto flutuante fixo sem propulsão",
+    "base de distribuição",
+    "atividades auxiliares de lavagem, troca óleo, oficina, GNV ou transporte próprio",
+    "ampliação, remoção de tanques ou desativação"
+  ],
+  "sinais": [
+    "tanque aéreo (SAAC) ou subterrâneo (SASC), vertical/horizontal, volume total e data fabricação",
+    "comércio de combustível ou abastecimento da frota do detentor",
+    "pista com piso impermeável, canaleta, CSAO, sump, spill, respiro e SMDV",
+    "poço tubular/cacimba, poço de monitoramento, fase livre, laudo BTEX/HPA/TPH",
+    "efluente oleoso, mistura sanitária, lavagem de pesados/reuso, manancial",
+    "resíduo Classe I, OLUC, MTR, PGRS, CCL, RVT e ART",
+    "distâncias escolas/saúde/divisa/captação pública, APP, área úmida, inundação, APA"
+  ],
+  "aplicacoes": [
+    {
+      "aspecto": "licenciamento",
+      "quando": "Estabelecimento com armazenamento/distribuição de combustível líquido, tanque TRR, ponto abastecimento próprio/grupo fechado, embarcação fixa sem propulsão que armazena/distribui/comercializa ou revenda varejista",
+      "exige": "Distinguir base, ISR/TRR (diesel/óleo combustível/querosene iluminante), PA, PF e PR; submetê-los aos critérios específicos da IN no Paraná.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Atividade efetiva, usuários, finalidade comercial e sistema"
+      ],
+      "dispositivos": [
+        "art2_cpt_inc1",
+        "art2_cpt_inc2",
+        "art2_cpt_inc3",
+        "art2_cpt_inc4",
+        "art2_cpt_inc5",
+        "art1_cpt"
+      ],
+      "trecho": "base de distribuição de combustíveis ou estabelecimento de distribuição de combustíveis líquidos: estabelecimento matriz ou filial onde exista instalação de armazenamento e de distribuição de combustíveis líquidos, contrato de cessão de espaço em"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Área a montante de captação pública atual/prevista, ou uso/intervenção em corpo hídrico",
+      "exige": "Identificar manancial e tipo de ato hídrico (prévia, direito de uso, independente ou insignificante) para exigências específicas.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Bacia, ponto de captação e interferência"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc7",
+        "art3_cpt_inc11"
+      ],
+      "trecho": "manancial de abastecimento público: bacia hidrográfica situada a montante do local onde exista ou se preveja futuramente realizar a captação de água para abastecimento público;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Obra temporária, emergencial, melhoria sem impacto/aumento de potencial, ou intervenção de corte de nativa",
+      "exige": "Distinguir AA para obra elegível e AF para exploração/corte/supressão de vegetação nativa; DLAM não as substitui.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art4_cpt_inc1",
+        "art4_cpt_inc2",
+        "art5_cpt_inc5"
+      ],
+      "trecho": "Autorização Ambiental - AA: autoriza a execução de obras que proporcionem ganhos e melhorias ambientais, que não acarretem impactos ambientais na sua instalação e operação, bem como autoriza a execução de atividades, pesquisas e serviços de caráter"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Posto/base/TRR/PF/PA fora da DLAM, novo ou com ampliação acima do porte, alteração definitiva no processo ou nova atividade modificadora",
+      "exige": "Licenciamento sucessivo LP (viabilidade/local), LI (instalação), LO (operação após cumprir licenças); conferir modalidade de ampliação/regularização específica.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art4_cpt_inc4",
+        "art4_cpt_inc6",
+        "art4_cpt_inc9",
+        "art5_cpt_inc1",
+        "art15_cpt",
+        "art15_par1u"
+      ],
+      "trecho": "Licença Prévia - LP: concedida na fase preliminar do planejamento do empreendimento e/ou atividade aprovando sua localização e concepção, atestando a viabilidade ambiental e estabelecendo os requisitos básicos e condicionantes a serem atendidos nas"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Empreendimento licenciado pretende alteração/ampliação definitiva que exige licença específica",
+      "exige": "LPA/LI-A/LOA conforme caso; bifásico LPA+LOA sem LIA quando ampliação/diversificação sem aumento de potencial; LP+LI se LO não necessária. Art.29 trata possibilidade AA.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Impactos, potencial e necessidade LO/LIA"
+      ],
+      "dispositivos": [
+        "art4_cpt_inc5",
+        "art4_cpt_inc7",
+        "art4_cpt_inc10",
+        "art5_cpt_inc2_alia",
+        "art5_cpt_inc2_alib",
+        "art5_cpt_inc4"
+      ],
+      "trecho": "Licença Prévia de Ampliação - LPA: concedida na fase preliminar do planejamento de ampliações ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença de Operação - LO ou de Licença Ambiental Simplificada - LAS, que"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Instalação ou operação irregular, sem licença, em desacordo com licença ou anterior à obrigatoriedade",
+      "exige": "Regularização LIR para instalação, LOR para operação, verificando viabilidade e controles; não autoriza por si só.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art4_cpt_inc8",
+        "art4_cpt_inc11",
+        "art5_cpt_inc3_alia",
+        "art5_cpt_inc3_alib",
+        "art5_cpt_inc3_alic"
+      ],
+      "trecho": "Licença de Instalação de Regularização: concedida para empreendimentos e/ou atividades que estejam em instalação de forma irregular, sem o devido licenciamento ambiental, atestando sua viabilidade ambiental, bem como autorizando sua implantação de"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Ponto de abastecimento com tanques aéreos, tancagem total de até 15.000 L, exclusivamente abastecimento do detentor, sem revenda",
+      "exige": "Pode enquadrar em DLAM; construção atende normas técnicas. Associação que comercializa combustível, especialmente veículos de passeio, não enquadra.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Volume total, sistema aéreo, usuários e localização"
+      ],
+      "dispositivos": [
+        "art6_tab1_lin1",
+        "art7_cpt",
+        "art7_par2"
+      ],
+      "trecho": "Modalidade: Dispensa de Licenciamento Ambiental–DLAM | Critérios: Ponto de abastecimento com instalações aéreas de até 15.000 L de volume total da tancagem destinadas exclusivamente ao abastecimento do detentor das instalações."
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Ponto de abastecimento candidato a DLAM localizado em APP, RL, área úmida, UC proteção integral, zona restritiva incompatível ou requer supressão nativa",
+      "exige": "DLAM não aplicável; em APA só pode em área urbana consolidada ou zona compatível, conforme plano manejo/zoneamento/legislação municipal.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Local, zoneamento e vegetação"
+      ],
+      "dispositivos": [
+        "art6_par1u"
+      ],
+      "trecho": "A emissão de DLAM não será aplicável a empreendimentos localizados em Áreas de Preservação Permanente – APP, Reserva Legal, áreas úmidas, Unidades de Conservação de Proteção Integral, zonas ambientalmente restritivas incompatíveis com a atividade ou"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "PA fora da dispensa, posto revendedor, TRR, posto flutuante ou base de distribuição",
+      "exige": "Modalidade trifásica LP, LI e LO conforme tabela art.6.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Tipologia e critérios"
+      ],
+      "dispositivos": [
+        "art6_tab1_lin2"
+      ],
+      "trecho": "Modalidade: Licenciamento Trifásico–LP,LI e LO | Critérios: Empreendimentos ou atividades que não se enquadrem nas modalidades anteriores."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "PA aéreo até 15.000 L de uso próprio vinculado a indústria ou outra atividade licenciada",
+      "exige": "Requerer DLAM; incorporar PA ao escopo da licença da atividade principal quando renová-la.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Vínculo e critérios DLAM"
+      ],
+      "dispositivos": [
+        "art7_par1"
+      ],
+      "trecho": "Ponto de Abastecimento com instalações aéreas de até 15.000 (quinze mil) litros estar vinculado a outros empreendimentos/atividades, tais como industrias, entre outros, o interessado deverá requerer a DLAM e quando da renovação da licença da"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Construção de instalação aérea de armazenamento",
+      "exige": "Atender NBR 15776 e complementares de localização/distanciamento NBR 17505, ou substitutas.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art8_cpt"
+      ],
+      "trecho": "A construção das instalações aéreas para armazenamento de combustível deve obedecer a ABNT NBR 15776, ou outras que venham a substituir, sendo que aspectos complementares como localização e distanciamento devem obedecer ao disposto pelas ABNT NBRs"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Pista de abastecimento de instalação aérea",
+      "exige": "Piso impermeável, canaletas conectadas a caixa separadora água/óleo (CSAO) e cobertura.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art8_par1"
+      ],
+      "trecho": "A pista de abastecimento deve ser dotada de piso impermeável e canaletas de drenagem interligadas à Caixa Separadora de Água e Óleo - CSAO e cobertura."
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Área de armazenagem aérea e bomba de abastecimento",
+      "exige": "Bacia de contenção, piso impermeável e válvula; bomba preferencialmente dentro, fora exige sump.",
+      "fase": [
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Posição da bomba"
+      ],
+      "dispositivos": [
+        "art8_par2"
+      ],
+      "trecho": "A área de armazenamento deve ser dotada de bacia de contenção, piso impermeável e válvula de contenção, sendo que a bomba de abastecimento deve, preferencialmente, ser instalada dentro da bacia de contenção."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Pedido DLAM de ponto aéreo para abastecimento próprio",
+      "exige": "Protocolar identificação (PJ CNPJ/contrato social; PF CPF/RG; representação RG/CPF/procuração), manifestação de zoneamento municipal, dominialidade atualizada até 90 dias/contrato se locado, declaração sem embargo, mapa de limites/estruturas/distância água/APP/RL/florestas/acessos/referências, memorial e fotos de SAAC com ART, declaração finalidade/usuários/consumo/anexo I.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art9_cpt_inc1",
+        "art9_cpt_inc2",
+        "art9_cpt_inc3",
+        "art9_cpt_inc4",
+        "art9_cpt_inc5",
+        "art9_cpt_inc6",
+        "art9_cpt_inc9",
+        "anexo1"
+      ],
+      "trecho": "dados e documentação de identificação de empreendedor:"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "DLAM, LP ou LPA de empreendimento em imóvel rural",
+      "exige": "Anexar recibo de inscrição SICAR-PR.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Localização rural"
+      ],
+      "dispositivos": [
+        "art9_cpt_inc7",
+        "art16_cpt_inc10",
+        "art31_cpt_inc13"
+      ],
+      "trecho": "cópia do recibo de inscrição no Sistema de Cadastro Ambiental Rural (SICAR- PR), de acordo com artigo 1º do Decreto Estadual nº 8.680, de 06 de agosto de 2013 e parágrafo 3º do artigo 29 da Lei Federal nº 12.651, de 25 de maio de 2012, para imóveis"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "DLAM, LP ou LPA de empreendimento que usa águas superficiais/subterrâneas",
+      "exige": "Portaria(s) de Outorga Prévia e/ou declarações independente/insignificante; LPA aceita também direito de uso.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Uso hídrico e tipo de ato"
+      ],
+      "dispositivos": [
+        "art9_cpt_inc8",
+        "art16_cpt_inc11",
+        "art31_cpt_inc15"
+      ],
+      "trecho": "Portaria(s) de Outorga Prévia e/ou Declaração(ões) de Uso Independente ou Declaração(ões) de Uso Insignificante de Outorga, em se tratando de empreendimento que necessite de uso de recursos hídricos, superficiais ou subterrâneos;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "PA com DLAM aumentou porte ou usa sistema fora da finalidade/critério declarado",
+      "exige": "Solicitar licença aplicável e regularização; desvio sujeita a responsabilidades adm/civil/penal; DLAM não dispensa preservação ambiental.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art10_cpt",
+        "art12_cpt",
+        "art11_cpt"
+      ],
+      "trecho": "Deverá ser solicitada à respectiva Licença Ambiental para qualquer alteração nas características do porte do empreendimento."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Remoção de tanque combustível ou óleo usado contaminado sem nova instalação de componente, operando ou não, com licença vigente ou vencida",
+      "exige": "Pode solicitar AA de remoção, independentemente do número de tanques/periféricos.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art13_cpt_inc1",
+        "art13_par1u"
+      ],
+      "trecho": "remoção dos tanques de combustíveis ou óleo usado contaminado, por determinação do órgão ambiental ou por solicitação do responsável legal, sem que haja nova instalação de qualquer componente do sistema, independentemente do número de tanques e"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Substituição de tanque ou alteração de periféricos sem alterar capacidade volumétrica total (demais alterações sem aumento de potencial)",
+      "exige": "Pode solicitar AA; se ampliar capacidade ou aumentar impactos/potencial, verificar licenciamento de ampliação.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Volume anterior/novo e impacto"
+      ],
+      "dispositivos": [
+        "art13_cpt_inc2",
+        "art13_cpt_inc3"
+      ],
+      "trecho": "substituição dos tanques de combustíveis ou óleo usado contaminado, por determinação do órgão ambiental ou por solicitação do responsável legal, sem alteração da capacidade total volumétrica de armazenamento de combustíveis;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Pedido AA remoção/substituição de SASC",
+      "exige": "Certificado INMETRO da empresa, projeto executivo anexo II/ART, metodologia NBR14973, planta distâncias e memorial quando instalar, histórico de tanques, taxa e anuência proprietário.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art14_cpt_inc1",
+        "art14_cpt_inc2",
+        "art14_cpt_inc2_alia",
+        "art14_cpt_inc2_alib",
+        "art14_cpt_inc2_alic",
+        "art14_cpt_inc3",
+        "art14_cpt_inc4",
+        "art14_cpt_inc5"
+      ],
+      "trecho": "certificado de conformidade emitido pelo INMETRO para a empresa responsável pela remoção e/ou instalação do SASC;"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Serviço de remoção SASC/SAAC com AA emitida",
+      "exige": "Comunicar antecipadamente Município, Corpo de Bombeiros e órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art14_par1"
+      ],
+      "trecho": "Após a emissão da Autorização Ambiental, o empreendimento deve comunicar com antecedência o Poder Público Municipal, Corpo de Bombeiros e órgão ambiental competente, sobre os serviços de remoção de SASC e/ou SAAC."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Concluídos trabalhos de remoção/substituição",
+      "exige": "Apresentar Estudo de Fundo de Cava digital conforme anexo II em até 90 dias da realização dos trabalhos.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art14_par2"
+      ],
+      "trecho": "Em até noventa dias após a realização dos trabalhos, o empreendimento deve apresentar Estudo de Fundo de Cava ao IAT, realizado conforme Termo de Referência do ANEXO II, em meio digital."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Solicitação de LP para novo empreendimento de combustíveis",
+      "exige": "Identificação PJ/PF/representação, manifestação municipal, dominialidade até 90 dias e locação se houver, declaração sem embargo, mapa aéreo SIRGAS2000 UTM (limites, estruturas, distâncias água, APP/RL/florestas, vias/referências, KML/KMZ), intervenientes quando aplicável, publicação DOE e taxa.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art16_cpt_inc1",
+        "art16_cpt_inc2",
+        "art16_cpt_inc3",
+        "art16_cpt_inc4",
+        "art16_cpt_inc5",
+        "art16_cpt_inc9",
+        "art16_cpt_inc12",
+        "art16_cpt_inc13"
+      ],
+      "trecho": "dados e documentação de identificação de empreendedor:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Pedido LP ou LPA de empreendimento pequeno ou médio porte",
+      "exige": "MCE conforme anexo III e ART do profissional.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Porte oficial"
+      ],
+      "dispositivos": [
+        "art16_cpt_inc6_alia",
+        "art31_cpt_inc8_alia"
+      ],
+      "trecho": "Para empreendimentos de pequeno e médio porte: Memorial de Caracterização do Empreendimento (MCE) apresentado conforme as diretrizes do ANEXO III, elaborado por profissional habilitado e acompanhado de Anotação de Responsabilidade Técnica (ART)"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Pedido LP ou LPA de empreendimento grande ou excepcional",
+      "exige": "RAP conforme anexo IV e ART.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Porte oficial"
+      ],
+      "dispositivos": [
+        "art16_cpt_inc6_alib",
+        "art31_cpt_inc8_alib"
+      ],
+      "trecho": "Para empreendimentos de porte grande e excepcional: Relatório Ambiental Preliminar (RAP) apresentado conforme as diretrizes do ANEXO IV, elaborado por profissional habilitado e acompanhado de Anotação de Responsabilidade Técnica (ART) emitida pelo"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Pedido LP para indústria de combustíveis, exceto PA com instalações aéreas de armazenamento/abastecimento",
+      "exige": "Laudo hidrogeológico com ART conforme TR publicado em portaria; PA aéreo especificamente dispensado do inciso VII.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Tipo de PA/sistema"
+      ],
+      "dispositivos": [
+        "art16_cpt_inc7",
+        "art16_par1u"
+      ],
+      "trecho": "laudo hidrogeológico, elaborado por profissional habilitado, acompanhado da respectiva Anotação de Responsabilidade Técnica (ART), conforme Termo de Referência publicado em portaria específica pelo órgão ambiental;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "LP ou LPA exige corte/supressão nativa",
+      "exige": "Relatório de caracterização de flora; só emitir LP/LPA após manifestação sobre tipologia e viabilidade de supressão.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art16_cpt_inc8",
+        "art17_cpt",
+        "art31_cpt_inc11",
+        "art32_cpt"
+      ],
+      "trecho": "Relatório de caracterização da flora, de acordo com norma vigente, quando necessário o corte ou supressão de vegetação nativa;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Prazo de LP ou LPA próximo ao fim sem implantação",
+      "exige": "Não renovar LP; só prorrogar se ainda não concedido prazo máximo.",
+      "fase": [
+        "LP",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Prazo concedido e máximo aplicável"
+      ],
+      "dispositivos": [
+        "art18_cpt",
+        "art33_cpt"
+      ],
+      "trecho": "A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Solicitação de LI após LP",
+      "exige": "Cópia licença anterior, atendimento condicionantes, dominialidade até 90 dias e locação, declaração sem embargo, publicações requerimento LI e concessão LP no DOE, taxas.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art19_cpt_inc1",
+        "art19_cpt_inc2",
+        "art19_cpt_inc3",
+        "art19_cpt_inc4",
+        "art19_cpt_inc10",
+        "art19_cpt_inc11",
+        "art19_cpt_inc12"
+      ],
+      "trecho": "cópia da Licença anterior;"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "LI ou LIA com projeto de SASC/SAAC",
+      "exige": "Memorial ART conforme ABNT descrevendo tanques, instalação/berços, descarga, respiro, válvulas, sumps, monitoramento, tubulações/equipamentos; planta com tanques/linhas, bombas/filtros, compressores, incêndio, gerador, efluentes/resíduos/aditivos, lavagem/edificações/cobertura, elétrica/automação/detecção, poços/bacias.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art19_cpt_inc5",
+        "art19_cpt_inc6",
+        "art34_cpt_inc5",
+        "art34_cpt_inc6"
+      ],
+      "trecho": "memorial descritivo do Sistema de Armazenamento Subterrâneo de Combustíveis – SASC e/ou do Sistema de Armazenamento Aéreo de Combustíveis – SAAC, elaborado por profissional habilitado, acompanhado da respectiva ART, contendo as especificações dos"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "LI ou LIA de posto/base/TRR/PF/PA trifásico",
+      "exige": "PCPA conforme anexo V por profissional habilitado com ART.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art19_cpt_inc7",
+        "art34_cpt_inc7"
+      ],
+      "trecho": "Projeto de Controle de Poluição Ambiental (PCPA) apresentado conforme as diretrizes do ANEXO V, elaborado por profissional(is) habilitado(s) acompanhado da(s) Anotação(ções) de Responsabilidade Técnica emitida pelo Conselho de Classe;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "LI/LIA com necessidade de corte ou supressão nativa",
+      "exige": "Registro projeto no SINAFLOR ou AF; LI só acompanhada de AF e AA referente à fauna emitidas pelo órgão.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art19_cpt_inc8",
+        "art34_cpt_inc8",
+        "art22_cpt"
+      ],
+      "trecho": "número do registro do cadastro do projeto junto ao SINAFLOR, no caso de necessidade de corte ou supressão vegetal nativa ou Autorização Florestal;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Pedido LI envolve projeto de terraplanagem",
+      "exige": "Projeto conforme TR anexo V da IN de empreendimentos imobiliários urbanos no Paraná.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art19_cpt_inc9"
+      ],
+      "trecho": "Projeto de Terraplanagem conforme Termo de Referência (ANEXO V) da Instrução Normativa que estabelece definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de empreendimentos imobiliários urbanos no território paranaense;"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Projeto de LI de empreendimento de combustíveis",
+      "exige": "Projeto de captação para aproveitamento de água de chuva NBR15527, considerando Lei PR 18.730/2016.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art19_cpt_inc13"
+      ],
+      "trecho": "Projeto de sistema de captação para aproveitamento de água de chuva de acordo com os requisitos estabelecidos pela ABNT NBR 15527, considerando o disposto na Lei Estadual 18.730, de 28 de março de 2016."
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "LI/LIA de instalação subterrânea de combustível ou óleo usado contaminado",
+      "exige": "Certificação instaladora INMETRO 009/2011 ou substituta, contrato/ART, certificação tanque INMETRO185/2003 ou sucessora e ART de estudos/projetos/laudos/obras.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art20_cpt_inc1",
+        "art20_cpt_inc2",
+        "art20_cpt_inc3",
+        "art35_cpt_inc1",
+        "art35_cpt_inc2",
+        "art35_cpt_inc3"
+      ],
+      "trecho": "certificação da empresa instaladora, conforme Portaria INMETRO nº 009 de 2011, ou outra que a venha substituir, atendendo às determinações contidas nas Resoluções CONAMA nº 273 de 2000 e nº 319 de 2002, além de contrato de prestação de serviços,"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "LI/LIA de instalação aérea de combustível/óleo usado contaminado",
+      "exige": "Certificação tanques aéreos INMETRO117/2009 ou sucessora quando aplicável, ART projeto SAAC, combate incêndio, bacias, transferência, sistemas mecânico/civil/hidráulico.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art21_cpt_inc1",
+        "art21_cpt_inc2",
+        "art36_cpt_inc1",
+        "art36_cpt_inc2"
+      ],
+      "trecho": "certificação dos Tanques Aéreos de Armazenamento de Derivados de Petróleo e Outros Combustíveis conforme INMETRO nº 117 de 2009 ou outra que a venha substituir, atendendo às determinações contidas nas Resoluções CONAMA nº 273 de 2000 e Resolução nº"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Prazo de LI perto do fim",
+      "exige": "LI não renovável, apenas prorrogação se prazo máximo não concedido.",
+      "fase": [
+        "LP",
+        "LI",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art23_cpt"
+      ],
+      "trecho": "A Licença de Instalação não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Pedido de LO após instalação",
+      "exige": "Cópia licença e atendimento condicionantes, dominialidade até 90 dias/locação, declaração sem embargo, laudo conclusão com ART/projetos mecânico/elétrico/hidráulico e controles implantados, As Built, plano manutenção/correção, CTF, declaração RT, publicações DOE e taxa.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art24_cpt_inc1",
+        "art24_cpt_inc2",
+        "art24_cpt_inc3",
+        "art24_cpt_inc4",
+        "art24_cpt_inc5",
+        "art24_cpt_inc6",
+        "art24_cpt_inc7",
+        "art24_cpt_inc12",
+        "art24_cpt_inc13",
+        "art24_cpt_inc13_ite16",
+        "art24_cpt_inc15",
+        "art24_cpt_inc16",
+        "art24_cpt_inc17"
+      ],
+      "trecho": "cópia da Licença anterior;"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Pedido LO/RLO e transporte próprio de combustível perigoso",
+      "exige": "Plano de emergência ambiental para acidentes de transporte, com técnico habilitado e ART.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Transporte próprio"
+      ],
+      "dispositivos": [
+        "art24_cpt_inc8",
+        "art26_cpt_inc11"
+      ],
+      "trecho": "plano de controle de emergência ambiental para atendimento de acidentes com transporte de produtos perigosos, quando o empreendimento contar com transporte próprio de combustível, elaborado por técnico habilitado, acompanhado da respectiva Anotação"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Pedido LO ou RLO de empreendimento de combustíveis",
+      "exige": "PGRS conforme anexo VI por profissional habilitado com ART.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art24_cpt_inc9",
+        "art26_cpt_inc12"
+      ],
+      "trecho": "Plano de Gerenciamento de Resíduos Sólidos – PGRS, elaborado por profissional(is) legalmente habilitado(s) conforme ANEXO VI acompanhado da respectiva(s) ART(s);"
+    },
+    {
+      "aspecto": "seguranca_trabalho",
+      "quando": "Pedido LO/RLO",
+      "exige": "PGR conforme NR-20 ou norma substituta.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art24_cpt_inc10",
+        "art26_cpt_inc13"
+      ],
+      "trecho": "Plano de Gerenciamento de Risco – PGR, conforme Norma Regulamentadora - NR-20, ou outra que a venha substituir;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Pedido LO/RLO",
+      "exige": "Programa de monitoramento preventivo conforme TR de portaria do órgão.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art24_cpt_inc11",
+        "art26_cpt_inc14"
+      ],
+      "trecho": "Programa de monitoramento preventivo conforme Termo de Referência publicado em Portaria específica pelo órgão ambiental;"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Pedido LO/RLO de empreendimento que necessita de uso hídrico superficial/subterrâneo",
+      "exige": "Outorga Direito de Uso ou declarações independente/insignificante.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Uso hídrico e ato correspondente"
+      ],
+      "dispositivos": [
+        "art24_cpt_inc14",
+        "art26_cpt_inc17"
+      ],
+      "trecho": "Portaria(s) de Outorga de Direito de Uso e/ou Declaração(ões) de Uso Independente ou Declaração(ões) de Uso Insignificante de Outorga, em se tratando de empreendimento que necessite de uso de recursos hídricos, superficiais ou subterrâneos;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "LO ou RLO de SASC (tanques subterrâneos combustível/óleo usado)",
+      "exige": "Ensaio estanqueidade completo linhas, tanques, conexões/tubulações (LO após instalação antes de operação), croqui/ART, ensaios hidrostáticos sumps/spills, laudos/fotos de cada equipamento e certificação INMETRO259/2008, NBR13784.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art25_cpt_inc1",
+        "art27_cpt_inc1"
+      ],
+      "trecho": "certificado ou Laudo do Ensaio de Estanqueidade completo do SASC (linhas, tanques, conexões e tubulações), após a instalação e previamente à operação, acompanhado de croquis do estabelecimento, elaborado por profissional habilitado com a respectiva"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Pedido LO de SASC instalado",
+      "exige": "Notas fiscais equipamentos/periféricos com certificados conformidade e atestado de conformidade do serviço INMETRO ou reconhecimento mútuo.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art25_cpt_inc2",
+        "art25_cpt_inc3"
+      ],
+      "trecho": "cópias das notas fiscais contendo as características dos equipamentos do SASC e periféricos, acompanhadas dos respectivos Certificados de Conformidade emitidos pelo INMETRO, ou por órgão que com ele mantenha reconhecimento mútuo;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Pedido LO de novo empreendimento com detecção de vazamento SASC",
+      "exige": "Certificado de instalação/ART, comprovação treinamento NBR13784, extratos sensores/eventos após configuração; órgão pode admitir itens e laudo referido art.60 §4 em até 60 dias após LO.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Autorização expressa de prazo"
+      ],
+      "dispositivos": [
+        "art25_cpt_inc4_alia",
+        "art25_cpt_inc4_alib",
+        "art25_cpt_inc4_alic",
+        "art25_par1u"
+      ],
+      "trecho": "certificado de instalação do equipamento de detecção e monitoramento de vazamento, com anotação de responsabilidade técnica do responsável pela instalação;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Renovação LO",
+      "exige": "Licença anterior, identificação PJ/PF/representante, condicionantes, dominialidade até 90 dias/locação, declaração sem embargo, protocolos RVT da vigência e RVT atualizado/ART, plano e comprovantes manutenção, CR CTF, declaração RT, publicações DOE e taxas.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art26_cpt_inc1",
+        "art26_cpt_inc2",
+        "art26_cpt_inc3",
+        "art26_cpt_inc4",
+        "art26_cpt_inc5",
+        "art26_cpt_inc8",
+        "art26_cpt_inc9",
+        "art26_cpt_inc10",
+        "art26_cpt_inc15",
+        "art26_cpt_inc16",
+        "art26_cpt_inc16_ite16",
+        "art26_cpt_inc18",
+        "art26_cpt_inc19",
+        "art26_cpt_inc20"
+      ],
+      "trecho": "cópia da Licença anterior;"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "RLO de empreendimento sujeito à Declaração de Carga Poluidora",
+      "exige": "Comprovar DCP conforme Portaria IAP256/2013 ou substituta, se for o caso.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Exigibilidade DCP"
+      ],
+      "dispositivos": [
+        "art26_cpt_inc6"
+      ],
+      "trecho": "comprovante de Declaração de Carga Poluidora (DCP), conforme Portaria IAP nº 256, de 16 de setembro de 2013, ou outra que venha a substitui-la, se for o caso;"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Renovação LO",
+      "exige": "Comprovantes de entrega inventários de resíduos sólidos referentes à vigência anterior.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art26_cpt_inc7"
+      ],
+      "trecho": "comprovante de entrega dos Inventários de Resíduos Sólidos, conforme exigência do Decreto Estadual nº 6.674, de 03 de dezembro de 2002, referente ao período de vigência da Licença de Operação;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "RLO sem apresentação de RVTs anuais e execução do automonitoramento durante licença anterior",
+      "exige": "Estudo de Investigação Preliminar e Confirmatória de Passivos Ambientais como condicionante da renovação.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "RVT e execução de automonitoramento"
+      ],
+      "dispositivos": [
+        "art26_par1u"
+      ],
+      "trecho": "A não apresentação dos Relatórios de Vistoria Técnica-RVT anuais e execução do programa de automonitoramento durante a vigência da licença anterior, importa na elaboração de Estudo de Investigação Preliminar e Confirmatória de Passivos Ambientais"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "RLO de instalação aérea de combustível ou óleo usado contaminado",
+      "exige": "Relatório conforme roteiro de inspeção de tanques aéreos e tubulações do anexo IX.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art28_cpt_inc1"
+      ],
+      "trecho": "Relatório elaborado conforme Roteiro para Inspeção de Tanques Aéreos de Armazenamento de Combustíveis e suas Tubulações (ANEXO IX)."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Ampliação/alteração definitiva de detentor de LO: aumenta potencial poluidor e acarreta impacto na instalação/operação, ou não aumenta nem acarreta impacto",
+      "exige": "Se impactos e aumento, licenciamento específico bi/trifásico; se nenhum impacto nem aumento, pode solicitar AA. Estudos cobrem áreas já licenciadas e ampliadas.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Impactos, alteração de potencial e área"
+      ],
+      "dispositivos": [
+        "art29_cpt",
+        "art29_par1u",
+        "art30_cpt"
+      ],
+      "trecho": "Para as ampliações e/ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença de Operação - LO e que acarretem impactos ambientais na sua instalação e operação, bem como caracterizem aumento de potencial"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Solicitação de LPA para ampliar/substituir instalações de combustíveis",
+      "exige": "Licença e condicionantes, identificação, zoneamento, dominialidade até 90 dias/contrato, sem embargo, mapa SIRGAS UTM/KML/KMZ, relatório motivo/cronograma/qtd/volume tanques e planta antigos/novos, intervenientes se aplicável, CR CTF, DOE/taxa e anuência proprietário.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art31_cpt_inc1",
+        "art31_cpt_inc2",
+        "art31_cpt_inc3",
+        "art31_cpt_inc4",
+        "art31_cpt_inc5",
+        "art31_cpt_inc6",
+        "art31_cpt_inc7",
+        "art31_cpt_inc9",
+        "art31_cpt_inc10",
+        "art31_cpt_inc12",
+        "art31_cpt_inc14",
+        "art31_cpt_inc16",
+        "art31_cpt_inc17",
+        "art31_cpt_inc18"
+      ],
+      "trecho": "cópia da Licença anterior;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Solicitação LIA após LPA",
+      "exige": "Licença anterior e condicionantes, dominialidade até 90 dias/locação, declaração sem embargo, publicações LIA e LPA e taxas.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art34_cpt_inc1",
+        "art34_cpt_inc2",
+        "art34_cpt_inc3",
+        "art34_cpt_inc4",
+        "art34_cpt_inc9",
+        "art34_cpt_inc10",
+        "art34_cpt_inc11"
+      ],
+      "trecho": "cópia da Licença anterior;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "LIA ou LIR com supressão de vegetação nativa",
+      "exige": "Só emitir acompanhada de AF e AA de fauna, incorporar respectivas condicionantes.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art37_cpt",
+        "art37_par1u",
+        "art45_cpt",
+        "art45_par1u"
+      ],
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Ampliação - LIA, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Pedido LOA após ampliação",
+      "exige": "Licença anterior, atendimento condicionantes, dominialidade até 90 dias/locação, sem embargo, laudo obras/ART/controles, As Built mecânico/elétrico/hidráulico, manutenção, CR CTF, declaração RT, DOE e taxas.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art38_cpt_inc1",
+        "art38_cpt_inc2",
+        "art38_cpt_inc3",
+        "art38_cpt_inc4",
+        "art38_cpt_inc5",
+        "art38_cpt_inc6",
+        "art38_cpt_inc7",
+        "art38_cpt_inc11",
+        "art38_cpt_inc12",
+        "art38_cpt_inc12_ite16",
+        "art38_cpt_inc14",
+        "art38_cpt_inc15",
+        "art38_cpt_inc16"
+      ],
+      "trecho": "cópia da Licença anterior;"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "LOA ou LOR de empreendimento de combustíveis",
+      "exige": "PGRS conforme anexo VI com ART.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art38_cpt_inc8",
+        "art46_cpt_inc14"
+      ],
+      "trecho": "Plano de Gerenciamento de Resíduos Sólidos – PGRS, elaborado por profissional(is) legalmente habilitado(s) conforme ANEXO VI acompanhado da respectiva(s) ART(s);"
+    },
+    {
+      "aspecto": "seguranca_trabalho",
+      "quando": "LOA ou LOR",
+      "exige": "PGR conforme NR-20 ou substituta.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art38_cpt_inc9",
+        "art46_cpt_inc15"
+      ],
+      "trecho": "Plano de Gerenciamento de Risco – PGR, conforme Norma Regulamentadora - NR-20, ou outra que a venha substituir;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "LOA ou LOR",
+      "exige": "Programa monitoramento preventivo conforme TR publicado em portaria.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art38_cpt_inc10",
+        "art46_cpt_inc16"
+      ],
+      "trecho": "Programa de monitoramento preventivo conforme Termo de Referência publicado em Portaria específica pelo órgão ambiental;"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "LOA, LIR ou LOR com uso de água superficial/subterrânea",
+      "exige": "Portaria direito de uso ou declaração uso independente/insignificante.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Uso e título hídrico"
+      ],
+      "dispositivos": [
+        "art38_cpt_inc13",
+        "art42_cpt_inc17",
+        "art46_cpt_inc22"
+      ],
+      "trecho": "Portaria(s) de Outorga de Direito de Uso e/ou Declaração(ões) de Uso Independente ou Declaração(ões) de Uso Insignificante de Outorga, em se tratando de empreendimento que necessite de uso de recursos hídricos, superficiais ou subterrâneos;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "LOA de instalação subterrânea de combustível/óleo usado",
+      "exige": "Ensaio completo SASC e/ou SAAC após instalação antes da operação, croqui e ART, hidrostáticos sumps/spills, fotos/laudos, empresa INMETRO259/2008 NBR13784; órgão pode admitir laudo referido no art.60 §4 em até 60 dias após LOA.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Decisão sobre prazo"
+      ],
+      "dispositivos": [
+        "art39_cpt_inc1",
+        "art38_par1u"
+      ],
+      "trecho": "certificado ou Laudo do Ensaio de Estanqueidade completo do SASC e/ou do SAAC (linhas, tanques, conexões e tubulações), após a instalação e previamente à operação, acompanhado de croquis do estabelecimento, elaborado por profissional habilitado com"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "LOA com SASC",
+      "exige": "Notas fiscais e certificados dos equipamentos, atestado serviço INMETRO, certificado/ART detecção vazamento, treinamento e extratos sensores/eventos após inicialização.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art39_cpt_inc2",
+        "art39_cpt_inc3",
+        "art39_cpt_inc4_alia",
+        "art39_cpt_inc4_alib",
+        "art39_cpt_inc4_alic"
+      ],
+      "trecho": "cópias das notas fiscais contendo as características dos equipamentos do SASC e periféricos, acompanhadas dos respectivos Certificados de Conformidade emitidos pelo INMETRO, ou por órgão que com ele mantenha reconhecimento mútuo;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Empreendimento está em instalação/operação sem licença, fora do licenciado ou com licença vencida",
+      "exige": "Requerer licenciamento de regularização.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art40_cpt_inc1",
+        "art40_cpt_inc2",
+        "art40_cpt_inc3"
+      ],
+      "trecho": "nunca obtiveram licenciamento;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Regularização de empreendimento sem ou em desacordo com licença",
+      "exige": "Emitir só se viabilidade locacional/técnica/jurídica. Se inviável, TAC para mudança/encerramento; nos casos IV/V, TAC de reparação condiciona emissão. Não exclui sanções e danos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Viabilidade, histórico e TAC"
+      ],
+      "dispositivos": [
+        "art41_cpt_inc1",
+        "art41_cpt_inc2",
+        "art41_cpt_inc3",
+        "art41_cpt_inc4",
+        "art41_cpt_inc5"
+      ],
+      "trecho": "somente serão emitidas quando da viabilidade locacional, técnica e jurídica do empreendimento e/ou atividade;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Pedido LIR de instalação irregular",
+      "exige": "Identificação, zoneamento, dominialidade 90 dias/locação, sem embargo, mapa SIRGAS2000 UTM KML/KMZ, laudo hidrogeológico/ART, memorial SASC/SAAC e planta equipamentos/controles, PCPA/ART, terraplanagem/TR, intervenientes se aplicável, CR CTF/RT, publicação DOE/taxa.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art42_cpt_inc1",
+        "art42_cpt_inc2",
+        "art42_cpt_inc3",
+        "art42_cpt_inc4",
+        "art42_cpt_inc5",
+        "art42_cpt_inc7",
+        "art42_cpt_inc8",
+        "art42_cpt_inc9",
+        "art42_cpt_inc10",
+        "art42_cpt_inc11",
+        "art42_cpt_inc13",
+        "art42_cpt_inc15",
+        "art42_cpt_inc16",
+        "art42_cpt_inc16_ite16",
+        "art42_cpt_inc18",
+        "art42_cpt_inc19"
+      ],
+      "trecho": "dados e documentação de identificação de empreendedor:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "LIR ou LOR pequeno/médio porte",
+      "exige": "MCE anexo III e ART.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Porte"
+      ],
+      "dispositivos": [
+        "art42_cpt_inc6_alia",
+        "art46_cpt_inc6_alia"
+      ],
+      "trecho": "Para empreendimentos de pequeno e médio porte: Memorial de Caracterização do Empreendimento (MCE) apresentado conforme as diretrizes do ANEXO III, elaborado por profissional habilitado e acompanhado de Anotação de Responsabilidade Técnica (ART)"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "LIR ou LOR grande/excepcional",
+      "exige": "RAP anexo IV e ART.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Porte"
+      ],
+      "dispositivos": [
+        "art42_cpt_inc6_alib",
+        "art46_cpt_inc6_alib"
+      ],
+      "trecho": "Para empreendimentos de porte grande e excepcional: Relatório Ambiental Preliminar (RAP) apresentado conforme as diretrizes do ANEXO IV, elaborado por profissional habilitado e acompanhado de Anotação de Responsabilidade Técnica (ART) emitida pelo"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "LIR ou LOR exige supressão/corte de nativa",
+      "exige": "Registro projeto SINAFLOR ou AF, sem prejuízo art.45.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art42_cpt_inc12",
+        "art46_cpt_inc17"
+      ],
+      "trecho": "número do registro do cadastro do projeto junto ao SINAFLOR, no caso de necessidade de corte ou supressão vegetal nativa ou Autorização Florestal;"
+    },
+    {
+      "aspecto": "reserva_legal_car",
+      "quando": "LIR/LOR em imóvel rural",
+      "exige": "Recibo SICAR-PR.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Imóvel rural"
+      ],
+      "dispositivos": [
+        "art42_cpt_inc14",
+        "art46_cpt_inc19"
+      ],
+      "trecho": "cópia do recibo de inscrição no Sistema de Cadastro Ambiental Rural (SICAR- PR), de acordo com artigo 1º do Decreto Estadual nº 8.680, de 06 de agosto de 2013 e parágrafo 3º do artigo 29 da Lei Federal nº 12.651, de 25 de maio de 2012, para imóveis"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "LIR/LOR de sistema subterrâneo",
+      "exige": "Certificações INMETRO instaladora009/2011 e tanque185/2003 ou sucessoras, contrato/ART e ART técnicos estudos/obras.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art43_cpt_inc1",
+        "art43_cpt_inc2",
+        "art43_cpt_inc3",
+        "art47_cpt_inc1",
+        "art47_cpt_inc2",
+        "art47_cpt_inc3"
+      ],
+      "trecho": "certificação da empresa instaladora, conforme Portaria INMETRO nº 009 de 2011, ou outra que a venha substituir, atendendo às determinações contidas nas Resoluções CONAMA nº 273 de 2000 e nº 319 de 2002, além de contrato de prestação de serviços,"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Regularização LIR/LOR de instalações aéreas combustível/óleo usado",
+      "exige": "Relatório conforme roteiro de inspeção tanques aéreos/tubulações anexo IX.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art44_cpt_inc1",
+        "art48_cpt_inc1"
+      ],
+      "trecho": "Relatório elaborado conforme Roteiro para Inspeção de Tanques Aéreos de Armazenamento de Combustíveis e suas Tubulações (ANEXO IX)."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Requerimento LOR de empreendimento em funcionamento irregular",
+      "exige": "Identificação, manifestação zoneamento, dominialidade 90 dias/locação, declaração sem embargo, mapa SIRGAS/UTM/KML/KMZ, memorial SASC/SAAC e planta equipamentos/controles, PCPA/ART, As Built, plano manutenção, intervenientes se aplicável, CR CTF/RT, DOE/taxa.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art46_cpt_inc1",
+        "art46_cpt_inc2",
+        "art46_cpt_inc3",
+        "art46_cpt_inc4",
+        "art46_cpt_inc5",
+        "art46_cpt_inc8",
+        "art46_cpt_inc9",
+        "art46_cpt_inc10",
+        "art46_cpt_inc11",
+        "art46_cpt_inc12",
+        "art46_cpt_inc18",
+        "art46_cpt_inc20",
+        "art46_cpt_inc21",
+        "art46_cpt_inc21_ite16",
+        "art46_cpt_inc23",
+        "art46_cpt_inc24"
+      ],
+      "trecho": "dados e documentação de identificação de empreendedor:"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Solicitação de LOR",
+      "exige": "Estudo de Investigação Preliminar e Confirmatória de Passivos Ambientais por profissional com ART.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art46_cpt_inc7"
+      ],
+      "trecho": "Estudo de Investigação Preliminar e Confirmatória de Passivos Ambientais elaborado por profissional habilitado, acompanhado da respectiva ART;"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "LOR de empreendimento com transporte próprio de combustível",
+      "exige": "Plano de controle de emergência de acidentes com produtos perigosos, técnico habilitado/ART.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art46_cpt_inc13"
+      ],
+      "trecho": "plano de controle de emergência ambiental para atendimento de acidentes com transporte de produtos perigosos, quando o empreendimento contar com transporte próprio de combustível, elaborado por técnico habilitado, acompanhado da respectiva Anotação"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "LOR com SASC funcionando",
+      "exige": "Laudo estanqueidade completo, croqui, ART, hidrostático sumps/spills, fotos, empresa certificada INMETRO/NBR13784; instalação detecção vazamento/ART, treinamento e extratos sensores/eventos.",
+      "fase": [
+        "LP",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art47_cpt_inc4",
+        "art47_cpt_inc5_alia",
+        "art47_cpt_inc5_alib",
+        "art47_cpt_inc5_alic"
+      ],
+      "trecho": "certificado ou Laudo do Ensaio de Estanqueidade completo do SASC (linhas, tanques, conexões e tubulações), acompanhado de croquis do estabelecimento elaborado por profissional habilitado com a respectiva ART."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "DLAM emitida ou vencimento próximo",
+      "exige": "Validade até 10 anos, renovável a critério técnico do órgão.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art49_cpt_inc1"
+      ],
+      "trecho": "o prazo de validade da Dispensa de Licenciamento Ambiental - DLAM será de até 10 (dez) anos, podendo ser renovada a critério técnico do órgão ambiental competente;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "LP ou LI emitida",
+      "exige": "LP até 5 anos; LI redação “até 02 (dois) a 06 (seis) anos”; não prorrogáveis se concedido prazo máximo, conferir prazo do ato.",
+      "fase": [
+        "LP",
+        "LI",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Prazo indicado no documento"
+      ],
+      "dispositivos": [
+        "art49_cpt_inc2",
+        "art49_cpt_inc3"
+      ],
+      "trecho": "o prazo de validade da Licença Prévia - LP será de até 05 (cinco) anos, não prorrogável se concedido o prazo máximo;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "LO ou AA emitida",
+      "exige": "LO até 6 anos, renovável a critério; AA de 6 meses a 2 anos, prorrogação a critério sem superar máximo.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Prazo do ato e decisão"
+      ],
+      "dispositivos": [
+        "art49_cpt_inc4",
+        "art49_cpt_inc5"
+      ],
+      "trecho": "o prazo de validade da Licença de Operação - LO será de até 06 (seis) anos, renovável a critério do Órgão Licenciador;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Caso demanda manifestação FUNAI/INCRA/IPHAN/ICMBio/CEPHA/DNIT/DER ou outro órgão interveniente",
+      "exige": "Seguir procedimento Decreto 9.541/2025, não presumir todos necessários.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Local e hipótese de intervenção"
+      ],
+      "dispositivos": [
+        "art50_cpt"
+      ],
+      "trecho": "Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o Decreto Estadual nº 9.541, de 10"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Órgão ambiental solicita adequação/documento/informação complementar ou responsabilidade técnica",
+      "exige": "Atender solicitação, anotação/registro de responsabilidade quando exigido.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art51_cpt"
+      ],
+      "trecho": "Caso haja necessidade, o órgão ambiental competente solicitará, a qualquer momento, adequações, documentos e/ou informações complementares do requerente ou de outras instituições envolvidas no licenciamento ambiental em questão, assim como, anotação"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Pendência judicial envolvendo empreendedor, empreendimento ou imóvel",
+      "exige": "Decisão sobre eventual suspensão de licenciamento precedida de manifestação jurídica do órgão; não suspensão automática.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art52_cpt"
+      ],
+      "trecho": "Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão ambiental."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Alteração razão social, estatuto ou contrato social da empresa licenciada",
+      "exige": "Regularizar conforme Decreto 9.541/2025.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art53_cpt"
+      ],
+      "trecho": "A regularização do licenciamento ambiental por motivo de alteração da razão social e/ou do estatuto ou contrato social da empresa, em qualquer fase, deve atender ao que estabelece o Decreto Estadual nº 9.541, de 10 de abril de 2025, que regulamenta"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Operações interrompidas durante vigência da LO",
+      "exige": "Protocolar declaração do responsável com data e previsão retorno se possível, cópia LO, fotos detalhadas e plano hibernação/manutenção/destinação resíduos.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art54_cpt",
+        "art54_cpt_inc1",
+        "art54_cpt_inc2",
+        "art54_cpt_inc3",
+        "art54_cpt_inc4"
+      ],
+      "trecho": "Quando da interrupção das operações do empreendimento, durante a vigência da Licença de Operação, deverá ser protocolado no órgão ambiental declaração do responsável legal comunicando a interrupção da atividade, acompanhada das seguintes informações"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "PA aéreo até 15 m³ vinculado a outro empreendimento; atividade principal já licenciada pretende implantar PA",
+      "exige": "Incluir PA no escopo da licença principal; parágrafo único determina requerer ampliação para implantação por já licenciados. Confrontar art.7 §1 no caso DLAM.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Vínculo, situação da instalação e requisitos DLAM"
+      ],
+      "dispositivos": [
+        "art55_cpt",
+        "art55_par1u"
+      ],
+      "trecho": "No caso de o Ponto de Abastecimento, com instalações aéreas de até 15 m³, estar vinculado a outro empreendimento – a exemplo de indústrias, terminais de cargas, mineradoras, transportadoras, entre outros – o licenciamento ambiental da atividade"
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Implantação/ampliação de empreendimento (exceto PA aéreo até 15 m³) próximo a escola, creche, hospital, posto saúde, asilo ou poço abastecimento público",
+      "exige": "Distância superior a 100 m desde tanques/bombas/filtros/descarga/respiros mais próximos à divisa/receptor indicado; lei mais restritiva prevalece. PA aéreo até 15 m³ segue NBR17505-2.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Distância, tipo PA e norma mais restritiva"
+      ],
+      "dispositivos": [
+        "art56_cpt_inc1",
+        "art56_par1u"
+      ],
+      "trecho": "estar a uma distância superior a 100 (cem) metros, medida a partir dos elementos notáveis mais próximos como tanques, bombas, filtros, descarga à distância e respiros, da divisa de escolas, creches, hospitais, postos de saúde, asilos e poços de"
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Implantação/ampliação de empreendimento (exceto PA aéreo até 15 m³) próximo à divisa de outro imóvel",
+      "exige": "Mínimo 15 m medidos dos elementos notáveis mais próximos, salvo legislação mais restritiva; PA aéreo até 15 m³ segue NBR17505-2.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Distância, capacidade e sistema"
+      ],
+      "dispositivos": [
+        "art56_cpt_inc2",
+        "art56_par1u"
+      ],
+      "trecho": "estar a uma distância de no mínimo de 15 (quinze) metros da divisa com outros imóveis, medida a partir dos elementos notáveis mais próximos (tanques, bombas, filtros, descarga à distância e respiros), salvo legislação específica mais restritiva;"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Implantação/ampliação a montante de captação superficial para abastecimento público, exceto PA aéreo até 15 m³",
+      "exige": "Distância mínima 1.000 m a montante, salvo legislação mais restritiva; exceção I–III para PA aéreo até 15 m³.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Captação, sentido fluxo e distância"
+      ],
+      "dispositivos": [
+        "art56_cpt_inc3",
+        "art56_par1u"
+      ],
+      "trecho": "estar a uma distância mínima de 1.000 (mil) metros à montante do ponto de captação de água de corpos hídricos superficiais para abastecimento público, salvo legislação específica mais restritiva;"
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Implantação/ampliação em área úmida ou área urbana sujeita a inundação por corpo hídrico superficial",
+      "exige": "Localização proibida; exceção do parágrafo único não abrange inciso IV.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art56_cpt_inc4"
+      ],
+      "trecho": "não estar localizado em áreas úmidas, atendendo à Resolução IBAMA/SEMA/IAP nº 005, de 28 de março de 2008, ou outras que a vierem substituir, ou ainda em áreas urbanas sujeitas a inundações por corpos hídricos superficiais."
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Instalação de tanque subterrâneo de combustível/óleo contaminado",
+      "exige": "Somente tanque conforme ABNT e certificação SBAC/INMETRO185/2003; proibida reutilização de tanque subterrâneo usado/recuperado para qualquer fim.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art57_cpt",
+        "art57_par2"
+      ],
+      "trecho": "Somente poderão ser instalados tanques subterrâneos fabricados de acordo com as Normas Técnicas da Associação Brasileira de Normas Técnicas (ABNT) e certificadas no âmbito do Sistema Brasileiro de Avaliação de Conformidade conforme Portaria INMETRO"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Tanque subterrâneo em uso se aproxima do fim da vida útil desde fabricação",
+      "exige": "Vida útil 25 anos da fabricação, não da instalação SMDV; nota fiscal/plaqueta/certificado série-fabricante-data-norma. Requerer licença remoção/substituição com antecedência mínima de 120 dias.",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Data fabricação e vencimento"
+      ],
+      "dispositivos": [
+        "art57_par1",
+        "art58_cpt"
+      ],
+      "trecho": "Para os tanques subterrâneos instalados conforme o caput deste artigo, a vida útil estabelecida é de 25 anos, contados a partir da data de sua fabricação, independente da data de instalação do sistema de monitoramento de detecção de vazamentos,"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Novo empreendimento subterrâneo em karst, basalto fraturado, planície costeira, aluvião ou área de risco a aquífero",
+      "exige": "Pode ser exigido encapsulamento das instalações subterrâneas.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Terreno sensível e decisão técnica"
+      ],
+      "dispositivos": [
+        "art59_cpt"
+      ],
+      "trecho": "Os novos empreendimentos a serem instalados em terrenos sensíveis como Karst, zonas fraturadas de basalto, planícies costeiras, áreas aluvionares, e demais áreas com risco a contaminação de aquíferos subterrâneos, poderá ser exigido o encapsulamento"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "SASC em operação, inclusive com sensores eletrônicos",
+      "exige": "Teste estanqueidade completo a cada período definido, no máximo 3 anos; fotos antes/depois, calibração manômetros e relatórios no RVT.",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Periodicidade do órgão"
+      ],
+      "dispositivos": [
+        "art60_cpt",
+        "art60_par2",
+        "art60_par5"
+      ],
+      "trecho": "Para efeito de controle futuro da integridade dos elementos componentes do Sistema de Abastecimento Subterrâneo de Combustíveis - SASC (linhas, tanques, conexões, tubulações e demais equipamentos), deverá ser apresentado teste de estanqueidade"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Compartimentos de contenção sumps/spills existentes",
+      "exige": "Teste hidrostático no máximo a cada ano, alterável a critério do órgão; fotos antes/depois, certificados calibração e relatório RVT.",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Periodicidade determinada"
+      ],
+      "dispositivos": [
+        "art60_par1",
+        "art60_par2",
+        "art60_par5"
+      ],
+      "trecho": "Deverá ser realizado teste hidrostático para sumps e spills em período não superior a um ano, podendo ser alterado a critério do órgão licenciador."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Instalação de novo SASC ou novo empreendimento pós-vigência",
+      "exige": "Laudo estanqueidade espaço intersticial conforme NBR16795 ou sucessora; ensaios estanqueidade/hidrostático por empresa diferente da instaladora.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Data vigência e empresa"
+      ],
+      "dispositivos": [
+        "art60_par3",
+        "art60_par4"
+      ],
+      "trecho": "Para novas instalações de SASC, deve ser apresentado laudo de estanqueidade no espaço intersticial do tanque, cujo teste deve ser realizado conforme ABNT NBR 16795 ou outra que a venha substituir."
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Sistema exclusivamente de tanques/linhas aéreas SAAC combustível/óleo usado",
+      "exige": "Relatório de inspeção anexo IX, não impor teste SASC pela regra de subterrâneos.",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art60_par6"
+      ],
+      "trecho": "Para sistemas compostos exclusivamente de tanques e linhas aéreas-SAAC, para armazenamento de combustíveis ou óleo usado contaminado, deverá ser apresentado Relatório elaborado conforme Roteiro para Inspeção de Tanques Aéreos de Armazenamento de"
+    },
+    {
+      "aspecto": "emissoes_ar",
+      "quando": "Compartimento de tanque subterrâneo de combustível",
+      "exige": "Tubulação respiro independente, válvulas alívio pressão/vácuo, instalação NBR16764 ou sucessora.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art61_cpt",
+        "art61_par1u"
+      ],
+      "trecho": "Cada compartimento dos tanques subterrâneos de armazenamento de combustíveis deve contar com tubulação de respiro para manutenção da pressão atmosférica, dotada de sistema de controle de emissões (válvulas de alívio de pressão e vácuo) independente."
+    },
+    {
+      "aspecto": "emissoes_ar",
+      "quando": "Válvula de alívio pressão/vácuo em respiro de tanque",
+      "exige": "Manutenção anual por técnico habilitado, laudo nome/qualificação, data, empresa, fotos, descrição, assinatura/ART. Se substituir válvula no ano, nota fiscal dispensa laudo correspondente.",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art62_cpt",
+        "art62_par1",
+        "art62_par2"
+      ],
+      "trecho": "Os empreendimentos devem realizar anualmente a manutenção das válvulas de alívio de pressão e vácuo instaladas nas tubulações de respiro dos tanques de combustíveis."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Tanque subterrâneo e câmaras de contenção sump",
+      "exige": "SMDV no interstício de todos os tanques e todas câmaras, sempre ligado, sensores em perfeito funcionamento, extratos de estado/eventos; NBR13786 e implantação NBR16718 ou sucessoras.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art63_cpt",
+        "art63_par1u"
+      ],
+      "trecho": "O Sistema de Monitoramento de Detecção de Vazamentos – SMDV, deve ser instalado no interstício de todos os tanques subterrâneos (sensor intersticial) e em todas as câmaras de contenção (sump), de acordo com o disposto na ABNT NBR 13786, ou outras"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Armazenamento de óleo lubrificante usado",
+      "exige": "Em tanque/linha aérea requer bacia de contenção, piso impermeável, cobertura; tanque subterrâneo deve ter parede dupla e SMDV.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Sistema de armazenamento"
+      ],
+      "dispositivos": [
+        "art64_cpt"
+      ],
+      "trecho": "O armazenamento de óleo lubrificante usado poderá ser realizado em tanques e linhas aéreas, dotados de bacia de contenção, com piso impermeável e cobertura."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Área de troca de óleo, lubrificação, borracharia ou oficina mecânica",
+      "exige": "Piso impermeável; conter todo efluente e direcionar a tratamento.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art65_cpt",
+        "art66_cpt"
+      ],
+      "trecho": "O piso das áreas de troca de óleo lubrificante, lubrificação, borracharia e oficina mecânica deve ser construído de forma a garantir sua condição de impermeabilização."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Posto ou outro empreendimento da IN lava veículos",
+      "exige": "Incluir lavagem na licença e implementar tratamento específico.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art67_cpt",
+        "art67_par1"
+      ],
+      "trecho": "Os empreendimentos definidos no art. 2º da presente Instrução Normativa e que realizem lavagem de veículos devem integrar tal atividade na licença ambiental do empreendimento."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Lavagem de veículos pesados, máquinas, equipamentos agrícolas ou peças automotivas",
+      "exige": "Sistema de reuso obrigatoriamente implantado.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art67_par2"
+      ],
+      "trecho": "Os empreendimentos que realizem lavagem de veículos pesados, máquinas, equipamentos agrícolas e peças automotivas devem, obrigatoriamente, implementar sistema de reuso."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Efluente de lavagem com reuso alcançou saturação",
+      "exige": "Gerador solicita AA para destinação final conforme Portaria IAP212/2019 ou sucessora.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art67_par3"
+      ],
+      "trecho": "Quando da saturação do efluente líquido, deve o empreendimento gerador solicitar Autorização Ambiental para destinação final deste resíduo, conforme requisitos estabelecidos pela Portaria IAP nº 212, de 12 de setembro de 2019, ou outras que a venham"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Instalação de atividade de lavagem de veículos da IN",
+      "exige": "Implantar sistema captação/aproveitamento de água pluvial NBR15527 ou substituta considerando Lei Estadual18.730/2016.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art67_par4"
+      ],
+      "trecho": "Considerando o disposto na Lei Estadual 18.730, de 28 de março de 2016, deverá ser implantado sistema de captação para o aproveitamento de água de chuva de acordo com os requisitos estabelecidos pela ABNT NBR 15527, ou outra que a venha substituir."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Lavagem na área do empreendimento operada por terceiro, com CNPJ distinto",
+      "exige": "Licenciamento ambiental específico da lavagem, nova ou instalada.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art68_cpt"
+      ],
+      "trecho": "Em caso de atividade de lavagem (novas ou já instaladas) na área do empreendimento, operada por terceiros, com CNPJ distinto, faz-se necessário licenciamento ambiental específico junto ao órgão ambiental competente."
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Posto revende gás natural veicular (GNV)",
+      "exige": "Projeto, montagem/operação NBR12236 ou substituta; autorização concessionária elétrica do projeto com válvula bloqueio geral em área não classificada, acessível e sinalizada.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art69_cpt",
+        "art70_cpt"
+      ],
+      "trecho": "O projeto, montagem e operação de postos que revendem gás natural veicular devem atender integralmente aos procedimentos estabelecidos na ABNT NBR 12236 ou outras que a venham substituir."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Abastecimento de conjunto móvel para transporte de gás natural",
+      "exige": "Proibido sem licenciamento de PA para esse tipo de veículo.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art71_cpt"
+      ],
+      "trecho": "Não é permitido o abastecimento de conjunto móvel para transporte de gás natural sem o licenciamento de ponto de abastecimento para este tipo de veículo."
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Sistema de abastecimento GNV em operação",
+      "exige": "Manutenção preventiva/corretiva periódica por habilitado segundo NBR12236 e fabricante; laudo anual inspeção/manutenção cavalete, tubulações, cilindros, compressores, dispensers e aptidão com ART.",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art72_cpt",
+        "art72_par1u"
+      ],
+      "trecho": "Todos os equipamentos e acessórios devem sofrer manutenções preventivas e corretivas periodicamente, por profissional habilitado, considerando todos os itens recomendados na ABNT NBR 12236 ou outras que a venham substituir, bem como as prescritas"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Áreas geram efluentes contaminados e águas de chuva",
+      "exige": "Tratamento NBR14605 com retenção sólidos seguida CSAO; piso impermeável e contenção; não direcionar pluvial ao tratamento de efluentes.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art73_cpt_inc1",
+        "art73_cpt_inc2",
+        "art73_cpt_inc3"
+      ],
+      "trecho": "ser composto de módulo de retenção de sólidos, seguido de caixa separadora de água e óleo;"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "CSAO instalada ou projetada",
+      "exige": "Dimensionar pelos efluentes quali-quantitativos, cobertura sem entrada pluvial, acesso integral para inspeção/limpeza.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art74_cpt",
+        "art74_par1"
+      ],
+      "trecho": "A(s) caixa(s) separadora(s) de água e óleo - CSAO(s) instaladas no empreendimento deverão ser projetadas e implantadas considerando as características quali quantitativas do efluente gerado."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "CSAO de alvenaria em base de distribuição ou TRR",
+      "exige": "Impermeabilização integral fundo, laterais e conexões.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art74_par2"
+      ],
+      "trecho": "A(s) CSAO(s) de alvenaria para bases de distribuição e instalação de sistemas retalhistas devem ser construídas de forma a garantir a integral impermeabilização do fundo, laterais e conexões."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "CSAO dos demais empreendimentos, como posto revendedor",
+      "exige": "Placas coalescentes e cava com fundo/laterais/conexões integralmente impermeabilizados.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art74_par3"
+      ],
+      "trecho": "A(s) CSAO(s) dos demais empreendimentos devem ser dotadas de placas coalescentes e locadas em cava que contemple a integral impermeabilização do fundo, laterais e conexões."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Lavagem de veículos mais outras áreas com efluente oleoso",
+      "exige": "Proibir interligação entre CSAO da lavagem e das demais atividades.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art74_par4"
+      ],
+      "trecho": "Nos empreendimentos que possuem atividades de lavagem de veículos, não pode existir interligação entre a CSAO desta atividade com a CSAO das demais atividades licenciadas."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Elevada vazão ou vistoria/monitoramento indica CSAO insuficiente para padrões",
+      "exige": "Órgão pode exigir etapa complementar de tratamento por justificativa técnica.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Vazão, desempenho e determinação"
+      ],
+      "dispositivos": [
+        "art75_cpt_inc1",
+        "art75_cpt_inc2",
+        "art75_cpt"
+      ],
+      "trecho": "o empreendimento apresentar elevada vazão de lançamento de efluentes;"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Efluente final tratado a lançar",
+      "exige": "pH 5–9; temperatura <40°C; DBO5 <50 mg/L; DQO <200 mg/L; sedimentáveis até 1 ml/L no cone Inmhoff em 1 h; óleos/graxas minerais até 20 mg/L e vegetais até 50 mg/L.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art76_cpt_inc1",
+        "art76_cpt_inc2",
+        "art76_cpt_inc3",
+        "art76_cpt_inc4",
+        "art76_cpt_inc5",
+        "art76_cpt_inc6"
+      ],
+      "trecho": "pH entre 5 e 9;"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Efluente final tratado de empreendimento de combustíveis",
+      "exige": "Tensoativas azul de metileno até 2,0 mg/L; benzeno até 1,2 mg/L, etilbenzeno até 0,84 mg/L, tolueno até 1,2 mg/L, xileno até 1,6 mg/L.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art76_cpt_inc7",
+        "art76_cpt_inc8",
+        "art76_cpt_inc9",
+        "art76_cpt_inc10",
+        "art76_cpt_inc11"
+      ],
+      "trecho": "substâncias tensoativas que reagem com o Azul de Metileno até 2,0 mg/L;"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Efluente final tratado sujeito aos padrões da IN",
+      "exige": "Amostragem/análise dos parâmetros art.76 com frequência mínima trimestral.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art76_par1u"
+      ],
+      "trecho": "O empreendimento deverá realizar o automonitoramento do efluente tratado, mediante a amostragem e análise dos parâmetros estabelecidos neste artigo, com frequência mínima trimestral."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Efluente tratado destinado à rede pública",
+      "exige": "Anuência da concessionária de saneamento.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art77_cpt_inc1"
+      ],
+      "trecho": "rede pública, mediante anuência da respectiva concessionária de serviços de saneamento;"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Lançamento de efluente tratado direto/indireto em curso hídrico, inclusive galeria pluvial",
+      "exige": "Anuência municipal se em galeria; em manancial observar norma específica; verificar outorga pelo art.78.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Destino, manancial e anuência"
+      ],
+      "dispositivos": [
+        "art77_cpt_inc2",
+        "art77_par2"
+      ],
+      "trecho": "lançamento direto ou indiretamente em cursos hídricos, mediante anuência do município para lançamento em galeria de águas pluviais;"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Armazenamento temporário do efluente para tratamento externo",
+      "exige": "Unidade terceirizada licenciada e relatório anual volume, destinatário e nº AA, MTR e CADEF.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art77_cpt_inc3"
+      ],
+      "trecho": "armazenamento temporário dos efluentes gerados para posterior destinação em unidade de tratamento terceirizada devidamente licenciada, devendo apresentar anualmente relatório contendo o volume enviado, a identificação do destinatário e os"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Infiltração direta no solo de efluente da lavagem/manutenção de veículos ou setor de abastecimento, mesmo tratado",
+      "exige": "Proibida; escolher destinação admitida no art.77.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art77_par1"
+      ],
+      "trecho": "Fica proibida a infiltração direta no solo de efluentes provenientes da área de lavagem e manutenção de veículos e do setor de abastecimento, mesmo que tratados."
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Lançamento de efluente oleoso tratado de área operacional/auxiliar, sem contribuição sanitária e fora de área de manancial",
+      "exige": "Dispensada outorga de direito de uso/Declaração Uso Insignificante; tratamento e monitoramento permanecem. Não estender a mistura sanitária ou manancial.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Origem, mistura sanitária, manancial"
+      ],
+      "dispositivos": [
+        "art78_cpt",
+        "art78_par1",
+        "art78_par3"
+      ],
+      "trecho": "Fica dispensado de outorga de direito de uso de recursos hídricos ou de Declaração de Uso Insignificante de Outorga o lançamento de efluentes oleosos tratados provenientes das áreas operacionais e auxiliares das atividades dispostas no art."
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Lançamento de efluente oleoso tratado misturado com esgoto sanitário, ou em área de manancial",
+      "exige": "Mistura sanitária exige requerimento de outorga; manancial não se beneficia da dispensa, conferir regra específica.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Destino e composição"
+      ],
+      "dispositivos": [
+        "art78_par2",
+        "art78_par1"
+      ],
+      "trecho": "Na hipótese de haver contribuição de efluentes sanitários, o lançamento deverá ser objeto de requerimento de outorga de direito de uso de recursos hídricos."
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Concessionária não tem rede coletora de esgoto sanitário viável para estabelecimento",
+      "exige": "Implantar tecnologia segura/viável de tratamento conforme ABNT; estudos/projeto na LI.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art79_cpt",
+        "art79_par1u"
+      ],
+      "trecho": "Quando não existir viabilidade para atendimento do empreendimento através de rede coletora de esgoto sanitário da concessionária, devem ser implantadas tecnologias viáveis e seguras de tratamento, seguindo as disposições contidas nas normas vigentes"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Resíduo sólido perigoso Classe I (óleo, filtro, embalagem, etc.) temporariamente armazenado",
+      "exige": "Bacia de contenção impermeabilizada em local coberto, identificar/segregar conforme NBR10004/12235, não misturar Classe II com Classe I.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art80_cpt",
+        "art80_par1u"
+      ],
+      "trecho": "Os resíduos sólidos Classe I, classificados conforme ABNT NBR 10004 e suas atualizações, devem ser temporariamente armazenados no interior de bacia de contenção impermeabilizada e em local coberto até sua destinação final, conforme ABNT NBR 12235 e"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Destinação Classe I ou OLUC de posto/base/TRR/PA/PF",
+      "exige": "Alienar perigosos só a empresas licenciadas; OLUC exclusivamente a coletor ANP com LO específica de coleta/transporte, sem outra comercialização/doação/destinação; gerenciadora observa AA da portaria citada.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Licenças/autorização/manifestos e tipo de resíduo"
+      ],
+      "dispositivos": [
+        "art81_cpt",
+        "art82_cpt",
+        "art83_cpt"
+      ],
+      "trecho": "Os resíduos sólidos perigosos Classe I (OLUC, filtros de óleo usados, embalagens de óleo lubrificante, entre outros) somente podem ser alienados para empresas licenciadas, para o seu recolhimento e destinação final."
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Empreendimento possui poço tubular ou cacimba para captação",
+      "exige": "Monitoramento semestral da água: BTEX, PAH's e TPH's; órgão pode alterar frequência.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Poço e decisão órgão"
+      ],
+      "dispositivos": [
+        "art84_cpt",
+        "art84_par1u"
+      ],
+      "trecho": "As atividades a que se referem a presente Instrução Normativa e que possuírem poço tubular ou poço cacimba, devem, obrigatoriamente, realizar monitoramento semestral da qualidade de água, contemplando análises dos parâmetros BTEX, PAH’s e TPH’s."
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Posto revendedor/base de distribuição com poço de monitoramento, ou demais empreendimentos do art.2 com instalações subterrâneas",
+      "exige": "Monitoramento semestral dos poços: BTEX, HPA e TPH Fingerprint. Não confundir com poço de captação art.84.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Tipo e instalação subterrânea"
+      ],
+      "dispositivos": [
+        "art85_cpt",
+        "art85_par1"
+      ],
+      "trecho": "Os empreendimentos do tipo Postos Revendedores e Bases de Distribuição definidos no art. 2º da presente Instrução Normativa, devem realizar o monitoramento semestral dos poços de monitoramento instalados na área do empreendimento, contemplando os"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Empreendimento sujeito ao monitoramento preventivo, novo a partir da publicação ou já operava naquela data",
+      "exige": "Novo: programa no pedido LO; existente: na próxima renovação. Impossibilidade técnica de monitorar água subterrânea permite estudos/mecanismos complementares a critério do órgão.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Data publicação não consta base",
+        "situação operação e decisão"
+      ],
+      "dispositivos": [
+        "art85_par2",
+        "art85_par3",
+        "art85_par4"
+      ],
+      "trecho": "Os novos empreendimentos licenciados a partir da data de publicação desta Instrução Normativa devem apresentar o programa de monitoramento preventivo, conforme termo de referência publicado em portaria específica, no requerimento da Licença de"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Empreendimento enquadrado no art.85 ainda não entrou em operação",
+      "exige": "Instalar e desenvolver poços de monitoramento antes da operação conforme NBR15495-1 e 15495-2, com perfil construtivo nas unidades hidroestratigráficas de interesse.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art86_cpt",
+        "art86_par1u"
+      ],
+      "trecho": "Os empreendimentos sujeitos ao monitoramento da água subterrânea citados no art. 85 devem proceder a instalação de poços de monitoramento antes da entrada em operação da atividade."
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Rede de poços de monitoramento de instalação de combustíveis",
+      "exige": "Georreferenciar e locar a jusante, tão perto quanto possível de pista, tancagem, filtros, CSAO; número a critério técnico conforme distribuição das fontes.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Fluxo subterrâneo e fontes"
+      ],
+      "dispositivos": [
+        "art87_cpt",
+        "art87_par1u"
+      ],
+      "trecho": "Os poços de monitoramento devem ser georreferenciados e locados à jusante e o mais próximo possível das fontes primárias de contaminação como: pista de abastecimento, área de tancagem, área de filtros e CSAO."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Coleta e análise físico-química/biológica de amostras ambientais ou fontes de poluição",
+      "exige": "Laboratório de laudo deve possuir CCL; se coleta por empresa distinta, esta também deve estar cadastrada conforme NBR ISO/IEC 17.025:2017.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Quem coleta, quem analisa e certificado"
+      ],
+      "dispositivos": [
+        "art88_cpt",
+        "art88_par1u"
+      ],
+      "trecho": "O laboratório responsável pela execução e emissão de laudos referentes aos ensaios físico-químicos e biológicos de amostras retiradas de fontes de poluição ambiental e/ou matrizes ambientais, deve ter o Certificado de Cadastramento de Laboratório"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Amostragem após transcorrer um ano da publicação da IN",
+      "exige": "Obrigatória baixa-vazão; outro método só se impossibilidade e justificativa técnica plausível.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Data oficial da publicação não informada na base",
+        "impossibilidade técnica"
+      ],
+      "dispositivos": [
+        "art89_cpt"
+      ],
+      "trecho": "Após transcorrido o prazo de um ano a partir da publicação desta Instrução Normativa, é obrigatória a adoção do método de amostragem por baixa-vazão."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Ocorrência prevista na IN que exige gerenciamento de área contaminada",
+      "exige": "Dar sequência aos procedimentos independentemente da manifestação do órgão.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art90_cpt"
+      ],
+      "trecho": "Cabe ao empreendedor dar sequência aos procedimentos previstos no Gerenciamento de Áreas Contaminadas, independentemente da manifestação do órgão ambiental, nos casos previstos na presente Instrução Normativa."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Novo armazenamento/distribuição de combustíveis em terreno anteriormente ocupado por atividade potencialmente contaminadora",
+      "exige": "Avaliação Preliminar e Investigação Confirmatória de Passivos Ambientais.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art91_cpt_inc1"
+      ],
+      "trecho": "implantação de novos empreendimentos em local onde antes era desenvolvida atividade com potencial de gerar áreas contaminadas;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Acidente com derramamento ou sistema SMDV detectou vazamento",
+      "exige": "Apresentar Avaliação Preliminar e Investigação Confirmatória de passivos, sem aguardar manifestação do órgão.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art91_cpt_inc2",
+        "art91_cpt_inc3"
+      ],
+      "trecho": "acidentes com derramamento de combustíveis líquidos;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Não executou programa de automonitoramento de água subterrânea",
+      "exige": "Apresentar Avaliação Preliminar e Investigação Confirmatória de passivos.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art91_cpt_inc4"
+      ],
+      "trecho": "não cumprimento do programa de automonitoramento da água subterrânea;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Falha estrutural/operacional grave ou indícios de contaminação de solo/água subterrânea",
+      "exige": "Órgão pode exigir Avaliação Preliminar e Investigação Confirmatória.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Evidência e decisão técnica"
+      ],
+      "dispositivos": [
+        "art91_cpt_inc5"
+      ],
+      "trecho": "a critério do órgão ambiental, quando identificadas falhas estruturais e/ou operacionais graves no empreendimento, ou quando constatarem-se outras evidências, indícios ou fatos que permitam suspeitar da existência de contaminação do solo ou água"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Amostra água/solo supera VI de substância de interesse ou identificada fase livre",
+      "exige": "Investigação Detalhada e Avaliação de Risco à Saúde Humana em até 90 dias corridos da ciência/recebimento ou constatação; VI em portaria específica.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "VI aplicável, concentração ou fase livre e data da ciência/constatação"
+      ],
+      "dispositivos": [
+        "art92_cpt",
+        "art92_par1",
+        "art92_par3"
+      ],
+      "trecho": "As atividades armazenadoras e distribuidoras de combustíveis líquidos devem apresentar Investigação Detalhada e Avaliação de Risco à Saúde Humana quando identificadas concentrações de substâncias químicas de interesse, superiores aos Valores de"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Mudança de cenário de exposição/contaminação não contemplada em investigação detalhada e avaliação de risco prévias",
+      "exige": "Revisar e complementar estudo anterior.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art92_par2"
+      ],
+      "trecho": "Caso exista mudança no cenário de exposição ou na contaminação, que não tenha sido contemplada em Estudo de Investigação Detalhada e Avaliação de Risco à Saúde Humana anterior, o mesmo deve ser revisto e complementado."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Identificação de produto em fase livre",
+      "exige": "RT oficializa empreendedor; este comunica órgão em até 10 dias, fotos/planta. Caput cita anexo VIII, mas modelo fase livre consta como VII na base; verificar referência.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Data identificação, modelo aplicável"
+      ],
+      "dispositivos": [
+        "art93_cpt",
+        "art93_par1",
+        "anexo7"
+      ],
+      "trecho": "Quando da identificação de fase livre, o responsável técnico pelos estudos deve, obrigatoriamente, oficializar o empreendedor, o qual comunicará o fato ao órgão ambiental no prazo máximo de dez dias, conforme Anexo VIII, sob pena de aplicação das sanções legais cabíveis."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Presença de fase livre confirmada",
+      "exige": "Interromper/identificar fontes ativas imediatamente e relatório fotográfico até 30 dias; investigação detalhada e avaliação risco em até 90 dias, plano de intervenção para remover massa até 120 dias; fase livre não dispensa risco.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art93_par2",
+        "art93_par3",
+        "art93_par6"
+      ],
+      "trecho": "Devem ser adotadas imediatamente medidas para identificar e interromper fontes primárias de contaminação ativas, registrando as constatações e ações corretivas adotadas em relatório, com registro fotográfico, a ser apresentado em até 30 (trinta)"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Fase livre com risco explosão/incêndio, migração a vizinho/infra subterrânea, exposição tóxica aguda, manancial, aquífero fraturado/cárstico ou receptores ecológicos",
+      "exige": "Medidas emergenciais imediatas; apresentar relatório metodologia e cronograma em até 30 dias.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Riscos cobertos e situação fática"
+      ],
+      "dispositivos": [
+        "art93_par4_inc1",
+        "art93_par4_inc2",
+        "art93_par4_inc3",
+        "art93_par4_inc4",
+        "art93_par4_inc5",
+        "art93_par4_inc6",
+        "art93_par4_inc7",
+        "art93_par5"
+      ],
+      "trecho": "risco de explosividade ou incêndio;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Plano de Intervenção após investigação detalhada e análise de risco",
+      "exige": "Executar medidas do plano para reabilitação.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art94_cpt"
+      ],
+      "trecho": "Caberá ao empreendedor executar as atividades previstas no Plano de Intervenção elaborado na sequência do Estudo de Investigação Detalhada e Aplicação de Análise de Risco, a fim de reabilitar a área."
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Imóvel classificado AC, ACR ou AR com orientação para averbação",
+      "exige": "Averbar contaminação, riscos ou Termo de Reabilitação respectivamente. Órgão comunica proprietário, arrendatário, bandeira/cartório; proprietário cumpre exigência em até 90 dias, prorrogação justificada.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art95_cpt_inc1",
+        "art95_cpt_inc2",
+        "art95_cpt_inc3",
+        "art95_par1",
+        "art95_par2",
+        "art95_par3"
+      ],
+      "trecho": "área classificada como área contaminada sob investigação (AC), a realização da averbação da informação sobre a contaminação identificada na respectiva matrícula imobiliária;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Área submetida a medidas de intervenção candidata a Termo de Reabilitação",
+      "exige": "Somente AR se monitoramento de encerramento por mínimo 2 anos sem superar CMA e sem mudanças não analisadas de cenário/contaminação.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Série de resultados, CMA e cenário"
+      ],
+      "dispositivos": [
+        "art96_cpt"
+      ],
+      "trecho": "Caso sejam executadas Medidas de Intervenção, a área só será definida como Área Reabilitada para Uso Declarado – AR, se durante no mínimo 02 (dois) anos de execução do Plano de Monitoramento para Encerramento, não tiverem sido ultrapassadas as"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Execução de avaliação preliminar, confirmatória, detalhada ou avaliação de risco",
+      "exige": "Seguir portaria específica; ausente, normas ABNT vigentes.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art97_cpt"
+      ],
+      "trecho": "Os responsáveis pela execução da avaliação preliminar, investigação confirmatória, investigação detalhada e avaliação de risco devem atender aos procedimentos estabelecidos em portaria específica publicada pelo órgão ambiental, e na ausência destas,"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Empreendimento em operação sujeito a RVT anual",
+      "exige": "Entregar RVT digital com ART até 31 de março do ano subsequente, memorial/melhorias, fotos, laudos efluentes, monitoramento preventivo, comprovantes resíduos Classe I, extratos SMDV, testes estanqueidade/hidrostático, laudos válvulas, manutenções e GNV se aplicável. Referência da ficha no art.98 II diverge do anexo VIII efetivo.",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Sistema, documentos aplicáveis, ano"
+      ],
+      "dispositivos": [
+        "art98_cpt",
+        "art98_cpt_inc1",
+        "art98_cpt_inc2",
+        "art98_cpt_inc3",
+        "art98_cpt_inc4",
+        "art98_cpt_inc5",
+        "art98_cpt_inc6",
+        "art98_cpt_inc7",
+        "art98_cpt_inc8",
+        "art98_cpt_inc9",
+        "art98_cpt_inc10",
+        "art98_par1u",
+        "anexo8_lin1"
+      ],
+      "trecho": "Deve ser apresentado anualmente ao órgão ambiental licenciador, Relatório de Vistoria Técnica – RVT, emitido pelo responsável técnico do empreendimento, acompanhado da respectiva ART, em meio digital, o qual deverá incluir, no mínimo, os seguintes"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Vistoria de infraestrutura de empreendimento da IN",
+      "exige": "Ficha anexo VIII registra sim/não para pista/descarga, respiros, contenções/sensores, ensaio, resíduos, CSAO/lavagem, tanques/filtros, drenagem separada e esgoto; também troca óleo, armazenamento OLUC, destino efluente, abastecimento e poços. Itens de campo não autorizam destinação proibida no art.77.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo8_tab1_lin1",
+        "anexo8_tab1_lin2",
+        "anexo8_tab1_lin3",
+        "anexo8_tab1_lin4",
+        "anexo8_tab1_lin5",
+        "anexo8_tab1_lin6",
+        "anexo8_tab1_lin7",
+        "anexo8_tab1_lin8",
+        "anexo8_tab1_lin9",
+        "anexo8_tab1_lin10",
+        "anexo8_tab1_lin11",
+        "anexo8_tab1_lin12",
+        "anexo8_tab1_lin13",
+        "anexo8_tab1_lin14",
+        "anexo8_tab1_lin15",
+        "anexo8_tab1_lin16",
+        "anexo8_tab1_lin17",
+        "anexo8_tab1_lin18",
+        "anexo8_lin2",
+        "anexo8_lin3",
+        "anexo8_lin4",
+        "anexo8_lin5",
+        "anexo8_lin6",
+        "anexo8_lin7",
+        "anexo8_lin8"
+      ],
+      "trecho": "Item: Piso da Pista de Abastecimento em concreto armado e superfície alisada dotado de Sistema de Drenagem Oleosa (canaletas) | Resposta: S / N"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Desativação de empreendimento do art.2, exceto PA sujeito à DLAM art.6",
+      "exige": "Solicitar AA no sistema com RG representante, contrato social, LO vigente, taxa, certidão Junta Comercial, plano desativação com ART e avaliação preliminar/confirmatória de passivos.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "PA sujeito DLAM e plano"
+      ],
+      "dispositivos": [
+        "art99_cpt",
+        "art99_cpt_inc1",
+        "art99_cpt_inc2",
+        "art99_cpt_inc3",
+        "art99_cpt_inc4",
+        "art99_cpt_inc5",
+        "art99_cpt_inc6",
+        "art99_cpt_inc7",
+        "art99_par1u"
+      ],
+      "trecho": "Para a desativação de empreendimentos listados no art. 2º da presente Instrução Normativa, o responsável legal pelo empreendimento deve solicitar ao órgão ambiental competente, Autorização Ambiental, através de protocolo no sistema informatizado e"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Elaboração de plano de desativação",
+      "exige": "Indicar encerradas e remanescentes, planta, insumos estado/quantidade/armazenamento/destino, resíduos, equipamentos, entulhos e solo escavado.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art99_cpt_inc6_alia",
+        "art99_cpt_inc6_alib",
+        "art99_cpt_inc6_alic",
+        "art99_cpt_inc6_alid",
+        "art99_cpt_inc6_alie",
+        "art99_cpt_inc6_alif",
+        "art99_cpt_inc6_alig"
+      ],
+      "trecho": "indicação das atividades a serem encerradas e as que permanecerão em funcionamento;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Contaminação confirmada durante procedimento de encerramento",
+      "exige": "Seguir etapas de GAC das normas específicas.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art100_cpt"
+      ],
+      "trecho": "Em caso de confirmação de contaminação na área, o empreendimento deve seguir as etapas previstas em normativas específicas para o Gerenciamento de Áreas Contaminadas, publicadas pelo órgão ambiental."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Último estudo de passivo ambiental apresentado há 12 anos, antes de 2020 ou sem diretrizes SEDEST 003/2020",
+      "exige": "Apresentar avaliação preliminar e investigação confirmatória em intervalo não superior a 12 anos da última apresentação; se anterior a 2020 ou fora diretrizes 003/2020, novo estudo pela IN.",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Data e diretrizes último estudo"
+      ],
+      "dispositivos": [
+        "art101_cpt",
+        "art101_par1u"
+      ],
+      "trecho": "Os Estudos de Passivos Ambientais – Avaliação Preliminar e Investigação Confirmatória de Passivos Ambientais, devem ser apresentados em período não superior a doze anos, contados da data do último estudo apresentado."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Órgão considerou estudo incompleto/inadequado/desconforme e solicitou complementação",
+      "exige": "Corrigir e reapresentar no prazo, uma única vez. Fora do prazo, não reapresentado ou tecnicamente inadequado leva a arquivamento; novo pedido paga taxa integral.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Solicitação, prazo, tentativa e adequação"
+      ],
+      "dispositivos": [
+        "art102_cpt",
+        "art102_par1",
+        "art102_par2",
+        "art102_par3",
+        "art102_par4"
+      ],
+      "trecho": "Estudos ambientais considerados incompletos ou que não atendam as diretrizes específicas ou que sejam inadequados, devem ser corrigidos e reapresentados pelo empreendedor, conforme solicitação de complementação e de prazos fixados pelo órgão"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Descumprimento da IN ou de termos da licença ambiental",
+      "exige": "Infração administrativa ambiental e dever de recuperar danos, nos termos citados.",
+      "fase": [
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art104_cpt"
+      ],
+      "trecho": "O descumprimento das disposições desta Instrução Normativa e dos termos estabelecidos nas Licenças Ambientais é considerado infração administrativa ambiental, nos termos do art."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Caso específico não tratado pela IN",
+      "exige": "Encaminhar ao corpo técnico IAT para avaliação, não inferir autorização ou dispensa.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art105_cpt"
+      ],
+      "trecho": "Os casos omissos serão avaliados pelo corpo técnico do IAT"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Caso de posto a que antes se aplicava IN IAT 39/2025",
+      "exige": "IN28 vigora na publicação e torna sem efeito IN39/2025; o texto da base não informa a data da própria publicação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Data do DOE e eventual histórico"
+      ],
+      "dispositivos": [
+        "art106_cpt"
+      ],
+      "trecho": "Esta Instrução Normativa entra em vigor na data de sua publicação, tornando sem efeito a Instrução Normativa nº 39, de 29 de abril de 2025, publicada no DIOE nº 11893, de 30 de abril de 2025. Republique-se e registre-se."
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Planejamento de remoção de componentes ou desmobilização SASC/SAAC",
+      "exige": "Requerer autorização antes dos trabalhos, indicar empresa certificada, local, trabalho e datas; levantar situação, movimentação mensal, vazamentos, layout, plantas e utilidades subterrâneas; verificar presença de combustível e explosividade com profissional responsável.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo2_lin4",
+        "anexo2_lin5",
+        "anexo2_lin6",
+        "anexo2_lin7",
+        "anexo2_lin8",
+        "anexo2_lin9",
+        "anexo2_lin10",
+        "anexo2_lin11",
+        "anexo2_lin12",
+        "anexo2_lin13",
+        "anexo2_lin14",
+        "anexo2_lin15",
+        "anexo2_lin16",
+        "anexo2_lin17"
+      ],
+      "trecho": "Antes do início dos trabalhos de remoção de tanques ou de desmobilização do sistema, o responsável pelo empreendimento deve se manifestar junto ao Instituto Água e Terra, requerendo autorização e fornecendo as informações que seguem:"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Remoção de tanque aéreo horizontal desprovido de bacia de contenção impermeável",
+      "exige": "Medição de gases na projeção e ao redor do tanque, espaçamento entre pontos no máximo 3 m (anexo II, linha 20).",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Orientação horizontal e existência/impermeabilidade da bacia"
+      ],
+      "dispositivos": [
+        "anexo2_lin20",
+        "anexo2_lin21"
+      ],
+      "trecho": "Na remoção de tanque aéreo horizontal, desprovido de bacia de contenção impermeável, deverá ser realizada medição de gases na área de projeção do tanque e ao redor da mesma. O espaçamento entre os pontos deverá ser de no máximo 3 metros."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Remoção de tanque aéreo vertical sem bacia impermeável",
+      "exige": "Medições a 1 m da parede distribuídas no perímetro + 1 no centro: D≤3 m 4+1=5, 3<D≤6 m 8+1=9, 6<D≤9 m 12+1=13, D>9 m 20+1=21 (Tabela 1 anexo II).",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Diâmetro e bacia de contenção"
+      ],
+      "dispositivos": [
+        "anexo2_lin19",
+        "anexo2_tab1"
+      ],
+      "trecho": "Em área sob tanque aéreo vertical, desprovido de bacia de contenção impermeável, deve ser realizada medição de gases conforme indica a tabela que segue:"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Sondagem/amostragem nos pontos definidos para investigação de tanque aéreo removido sem bacia impermeável",
+      "exige": "Sondar até água ou 5 m (o primeiro), a cada metro amostra liner; topo rochoso exige nova sondagem próxima; duas alíquotas, refrigeração 4º ± 2º C, leitura gases e preenchimento do furo. Não enviar ao laboratório amostra usada para leitura gases.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo2_lin22",
+        "anexo2_lin23",
+        "anexo2_lin24",
+        "anexo2_lin25",
+        "anexo2_lin26",
+        "anexo2_lin27"
+      ],
+      "trecho": "Em cada ponto de amostragem definido, deve ser realizada uma sondagem, até atingir o nível de água, ou até 5 metros, o que ocorrer primeiro."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Tanque aéreo removido provido de bacia de contenção",
+      "exige": "Amostrar pontos sensíveis: conexões, piso avariado, sistema separação água e óleo; não aplicar automaticamente grade dos tanques sem bacia.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo2_lin28"
+      ],
+      "trecho": "Para os tanques aéreos providos de bacia de contenção, realizar amostragem nos pontos considerados sensíveis das instalações (conexões, piso avariado, sistema de separação de água e óleo)."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Cava de tanque subterrâneo removido",
+      "exige": "Recomendadas pelo menos 9 medições: uma em cada extremidade, quatro laterais, três fundo; uma amostra química por tanque no ponto de maior gases, se nulas fundo na projeção da carga; identificar tanque/coordenadas/ponto/concentração.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo2_lin30",
+        "anexo2_lin31",
+        "anexo2_lin32",
+        "anexo2_lin33",
+        "anexo2_lin35",
+        "anexo2_lin36",
+        "anexo2_lin37"
+      ],
+      "trecho": "Para avaliação da integridade do solo, recomenda-se a realização de pelo menos 9 (nove) medições de gases para cada cava de tanque removido, de acordo com a seguinte distribuição:"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Produto combustível/óleo visível no solo/sobrenadante da cava ou contaminação persistente profunda",
+      "exige": "Produto suficiente para declarar área contaminada, registrar, recuperar produto e iniciar investigação detalhada sem necessidade de amostra química de solo nessa situação; contaminação persistente profunda exige investigação detalhada.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo2_lin38",
+        "anexo2_lin70"
+      ],
+      "trecho": "A constatação da presença de produto (combustível ou óleo lubrificante) no solo ou sobrenadante em água, eventualmente presente no interior da cava, deve ser registrada e indicada no relatório, sendo esta situação suficiente para que a área seja"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Medição de gases em amostra de solo de cava",
+      "exige": "Seguir protocolo do anexo: recipientes apropriados, agitação/repouso, temperatura e maior valor, mesmo equipamento/detector; segunda alíquota do ponto de maior concentração em frasco identificado para laboratório.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo2_lin40",
+        "anexo2_lin41",
+        "anexo2_lin42",
+        "anexo2_lin43",
+        "anexo2_lin44",
+        "anexo2_lin45",
+        "anexo2_lin46"
+      ],
+      "trecho": "Nas amostras de solo coletadas na cava, deve ser realizada a medição de gases, de acordo com o seguinte procedimento:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Solo de escavação pela remoção do SASC",
+      "exige": "Segregar por avaliação tátil-visual e vapores limite até 200 ppm VOC; se técnico justificar limite muito restritivo, TPH Total uma amostra por 5 m³; contaminado acondicionar coberto/impermeável, AA e registrar carga/certificados; não contaminado pode retornar à cava a critério técnico.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Resultado avaliação e destinação"
+      ],
+      "dispositivos": [
+        "anexo2_lin49",
+        "anexo2_lin48",
+        "anexo2_lin50",
+        "anexo2_lin52",
+        "anexo2_lin53",
+        "anexo2_lin54",
+        "anexo2_lin55"
+      ],
+      "trecho": "Avaliação da ocorrência de vapores em alíquotas do solo escavado, considerando o limite de ocorrência de VOC até 200 ppm."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Amostras de solo do fundo/paredes de cava de combustível ou resíduos oleosos",
+      "exige": "Analisar BTEX, PAH e TPH Total fracionado; branco campo/lavagem/controle temperatura, CCL, preservação/prazos, identificação cadeia custódia.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo2_lin56",
+        "anexo2_lin57",
+        "anexo2_lin58",
+        "anexo2_lin59",
+        "anexo2_lin60"
+      ],
+      "trecho": "As amostras de solo coletadas em fundo e paredes de cava de tanque de combustíveis e de reservatórios de resíduos oleosos devem ser analisadas para BTEX, PAH’s e TPH Total (Hidrocarbonetos Totais de Petróleo) fracionado."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Relatório final remoção/desmobilização",
+      "exige": "Relatório conclusivo ART, identificação/UTM/Datum da área e cavas, operação, croquis de pontos/instalações e gases, fotos datadas, métodos/calibração/laudos/valores referência/cadeia custódia, metodologia remoção/desgaseificação ART, destino comprovado tanques/resíduos/solo/volume e empresas/certificados, manter originais.",
+      "fase": [
+        "LP",
+        "LI",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo2_lin61",
+        "anexo2_lin62",
+        "anexo2_lin63",
+        "anexo2_lin64",
+        "anexo2_lin65",
+        "anexo2_lin66",
+        "anexo2_lin67",
+        "anexo2_lin68",
+        "anexo2_lin69",
+        "anexo2_lin71",
+        "anexo2_lin72",
+        "anexo2_lin73",
+        "anexo2_lin74",
+        "anexo2_lin75"
+      ],
+      "trecho": "Deve ser emitido relatório conciso, objetivo e conclusivo, com a identificação e ART do profissional responsável pelos trabalhos realizados na área. Os seguintes itens e informações devem, obrigatoriamente, estar contidos no relatório:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "MCE exigido para pequeno ou médio porte em LP/LPA/LIR/LOR",
+      "exige": "Cadastro e ART; caracterizar área, zoneamento, coordenadas, solo/geologia/relevo, água/vegetação/acessos, edificações raio 100 m inclusive escolas/saúde/poços/fluxo pessoas, mapa aéreo e APP/UC, obras/intervenções, fluxograma, SASC/SAAC e instalações auxiliares.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo3_lin1",
+        "anexo3_lin9",
+        "anexo3_lin10",
+        "anexo3_lin11",
+        "anexo3_lin12",
+        "anexo3_lin13",
+        "anexo3_lin14",
+        "anexo3_lin15",
+        "anexo3_lin16",
+        "anexo3_lin17",
+        "anexo3_lin18",
+        "anexo3_lin19",
+        "anexo3_lin20",
+        "anexo3_lin21",
+        "anexo3_lin22",
+        "anexo3_lin23",
+        "anexo3_lin24",
+        "anexo3_lin25",
+        "anexo3_lin26",
+        "anexo3_lin27",
+        "anexo3_lin28"
+      ],
+      "trecho": "O MCE deverá ser elaborado por técnico habilitado e apresentado acompanhado da respectiva Anotação de Responsabilidade Técnica – ART, conforme as diretrizes listadas a seguir."
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Elaboração MCE com necessidade de água para atividade",
+      "exige": "Balanço hídrico, fontes, vazões e outorga prévia/declaração uso independente referente à captação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo3_lin29",
+        "anexo3_lin30",
+        "anexo3_lin31",
+        "anexo3_lin32"
+      ],
+      "trecho": "i. Balanço hídrico previsto de utilização de água indicando no mínimo:"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "MCE de empreendimento que gera efluentes sanitários, abastecimento, lavagem ou instalações",
+      "exige": "Balanço geração por fonte/vazão, proposta tratamento/destino; área impermeável e drenagem pluvial com tratamento/destino.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo3_lin33",
+        "anexo3_lin34",
+        "anexo3_lin35",
+        "anexo3_lin36",
+        "anexo3_lin37",
+        "anexo3_lin39"
+      ],
+      "trecho": "ii. Balanço hídrico previsto da geração de efluentes líquidos indicando o mínimo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "MCE de empreendimento que gera resíduos/emissões",
+      "exige": "Estimativa resíduos código IBAMA, específico, origem, quantidade diária, tratamento/destino; fontes emissões e tratamento proposto.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo3_lin40",
+        "anexo3_lin41"
+      ],
+      "trecho": "i. Estimativa da geração de resíduos sólidos indicando no mínimo: (i) código IBAMA, (ii) Resíduos Específico, (iii) Origem do resíduo, (iv) Quantificação diária estimada, (v) Tratamento e destinação final."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "RAP exigido para empreendimento grande ou excepcional",
+      "exige": "Equipe multidisciplinar habilitada, assinatura/rubricas, ART, cadastro empreendedor/consultora, área de influência, mapas/zoneamento, alternativas locacionais e caracterização de edificações raio 100 m; memorial/fluxograma, cronograma/custos, terraplanagem volumes/planta, áreas total/construída/impermeável.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo4_lin3",
+        "anexo4_lin24",
+        "anexo4_lin29",
+        "anexo4_lin30",
+        "anexo4_lin31",
+        "anexo4_lin41",
+        "anexo4_lin43",
+        "anexo4_lin52",
+        "anexo4_lin53",
+        "anexo4_lin56",
+        "anexo4_lin57",
+        "anexo4_lin63",
+        "anexo4_lin67",
+        "anexo4_lin69"
+      ],
+      "trecho": "O RAP deverá ser elaborado por técnico habilitado e apresentado acompanhado da respectiva Anotação de Responsabilidade Técnica – ART, conforme as diretrizes listadas a seguir."
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Diagnóstico RAP de áreas diretamente afetadas e de influência",
+      "exige": "Diagnóstico integrado físico/biótico/socioeconômico; compatibilidade legal, uso solo/infraestrutura, bacias/classes, usos água montante/jusante, inundação/erosão, nascente, vegetação/APP/RL/supressão/fauna/relevo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo4_lin75",
+        "anexo4_lin77",
+        "anexo4_lin78",
+        "anexo4_lin79",
+        "anexo4_lin84",
+        "anexo4_lin85",
+        "anexo4_lin86",
+        "anexo4_lin87",
+        "anexo4_lin88",
+        "anexo4_lin90",
+        "anexo4_lin93",
+        "anexo4_lin94",
+        "anexo4_lin95",
+        "anexo4_lin96",
+        "anexo4_lin98"
+      ],
+      "trecho": "As informações a serem abordadas neste item devem propiciar o diagnóstico da área de influência do empreendimento, refletindo as condições atuais dos meios físico, biológico e socioeconômico."
+    },
+    {
+      "aspecto": "patrimonio_cultural",
+      "quando": "RAP identifica indícios arqueológicos, históricos ou artísticos na área afetada",
+      "exige": "Apresentar protocolo de entrega ao IPHAN do relatório de caracterização/avaliação do patrimônio arqueológico.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo4_lin97"
+      ],
+      "trecho": "m) Indícios de vestígios arqueológicos, históricos, ou artísticos na área afetada. Verificando-se indícios de vestígios, deverá ser apresentado junto com a documentação o protocolo de entrega no IPHAN, do relatório de caracterização e avaliação, da"
+    },
+    {
+      "aspecto": "unidade_conservacao",
+      "quando": "RAP identifica UC municipal/estadual/federal ou área protegida próxima que pode ser afetada",
+      "exige": "Indicar distância e conformidade com normas, impactos efetivos/potenciais no interior, zona de amortecimento ou entorno.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo4_lin100",
+        "anexo4_lin101"
+      ],
+      "trecho": "i. Indicação, se aplicável, da existência de Unidades de Conservação municipais, estaduais e federais no entorno da área do empreendimento, bem como outras áreas naturais protegidas, informando a distância e se a possível instalação pretendida"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "RAP de área anteriormente ocupada ou com suspeita/passivo",
+      "exige": "Levantar histórico atividades/acidentes/paralisações/armazenamento, indícios/fontes suspeitas; propor recuperação/mitigação de passivos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo4_lin103",
+        "anexo4_lin104",
+        "anexo4_lin105"
+      ],
+      "trecho": "i. Em caso de área anteriormente ocupada, deverá ser levantado o histórico de atividades desenvolvidas no local, assim como de acidentes, paralizações, manuseio ou armazenamento de substâncias e resíduos ou outros eventos pertinentes;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "RAP avalia impactos de planejamento, implantação/operação",
+      "exige": "Identificar cada impacto e medida mitigação/controle/compensação: erosão, água/solo, efluentes, ar/odores, resíduos, ruído, vegetação APP (quantificar), infraestrutura/conflitos/tráfego/paisagem/imóveis; concluir viabilidade, justificar limitações.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo4_lin106",
+        "anexo4_lin107",
+        "anexo4_lin108",
+        "anexo4_lin109",
+        "anexo4_lin111",
+        "anexo4_lin112",
+        "anexo4_lin113",
+        "anexo4_lin114",
+        "anexo4_lin115",
+        "anexo4_lin116",
+        "anexo4_lin117",
+        "anexo4_lin118",
+        "anexo4_lin119",
+        "anexo4_lin120",
+        "anexo4_lin121",
+        "anexo4_lin122",
+        "anexo4_lin126",
+        "anexo4_lin127"
+      ],
+      "trecho": "Identificar os principais impactos que poderão ocorrer em função das diversas ações previstas para o planejamento, a implantação e a operação do empreendimento, contemplando no mínimo os impactos abaixo."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "PCPA exigido em instalação, ampliação ou regularização",
+      "exige": "ART/cadastro, CNAE, situação, caracterização área/expansões, controle poluição, zoneamento/coordenadas/solo/água/vegetação/entorno, croqui, obras/intervenções e fluxograma pontos efluentes/ar/resíduos, instalações auxiliares.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo5_lin1",
+        "anexo5_lin9",
+        "anexo5_lin10",
+        "anexo5_lin11",
+        "anexo5_lin13",
+        "anexo5_lin14",
+        "anexo5_lin15",
+        "anexo5_lin16",
+        "anexo5_lin17",
+        "anexo5_lin18",
+        "anexo5_lin19",
+        "anexo5_lin20",
+        "anexo5_lin22",
+        "anexo5_lin25",
+        "anexo5_lin26",
+        "anexo5_lin27",
+        "anexo5_lin28",
+        "anexo5_lin29",
+        "anexo5_lin33",
+        "anexo5_lin34",
+        "anexo5_lin35"
+      ],
+      "trecho": "O Projeto de Controle de Poluição Ambiental deverá ser elaborado por técnico habilitado e apresentado acompanhado da respectiva Anotação de Responsabilidade Técnica – ART, conforme as diretrizes listadas a seguir."
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "PCPA de atividade com captação hídrica",
+      "exige": "Balanço utilização, fontes/vazão/período, outorga prévia ou declaração uso independente.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo5_lin37",
+        "anexo5_lin38",
+        "anexo5_lin39",
+        "anexo5_lin40"
+      ],
+      "trecho": "Balanço hídrico previsto de utilização de água indicando no mínimo:"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "PCPA prevê fontes de efluentes, drenagem oleosa e pluvial ou reuso",
+      "exige": "Fontes/vazões; projeto abastecimento/tancagem, dimensionar canaletas/bacias, planta recuo cobertura, etapas/produtos e dimensionamento tratamento, ponto lançamento, quantitativo/qualidade/pontos reuso; áreas impermeáveis e sistema pluvial detalhado.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo5_lin42",
+        "anexo5_lin43",
+        "anexo5_lin44",
+        "anexo5_lin45",
+        "anexo5_lin46",
+        "anexo5_lin47",
+        "anexo5_lin48",
+        "anexo5_lin49",
+        "anexo5_lin50",
+        "anexo5_lin52",
+        "anexo5_lin53"
+      ],
+      "trecho": "Fontes de geração de efluentes líquidos (sanitário, abastecimento, lavagem, equipamentos e instalações, entre outros);"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "PCPA estima resíduos",
+      "exige": "Código IBAMA/específico/origem/quantidade diária/tratamento/destino; áreas de armazenamento perigosos e não perigosos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo5_lin55",
+        "anexo5_lin56"
+      ],
+      "trecho": "Estimativa da geração de resíduos sólidos indicando no mínimo: (i)código IBAMA,(ii) Resíduos Específico, (iii) Origem do resíduo, (iv) Quantificação diária estimada, (v) Tratamento e destinação final;"
+    },
+    {
+      "aspecto": "emissoes_ar",
+      "quando": "PCPA de processo com fontes de emissão, chaminés, dutos ou fugitivas",
+      "exige": "Identificar fontes/controle, período funcionamento, número/altura dutos, combustíveis, enquadramento/padrões e frequência/métodos justificados conforme SEDEST 02/2025.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo5_lin58",
+        "anexo5_lin59",
+        "anexo5_lin60",
+        "anexo5_lin61"
+      ],
+      "trecho": "Fontes de geração de emissões atmosféricas e sistemas de tratamento propostos;"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Elaboração de PGRS exigido pela IN",
+      "exige": "Técnico/ART e cadastro/licenças, planta das áreas operacional/armazenamento/efluentes, vizinhança, tipologia, operação/funcionários, memorial/fluxograma fontes de resíduos e responsáveis.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo6_lin1",
+        "anexo6_lin4",
+        "anexo6_lin6",
+        "anexo6_lin7",
+        "anexo6_lin8",
+        "anexo6_lin9",
+        "anexo6_lin10",
+        "anexo6_lin11",
+        "anexo6_lin18",
+        "anexo6_lin19",
+        "anexo6_lin20"
+      ],
+      "trecho": "O Plano de Gerenciamento de Resíduos Sólidos (PGRS) de empreendimentos industriais deverá ser elaborado por técnico habilitado e apresentado acompanhado da Anotação de Responsabilidade Técnica emitida pelo conselho de classe competente contendo no"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Diagnóstico PGRS de resíduos gerados/administrados",
+      "exige": "Origem, volume, classificação, passivos, código IBAMA, quantidade diária e pontos; fotos armazenagem, coleta/segregação/transporte, tratamento/destino/licenças, custos, minimização e AA; consolidado compatível com inventário e SGA, eventual resíduo não listado deve entrar inventário.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo6_lin23",
+        "anexo6_lin25",
+        "anexo6_lin26",
+        "anexo6_lin27",
+        "anexo6_lin28",
+        "anexo6_lin29",
+        "anexo6_lin30",
+        "anexo6_lin31",
+        "anexo6_lin32",
+        "anexo6_lin33",
+        "anexo6_lin34",
+        "anexo6_lin35",
+        "anexo6_tab1_lin1",
+        "anexo6_lin37"
+      ],
+      "trecho": "Diagnóstico dos resíduos sólidos gerados ou administrados, contendo a origem, o volume e a caracterização dos resíduos, incluindo os passivos ambientais a eles relacionados."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Proposta de manejo e melhorias no PGRS",
+      "exige": "Metas progressivas, diretrizes/equipe, segregação/coleta/armazenamento/transporte/destino, redução/reuso/reciclagem, equipamentos/roteiros/layout, EPIs, contratos, ações emergenciais, treinamento, cronograma e fotos.",
+      "fase": [
+        "LO",
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo6_lin39",
+        "anexo6_lin43",
+        "anexo6_lin46",
+        "anexo6_lin47",
+        "anexo6_lin48",
+        "anexo6_lin49",
+        "anexo6_lin50",
+        "anexo6_lin51",
+        "anexo6_lin52",
+        "anexo6_lin53",
+        "anexo6_lin54",
+        "anexo6_lin55",
+        "anexo6_lin61"
+      ],
+      "trecho": "A proposta do PGRS deve contemplar o planejamento das atividades de gerenciamento e manejo dos resíduos com base no diagnóstico da situação atual do gerenciamento dos resíduos sólidos e com base nas legislações vigentes, tais como Resoluções do"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Renovação da licença de operação com PGRS",
+      "exige": "PGRS atualizado com evolução, monitoramento metas e ações corretivas; Declaração Movimentação de Resíduos SINIR/MTR ou, na ausência de registro, documentação rastreável com quantidade/tipo/destino/responsável.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo6_lin57",
+        "anexo6_lin58",
+        "anexo6_lin59"
+      ],
+      "trecho": "Quando da renovação da licença ambiental para operação da atividade, deverá apresentar o PGRS atualizado, contemplando informações acerca do acompanhamento da evolução do sistema de gerenciamento implantado, por meio do monitoramento das ações e"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Tanque aéreo de teto fixo, horizontal ou vertical, pressão atmosférica para combustível em PA/TRR/base",
+      "exige": "Inspeções anexo IX e projeto/fabricação/construção conforme ABNT ou alternativas API650 para tanque/ASME B31.3 tubulação. Conferir aplicabilidade do roteiro para demais atividades referidas pelos artigos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo9_lin2",
+        "anexo9_lin5"
+      ],
+      "trecho": "Este documento tem como finalidade estabelecer diretrizes e requisitos técnicos para a execução de serviços de inspeção interna e externa em tanques aéreos de armazenamento, de teto fixo, nas configurações vertical e horizontal."
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Tanque aéreo em operação: ambiente agressivo (úmido, gases derivados enxofre/cloretos) ou não agressivo",
+      "exige": "Inspeção externa a cada 2,5 anos em agressivo; até 5 anos em não agressivo.",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Agressividade do ambiente e última inspeção"
+      ],
+      "dispositivos": [
+        "anexo9_lin23",
+        "anexo9_lin24",
+        "anexo9_lin19"
+      ],
+      "trecho": "a) Ambientes agressivos (úmidos e com gases derivados de enxofre, e cloretos) – Inspeção a cada 2,5 anos."
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Tanque aéreo precisa de inspeção geral fora de operação",
+      "exige": "Diesel/querosene/gasolina/resíduos não tratados até 5 anos; resíduos leves tratados/álcool até 8 anos; óleos combustíveis/lubrificantes/pesados até 10 anos; troca de produtos metade do intervalo.",
+      "fase": [
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Produto e histórico de inspeção/troca"
+      ],
+      "dispositivos": [
+        "anexo9_tab1_lin1",
+        "anexo9_tab1_lin2",
+        "anexo9_tab1_lin3",
+        "anexo9_tab1_lin4",
+        "anexo9_lin20"
+      ],
+      "trecho": "Intervalo: Até 05 anos | Produtos: Óleo Diesel, Querosene, Gasolina, Resíduos Não Tratados"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Inspeção externa do tanque em operação",
+      "exige": "Avaliar bacia, tubulações/acessórios e espessura, base/vazamentos/impermeabilização/aterramento, costado/corrosão/deformação/conexões e espessura dos anéis; teto fixo vertical inspeção chapas/soldas, ultrassom ao menos cinco chapas e bocas visita.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo9_lin29",
+        "anexo9_lin30",
+        "anexo9_lin31",
+        "anexo9_lin33",
+        "anexo9_lin35",
+        "anexo9_lin36",
+        "anexo9_lin37",
+        "anexo9_lin39",
+        "anexo9_lin40",
+        "anexo9_lin41"
+      ],
+      "trecho": "a) Verificação das condições físicas e da integridade estrutural da bacia."
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Inspeção geral de tanque fora de operação",
+      "exige": "Inspeção externa e complementar de chapas/soldas/tubulação e espessura (vertical teto/costado/fundo; horizontal costado/calotas); janela em isolado termicamente e checagem válvulas/flanges/bocas/conexões.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo9_lin43",
+        "anexo9_lin45",
+        "anexo9_lin46",
+        "anexo9_lin47",
+        "anexo9_lin48"
+      ],
+      "trecho": "6.2.1. Execução da inspeção externa conforme descrito no item 6.1."
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Tanque aéreo capacidade superior a 60.000 L em inspeção geral",
+      "exige": "Inspeção interna de chapas/soldas/acessórios; vertical inspecionar/medir fundo; visual e líquido penetrante toda solda fundo-costado, demais soldas por amostragem.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Capacidade e orientação"
+      ],
+      "dispositivos": [
+        "anexo9_lin49",
+        "anexo9_lin51",
+        "anexo9_lin53",
+        "anexo9_lin55"
+      ],
+      "trecho": "6.2.3. Inspeção Interna em Tanques (Inspeção para tanques com capacidade superior a 60.000 L)."
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Ensaio de tanque aéreo na inspeção",
+      "exige": "Espessura norma de fabricação, mínimo 3,0 mm; deformação costado máx.15 mm em 1000 mm; verticalidade 1/200 × altura; circularidade/visual/END conforme normas indicadas. Avaliação por profissional habilitado, não extrapolar limites.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo9_tab2_lin1",
+        "anexo9_tab2_lin2",
+        "anexo9_tab2_lin4",
+        "anexo9_tab2_lin5",
+        "anexo9_tab2_lin6",
+        "anexo9_tab2_lin7",
+        "anexo9_tab2_lin8"
+      ],
+      "trecho": "Item: 1 | Descrição: Medições de espessura por ensaio de ultra-som (espessura mínima) | Aceitação: Espessura mínima de acordo com a norma de fabricação, no mínimo 3,0 mm | Norma de referência: ASME – Seção V; API std 653; ASME B 31.3"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Inspeção das tubulações de produto e elaboração de relatório anexo IX",
+      "exige": "Avaliar tubos/soldas/conexões, juntas por ultrassom/radiografia, espessura/corrosão, teste pressão hidrostática conforme condições operacionais, END normas; relatório identificação/data/método/dados técnicos/laudo/validade/assinaturas/croqui; qualificação SNQC, testemunha habilitada e ART.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo9_lin58",
+        "anexo9_lin59",
+        "anexo9_lin60",
+        "anexo9_lin61",
+        "anexo9_lin62",
+        "anexo9_lin64",
+        "anexo9_lin65",
+        "anexo9_lin66",
+        "anexo9_lin67",
+        "anexo9_lin68",
+        "anexo9_lin69",
+        "anexo9_lin70",
+        "anexo9_lin71",
+        "anexo9_lin72",
+        "anexo9_lin73",
+        "anexo9_lin74",
+        "anexo9_lin75",
+        "anexo9_lin76",
+        "anexo9_lin77"
+      ],
+      "trecho": "8.1. Avaliação das condições gerais: realizar inspeção visual das linhas de tubulação com o objetivo de avaliar suas condições gerais e a conformidade com os requisitos da norma de fabricação, considerando o estado dos tubos, soldas, conexões e"
+    }
+  ],
+  "nao_se_aplica": [
+    "Empreendimento que não exerce nenhuma tipologia do art.2 não é abrangido pela IN só por ter veículo, óleo ou outra atividade auxiliar.",
+    "PA aéreo até 15.000 L exclusivamente para detentor pode DLAM se cumpre art.6; comercialização a terceiros/grupo de associação que comercializa ou restrição locacional impede.",
+    "Distâncias art.56 I–III não se aplicam ao PA aéreo até 15 m³; inciso IV (área úmida/inundação urbana) não está dispensado, e NBR17505-2 continua exigida.",
+    "Art.16 VII laudo hidrogeológico na LP não exigido para PA aéreo de armazenamento/abastecimento pelo parágrafo único.",
+    "Art.99 desativação não se aplica a PA sujeito a DLAM; demais obrigações não dispensadas.",
+    "Grade de gases 3 m do anexo II linha 20 só para tanque aéreo horizontal sem bacia impermeável; vertical tem tabela por diâmetro e com bacia amostrar pontos sensíveis.",
+    "Dispensa de outorga de efluente oleoso tratado do art.78 não abrange mistura sanitária ou manancial; não dispensa tratamento/monitoramento.",
+    "Lavagem com CNPJ distinto precisa licença própria (art.68); obrigação de reuso art.67 §2 é para lavagem de pesados, máquinas, equipamentos agrícolas e peças automotivas."
+  ],
+  "relacoes": [
+    {
+      "norma": "decreto-estadual-9541-2025",
+      "tipo": "complementa",
+      "motivo": "Procedimento geral estadual, dominialidade, intervenientes e alterações de razão social."
+    },
+    {
+      "norma": "resolucao-conama-273-2000",
+      "tipo": "complementa",
+      "motivo": "Requisitos de sistemas de armazenamento e abastecimento, citados na IN."
+    },
+    {
+      "norma": "resolucao-cema-129-2023",
+      "tipo": "complementa",
+      "motivo": "Regime geral de GAC, que a IN remete às normas específicas nos arts.90/100."
+    },
+    {
+      "norma": "instrucao-normativa-iat-39-2025",
+      "tipo": "substitui",
+      "motivo": "Art.106 torna sem efeito, conforme texto da base; arquivo referido ausente."
+    }
+  ],
+  "artigos_sem_efeito_no_caso": [
+    "art103"
+  ],
+  "duvidas": [
+    "Data de publicação (distinta da assinatura 10/09/2026) ausente da fonte cadastrada no Markdown; art.89 conta um ano desde publicação, arts.85/60 também dependem dela. Não fixei data externa; atualizar metadados em PR separado e revalidar hash.",
+    "Art.93 remete ao anexo VIII para comunicar fase livre; relação/anexo VII é o modelo de declaração. Art.98 II cita anexo IX como ficha, mas ficha de vistoria é VIII; IX roteiro tanques aéreos. Preservadas divergências na ficha, conferência jurídica/editorial necessária.",
+    "Art.83 cita Portaria IAP212/2009 enquanto art.67 §3 e anexo II citam 212/2019; não corrigir a norma por inferência. Art.24 XIII etc. Lei 16.346 aparece quebrada na base, IDs mantidos.",
+    "Art.7 §1 diz DLAM e incorporação na renovação de PA vinculado; art.55 parágrafo único requer ampliação quando empreendimento já licenciado implanta PA. Conferir procedimento concreto antes de afirmar dispensa.",
+    "Art.49, III redação “até 02 (dois) a 06 (seis) anos”; usar prazo do ato, sem inventar redação.",
+    "Anexos II, III, IV, V, VI e IX lidos pelos respectivos arquivos normativos ligados; IDs antes e depois do texto e tabelas conferidos. A síntese do conversor não é evidência. O hash exigido pelo formato é do arquivo-mãe, não abrange bytes dos anexos: verificar novamente citações e leitura se anexos forem alterados.",
+    "Anexo VIII marca itens de vistoria inclusive destinos proibidos (campo Solo), marcar factual não significa autorização. O anexo IX descreve especificamente PA/TRR/base; artigos também o exigem para instalações aéreas no contexto indicado, conferir cobertura no caso.",
+    "Art.103 reavaliação da norma pelo órgão, sem exigência técnica direta."
+  ]
+}

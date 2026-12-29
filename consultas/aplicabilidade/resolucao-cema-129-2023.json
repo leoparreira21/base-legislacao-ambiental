@@ -1,0 +1,1347 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "resolucao-cema-129-2023",
+  "norma_sha256": "cba00c01e31c0c0c55c8570138d452d548a11b5b575951e0d89a8ac02b2e3b57",
+  "data_leitura": "2026-12-29",
+  "papel": "exigencia_direta",
+  "resumo": "Aplica-se a áreas e atividades com potencial de contaminar solo/água subterrânea, indícios de contaminação, passivo confirmado, desativação ou mudança de uso. Exige monitoramento preventivo nas hipóteses expressas, comunicação, investigação, avaliação de risco, intervenção, monitoramento para encerramento, averbação ou autorização para reutilização conforme situação.",
+  "territorio": "Paraná",
+  "atividades": [
+    "tancagem subterrânea de derivados de petróleo",
+    "destinação de efluentes/resíduos no solo",
+    "manejo/armazenamento de PCBs",
+    "fundição secundária ou recuperação chumbo/mercúrio",
+    "sepultamento",
+    "atividade potencialmente contaminadora",
+    "desativação ou reutilização de imóvel com histórico suspeito"
+  ],
+  "sinais": [
+    "tanque enterrado, derrame, mancha ou cheiro no solo",
+    "produto em fase livre na água",
+    "poço de monitoramento, laudo acima de VP/VI/CMA",
+    "estudo preliminar, confirmatório, detalhado ou avaliação de risco",
+    "histórico de atividade contaminadora, mudança de uso para moradia",
+    "plano intervenção, controle institucional ou termo de reabilitação"
+  ],
+  "aplicacoes": [
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Área com atividade atual ou histórica potencialmente contaminadora, indícios de contaminação ou laudos acima do VI",
+      "exige": "Distinguir AP (potencial), AS (indícios após avaliação preliminar), AC (concentração igual/acima do VI em investigação) e ACR (risco inaceitável); fase livre é produto em fase separada e imiscível. Aplicar arts. 20–28.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Histórico, etapa do GAC, laudo e risco"
+      ],
+      "dispositivos": [
+        "art2_cpt_inc2",
+        "art2_cpt_inc10",
+        "art2_cpt_inc7",
+        "art2_cpt_inc4",
+        "art2_cpt_inc20"
+      ],
+      "trecho": "área com potencial de contaminação - AP: área, terreno, local, instalação, edificação ou benfeitoria em que foram ou estão sendo desenvolvidas atividades que, por suas características, possam acumular quantidades de matéria ou concentrações de"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Pessoa ou empresa, por ação ou omissão, causa ou pode causar contaminação do solo",
+      "exige": "Adotar prevenção para manter funções do solo e medidas corretivas para restaurar qualidade compatível com uso.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art6_cpt",
+        "art3_cpt"
+      ],
+      "trecho": "Qualquer pessoa física ou jurídica que, por ação ou omissão, ocasione ou possa ocasionar a contaminação do solo, deve adotar, da maneira estabelecida no caput do Art."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Licenciamento ou controle de atividade com potencial de prejudicar solo ou água subterrânea",
+      "exige": "Órgão ambiental deve exigir medidas preventivas e corretivas do empreendedor.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art7_cpt"
+      ],
+      "trecho": "O órgão estadual do meio ambiente, o órgão municipal capacitado, bem como os demais órgãos ou entidades da Administração Pública direta ou indireta, no exercício das atividades de licenciamento e controle, devem exigir medidas dos empreendedores"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Laudo de solo ou água subterrânea indica concentração de contaminantes",
+      "exige": "Avaliar por VRQ, VP, VI, padrões aplicáveis e CMA calculada para o local quando necessária, distinguindo referência natural, prevenção, investigação e risco específico.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Substância, matriz, contexto geológico, padrão aplicável"
+      ],
+      "dispositivos": [
+        "art8_cpt",
+        "art2_cpt_inc47",
+        "art2_cpt_inc49",
+        "art2_cpt_inc50",
+        "art2_cpt_inc16"
+      ],
+      "trecho": "A avaliação da qualidade do solo e da água subterrânea, quanto a presença de contaminantes deve ser efetuada com base em valores orientadores de referência de qualidade (VRQ), de prevenção (VP), de investigação (VI) ou outros padrões legais"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Amostra de fundo natural de região paranaense com litologia que possa elevar naturalmente concentrações",
+      "exige": "VRQ pode variar e superar VP/VI; órgão fixa critérios específicos e VRQ em portarias. Não presumir contaminação antrópica só por VRQ.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Contexto litológico e portaria aplicável"
+      ],
+      "dispositivos": [
+        "art9_par1",
+        "art9_par2",
+        "art9_par3",
+        "art9_cpt"
+      ],
+      "trecho": "º Os valores de referência de qualidade (VRQ) serão definidos pelo órgão estadual de meio ambiente em conformidade com os procedimentos estabelecidos na Resolução CONAMA n° 420/2009 e publicados em portaria específica."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Comparação de concentração no solo com valor de prevenção",
+      "exige": "Usar VP definido em portaria estadual; enquanto não publicado, adotar CONAMA 420/2009 conforme texto.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Existência e conteúdo da portaria"
+      ],
+      "dispositivos": [
+        "art10_par2",
+        "art10_par1",
+        "art10_cpt"
+      ],
+      "trecho": "º Enquanto não forem publicados os valores de prevenção (VP) conforme estabelecido no §1º, serão adotados aqueles previstos na Resolução CONAMA n° 420 de 2009."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Concentração no solo ultrapassa VP",
+      "exige": "Identificar fato causador da alteração e adotar medidas para conter processo de degradação.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art10_par3"
+      ],
+      "trecho": "º Ultrapassados os valores de prevenção (VP), o órgão ambiental exigirá ações necessárias à identificação do fato causador da alteração da qualidade do meio, bem como adoção de medidas necessárias para conter o processo de alteração de sua qualidade."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Responsável introduziu cargas poluentes no solo",
+      "exige": "Monitorar impactos independentemente de aprovação prévia; órgão pode exigir adequação ou complementação.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art10_par4"
+      ],
+      "trecho": "º Os responsáveis legais pela introdução no solo de cargas poluentes procederão ao monitoramento dos impactos decorrentes de sua ação, independentemente da aprovação do órgão estadual do meio ambiente, que poderá, posteriormente, exigir"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Comparação de amostras de solo/água com VI",
+      "exige": "Aplicar valores estaduais publicados; enquanto não definidos, os previstos na CONAMA 420/2009.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Padrão legal publicado aplicável"
+      ],
+      "dispositivos": [
+        "art11_par2",
+        "art11_par1"
+      ],
+      "trecho": "º Enquanto não forem publicados os valores de investigação (VI) conforme determina o §1º, serão adotados os previstos na Resolução CONAMA n°420 de 2009."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Monitoramento preventivo detecta substância acima do VI",
+      "exige": "Classificar AC e cumprir ações de gerenciamento de áreas contaminadas (a definição do art. 20 também abrange igual ao VI).",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art11_par3",
+        "art20_cpt_inc3"
+      ],
+      "trecho": "º Sendo detectadas concentrações acima dos valores de investigação (VI) durante a realização do monitoramento preventivo da qualidade do solo e das águas subterrâneas, a área será classificada como área contaminada sob investigação (AC), ficando"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Efluente lançado no solo ou disposição final de resíduos no solo em atividade licenciada potencialmente contaminadora",
+      "exige": "Apresentar programa de monitoramento preventivo da área e entorno.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art12_cpt_inc1",
+        "art12_cpt"
+      ],
+      "trecho": "lançamento de efluentes ou disposição de resíduos no solo como forma de destinação final;"
+    },
+    {
+      "aspecto": "produtos_perigosos",
+      "quando": "Armazenamento temporário, manuseio ou tratamento de PCBs",
+      "exige": "Apresentar programa de monitoramento preventivo da área e entorno.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art12_cpt_inc2",
+        "art12_cpt"
+      ],
+      "trecho": "armazenamento temporário ou manuseio e tratamento de PCBs;"
+    },
+    {
+      "aspecto": "agua_subterranea",
+      "quando": "Tanque subterrâneo de produto derivado de petróleo",
+      "exige": "Apresentar programa de monitoramento preventivo da área do empreendimento e entorno.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art12_cpt_inc3",
+        "art12_cpt"
+      ],
+      "trecho": "tancagem subterrânea de produtos derivados do petróleo;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Fundição secundária ou recuperação de chumbo/mercúrio",
+      "exige": "Monitoramento preventivo do solo/água subterrânea na área e entorno.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art12_cpt_inc4",
+        "art12_cpt"
+      ],
+      "trecho": "fundição secundária ou a recuperação de chumbo ou mercúrio;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Serviço de sepultamento no solo",
+      "exige": "Apresentar programa de monitoramento preventivo do empreendimento e entorno.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art12_cpt_inc5",
+        "art12_cpt"
+      ],
+      "trecho": "serviços de sepultamento no solo."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Outra atividade com potencial de contaminar solo ou água subterrânea, não listada nos incisos do art. 12",
+      "exige": "Órgão pode exigir Programa de Monitoramento Preventivo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Determinação do órgão"
+      ],
+      "dispositivos": [
+        "art12_par1u"
+      ],
+      "trecho": "O órgão ambiental poderá exigir a execução de um Programa de Monitoramento Preventivo da atividade com potencial de contaminação do solo e das águas subterrâneas, independentemente de se enquadrarem nas situações previstas no caput deste artigo."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Elaboração e execução de Programa de Monitoramento Preventivo",
+      "exige": "Responsável técnico habilitado acompanha execução conforme portaria/normas específicas, sem autorização prévia, sujeito a adequações do órgão.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Diretrizes aplicáveis"
+      ],
+      "dispositivos": [
+        "art13_cpt",
+        "art14_cpt",
+        "art14_par1u"
+      ],
+      "trecho": "O programa de monitoramento preventivo deverá ser elaborado conforme diretrizes estabelecidas em portaria a ser publicada pelo órgão ambiental competente, observando os procedimentos estabelecidos em normas específicas."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Investigação de solo com contaminante sólido, líquido ou gasoso",
+      "exige": "Gerenciamento abrange todos os componentes, não somente sólidos.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art15_cpt"
+      ],
+      "trecho": "As diretrizes para o gerenciamento da contaminação do solo abrangem todos seus componentes sólidos, líquidos e gasosos."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Avaliação de risco apurou concentrações acima das CMA específicas com perigo à vida/integridade de seres vivos",
+      "exige": "Comunicar imediatamente órgão ambiental e de saúde e adotar medidas de intervenção para reabilitação.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art16_cpt",
+        "art16_par1_inc1"
+      ],
+      "trecho": "Quando a contaminação de uma área colocar em perigo a vida ou a integridade de seres vivos, a comunicação ao órgão ambiental e de saúde deve ser imediata, com a adoção, pelo responsável legal, das medidas necessárias de intervenção para sua"
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Incêndio, explosão ou estrutura/tubulação comprometida em área contaminada com perigo a pessoas",
+      "exige": "Comunicação imediata aos órgãos ambiental e de saúde; responsável intervém; omissão permite ação pública e ressarcimento de custos comprovados.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art16_par1_inc2",
+        "art16_par1_inc3",
+        "art16_cpt",
+        "art16_par2"
+      ],
+      "trecho": "incêndios e explosões;"
+    },
+    {
+      "aspecto": "agua_superficial",
+      "quando": "Água superficial/subterrânea usada para abastecimento público ou dessedentação animal está contaminada",
+      "exige": "Comunicar imediatamente órgãos ambiental e de saúde e adotar intervenção.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art16_par1_inc4",
+        "art16_cpt"
+      ],
+      "trecho": "contaminação de águas superficiais ou subterrâneas utilizadas para abastecimento público e dessedentação de animais;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Alimentos contaminados em área que coloca seres vivos em perigo",
+      "exige": "Comunicação ambiental e sanitária imediata e medidas necessárias para reabilitar.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art16_par1_inc5",
+        "art16_cpt"
+      ],
+      "trecho": "contaminação de alimentos."
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Estudo de GAC elaborado por responsável técnico contém informação falsa, enganosa ou omissão",
+      "exige": "Responsabilidade legal do técnico e dever de relatar todas as informações relevantes ao órgão.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art17_cpt",
+        "art18_cpt"
+      ],
+      "trecho": "O responsável técnico habilitado será responsabilizado legalmente, em qualquer etapa do Gerenciamento de Áreas Contaminadas, quando apresentar estudo total ou parcialmente falso ou enganoso, inclusive por omissão e podendo suas ações reverterem"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Área precisa de gerenciamento conforme nível de conhecimento/risco",
+      "exige": "Sequência de avaliação preliminar, confirmatória, detalhada, risco, intervenção e monitoramento segundo situação; outras etapas podem complementar.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art19_cpt",
+        "art19_par1_inc1",
+        "art19_par1_inc2",
+        "art19_par1_inc3",
+        "art19_par1_inc4",
+        "art19_par1_inc5",
+        "art19_par1_inc6",
+        "art19_par2"
+      ],
+      "trecho": "O Gerenciamento de Áreas Contaminadas compreende as etapas de identificação, diagnóstico e intervenção, implantadas segundo o nível das informações ou riscos existentes em cada área."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Histórico de atividade poluidora, ou avaliação preliminar encontrou indícios/incertezas",
+      "exige": "Classificar AP pela atividade potencial, AS quando há indícios após avaliação preliminar; investigar segundo arts. 22–24.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art20_cpt_inc1",
+        "art20_cpt_inc2"
+      ],
+      "trecho": "área com potencial de contaminação (AP); toda área, terreno, local, instalação, edificação ou benfeitoria onde são, ou foram, desenvolvidas atividades poluidoras, que possam acumular quantidades ou concentrações de substância (s) que a tornem"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Produto em fase livre ou risco inaceitável à saúde, vida, patrimônio ou ecossistema, inclusive situações de perigo do art.16",
+      "exige": "Classificar ACR; exigir plano de intervenção (art.28, VI).",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art20_cpt_inc5_alib",
+        "art20_cpt_inc5_alia",
+        "art20_cpt_inc5_alic",
+        "art20_cpt_inc5_alid",
+        "art20_cpt_inc5_alie",
+        "art20_cpt_inc5"
+      ],
+      "trecho": "produto ou substância em fase livre;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Área com plano de intervenção em curso, risco aceitável em monitoramento, reutilização ou reabilitação comprovada",
+      "exige": "Distinguir ACI, AME, ACRu e AR pela situação efetiva; não confundir área monitorada com reabilitada.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art20_cpt_inc4",
+        "art20_cpt_inc6",
+        "art20_cpt_inc7",
+        "art20_cpt_inc8"
+      ],
+      "trecho": "área contaminada em processo de intervenção (ACI): toda área onde estão sendo ou serão adotadas medidas de intervenção definidas em Plano de Intervenção."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Identificação de AC ou mudança de classificação de área contaminada",
+      "exige": "Responsável legal e/ou técnico deve notificar órgão ambiental.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art21_cpt"
+      ],
+      "trecho": "O órgão ambiental deverá ser notificado pelo responsável legal e/ou pelo responsável técnico caso sejam identificadas características que permitam classificar determinado local como área contaminada sob investigação (AC), bem como, em quaisquer"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Área com potencial de contaminação AP é demandada pelo órgão, ou avaliação espontânea após denúncia/reclamação",
+      "exige": "Avaliação preliminar de histórico, atividades e entorno, áreas fonte, fontes potenciais/primárias, indícios; embasa AS e planejamento da confirmatória.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art22_cpt",
+        "art22_par1",
+        "art22_par2",
+        "art22_par3"
+      ],
+      "trecho": "Os responsáveis legais pelas áreas com potencial de contaminação deverão ser demandados pelo órgão ambiental competente a realizar avaliação preliminar destinada à identificação de indícios ou suspeitas de contaminação."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Área suspeita AS após avaliação preliminar",
+      "exige": "Investigação confirmatória de fontes potenciais, primárias e secundárias ou screening; comparar solo/água aos VI; acima, classificar AC.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art23_cpt",
+        "art23_par1",
+        "art23_par2",
+        "art23_par3"
+      ],
+      "trecho": "O responsável legal por uma área suspeita de contaminação (AS), deve realizar investigação confirmatória."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Detectados indícios ou suspeitas de contaminação mesmo sem solicitação oficial",
+      "exige": "Comunicar imediatamente o órgão e realizar avaliação preliminar e investigação confirmatória.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art24_cpt"
+      ],
+      "trecho": "Independente da solicitação do órgão ambiental competente, caso sejam detectados indícios ou suspeitas de que uma área esteja contaminada, o responsável legal, deverá imediatamente comunicar tal fato ao órgão ambiental e realizar a avaliação"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Área classificada AC",
+      "exige": "Investigação detalhada obrigatória, sem determinação prévia: delimitação tridimensional, massas/concentrações, fases, meio físico, transporte e evolução temporal.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art25_cpt",
+        "art25_par1u"
+      ],
+      "trecho": "O responsável legal por uma área contaminada sob investigação (AC) deve, obrigatoriamente, realizar a investigação detalhada, independentemente de determinação do órgão ambiental."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Produto/substância em fase livre ou necessidade de detalhar contaminação",
+      "exige": "Responsável realiza investigação detalhada.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art26_cpt"
+      ],
+      "trecho": "Quando forem constatadas presença de produtos ou substâncias em fase livre ou ainda em casos em que haja a necessidade de detalhamento da contaminação, o responsável legal deve realizar a investigação detalhada."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Investigação detalhada ou mudança de uso/ocupação ou cenário de exposição de área contaminada",
+      "exige": "Avaliação de risco quantifica vias reais/potenciais, compara amostras com CMA local calculada por ferramentas validadas, decide necessidade de intervenção.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Uso atual/futuro, receptores, vias e ferramenta"
+      ],
+      "dispositivos": [
+        "art27_cpt",
+        "art27_par1",
+        "art27_par2",
+        "art27_par3"
+      ],
+      "trecho": "O responsável legal deve promover a avaliação de risco ao realizar a investigação detalhada, ou ainda quando forem alterados os cenários de exposição ou do uso e ocupação do solo em áreas afetadas por contaminação no solo e na água subterrânea."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Área classificada ACR",
+      "exige": "Órgão exige Plano de Intervenção e comunica saúde, município, setor de outorgas, concessionária de saneamento e defesa civil.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art28_cpt_inc6",
+        "art28_cpt_inc1",
+        "art28_cpt_inc2",
+        "art28_cpt_inc3",
+        "art28_cpt_inc4",
+        "art28_cpt_inc5"
+      ],
+      "trecho": "exigir do responsável legal pela área a apresentação de Plano de Intervenção para o local."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Investigação detalhada e risco concluídos sem situações de ACR do art.20 V",
+      "exige": "Classificar AME e monitorar meios impactados durante período fixado pelo órgão.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Resultado de risco, inexistência de fase livre e prazo"
+      ],
+      "dispositivos": [
+        "art29_cpt"
+      ],
+      "trecho": "Na área em que foi realizada a investigação detalhada e a avaliação de risco e não tenham sido constatadas quaisquer das situações indicadas no inciso V do Art."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Execução de avaliação preliminar, investigação confirmatória/detalhada ou risco",
+      "exige": "Seguir portaria específica ou ABNT na ausência; métodos/equipamentos adequados; relatório conclusivo analisa incertezas.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art30_cpt",
+        "art32_cpt",
+        "art32_par1u"
+      ],
+      "trecho": "Os responsáveis pela execução da avaliação preliminar, investigação confirmatória, investigação detalhada e avaliação de risco devem atender aos procedimentos estabelecidos em portaria própria ou, na sua ausência, devem ser observar as normas da"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Investigação confirmatória concluída, necessidade de investigação detalhada e risco",
+      "exige": "Executar as próximas etapas sem esperar aprovação da confirmatória; corrigir desconformidades exigidas pelo órgão.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art31_cpt",
+        "art31_par1u"
+      ],
+      "trecho": "A execução da investigação detalhada e avaliação de risco pelo responsável legal independerá da avaliação e aprovação pelo órgão ambiental da investigação confirmatória."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Área classificada ACR e ciência da determinação de apresentar plano",
+      "exige": "Plano de intervenção com técnico habilitado e medidas definidas por avaliação de risco; prazo 90 dias da ciência, prorrogável a critério do órgão com requerimento justificado.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Data de ciência, prorrogação e avaliação"
+      ],
+      "dispositivos": [
+        "art33_cpt",
+        "art33_par1",
+        "art33_par2",
+        "art34_cpt"
+      ],
+      "trecho": "O responsável legal pela área classificada como área contaminada com risco confirmado (ACR) deve apresentar Plano de Intervenção desenvolvido e executado sob responsabilidade de responsável técnico habilitado com estabelecimento de medidas de"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Plano de Intervenção para reabilitar ACR",
+      "exige": "Identificar controle/eliminação das fontes, uso atual/futuro inclusive vizinhança, risco, padrões legais, viabilidade e consequências de medidas, cronograma, monitoramento, custos e comunicação de risco.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art35_cpt_inc1",
+        "art35_cpt_inc2",
+        "art35_cpt_inc3",
+        "art35_cpt_inc4",
+        "art35_cpt_inc5",
+        "art35_cpt_inc6",
+        "art35_cpt_inc7",
+        "art35_cpt_inc8",
+        "art35_cpt_inc9"
+      ],
+      "trecho": "controle ou eliminação das fontes de contaminação;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Escolha de medidas para área contaminada",
+      "exige": "Priorizar remoção/redução da massa; medidas de engenharia/institucionais podem mitigar risco imediato em paralelo.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art36_cpt",
+        "art36_par1"
+      ],
+      "trecho": "O Plano de Intervenção deve sempre priorizar a adoção de medidas de remediação que promovam a remoção e redução de massa dos contaminantes."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Proposta de contenção permanente por engenharia sem remoção de contaminantes",
+      "exige": "Só aceita com análise técnica, econômica e financeira que comprove inviabilidade de remoção total ou parcial.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art36_par2"
+      ],
+      "trecho": "º A contenção permanente de contaminantes por meio de medidas de engenharia, apenas será aceita caso sejam apresentadas análise técnica, econômica e financeira que comprovem a inviabilidade de qualquer solução de remoção total ou parcial de massa."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Plano prevê restrição institucional paliativa ao uso ou renovação da restrição",
+      "exige": "Duração até quatro anos; no máximo duas renovações de três anos, com relatório de efetividade da redução de massa, das medidas institucionais e justificativa/prazo.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art36_par3",
+        "art36_par3_inc1",
+        "art36_par3_inc1_alia",
+        "art36_par3_inc1_alib",
+        "art36_par3_inc1_alic"
+      ],
+      "trecho": "º As medidas de controle institucional serão adotadas no Plano de Intervenção em caráter paliativo e com duração pré-determinada, não superando o prazo de quatro anos."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Implementação de plano de intervenção, com ou sem reutilização",
+      "exige": "Normalmente dispensa aprovação prévia, exceto ACRu; órgão pode exigir aprovação por complexidade, acompanhar/corrigir; alteração do plano exige aprovação; implementado, classificar ACI.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Reutilização, decisão do órgão e alteração"
+      ],
+      "dispositivos": [
+        "art37_cpt",
+        "art37_par2",
+        "art37_par3",
+        "art37_par4",
+        "art37_par1u"
+      ],
+      "trecho": "A implementação do Plano de Intervenção não necessita de aprovação prévia do órgão ambiental, exceto para as áreas contaminadas em processo de reutilização (ACRu)."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Medidas de intervenção executadas e metas de remediação atingidas",
+      "exige": "Classificar AME, monitorar pelo mínimo de dois anos conforme plano (órgão pode ampliar/reduzir); concentrações voltam a subir acima da meta, retomar/reavaliar remediação.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Período definido e resultados"
+      ],
+      "dispositivos": [
+        "art38_cpt",
+        "art38_par1",
+        "art38_par2",
+        "art38_par3"
+      ],
+      "trecho": "Após a execução do Plano de Intervenção, caso tenham sido implantadas e executadas as medidas adequadas e atingidas as metas de remediação, a área será classificada como Área em Processo de Monitoramento para Encerramento (AME)."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Monitoramento de encerramento terminou e contaminantes permanecem abaixo das metas",
+      "exige": "Classificar AR respeitando uso/ocupação; se risco aceitável depende de controle institucional/engenharia, avaliar eficácia enquanto necessário.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Metas, uso declarado e medidas"
+      ],
+      "dispositivos": [
+        "art39_cpt",
+        "art39_par1",
+        "art39_par2"
+      ],
+      "trecho": "Encerrado o período de monitoramento a que se refere o Art. 38 desta Resolução e mantidas as concentrações dos contaminantes abaixo das metas de remediação, a área será classificada como área reabilitada para o uso declarado (AR)."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Área classificada AR",
+      "exige": "Responsável solicita Termo de Reabilitação para Uso Declarado; órgão comunica saúde, município, outorgas e companhia de abastecimento.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art40_cpt",
+        "art40_par1u"
+      ],
+      "trecho": "Classificada a área como área reabilitada para uso declarado (AR), conforme Art. 20 desta Resolução, o responsável legal deve solicitar ao órgão ambiental a emissão do Termo de Reabilitação para Uso Declarado."
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Plano prevê restrição de qualquer natureza",
+      "exige": "Órgão ambiental comunica município e Secretaria Estadual de Saúde.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art41_cpt"
+      ],
+      "trecho": "Quando estiverem previstas medidas de restrições de qualquer natureza, compete ao órgão ambiental comunicar o fato ao município e à Secretaria Estadual de Saúde."
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Restrição de captação de água superficial/subterrânea por contaminação afeta usuários",
+      "exige": "Mensurar impactos financeiros por valoração econômica; se afetar terceiros garantir água potável no volume anterior às custas do responsável pela contaminação.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Usuários afetados e volumes"
+      ],
+      "dispositivos": [
+        "art42_cpt",
+        "art42_par1u"
+      ],
+      "trecho": "No caso de estarem previstas medidas de restrição de captação de água superficial ou subterrânea, deverão ser mensurados os impactos financeiros decorrentes das medidas adotadas, através de método de valoração econômica de recurso ambiental,"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "Restrição de captação por contaminação precisa concluir ou renovar",
+      "exige": "Prazo três anos, renovável com relatório de efetividade/melhoria hídrica e modelagem de retração ou redução de concentração da pluma dissolvida.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art43_cpt",
+        "art43_par1u_inc1",
+        "art43_par1u_inc2"
+      ],
+      "trecho": "O prazo para a conclusão das medidas de restrição para captação de água superficial ou subterrânea é de três anos, podendo ser renovada."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Desativação de atividade potencialmente geradora de área contaminada",
+      "exige": "Solicitar AA com identidade representante, ato/contrato social, licença vigente, taxa, certidão Junta Comercial, plano de desativação com ART e estudo de passivo.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art44_cpt",
+        "art44_cpt_inc1",
+        "art44_cpt_inc2",
+        "art44_cpt_inc3",
+        "art44_cpt_inc4",
+        "art44_cpt_inc5",
+        "art44_cpt_inc6",
+        "art44_cpt_inc7"
+      ],
+      "trecho": "Para a desativação de atividades potencialmente geradoras de áreas contaminadas, o responsável legal pelo empreendimento deve solicitar ao órgão ambiental competente, Autorização Ambiental, através de protocolo no sistema informatizado e dirigido ao"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "Preparação de plano de desativação de atividade potencialmente contaminadora",
+      "exige": "Indicar atividade que encerra/continua e planta, insumos/produtos estado/quantidade/acondicionamento/destino, resíduos, equipamentos, entulhos e solos escavados.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art44_cpt_inc6_alia",
+        "art44_cpt_inc6_alib",
+        "art44_cpt_inc6_alic",
+        "art44_cpt_inc6_alid",
+        "art44_cpt_inc6_alie",
+        "art44_cpt_inc6_alif",
+        "art44_cpt_inc6_alig"
+      ],
+      "trecho": "indicação das atividades a serem encerradas e as que permanecerão em funcionamento;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Desativação de área não classificada AC nem ACR",
+      "exige": "Após documentação e aprovação do plano, órgão emite AA; Termo de Encerramento condicionado ao art.44 e relatório comprovando execução.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art45_cpt",
+        "art45_par1u"
+      ],
+      "trecho": "Na condição em que a atividade objeto da desativação não tenha sido declarada como área contaminada sob investigação (AC) ou área contaminada com risco confirmado (ACR), analisada a documentação apresentada e aprovado o Plano de Desativação do"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Desativação em área classificada AC",
+      "exige": "Órgão pode autorizar plano de desativação; responsável promove investigação detalhada e avaliação de risco.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art46_cpt"
+      ],
+      "trecho": "Nos casos em que a classificação da área seja área contaminada sob investigação (AC), o órgão ambiental competente pode autorizar a execução do Plano de Desativação do Empreendimento, devendo responsável legal promover a execução das etapas de"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Desativação em área com risco confirmado ACR",
+      "exige": "Termo de Encerramento condicionado a planos de desativação e intervenção executados, Termo de Reabilitação e término do GAC; explicitar restrições de uso imediato.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art47_cpt",
+        "art47_par1u",
+        "art49_cpt"
+      ],
+      "trecho": "Classificada a área como área contaminada com risco confirmado (ACR), a emissão do Termo de Encerramento fica condicionada à execução dos planos de desativação e de intervenção e à obtenção do Termo de Reabilitação para o Uso Declarado, conforme a"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Passivo já conhecido e GAC em andamento quando se pretende desativar",
+      "exige": "Dispensa repetir identificação de passivo; apresentar cronograma atualizado de continuidade e ajustes necessários.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art48_cpt",
+        "art48_par1u"
+      ],
+      "trecho": "Fica dispensada a apresentação dos estudos de identificação do passivo ambiental que se refere o Art. 44, inciso VII, para áreas com passivo ambiental conhecido, cujo processo de Gerenciamento de Áreas Contaminadas esteja em andamento."
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Pretensão de mudar uso de terreno anteriormente ocupado por atividade potencialmente contaminadora",
+      "exige": "Procedimento de reutilização; cumprir Plano Diretor/uso do solo e risco aceitável no novo uso.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Novo uso e risco"
+      ],
+      "dispositivos": [
+        "art50_cpt",
+        "art50_par1u"
+      ],
+      "trecho": "O procedimento de reutilização aplica-se quando há intenção de alterar o uso de uma área anteriormente ocupada ou utilizada por atividades potencialmente geradoras de áreas contaminadas."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Reutilização de AP (área com potencial de contaminação)",
+      "exige": "Solicitar AA ao órgão estadual com avaliação preliminar e investigação confirmatória; sem contaminação, apta no GAC; com contaminação, art.52.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art51_cpt",
+        "art51_par1",
+        "art51_par2"
+      ],
+      "trecho": "Para a reutilização de áreas com potencial de contaminação, o responsável legal deve solicitar Autorização Ambiental ao órgão estadual de meio ambiente, com requerimento protocolado no sistema informatizado mediante apresentação dos relatórios de"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Reutilização de área AC, AME, ACI ou ACR",
+      "exige": "Requerer AA estadual; técnico comprova ausência de risco aos receptores futuros, compatibilidade com avaliação/plano de intervenção e segurança das obras; emitida AA, classificar ACRu.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art52_cpt",
+        "art52_par1",
+        "art52_par2",
+        "art52_par3"
+      ],
+      "trecho": "Para a reutilização das áreas classificadas como área contaminada sob investigação (AC), área contaminada em processo de monitoramento (AME), área contaminada sob processo de intervenção (ACI) ou área contaminada com risco confirmado (ACR), o"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Mudança de uso de área AR",
+      "exige": "Nova avaliação de risco e AA; dispensada nova avaliação se cenários, receptores e uso já foram contemplados antes, comprovados documentalmente.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Avaliação anterior e equivalência de cenários"
+      ],
+      "dispositivos": [
+        "art53_cpt",
+        "art53_par1",
+        "art53_par2"
+      ],
+      "trecho": "Para reutilização de uma área classificada como área reabilitada para uso declarado (AR), deve ser efetuada nova avaliação de risco para o uso pretendido, a ser submetida pelo responsável legal à aprovação do órgão ambiental, com a emissão de"
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Área classificada AC",
+      "exige": "Órgão providencia averbação da contaminação na matrícula imobiliária.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art54_cpt_inc1"
+      ],
+      "trecho": "área classificada como área contaminada sob investigação (AC), o Órgão Ambiental competente providenciará, junto ao Cartório de Registro de Imóveis, a realização da averbação da informação sobre a contaminação identificada na respectiva matrícula"
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Área ACR ou AR com determinação de averbar riscos/termo na matrícula",
+      "exige": "Responsável providencia averbação em até 90 dias, prorrogação motivada; impossibilidade cartorial exige remeter documentação ao órgão.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Exigência, prazo, impedimento"
+      ],
+      "dispositivos": [
+        "art54_cpt_inc2",
+        "art54_cpt_inc3",
+        "art55_cpt",
+        "art56_cpt"
+      ],
+      "trecho": "área classificada como área contaminada com risco confirmado (ACR), o Órgão Ambiental competente determinará ao Responsável Legal que providencie, junto ao Cartório de Registro de Imóveis, a averbação da informação sobre os riscos identificados na"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Órgão solicita dados ao responsável legal/técnico para Cadastro de Áreas Contaminadas e Reabilitadas",
+      "exige": "Fornecer informações pertinentes à composição do cadastro.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art58_par2"
+      ],
+      "trecho": "º O órgão ambiental pode solicitar ao responsável legal ou ao responsável técnico, o fornecimento de informações pertinentes a composição do cadastro."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Estudo ou documento de GAC será entregue ao órgão",
+      "exige": "ART de todos os estudos, critérios técnicos estaduais/normas vigentes e protocolo informatizado.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art60_cpt",
+        "art60_par1u"
+      ],
+      "trecho": "Todos os estudos ambientais previstos nesta Resolução devem estar acompanhados da devida Anotação de Responsabilidade Técnica - ART, bem como atender aos critérios e procedimentos estabelecidos pelo órgão ambiental estadual em Portarias específicas"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Órgão exige estudo GAC em autorização, qualquer fase da licença ou renovação, inclusive fora do rol documental",
+      "exige": "Apresentar estudo e corrigir/reapresentar incompleto, inadequado ou desconforme nos prazos fixados.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Exigência e prazo específicos"
+      ],
+      "dispositivos": [
+        "art61_cpt",
+        "art61_par1u",
+        "art62_cpt"
+      ],
+      "trecho": "O órgão ambiental pode exigir a apresentação de estudos vinculados ao Gerenciamento de Áreas Contaminadas a qualquer momento, quer por ocasião da obtenção ou renovação de Autorizações Ambientais ou em qualquer das fases de um licenciamento ambiental."
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Amostras de fontes de poluição ou matrizes ambientais analisadas para laudo de GAC",
+      "exige": "Laboratório de ensaio deve ter CCL; empresa de amostragem também cadastrada quando diferente do laboratório, conforme NBR ISO/IEC 17.025:2017.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Quem coleta, quem analisa e CCL"
+      ],
+      "dispositivos": [
+        "art63_cpt",
+        "art63_par1u"
+      ],
+      "trecho": "O laboratório responsável pela execução e emissão de laudos referentes aos ensaios físico-químicos e biológicos de amostras retiradas de fontes de poluição ambiental e/ou matrizes ambientais, deve ter o Certificado de Cadastramento de Laboratório"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Responsável recebeu ou teve ciência de determinação de estudo das seções III/IV, ou constatou necessidade de executá-lo",
+      "exige": "Prazo padrão 90 dias para apresentar estudo; prorrogação depende de aprovação expressa e solicitação motivada anexada ao procedimento.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Ciência ou constatação e prorrogação"
+      ],
+      "dispositivos": [
+        "art64_cpt",
+        "art64_par1u"
+      ],
+      "trecho": "O prazo padrão para apresentação dos estudos previstos nas Seções III e IV pelo responsável legal ao órgão ambiental é de 90 (noventa) dias, a considerar do respectivo recebimento ou ciência da determinação do órgão ou a considerar a partir da"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Caso excepcional de GAC em que órgão define condições técnicas para ajustamento",
+      "exige": "Pode-se firmar TAC a critério do órgão, sem presumir dispensa de obrigações.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art65_cpt"
+      ],
+      "trecho": "Excepcionalmente e a critério do órgão ambiental, dentro das condições técnicas por ele determinadas, pode ser firmado com o responsável legal do empreendimento Termo de Ajustamento de Conduta - TAC, nos termos da legislação vigente."
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "Descumprimento comprovado da Resolução no gerenciamento de área contaminada",
+      "exige": "Infração administrativa nos termos da Lei 9.605/98 e Decreto 6.514/2008.",
+      "fase": [
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art66_cpt"
+      ],
+      "trecho": "O não cumprimento do disposto nesta Resolução constitui-se em infração administrativa, nos termos do Art. 70 da Lei Federal nº 9.605, de 12 de fevereiro de 1998, e do seu Decreto Regulamentador n°6.514, de 22 de julho de 2008."
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Município elabora ou aplica plano diretor em área vulnerável geológica/geográfica/hidrogeológica",
+      "exige": "Considerar resolução, especialmente áreas aquíferas; competência de planejamento municipal.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art67_cpt"
+      ],
+      "trecho": "Os municípios deverão considerar os termos desta resolução quando da elaboração e aplicação dos seus planos diretores, atentando-se às fragilidades geológicas, geográficas e hidrogeológicas, tais como as áreas aquíferas."
+    }
+  ],
+  "nao_se_aplica": [
+    "Área sem atividade potencialmente contaminadora, indício, contaminação ou risco não se enquadra automaticamente em GAC (arts. 19–24).",
+    "Atividade fora da lista art.12 I–V não tem obrigação automática por esses incisos; órgão ainda pode exigir o programa conforme parágrafo único.",
+    "Área AME não é AR até cumprir monitoramento e metas (arts. 38–40).",
+    "Dispensa repetir estudo de identificação de passivo se já conhecido e GAC em andamento na desativação; apresentar cronograma atualizado (art.48).",
+    "Reutilização de AR dispensa nova avaliação de risco somente se cenários, receptores e novo uso já contemplados (art.53 §2)."
+  ],
+  "relacoes": [
+    {
+      "norma": "resolucao-conama-420-2009",
+      "tipo": "depende_de",
+      "motivo": "VP/VI enquanto não publicados valores estaduais (arts.10–11)."
+    },
+    {
+      "norma": "resolucao-cema-100-2017",
+      "tipo": "complementa",
+      "motivo": "CCL exigido pelo art.63."
+    },
+    {
+      "norma": "resolucao-cema-107-2020",
+      "tipo": "complementa",
+      "motivo": "Art.62 remete à complementação de estudos do art.57."
+    },
+    {
+      "norma": "instrucao-normativa-iat-28-2026",
+      "tipo": "complementa",
+      "motivo": "Regra geral GAC e requisitos setoriais de armazenamento/distribuição combustíveis, especialmente arts.90–100 da IN."
+    }
+  ],
+  "artigos_sem_efeito_no_caso": [
+    "art1",
+    "art4",
+    "art5",
+    "art57",
+    "art59",
+    "art68"
+  ],
+  "duvidas": [
+    "VP, VI, VRQ e CMA dependem da matriz, contexto, portaria estadual e cenário de risco; nenhum valor numérico universal nesta resolução.",
+    "Art.9 §3 remete à CONAMA nº 96/2008 conforme base; possível remissão a conferir fora da ficha, sem alteração da transcrição.",
+    "Art.11 §3 e art.23 §3 usam acima do VI, art.20 III usa igual ou acima: não generalizar o resultado de medição no limiar sem verificar a hipótese.",
+    "Artigos 1/4/5 objeto, princípios e instrumentos; 57/59 gestão do cadastro pelo órgão; 68 vigência, sem obrigação direta nova."
+  ]
+}
