@@ -46,6 +46,12 @@ function extractText($el) {
   $c.find('details').remove();
   $c.find('.niveis').remove();
   $c.find('.nota').remove();
+  $c.find('math[alttext]').each((_, el) => {
+    // Nó de texto, nunca interpretar o atributo como HTML.
+    const $math = $c.find('math[alttext]').filter((_, m) => m === el);
+    const texto = $math.attr('alttext');
+    $math.replaceWith(cheerio.load('<span></span>')('span').text(texto));
+  });
   return $c.text().replace(/\s+/g, ' ').trim();
 }
 

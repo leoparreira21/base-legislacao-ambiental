@@ -28,6 +28,7 @@ import os
 import re
 import sys
 from pathlib import Path
+from formulas import proteger, restaurar
 
 RAIZ = Path(__file__).resolve().parent.parent
 # normas/auxiliares: normas que só alteram ou revogam outras (scripts/classificar_normas.py). Têm página,
@@ -116,6 +117,7 @@ class Conversor:
         return f'<img src="{html.escape(src)}" alt="{alt}" loading="lazy">'
 
     def inline(self, t):
+        t, formulas = proteger(t)
         # escapes do Markdown (\*, \|, \_ ...): guardados antes da formatação e devolvidos sem a barra
         t = re.sub(r'\[\[[^\]]*\]\]', lambda m: m.group(0).replace('\\|', '|'), t)   # [[norma#id\|rótulo]] em tabelas
         t = re.sub(r'\\([\\*_#|\[\]()~`>-])', lambda m: f'\x00{ord(m.group(1))}\x00', t)
@@ -128,7 +130,7 @@ class Conversor:
         t = re.sub(r'~~(.+?)~~', r'<del>\1</del>', t)
         t = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<em>\1</em>', t)
         t = re.sub(r'\x00(\d+)\x00', lambda m: html.escape(chr(int(m.group(1))), quote=False), t)
-        return t
+        return restaurar(t, formulas)
 
     def tabela(self, linhas):
         def celulas(l):
@@ -832,6 +834,17 @@ JS = """
 """
 
 
+# Só as páginas com fórmulas recebem CSS adicional.
+FORMULA_CSS = """
+.formula{display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle;padding:0.2em 0}
+.formula math{font-size:1.06em;math-style:normal;min-width:max-content}
+.disp[open]:has(>.corpo>.texto>.formula)>summary{float:none;display:block}
+@media(max-width:600px){
+  .disp[open]>.corpo>details:has(.formula){margin-left:.5em}
+  .art>.corpo:has(.formula),.sec>.corpo:has(.formula){margin-left:.35em;padding-left:.35em}
+}
+"""
+
 def pagina(titulo, cabecalho, corpo, fm, titulo_id=None, nomes=None, existentes=None, texto_fonte=''):
     situacao = ''
     if fm.get('situacao') == 'revogada':
@@ -862,7 +875,7 @@ def pagina(titulo, cabecalho, corpo, fm, titulo_id=None, nomes=None, existentes=
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(re.sub(r'<[^>]+>', '', titulo))}</title>
-<style>{CSS}</style>
+<style>{CSS}{FORMULA_CSS if '<math ' in corpo or '<math ' in cab or '<math ' in titulo else ''}</style>
 </head>
 <body>
 <main>
