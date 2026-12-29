@@ -1740,7 +1740,7 @@
     },
     {
       "id": "inconstitucional",
-      "grupo": "instrumento/procedimento",
+      "grupo": "controle-editorial",
       "pai": null,
       "status": "proposta-de-organizacao",
       "anotavel": true

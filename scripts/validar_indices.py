@@ -53,7 +53,7 @@ def validar(dispositivos, grafo, raiz=RAIZ):
         if d.get("situacao") in ("revogado", "revogada") and d.get("elegivel"):
             erros.append(f"dispositivo revogado elegível: {chave}")
         for tag in d.get("tags_herdadas", []):
-            if tag in {"revogado", "redacao-alterada", "incluido"}:
+            if tag in {"revogado", "redacao-alterada", "incluido", "inconstitucional"}:
                 erros.append(f"tag de controle herdada indevidamente: {chave} {tag}")
 
     seen = set()

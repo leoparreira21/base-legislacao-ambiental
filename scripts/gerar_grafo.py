@@ -29,7 +29,7 @@ SECOES_EDITORIAIS = (
     "sintese do conversor", "relacao com", "relacao entre",
     "notas do conversor",
 )
-TAGS_CONTROLE = {"revogado", "redacao-alterada", "incluido", "anexo-pendente"}
+TAGS_CONTROLE = {"revogado", "redacao-alterada", "incluido", "inconstitucional", "anexo-pendente"}
 FORMATO_FATIA = "fatia/1"
 
 

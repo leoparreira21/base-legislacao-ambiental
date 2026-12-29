@@ -1748,6 +1748,28 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "decreto-estadual-9085-2013",
+"norma": "Decreto Estadual nº 9085/2013",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2013,
+"ementa": "Regulamenta a Lei nº 17.133, de 25 de abril de 2012, que institui a Política Estadual de Mudança do Clima, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Execução da política estadual sobre mudança do clima",
+"temas": {
+"mudanca-climatica": "",
+"gee": "",
+"inventario-emissoes": "",
+"compensacao": "",
+"incentivo": "",
+"licenca-operacao": "",
+"licitacao": ""
+},
+"ambiental": true
+},
+{
 "arquivo": "decreto-estadual-952-1999",
 "norma": "Decreto Estadual nº 952/1999",
 "tipo": "decreto",
@@ -2012,6 +2034,24 @@ window.CATALOGO_NORMAS = [
 "suspensao-outorga": "",
 "transferencia-titularidade": "",
 "uso-insignificante": ""
+},
+"ambiental": true
+},
+{
+"arquivo": "decreto-estadual-9958-2014",
+"norma": "Decreto Estadual nº 9958/2014",
+"tipo": "decreto",
+"esfera": "estadual",
+"orgao": "Governo do Estado do Paraná",
+"ano": 2014,
+"ementa": "Regulamenta o Art. 7º, 8º e 9º da Lei nº. 17.505, de 11 de Janeiro de 2013, que institui a Política Estadual de Educação Ambiental",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Colegiados da política estadual de educação ambiental",
+"temas": {
+"educacao-ambiental": "",
+"orgao-gestor": "",
+"bacia-hidrografica": ""
 },
 "ambiental": true
 },
@@ -8641,6 +8681,32 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "lei-complementar-estadual-237-2021",
+"norma": "Lei Complementar Estadual nº 237/2021",
+"tipo": "lei-complementar",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2021,
+"ementa": "Institui as Microrregiões dos serviços públicos de abastecimento de água e de esgotamento sanitário do Oeste, do Centro-leste e do Centro-litoral e suas respectivas estruturas de governança.",
+"situacao": "vigente",
+"apelidos": [
+"Lei das Microrregiões de Água e Esgoto do Paraná"
+],
+"nota": "",
+"temas": {
+"microrregiao": "",
+"saneamento": "",
+"abastecimento": "",
+"esgotamento-sanitario": "",
+"sistema-drenagem": "",
+"regiao-metropolitana": "",
+"plano-regional": "",
+"fiscalizacao": "",
+"inconstitucional": "art9_par5_inc1"
+},
+"ambiental": true
+},
+{
 "arquivo": "lei-complementar-estadual-59-1991",
 "norma": "Lei Complementar Estadual nº 59/1991",
 "tipo": "lei-complementar",
@@ -9596,6 +9662,60 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "lei-estadual-17133-2012",
+"norma": "Lei Estadual nº 17133/2012",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2012,
+"ementa": "Institui a Política Estadual sobre Mudança do Clima.",
+"situacao": "vigente",
+"apelidos": [
+"Política Estadual sobre Mudança do Clima"
+],
+"nota": "",
+"temas": {
+"mudanca-climatica": "",
+"gee": "",
+"inventario-emissoes": "",
+"compensacao": "",
+"incentivo": "",
+"monitoramento": "",
+"licenca-operacao": "",
+"incluido": "art3_cpt_inc9"
+},
+"ambiental": true
+},
+{
+"arquivo": "lei-estadual-17134-2012",
+"norma": "Lei Estadual nº 17134/2012",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2012,
+"ementa": "Institui o Pagamento por Serviços Ambientais, em especial os prestados pela Conservação da Biodiversidade, integrante do Programa Bioclima Paraná, bem como dispõe sobre o Biocrédito.",
+"situacao": "vigente",
+"apelidos": [
+"Lei do Pagamento por Serviços Ambientais do Paraná",
+"Lei do Biocrédito"
+],
+"nota": "",
+"temas": {
+"biodiversidade": "",
+"recurso-hidrico": "",
+"manancial": "",
+"unidade-conservacao": "",
+"rppn": "",
+"vegetacao-nativa": "",
+"reserva-legal": "",
+"incentivo": "",
+"fundo-ambiental": "",
+"redacao-alterada": "art5_cpt",
+"incluido": "art5_par1"
+},
+"ambiental": true
+},
+{
 "arquivo": "lei-estadual-17445-2012",
 "norma": "Lei Estadual nº 17445/2012",
 "tipo": "lei",
@@ -9613,6 +9733,27 @@ window.CATALOGO_NORMAS = [
 "processo-administrativo": "",
 "incluido": "art9_cpt"
 }
+},
+{
+"arquivo": "lei-estadual-17505-2013",
+"norma": "Lei Estadual nº 17505/2013",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 2013,
+"ementa": "Institui a Política Estadual de Educação Ambiental e o Sistema de Educação Ambiental e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [
+"Política Estadual de Educação Ambiental"
+],
+"nota": "",
+"temas": {
+"educacao-ambiental": "",
+"orgao-gestor": "",
+"comunidade-tradicional": "",
+"comunicacao-ambiental": ""
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-estadual-17722-2013",
@@ -10029,6 +10170,29 @@ window.CATALOGO_NORMAS = [
 "licenciamento-ambiental": "",
 "multa": "",
 "fiscalizacao": ""
+},
+"ambiental": true
+},
+{
+"arquivo": "lei-estadual-7827-1983",
+"norma": "Lei Estadual nº 7827/1983",
+"tipo": "lei",
+"esfera": "estadual",
+"orgao": "Assembleia Legislativa do Estado do Paraná",
+"ano": 1983,
+"ementa": "Dispõe que a distribuição e comercialização no território do Estado do Paraná, de produtos agrotóxicos e outros biocidas, ficam condicionados ao prévio cadastramento perante a Secretaria de Agricultura e Secretaria do Interior e adota outras providências.",
+"situacao": "vigente",
+"apelidos": [
+"Lei dos Agrotóxicos do Paraná"
+],
+"nota": "",
+"temas": {
+"agrotoxico": "",
+"comercio": "",
+"fiscalizacao": "",
+"laboratorio": "",
+"seguranca-trabalho": "",
+"inconstitucional": "art1_par1"
 },
 "ambiental": true
 },

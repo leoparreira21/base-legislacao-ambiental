@@ -594,7 +594,7 @@ def palavras_md(md):
     md = re.sub(r'\*\*[^*]+\*\*', ' ', md)
     md = re.sub(r'\[\[[^\]|]*\|([^\]]*)\]\]', r'\1', md)
     md = re.sub(r'\[\[([^\]]*)\]\]', r'\1', md)
-    md = re.sub(r'#(?:revogado|redacao-alterada|incluido|anexo-pendente)\b|^Tags:.*$', ' ', md, flags=re.M)
+    md = re.sub(r'#(?:revogado|redacao-alterada|incluido|inconstitucional|anexo-pendente)\b|^Tags:.*$', ' ', md, flags=re.M)
     md = re.sub(r'^#+ |^> .*$|^\s*- ', ' ', md, flags=re.M)
     md = md.replace('*(', '(').replace(')*', ')')
     return md.split()
