@@ -95,7 +95,7 @@ Títulos, capítulos e seções usam `##`, `###`, `####` e `#####`; artigos usam
 - Reaproveite as tags de `tags.md` (gerado do frontmatter) antes de criar uma nova. Antes de gravar as tags de uma norma nova, passe a lista por `python scripts/normalizar_tags.py`: ela troca tags já mescladas pelo destino, descarta as já excluídas (histórico em `consultas/historico-tags.json`) e aponta as parecidas com as existentes.
 - Para excluir tags de toda a base: `python scripts/excluir_tags.py --aplicar tag1 tag2` (frontmatter, taxonomia e `tags.md`; recusa as tags de controle). Sem `--aplicar`, só simula.
 - Para mesclar tags que representam a mesma coisa: `python scripts/excluir_tags.py --aplicar --mesclar destino origem1 origem2` (as origens viram o destino no frontmatter e aliases na taxonomia).
-- Exceção: as tags de controle `#revogado`, `#redacao-alterada`, `#incluido`, `#inconstitucional` e `#anexo-pendente` continuam no dispositivo, porque marcam a situação do texto (a página HTML acinzenta o revogado, hachura o inconstitucional e `--afetados` acha remissões a dispositivos alterados). No artigo inteiro, elas vão numa linha `Tags:` logo abaixo do cabeçalho.
+- Exceção: as tags de controle `#revogado`, `#redacao-alterada`, `#incluido`, `#inconstitucional` e `#anexo-pendente` continuam no dispositivo, porque marcam a situação do texto (a página HTML acinzenta o revogado e `--afetados` acha remissões a dispositivos alterados). No artigo inteiro, elas vão numa linha `Tags:` logo abaixo do cabeçalho.
 
 ### Fidelidade ao texto
 O texto é transcrito **exatamente como publicado**, com os erros do original. Os erros ficam registrados na seção final `## Notas de transcrição`, e os links seguem a letra da norma, salvo exceção registrada nessa seção.
@@ -233,7 +233,7 @@ Quando uma norma nova altera, acrescenta ou revoga dispositivos de outra, **o ar
 | Nova redação | O texto novo fica no lugar, seguido de `*(Redação dada pelo [[norma-nova#artN\|Decreto nº X/AAAA]])*`. A redação anterior não é transcrita (por enquanto). O dispositivo recebe `#redacao-alterada`. |
 | Dispositivo acrescentado | É inserido na posição correta, com ID novo, `#incluido` e `*(Incluído pelo [[...]])*`. |
 | Revogação de dispositivo | O texto é removido; ficam o rótulo, o ID (que não muda), `#revogado` e `*(Revogado pelo [[...]])*`. |
-| Declaração de inconstitucionalidade | O texto **fica**, com `#inconstitucional` e `*(Declarado inconstitucional pelo STF, [Rp ou ADI nº](link do acórdão))*`; a página HTML o mostra hachurado. Se só parte do dispositivo foi atingida, sem a tag: o trecho vai entre `==` (`==trecho==`), com a mesma nota. Os processos entram nas Notas de transcrição. (Decisão de Leo, 29/12/2026, provisória.) |
+| Declaração de inconstitucionalidade | O texto **fica**, tachado (`~~texto~~`; em linha de tabela, célula por célula), com `#inconstitucional` e `*(Declarado inconstitucional pelo STF, [Rp ou ADI nº](link do acórdão))*`. A nota fica fora do tachado. Se só parte do dispositivo foi atingida, sem a tag: só o trecho vai tachado, com a mesma nota. Os processos entram nas Notas de transcrição. (Decisão de Leo, 29/12/2026, provisória.) |
 | Revogação total | O arquivo é mantido, com `situacao: revogada` e `revogado_por` preenchido. |
 
 Além disso:

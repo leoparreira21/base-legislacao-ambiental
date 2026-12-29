@@ -91,24 +91,21 @@ class TestGerarHtml(unittest.TestCase):
         self.assertIn('<a href="outra-norma.html#art2">art. 2º</a>', h)
         self.assertNotIn('#teste', h)
 
-    def test_inconstitucional_hachurado(self):
+    def test_inconstitucional_tachado(self):
         md = '''# Lei {#lei}
 
 ###### Art. 1º {#art1}
 
-**Art. 1º, caput** {#art1_cpt} #inconstitucional Texto derrubado. *(Declarado inconstitucional)*
+**Art. 1º, caput** {#art1_cpt} #inconstitucional ~~Texto derrubado.~~ *(Declarado inconstitucional)*
 
-**Art. 1º, § 1º** {#art1_par1} Parte válida ==e parte derrubada==.
-
-**Art. 1º, § 2º** {#art1_par2} Separador ====== livre ======.
+**Art. 1º, § 1º** {#art1_par1} Parte válida ~~e parte derrubada~~.
 '''
         conv = g.Conversor(set(), 'lei', Path('.'), Path('.'))
         raiz = g.montar(md, conv)[2]
         g.marcar_pais(raiz)
         saida = g.render(raiz)
-        self.assertIn('<div class="cpt inconstitucional" id="art1_cpt"><p class="texto">Texto derrubado.', saida)
-        self.assertIn('Parte válida <mark class="inconstitucional">e parte derrubada</mark>.', saida)
-        self.assertIn('====== livre ======', saida)
+        self.assertIn('<del>Texto derrubado.</del> <em>(Declarado inconstitucional)</em>', saida)
+        self.assertIn('Parte válida <del>e parte derrubada</del>.', saida)
         self.assertNotIn('#inconstitucional', saida)
 
     def test_niveis_do_artigo(self):

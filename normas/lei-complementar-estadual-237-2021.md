@@ -137,7 +137,7 @@ fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=25
 **Art. 9º, § 4º** {#art9_par4} Havendo serviços públicos interdependentes, deve ser celebrado o respectivo contrato entre os prestadores, na forma prevista no [[lei-federal-11445-2007#art12|art. 12 da Lei Federal nº 11.445, de 5 de janeiro de 2007]].
 
 **Art. 9º, § 5º** {#art9_par5} Não se concederá a autorização prevista no [[#art9_cpt_inc7|inciso VII do caput]] deste artigo, no caso de projetos que:
-- **Art. 9º, § 5º, inciso I** {#art9_par5_inc1} #inconstitucional prevejam o ônus pela outorga da concessão ou outra forma de pagamento pelo direito de prestar os serviços públicos; *(Declarado inconstitucional pelo Tribunal de Justiça do Paraná, ADI nº 0053958-45.2021.8.16.0000)*
+- **Art. 9º, § 5º, inciso I** {#art9_par5_inc1} #inconstitucional ~~prevejam o ônus pela outorga da concessão ou outra forma de pagamento pelo direito de prestar os serviços públicos;~~ *(Declarado inconstitucional pelo Tribunal de Justiça do Paraná, ADI nº 0053958-45.2021.8.16.0000)*
 - **Art. 9º, § 5º, inciso II** {#art9_par5_inc2} não prevejam indenizações e transferências ou pagamentos suficientes para assegurar a manutenção do equilíbrio econômico-financeiro da prestação dos serviços públicos mediante subsídios cruzados; e
 - **Art. 9º, § 5º, inciso III** {#art9_par5_inc3} cujo modelo contratual seja considerado prejudicial à modicidade tarifária ou à universalização de acesso aos serviços públicos de abastecimento de água e de esgotamento sanitário.
 
@@ -707,7 +707,7 @@ Observação do conversor (não é texto normativo):
 
 Fonte: portal Legislação Estadual do Paraná, Casa Civil (codAto=250443), visualização de todas as redações, conferido palavra por palavra com o PDF enviado por Leo (Diário Oficial nº 10.973, de 09/07/2021). O portal diz: "Este texto não substitui o publicado no Diário Oficial do Estado". Anexos: PDF de 11 páginas publicado com a lei.
 
-- Art. 9º, § 5º, inciso I: o aviso do portal sobre a ADI saiu do texto e virou a nota ao lado do dispositivo, marcado com `#inconstitucional`.
+- Art. 9º, § 5º, inciso I: o aviso do portal sobre a ADI saiu do texto e virou a nota ao lado do dispositivo, tachado e marcado com `#inconstitucional`.
 - Art. 4º, inciso IV: remete ao inciso X do art. 9º, mas quem trata da eleição do Secretário-Geral é o [[#art9_cpt_inc11|inciso XI]]. Mantida a remissão publicada.
 - Art. 15, caput: o texto publicado repete o [[#art14_par1u|parágrafo único do art. 14]] e não combina com os incisos que vêm depois. Mantido como está no portal; convém conferir com o Diário Oficial.
 - Art. 17, inciso I: menciona "incisos I a IV do caput deste artigo", mas os órgãos estão no [[#art4_cpt|caput do art. 4º]].

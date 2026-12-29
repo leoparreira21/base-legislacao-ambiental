@@ -42,7 +42,6 @@ RE_ID_CITACAO = re.compile(r'\s*\{#([^}]+)\}')
 RE_DISP = re.compile(r'^(\s*)(?:[-*]\s+)?\*\*(.+?)\*\*\s*\{#([^}]+)\}\s*(.*)$')
 RE_TAGS_INICIO = re.compile(r'^(?:#[\w-]+\s+)+')
 RE_TAG_SOLTA = re.compile(r'(?<![\w/&#])#[a-z][\w-]*(?=\s|$)')
-RE_TRECHO_INCONST = re.compile(r'(?<!=)==(?![=\s])([^=]+?)(?<!\s)==(?!=)')   # ==trecho declarado inconstitucional==
 
 
 class No:
@@ -53,7 +52,6 @@ class No:
         self.nivel = nivel        # nível do cabeçalho (2 a 6)
         self.conteudo = []        # ('html', str) ou ('no', No)
         self.revogado = False
-        self.inconst = False      # #inconstitucional: texto mantido, hachurado
 
     def filhos(self):
         return [c for k, c in self.conteudo if k == 'no']
@@ -128,7 +126,6 @@ class Conversor:
         t = re.sub(r'`([^`]+)`', r'<code>\1</code>', t)
         t = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
         t = re.sub(r'~~(.+?)~~', r'<del>\1</del>', t)
-        t = RE_TRECHO_INCONST.sub(r'<mark class="inconstitucional">\1</mark>', t)
         t = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<em>\1</em>', t)
         t = re.sub(r'\x00(\d+)\x00', lambda m: html.escape(chr(int(m.group(1))), quote=False), t)
         return t
@@ -274,7 +271,6 @@ def montar(corpo, conv):
             inicio = False
             rotulo, ident, texto = m.group(2), m.group(3), m.group(4)
             revogado = '#revogado' in texto.split('(')[0] if texto else False
-            inconst = '#inconstitucional' in texto.split('(')[0] if texto else False
             texto = RE_TAGS_INICIO.sub('', texto).strip()
             texto = RE_TAG_SOLTA.sub('', texto).strip()
             container = pilha[-1]
@@ -326,7 +322,6 @@ def montar(corpo, conv):
                 no.celulas = [(conv.inline(k) if k else None, conv.inline(v)) for k, v in celulas_linha(texto)]
             elif texto:
                 no.conteudo.append(('html', f'<p class="texto">{conv.inline(texto)}</p>'))
-            no.inconst = inconst
             pai.conteudo.append(('no', no))
             no.pai = pai
             por_id[ident] = no
@@ -582,8 +577,6 @@ def render_tabela(linhas, prof):
         for j in juntar_linhas(b['linhas']):
             primeiro = j['nos'][0]
             rev = ' class="revogado"' if all(n.revogado for n in j['nos']) else ''
-            if not rev and all(n.inconst for n in j['nos']):
-                rev = ' class="inconstitucional"'
             titulo = html.escape(' / '.join(n.rotulo for n in j['nos']))
             attrs = f' id="{html.escape(primeiro.id)}"{rev} title="{titulo}"'
             if not j['valores']:
@@ -599,7 +592,7 @@ def render_tabela(linhas, prof):
                         v = (v + ' ' + j['livre']).strip()
                     ida = f' id="{html.escape(j["ids"][ch])}"' if ch in j['ids'] else ''
                     celulas.append([ida, v, 1])
-                corrida.append({'attrs': attrs, 'celulas': celulas, 'revogado': 'revogado' in rev})
+                corrida.append({'attrs': attrs, 'celulas': celulas, 'revogado': bool(rev)})
             for n in j['nos']:          # notas e linhas soltas que vinham depois da linha
                 if n.conteudo:
                     depois.append(render_conteudo(n.conteudo, prof))
@@ -666,7 +659,7 @@ def render(no, prof=0):
         prof_filhos = prof
     corpo = render_conteudo_sec(no.conteudo) if no.tipo == 'sec' else render_conteudo(no.conteudo, prof_filhos)
     ida =f' id="{html.escape(no.id)}"' if no.id else ''
-    rev = (' revogado' if no.revogado else '') + (' inconstitucional' if no.inconst else '')
+    rev = ' revogado' if no.revogado else ''
     if no.tipo == 'raiz':
         return corpo
     if no.tipo == 'cpt':
@@ -696,15 +689,6 @@ def rotulo_html(t):
 
 
 # ---------------------------------------------------------------- página
-
-RE_CLASSE_INCONST = re.compile(r'class="[^"]*\binconstitucional\b')
-# só nas páginas com texto inconstitucional: no CSS comum, mudaria todas as páginas e recarregaria o D1 inteiro
-CSS_HACHURA = """
-:root{--hachura:rgba(163,51,51,.24)}
-@media (prefers-color-scheme:dark){:root{--hachura:rgba(240,150,140,.30)}}
-.inconstitucional>.texto,.inconstitucional>.corpo>.texto,mark.inconstitucional,tr.inconstitucional td{background-image:repeating-linear-gradient(-45deg,var(--hachura) 0 1.5px,transparent 1.5px 8px)}
-mark.inconstitucional{background-color:transparent;color:inherit;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-"""
 
 CSS = """
 :root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
@@ -878,7 +862,7 @@ def pagina(titulo, cabecalho, corpo, fm, titulo_id=None, nomes=None, existentes=
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(re.sub(r'<[^>]+>', '', titulo))}</title>
-<style>{CSS}{CSS_HACHURA if RE_CLASSE_INCONST.search(corpo) else ''}</style>
+<style>{CSS}</style>
 </head>
 <body>
 <main>
