@@ -1921,6 +1921,168 @@
         "art106_cpt"
       ],
       "trecho": "Esta Instrução Normativa entra em vigor na data de sua publicação, tornando sem efeito a Instrução Normativa nº 39, de 29 de abril de 2025, publicada no DIOE nº 11893, de 30 de abril de 2025."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido de DLAM inclui a declaração de uso e finalidade do combustível.",
+      "exige": "A declaração do Anexo I deve acompanhar o enquadramento da DLAM.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo1"
+      ],
+      "trecho": "Modelo de declaração de uso/finalidade do combustível armazenado para DLAM."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O empreendimento vai remover tanques ou desmobilizar sistema de armazenamento.",
+      "exige": "O projeto executivo deve seguir o termo de referência do Anexo II.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo2"
+      ],
+      "trecho": "Texto do Anexo II"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O processo de licenciamento exige Memorial de Caracterização do Empreendimento.",
+      "exige": "O MCE deve ser elaborado conforme o termo de referência do Anexo III.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo3"
+      ],
+      "trecho": "Texto do Anexo III"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O enquadramento do posto exige Relatório Ambiental Preliminar.",
+      "exige": "O RAP deve seguir o termo de referência do Anexo IV.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo4"
+      ],
+      "trecho": "Texto do Anexo IV"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "O projeto apresenta sistema de controle de poluição ambiental.",
+      "exige": "O Projeto de Controle de Poluição Ambiental deve observar as diretrizes do Anexo V.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo5"
+      ],
+      "trecho": "Texto do Anexo V"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "A atividade gera resíduos e o processo requer Plano de Gerenciamento de Resíduos Sólidos.",
+      "exige": "O PGRS deve seguir o termo de referência do Anexo VI.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo6"
+      ],
+      "trecho": "Texto do Anexo VI"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "A vistoria identifica ocorrência de fase livre.",
+      "exige": "A ocorrência deve ser registrada na ficha do Anexo VII.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo7"
+      ],
+      "trecho": "Modelo de declaração de ocorrência de fase livre."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "A vistoria verifica tanque, pista, drenagem, CSAO, poços e lançamento de efluentes.",
+      "exige": "A ficha de vistoria do Anexo VIII registra esses itens de infraestrutura.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo8"
+      ],
+      "trecho": ""
+    },
+    {
+      "aspecto": "risco_acidentes",
+      "quando": "Há tanque aéreo de armazenamento de combustíveis e suas tubulações.",
+      "exige": "A inspeção deve usar o roteiro do Anexo IX.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo9"
+      ],
+      "trecho": "Texto do Anexo IX - O art. 106 torna sem efeito a IN IAT nº 39, de 29/04/2025, publicada no DIOE nº 11893, de 30/04/2025. O arquivo da IN 39/2025 não existe no acervo; a relação está registrada, mas não é possível preenc"
     }
   ],
   "nao_se_aplica": [

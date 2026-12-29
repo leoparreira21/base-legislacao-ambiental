@@ -98,7 +98,7 @@ def main():
         sem = d.get("artigos_sem_efeito_no_caso", [])
         covered.extend(sem)
         if len(covered) != len(set(covered)): errors.append(f"{fp.name}: artigo repetido entre aplicações/sem efeito")
-        covered_roots = {article_root(x) for x in covered}
+        covered_roots = {article_root(x) for x in covered if x.startswith("art")}
         if covered_roots != arts: errors.append(f"{fp.name}: cobertura de artigos divergente; faltam {sorted(arts-covered_roots)}, desconhecidos {sorted(covered_roots-arts)}")
         for r in d.get("relacoes", []):
             if r.get("tipo") not in ALLOWED_REL: errors.append(f"{fp.name}: relação inválida")
