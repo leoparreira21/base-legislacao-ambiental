@@ -98,6 +98,33 @@ RESOLVE:
 
 ---
 
+## Anexos
+
+### ANEXO I {#anexo1}
+
+#### Tabela de critérios de priorização para seleção das RPPN {#anexo1_tab1}
+
+- **Anexo I, Tabela 1, linha 1** {#anexo1_tab1_lin1} Grupo: Localização | Item: Região fitogeográfica | Critério: Localizada na Floresta Ombrófila Mista e ecossistemas associados, em especial o campo nativo | Faixas: | Como medir: Mapa Fitogeográfico do Estado do Paraná¹ | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 2** {#anexo1_tab1_lin2} Grupo: Localização | Item: Região fitogeográfica | Critério: Localizada no Cerrado | Faixas: | Como medir: Mapa Fitogeográfico do Estado do Paraná¹ | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 3** {#anexo1_tab1_lin3} Grupo: Localização | Item: Região fitogeográfica | Critério: Localizada na Floresta Estacional Semidecidual | Faixas: | Como medir: Mapa Fitogeográfico do Estado do Paraná¹ | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 4** {#anexo1_tab1_lin4} Grupo: Localização | Item: Região fitogeográfica | Critério: Localizada na Floresta Ombrófila Densa | Faixas: | Como medir: Mapa Fitogeográfico do Estado do Paraná¹ | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 5** {#anexo1_tab1_lin5} Grupo: Localização | Item: Área estratégica | Critério: Dentro de Área Estratégica para conservação | Faixas: | Como medir: Mapa das Áreas Estratégicas para a Conservação e a Recuperação da Biodiversidade no Estado do Paraná² | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 6** {#anexo1_tab1_lin6} Grupo: Localização | Item: Área estratégica | Critério: Fora de área estratégica para conservação | Faixas: | Como medir: Mapa das Áreas Estratégicas para a Conservação e a Recuperação da Biodiversidade no Estado do Paraná² | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 7** {#anexo1_tab1_lin7} Grupo: Gestão RPPN | Item: Plano de Manejo³ | Critério: Possui Plano de Manejo implantando | Faixas: | Como medir: Apresentação do documento | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 8** {#anexo1_tab1_lin8} Grupo: Gestão RPPN | Item: Plano de Manejo³ | Critério: Possui Plano de Manejo , mas não está implantado | Faixas: | Como medir: Apresentação do documento | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 9** {#anexo1_tab1_lin9} Grupo: Gestão RPPN | Item: Plano de Manejo³ | Critério: Não possui Plano de Manejo | Faixas: | Como medir: Apresentação do documento | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 10** {#anexo1_tab1_lin10} Grupo: Gestão RPPN | Item: Tamanho da RPPN | Critério: Maior % de área de RPPN em relação à área total do imóvel | Faixas: Acima de 60% | Como medir: Documentação de criação da RPPN | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 11** {#anexo1_tab1_lin11} Grupo: Gestão RPPN | Item: Tamanho da RPPN | Critério: Maior % de área de RPPN em relação à área total do imóvel | Faixas: De 40 a 60% | Como medir: Documentação de criação da RPPN | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 12** {#anexo1_tab1_lin12} Grupo: Gestão RPPN | Item: Tamanho da RPPN | Critério: Maior % de área de RPPN em relação à área total do imóvel | Faixas: De 20 a 40% | Como medir: Documentação de criação da RPPN | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 13** {#anexo1_tab1_lin13} Grupo: Gestão RPPN | Item: Tamanho da RPPN | Critério: Maior % de área de RPPN em relação à área total do imóvel | Faixas: Abaixo de 20% | Como medir: Documentação de criação da RPPN | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 14** {#anexo1_tab1_lin14} Grupo: Remanescentes de áreas naturais | Item: Quantidade de área natural | Critério: Maior % de área natural conservada da RPPN | Faixas: Acima de 80% | Como medir: Mapa de uso do solo da RPPN (consta na documentação da RPPN) | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 15** {#anexo1_tab1_lin15} Grupo: Remanescentes de áreas naturais | Item: Quantidade de área natural | Critério: Maior % de área natural conservada da RPPN | Faixas: De 60 a 80% | Como medir: Mapa de uso do solo da RPPN (consta na documentação da RPPN) | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 16** {#anexo1_tab1_lin16} Grupo: Remanescentes de áreas naturais | Item: Quantidade de área natural | Critério: Maior % de área natural conservada da RPPN | Faixas: De 40 a 60% | Como medir: Mapa de uso do solo da RPPN (consta na documentação da RPPN) | Pontuação (máx 5):
+- **Anexo I, Tabela 1, linha 17** {#anexo1_tab1_lin17} Grupo: Remanescentes de áreas naturais | Item: Quantidade de área natural | Critério: Maior % de área natural conservada da RPPN | Faixas: Abaixo de 40% | Como medir: Mapa de uso do solo da RPPN (consta na documentação da RPPN) | Pontuação (máx 5):
+- **Anexo I, Tabela 1, observação 1** {#anexo1_tab1_obs1} ¹ Conforme Mapa Fitogeográfico do Estado do Paraná. MACK, modificado C.V. Roderjan & F. Galvão, 1999.
+- **Anexo I, Tabela 1, observação 2** {#anexo1_tab1_obs2} ² Conforme Mapa das Áreas Estratégicas para a Conservação e a Recuperação da Biodiversidade no Estado do Paraná instituído pela [[resolucao-conjunta-sema-iap-5-2009|Resolução Conjunta SEMA/IAP nº 005/2009]].
+- **Anexo I, Tabela 1, observação 3** {#anexo1_tab1_obs3} ³ O item Plano de Manejo não se aplica nos Projetos de PSA/RPPN que visem a incentivar os proprietários de RPPN a elaborar o Plano de Manejo, na forma do inciso I, do parágrafo único, do [[#art1|art. 1°]], desta Resolução.
+
 ## Relação com outras normas {#relacao-outras-normas}
 
 Observação do conversor (não é texto normativo):
@@ -108,6 +135,6 @@ Observação do conversor (não é texto normativo):
 
 Fonte: portal Legislação Estadual do Paraná, Casa Civil (https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=151160&tipoVisualizacao=alterado), visualização "Alterado" (todas as redações; a base guarda só a em vigor: as anteriores, tachadas no portal, não foram transcritas). O portal diz: "Este texto não substitui o publicado no Diário Oficial do Estado". 
 
-- O texto cita anexo(s) que não constam do SIA (não transcritos).
+- Anexo I recuperado em 29/12/2026 do [arquivo oficial vinculado ao ato 151160 no portal estadual](https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=abrirAnexo&codArquivoAnexado=37473), 1 página (anexo ao ato publicado no DIOE 9.607 de 04/01/2016). Tabela conferida visualmente, 17 linhas de dados e 6 colunas, 3 notas de rodapé. Repetiram-se as células mescladas; campos de faixas não aplicáveis e a coluna de pontuação permanecem vazios como no original (não equivalem a zero). Mantidas as grafias “implantando” e “Manejo ,” e os intervalos exatamente como impressos.
 - Convertido automaticamente pelo `scripts/conversor_sia/portal.py` (texto do portal, parser do `sia.py`).
 - Título no portal: "Resolução SEMA nº 080 - 21 de Dezembro de 2015".

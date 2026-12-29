@@ -30227,7 +30227,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Aproveitamento energético de resíduos sólidos",
 "temas": {
-"anexo-pendente": "apendice1",
 "autorizacao-ambiental": "",
 "casos-omissos": "",
 "impedimento-suspeicao": "",
