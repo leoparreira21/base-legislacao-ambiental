@@ -28,7 +28,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ana` | 2 |
 | `#analise-de-risco` | 1 |
 | `#analise-solo` | 5 |
-| `#anexo-pendente` | 14 |
+| `#anexo-pendente` | 13 |
 | `#animal-morto` | 6 |
 | `#anuencia` | 32 |
 | `#anvisa` | 4 |
@@ -260,7 +260,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#embalagem` | 16 |
 | `#embalagem-agrotoxico` | 1 |
 | `#embargo` | 25 |
-| `#emissao-atmosferica` | 85 |
+| `#emissao-atmosferica` | 86 |
 | `#emissao-evaporativa` | 5 |
 | `#emissario-submarino` | 2 |
 | `#emolumento` | 1 |
@@ -417,7 +417,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#iphan` | 11 |
 | `#iqar` | 2 |
 | `#irregularidade` | 1 |
-| `#irrigacao` | 13 |
+| `#irrigacao` | 14 |
 | `#isencao` | 12 |
 | `#isolamento-acustico` | 3 |
 | `#itr` | 1 |
@@ -448,14 +448,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 54 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 324 |
+| `#licenciamento-ambiental` | 326 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 6 |
 | `#licenciamento-monofasico` | 48 |
 | `#licenciamento-municipal` | 12 |
 | `#licenciamento-ordinario` | 1 |
 | `#licenciamento-previo` | 1 |
-| `#licenciamento-simplificado` | 3 |
+| `#licenciamento-simplificado` | 4 |
 | `#licenciamento-trifasico` | 18 |
 | `#licitacao` | 8 |
 | `#limite-de-emissao` | 1 |
@@ -517,7 +517,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#modalidade-licenciamento` | 1 |
 | `#modulo-fiscal` | 3 |
 | `#monitoramento` | 118 |
-| `#monitoramento-ambiental` | 7 |
+| `#monitoramento-ambiental` | 8 |
 | `#monitoramento-continuo` | 5 |
 | `#monitoramento-descontinuo` | 2 |
 | `#monitoramento-entorno` | 2 |
@@ -564,7 +564,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#orgao-ambiental-capacitado` | 2 |
 | `#orgao-gestor` | 6 |
 | `#orgao-interveniente` | 1 |
-| `#outorga` | 116 |
+| `#outorga` | 117 |
 | `#outorga-direito` | 12 |
 | `#outorga-onerosa` | 1 |
 | `#outorga-previa` | 18 |
@@ -748,7 +748,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#recomposicao-vegetacao` | 2 |
 | `#recuperacao-energetica` | 2 |
 | `#recurso-hidrico` | 63 |
-| `#recursos-hidricos` | 48 |
+| `#recursos-hidricos` | 49 |
 | `#redacao-alterada` | 34 |
 | `#rede-eletrica` | 2 |
 | `#rede-esgoto` | 4 |
@@ -786,7 +786,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-perigoso` | 29 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 29 |
-| `#residuo-solido` | 128 |
+| `#residuo-solido` | 131 |
 | `#residuo-solido-urbano` | 31 |
 | `#residuo-terceiro` | 1 |
 | `#responsavel-legal` | 10 |
@@ -871,7 +871,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#taxa-licenciamento` | 1 |
 | `#tcfa` | 3 |
 | `#tecnologia-controle` | 1 |
-| `#tecnologia-inovacao` | 1 |
+| `#tecnologia-inovacao` | 3 |
 | `#teleatendimento` | 1 |
 | `#termeletrica` | 1 |
 | `#terminal` | 2 |
@@ -907,7 +907,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tratamento-residuo` | 15 |
 | `#tratamento-semente` | 2 |
 | `#tratamento-superficie` | 2 |
-| `#tratamento-termico` | 5 |
+| `#tratamento-termico` | 6 |
 | `#treinamento` | 12 |
 | `#triagem` | 11 |
 | `#tubulacao` | 1 |
