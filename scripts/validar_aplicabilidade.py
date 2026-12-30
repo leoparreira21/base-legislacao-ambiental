@@ -163,6 +163,7 @@ def normalized(s):
 GENERIC = re.compile(
     r"\b(?:o caso apresenta a situacao descrita|situacao descrita no art|"
     r"confirmar a situacao factual descrita|o texto delimita o sentido usado|"
+    r"elemento descrit[oa] no art|(?:o pedido|a vistoria|o documento) apresenta o elemento descrito|"
     r"quando aplicavel conforme o art|aplica se quando o caso se enquadra|"
     r"quando o caso apresenta a hipotese|observar o disposto no art\s*\d*\s*$|"
     r"cumprir as exigencias previstas no art\s*\d*\s*$)\b"
@@ -171,6 +172,40 @@ GENERIC = re.compile(
 
 def generic(s):
     return bool(GENERIC.search(normalized(s)))
+
+
+def copia_truncada(valor, textos):
+    """Detecta recorte literal interrompido dentro de palavra EM quando/exige.
+
+    Não restringe o tamanho de paráfrases ou trechos de evidência. Um sufixo
+    suficientemente longo deve ocorrer literalmente numa fonte citada e
+    terminar antes de outra letra da mesma palavra. Isso é um teste de
+    integridade, não uma prova de que a interpretação preservou exceções.
+    """
+    valor = norm_text(str(valor)).rstrip()
+    if not valor or not valor[-1].isalpha():
+        return False
+    # Use a janela literal inteira quando curta; em textos longos, a última
+    # sequência de ao menos 48 caracteres preserva o contexto do recorte.
+    if len(valor) < 48:
+        return False
+    sufixo = valor[-min(96, len(valor)):]
+    if len(valor) > 96 and " " in sufixo:
+        sufixo = sufixo.split(" ", 1)[1]
+    if len(sufixo) < 48:
+        return False
+    padrao = re.compile(re.escape(sufixo) + r"(?=[^\W\d_])", re.I)
+    return any(padrao.search(fonte) for fonte in textos)
+
+
+def ficha_sem_discriminacao(aplicacoes):
+    # Uma regra individual pode abranger todas as fases ou ser incondicional.
+    # O lote inteiro de aplicações operacionais não pode repetir ambas as
+    # escolhas mecanicamente. Não use esta regra para fichas administrativas.
+    return (len(aplicacoes) >= 5
+            and all(isinstance(a, dict) and isinstance(a.get("fase"), list)
+                    and set(map(str, a["fase"])) == ALLOWED_PHASE
+                    and a.get("depende_de") == [] for a in aplicacoes))
 
 
 def string_list(v):
@@ -222,6 +257,8 @@ def validate(d, slug, src, norms=NORMS):
     except ValueError as ex:
         err(str(ex))
         return errors, repeated
+    if ficha_sem_discriminacao(d["aplicacoes"]):
+        err("todas as aplicações usam todas as fases e nenhuma dependência: reavaliar as condições reais")
     covered = set()
     cited_ids = set()
     seen = set()
@@ -259,6 +296,10 @@ def validate(d, slug, src, norms=NORMS):
                 err(f"{label}: dispositivo revogado/vetado/inconstitucional {did}")
             if did.startswith("art"):
                 covered.add(article_root(did))
+        fontes = [normdev[x] for x in ids if x in normdev and x not in dead]
+        for k in ("quando", "exige"):
+            if copia_truncada(a[k], fontes):
+                err(f"{label}: {k} termina em recorte literal no meio de palavra")
         trecho = norm_text(str(a["trecho"]))
         # Não aceita citação artificial que cola fragmentos de IDs diferentes.
         if not trecho or not any(trecho in normdev.get(x, "") for x in ids if x not in dead):
@@ -363,6 +404,30 @@ class ValidatorTests(unittest.TestCase):
     def test_falha_generico_interpolado(self):
         self.app["quando"] = "O caso apresenta a situação descrita no art. 123."
         self.assertTrue(any("genérico" in e for e in self.check()))
+    def test_falha_elemento_descrita_novo_lote(self):
+        self.app["quando"] = "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 40: melhoria do sistema."
+        self.assertTrue(any("genérico" in e for e in self.check()))
+        self.app["quando"] = "Obra que melhora o sistema sem ampliar o porte"
+        self.assertFalse(generic(self.app["quando"]))
+
+    def test_copia_truncada_exigencia(self):
+        fonte = ("Para melhorias em sistemas ou execução de obras diversas, deverá ser solicitada uma Autorização Ambiental específica, "
+                 "desde que não haja alteração no porte do empreendimento, diversificação da atividade, aumento do potencial poluidor/degrador "
+                 "ou qualquer mudança que implique na alteração da modalidade de licenciamento.")
+        recorte = fonte.split("alteração da modalidade")[0] + "a"
+        self.assertTrue(copia_truncada(recorte, [fonte]))
+        self.assertTrue(copia_truncada("Na IN o art. 40 determina: " + recorte, [fonte]))
+        self.assertFalse(copia_truncada(fonte, [fonte]))
+        self.assertFalse(copia_truncada("Solicitar AA quando as quatro alterações estiverem ausentes.", [fonte]))
+        self.assertFalse(copia_truncada("Trecho curto", [fonte]))
+
+    def test_ficha_todas_fases_sem_dependencias(self):
+        a = dict(self.app, fase=sorted(ALLOWED_PHASE), depende_de=[])
+        self.assertTrue(ficha_sem_discriminacao([a]*5))
+        self.assertFalse(ficha_sem_discriminacao([a]*4))
+        self.assertFalse(ficha_sem_discriminacao([a]*4 + [dict(a, fase=["LP"])]))
+        self.assertFalse(ficha_sem_discriminacao([a]*4 + [dict(a, depende_de=["Porte"])]))
+
     def test_falha_trecho_colado(self):
         self.app["trecho"] = "10 metros. curso perene"
         self.assertTrue(self.check())

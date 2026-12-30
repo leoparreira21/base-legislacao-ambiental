@@ -4,688 +4,649 @@
   "norma_sha256": "aaaf3b1ee1c9f191098d0bb9104bdcae68f5f9446f54bb6692db46471fd86054",
   "data_leitura": "2026-12-30",
   "papel": "exigencia_direta",
-  "resumo": "Disciplina a compensação por supressão de vegetação nativa da Mata Atlântica e ecossistemas associados no Paraná, com escolha e formalização da área compensatória.",
+  "resumo": "Compensação por supressão de vegetação nativa da Mata Atlântica e formações associadas (CASVN): restauração prioritária, conservação equivalente ou doação de área pendente de regularização em UC pública. Exige proposta, critérios ecológicos/locacionais, proporção da Tabela 1, termo, averbação e monitoramento. Não substitui compensações de outra natureza.",
   "territorio": "Paraná",
   "atividades": [
     "supressão da Mata Atlântica",
     "compensação ambiental"
   ],
   "sinais": [
-    "vegetação nativa",
-    "autorização de supressão",
-    "área compensatória"
+    "pedido de autorização de supressão primária/média/avançada",
+    "fitofisionomia e estágio",
+    "projeto de compensação e modalidade",
+    "APP/RL ou CASVN anterior",
+    "imóvel rural/urbano e bacia",
+    "área estratégica AECR ou UC de domínio público",
+    "TC, averbação e monitoramento"
   ],
   "aplicacoes": [
     {
       "aspecto": "app_vegetacao",
-      "quando": "A supressão ocorre no Bioma Mata Atlântica ou ecossistema associado.",
-      "exige": "Estabelecer as diretrizes e procedimentos exclusivamente para a Compensação Ambiental por Supressão de Vegetação Nativa – CASVN, referente à aplicação do Art. 17 da Lei Federal n° 11.428/2006 que deverá ser efetivada sempre que houver autorização para supressão ou corte de vegetação nativa primária ou secundária nos estágios méd",
+      "quando": "Autorização para corte/supressão de vegetação primária ou secundária média/avançada da Mata Atlântica no PR",
+      "exige": "Efetivar CASVN, com equivalência ecológica, mesmo bioma e bacia; sempre que possível mesma microbacia, preferencialmente mesmo município/RM, observadas modalidades e Tabela 1.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "decisivo",
-      "depende_de": [],
-      "dispositivos": [
-        "art1",
-        "art1_cpt"
+      "depende_de": [
+        "Fitofisionomia, estágio, área, bioma, bacia e projeto de supressão"
       ],
-      "trecho": "Estabelecer as diretrizes e procedimentos exclusivamente para a Compensação Ambiental por Supressão de Vegetação Nativa – CASVN, referente à aplicação do Art. 17 da Lei Federal n° 11.428/2006 que deverá ser efetivada sem"
+      "dispositivos": [
+        "art1_cpt",
+        "art2_cpt_inc1"
+      ],
+      "trecho": "Estabelecer as diretrizes e procedimentos exclusivamente para a Compensação Ambiental por Supressão de Vegetação Nativa – CASVN, referente à aplicação do Art. 17 da Lei Federal n° 11.428/2006 que deverá ser efetivada sempre que houver autorização para supressão ou corte de vegetação nativa primária ou secundária nos estágios médio ou avançado de regeneração, de acordo com o disposto nesta Instrução Normativa."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 2: Para efeitos desta Instrução Normativa, são adotadas as seguintes definições:",
-      "exige": "Na IN IAT 16/2025, o art. 2 determina: Para efeitos desta Instrução Normativa, são adotadas as seguintes definições:",
+      "quando": "Pequeno produtor rural ou população tradicional necessita atividade agrícola/pecuária/silvicultural imprescindível à subsistência familiar",
+      "exige": "CASVN passível de isenção apenas com condições do § 1º, ressalvadas APP e, quando couber, averbação/declaração de Reserva Legal; não presumir isenção só por pequeno porte.",
       "fase": [
         "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Condição de pequeno produtor/população tradicional, subsistência, APP e RL"
+      ],
+      "dispositivos": [
+        "art1_par1"
+      ],
+      "trecho": "A compensação ambiental é passível de isenção apenas quando o licenciamento ambiental for necessário ao pequeno produtor rural e populações tradicionais para o exercício de atividades ou usos agrícolas, pecuários ou silviculturais, imprescindíveis à sua subsistência e de sua família, ressalvadas as áreas de preservação permanente e, quando for o caso, após averbação, nos termos previsto no inciso III do Art. 23 da Lei Federal n°"
+    },
+    {
+      "aspecto": "compensacao_taxas",
+      "quando": "Empreendimento cumpre CASVN e tem outras obrigações de regularização ou licenciamento",
+      "exige": "Manter demais condicionantes, compensação de RL, compensação SNUC e reposição florestal quando aplicáveis.",
+      "fase": [
         "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [],
       "dispositivos": [
-        "art2",
-        "art2_cpt"
+        "art1_par2",
+        "art30_cpt"
       ],
-      "trecho": "Para efeitos desta Instrução Normativa, são adotadas as seguintes definições:"
+      "trecho": "O cumprimento da Compensação Ambiental por Supressão de Vegetação Nativa – CASVN, nos termos desta Instrução Normativa, não exclui a obrigatoriedade de atendimento às demais exigências legais ou condicionantes estabelecidas em processos de regularização ambiental e licenciamento, inclusive compensações de natureza diversa da presente, tais como as compensações de Reserva Legal, conforme a Lei Federal nº"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 4: da Lei 12.651/2012;",
-      "exige": "Na IN IAT 16/2025, o art. 4 determina: da Lei 12.651/2012;",
+      "quando": "Escolha de área para compensar supressão de vegetação nativa",
+      "exige": "Aceitas restauração de área degradada (prioritária, com material de germoplasma prioritário), conservação ecologicamente semelhante, doação em/contígua a UC pública pendente de regularização, ou combinação. Priorizar corredores e AECR; ecótono preferencialmente compensado na transição com ambas tipologias em proporção equilibrada.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art4",
-        "art4_cpt"
+      "depende_de": [
+        "Modalidade, localização, ecótono, material de germoplasma e equivalência"
       ],
-      "trecho": "da Lei 12.651/2012;"
+      "dispositivos": [
+        "art5_cpt_inc1",
+        "art5_cpt_inc2",
+        "art5_cpt_inc3",
+        "art5_par_unico",
+        "art5_par1",
+        "art5_par2",
+        "art5_par3",
+        "art5_par4"
+      ],
+      "trecho": "restauração de área degradada;"
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "A supressão se enquadra na compensação do art. 17 da Lei 11.428/2006.",
-      "exige": "Esta Instrução Normativa tem por princípios:",
+      "quando": "Dimensionamento de CASVN por área suprimida, fitofisionomia, sucessão e modalidade",
+      "exige": "Multiplicar a área suprimida pelo fator correspondente da Tabela 1; transcrição da tabela perdeu células e não suporta cálculo confiável. Consultar matriz oficial antes de determinar hectares mínimos.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "decisivo",
-      "depende_de": [],
-      "dispositivos": [
-        "art3",
-        "art3_cpt"
+      "depende_de": [
+        "Área, fitofisionomia, estágio sucessional, modalidade e Tabela 1 integral"
       ],
-      "trecho": "Esta Instrução Normativa tem por princípios:"
+      "dispositivos": [
+        "art6_par1",
+        "art6_cpt",
+        "art6_par2"
+      ],
+      "trecho": "A área de compensação da vegetação será aquela obtida pelo resultado da multiplicação da área de supressão pelo fator numérico atribuído a cada modalidade de compensação."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 4: Esta Instrução Normativa tem por objetivos:",
-      "exige": "Na IN IAT 16/2025, o art. 4 determina: Esta Instrução Normativa tem por objetivos:",
+      "quando": "Modalidade CASVN por restauração de área degradada",
+      "exige": "Projeto segue regulamentação estadual específica de PRAD ou substituta.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
       "depende_de": [],
       "dispositivos": [
-        "art4-a",
-        "art4_cpt-a"
+        "art7_cpt",
+        "art17_par3"
       ],
-      "trecho": "Esta Instrução Normativa tem por objetivos:"
+      "trecho": "Quando a proposta adotar a modalidade de “restauração de áreas degradadas”, o projeto deverá atender os critérios estabelecidos em regulamentação estadual específica sobre Projetos de Recuperação de Áreas Degradadas, ou outra que a vier substituir."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 5: Poderão ser aceitas áreas para Compensação Ambiental por Supressão de Vegetação Nativa (CASVN) em três modalidades:",
-      "exige": "Na IN IAT 16/2025, o art. 5 determina: Poderão ser aceitas áreas para Compensação Ambiental por Supressão de Vegetação Nativa (CASVN) em três modalidades:",
+      "quando": "Modalidade CASVN por conservação de vegetação semelhante",
+      "exige": "Apresentar inventário/levantamento florístico da área proposta para equivalência ecológica. Se não integralmente semelhante ao estágio suprimido, prever monitoramento e enriquecimento qualitativo/quantitativo no cronograma, com germoplasma quando possível.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art5",
-        "art5_cpt"
+      "depende_de": [
+        "Comparação ecológica, estágio e inventário"
       ],
-      "trecho": "Poderão ser aceitas áreas para Compensação Ambiental por Supressão de Vegetação Nativa (CASVN) em três modalidades:"
+      "dispositivos": [
+        "art8_cpt",
+        "art8_par1"
+      ],
+      "trecho": "Quando a proposta adotar a modalidade de “conservação de área com vegetação, com características ecológicas semelhantes à área da supressão”, o requerente deverá apresentar o inventário ou levantamento florístico da vegetação nativa também para a área proposta, de acordo com o estabelecido nos critérios estabelecidos em regulamentação estadual específica, de modo a subsidiar a análise da equivalência ecológica esperada."
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 6: As proporções mínimas aplicáveis, como fator de compensação da vegetação nativa, devem considerar as características da vegetação objeto da supressão e as modalidades de compensaçã",
-      "exige": "Na IN IAT 16/2025, o art. 6 determina: As proporções mínimas aplicáveis, como fator de compensação da vegetação nativa, devem considerar as características da vegetação objeto da supressão e as modalidades de compensação, conforme discriminado na TABELA 01. TABELA 01: Caracterização da vegetação nativa objeto de supre",
+      "aspecto": "unidade_conservacao",
+      "quando": "Modalidade CASVN por doação em/contígua a UC de domínio público com pendência fundiária",
+      "exige": "Atender regulamentação específica; anuência DIPAN e DIGET; restauração a cargo do empreendedor se necessária. Antes parecer final, anuência DIPAN para UC estadual, documentação de anuência do ICMBio/UC federal ou municipal para as demais conforme art. 19.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art6",
-        "art6_cpt"
-      ],
-      "trecho": "As proporções mínimas aplicáveis, como fator de compensação da vegetação nativa, devem considerar as características da vegetação objeto da supressão e as modalidades de compensação, conforme discriminado na TABELA 01. T"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 7: Quando a proposta adotar a modalidade de “restauração de áreas degradadas”, o projeto deverá atender os critérios estabelecidos em regulamentação estadual específica sobre Projetos",
-      "exige": "Na IN IAT 16/2025, o art. 7 determina: Quando a proposta adotar a modalidade de “restauração de áreas degradadas”, o projeto deverá atender os critérios estabelecidos em regulamentação estadual específica sobre Projetos de Recuperação de Áreas Degradadas, ou outra que a vier substituir.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art7",
-        "art7_cpt"
-      ],
-      "trecho": "Quando a proposta adotar a modalidade de “restauração de áreas degradadas”, o projeto deverá atender os critérios estabelecidos em regulamentação estadual específica sobre Projetos de Recuperação de Áreas Degradadas, ou "
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O empreendedor precisa definir a área de compensação.",
-      "exige": "Quando a proposta adotar a modalidade de “conservação de área com vegetação, com características ecológicas semelhantes à área da supressão”, o requerente deverá apresentar o inventário ou levantamento florístico da vegetação nativa também para a área proposta, de acordo com o estabelecido nos critérios estabelecidos em regulame",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "decisivo",
-      "depende_de": [],
-      "dispositivos": [
-        "art8",
-        "art8_cpt"
+      "depende_de": [
+        "Domínio público, pendência fundiária, anuências e ente gestor"
       ],
-      "trecho": "Quando a proposta adotar a modalidade de “conservação de área com vegetação, com características ecológicas semelhantes à área da supressão”, o requerente deverá apresentar o inventário ou levantamento florístico da vege"
+      "dispositivos": [
+        "art9_cpt",
+        "art9_par1",
+        "art9_par2",
+        "art19_cpt",
+        "art19_par_unico"
+      ],
+      "trecho": "Quando a proposta adotar a modalidade de “doação de área pendente de regularização fundiária, no interior e/ou contínua à Unidade de Conservação Federal, Estadual e Municipal, de Domínio Público”, o empreendedor deverá atender aos requisitos da regulamentação estadual específica."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 9: Quando a proposta adotar a modalidade de “doação de área pendente de regularização fundiária, no interior e/ou contínua à Unidade de Conservação Federal, Estadual e Municipal, de D",
-      "exige": "Na IN IAT 16/2025, o art. 9 determina: Quando a proposta adotar a modalidade de “doação de área pendente de regularização fundiária, no interior e/ou contínua à Unidade de Conservação Federal, Estadual e Municipal, de Domínio Público”, o empreendedor deverá atender aos requisitos da regulamentação estadual específica.",
+      "quando": "Supressão de vegetação nativa dentro de Área Estratégica para Conservação e Restauração da Biodiversidade",
+      "exige": "Preferir compensação dentro da mesma Área Estratégica, atendendo demais critérios e Tabela 1.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art9",
-        "art9_cpt"
+      "depende_de": [
+        "Mapa AECR oficial e área suprimida"
       ],
-      "trecho": "Quando a proposta adotar a modalidade de “doação de área pendente de regularização fundiária, no interior e/ou contínua à Unidade de Conservação Federal, Estadual e Municipal, de Domínio Público”, o empreendedor deverá a"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 10: Quando a área de corte ou supressão se localizar na abrangência geográfica das Áreas Estratégicas para Conservação e Restauração da Biodiversidade, estabelecida em resolução especí",
-      "exige": "Na IN IAT 16/2025, o art. 10 determina: Quando a área de corte ou supressão se localizar na abrangência geográfica das Áreas Estratégicas para Conservação e Restauração da Biodiversidade, estabelecida em resolução específica, a compensação ambiental da vegetação deverá ocorrer, preferencialmente, nos domínios desta Áre",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
       "dispositivos": [
-        "art10",
         "art10_cpt"
       ],
-      "trecho": "Quando a área de corte ou supressão se localizar na abrangência geográfica das Áreas Estratégicas para Conservação e Restauração da Biodiversidade, estabelecida em resolução específica, a compensação ambiental da vegetaç"
+      "trecho": "Quando a área de corte ou supressão se localizar na abrangência geográfica das Áreas Estratégicas para Conservação e Restauração da Biodiversidade, estabelecida em resolução específica, a compensação ambiental da vegetação deverá ocorrer, preferencialmente, nos domínios desta Área Estratégica, atendidos os demais critérios disciplinados por esta Instrução Normativa, conforme Tabela 01."
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 11: (s) imóvel(eis) rural(ais), abrangidos na proposta, para servir de compensação da vegetação, a que se referem as modalidades previstas nos art. 7º e 8º desta Instrução Normativa, d",
-      "exige": "Na IN IAT 16/2025, o art. 11 determina: (s) imóvel(eis) rural(ais), abrangidos na proposta, para servir de compensação da vegetação, a que se referem as modalidades previstas nos art. 7º e 8º desta Instrução Normativa, deve(m) encontrar-se em regularidade ambiental, conforme disposto na Lei Federal nº 12.651, de 2012.",
+      "aspecto": "reserva_legal_car",
+      "quando": "Imóvel rural oferecido para modalidade restauração ou conservação CASVN",
+      "exige": "Exigir regularidade ambiental conforme Lei 12.651/2012.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Regularidade ambiental do imóvel de compensação"
+      ],
       "dispositivos": [
-        "art11",
         "art11_cpt"
       ],
-      "trecho": "(s) imóvel(eis) rural(ais), abrangidos na proposta, para servir de compensação da vegetação, a que se referem as modalidades previstas nos art. 7º e 8º desta Instrução Normativa, deve(m) encontrar-se em regularidade ambi"
+      "trecho": "(s) imóvel(eis) rural(ais), abrangidos na proposta, para servir de compensação da vegetação, a que se referem as modalidades previstas nos art. 7º e 8º desta Instrução Normativa, deve(m) encontrar-se em regularidade ambiental, conforme disposto na Lei Federal nº 12.651, de 2012."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 12: Para efeito do cômputo da área de compensação, devem ser excluídas áreas especialmente protegidas, regulamentadas em Lei, tais como Áreas de Preservação Permanente, Áreas de Reserv",
-      "exige": "Na IN IAT 16/2025, o art. 12 determina: Para efeito do cômputo da área de compensação, devem ser excluídas áreas especialmente protegidas, regulamentadas em Lei, tais como Áreas de Preservação Permanente, Áreas de Reserva Legal, excetuada a hipótese de doação de área pendente de regularização fundiária, localizada no i",
+      "quando": "Cálculo de área elegível para CASVN inclui APP/RL ou outra área especialmente protegida",
+      "exige": "Excluir tais áreas, exceto doação de área pendente de regularização fundiária no interior de UC estadual de domínio público.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Sobreposição a área protegida, modalidade, UC estadual e domínio público"
+      ],
       "dispositivos": [
-        "art12",
         "art12_cpt"
       ],
-      "trecho": "Para efeito do cômputo da área de compensação, devem ser excluídas áreas especialmente protegidas, regulamentadas em Lei, tais como Áreas de Preservação Permanente, Áreas de Reserva Legal, excetuada a hipótese de doação "
+      "trecho": "Para efeito do cômputo da área de compensação, devem ser excluídas áreas especialmente protegidas, regulamentadas em Lei, tais como Áreas de Preservação Permanente, Áreas de Reserva Legal, excetuada a hipótese de doação de área pendente de regularização fundiária, localizada no interior de Unidade de Conservação Estadual, de Domínio Público."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 13: Quando o empreendimento afetar áreas urbanas ou região Metropolitanas, nos termos dos Art. 30 ou 31 Lei Federal nº 11.428/2006, a compensação somente poderá ser aprovada se localiz",
-      "exige": "Na IN IAT 16/2025, o art. 13 determina: Quando o empreendimento afetar áreas urbanas ou região Metropolitanas, nos termos dos Art. 30 ou 31 Lei Federal nº 11.428/2006, a compensação somente poderá ser aprovada se localizada no mesmo Município ou região metropolitana.",
+      "quando": "Empreendimento afeta área urbana/RM nos termos dos arts. 30/31 da Lei da Mata Atlântica",
+      "exige": "Aprovação da compensação somente no mesmo município/RM; se impossível conforme órgão, exigir restauração com nativas na mesma bacia (sempre que possível microbacia), proporcionalidade Tabela 1.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Município/RM de supressão e compensação, impossibilidade verificada pelo órgão"
+      ],
       "dispositivos": [
-        "art13",
-        "art13_cpt"
+        "art13_cpt",
+        "art13_par_unico"
       ],
-      "trecho": "Quando o empreendimento afetar áreas urbanas ou região Metropolitanas, nos termos dos Art. 30 ou 31 Lei Federal nº 11.428/2006, a compensação somente poderá ser aprovada se localizada no mesmo Município ou região metropo"
+      "trecho": "Quando o empreendimento afetar áreas urbanas ou região Metropolitanas, nos termos dos Art. 30 ou 31 Lei Federal nº 11.428/2006, a compensação somente poderá ser aprovada se localizada no mesmo Município ou região metropolitana."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 14: s empreendedores que necessitem de autorizações florestais recorrentes, classificados como de utilidade pública ou interesse social, fica facultada a opção de formação de banco de ",
-      "exige": "Na IN IAT 16/2025, o art. 14 determina: s empreendedores que necessitem de autorizações florestais recorrentes, classificados como de utilidade pública ou interesse social, fica facultada a opção de formação de banco de áreas em restauração, e/ou conservação remanescente de vegetação nativa, potenciais para futuras com",
+      "quando": "Empreendedor com autorizações florestais recorrentes de utilidade pública ou interesse social",
+      "exige": "Facultado banco de áreas em restauração/conservação para compensações futuras, observando critérios desta IN.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Recorrência de AF, enquadramento utilidade pública/interesse social"
+      ],
       "dispositivos": [
-        "art14",
         "art14_cpt"
       ],
-      "trecho": "s empreendedores que necessitem de autorizações florestais recorrentes, classificados como de utilidade pública ou interesse social, fica facultada a opção de formação de banco de áreas em restauração, e/ou conservação r"
+      "trecho": "s empreendedores que necessitem de autorizações florestais recorrentes, classificados como de utilidade pública ou interesse social, fica facultada a opção de formação de banco de áreas em restauração, e/ou conservação remanescente de vegetação nativa, potenciais para futuras compensações ambientais, desde respeitados os critérios desta Instrução Normativa."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 15: A compensação florestal de empreendimentos lineares de infraestrutura viária de utilidade pública e interesse social, requeridos e executados por órgão do Poder Público, quando dev",
-      "exige": "Na IN IAT 16/2025, o art. 15 determina: A compensação florestal de empreendimentos lineares de infraestrutura viária de utilidade pública e interesse social, requeridos e executados por órgão do Poder Público, quando devidamente justificada a impossibilidade legal de aquisição de áreas destinadas à CASVN no orçamento i",
+      "quando": "Infraestrutura viária linear de utilidade pública/interesse social requerida e executada por órgão público, aquisição de área CASVN legalmente impossível no orçamento inicial com justificativa",
+      "exige": "Pode condicionar autorização de exploração à apresentação de projeto de compensação em até 90 dias da emissão, qualquer modalidade inclusive banco de áreas.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
+      "depende_de": [
+        "Órgão público executante/requerente, infraestrutura viária linear, justificativa legal, data de autorização"
+      ],
+      "dispositivos": [
+        "art15_par2",
+        "art15_cpt",
+        "art15_par1"
+      ],
+      "trecho": "A apresentação do projeto de compensação deverá ocorrer em até 90 (noventa) dias, contados da data de emissão da autorização de exploração."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Pedido de supressão nativa que exige CASVN, fora exceção do art. 15",
+      "exige": "Protocolar proposta no e-Protocolo concomitante ao pedido de supressão para aprovação IAT: documentação do empreendimento, área suprimida, imóveis/proprietários da compensação, projeto técnico nos anexos e proporcionalidade Tabela 1.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Pedido de supressão, modalidade e exceção art. 15"
+      ],
+      "dispositivos": [
+        "art16_cpt",
+        "art17_cpt",
+        "art17_par1",
+        "art17_par2",
+        "art17_par2_inc1",
+        "art17_par2_inc2",
+        "art17_par2_inc3",
+        "art17_par2_inc4"
+      ],
+      "trecho": "requerente deverá apresentar proposta de compensação da vegetação, concomitante ao pedido de supressão de vegetação para aprovação do IAT, através do E- Protocolo, descrevendo as modalidades escolhidas e atendendo aos critérios técnicos estabelecidos pelo IAT, atendendo a proporcionalidade específica da Tabela 1, salvo os casos estabelecidos no Art. 15° desta normativa."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Análise de projeto CASVN pelo escritório regional ou Câmara Técnica Florestal",
+      "exige": "Parecer técnico conclusivo; preferencialmente mesmo técnico da supressão, outro habilitado se impossível; se supressão pela Câmara, mesma Câmara analisa compensação.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "complementar",
       "depende_de": [],
       "dispositivos": [
-        "art15",
-        "art15_cpt"
+        "art18_cpt",
+        "art18_par1",
+        "art18_par2"
       ],
-      "trecho": "A compensação florestal de empreendimentos lineares de infraestrutura viária de utilidade pública e interesse social, requeridos e executados por órgão do Poder Público, quando devidamente justificada a impossibilidade l"
+      "trecho": "s Projetos de Compensação Ambiental serão analisados pelos Escritórios Regionais do IAT, sendo emitidos Pareceres Técnicos Conclusivos, observados os critérios da presente Instrução Normativa e demais legislações pertinentes."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "IAT identifica documentos faltantes ou indefere projeto CASVN",
+      "exige": "Suplementar em até 90 dias via e-Protocolo; sem atendimento/justificativa, indeferir e arquivar; máximo duas justificativas consecutivas analisáveis. Projeto indeferido: nova proposta em até 90 dias, novo e-Protocolo apensado ao anterior.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Notificação, data, motivo e justificativas anteriores"
+      ],
+      "dispositivos": [
+        "art20_par1",
+        "art20_cpt",
+        "art20_par2",
+        "art20_par3",
+        "art20_par4",
+        "art21_par6"
+      ],
+      "trecho": "Observada a necessidade de complementação de documentos e/ou informações, o IAT notificará o interessado, via e-protocolo, para apresentação de documentações em até 90 dias."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "CASVN aprovada e autorização de exploração emitida",
+      "exige": "Firmar TC com informação da autorização, compromissário e testemunha, conferência dos dados; assinaturas com reconhecimento ou digital avançada/qualificada; anexar TC, mapas e memorial com ART, encaminhar ao IAT para assinar. Prazo começa após comprovação das duas assinaturas.",
+      "fase": [
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Deferimento, emissão de AF, assinaturas e ART"
+      ],
+      "dispositivos": [
+        "art21_par3_inc1",
+        "art21_cpt",
+        "art21_par1",
+        "art21_par2",
+        "art21_par3",
+        "art21_par3_inc2",
+        "art21_par3_inc3",
+        "art21_par4",
+        "art28_cpt"
+      ],
+      "trecho": "Termo de Compromisso assinado pelo compromissário e sua testemunha, posteriormente, anexado ao e-protocolo para ser assinado pelo compromitente (IAT);"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "TC de CASVN assinado pelo IAT e extrato para averbação emitido",
+      "exige": "Interessado providencia averbação na matrícula em prazo máximo 90 dias.",
+      "fase": [
+        "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Extrato de averbação e data"
+      ],
+      "dispositivos": [
+        "art21_par5"
+      ],
+      "trecho": "Após a assinatura dos Termos de Compromisso pelo Diretor-Presidente, pelo Diretor da DILIO ou pelo chefe dos escritórios regionais do IAT, será emitido e inserido ao protocolo da análise, o extrato para averbação em matrícula, e caberá ao interessado providenciar a sua devida averbação, respeitando o prazo máximo de 90 dias."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 16: requerente deverá apresentar proposta de compensação da vegetação, concomitante ao pedido de supressão de vegetação para aprovação do IAT, através do E- Protocolo, descrevendo as m",
-      "exige": "Na IN IAT 16/2025, o art. 16 determina: requerente deverá apresentar proposta de compensação da vegetação, concomitante ao pedido de supressão de vegetação para aprovação do IAT, através do E- Protocolo, descrevendo as modalidades escolhidas e atendendo aos critérios técnicos estabelecidos pelo IAT, atendendo a proporc",
+      "quando": "Execução de projeto CASVN de restauração, conservação ou doação",
+      "exige": "Apresentar relatórios de monitoramento conforme modalidade e orientação do escritório regional; PRAD segue roteiro da regulamentação estadual.",
       "fase": [
-        "LP",
         "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Modalidade, cronograma e orientação técnica"
+      ],
       "dispositivos": [
-        "art16",
-        "art16_cpt"
-      ],
-      "trecho": "requerente deverá apresentar proposta de compensação da vegetação, concomitante ao pedido de supressão de vegetação para aprovação do IAT, através do E- Protocolo, descrevendo as modalidades escolhidas e atendendo aos cr"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 17: interessado deverá instruir o Projeto Técnico de Compensação Ambiental, devendo ser protocolado junto ao escritório do IAT, contemplando, no mínimo, os itens relacionados nos Anexo",
-      "exige": "Na IN IAT 16/2025, o art. 17 determina: interessado deverá instruir o Projeto Técnico de Compensação Ambiental, devendo ser protocolado junto ao escritório do IAT, contemplando, no mínimo, os itens relacionados nos Anexos da presente Instrução Normativa.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art17",
-        "art17_cpt"
-      ],
-      "trecho": "interessado deverá instruir o Projeto Técnico de Compensação Ambiental, devendo ser protocolado junto ao escritório do IAT, contemplando, no mínimo, os itens relacionados nos Anexos da presente Instrução Normativa."
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 18: s Projetos de Compensação Ambiental serão analisados pelos Escritórios Regionais do IAT, sendo emitidos Pareceres Técnicos Conclusivos, observados os critérios da presente Instruçã",
-      "exige": "Na IN IAT 16/2025, o art. 18 determina: s Projetos de Compensação Ambiental serão analisados pelos Escritórios Regionais do IAT, sendo emitidos Pareceres Técnicos Conclusivos, observados os critérios da presente Instrução Normativa e demais legislações pertinentes.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art18",
-        "art18_cpt"
-      ],
-      "trecho": "s Projetos de Compensação Ambiental serão analisados pelos Escritórios Regionais do IAT, sendo emitidos Pareceres Técnicos Conclusivos, observados os critérios da presente Instrução Normativa e demais legislações pertine"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 19: Sempre que a compensação ambiental se tratar da modalidade de “doação de área em Unidade de Conservação Estadual” pendentes de regularização fundiária, antes da emissão do parecer ",
-      "exige": "Na IN IAT 16/2025, o art. 19 determina: Sempre que a compensação ambiental se tratar da modalidade de “doação de área em Unidade de Conservação Estadual” pendentes de regularização fundiária, antes da emissão do parecer final, deverá ser apresentada a anuência da Diretoria do Patrimônio Natural – DIPAN, de acordo com a",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art19",
-        "art19_cpt"
-      ],
-      "trecho": "Sempre que a compensação ambiental se tratar da modalidade de “doação de área em Unidade de Conservação Estadual” pendentes de regularização fundiária, antes da emissão do parecer final, deverá ser apresentada a anuência"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 20: A análise dos Projetos de Compensação Ambiental deverá observar os requisitos referentes à documentação necessária para a análise, quanto à localização da área proposta e quanto à ",
-      "exige": "Na IN IAT 16/2025, o art. 20 determina: A análise dos Projetos de Compensação Ambiental deverá observar os requisitos referentes à documentação necessária para a análise, quanto à localização da área proposta e quanto à metodologia apresentada, conforme o Anexo II, observados os critérios desta Instrução Normativa.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art20",
-        "art20_cpt"
-      ],
-      "trecho": "A análise dos Projetos de Compensação Ambiental deverá observar os requisitos referentes à documentação necessária para a análise, quanto à localização da área proposta e quanto à metodologia apresentada, conforme o Anex"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 21: Concluída a análise do processo de compensação ambiental, o órgão ambiental comunicará o requerente do deferimento ou indeferimento do procedimento, nas respectivas fases de anális",
-      "exige": "Na IN IAT 16/2025, o art. 21 determina: Concluída a análise do processo de compensação ambiental, o órgão ambiental comunicará o requerente do deferimento ou indeferimento do procedimento, nas respectivas fases de análise.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art21",
-        "art21_cpt"
-      ],
-      "trecho": "Concluída a análise do processo de compensação ambiental, o órgão ambiental comunicará o requerente do deferimento ou indeferimento do procedimento, nas respectivas fases de análise."
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 22: Após a assinatura do Termo de Compromisso caberá ao Escritório Regional ou à DILIO, quando esta for a responsável pela análise, registrar as informações das Compensações Ambientais",
-      "exige": "Na IN IAT 16/2025, o art. 22 determina: Após a assinatura do Termo de Compromisso caberá ao Escritório Regional ou à DILIO, quando esta for a responsável pela análise, registrar as informações das Compensações Ambientais junto ao Sistema de Monitoramento de Compensação Ambiental com todas as informações que constam em ",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art22",
-        "art22_cpt"
-      ],
-      "trecho": "Após a assinatura do Termo de Compromisso caberá ao Escritório Regional ou à DILIO, quando esta for a responsável pela análise, registrar as informações das Compensações Ambientais junto ao Sistema de Monitoramento de Co"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 23: Caberá ao interessado apresentar relatórios de monitoramento de execução de Projeto de Compensação Ambiental conforme a modalidade e mediante a orientação técnica a ser estabelecid",
-      "exige": "Na IN IAT 16/2025, o art. 23 determina: Caberá ao interessado apresentar relatórios de monitoramento de execução de Projeto de Compensação Ambiental conforme a modalidade e mediante a orientação técnica a ser estabelecida pelos escritórios regionais:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art23",
-        "art23_cpt"
+        "art23_cpt",
+        "art23_cpt_inc1",
+        "art23_cpt_inc2",
+        "art23_cpt_inc3",
+        "art23_par_unico"
       ],
       "trecho": "Caberá ao interessado apresentar relatórios de monitoramento de execução de Projeto de Compensação Ambiental conforme a modalidade e mediante a orientação técnica a ser estabelecida pelos escritórios regionais:"
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 24: Caberá aos Escritórios Regionais do IAT emitir Termo de Quitação da Compensação Ambiental, após cumprimento de todo o cronograma de sua implementação, conforme modelo disponível no",
-      "exige": "Na IN IAT 16/2025, o art. 24 determina: Caberá aos Escritórios Regionais do IAT emitir Termo de Quitação da Compensação Ambiental, após cumprimento de todo o cronograma de sua implementação, conforme modelo disponível no Anexo IV.",
+      "aspecto": "licenciamento",
+      "quando": "Empreendedor concluiu cronograma CASVN e apresenta relatório final",
+      "exige": "IAT emite relatório técnico de cumprimento integral, assinado por técnico habilitado/Câmara; emitir Termo de Quitação somente se atestado adimplemento integral.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Relatório final, cronograma e ateste técnico"
+      ],
       "dispositivos": [
-        "art24",
-        "art24_cpt"
+        "art24_cpt",
+        "art24_par1",
+        "art24_par2"
       ],
       "trecho": "Caberá aos Escritórios Regionais do IAT emitir Termo de Quitação da Compensação Ambiental, após cumprimento de todo o cronograma de sua implementação, conforme modelo disponível no Anexo IV."
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 25: A não observância dos regramentos referentes à compensação ambiental e do Termo de Compromisso estabelecidos na presente Instrução Normativa, bem como nas demais normativas vigente",
-      "exige": "Na IN IAT 16/2025, o art. 25 determina: A não observância dos regramentos referentes à compensação ambiental e do Termo de Compromisso estabelecidos na presente Instrução Normativa, bem como nas demais normativas vigentes, implicará a adoção procedimento administrativo na forma da legislação vigente, bem como poderá re",
+      "aspecto": "infracoes_sancoes",
+      "quando": "Descumprimento de CASVN ou Termo de Compromisso",
+      "exige": "Procedimento administrativo e sanções ambientais (art. 32 Lei 9.605/1998 e Decreto 6.514/2008); não presumir quitação.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [],
       "dispositivos": [
-        "art25",
-        "art25_cpt"
+        "art25_cpt",
+        "art32_cpt"
       ],
-      "trecho": "A não observância dos regramentos referentes à compensação ambiental e do Termo de Compromisso estabelecidos na presente Instrução Normativa, bem como nas demais normativas vigentes, implicará a adoção procedimento admin"
+      "trecho": "A não observância dos regramentos referentes à compensação ambiental e do Termo de Compromisso estabelecidos na presente Instrução Normativa, bem como nas demais normativas vigentes, implicará a adoção procedimento administrativo na forma da legislação vigente, bem como poderá resultar em sanções ao compromissário previsto na Lei Federal n° 9.605/1998 e Decreto Federal n° 6.541/2008."
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 26: No caso da supressão de vegetação nativa afetar áreas de Reserva Legal ou áreas de CASVN anteriores, haverá a necessidade de realocação das mesmas, conforme normativas específicas,",
-      "exige": "Na IN IAT 16/2025, o art. 26 determina: No caso da supressão de vegetação nativa afetar áreas de Reserva Legal ou áreas de CASVN anteriores, haverá a necessidade de realocação das mesmas, conforme normativas específicas, não sendo contabilizada a área realocada para o cálculo da compensação ambiental por supressão.",
+      "aspecto": "reserva_legal_car",
+      "quando": "Supressão afeta área de RL ou CASVN anterior",
+      "exige": "Realocar conforme norma específica, sem contabilizar a área realocada na nova compensação por supressão.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Sobreposição de RL ou CASVN anterior"
+      ],
       "dispositivos": [
-        "art26",
         "art26_cpt"
       ],
-      "trecho": "No caso da supressão de vegetação nativa afetar áreas de Reserva Legal ou áreas de CASVN anteriores, haverá a necessidade de realocação das mesmas, conforme normativas específicas, não sendo contabilizada a área realocad"
+      "trecho": "No caso da supressão de vegetação nativa afetar áreas de Reserva Legal ou áreas de CASVN anteriores, haverá a necessidade de realocação das mesmas, conforme normativas específicas, não sendo contabilizada a área realocada para o cálculo da compensação ambiental por supressão."
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 27: As áreas de compensação ambiental cadastradas poderão ser utilizadas como Áreas de Reabilitação de Animais Silvestres (ARAS) e Áreas de Soltura de Animais Silvestres (ASAS), de aco",
-      "exige": "Na IN IAT 16/2025, o art. 27 determina: As áreas de compensação ambiental cadastradas poderão ser utilizadas como Áreas de Reabilitação de Animais Silvestres (ARAS) e Áreas de Soltura de Animais Silvestres (ASAS), de acordo com regulamentação estadual vigente que instituiu o Programa Voo Livre.",
+      "aspecto": "fauna",
+      "quando": "Área de compensação cadastrada pretendida como reabilitação/soltura de fauna",
+      "exige": "Pode ser utilizada como ARAS/ASAS conforme regulamentação Programa Voo Livre.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "complementar",
+      "depende_de": [
+        "Cadastro da área e enquadramento no programa"
+      ],
       "dispositivos": [
-        "art27",
         "art27_cpt"
       ],
-      "trecho": "As áreas de compensação ambiental cadastradas poderão ser utilizadas como Áreas de Reabilitação de Animais Silvestres (ARAS) e Áreas de Soltura de Animais Silvestres (ASAS), de acordo com regulamentação estadual vigente "
+      "trecho": "As áreas de compensação ambiental cadastradas poderão ser utilizadas como Áreas de Reabilitação de Animais Silvestres (ARAS) e Áreas de Soltura de Animais Silvestres (ASAS), de acordo com regulamentação estadual vigente que instituiu o Programa Voo Livre."
     },
     {
       "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 28: Após a aprovação do projeto de compensação e a emissão da autorização de exploração, o Termo de Compromisso deve ser firmado, devendo constar as informações da autorização de explo",
-      "exige": "Na IN IAT 16/2025, o art. 28 determina: Após a aprovação do projeto de compensação e a emissão da autorização de exploração, o Termo de Compromisso deve ser firmado, devendo constar as informações da autorização de exploração que gerou a CASVN.",
+      "quando": "Solicitante precisa acessar área de terceiro para compensação",
+      "exige": "Proibido acesso sem autorização formal escrita do proprietário/possuidor e matrícula/transcrição imobiliária ou justa posse.",
       "fase": [
-        "LP",
         "LI",
-        "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art28",
-        "art28_cpt"
+      "depende_de": [
+        "Propriedade de terceiro, autorização e documento"
       ],
-      "trecho": "Após a aprovação do projeto de compensação e a emissão da autorização de exploração, o Termo de Compromisso deve ser firmado, devendo constar as informações da autorização de exploração que gerou a CASVN."
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 29: Fica terminantemente proibido ao solicitante adentrar em área de terceiros, sem autorização formal e escrita do proprietário/possuidor, com a respectiva apresentação da certidão da",
-      "exige": "Na IN IAT 16/2025, o art. 29 determina: Fica terminantemente proibido ao solicitante adentrar em área de terceiros, sem autorização formal e escrita do proprietário/possuidor, com a respectiva apresentação da certidão da matrícula ou transcrição imobiliária emitida pelo respectivo Cartório de Registro de Imóveis, ou do",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
       "dispositivos": [
-        "art29",
         "art29_cpt"
       ],
-      "trecho": "Fica terminantemente proibido ao solicitante adentrar em área de terceiros, sem autorização formal e escrita do proprietário/possuidor, com a respectiva apresentação da certidão da matrícula ou transcrição imobiliária em"
+      "trecho": "Fica terminantemente proibido ao solicitante adentrar em área de terceiros, sem autorização formal e escrita do proprietário/possuidor, com a respectiva apresentação da certidão da matrícula ou transcrição imobiliária emitida pelo respectivo Cartório de Registro de Imóveis, ou documento de justa posse."
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 30: O cumprimento da Compensação Ambiental por Supressão de Vegetação Nativa (CASVN), nos termos desta Instrução Normativa, não exclui a obrigatoriedade de atendimento às condicionante",
-      "exige": "Na IN IAT 16/2025, o art. 30 determina: O cumprimento da Compensação Ambiental por Supressão de Vegetação Nativa (CASVN), nos termos desta Instrução Normativa, não exclui a obrigatoriedade de atendimento às condicionantes estabelecidas em processos de regularização ambiental, inclusive compensações de natureza diversa,",
+      "aspecto": "licenciamento",
+      "quando": "Requerimento de CASVN em situação omissa na IN",
+      "exige": "Submeter ao IAT para análise conforme características e legislação vigente.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
+      "peso": "complementar",
       "depende_de": [],
       "dispositivos": [
-        "art30",
-        "art30_cpt"
-      ],
-      "trecho": "O cumprimento da Compensação Ambiental por Supressão de Vegetação Nativa (CASVN), nos termos desta Instrução Normativa, não exclui a obrigatoriedade de atendimento às condicionantes estabelecidas em processos de regulari"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 31: Os casos omissos nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares",
-      "exige": "Na IN IAT 16/2025, o art. 31 determina: Os casos omissos nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares de cada requerimento.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art31",
         "art31_cpt"
       ],
       "trecho": "Os casos omissos nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares de cada requerimento."
     },
     {
-      "aspecto": "app_vegetacao",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 32: O não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas na Lei Federal nº 9.605, de 12 de fevereiro de 1998 e no Decreto Federal nº 6.5",
-      "exige": "Na IN IAT 16/2025, o art. 32 determina: O não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas na Lei Federal nº 9.605, de 12 de fevereiro de 1998 e no Decreto Federal nº 6.514, de 22 de julho de 2008.",
+      "aspecto": "licenciamento",
+      "quando": "Instrução documental e projeto técnico CASVN Anexo II",
+      "exige": "Requerimento, identificação, certidão débitos, TC/representante, RLA/AF, utilidade pública/interesse social se houver, taxa, CAR/matrículas até 90 dias, certidões ônus e ações até 30 dias, ITR e CCIR últimos 4 anos, anuência e vetores SHP/KML/JSON; mapa de averbação A3, memorial e ART; caracterização ecológica/AECR, comparativo, métodos, cronograma, fotos georreferenciadas. Doação segue documentos próprios, conservação inclui inventário, restauração PRAD.",
       "fase": [
         "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Modalidade, imóveis e documentos anexados"
+      ],
+      "dispositivos": [
+        "anexo2_lin19",
+        "anexo2_lin1",
+        "anexo2_lin2",
+        "anexo2_lin3",
+        "anexo2_lin4",
+        "anexo2_lin5",
+        "anexo2_lin6",
+        "anexo2_lin7",
+        "anexo2_lin8",
+        "anexo2_lin9",
+        "anexo2_lin10",
+        "anexo2_lin11",
+        "anexo2_lin12",
+        "anexo2_lin13",
+        "anexo2_lin14",
+        "anexo2_lin15",
+        "anexo2_lin16",
+        "anexo2_lin17",
+        "anexo2_lin18",
+        "anexo2_lin20",
+        "anexo2_lin21",
+        "anexo2_lin22",
+        "anexo2_lin23",
+        "anexo2_lin24",
+        "anexo2_lin25",
+        "anexo2_lin26",
+        "anexo2_lin27",
+        "anexo2_lin28",
+        "anexo2_lin29",
+        "anexo2_lin30",
+        "anexo2_lin31",
+        "anexo2_lin32",
+        "anexo2_lin33",
+        "anexo2_lin34",
+        "anexo2_lin35",
+        "anexo2_lin36",
+        "anexo2_lin37",
+        "anexo2_lin38",
+        "anexo2_lin39",
+        "anexo2_lin40",
+        "anexo2_lin41",
+        "anexo2_lin42",
+        "anexo2_lin43",
+        "anexo2_lin44",
+        "anexo2_lin45",
+        "anexo2_lin46",
+        "anexo2_lin47",
+        "anexo2_lin48",
+        "anexo2_lin49",
+        "anexo2_lin50",
+        "anexo2_lin51",
+        "anexo2_lin52",
+        "anexo2_lin53",
+        "anexo2_lin54",
+        "anexo2_lin55",
+        "anexo2_lin56",
+        "anexo2_lin57",
+        "anexo2_lin58",
+        "anexo2_lin59",
+        "anexo2_lin60",
+        "anexo2_lin61",
+        "anexo2_lin62",
+        "anexo2_lin63",
+        "anexo2_lin64",
+        "anexo2_lin65",
+        "anexo2_lin66",
+        "anexo2_lin67",
+        "anexo2_lin68",
+        "anexo2_lin69",
+        "anexo2_lin70",
+        "anexo2_lin71",
+        "anexo2_lin72",
+        "anexo2_lin73",
+        "anexo2_lin74",
+        "anexo2_lin75",
+        "anexo2_lin76",
+        "anexo2_lin77",
+        "anexo2_lin78",
+        "anexo2_lin79",
+        "anexo2_lin80",
+        "anexo2_lin81",
+        "anexo2_lin82",
+        "anexo2_lin83",
+        "art17_cpt"
+      ],
+      "trecho": "•Matrícula atualizada em até 90 dias do imóvel objeto da solicitação de supressão;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Relatório de monitoramento ou final CASVN conforme Anexo V",
+      "exige": "Restauração: requisitos PRAD e ART da execução com relatório fotográfico de implantação em 180 dias da assinatura do TC. Conservação: resultados, espécies de enriquecimento, justificativa de divergências e imagens georreferenciadas. Doação: regulamentação específica.",
+      "fase": [
         "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Modalidade e data da assinatura do TC"
+      ],
       "dispositivos": [
-        "art32",
-        "art32_cpt"
+        "anexo5_lin4",
+        "anexo5_lin1",
+        "anexo5_lin2",
+        "anexo5_lin3",
+        "anexo5_lin5",
+        "anexo5_lin6",
+        "anexo5_lin7",
+        "anexo5_lin8",
+        "anexo5_lin9",
+        "anexo5_lin10",
+        "anexo5_lin11",
+        "art23_cpt"
       ],
-      "trecho": "O não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas na Lei Federal nº 9.605, de 12 de fevereiro de 1998 e no Decreto Federal nº 6.514, de 22 de julho de 2008."
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O processo exige o documento ou informação previsto no ANEXO2 da instrucao-normativa-iat-16-2025.",
-      "exige": "O ANEXO2 da instrucao-normativa-iat-16-2025 deve ser apresentado conforme o termo de referência do anexo.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "complementar",
-      "depende_de": [],
-      "dispositivos": [
-        "anexo2_lin1"
-      ],
-      "trecho": "O protocolo de apresentação de projetos de Compensação Ambiental deverá ser instruído na ordem abaixo, contendo os documentos previstos. Modelo de Requerimento de Compensação Ambiental (campos em branco não transcritos)."
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O processo exige o documento ou informação previsto no ANEXO5 da instrucao-normativa-iat-16-2025.",
-      "exige": "O ANEXO5 da instrucao-normativa-iat-16-2025 deve ser apresentado conforme o termo de referência do anexo.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "complementar",
-      "depende_de": [],
-      "dispositivos": [
-        "anexo5_lin1"
-      ],
-      "trecho": "Requisitos mínimos para apresentação de Relatório de Monitoramento e/ou relatório final"
+      "trecho": "• Encaminhar a ART do (s) profissional (is) responsável (is) pela execução do serviço junto com o Relatório Fotográfico de Implantação do Projeto (180 dias a contar da data de assinatura do TC)."
     }
   ],
   "nao_se_aplica": [
-    "Fora do âmbito da IN IAT 16-2025: o caso não envolve supressão da Mata Atlântica nem apresenta o sinal vegetação nativa."
+    "CASVN não substitui compensação de RL, SNUC ou reposição florestal (arts. 1º § 2º e 30).",
+    "APP/RL não contam como área de compensação, salvo doação em UC estadual de domínio público pendente de regularização (art. 12).",
+    "Área realocada por interferência em RL/CASVN anterior não conta para nova compensação (art. 26).",
+    "Impossibilidade de compra inicial não permite adiar projeto indistintamente: art. 15 restringe à infraestrutura viária linear do Poder Público, com justificativa."
   ],
   "relacoes": [],
   "artigos_sem_efeito_no_caso": [
+    "art3",
+    "art4",
+    "art4-a",
+    "art22",
     "art33"
   ],
-  "duvidas": []
+  "duvidas": [
+    "Tabela 1 do art. 6º está desestruturada na transcrição e perdeu células; não usar os números isolados para calcular, verificar tabela oficial integral antes de concluir proporção.",
+    "Art. 4º aparece primeiro como continuação do art. 2º V e depois como art. 4º de objetivos (ID art4-a); não tratar a primeira heading como dispositivo autônomo.",
+    "Art. 1º §§ 1º/2º e art. 2º X têm referências quebradas em itens 11/12; art. 25 cita Decreto 6.541/2008, ao passo que art. 32 cita 6.514/2008. Confirmar na publicação, sem alterar normas nesta tarefa.",
+    "Fase específica de AF não consta no esquema de fases da ficha."
+  ]
 }

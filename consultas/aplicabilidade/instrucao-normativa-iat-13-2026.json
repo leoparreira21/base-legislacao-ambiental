@@ -4,459 +4,617 @@
   "norma_sha256": "8973c83b54713547efd3d9903e89486f1714556f9c8c7e55ccccffb265a712d1",
   "data_leitura": "2026-12-30",
   "papel": "procedimento",
-  "resumo": "Regula o licenciamento de estações comerciais emissoras de campos eletromagnéticos para telecomunicações no Paraná, com enquadramento, documentos, supressão de vegetação e modalidades de licença.",
+  "resumo": "Estações comerciais de telecomunicações regulamentadas pela ANATEL (9 kHz a 300 GHz) no Paraná: DLAM só com todos os critérios locacionais e ausência de supressão; LAS quando critério falha; LASR para regularização. Exige documentação específica, laudos radiométricos, regularidade ANATEL, PCAS/RCA e automonitoramento conforme a modalidade.",
   "territorio": "Paraná",
   "atividades": [
     "estação emissora de campos eletromagnéticos",
     "telecomunicações"
   ],
   "sinais": [
-    "torre ou estação",
-    "pedido de DLAM, LAS ou LASR",
-    "supressão de vegetação"
+    "torre de telecomunicações comercial",
+    "faixa 9 kHz–300 GHz",
+    "vegetação nativa a suprimir",
+    "APP, UC, RL, terra indígena/quilombola, comunidade tradicional",
+    "zona de amortecimento ou distância de UC sem ZA",
+    "licença ANATEL, laudo radiométrico",
+    "LAS vigente ou estação operando sem licença"
   ],
   "aplicacoes": [
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 1: Estabelecer critérios e procedimentos para o Licenciamento Ambiental de Estações Emissoras de Campos Eletromagnéticos no território do Estado do Paraná.",
-      "exige": "Na IN IAT 13/2026, o art. 1 determina: Estabelecer critérios e procedimentos para o Licenciamento Ambiental de Estações Emissoras de Campos Eletromagnéticos no território do Estado do Paraná.",
+      "quando": "Estação comercial emissora de campo eletromagnético para telecomunicações regulamentada pela ANATEL, frequência 9 kHz a 300 GHz no PR",
+      "exige": "Aplicar procedimentos desta IN, inclusive se localizada em área protegida ou sua ZA.",
       "fase": [
         "LP",
         "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "complementar",
+      "depende_de": [
+        "Atividade comercial de telecomunicações, faixa de frequência, localização"
+      ],
       "dispositivos": [
-        "art1",
+        "art2_cpt",
         "art1_cpt"
       ],
-      "trecho": "Estabelecer critérios e procedimentos para o Licenciamento Ambiental de Estações Emissoras de Campos Eletromagnéticos no território do Estado do Paraná."
+      "trecho": "Esta Instrução Normativa se aplica às Estações Comerciais Emissoras de Campos Eletromagnéticos utilizadas para sistemas de telecomunicações dos serviços regulamentados pela ANATEL (Agência Nacional de Telecomunicações), que fazem uso do espectro eletromagnético na faixa de frequência de 9 kHz (nove quilohertz) a 300 GHz (trezentos gigahertz), abrangendo aquelas situadas em áreas legalmente protegidas e em suas respectivas zonas de amortecimento, em todo o território do Estado do Paraná."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O empreendimento é estação comercial emissora de campos eletromagnéticos para telecomunicações.",
-      "exige": "Esta Instrução Normativa se aplica às Estações Comerciais Emissoras de Campos Eletromagnéticos utilizadas para sistemas de telecomunicações dos serviços regulamentados pela ANATEL (Agência Nacional de Telecomunicações), que fazem uso do espectro eletromagnético na faixa de frequência de 9 kHz (nove quilohertz) a 300 GHz (trezent",
+      "quando": "Estação comercial pleiteia DLAM: sem supressão nativa, fora de áreas protegidas/frágeis, terras indígenas/quilombolas/tradicionais, fora de ZA e do entorno até 2.000 m de UC sem ZA definida",
+      "exige": "DLAM somente se todos os critérios forem atendidos; exceção do inciso II apenas para áreas urbanas/rurais consolidadas de APA. Sem prejuízo de licenciamento municipal.",
       "fase": [
         "LP",
         "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
       "peso": "decisivo",
-      "depende_de": [],
-      "dispositivos": [
-        "art2",
-        "art2_cpt"
+      "depende_de": [
+        "Supressão, delimitação de áreas protegidas/comunidades, consolidação em APA, distância da UC, existência e limite de ZA"
       ],
-      "trecho": "Esta Instrução Normativa se aplica às Estações Comerciais Emissoras de Campos Eletromagnéticos utilizadas para sistemas de telecomunicações dos serviços regulamentados pela ANATEL (Agência Nacional de Telecomunicações), "
+      "dispositivos": [
+        "art5_cpt_inc1",
+        "art5_cpt_inc2",
+        "art5_cpt_inc3",
+        "art5_cpt_inc4",
+        "art5_cpt_inc5",
+        "art5_par1",
+        "art3_cpt",
+        "art3_cpt_inc1",
+        "art3_cpt_inc1_alia",
+        "art3_cpt_inc1_alib",
+        "art3_cpt_inc1_alic",
+        "art3_cpt_inc1_alid",
+        "art3_cpt_inc1_alie",
+        "art3_cpt_inc1_alif",
+        "art3_cpt_inc2",
+        "art3_cpt_inc2_alia",
+        "art3_cpt_inc2_alib",
+        "art3_cpt_inc2_alic",
+        "art3_cpt_inc2_alid",
+        "art3_cpt_inc2_alie",
+        "art3_cpt_inc2_alif",
+        "art3_cpt_inc2_alig",
+        "art3_cpt_inc3",
+        "art3_cpt_inc4",
+        "art3_cpt_inc5",
+        "art3_cpt_inc6",
+        "art3_cpt_inc7",
+        "art4_cpt_inc1"
+      ],
+      "trecho": "não haver supressão de vegetação nativa;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 3: Para os efeitos desta Instrução Normativa consideram-se áreas legalmente protegidas, para fins desta Instrução Normativa:",
-      "exige": "Na IN IAT 13/2026, o art. 3 determina: Para os efeitos desta Instrução Normativa consideram-se áreas legalmente protegidas, para fins desta Instrução Normativa:",
+      "quando": "Estação deixa de cumprir ao menos um critério do art. 5º",
+      "exige": "Enquadrar em LAS, que avalia localização, concepção e condicionantes e autoriza instalação/operação conforme aprovado.",
       "fase": [
         "LP",
         "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art3",
-        "art3_cpt"
-      ],
-      "trecho": "Para os efeitos desta Instrução Normativa consideram-se áreas legalmente protegidas, para fins desta Instrução Normativa:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 4: O órgão licenciador, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de empreendimentos de Estações Emissoras de Campos Eletro",
-      "exige": "Na IN IAT 13/2026, o art. 4 determina: O órgão licenciador, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de empreendimentos de Estações Emissoras de Campos Eletromagnéticos, os seguintes atos administrativos:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art4",
-        "art4_cpt"
-      ],
-      "trecho": "O órgão licenciador, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de empreendimentos de Estações Emissoras de Campos Eletromagnéticos, os seguintes atos administra"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "A estação atende aos critérios de porte, localização e características do art. 5º.",
-      "exige": "Para fins de licenciamento ambiental de empreendimentos de Estações Emissoras de Campos Eletromagnéticos, nos termos desta Instrução Normativa, o enquadramento na modalidade de Dispensa de Licenciamento Ambiental (DLAM) deverá atender a todos os critérios estabelecidos a seguir:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
       "peso": "decisivo",
-      "depende_de": [],
-      "dispositivos": [
-        "art5",
-        "art5_cpt"
+      "depende_de": [
+        "Qual critério de DLAM não atendido"
       ],
-      "trecho": "Para fins de licenciamento ambiental de empreendimentos de Estações Emissoras de Campos Eletromagnéticos, nos termos desta Instrução Normativa, o enquadramento na modalidade de Dispensa de Licenciamento Ambiental (DLAM) "
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "A estação não se enquadra em nenhum critério do art. 5º.",
-      "exige": "O empreendimento que não se enquadrar em um dos critérios estabelecidos no artigo 5º implicará o enquadramento da atividade na modalidade de Licenciamento Ambiental Simplificado - LAS.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "decisivo",
-      "depende_de": [],
       "dispositivos": [
-        "art6",
-        "art6_cpt"
+        "art6_cpt",
+        "art4_cpt_inc2"
       ],
       "trecho": "O empreendimento que não se enquadrar em um dos critérios estabelecidos no artigo 5º implicará o enquadramento da atividade na modalidade de Licenciamento Ambiental Simplificado - LAS."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 7: Os empreendimentos anteriormente enquadrados como dispensados de licenciamento ambiental, em desacordo com o art. 4º desta Instrução Normativa, deverão ser regularizados por meio d",
-      "exige": "Na IN IAT 13/2026, o art. 7 determina: Os empreendimentos anteriormente enquadrados como dispensados de licenciamento ambiental, em desacordo com o art. 4º desta Instrução Normativa, deverão ser regularizados por meio de Licença Ambiental Simplificada de Regularização (LASR), quando do término da validade da Declaraçã",
+      "quando": "Estação enquadrada em LAS operando sem licenciamento, inclusive anteriormente dispensada em desacordo com art. 4º",
+      "exige": "LASR para regularizar a operação; para anteriormente dispensada em desacordo, regularizar ao término da DLAE.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art7",
-        "art7_cpt"
-      ],
-      "trecho": "Os empreendimentos anteriormente enquadrados como dispensados de licenciamento ambiental, em desacordo com o art. 4º desta Instrução Normativa, deverão ser regularizados por meio de Licença Ambiental Simplificada de Regu"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 8: Os requerimentos para a Declaração de Dispensa de Licenciamento Ambiental – DLAM deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista aba",
-      "exige": "Na IN IAT 13/2026, o art. 8 determina: Os requerimentos para a Declaração de Dispensa de Licenciamento Ambiental – DLAM deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art8",
-        "art8_cpt"
-      ],
-      "trecho": "Os requerimentos para a Declaração de Dispensa de Licenciamento Ambiental – DLAM deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 9: Os requerimentos de Licença Ambiental Simplificada – LAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 13/2026, o art. 9 determina: Os requerimentos de Licença Ambiental Simplificada – LAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art9",
-        "art9_cpt"
-      ],
-      "trecho": "Os requerimentos de Licença Ambiental Simplificada – LAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
-    },
-    {
-      "aspecto": "app_vegetacao",
-      "quando": "A implantação exige corte ou supressão de vegetação nativa.",
-      "exige": "Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.",
-      "fase": [
-        "LP",
-        "LI",
         "LO",
         "renovacao",
         "fiscalizacao"
       ],
       "peso": "decisivo",
-      "depende_de": [],
-      "dispositivos": [
-        "art10",
-        "art10_cpt"
+      "depende_de": [
+        "Operação, licenciamento anterior e validade da DLAE"
       ],
-      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emi"
+      "dispositivos": [
+        "art4_cpt_inc3",
+        "art7_cpt"
+      ],
+      "trecho": "Licença Ambiental Simplificada de Regularização – LASR: concedida para empreendimentos e/ou atividades enquadrados como LAS e que estejam operando sem o devido licenciamento ambiental, atestando a viabilidade ambiental e estabelecendo os requisitos básicos e condicionantes a serem atendidos, bem como autoriza sua operação de acordo com as especificações constantes dos requerimentos, planos, programas e/ou projetos aprovados, incluindo as medidas de controle ambiental e demais condicionantes determinadas pelo órgão licenciador competente."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 11: s requerimentos para renovação de Licença Ambiental Simplificada – RLAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 13/2026, o art. 11 determina: s requerimentos para renovação de Licença Ambiental Simplificada – RLAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "quando": "Requerimento de DLAM de estação emissora no sistema IAT",
+      "exige": "Identificação PF/PJ/representante legal (RG/CPF, CNPJ/contrato/estatuto, procuração reconhecida/digital conforme caso), declarações de inexistência de embargo e veracidade, dominialidade de até 90 dias/contrato locação ou arrendamento, SERFLOR quando aplicável, laudo radiométrico dentro dos limites ANATEL, CAR se rural e licença de funcionamento ANATEL.",
       "fase": [
         "LP",
         "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Modalidade DLAM, tipo de interessado, imóvel rural/locado, SERFLOR aplicável"
+      ],
+      "dispositivos": [
+        "art8_cpt_inc7",
+        "art8_cpt",
+        "art8_cpt_inc1",
+        "art8_cpt_inc1_alia",
+        "art8_cpt_inc1_item1",
+        "art8_cpt_inc1_item2",
+        "art8_cpt_inc1_alib",
+        "art8_cpt_inc1_item1-a",
+        "art8_cpt_inc1_item2-a",
+        "art8_cpt_inc1_alic",
+        "art8_cpt_inc1_item1-b",
+        "art8_cpt_inc1_item2-b",
+        "art8_cpt_inc1_item3",
+        "art8_cpt_inc2",
+        "art8_cpt_inc3",
+        "art8_cpt_inc4",
+        "art8_cpt_inc6",
+        "art8_cpt_inc8",
+        "art8_cpt_inc9"
+      ],
+      "trecho": "laudo radiométrico, atestando a radiação eletromagnética dentro dos limites de segurança estabelecidos pela Agência Nacional de Telecomunicações - ANATEL;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Requerimento de LAS de estação emissora no sistema IAT",
+      "exige": "Identificação e representação; declarações Anexos I/II; dominialidade até 90 dias/locação/arrendamento; CTF; outorga ANATEL; KMZ SIRGAS2000 UTM perímetro e mancha, APP/áreas verdes se houver; anuência proprietário se terceiro; PCAS Anexo IV, memorial, projeto executivo, laudo radiométrico teórico, manifestação intervenientes e terraplanagem quando aplicáveis, CAR rural, extrato DIOE e taxas/publicação.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Tipo de requerente, imóvel rural/terceiros, intervenientes, terraplanagem"
+      ],
+      "dispositivos": [
+        "art9_cpt_inc9",
+        "art9_cpt",
+        "art9_cpt_inc1",
+        "art9_cpt_inc1_alia",
+        "art9_cpt_inc1_item1",
+        "art9_cpt_inc1_item2",
+        "art9_cpt_inc1_alib",
+        "art9_cpt_inc1_item1-a",
+        "art9_cpt_inc1_item2-a",
+        "art9_cpt_inc1_alic",
+        "art9_cpt_inc1_item1-b",
+        "art9_cpt_inc1_item2-b",
+        "art9_cpt_inc1_item3",
+        "art9_cpt_inc2",
+        "art9_cpt_inc3",
+        "art9_cpt_inc4",
+        "art9_cpt_inc5",
+        "art9_cpt_inc6",
+        "art9_cpt_inc7",
+        "art9_cpt_inc8",
+        "art9_cpt_inc10",
+        "art9_cpt_inc11",
+        "art9_cpt_inc12",
+        "art9_cpt_inc13",
+        "art9_cpt_inc14",
+        "art9_cpt_inc16",
+        "art9_cpt_inc17"
+      ],
+      "trecho": "Plano de Controle Ambiental Simplificado – PCAS, conforme diretrizes do ANEXO IV; memorial descritivo do empreendimento e a descrição das intervenções necessárias;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "LAS de estação emissora com corte/supressão de vegetação nativa necessário",
+      "exige": "Emitir LAS somente acompanhada de Autorização Florestal e AA referente à fauna, incorporando respectivas condicionantes.",
+      "fase": [
+        "LI"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Necessidade de corte/supressão nativa"
+      ],
+      "dispositivos": [
+        "art10_cpt",
+        "art10_par_unico"
+      ],
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Renovação de LAS de estação emissora (RLAS)",
+      "exige": "Cópia LAS e prova publicação recebimento; relatório de condicionantes; certidão regularidade CTF/APP; automonitoramento Anexo VI; laudo radiométrico dentro limites ANATEL; declaração sem embargo; licença funcionamento ANATEL; extrato concessão anterior DIOE; taxa e publicação de renovação.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Licença anterior e cumprimento de condicionantes"
+      ],
+      "dispositivos": [
+        "art11_cpt_inc2",
+        "art11_cpt",
+        "art11_cpt_inc1",
+        "art11_cpt_inc3",
+        "art11_cpt_inc4",
+        "art11_cpt_inc5",
+        "art11_cpt_inc6",
+        "art11_cpt_inc7",
+        "art11_cpt_inc8",
+        "art11_cpt_inc9"
+      ],
+      "trecho": "relatório de atendimento das condicionantes da Licença vigente;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Requerimento de LASR de estação em operação",
+      "exige": "Identificação; regularidade CTF/APP e dominialidade até 90 dias/contrato quando couber; SICAR rural; declaração sem embargo; mapa atualizado das estruturas, recursos hídricos, APP/áreas protegidas, vegetação, acessos, referências; RCA Anexo V; laudo radiométrico, memorial, projeto executivo, ARTs, licença funcionamento ANATEL, extrato DIOE e taxas.",
+      "fase": [
+        "LO",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Operação, dominalidade, CAR rural, documentos e estudos"
+      ],
+      "dispositivos": [
+        "art12_cpt_inc7",
+        "art12_cpt",
+        "art12_cpt_inc1",
+        "art12_cpt_inc1_alia",
+        "art12_cpt_inc1_item1",
+        "art12_cpt_inc1_item2",
+        "art12_cpt_inc1_alib",
+        "art12_cpt_inc1_item1-a",
+        "art12_cpt_inc1_item2-a",
+        "art12_cpt_inc1_alic",
+        "art12_cpt_inc1_item1-b",
+        "art12_cpt_inc1_item2-b",
+        "art12_cpt_inc1_item3",
+        "art12_cpt_inc2",
+        "art12_cpt_inc3",
+        "art12_cpt_inc4",
+        "art12_cpt_inc5",
+        "art12_cpt_inc6",
+        "art12_cpt_inc6_alia",
+        "art12_cpt_inc6_alib",
+        "art12_cpt_inc6_alic",
+        "art12_cpt_inc6_alid",
+        "art12_cpt_inc6_alie",
+        "art12_cpt_inc6_alif",
+        "art12_cpt_inc8",
+        "art12_cpt_inc9",
+        "art12_cpt_inc10",
+        "art12_cpt_inc11",
+        "art12_cpt_inc12",
+        "art12_cpt_inc13",
+        "art12_cpt_inc14"
+      ],
+      "trecho": "Relatório de conformidade ambiental, conforme diretrizes (ANEXO V);"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Definição de prazo para DLAM, LAS ou LASR de estação emissora",
+      "exige": "DLAM e LAS até 10 anos, renováveis a critério técnico; LASR primeira licença 2 anos, renovável por no máximo 10 anos a critério do órgão.",
+      "fase": [
         "LO",
         "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art11",
-        "art11_cpt"
+      "depende_de": [
+        "Modalidade e se primeira LASR"
       ],
-      "trecho": "s requerimentos para renovação de Licença Ambiental Simplificada – RLAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+      "dispositivos": [
+        "art13_cpt_inc1",
+        "art13_cpt_inc2",
+        "art13_cpt_inc3"
+      ],
+      "trecho": "o prazo de validade da Dispensa de Licenciamento Ambiental – DLAM, será de até 10 (dez) anos, podendo ser renovada a critério técnico do órgão ambiental;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 12: s requerimentos para Licença Ambiental Simplificada de Regularização – LASR deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo, ",
-      "exige": "Na IN IAT 13/2026, o art. 12 determina: s requerimentos para Licença Ambiental Simplificada de Regularização – LASR deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo, aplicando-se aos empreendimentos em operação:",
+      "quando": "Estação comercial de campos eletromagnéticos regulamentada pela ANATEL",
+      "exige": "Observar Lei 13.116/2015 e Lei 11.934/2009 ou substitutas.",
       "fase": [
         "LP",
         "LI",
         "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
       ],
       "peso": "importante",
       "depende_de": [],
       "dispositivos": [
-        "art12",
-        "art12_cpt"
-      ],
-      "trecho": "s requerimentos para Licença Ambiental Simplificada de Regularização – LASR deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo, aplicando-se aos empreendimentos em oper"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 13: órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando–os no respectivo documento, levando em consideração o",
-      "exige": "Na IN IAT 13/2026, o art. 13 determina: órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando–os no respectivo documento, levando em consideração os seguintes aspectos:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art13",
-        "art13_cpt"
-      ],
-      "trecho": "órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando–os no respectivo documento, levando em consideração os seguintes aspectos:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 14: s empreendimentos de Estações Comerciais Emissoras de Campos Eletromagnéticos deverão observar o disposto na Lei Federal nº 13.116/2015, ou outra que venha a substituí-la.",
-      "exige": "Na IN IAT 13/2026, o art. 14 determina: s empreendimentos de Estações Comerciais Emissoras de Campos Eletromagnéticos deverão observar o disposto na Lei Federal nº 13.116/2015, ou outra que venha a substituí-la.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art14",
-        "art14_cpt"
+        "art14_cpt",
+        "art15_cpt"
       ],
       "trecho": "s empreendimentos de Estações Comerciais Emissoras de Campos Eletromagnéticos deverão observar o disposto na Lei Federal nº 13.116/2015, ou outra que venha a substituí-la."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 15: Deverá ser atendido o disposto na Lei Federal nº 11.934/2009, ou outra que venha a substituí-la.",
-      "exige": "Na IN IAT 13/2026, o art. 15 determina: Deverá ser atendido o disposto na Lei Federal nº 11.934/2009, ou outra que venha a substituí-la.",
+      "quando": "Análise do licenciamento de estação emissora requer informações não constantes dos documentos",
+      "exige": "Órgão pode solicitar documentos/informações complementares do requerente ou instituições.",
       "fase": [
         "LP",
         "LI",
         "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "complementar",
+      "depende_de": [
+        "Necessidade manifestada pelo órgão"
+      ],
       "dispositivos": [
-        "art15",
-        "art15_cpt"
-      ],
-      "trecho": "Deverá ser atendido o disposto na Lei Federal nº 11.934/2009, ou outra que venha a substituí-la."
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 16: órgão ambiental competente poderá solicitar outros documentos e/ou informações complementares do requerente ou de outras instituições envolvidas no licenciamento ambiental em quest",
-      "exige": "Na IN IAT 13/2026, o art. 16 determina: órgão ambiental competente poderá solicitar outros documentos e/ou informações complementares do requerente ou de outras instituições envolvidas no licenciamento ambiental em questão, caso haja necessidade.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art16",
         "art16_cpt"
       ],
       "trecho": "órgão ambiental competente poderá solicitar outros documentos e/ou informações complementares do requerente ou de outras instituições envolvidas no licenciamento ambiental em questão, caso haja necessidade."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 17: Constatada na análise do requerimento, a existência de demanda judicial envolvendo o imóvel, proprietário ou empreendimento, o escritório regional do Instituto Água e Terra poderá ",
-      "exige": "Na IN IAT 13/2026, o art. 17 determina: Constatada na análise do requerimento, a existência de demanda judicial envolvendo o imóvel, proprietário ou empreendimento, o escritório regional do Instituto Água e Terra poderá solicitar certidão explicativa judicial (de objeto e pé) e submeter à manifestação jurídica do órgão",
+      "quando": "Demanda judicial envolvendo imóvel, proprietário ou empreendimento identificada na análise",
+      "exige": "Escritório regional pode solicitar certidão judicial de objeto e pé e submeter à manifestação jurídica antes da decisão administrativa.",
       "fase": [
         "LP",
         "LI",
         "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Existência da demanda judicial"
+      ],
       "dispositivos": [
-        "art17",
         "art17_cpt"
       ],
-      "trecho": "Constatada na análise do requerimento, a existência de demanda judicial envolvendo o imóvel, proprietário ou empreendimento, o escritório regional do Instituto Água e Terra poderá solicitar certidão explicativa judicial "
+      "trecho": "Constatada na análise do requerimento, a existência de demanda judicial envolvendo o imóvel, proprietário ou empreendimento, o escritório regional do Instituto Água e Terra poderá solicitar certidão explicativa judicial (de objeto e pé) e submeter à manifestação jurídica do órgão ambiental, antes da emissão da decisão administrativa;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 18: A decisão administrativa sobre a eventual suspensão do licenciamento, em decorrência de existência de pendência judicial envolvendo o requerente, o empreendimento ou o imóvel será ",
-      "exige": "Na IN IAT 13/2026, o art. 18 determina: A decisão administrativa sobre a eventual suspensão do licenciamento, em decorrência de existência de pendência judicial envolvendo o requerente, o empreendimento ou o imóvel será precedida de manifestação jurídica do órgão ambiental competente.",
+      "quando": "Eventual suspensão do licenciamento por pendência judicial envolvendo requerente, empreendimento ou imóvel",
+      "exige": "Decisão precedida de manifestação jurídica do órgão competente.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "renovacao",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Pendência judicial e proposta de suspensão"
+      ],
       "dispositivos": [
-        "art18",
         "art18_cpt"
       ],
-      "trecho": "A decisão administrativa sobre a eventual suspensão do licenciamento, em decorrência de existência de pendência judicial envolvendo o requerente, o empreendimento ou o imóvel será precedida de manifestação jurídica do ór"
+      "trecho": "A decisão administrativa sobre a eventual suspensão do licenciamento, em decorrência de existência de pendência judicial envolvendo o requerente, o empreendimento ou o imóvel será precedida de manifestação jurídica do órgão ambiental competente."
     },
     {
       "aspecto": "infracoes_sancoes",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 19: não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais n.º 6.938, de 31 de agosto de1981,",
-      "exige": "Na IN IAT 13/2026, o art. 19 determina: não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais n.º 6.938, de 31 de agosto de1981,",
+      "quando": "Descumprimento desta IN por empreendimento de estação emissora",
+      "exige": "Sanções conforme Lei 6.938/1981, Lei 9.605/1998, Decreto 6.514/2008 e demais pertinentes; reparar dano ambiental independentemente.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [],
       "dispositivos": [
-        "art19",
-        "art19_cpt"
+        "art19_cpt",
+        "art19_cpt_alin"
       ],
       "trecho": "não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais n.º 6.938, de 31 de agosto de1981,"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 20: s casos omissos ou situações não previstas nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as ca",
-      "exige": "Na IN IAT 13/2026, o art. 20 determina: s casos omissos ou situações não previstas nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares de cada empreendimento.",
+      "quando": "Caso de estação omitido ou não previsto na IN",
+      "exige": "Encaminhar análise ao IAT para enquadramento conforme características particulares e legislação vigente.",
       "fase": [
         "LP",
         "LI",
+        "LO"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "art20_cpt"
+      ],
+      "trecho": "s casos omissos ou situações não previstas nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares de cada empreendimento."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "LAS exige PCAS de estação emissora conforme Anexo IV",
+      "exige": "Técnico habilitado e ART; caracterização, localização/planta e imagem aérea com poligonal/coordenadas, mínimo 10 fotografias georreferenciadas; legislação, características, distâncias de segurança, ADA, diagnóstico físico/biótico/socioeconômico; impactos de implantação/operação (inclusive emissão eletromagnética, baterias), medidas de controle, programas e cronograma.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Requerimento LAS e PCAS"
+      ],
+      "dispositivos": [
+        "anexo4_lin1",
+        "anexo4_lin14",
+        "anexo4_lin2",
+        "anexo4_lin3",
+        "anexo4_lin4",
+        "anexo4_lin5",
+        "anexo4_lin6",
+        "anexo4_lin7",
+        "anexo4_lin8",
+        "anexo4_lin9",
+        "anexo4_lin10",
+        "anexo4_lin11",
+        "anexo4_lin12",
+        "anexo4_lin13",
+        "anexo4_lin15",
+        "anexo4_lin16",
+        "anexo4_lin17",
+        "anexo4_lin18",
+        "anexo4_lin19",
+        "anexo4_lin20",
+        "anexo4_lin21",
+        "anexo4_lin22",
+        "anexo4_lin23",
+        "anexo4_lin24",
+        "anexo4_lin25",
+        "anexo4_lin26",
+        "anexo4_lin27",
+        "anexo4_lin28",
+        "anexo4_lin29",
+        "anexo4_lin30",
+        "anexo4_lin31",
+        "anexo4_lin32",
+        "anexo4_lin33",
+        "anexo4_lin34",
+        "anexo4_lin35",
+        "anexo4_lin36",
+        "anexo4_lin37",
+        "anexo4_lin38",
+        "anexo4_lin39",
+        "anexo4_lin40",
+        "anexo4_lin41",
+        "anexo4_lin42",
+        "anexo4_lin43",
+        "anexo4_lin44",
+        "anexo4_lin45",
+        "anexo4_lin46",
+        "anexo4_lin47",
+        "anexo4_lin48",
+        "art9_cpt_inc9"
+      ],
+      "trecho": "AMBIENTAL SIMPLIFICADO - PCAS O Plano de Controle Ambiental Simplificado – PCAS deverá ser elaborado por técnico habilitado e apresentado acompanhado da respectiva Anotação de Responsabilidade Técnica – ART, conforme as diretrizes listadas a seguir."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "LASR exige RCA de estação emissora conforme Anexo V",
+      "exige": "Técnico habilitado/ART; fotos com data/coordenadas; mapas UTM SIRGAS2000 e vetores SHP/KMZ/KML, identificação, caracterização, ADA/AID, diagnóstico, passivos geolocalizados (contaminação, erosão, APP suprimida, propriedades), impactos, plano de regularização quando couber. Impedimento/limitação/discordância do TR deve ser justificado por ofício em 30 dias do recebimento.",
+      "fase": [
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art20",
-        "art20_cpt"
+      "depende_de": [
+        "Requerimento LASR e data de recebimento do TR"
       ],
-      "trecho": "s casos omissos ou situações não previstas nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares de cada empre"
+      "dispositivos": [
+        "anexo5_lin1",
+        "anexo5_lin58",
+        "anexo5_lin2",
+        "anexo5_lin3",
+        "anexo5_lin4",
+        "anexo5_lin5",
+        "anexo5_lin6",
+        "anexo5_lin7",
+        "anexo5_lin8",
+        "anexo5_lin9",
+        "anexo5_lin10",
+        "anexo5_lin11",
+        "anexo5_lin12",
+        "anexo5_lin13",
+        "anexo5_lin14",
+        "anexo5_lin15",
+        "anexo5_lin16",
+        "anexo5_lin17",
+        "anexo5_lin18",
+        "anexo5_lin19",
+        "anexo5_lin20",
+        "anexo5_lin21",
+        "anexo5_lin22",
+        "anexo5_lin23",
+        "anexo5_lin24",
+        "anexo5_lin25",
+        "anexo5_lin26",
+        "anexo5_lin27",
+        "anexo5_lin28",
+        "anexo5_lin29",
+        "anexo5_lin30",
+        "anexo5_lin31",
+        "anexo5_lin32",
+        "anexo5_lin33",
+        "anexo5_lin34",
+        "anexo5_lin35",
+        "anexo5_lin36",
+        "anexo5_lin37",
+        "anexo5_lin38",
+        "anexo5_lin39",
+        "anexo5_lin40",
+        "anexo5_lin41",
+        "anexo5_lin42",
+        "anexo5_lin43",
+        "anexo5_lin44",
+        "anexo5_lin45",
+        "anexo5_lin46",
+        "anexo5_lin47",
+        "anexo5_lin48",
+        "anexo5_lin49",
+        "anexo5_lin50",
+        "anexo5_lin51",
+        "anexo5_lin52",
+        "anexo5_lin53",
+        "anexo5_lin54",
+        "anexo5_lin55",
+        "anexo5_lin56",
+        "anexo5_lin57",
+        "art12_cpt_inc7"
+      ],
+      "trecho": "CONFORMIDADE AMBIENTAL (RCA) O Relatório de Conformidade Ambiental (RCA) deverá ser elaborado por técnico habilitado e apresentado acompanhado da respectiva Anotação de Responsabilidade Técnica – ART, conforme as diretrizes listadas a seguir."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O processo exige o documento ou informação previsto no ANEXO4 da instrucao-normativa-iat-13-2026.",
-      "exige": "O ANEXO4 da instrucao-normativa-iat-13-2026 deve ser apresentado conforme o termo de referência do anexo.",
+      "quando": "RLAS exige relatório de automonitoramento de estação emissora (Anexo VI)",
+      "exige": "Técnico habilitado/ART; identificar processo, licença, torre/coordenadas, operadoras e estrutura, potência/frequência; campos eletromagnéticos, ruído, resíduos (classificação, armazenamento, transporte/destinação), vegetação/erosão, inspeção e segurança, ocorrências, medidas corretivas/comunicação e condicionantes anteriores.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
       ],
-      "peso": "complementar",
-      "depende_de": [],
+      "peso": "importante",
+      "depende_de": [
+        "Requerimento RLAS e dados de monitoramento"
+      ],
       "dispositivos": [
-        "anexo4_lin1"
+        "anexo6_lin1",
+        "anexo6_lin2",
+        "anexo6_lin3",
+        "anexo6_lin4",
+        "anexo6_lin5",
+        "anexo6_lin6",
+        "anexo6_lin7",
+        "anexo6_lin8",
+        "anexo6_lin9",
+        "anexo6_lin10",
+        "anexo6_lin11",
+        "anexo6_lin12",
+        "anexo6_lin13",
+        "anexo6_lin14",
+        "anexo6_lin15",
+        "anexo6_lin16",
+        "anexo6_lin17",
+        "anexo6_lin18",
+        "anexo6_lin19",
+        "anexo6_lin20",
+        "anexo6_lin21",
+        "anexo6_lin22",
+        "anexo6_lin23",
+        "anexo6_lin24",
+        "anexo6_lin25",
+        "anexo6_lin26",
+        "anexo6_lin27",
+        "anexo6_lin28",
+        "anexo6_lin29",
+        "art11_cpt_inc4"
       ],
-      "trecho": "AMBIENTAL SIMPLIFICADO - PCAS O Plano de Controle Ambiental Simplificado – PCAS deverá ser elaborado por técnico habilitado e apresentado acompanhado da respectiva Anotação de Responsabilidade Técnica – ART, conforme as "
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O processo exige o documento ou informação previsto no ANEXO5 da instrucao-normativa-iat-13-2026.",
-      "exige": "O ANEXO5 da instrucao-normativa-iat-13-2026 deve ser apresentado conforme o termo de referência do anexo.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "complementar",
-      "depende_de": [],
-      "dispositivos": [
-        "anexo5_lin1"
-      ],
-      "trecho": "CONFORMIDADE AMBIENTAL (RCA) O Relatório de Conformidade Ambiental (RCA) deverá ser elaborado por técnico habilitado e apresentado acompanhado da respectiva Anotação de Responsabilidade Técnica – ART, conforme as diretri"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O processo exige o documento ou informação previsto no ANEXO6 da instrucao-normativa-iat-13-2026.",
-      "exige": "O ANEXO6 da instrucao-normativa-iat-13-2026 deve ser apresentado conforme o termo de referência do anexo.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "complementar",
-      "depende_de": [],
-      "dispositivos": [
-        "anexo6_lin1"
-      ],
-      "trecho": "AUTOMONITORAMENTO AMBIENTAL O Relatório de Automonitoramento Ambiental deverá ser elaborado por técnico habilitado e apresentado acompanhado da respectiva Anotação de Responsabilidade Técnica – ART, conforme as diretrize"
+      "trecho": "AUTOMONITORAMENTO AMBIENTAL O Relatório de Automonitoramento Ambiental deverá ser elaborado por técnico habilitado e apresentado acompanhado da respectiva Anotação de Responsabilidade Técnica – ART, conforme as diretrizes listadas a seguir."
     }
   ],
   "nao_se_aplica": [
-    "Fora do âmbito da IN IAT 13-2026: o caso não envolve estação emissora de campos eletromagnéticos nem apresenta o sinal torre ou estação."
+    "Emissor não comercial ou fora da faixa do art. 2º não está automaticamente abrangido.",
+    "Estação em APP, ZA, ou que precisa suprimir nativa não recebe DLAM por essa via (art. 5º).",
+    "APA urbana/rural consolidada afasta apenas inciso II do art. 5º, não os outros critérios.",
+    "DLAM não elimina licenciamento municipal (art. 4º I)."
   ],
   "relacoes": [],
   "artigos_sem_efeito_no_caso": [
     "art21"
   ],
-  "duvidas": []
+  "duvidas": [
+    "Art. 3º classifica RPPN na lista de proteção integral; mantida a abrangência das áreas protegidas sem inferir classificação no SNUC.",
+    "Art. 7º remete ao art. 4º, embora critérios estejam no art. 5º; não reescrever a remissão.",
+    "A lista de fases não inclui DLAM/LAS/LASR; a modalidade escrita em cada condição prevalece.",
+    "Relatório de conformidade tem referências a vias no Anexo V; preservar como consta e confirmar adequação técnica."
+  ]
 }

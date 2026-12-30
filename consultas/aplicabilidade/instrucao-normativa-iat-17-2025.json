@@ -4,915 +4,1281 @@
   "norma_sha256": "156cac54835e11b0124cfd4acf1a339025c1cdc58ac49268a3c9949f85ba5b68",
   "data_leitura": "2026-12-30",
   "papel": "procedimento",
-  "resumo": "Regula o licenciamento de empreendimentos habitacionais de interesse social executados por companhias públicas em área urbana, incluindo esgoto, APP, Karst, mananciais, UCs e emissões.",
+  "resumo": "Empreendimento habitacional de interesse social em área urbana executado por companhia municipal ou estadual. Enquadramento conforme características/porte/localização; LAS, LP/LI, eventual LO ou regularização. Exige comprovação urbanística, saneamento, sondagem/percolação, RAP em situações específicas, controle de APP e restrições de Karst, mananciais, UCs e fontes de emissões.",
   "territorio": "Paraná",
   "atividades": [
     "habitação de interesse social",
     "parcelamento habitacional urbano"
   ],
   "sinais": [
-    "companhia pública",
-    "rede ou sistema de esgoto",
-    "APP, Karst, manancial ou UC"
+    "companhia habitacional municipal/estadual executora",
+    "HIS em área urbana",
+    "rede de esgoto disponível ou inviável",
+    "solo, declividade, alagamento, Karst",
+    "manancial/APA/UC e ZA",
+    "fonte emissora licenciada em raio de 500 m",
+    "supressão nativa e área degradada"
   ],
   "aplicacoes": [
     {
       "aspecto": "licenciamento",
-      "quando": "O empreendimento habitacional será executado por companhia municipal ou estadual em área urbana.",
-      "exige": "Estabelecer definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de empreendimentos habitacionais considerados de interesse social em área urbana, executados por companhias municipais ou estaduais.",
+      "quando": "HIS urbanas, conjunto habitacional, condomínio ou loteamento, executados por companhia municipal ou estadual",
+      "exige": "Aplicar procedimento específico desta IN, não extrapolar a empreendimentos privados ou fora de área urbana.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
+      ],
+      "peso": "complementar",
+      "depende_de": [
+        "Interesse social, área urbana e identidade do executor"
+      ],
+      "dispositivos": [
+        "art1_cpt",
+        "art2_cpt_inc3",
+        "art2_cpt_inc5",
+        "art2_cpt_inc6",
+        "art2_cpt_inc10"
+      ],
+      "trecho": "Estabelecer definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de empreendimentos habitacionais considerados de interesse social em área urbana, executados por companhias municipais ou estaduais."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Enquadramento de novo HIS público conforme finalidade, obra, localização e porte (área construída, investimento, empregados)",
+      "exige": "Verificar Anexo I para escolher LAS monofásica ou LP/LI bifásico sem necessidade de LO, ou LP/LI/LO trifásico; regularização no art. 4 IV. Anexo I não reproduzido: não concluir limiar/modalidade sem matriz oficial.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Área, investimento, empregados, características, localização, Tabela Anexo I"
+      ],
+      "dispositivos": [
+        "art5_cpt",
+        "art7_cpt",
+        "art3_cpt_inc1",
+        "art3_cpt_inc2",
+        "art3_cpt_inc3",
+        "art3_cpt_inc4",
+        "art3_cpt_inc5",
+        "art3_cpt_inc6",
+        "art3_cpt_inc7",
+        "art4_cpt",
+        "art4_cpt_inc1",
+        "art4_cpt_inc2",
+        "art4_cpt_inc2_alia",
+        "art4_cpt_inc3",
+        "art4_cpt_inc4",
+        "art4_cpt_inc4_alia",
+        "art4_cpt_inc4_alib",
+        "art4_cpt_inc4_alic"
+      ],
+      "trecho": "Para os efeitos desta Resolução, o porte de empreendimentos imobiliários será definido considerando área construída, investimento total e número de empregados, conforme o estabelecido na Lei Estadual nº 10.233, de 28 de dezembro de 1992, de acordo com a tabela do Anexo I."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Mudança de porte que implique mudar modalidade de licenciamento do HIS",
+      "exige": "Requerer novo procedimento de licenciamento.",
       "fase": [
         "LP",
         "LI",
         "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Porte anterior/novo e modalidade"
+      ],
+      "dispositivos": [
+        "art6_cpt"
+      ],
+      "trecho": "Havendo qualquer alteração nas características do porte nos empreendimentos e/ou atividades que implique na mudança da modalidade de licenciamento, deverá ser requerido novo procedimento de licenciamento ambiental pelo empreendedor."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Requerimento de LAS de HIS no SGA",
+      "exige": "Certidão municipal de conformidade urbanística/ambiental; matrícula/transcrição até 90 dias averbada urbana/expansão ou justa posse; taxas e extrato DIOE; declaração sem embargo; cartas de viabilidade energia e água/esgoto; ART; manifestação rodoviária DER/DNIT/concessionária para marginais e IPHAN quando aplicáveis. Sondagem e percolação nas aplicações específicas.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Modalidade LAS, localização, dominialidade, rodovia e patrimônio"
+      ],
+      "dispositivos": [
+        "art8_cpt_inc1",
+        "art8_cpt_inc2",
+        "art8_cpt_inc3",
+        "art8_cpt_inc4",
+        "art8_cpt_inc5",
+        "art8_cpt_inc6",
+        "art8_cpt_inc7",
+        "art8_cpt_inc10",
+        "art8_cpt_inc11",
+        "art8_cpt_inc11_alia",
+        "art8_cpt_inc11_alib"
+      ],
+      "trecho": "Certidão do Município, declarando expressamente que o local e o tipo de empreendimento ou atividade estão em conformidade com o Plano Diretor Municipal e legislação urbanística básica, ambiental, bem como que atendam às demais exigências legais e administrativas perante o município (Anexo II);"
+    },
+    {
+      "aspecto": "efluentes",
+      "quando": "Pedido LAS ou LP de HIS sem viabilidade de ligação à rede coletora de esgoto",
+      "exige": "Teste percolação NBR 17.076/2024, 1 por 6.000 m², profundidade mínima 3 m, terreno <18.000 m² mínimo 3; gráfico e coeficiente por teste, relatório RT com área/relevo/vegetação/solo/conclusão de viabilidade de fossa/sumidouro, croqui das valas. Não autoriza infiltração no Karst.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Inviabilidade de rede, área e Karst"
+      ],
+      "dispositivos": [
+        "art8_cpt_inc8_alia",
+        "art8_cpt_inc8",
+        "art8_cpt_inc8_alib",
+        "art8_cpt_inc8_alic",
+        "art8_cpt_inc8_alid",
+        "art8_cpt_inc8_alie",
+        "art10_cpt_inc12",
+        "art10_cpt_inc12_alia",
+        "art10_cpt_inc12_alib",
+        "art10_cpt_inc12_alic",
+        "art10_cpt_inc12_alid",
+        "art10_cpt_inc12_alie"
+      ],
+      "trecho": "01 (um) teste de percolação para cada 6.000 m² de terreno, com profundidade mínima de 3,00 m, conforme método de ensaio anexo;"
+    },
+    {
+      "aspecto": "solo_contaminacao",
+      "quando": "Pedido de LAS ou LP de HIS que exige sondagem à trado",
+      "exige": "NBR 9.603/2023; pelo menos 1 sondagem por 3.000 m², terreno <9.000 m² 3 sondagens; trado 0,20 m diâmetro, mínimo 3 m profundidade e distribuição uniforme; perfil, relatório, croqui, nível freático, textura/horizontes/topo rochoso, erosão/zonas úmidas/abatimentos/rochas e permeabilidade NBR 17.076/2024.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Área do terreno e caracterização geológica"
+      ],
+      "dispositivos": [
+        "art8_cpt_inc9_alia",
+        "art8_cpt_inc9",
+        "art8_cpt_inc9_alib",
+        "art8_cpt_inc9_alic",
+        "art8_cpt_inc9_alid",
+        "art8_cpt_inc9_alie",
+        "art8_cpt_inc9_alif",
+        "art8_cpt_inc9_alig",
+        "art10_cpt_inc10",
+        "art10_cpt_inc10_alia",
+        "art10_cpt_inc10_alib",
+        "art10_cpt_inc10_alic",
+        "art10_cpt_inc10_alid",
+        "art10_cpt_inc10_alie",
+        "art10_cpt_inc10_alif",
+        "art10_cpt_inc10_alig"
+      ],
+      "trecho": "deverá ser executado no mínimo 01 (uma) sondagem para cada 3.000 m² de terreno;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "HIS que necessita LP, LI e LO",
+      "exige": "Requerer licenças sucessivamente.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO"
       ],
       "peso": "decisivo",
       "depende_de": [],
       "dispositivos": [
-        "art1",
-        "art1_cpt"
-      ],
-      "trecho": "Estabelecer definições, critérios, diretrizes e procedimentos para o licenciamento ambiental de empreendimentos habitacionais considerados de interesse social em área urbana, executados por companhias municipais ou estad"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 2: Para fins desta resolução, consideram-se as seguintes definições:",
-      "exige": "Na IN IAT 17/2025, o art. 2 determina: Para fins desta resolução, consideram-se as seguintes definições:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art2",
-        "art2_cpt"
-      ],
-      "trecho": "Para fins desta resolução, consideram-se as seguintes definições:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 3: O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de empreendimentos imobiliários, os seguintes ",
-      "exige": "Na IN IAT 17/2025, o art. 3 determina: O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de empreendimentos imobiliários, os seguintes atos administrativos:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art3",
-        "art3_cpt"
-      ],
-      "trecho": "O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de empreendimentos imobiliários, os seguintes atos administrativos:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 4: Para fins desta Resolução, constituem modalidades de licenciamento ambiental:",
-      "exige": "Na IN IAT 17/2025, o art. 4 determina: Para fins desta Resolução, constituem modalidades de licenciamento ambiental:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art4",
-        "art4_cpt"
-      ],
-      "trecho": "Para fins desta Resolução, constituem modalidades de licenciamento ambiental:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 5: Para os efeitos desta Resolução, o porte de empreendimentos imobiliários será definido considerando área construída, investimento total e número de empregados, conforme o estabelec",
-      "exige": "Na IN IAT 17/2025, o art. 5 determina: Para os efeitos desta Resolução, o porte de empreendimentos imobiliários será definido considerando área construída, investimento total e número de empregados, conforme o estabelecido na Lei Estadual nº 10.233, de 28 de dezembro de 1992, de acordo com a tabela do Anexo I.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art5",
-        "art5_cpt"
-      ],
-      "trecho": "Para os efeitos desta Resolução, o porte de empreendimentos imobiliários será definido considerando área construída, investimento total e número de empregados, conforme o estabelecido na Lei Estadual nº 10.233, de 28 de "
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 6: Havendo qualquer alteração nas características do porte nos empreendimentos e/ou atividades que implique na mudança da modalidade de licenciamento, deverá ser requerido novo proced",
-      "exige": "Na IN IAT 17/2025, o art. 6 determina: Havendo qualquer alteração nas características do porte nos empreendimentos e/ou atividades que implique na mudança da modalidade de licenciamento, deverá ser requerido novo procedimento de licenciamento ambiental pelo empreendedor.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art6",
-        "art6_cpt"
-      ],
-      "trecho": "Havendo qualquer alteração nas características do porte nos empreendimentos e/ou atividades que implique na mudança da modalidade de licenciamento, deverá ser requerido novo procedimento de licenciamento ambiental pelo e"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 7: Para os efeitos desta Resolução, os empreendimentos imobiliários serão licenciados de acordo com a sua finalidade, características da obra, localização do imóvel e outros aspectos ",
-      "exige": "Na IN IAT 17/2025, o art. 7 determina: Para os efeitos desta Resolução, os empreendimentos imobiliários serão licenciados de acordo com a sua finalidade, características da obra, localização do imóvel e outros aspectos de relevância socioambiental, conforme Tabela de enquadramento (Anexo I).",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art7",
-        "art7_cpt"
-      ],
-      "trecho": "Para os efeitos desta Resolução, os empreendimentos imobiliários serão licenciados de acordo com a sua finalidade, características da obra, localização do imóvel e outros aspectos de relevância socioambiental, conforme T"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 8: Os requerimentos para Licença Ambiental Simplificada - LAS deverão ser realizados através do SGA, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 17/2025, o art. 8 determina: Os requerimentos para Licença Ambiental Simplificada - LAS deverão ser realizados através do SGA, instruídos na forma prevista abaixo:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art8",
-        "art8_cpt"
-      ],
-      "trecho": "Os requerimentos para Licença Ambiental Simplificada - LAS deverão ser realizados através do SGA, instruídos na forma prevista abaixo:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 9: Os empreendimentos que necessitarem de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente.",
-      "exige": "Na IN IAT 17/2025, o art. 9 determina: Os empreendimentos que necessitarem de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art9",
         "art9_cpt"
       ],
       "trecho": "Os empreendimentos que necessitarem de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 10: s requerimentos para Licença Prévia - LP deverão ser realizados através do SGA, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 17/2025, o art. 10 determina: s requerimentos para Licença Prévia - LP deverão ser realizados através do SGA, instruídos na forma prevista abaixo:",
+      "quando": "Requerimento LP de HIS no SGA",
+      "exige": "Certidão municipal conformidade e entorno UC municipal, matrícula/transcrição até 90 dias ou justa posse, taxas e extrato DIOE, declaração sem embargo, consulta AMEP se RM, levantamento planialtimétrico e planta preliminar com estatística/APP/áreas a manter/coordenadas UTM, cartas viabilidade energia/água/esgoto.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art10",
-        "art10_cpt"
+      "depende_de": [
+        "Imóvel, município, região metropolitana e concessionárias"
       ],
-      "trecho": "s requerimentos para Licença Prévia - LP deverão ser realizados através do SGA, instruídos na forma prevista abaixo:"
+      "dispositivos": [
+        "art10_cpt_inc1",
+        "art10_cpt_inc2",
+        "art10_cpt_inc3",
+        "art10_cpt_inc4",
+        "art10_cpt_inc5",
+        "art10_cpt_inc6",
+        "art10_cpt_inc7",
+        "art10_cpt_inc8",
+        "art10_cpt_inc9"
+      ],
+      "trecho": "Certidão do Município, declarando expressamente que o local e o tipo de empreendimento estão em conformidade com a legislação do Plano Diretor Municipal ou Lei Municipal de Uso e Ocupação do Solo Urbano, com a legislação municipal do meio ambiente, inclusive com relação ao entorno de Unidades de Conservação Municipais, e que atendem às demais exigências legais e administrativas perante o município (Anexo II);"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 11: Nos procedimentos de Licença Prévia - LP, quando necessária a supressão/corte de vegetação, deverá obrigatoriamente ser solicitada a avaliação da tipologia florestal, visando à aná",
-      "exige": "Na IN IAT 17/2025, o art. 11 determina: Nos procedimentos de Licença Prévia - LP, quando necessária a supressão/corte de vegetação, deverá obrigatoriamente ser solicitada a avaliação da tipologia florestal, visando à análise integrada do licenciamento.",
+      "quando": "LP para HIS em manancial público, Karst, APA, risco/erosão, alagadiço/inundável, suspeita contaminação, declividade ≥30%, cobertura florestal significativa ou corredor ecológico/fauna",
+      "exige": "Apresentar RAP conforme TR Anexo IV, por equipe multidisciplinar; diagnóstico, impactos, controle, mitigação e compensação.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art11",
-        "art11_cpt"
+      "depende_de": [
+        "Presença de ao menos uma hipótese locacional"
       ],
-      "trecho": "Nos procedimentos de Licença Prévia - LP, quando necessária a supressão/corte de vegetação, deverá obrigatoriamente ser solicitada a avaliação da tipologia florestal, visando à análise integrada do licenciamento."
+      "dispositivos": [
+        "art10_cpt_inc11_alig",
+        "art10_cpt_inc11",
+        "art10_cpt_inc11_alia",
+        "art10_cpt_inc11_alib",
+        "art10_cpt_inc11_alic",
+        "art10_cpt_inc11_alid",
+        "art10_cpt_inc11_alie",
+        "art10_cpt_inc11_alif",
+        "art10_cpt_inc11_alih",
+        "art10_cpt_inc11_alii",
+        "art2_cpt_inc11"
+      ],
+      "trecho": "área com declividade igual ou superior a 30%;"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "LP de HIS com captação em poço, captação superficial, canalização/travessia ou lançamento de efluente tratado",
+      "exige": "Obter anuência prévia para poço; outorga prévia para captação superficial, canalização/travessia de corpo hídrico e lançamento de efluentes tratados em corpo hídrico/galeria pluvial; galeria com efluente exige também anuência municipal. Só água pluvial é dispensada de outorga conforme regra específica.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Tipo de uso da água, canalização/travessia ou natureza/destino do lançamento"
+      ],
+      "dispositivos": [
+        "art10_cpt_inc13_alia",
+        "art10_cpt_inc13_alib",
+        "art10_cpt_inc13_alic",
+        "art10_cpt_inc13_alid"
+      ],
+      "trecho": "Anuência Prévia emitida pelo órgão competente para captação de água em poços;"
+    },
+    {
+      "aspecto": "localizacao_zoneamento",
+      "quando": "LP de HIS em área inundável, tombada, com incidência IPHAN, dentro UC federal/ZA, marginal a rodovia ou menos de 100 m do eixo estadual",
+      "exige": "Manifestação IAT saneamento/recursos hídricos com cota e recorrência de inundação; anuência/manifestação curadoria patrimônio para área tombada; IPHAN conforme norma; ICMBio no interior/ZA UC federal; DER/concessionária em marginal ou <100 m do eixo estadual.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Localização e órgãos intervenientes aplicáveis"
+      ],
+      "dispositivos": [
+        "art10_cpt_inc13_alie",
+        "art10_cpt_inc13_alif",
+        "art10_cpt_inc13_alig",
+        "art10_cpt_inc13_alih",
+        "art10_cpt_inc13_alii"
+      ],
+      "trecho": "Manifestação da Diretoria de Saneamento Ambiental e Recursos Hídricos (IAT) informando a cota de inundação e o período de recorrência, para empreendimentos localizados em áreas sujeitas a possíveis inundações/alagamentos;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "LP de HIS com necessidade de corte/supressão de vegetação",
+      "exige": "Solicitar avaliação tipologia florestal, inventário nativo TR Anexo III no procedimento, observar normas de supressão e fauna; LP somente após manifestação expressa da tipologia e viabilidade de supressão.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Supressão prevista, inventário e manifestação favorável"
+      ],
+      "dispositivos": [
+        "art11_par3",
+        "art11_cpt",
+        "art11_par1",
+        "art11_par2"
+      ],
+      "trecho": "A LP somente poderá ser emitida após manifestação expressa sobre a tipologia florestal e sua viabilidade de supressão."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 12: A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
-      "exige": "Na IN IAT 17/2025, o art. 12 determina: A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
+      "quando": "LP concedida abaixo do prazo máximo de 5 anos, prestes a vencer",
+      "exige": "Não há renovação de LP; só prorrogação se prazo máximo não concedido.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Prazo da licença prévia"
+      ],
       "dispositivos": [
-        "art12",
-        "art12_cpt"
+        "art12_cpt",
+        "art18_cpt_inc2"
       ],
       "trecho": "A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 13: s requerimentos para Licença de Instalação- LI, deverão ser realizados através do SGA, instruído na forma prevista abaixo:",
-      "exige": "Na IN IAT 17/2025, o art. 13 determina: s requerimentos para Licença de Instalação- LI, deverão ser realizados através do SGA, instruído na forma prevista abaixo:",
+      "quando": "HIS requer LI após LP no SGA",
+      "exige": "Matrícula/transcrição até 90 dias averbada ou justa posse, taxas e extratos DIOE (LP e LI), declaração sem embargo, licença anterior e atendimento, planta definitiva altimetria/UTM/APP/áreas a manter aprovada município, projetos e condicionantes LP, RDPA Anexo V se RAP na LP, ART. IAT carimba/vista planta final com nº LI/protocolo.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art13",
-        "art13_cpt"
+      "depende_de": [
+        "LP anterior e condicionantes, RAP anterior"
       ],
-      "trecho": "s requerimentos para Licença de Instalação- LI, deverão ser realizados através do SGA, instruído na forma prevista abaixo:"
+      "dispositivos": [
+        "art13_cpt_inc8",
+        "art13_cpt",
+        "art13_cpt_inc1",
+        "art13_cpt_inc2",
+        "art13_cpt_inc3",
+        "art13_cpt_inc4",
+        "art13_cpt_inc5",
+        "art13_cpt_inc6",
+        "art13_cpt_inc7",
+        "art13_cpt_inc9",
+        "art13_cpt_inc10",
+        "art13_cpt_inc11",
+        "art13_cpt_inc12",
+        "art13_cpt_inc13",
+        "art2_cpt_inc12"
+      ],
+      "trecho": "planta definitiva de implantação do empreendimento, com estatística, contendo altimetria, situação e localização, coordenadas geográficas UTM, áreas de preservação permanente e áreas de interesse a manter, aprovadas pelo município;"
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 14: Quando necessário o corte ou supressão/corte de vegetação nativa, a Licença de Instalação somente poderá ser emitida acompanhada da respectiva Autorização de corte/supressão de veg",
-      "exige": "Na IN IAT 17/2025, o art. 14 determina: Quando necessário o corte ou supressão/corte de vegetação nativa, a Licença de Instalação somente poderá ser emitida acompanhada da respectiva Autorização de corte/supressão de vegetação.",
+      "aspecto": "app_vegetacao",
+      "quando": "LI de HIS exige corte ou supressão nativa",
+      "exige": "Emitir LI somente acompanhada da Autorização de corte/supressão.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Necessidade de supressão"
+      ],
       "dispositivos": [
-        "art14",
         "art14_cpt"
       ],
       "trecho": "Quando necessário o corte ou supressão/corte de vegetação nativa, a Licença de Instalação somente poderá ser emitida acompanhada da respectiva Autorização de corte/supressão de vegetação."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O porte, localização ou características exigem estudo adicional.",
-      "exige": "Em função das características, porte e/ou localização do empreendimento habitacional de interesse social, será exigida pelo órgão ambiental licenciador a Licença de Operação.",
+      "quando": "HIS cujas características, porte ou localização justificam LO pelo órgão licenciador",
+      "exige": "Obter LO se exigida; não presumir que toda HIS é bifásica.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
       "peso": "decisivo",
-      "depende_de": [],
+      "depende_de": [
+        "Enquadramento e exigência do órgão"
+      ],
       "dispositivos": [
-        "art15",
         "art15_cpt"
       ],
       "trecho": "Em função das características, porte e/ou localização do empreendimento habitacional de interesse social, será exigida pelo órgão ambiental licenciador a Licença de Operação."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 16: s requerimentos para Licença de Operação - LO, deverão ser realizados através do SGA, instruído na forma prevista abaixo:",
-      "exige": "Na IN IAT 17/2025, o art. 16 determina: s requerimentos para Licença de Operação - LO, deverão ser realizados através do SGA, instruído na forma prevista abaixo:",
+      "quando": "HIS requer LO após LI e tem interligação à rede coletora",
+      "exige": "Taxas/extratos DIOE, declaração sem embargo, licença anterior e condicionantes, laudo vistoria da concessionária de ligação efetiva, relatório das medidas de controle da LI e ARTs.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art16",
-        "art16_cpt"
+      "depende_de": [
+        "Ligação efetiva, licença anterior e cumprimento de condicionantes"
       ],
-      "trecho": "s requerimentos para Licença de Operação - LO, deverão ser realizados através do SGA, instruído na forma prevista abaixo:"
+      "dispositivos": [
+        "art16_cpt_inc7",
+        "art16_cpt_inc1",
+        "art16_cpt_inc2",
+        "art16_cpt_inc3",
+        "art16_cpt_inc4",
+        "art16_cpt_inc5",
+        "art16_cpt_inc6",
+        "art16_cpt_inc8",
+        "art16_cpt_inc10"
+      ],
+      "trecho": "Laudo de vistoria de ligação de esgoto ou documento equivalente, emitido pela concessionária, atestando a efetiva interligação da rede interna de esgotamento sanitário do empreendimento à rede de esgoto externa;"
+    },
+    {
+      "aspecto": "outorga",
+      "quando": "LO de HIS sem rede coletora da concessionária, com efluente tratado lançado em corpo hídrico ou galeria pluvial",
+      "exige": "Apresentar Portaria de Outorga de Direito para lançamento.",
+      "fase": [
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Ausência de rede, destino do efluente"
+      ],
+      "dispositivos": [
+        "art16_cpt_inc9"
+      ],
+      "trecho": "Portaria de Outorga de Direito, emitida pelo órgão competente, para lançamento de efluentes líquidos tratados em corpo hídrico ou galeria de águas pluviais, quando não servido por rede de esgoto da concessionária;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 17: s requerimentos para Renovação de Licença de Operação - RLO, deverão ser realizados através do SGA, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 17/2025, o art. 17 determina: s requerimentos para Renovação de Licença de Operação - RLO, deverão ser realizados através do SGA, instruídos na forma prevista abaixo:",
+      "quando": "Renovação LO de HIS (RLO) no SGA",
+      "exige": "Licença anterior e relatório de condicionantes, Declaração de Carga Poluidora Portaria IAP 256/2013, taxas e extratos DIOE RLO e concessão LO, declaração de área sem embargo.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art17",
-        "art17_cpt"
+      "depende_de": [
+        "Licença anterior, condicionantes e declaração de carga"
       ],
-      "trecho": "s requerimentos para Renovação de Licença de Operação - RLO, deverão ser realizados através do SGA, instruídos na forma prevista abaixo:"
+      "dispositivos": [
+        "art17_cpt_inc3",
+        "art17_cpt",
+        "art17_cpt_inc1",
+        "art17_cpt_inc2",
+        "art17_cpt_inc4",
+        "art17_cpt_inc5",
+        "art17_cpt_inc6",
+        "art17_cpt_inc7"
+      ],
+      "trecho": "Declaração de Carga Poluidora, de acordo com o previsto na Portaria IAP nº 256/2013, de 16 de Setembro de 2013;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 18: órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração o",
-      "exige": "Na IN IAT 17/2025, o art. 18 determina: órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração os seguintes aspectos:",
+      "quando": "Fixação ou renovação/prorrogação de licença de HIS",
+      "exige": "LAS até 10 anos renovável; LI até 6 anos sem prorrogação se máximo já concedido; LO 4 a 10 anos renovável a critério do órgão. Renovação/prorrogação para não vinculados a outros empreendimentos.",
       "fase": [
-        "LP",
         "LI",
         "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art18",
-        "art18_cpt"
+      "depende_de": [
+        "Modalidade, prazo concedido e vínculo a outros empreendimentos"
       ],
-      "trecho": "órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração os seguintes aspectos:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 19: As renovações e prorrogações se aplicam aos empreendimentos que não estejam vinculados a outros empreendimentos.",
-      "exige": "Na IN IAT 17/2025, o art. 19 determina: As renovações e prorrogações se aplicam aos empreendimentos que não estejam vinculados a outros empreendimentos.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
       "dispositivos": [
-        "art19",
+        "art18_cpt_inc1",
+        "art18_cpt_inc3",
+        "art18_cpt_inc4",
         "art19_cpt"
       ],
-      "trecho": "As renovações e prorrogações se aplicam aos empreendimentos que não estejam vinculados a outros empreendimentos."
+      "trecho": "O prazo de validade da Licença Ambiental Simplificada - LAS será de até 10 (dez) anos, podendo ser renovada a critério técnico do órgão ambiental competente;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 20: A Regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser req",
-      "exige": "Na IN IAT 17/2025, o art. 20 determina: A Regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser requerida nos seguintes casos:",
+      "quando": "HIS em instalação/operação sem licença, em desacordo ou implantado antes da obrigatoriedade",
+      "exige": "Regularizar apenas se houver viabilidade locacional/técnica/jurídica; TAC para mudança/encerramento se inviável; regularização não elimina sanções/danos, TAC para reparar dano do período sem licença é condicionante obrigatória quando aplicável.",
       "fase": [
-        "LP",
         "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art20",
-        "art20_cpt"
+      "peso": "decisivo",
+      "depende_de": [
+        "Histórico da licença, viabilidade e danos"
       ],
-      "trecho": "A Regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser requerida nos seguintes casos:"
+      "dispositivos": [
+        "art20_cpt_inc1",
+        "art20_cpt_inc2",
+        "art20_cpt_inc3",
+        "art21_cpt_inc1",
+        "art21_cpt_inc2",
+        "art21_cpt_inc3",
+        "art21_cpt_inc4"
+      ],
+      "trecho": "nunca obtiveram licenciamento;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 21: Para o licenciamento de regularização devem ser adotados os critérios estabelecidos em normas específicas do órgão licenciador competente, devendo-se observar os seguintes requisit",
-      "exige": "Na IN IAT 17/2025, o art. 21 determina: Para o licenciamento de regularização devem ser adotados os critérios estabelecidos em normas específicas do órgão licenciador competente, devendo-se observar os seguintes requisitos:",
+      "quando": "LIR de HIS instalada/em instalação via SGA",
+      "exige": "Matrícula até 90 dias/justa posse, certidão municipal, taxas e extrato DIOE, declaração sem embargo, KMZ SIRGAS2000 UTM imóvel/mancha/APP/verdes, projetos as built implantação e drenagem, prova de rede água/esgoto, PRAD se houver, outorga poço/canalização/efluente tratado, ART; IAT carimba/vista planta com nº LIR/protocolo.",
       "fase": [
-        "LP",
         "LI",
-        "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Empreendimento instalado/em instalação, intervenções e outorgas"
+      ],
       "dispositivos": [
-        "art21",
-        "art21_cpt"
-      ],
-      "trecho": "Para o licenciamento de regularização devem ser adotados os critérios estabelecidos em normas específicas do órgão licenciador competente, devendo-se observar os seguintes requisitos:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 22: s requerimentos para Licença de Instalação de Regularização - LIR, deverão ser realizados através do SGA, instruídos na forma prevista abaixo, e se aplicam à empreendimentos e/ou a",
-      "exige": "Na IN IAT 17/2025, o art. 22 determina: s requerimentos para Licença de Instalação de Regularização - LIR, deverão ser realizados através do SGA, instruídos na forma prevista abaixo, e se aplicam à empreendimentos e/ou atividades potencialmente poluidoras/degradadoras instaladas ou em instalação:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art22",
-        "art22_cpt"
-      ],
-      "trecho": "s requerimentos para Licença de Instalação de Regularização - LIR, deverão ser realizados através do SGA, instruídos na forma prevista abaixo, e se aplicam à empreendimentos e/ou atividades potencialmente poluidoras/degr"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 23: Quando da emissão da Licença de Instalação deverá o órgão licenciador carimbar e vistar a planta final de implantação urbanística com estatística, aprovada no procedimento de licen",
-      "exige": "Na IN IAT 17/2025, o art. 23 determina: Quando da emissão da Licença de Instalação deverá o órgão licenciador carimbar e vistar a planta final de implantação urbanística com estatística, aprovada no procedimento de licenciamento, constando o número da Licença de Instalação de Regularização e do protocolo do procediment",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art23",
+        "art22_cpt_inc6",
+        "art22_cpt",
+        "art22_cpt_inc1",
+        "art22_cpt_inc2",
+        "art22_cpt_inc3",
+        "art22_cpt_inc4",
+        "art22_cpt_inc5",
+        "art22_cpt_inc7",
+        "art22_cpt_inc8",
+        "art22_cpt_inc9",
+        "art22_cpt_inc10",
+        "art22_cpt_inc11",
+        "art22_cpt_inc12",
         "art23_cpt"
       ],
-      "trecho": "Quando da emissão da Licença de Instalação deverá o órgão licenciador carimbar e vistar a planta final de implantação urbanística com estatística, aprovada no procedimento de licenciamento, constando o número da Licença "
+      "trecho": "arquivo vetorial com a delimitação do perímetro do imóvel conforme disposto na certidão da matrícula, e da mancha de implantação do empreendimento, contemplando áreas de preservação permanente e áreas verdes urbanas, quando houver, em formato .kmz, em sistema de referência geodésico SIRGAS2000 em projeção UTM;"
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 24: Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Regularização somente poderá ser emitida acompanhada da respectiva Autorização Florestal.",
-      "exige": "Na IN IAT 17/2025, o art. 24 determina: Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Regularização somente poderá ser emitida acompanhada da respectiva Autorização Florestal.",
+      "aspecto": "app_vegetacao",
+      "quando": "LIR de HIS com necessidade de corte/supressão nativa",
+      "exige": "LIR somente acompanhada de AF.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Supressão necessária"
+      ],
       "dispositivos": [
-        "art24",
         "art24_cpt"
       ],
       "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Regularização somente poderá ser emitida acompanhada da respectiva Autorização Florestal."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 25: Todas as informações referentes a engenharia e arquitetura deverão ser prestadas por profissional devidamente habilitado, mediante a emissão de Anotação de Responsabilidade Técnica",
-      "exige": "Na IN IAT 17/2025, o art. 25 determina: Todas as informações referentes a engenharia e arquitetura deverão ser prestadas por profissional devidamente habilitado, mediante a emissão de Anotação de Responsabilidade Técnica junto ao respectivo conselho de classe, atestando as condicionantes acima especificadas.",
+      "quando": "Informações de engenharia e arquitetura no procedimento HIS",
+      "exige": "Profissional habilitado com ART no conselho, atestando condicionantes.",
       "fase": [
         "LP",
         "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
       "peso": "importante",
       "depende_de": [],
       "dispositivos": [
-        "art25",
         "art25_cpt"
       ],
-      "trecho": "Todas as informações referentes a engenharia e arquitetura deverão ser prestadas por profissional devidamente habilitado, mediante a emissão de Anotação de Responsabilidade Técnica junto ao respectivo conselho de classe,"
+      "trecho": "Todas as informações referentes a engenharia e arquitetura deverão ser prestadas por profissional devidamente habilitado, mediante a emissão de Anotação de Responsabilidade Técnica junto ao respectivo conselho de classe, atestando as condicionantes acima especificadas."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 26: No caso de alteração da razão social ou dos estatutos da empresa, a regularização do licenciamento ambiental deverá ser atendida conforme previsto no Decreto Estadual nº 9541 de 10",
-      "exige": "Na IN IAT 17/2025, o art. 26 determina: No caso de alteração da razão social ou dos estatutos da empresa, a regularização do licenciamento ambiental deverá ser atendida conforme previsto no Decreto Estadual nº 9541 de 10 de abril de 2025.",
+      "quando": "Alteração da razão social ou estatutos da empresa executora",
+      "exige": "Regularizar licenciamento conforme Decreto Estadual 9.541 de 10/04/2025.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
       ],
       "peso": "importante",
       "depende_de": [],
       "dispositivos": [
-        "art26",
         "art26_cpt"
       ],
       "trecho": "No caso de alteração da razão social ou dos estatutos da empresa, a regularização do licenciamento ambiental deverá ser atendida conforme previsto no Decreto Estadual nº 9541 de 10 de abril de 2025."
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 27: s procedimentos para instalações necessárias à drenagem de água pluvial em Área de Preservação Permanente, no Estado do Paraná, estão estabelecidos na Portaria IAT nº 276/2024 ou o",
-      "exige": "Na IN IAT 17/2025, o art. 27 determina: s procedimentos para instalações necessárias à drenagem de água pluvial em Área de Preservação Permanente, no Estado do Paraná, estão estabelecidos na Portaria IAT nº 276/2024 ou outra que vier a substituí-la.",
+      "aspecto": "app_vegetacao",
+      "quando": "Instalação de elemento de drenagem pluvial em APP de HIS",
+      "exige": "Observar Portaria IAT 276/2024 ou substituta (remissão expressa da IN); conferir norma atual antes de concluir.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Intervenção em APP"
+      ],
       "dispositivos": [
-        "art27",
         "art27_cpt"
       ],
       "trecho": "s procedimentos para instalações necessárias à drenagem de água pluvial em Área de Preservação Permanente, no Estado do Paraná, estão estabelecidos na Portaria IAT nº 276/2024 ou outra que vier a substituí-la."
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 28: Quando constatada a existência de Área Degradada deverá ser apresentado Projeto de Recuperação de Áreas Degradadas ou Alteradas (PRAD), nos termos da Portaria IAT nº 17 de 15 de ja",
-      "exige": "Na IN IAT 17/2025, o art. 28 determina: Quando constatada a existência de Área Degradada deverá ser apresentado Projeto de Recuperação de Áreas Degradadas ou Alteradas (PRAD), nos termos da Portaria IAT nº 17 de 15 de janeiro de 2025.",
+      "aspecto": "app_vegetacao",
+      "quando": "Área degradada constatada em HIS",
+      "exige": "Apresentar PRAD conforme Portaria IAT 17/2025.",
       "fase": [
-        "LP",
         "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Área degradada"
+      ],
       "dispositivos": [
-        "art28",
         "art28_cpt"
       ],
       "trecho": "Quando constatada a existência de Área Degradada deverá ser apresentado Projeto de Recuperação de Áreas Degradadas ou Alteradas (PRAD), nos termos da Portaria IAT nº 17 de 15 de janeiro de 2025."
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 29: estabelecimento de áreas verdes urbanas será definido conforme disposto na Instrução Normativa que estabelece critérios e procedimentos para autorização de supressão de vegetação n",
-      "exige": "Na IN IAT 17/2025, o art. 29 determina: estabelecimento de áreas verdes urbanas será definido conforme disposto na Instrução Normativa que estabelece critérios e procedimentos para autorização de supressão de vegetação nativa no Estado do Paraná.",
+      "aspecto": "app_vegetacao",
+      "quando": "Definição de área verde urbana de HIS com vegetação e uso indisponível a moradia",
+      "exige": "Observar norma estadual de autorização de supressão nativa para estabelecer áreas verdes.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Área verde urbana e regra de supressão"
+      ],
       "dispositivos": [
-        "art29",
-        "art29_cpt"
+        "art29_cpt",
+        "art2_cpt_inc2"
       ],
       "trecho": "estabelecimento de áreas verdes urbanas será definido conforme disposto na Instrução Normativa que estabelece critérios e procedimentos para autorização de supressão de vegetação nativa no Estado do Paraná."
     },
     {
       "aspecto": "efluentes",
-      "quando": "O empreendimento é atendido por rede coletora de esgoto.",
-      "exige": "Todos os empreendimentos ficam obrigados a efetuar a ligação à rede coletora de esgotos, quando forem por ela servidos, conforme preconiza a Lei Estadual nº",
+      "quando": "Empreendimento HIS servido por rede coletora de esgotos",
+      "exige": "Obrigatória ligação à rede.",
       "fase": [
-        "LP",
         "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
-      "peso": "decisivo",
-      "depende_de": [],
+      "peso": "importante",
+      "depende_de": [
+        "Disponibilidade de rede coletora"
+      ],
       "dispositivos": [
-        "art30",
         "art30_cpt"
       ],
       "trecho": "Todos os empreendimentos ficam obrigados a efetuar a ligação à rede coletora de esgotos, quando forem por ela servidos, conforme preconiza a Lei Estadual nº"
     },
     {
       "aspecto": "efluentes",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 31: Quando o local do empreendimento não for atendido por rede de esgoto, deverão ser buscadas alternativas visando a extensão da rede de coleta e sua interligação à rede da concession",
-      "exige": "Na IN IAT 17/2025, o art. 31 determina: Quando o local do empreendimento não for atendido por rede de esgoto, deverão ser buscadas alternativas visando a extensão da rede de coleta e sua interligação à rede da concessionária.",
+      "quando": "Local do HIS não é atendido por rede coletora",
+      "exige": "Buscar extensão/interligação à rede da concessionária; só se inviável implantar tecnologia viável e segura individual ou coletiva de tratamento.",
       "fase": [
         "LP",
         "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Inviabilidade técnica de atendimento pela rede"
+      ],
       "dispositivos": [
-        "art31",
-        "art31_cpt"
+        "art31_cpt",
+        "art32_cpt"
       ],
       "trecho": "Quando o local do empreendimento não for atendido por rede de esgoto, deverão ser buscadas alternativas visando a extensão da rede de coleta e sua interligação à rede da concessionária."
     },
     {
-      "aspecto": "efluentes",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 32: Quando não existir viabilidade para atendimento do empreendimento através de rede coletora de esgoto da concessionária, deverão ser implantadas tecnologias viáveis e seguras de tra",
-      "exige": "Na IN IAT 17/2025, o art. 32 determina: Quando não existir viabilidade para atendimento do empreendimento através de rede coletora de esgoto da concessionária, deverão ser implantadas tecnologias viáveis e seguras de tratamento, sejam individuais ou coletivas.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art32",
-        "art32_cpt"
-      ],
-      "trecho": "Quando não existir viabilidade para atendimento do empreendimento através de rede coletora de esgoto da concessionária, deverão ser implantadas tecnologias viáveis e seguras de tratamento, sejam individuais ou coletivas."
-    },
-    {
       "aspecto": "agua_subterranea",
-      "quando": "O empreendimento está na área do Aquífero Karst e pretende infiltrar esgoto no solo.",
-      "exige": "Não serão permitidos sistemas de infiltração de esgoto sanitário no solo em empreendimentos localizados na área de abrangência do Aquífero Karst (Anexo III).",
+      "quando": "HIS localizado na abrangência do Aquífero Karst",
+      "exige": "Proibida infiltração de esgoto sanitário no solo, ainda que teste favorável.",
       "fase": [
         "LP",
         "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "decisivo",
-      "depende_de": [],
+      "depende_de": [
+        "Delimitação oficial do Karst; mapa não disponível na base"
+      ],
       "dispositivos": [
-        "art33",
         "art33_cpt"
       ],
       "trecho": "Não serão permitidos sistemas de infiltração de esgoto sanitário no solo em empreendimentos localizados na área de abrangência do Aquífero Karst (Anexo III)."
     },
     {
       "aspecto": "efluentes",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 34: A viabilidade e o dimensionamento dos sistemas individuais de tratamento de esgoto sanitário deverão estar fundamentados nos testes de sondagem e de percolação realizados, com ênfa",
-      "exige": "Na IN IAT 17/2025, o art. 34 determina: A viabilidade e o dimensionamento dos sistemas individuais de tratamento de esgoto sanitário deverão estar fundamentados nos testes de sondagem e de percolação realizados, com ênfase nos aspectos hidrogeológicos do local, na direção do fluxo da água subterrânea, no nível freático",
+      "quando": "Solução individual de tratamento de esgoto de HIS",
+      "exige": "Dimensionar e provar viabilidade com sondagem/percolação, hidrogeologia, direção do fluxo subterrâneo, nível freático e taxa percolação NBR 17.076/2024; município fiscaliza/monitora, podendo fazer parceria com órgão licenciador.",
       "fase": [
         "LP",
         "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art34",
-        "art34_cpt"
+      "depende_de": [
+        "Solução individual admissível e testes de campo"
       ],
-      "trecho": "A viabilidade e o dimensionamento dos sistemas individuais de tratamento de esgoto sanitário deverão estar fundamentados nos testes de sondagem e de percolação realizados, com ênfase nos aspectos hidrogeológicos do local"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 35: A fiscalização e o monitoramento dos sistemas individuais de tratamento de esgoto serão de responsabilidade do poder público municipal, conforme legislação vigente, podendo ocorrer",
-      "exige": "Na IN IAT 17/2025, o art. 35 determina: A fiscalização e o monitoramento dos sistemas individuais de tratamento de esgoto serão de responsabilidade do poder público municipal, conforme legislação vigente, podendo ocorrer em parceria com o órgão ambiental licenciador.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
       "dispositivos": [
-        "art35",
+        "art34_cpt",
         "art35_cpt"
       ],
-      "trecho": "A fiscalização e o monitoramento dos sistemas individuais de tratamento de esgoto serão de responsabilidade do poder público municipal, conforme legislação vigente, podendo ocorrer em parceria com o órgão ambiental licen"
+      "trecho": "A viabilidade e o dimensionamento dos sistemas individuais de tratamento de esgoto sanitário deverão estar fundamentados nos testes de sondagem e de percolação realizados, com ênfase nos aspectos hidrogeológicos do local, na direção do fluxo da água subterrânea, no nível freático e na taxa de percolação, observadas as disposições da NBR 17.076/2024."
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 36: Somente será admitido o parcelamento do solo para fins urbanos em zonas urbanas, de expansão urbana ou de urbanização específica, assim definidas pelo Plano Diretor Municipal, ou a",
-      "exige": "Na IN IAT 17/2025, o art. 36 determina: Somente será admitido o parcelamento do solo para fins urbanos em zonas urbanas, de expansão urbana ou de urbanização específica, assim definidas pelo Plano Diretor Municipal, ou aprovadas por Lei Municipal de Uso e Ocupação do Solo Urbano, não sendo permitido o parcelamento do s",
+      "aspecto": "localizacao_zoneamento",
+      "quando": "Parcelamento de solo para HIS urbano",
+      "exige": "Somente zona urbana/expansão/urbanização específica definida em lei; vedado alagadiço/inundável antes de assegurar escoamento, aterro nocivo antes de saneamento, declive ≥30% salvo exigências específicas, geologia imprópria, preservação ecológica/poluição sem condição sanitária suportável até correção.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art36",
-        "art36_cpt"
-      ],
-      "trecho": "Somente será admitido o parcelamento do solo para fins urbanos em zonas urbanas, de expansão urbana ou de urbanização específica, assim definidas pelo Plano Diretor Municipal, ou aprovadas por Lei Municipal de Uso e Ocup"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O empreendimento está em Unidade de Conservação Estadual ou zona de amortecimento.",
-      "exige": "Quando a área do empreendimento estiver localizada em Unidade de Conservação Estadual ou em suas zonas de amortecimento, o procedimento de licenciamento será submetido à análise da Diretoria de Patrimônio Natural do IAT para análise e manifestação.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
       "peso": "decisivo",
-      "depende_de": [],
+      "depende_de": [
+        "Zoneamento, inundação, aterro, declive, geologia, área protegida/contaminada"
+      ],
       "dispositivos": [
-        "art37",
+        "art36_cpt_inc3",
+        "art36_cpt",
+        "art36_cpt_inc1",
+        "art36_cpt_inc2",
+        "art36_cpt_inc4",
+        "art36_cpt_inc5"
+      ],
+      "trecho": "em terrenos com declividade igual ou superior a 30% (trinta por cento), salvo se atendidas exigências específicas das autoridades competentes;"
+    },
+    {
+      "aspecto": "unidade_conservacao",
+      "quando": "HIS em UC estadual ou sua zona de amortecimento",
+      "exige": "Submeter licenciamento à Diretoria de Patrimônio Natural IAT para análise e manifestação.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Sobreposição oficial a UC/ZA"
+      ],
+      "dispositivos": [
         "art37_cpt"
       ],
-      "trecho": "Quando a área do empreendimento estiver localizada em Unidade de Conservação Estadual ou em suas zonas de amortecimento, o procedimento de licenciamento será submetido à análise da Diretoria de Patrimônio Natural do IAT "
+      "trecho": "Quando a área do empreendimento estiver localizada em Unidade de Conservação Estadual ou em suas zonas de amortecimento, o procedimento de licenciamento será submetido à análise da Diretoria de Patrimônio Natural do IAT para análise e manifestação."
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O empreendimento está em Área de Proteção de Manancial.",
-      "exige": "Quando a área do empreendimento estiver localizada em Área de Proteção de Manancial de abastecimento público, o procedimento de licenciamento será submetido à análise da Diretoria de Saneamento e Recursos Hídricos do IAT para análise e manifestação.",
+      "aspecto": "agua_superficial",
+      "quando": "HIS em Área de Proteção de Manancial de abastecimento público",
+      "exige": "Submeter à Diretoria de Saneamento e Recursos Hídricos IAT para análise e manifestação.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
-      "peso": "decisivo",
-      "depende_de": [],
+      "peso": "importante",
+      "depende_de": [
+        "Localização em área de proteção de manancial"
+      ],
       "dispositivos": [
-        "art38",
         "art38_cpt"
       ],
-      "trecho": "Quando a área do empreendimento estiver localizada em Área de Proteção de Manancial de abastecimento público, o procedimento de licenciamento será submetido à análise da Diretoria de Saneamento e Recursos Hídricos do IAT"
+      "trecho": "Quando a área do empreendimento estiver localizada em Área de Proteção de Manancial de abastecimento público, o procedimento de licenciamento será submetido à análise da Diretoria de Saneamento e Recursos Hídricos do IAT para análise e manifestação."
+    },
+    {
+      "aspecto": "emissoes_ar",
+      "quando": "HIS em raio de 500 m de fonte geradora de emissões atmosféricas já licenciada (ETE, grãos, graxaria etc.)",
+      "exige": "Pode receber condições adicionais: mitigação odor/ruído, informação comprador, projeto urbanístico para conforto; não é proibição absoluta de implantação.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Distância, fonte emissora e licença existente"
+      ],
+      "dispositivos": [
+        "art39_cpt",
+        "art39_par_unico"
+      ],
+      "trecho": "A implantação de empreendimentos habitacionais de interesse social em um raio de 500 metros de fontes geradoras de emissões atmosféricas, já licenciadas pelo órgão ambiental, tais como ETE, beneficiamento de grãos, graxarias, entre outras, poderá estar sujeita à condições adicionais para sua execução."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O empreendimento está em raio de 500 metros de fonte licenciada de emissões.",
-      "exige": "A implantação de empreendimentos habitacionais de interesse social em um raio de 500 metros de fontes geradoras de emissões atmosféricas, já licenciadas pelo órgão ambiental, tais como ETE, beneficiamento de grãos, graxarias, entre outras, poderá estar sujeita à condições adicionais para sua execução.",
+      "quando": "Licenciamento de HIS necessita manifestação de interveniente externo",
+      "exige": "Seguir procedimento do Decreto 9.541/2025 para FUNAI/INCRA/IPHAN/ICMBio/CEPHA/DNIT/DER etc.",
       "fase": [
         "LP",
         "LI",
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Interveniente pertinente"
+      ],
+      "dispositivos": [
+        "art40_cpt"
+      ],
+      "trecho": "Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o Decreto Estadual nº 9541 de 10 de abril de 2025."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Pendência judicial relativa a empreendedor, HIS ou imóvel e possível suspensão",
+      "exige": "Decisão administrativa precedida de manifestação jurídica em até 30 dias.",
+      "fase": [
         "LO",
         "renovacao",
         "fiscalizacao"
       ],
       "peso": "decisivo",
-      "depende_de": [],
+      "depende_de": [
+        "Pendência judicial e eventual suspensão"
+      ],
       "dispositivos": [
-        "art39",
-        "art39_cpt"
-      ],
-      "trecho": "A implantação de empreendimentos habitacionais de interesse social em um raio de 500 metros de fontes geradoras de emissões atmosféricas, já licenciadas pelo órgão ambiental, tais como ETE, beneficiamento de grãos, graxa"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 40: Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o ",
-      "exige": "Na IN IAT 17/2025, o art. 40 determina: Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o Decreto Estadual nº 9541 de 10 de abril de 2025.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art40",
-        "art40_cpt"
-      ],
-      "trecho": "Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o Decre"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 41: Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será pre",
-      "exige": "Na IN IAT 17/2025, o art. 41 determina: Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão ambiental competente, no prazo máximo de 30 (trinta) dias.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art41",
         "art41_cpt"
       ],
-      "trecho": "Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão"
+      "trecho": "Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão ambiental competente, no prazo máximo de 30 (trinta) dias."
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 42: não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais nº 6.938, de 31 de agosto de 1981, nº 9.605, de 12 de fevereiro",
-      "exige": "Na IN IAT 17/2025, o art. 42 determina: não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais nº 6.938, de 31 de agosto de 1981, nº 9.605, de 12 de fevereiro de 1998, Decreto Federal 6.514 de 06 de julho de 2008 e demais instrumentos normativos.",
+      "aspecto": "infracoes_sancoes",
+      "quando": "Descumprimento da IN ou informação/estudo/laudo/relatório falso ou enganoso",
+      "exige": "Sanções conforme Lei 6.938/1981, Lei 9.605/1998, Decreto 6.514/2008 e demais pertinentes; falsidade responde conforme 9.605/1998 e 6.514/2008.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [],
       "dispositivos": [
-        "art42",
-        "art42_cpt"
-      ],
-      "trecho": "não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais nº 6.938, de 31 de agosto de 1981, nº 9.605, de 12 de fevereiro de 1998, Decreto Federal 6.514 de 06 de"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 43: empreendedor que no procedimento do licenciamento ambiental elaborar ou apresentar informação, estudo, laudo ou relatório ambiental total ou parcialmente falso ou enganoso, respond",
-      "exige": "Na IN IAT 17/2025, o art. 43 determina: empreendedor que no procedimento do licenciamento ambiental elaborar ou apresentar informação, estudo, laudo ou relatório ambiental total ou parcialmente falso ou enganoso, responderá nos termos da Lei Federal 9.605 de 12 de fevereiro de 1998 e Decreto Federal 6.514 de 06 de julh",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art43",
+        "art42_cpt",
         "art43_cpt"
       ],
-      "trecho": "empreendedor que no procedimento do licenciamento ambiental elaborar ou apresentar informação, estudo, laudo ou relatório ambiental total ou parcialmente falso ou enganoso, responderá nos termos da Lei Federal 9.605 de 1"
+      "trecho": "não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais nº 6.938, de 31 de agosto de 1981, nº 9.605, de 12 de fevereiro de 1998, Decreto Federal 6.514 de 06 de julho de 2008 e demais instrumentos normativos."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 44: s casos omissos nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares ",
-      "exige": "Na IN IAT 17/2025, o art. 44 determina: s casos omissos nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares de cada empreendimento.",
+      "quando": "Caso HIS omisso na IN",
+      "exige": "IAT analisa conforme características particulares e legislação vigente.",
       "fase": [
         "LP",
         "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
-      "peso": "importante",
+      "peso": "complementar",
       "depende_de": [],
       "dispositivos": [
-        "art44",
         "art44_cpt"
       ],
       "trecho": "s casos omissos nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares de cada empreendimento."
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O processo exige o documento ou informação previsto no ANEXO3 da instrucao-normativa-iat-17-2025.",
-      "exige": "O ANEXO3 da instrucao-normativa-iat-17-2025 deve ser apresentado conforme o termo de referência do anexo.",
+      "aspecto": "app_vegetacao",
+      "quando": "Inventário de vegetação nativa exigido na LP de HIS com supressão (Anexo III)",
+      "exige": "Caracterização locacional e vegetacional, amostra mínima 200 m², inventário florístico e estágio sucessional; estrutura horizontal por fitofisionomia (N, DA/DR, FA/FR, DoA/DoR, IVI/IVC), interpretação, mapas e responsabilidade técnica. Consultar TR integral para metodologia e critérios de amostragem.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
-      "peso": "complementar",
-      "depende_de": [],
+      "peso": "importante",
+      "depende_de": [
+        "Supressão e inventário"
+      ],
       "dispositivos": [
-        "anexo3_lin1"
+        "anexo3_lin49",
+        "anexo3_lin1",
+        "anexo3_lin2",
+        "anexo3_lin3",
+        "anexo3_lin4",
+        "anexo3_lin5",
+        "anexo3_lin6",
+        "anexo3_lin7",
+        "anexo3_lin8",
+        "anexo3_lin9",
+        "anexo3_lin10",
+        "anexo3_lin11",
+        "anexo3_lin12",
+        "anexo3_lin13",
+        "anexo3_lin14",
+        "anexo3_lin15",
+        "anexo3_lin16",
+        "anexo3_lin17",
+        "anexo3_lin18",
+        "anexo3_lin19",
+        "anexo3_lin20",
+        "anexo3_lin21",
+        "anexo3_lin22",
+        "anexo3_lin23",
+        "anexo3_lin24",
+        "anexo3_lin25",
+        "anexo3_lin26",
+        "anexo3_lin27",
+        "anexo3_lin28",
+        "anexo3_lin29",
+        "anexo3_lin30",
+        "anexo3_lin31",
+        "anexo3_lin32",
+        "anexo3_lin33",
+        "anexo3_lin34",
+        "anexo3_lin35",
+        "anexo3_lin36",
+        "anexo3_lin37",
+        "anexo3_lin38",
+        "anexo3_lin39",
+        "anexo3_lin40",
+        "anexo3_lin41",
+        "anexo3_lin42",
+        "anexo3_lin43",
+        "anexo3_lin44",
+        "anexo3_lin45",
+        "anexo3_lin46",
+        "anexo3_lin47",
+        "anexo3_lin48",
+        "anexo3_lin50",
+        "anexo3_lin51",
+        "anexo3_lin52",
+        "anexo3_lin53",
+        "anexo3_lin54",
+        "anexo3_lin55",
+        "anexo3_lin56",
+        "anexo3_lin57",
+        "anexo3_lin58",
+        "anexo3_lin59",
+        "anexo3_lin60",
+        "anexo3_lin61",
+        "anexo3_lin62",
+        "anexo3_lin63",
+        "anexo3_lin64",
+        "anexo3_lin65",
+        "anexo3_lin66",
+        "anexo3_lin67",
+        "anexo3_lin68",
+        "anexo3_lin69",
+        "anexo3_lin70",
+        "anexo3_lin71",
+        "anexo3_lin72",
+        "anexo3_lin73",
+        "anexo3_lin74",
+        "anexo3_lin75",
+        "anexo3_lin76",
+        "anexo3_lin77",
+        "anexo3_lin78",
+        "anexo3_lin79",
+        "anexo3_lin80",
+        "anexo3_lin81",
+        "anexo3_lin82",
+        "anexo3_lin83",
+        "anexo3_lin84",
+        "anexo3_lin85",
+        "anexo3_lin86",
+        "anexo3_lin87",
+        "anexo3_lin88",
+        "anexo3_lin89",
+        "anexo3_lin90",
+        "anexo3_lin91",
+        "anexo3_lin92",
+        "anexo3_lin93",
+        "anexo3_lin94",
+        "anexo3_lin95",
+        "anexo3_lin96",
+        "anexo3_lin97",
+        "anexo3_lin98",
+        "anexo3_lin99",
+        "anexo3_lin100",
+        "anexo3_lin101",
+        "anexo3_lin102",
+        "anexo3_lin103",
+        "anexo3_lin104",
+        "anexo3_lin105",
+        "anexo3_lin106",
+        "anexo3_lin107",
+        "anexo3_lin108",
+        "anexo3_lin109",
+        "anexo3_lin110",
+        "anexo3_lin111",
+        "anexo3_lin112",
+        "anexo3_lin113",
+        "anexo3_lin114",
+        "anexo3_lin115",
+        "anexo3_lin116",
+        "anexo3_lin117",
+        "anexo3_lin118",
+        "anexo3_lin119",
+        "anexo3_lin120",
+        "anexo3_lin121",
+        "anexo3_lin122",
+        "anexo3_lin123",
+        "anexo3_lin124",
+        "anexo3_lin125",
+        "anexo3_lin126",
+        "anexo3_lin127",
+        "anexo3_lin128",
+        "anexo3_lin129",
+        "anexo3_lin130",
+        "anexo3_lin131",
+        "anexo3_lin132",
+        "anexo3_lin133",
+        "anexo3_lin134",
+        "anexo3_lin135",
+        "anexo3_lin136",
+        "anexo3_lin137",
+        "anexo3_lin138",
+        "anexo3_lin139",
+        "anexo3_lin140",
+        "anexo3_lin141",
+        "anexo3_lin142",
+        "anexo3_lin143",
+        "anexo3_lin144",
+        "anexo3_lin145",
+        "anexo3_lin146",
+        "anexo3_lin147",
+        "anexo3_lin148",
+        "anexo3_lin149",
+        "anexo3_lin150",
+        "anexo3_lin151",
+        "anexo3_lin152",
+        "anexo3_lin153",
+        "anexo3_lin154",
+        "anexo3_lin155",
+        "art11_par2"
       ],
-      "trecho": "ANEXO III TERMO DE REFERÊNCIA INVENTÁRIO DE VEGETAÇÃO NATIVA"
+      "trecho": "● O tamanho mínimo da unidade amostral deve ser de 200 m², devendo"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O processo exige o documento ou informação previsto no ANEXO4 da instrucao-normativa-iat-17-2025.",
-      "exige": "O ANEXO4 da instrucao-normativa-iat-17-2025 deve ser apresentado conforme o termo de referência do anexo.",
+      "quando": "RAP exigido na LP por hipótese do art. 10 XI (Anexo IV)",
+      "exige": "Caracterizar empreendimento e infraestrutura, localização, foto mínimo 10 ângulos georreferenciadas, diagnóstico dos meios físico/biótico/socioeconômico, avaliação dos impactos por magnitude/importância, efeito, natureza, periodicidade e reversibilidade, alternativas, medidas de controle/mitigação e programas.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
-      "peso": "complementar",
-      "depende_de": [],
+      "peso": "importante",
+      "depende_de": [
+        "Hipótese obrigatória de RAP"
+      ],
       "dispositivos": [
-        "anexo4_lin1"
+        "anexo4_lin25",
+        "anexo4_lin1",
+        "anexo4_lin2",
+        "anexo4_lin3",
+        "anexo4_lin4",
+        "anexo4_lin5",
+        "anexo4_lin6",
+        "anexo4_lin7",
+        "anexo4_lin8",
+        "anexo4_lin9",
+        "anexo4_lin10",
+        "anexo4_lin11",
+        "anexo4_lin12",
+        "anexo4_lin13",
+        "anexo4_lin14",
+        "anexo4_lin15",
+        "anexo4_lin16",
+        "anexo4_lin17",
+        "anexo4_lin18",
+        "anexo4_lin19",
+        "anexo4_lin20",
+        "anexo4_lin21",
+        "anexo4_lin22",
+        "anexo4_lin23",
+        "anexo4_lin24",
+        "anexo4_lin26",
+        "anexo4_lin27",
+        "anexo4_lin28",
+        "anexo4_lin29",
+        "anexo4_lin30",
+        "anexo4_lin31",
+        "anexo4_lin32",
+        "anexo4_lin33",
+        "anexo4_lin34",
+        "anexo4_lin35",
+        "anexo4_lin36",
+        "anexo4_lin37",
+        "anexo4_lin38",
+        "anexo4_lin39",
+        "anexo4_lin40",
+        "anexo4_lin41",
+        "anexo4_lin42",
+        "anexo4_lin43",
+        "anexo4_lin44",
+        "anexo4_lin45",
+        "anexo4_lin46",
+        "anexo4_lin47",
+        "anexo4_lin48",
+        "anexo4_lin49",
+        "anexo4_lin50",
+        "anexo4_lin51",
+        "anexo4_lin52",
+        "anexo4_lin53",
+        "anexo4_lin54",
+        "anexo4_lin55",
+        "anexo4_lin56",
+        "anexo4_lin57",
+        "anexo4_lin58",
+        "anexo4_lin59",
+        "anexo4_lin60",
+        "anexo4_lin61",
+        "anexo4_lin62",
+        "anexo4_lin63",
+        "anexo4_lin64",
+        "anexo4_lin65",
+        "anexo4_lin66",
+        "anexo4_lin67",
+        "anexo4_lin68",
+        "anexo4_lin69",
+        "anexo4_lin70",
+        "anexo4_lin71",
+        "anexo4_lin72",
+        "anexo4_lin73",
+        "anexo4_lin74",
+        "anexo4_lin75",
+        "anexo4_lin76",
+        "anexo4_lin77",
+        "anexo4_lin78",
+        "anexo4_lin79",
+        "anexo4_lin80",
+        "anexo4_lin81",
+        "anexo4_lin82",
+        "anexo4_lin83",
+        "anexo4_lin84",
+        "anexo4_lin85",
+        "anexo4_lin86",
+        "anexo4_lin87",
+        "anexo4_lin88",
+        "anexo4_lin89",
+        "anexo4_lin90",
+        "anexo4_lin91",
+        "anexo4_lin92",
+        "anexo4_lin93",
+        "anexo4_lin94",
+        "anexo4_lin95",
+        "anexo4_lin96",
+        "anexo4_lin97",
+        "anexo4_lin98",
+        "anexo4_lin99",
+        "anexo4_lin100",
+        "anexo4_lin101",
+        "anexo4_lin102",
+        "anexo4_lin103",
+        "anexo4_lin104",
+        "anexo4_lin105",
+        "anexo4_lin106",
+        "anexo4_lin107",
+        "anexo4_lin108",
+        "anexo4_lin109",
+        "anexo4_lin110",
+        "anexo4_lin111",
+        "anexo4_lin112",
+        "anexo4_lin113",
+        "anexo4_lin114",
+        "anexo4_lin115",
+        "anexo4_lin116",
+        "anexo4_lin117",
+        "anexo4_lin118",
+        "anexo4_lin119",
+        "anexo4_lin120",
+        "anexo4_lin121",
+        "anexo4_lin122",
+        "anexo4_lin123",
+        "anexo4_lin124",
+        "anexo4_lin125",
+        "anexo4_lin126",
+        "anexo4_lin127",
+        "anexo4_lin128",
+        "anexo4_lin129",
+        "anexo4_lin130",
+        "anexo4_lin131",
+        "anexo4_lin132",
+        "anexo4_lin133",
+        "anexo4_lin134",
+        "anexo4_lin135",
+        "anexo4_lin136",
+        "anexo4_lin137",
+        "anexo4_lin138",
+        "anexo4_lin139",
+        "anexo4_lin140",
+        "anexo4_lin141",
+        "anexo4_lin142",
+        "anexo4_lin143",
+        "anexo4_lin144",
+        "anexo4_lin145",
+        "anexo4_lin146",
+        "anexo4_lin147",
+        "anexo4_lin148",
+        "anexo4_lin149",
+        "anexo4_lin150",
+        "anexo4_lin151",
+        "anexo4_lin152",
+        "anexo4_lin153",
+        "anexo4_lin154",
+        "anexo4_lin155",
+        "anexo4_lin156",
+        "anexo4_lin157",
+        "anexo4_lin158",
+        "anexo4_lin159",
+        "anexo4_lin160",
+        "anexo4_lin161",
+        "anexo4_lin162",
+        "anexo4_lin163",
+        "anexo4_lin164",
+        "anexo4_lin165",
+        "art10_cpt_inc11"
       ],
-      "trecho": "ANEXO IV TERMO DE REFERÊNCIA RELATÓRIO AMBIENTAL PRELIMINAR - RAP"
+      "trecho": "3.5. Relatório fotográfico contendo no mínimo 10 fotografias da área do empreendimento, com vários ângulos do terreno e respectiva localização, em planta, com suas respectivas coordenadas geográficas, do local onde foram tiradas (apresentar o sistema de projeção das coordenadas geográficas)."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O processo exige o documento ou informação previsto no ANEXO5 da instrucao-normativa-iat-17-2025.",
-      "exige": "O ANEXO5 da instrucao-normativa-iat-17-2025 deve ser apresentado conforme o termo de referência do anexo.",
+      "quando": "LI de HIS com RAP apresentado na LP: RDPA Anexo V",
+      "exige": "Detalhar planos/projetos/programas/subprogramas do RAP por meio afetado, medidas mitigadoras, controle e monitoramento em instalação e operação quando aplicável; demonstrar resultados e conclusão.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "complementar",
-      "depende_de": [],
+      "peso": "importante",
+      "depende_de": [
+        "RAP anterior"
+      ],
       "dispositivos": [
-        "anexo5_lin1"
+        "anexo5_lin3",
+        "anexo5_lin1",
+        "anexo5_lin2",
+        "anexo5_lin4",
+        "anexo5_lin5",
+        "anexo5_lin6",
+        "anexo5_lin7",
+        "anexo5_lin8",
+        "anexo5_lin9",
+        "anexo5_lin10",
+        "anexo5_lin11",
+        "anexo5_lin12",
+        "anexo5_lin13",
+        "anexo5_lin14",
+        "anexo5_lin15",
+        "anexo5_lin16",
+        "anexo5_lin17",
+        "anexo5_lin18",
+        "anexo5_lin19",
+        "anexo5_lin20",
+        "anexo5_lin21",
+        "anexo5_lin22",
+        "anexo5_lin23",
+        "anexo5_lin24",
+        "anexo5_lin25",
+        "anexo5_lin26",
+        "anexo5_lin27",
+        "anexo5_lin28",
+        "anexo5_lin29",
+        "anexo5_lin30",
+        "anexo5_lin31",
+        "anexo5_lin32",
+        "anexo5_lin33",
+        "anexo5_lin34",
+        "anexo5_lin35",
+        "anexo5_lin36",
+        "anexo5_lin37",
+        "anexo5_lin38",
+        "anexo5_lin39",
+        "anexo5_lin40",
+        "anexo5_lin41",
+        "anexo5_lin42",
+        "anexo5_lin43",
+        "anexo5_lin44",
+        "anexo5_lin45",
+        "anexo5_lin46",
+        "anexo5_lin47",
+        "anexo5_lin48",
+        "anexo5_lin49",
+        "anexo5_lin50",
+        "anexo5_lin51",
+        "anexo5_lin52",
+        "anexo5_lin53",
+        "anexo5_lin54",
+        "anexo5_lin55",
+        "anexo5_lin56",
+        "anexo5_lin57",
+        "anexo5_lin58",
+        "anexo5_lin59",
+        "art13_cpt_inc11"
       ],
-      "trecho": "ANEXO V TERMO DE REFERÊNCIA RELATÓRIO DE DETALHAMENTO DOS PROGRAMAS AMBIENTAIS - RDPA"
+      "trecho": "Abordar detalhadamente todos os planos, projetos, programas e subprogramas ambientais apresentados no RAP, separados por meio abrangido, bem como as medidas mitigadoras, de controle e monitoramento ambiental que devem ser executadas durante a fase de instalação e operação (quando aplicável)."
     }
   ],
   "nao_se_aplica": [
-    "Fora do âmbito da IN IAT 17-2025: o caso não envolve habitação de interesse social nem apresenta o sinal companhia pública."
+    "Empreendimento privado com alegação de interesse social, sem execução por companhia municipal/estadual, não entra automaticamente no art. 1º.",
+    "Existência de rede coletora obriga ligação (art. 30); fossa/sumidouro não é alternativa automática.",
+    "Karst: proibição de infiltração sanitária (art. 33), mesmo se testes tecnicamente favoráveis.",
+    "Fonte licenciada a 500 m não significa proibição absoluta de HIS; art. 39 prevê possibilidade de condicionantes.",
+    "Declividade ≥30%: parcelamento vedado salvo exigências específicas das autoridades (art. 36 III)."
   ],
   "relacoes": [],
   "artigos_sem_efeito_no_caso": [
     "art45"
   ],
-  "duvidas": []
+  "duvidas": [
+    "Anexo I de porte/enquadramento e modelo II não constam nos arquivos vinculados. Não inventar valores nem modalidade final.",
+    "Art. 11 § 2º e art. 33 remetem ambos ao Anexo III; a base vincula somente TR de inventário, não mapa Karst. Confirmar mapa/delimitação oficial antes de concluir localização.",
+    "Art. 30 quebra Lei 13.331/2001 como item 13; art. 27 remete à Portaria 276/2024 ou substituta; verificar remissões separadamente.",
+    "A lista de fases não possui LAS/LIR/AF; a modalidade indicada textual é a que vale."
+  ]
 }
