@@ -30,7 +30,7 @@ APP_FIELDS = {"aspecto", "quando", "exige", "fase", "peso", "depende_de", "dispo
 REL_FIELDS = {"norma", "tipo", "motivo"}
 ID = re.compile(r"\{#([^}]+)\}")
 CONTROL = re.compile(r"(?<!\w)#(?:incluido|redacao-alterada|revogado|inconstitucional|anexo-pendente)\b")
-EDITORIAL = re.compile(r"^#{1,6}\s+(?:Notas de transcrição|Relação com|Histórico de alterações|Síntese do conversor|Observações do conversor)", re.I)
+EDITORIAL = re.compile(r"^#{1,6}\s+(?:Notas de transcrição|Relação com|Histórico de alterações|Síntese do conversor|Observações do conversor|Observações de aplicação)", re.I)
 DEAD = re.compile(r"^\s*(?:Tags:\s*)?(?:#revogado|#inconstitucional)|^\s*\(?\s*(?:VETADO|REVOGADO|Revogada)\b|^\s*\(.*\bnão mantid[oa]\b", re.I)
 
 

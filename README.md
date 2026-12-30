@@ -17,6 +17,7 @@ fila/fila.csv      fila de normas a incluir: fonte, prioridade, situação, lote
 html/              versão HTML de consulta de cada norma e catalogo.js (gerados por scripts/gerar_html.py; não editar à mão)
 biblioteca/        código-fonte da biblioteca (site/biblioteca.html): lista das normas com busca, filtros e leitor
 tags.md            lista das tags em uso (gerada pelo script)
+observacoes.md     índice das observações de aplicação (gerado pelo script)
 glossario.md       termos técnicos já pesquisados, com fonte (reaproveitado pelos agentes)
 licoes.md          armadilhas e contornos registrados pelos agentes (ver CLAUDE.md)
 ```
@@ -201,6 +202,31 @@ Cada comentário leva o ID do dispositivo comentado com o sufixo `_coment` e com
 Texto do comentário...
 ```
 Na norma, o dispositivo comentado termina com o link de volta: `[[rdc-anvisa-222-2018-coment#art5_par1_coment|(comentário)]]`, e o frontmatter da norma aponta o arquivo em `comentarios:`. Comentários gerais de capítulo ou seção usam o ID do título na norma (`cap3_sec1` → `cap3_sec1_coment`); por isso, nas normas com comentários, capítulos e seções recebem ID (`## CAPÍTULO III – ... {#cap3}`, `### Seção I – ... {#cap3_sec1}`). O arquivo de comentários não repete o texto dos dispositivos: vale o texto oficial, e as diferenças entre a versão comentada e a oficial ficam nas notas de transcrição da norma. O `validar.py` confere se cada `X_coment` tem o dispositivo `X` na norma-mãe.
+
+## Observações de aplicação
+
+Análises feitas com Leo sobre como aplicar a norma (pedido de Leo, 30/12/2026). Guardam o histórico das conclusões, ficam **no arquivo da própria norma** e não são texto normativo. Não confundir com "Comentários oficiais", que são do órgão.
+
+A seção vem depois de "Relação com outras normas" e antes das "Notas de transcrição", com uma subseção numerada por análise:
+```markdown
+## Observações de aplicação {#observacoes-aplicacao}
+
+*Análises feitas com Leo sobre casos concretos. São interpretação, não texto normativo: ...*
+
+### Observação 1 – Título curto {#obs1}
+
+- **Data:** 30/12/2026
+- **Pergunta:** a dúvida que motivou a análise.
+- **Conclusão:** a resposta, direta.
+- **Fundamento:** dispositivos, com links.
+- **Dispositivos:** [[#art11_cpt|art. 11, caput]]; [[#anexo2|Anexo II]]
+```
+- `Data`, `Pergunta`, `Conclusão`, `Fundamento` e `Dispositivos` são obrigatórios. Opcionais: `Ponto em aberto`, `Confirmação externa` (com a data da consulta) e outros que o caso pedir.
+- `Dispositivos` lista só os da própria norma. Na página HTML, cada um ganha o aviso "Ver Observação N", sem mudar o texto transcrito.
+- Análise que envolve mais de uma norma: uma observação em cada, com link entre elas.
+- A numeração não muda. Conclusão superada continua no arquivo, com o campo `Superada por` e o link para a nova.
+- Só entra o que Leo pediu ou confirmou, sem dado de processo, empresa ou pessoa.
+- `python scripts/validar.py` confere o formato, e `python scripts/validar.py --observacoes` regrava o índice `observacoes.md`. Como as demais seções editoriais, elas não entram na consulta no texto (D1); `scripts/consultar.py --interpretativo` as recupera.
 
 ## Fila de inclusão
 

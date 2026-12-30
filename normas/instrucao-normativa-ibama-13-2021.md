@@ -19,7 +19,7 @@ alterado_por: ["[[instrucao-normativa-ibama-6-2022]]", "[[instrucao-normativa-ib
 revoga: ["[[instrucao-normativa-ibama-6-2013]]", "[[instrucao-normativa-ibama-11-2018]]", "[[instrucao-normativa-ibama-17-2018]]", "[[instrucao-normativa-ibama-9-2020]]"]
 revogado_por: []
 cita: ["[[decreto-federal-10139-2019]]", "[[decreto-federal-6514-2008]]", "[[decreto-federal-7746-2012]]", "[[decreto-federal-8973-2017]]", "[[instrucao-normativa-ibama-11-2018]]", "[[instrucao-normativa-ibama-17-2018]]", "[[instrucao-normativa-ibama-23-2025]]", "[[instrucao-normativa-ibama-6-2013]]", "[[instrucao-normativa-ibama-9-2020]]", "[[lei-federal-10406-2002]]", "[[lei-federal-6404-1976]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7735-1989]]", "[[lei-federal-8112-1990]]", "[[lei-federal-9605-1998]]", "[[portaria-ibama-2542-2020]]", "[[resolucao-concla-1-2008]]"]
-tags: [area-contaminada, area-degradada, certidao, cnpj, cooperacao-institucional, ctf, dispensa, dof, encerramento, fauna, flora, georreferenciamento, incluido, industria-alimenticia, industria-borracha, industria-couro, industria-eletrica, industria-fumo, industria-madeira, industria-material-transporte, industria-mecanica, industria-metalurgica, industria-plastico, industria-quimica, industria-textil, industrias-diversas, infracao-ambiental, isencao, licenciamento-ambiental, mineracao, minerais-nao-metalicos, obra-civil, papel-celulose, plano-recuperacao-area-degradada, porte, potencial-poluidor, prazo, processo-administrativo, produto-perigoso, redacao-alterada, revogado, sancao, saneamento, servico-utilidade, suspensao-atividade, tcfa, transporte, turismo, uso-recurso-natural, validade]
+tags: [area-contaminada, area-degradada, certidao, certificado-regularidade, cnpj, cooperacao-institucional, ctf, dispensa, dof, encerramento, fauna, flora, georreferenciamento, incluido, industria-alimenticia, industria-borracha, industria-couro, industria-eletrica, industria-fumo, industria-madeira, industria-material-transporte, industria-mecanica, industria-metalurgica, industria-plastico, industria-quimica, industria-textil, industrias-diversas, infracao-ambiental, isencao, licenciamento-ambiental, mineracao, minerais-nao-metalicos, obra-civil, papel-celulose, plano-recuperacao-area-degradada, porte, potencial-poluidor, prazo, processo-administrativo, produto-perigoso, redacao-alterada, revogado, sancao, saneamento, servico-utilidade, suspensao-atividade, taxa-ambiental, tcfa, transporte, turismo, uso-recurso-natural, validade]
 fonte: "PDF da página do DOU (in.gov.br) impressa do navegador (Skia/PDF, 22 páginas), enviado por Leo; alterações aplicadas a partir do PDF da IN Ibama 23/2025 (DOU de 26/12/2025), também enviado por Leo; alterações da IN Ibama nº 6/2022 e Anexo III conferidos com o texto compilado do Ibama em PDF (36 páginas, \"Esse texto não substitui a respectiva publicação no DOU em 24/08/2021 (retificada no DOU de 13/09/2021)...\"), enviado por Leo em 08/12/2026"
 ---
 
@@ -1033,6 +1033,37 @@ Observações do conversor, sem efeito sobre o texto:
 - **[[instrucao-normativa-ibama-12-2021|IN Ibama 12/2021]]** (CTF/AIDA, na base): citada no [[#art19_cpt_inc1|art. 19, I]] como cadastro distinto (Cadastro Técnico Federal de Instrumentos de Defesa Ambiental).
 
 ---
+
+## Observações de aplicação {#observacoes-aplicacao}
+
+*Análises feitas com Leo sobre casos concretos. São interpretação, não texto normativo: conferir a redação em vigor antes de citar.*
+
+### Observação 1 – "Pessoa jurídica" e "Pessoa física" na ficha de enquadramento {#obs1}
+
+- **Data:** 30/12/2026
+- **Pergunta:** Os campos "Pessoa jurídica: Sim" e "Pessoa física: Não" da Ficha Técnica de Enquadramento indicam quem paga a TCFA?
+- **Conclusão:** Não. Indicam quem se inscreve no CTF/APP naquela atividade. "Pessoa jurídica: Sim" e "Pessoa física: Não" significam que só pessoa jurídica se inscreve nela. A TCFA tem regra própria, na Lei 6.938/1981 (ver [[lei-federal-6938-1981#obs1|observação 1 da Lei 6.938/1981]]).
+- **Fundamento:** o [[#art11_cpt|art. 11]] manda observar "o tipo de pessoa por atividade" para inscrição e declaração de atividades; o Anexo III define os dois campos pela inscrição ([[#anexo3_lin53|item 1.3.7.1.6.1]] e [[#anexo3_lin54|item 1.3.7.1.6.2]]) e veda enquadrar pessoa física em atividade restrita a pessoa jurídica, e vice-versa ([[#anexo3_lin117|item 3.1.3]]).
+- **Dispositivos:** [[#art11_cpt|art. 11, caput]]; [[#anexo3_lin53|Anexo III, item 1.3.7.1.6.1]]; [[#anexo3_lin54|Anexo III, item 1.3.7.1.6.2]]; [[#anexo3_lin117|Anexo III, item 3.1.3]]
+
+### Observação 2 – Categorias do CTF/APP sujeitas à TCFA {#obs2}
+
+- **Data:** 30/12/2026
+- **Pergunta:** Toda atividade inscrita no CTF/APP está sujeita à TCFA?
+- **Conclusão:** Não. As categorias 1 a 20 do Anexo I correspondem ao Anexo VIII da Lei 6.938/1981 e são sujeitas. As categorias 21 e 22 vêm de outras normas e, sozinhas, não geram TCFA.
+- **Fundamento:** [[#art2_cpt_inc1_alia|art. 2º, I, "a"]] (categorias 1 a 20) e [[#art2_cpt_inc1_alib|"b"]] (categorias 21 e 22); [[lei-federal-6938-1981#art17-c_cpt|art. 17-C]] e [[lei-federal-6938-1981#anexo8|Anexo VIII da Lei 6.938/1981]].
+- **Confirmação externa:** [página do Ibama sobre a TCFA](https://www.gov.br/ibama/pt-br/servicos/taxas/tcfa/sobre-a-tcfa), consultada em 30/12/2026.
+- **Dispositivos:** [[#art2_cpt_inc1_alia|art. 2º, I, "a"]]; [[#art2_cpt_inc1_alib|art. 2º, I, "b"]]
+
+### Observação 3 – Certificado de Regularidade do CTF/APP {#obs3}
+
+- **Data:** 30/12/2026
+- **Pergunta:** Qual norma do Ibama regula a emissão do Certificado de Regularidade do CTF?
+- **Conclusão:** Para o CTF/APP, esta IN. O certificado atesta que os dados e as informações prestadas ao Ibama estão em conformidade, vale três meses e pode ser cancelado antes se surgir impeditivo. Só é emitido sem impeditivos, como relatório anual (RAPP) não entregue, comprovante de inscrição inativo, falta de declaração de porte ou bloqueio no DOF. Não é emitido para quem não é obrigado à inscrição e não substitui licença ambiental. O CTF/AIDA tem certificado próprio ([[instrucao-normativa-ibama-12-2021#obs1|observação 1 da IN Ibama 12/2021]]).
+- **Fundamento:** [[#art46_cpt|art. 46]], [[#art47_cpt|art. 47]], [[#art48_cpt|art. 48]], [[#art50_cpt|art. 50]] e [[#anexo2|Anexo II]].
+- **Ponto em aberto:** dívida de TCFA não consta do Anexo II, mas o art. 47 também admite impeditivos "em outros sistemas de controle do Ibama". A base não traz norma que esclareça se a dívida impede a emissão.
+- **Confirmação externa:** [página do Ibama sobre o Certificado de Regularidade](https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/certificado-de-regularidade), consultada em 30/12/2026, que aponta esta IN e a IN Ibama 12/2021.
+- **Dispositivos:** [[#art46_cpt|art. 46, caput]]; [[#art47_cpt|art. 47, caput]]; [[#art50_cpt|art. 50, caput]]; [[#anexo2|Anexo II]]
 
 ## Notas de transcrição {#notas-transcricao}
 

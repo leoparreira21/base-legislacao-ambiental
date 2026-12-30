@@ -19,7 +19,7 @@ alterado_por: ["[[instrucao-normativa-ibama-21-2024]]"]
 revoga: ["[[instrucao-normativa-ibama-10-2013]]", "[[instrucao-normativa-ibama-15-2015]]"]
 revogado_por: []
 cita: ["[[decreto-federal-10139-2019]]", "[[decreto-federal-8973-2017]]", "[[portaria-ibama-2542-2020]]", "[[lei-federal-7735-1989]]", "[[lei-federal-12305-2010]]", "[[decreto-federal-10936-2022]]", "[[lei-federal-6206-1975]]", "[[resolucao-conama-1-1986]]", "[[decreto-federal-6514-2008]]"]
-tags: [ctf]
+tags: [certidao, certificado-regularidade, ctf, validade]
 fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não substitui a respectiva publicação no Diário Oficial da União em 24/08/2021; com alterações da Instrução Normativa Ibama nº 21, de 17 de outubro de 2024\")"
 ---
 
@@ -700,6 +700,19 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 - **Normas revogadas por esta (art. 50).** As INs Ibama nº 10/2013 e nº 15/2015 não estão na base.
 - **Alteradora fora da base.** A IN Ibama nº 21/2024 não está na base; as relações foram registradas só aqui.
 - **Remissão imprecisa.** O art. 48, I, cita o "art. 17-I da Lei nº 6.938, de 1981"; não existe art. 17-I. O link aponta para o art. 17, inciso I, que institui o CTF de Atividades e Instrumentos de Defesa Ambiental.
+
+## Observações de aplicação {#observacoes-aplicacao}
+
+*Análises feitas com Leo sobre casos concretos. São interpretação, não texto normativo: conferir a redação em vigor antes de citar.*
+
+### Observação 1 – Certificado de Regularidade do CTF/AIDA {#obs1}
+
+- **Data:** 30/12/2026
+- **Pergunta:** Qual norma do Ibama regula a emissão do Certificado de Regularidade do CTF?
+- **Conclusão:** Para o CTF/AIDA (instrumentos de defesa ambiental), esta IN. O certificado vale três meses e depende de comprovante de inscrição ativo e da ausência de impeditivos. Ele não substitui o do CTF/APP, regulado pela IN Ibama 13/2021, quando os dois forem exigíveis (ver [[instrucao-normativa-ibama-13-2021#obs3|observação 3 da IN Ibama 13/2021]]).
+- **Fundamento:** [[#art42_cpt|art. 42, caput]] e [[#art42_par2|§ 2º]], [[#art43_cpt|art. 43]] e [[#art44_par1u|art. 44, parágrafo único]].
+- **Confirmação externa:** [página do Ibama sobre o Certificado de Regularidade](https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/certificado-de-regularidade), consultada em 30/12/2026.
+- **Dispositivos:** [[#art42_cpt|art. 42, caput]]; [[#art43_cpt|art. 43, caput]]; [[#art44_par1u|art. 44, parágrafo único]]
 
 ## Notas de transcrição {#notas-transcricao}
 

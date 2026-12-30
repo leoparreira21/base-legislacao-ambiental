@@ -190,6 +190,51 @@ def validar_papel(normas):
     return erros, avisos
 
 
+CAMPOS_OBSERVACAO = ["Data", "Pergunta", "Conclusão", "Fundamento", "Dispositivos"]
+RE_OBSERVACAO = re.compile(r"^### (Observação (\d+) – .+?) \{#(obs\d+)\}\s*$", re.M)
+
+
+def observacoes(corpo):
+    """Observações de aplicação da norma: [(título, id, {campo: valor})]; None se a norma não tem a seção."""
+    m = re.search(r"^## Observações de aplicação \{#observacoes-aplicacao\}\s*$(.*?)(?=^## |\Z)", corpo, re.M | re.S)
+    if not m:
+        return None
+    partes = RE_OBSERVACAO.split(m.group(1))
+    return [(partes[i], partes[i + 2], dict(re.findall(r"^- \*\*([^*]+):\*\* *(.*)$", partes[i + 3], re.M)))
+            for i in range(1, len(partes), 4)]
+
+
+def validar_observacoes(n, corpo):
+    obs = observacoes(corpo)
+    if obs is None:
+        return [f"{n}: seção de observações de aplicação fora do padrão (## Observações de aplicação {{#observacoes-aplicacao}})"] \
+            if re.search(r"^#+ Observaç(?:ão|ões) de aplicação", corpo, re.M) else []
+    erros = [] if obs else [f"{n}: seção de observações de aplicação sem nenhuma observação no padrão"]
+    for i, (titulo, ident, campos) in enumerate(obs, 1):
+        if ident != f"obs{i}" or not titulo.startswith(f"Observação {i} –"):
+            erros.append(f"{n}: observação {ident} fora da sequência (esperado Observação {i}, obs{i})")
+        faltam = [c for c in CAMPOS_OBSERVACAO if not campos.get(c, "").strip()]
+        if faltam:
+            erros.append(f"{n}#{ident}: observação sem {', '.join(faltam)}")
+        if campos.get("Data") and not re.fullmatch(r"\d{2}/\d{2}/\d{4}", campos["Data"].strip()):
+            erros.append(f"{n}#{ident}: data da observação deve ser DD/MM/AAAA")
+        if campos.get("Dispositivos") and "[[#" not in campos["Dispositivos"]:
+            erros.append(f"{n}#{ident}: 'Dispositivos' precisa de link para dispositivo da própria norma")
+    return erros
+
+
+def texto_observacoes(normas):
+    """Índice de todas as observações (observacoes.md), da mais recente para a mais antiga."""
+    itens = [(o[2].get("Data", ""), n, *o) for n, d in normas.items() for o in observacoes(d["corpo"]) or []]
+    itens.sort(key=lambda x: (x[1], int(x[3][3:])))
+    itens.sort(key=lambda x: x[0].split("/")[::-1], reverse=True)
+    linhas = ["# Observações de aplicação", "", "Gerado por `python scripts/validar.py --observacoes` a partir da seção \"Observações de aplicação\" de cada norma. "
+              "Análises feitas com Leo; interpretação, não texto normativo.", "", "| Data | Norma | Observação | Pergunta |", "|---|---|---|---|"]
+    linhas += [f"| {data} | {normas[n]['fm'].get('norma', n)} | [[{n}#{ident}\\|{titulo}]] | {c.get('Pergunta', '')} |"
+               for data, n, titulo, ident, c in itens]
+    return "\n".join(linhas) + "\n"
+
+
 def validar(normas):
     erros, avisos = validar_consultas(normas)
     e2, a2 = validar_papel(normas)
@@ -235,6 +280,7 @@ def validar(normas):
                     erros.append(f"{n}: numeração de {campo} sem a formatação correta; use {formatar_titulo(valor)!r}")
             for a in cabecalho_repetido(fm, corpo):
                 erros.append(f"{n}: cabeçalho duplicado: {a}")
+        erros += validar_observacoes(n, corpo)
         dup = [i for i, c in collections.Counter(ids[n]).items() if c > 1]
         if dup:
             erros.append(f"{n}: IDs duplicados {dup}")
@@ -303,6 +349,10 @@ if __name__ == "__main__":
     normas = carregar()
     if "--tags" in sys.argv:
         gerar_tags(normas); sys.exit(0)
+    if "--observacoes" in sys.argv:
+        with open(os.path.join(RAIZ, "observacoes.md"), "w", encoding="utf-8") as e:
+            e.write(texto_observacoes(normas))
+        print("observacoes.md gravado"); sys.exit(0)
     if "--afetados" in sys.argv:
         afetados(normas, sys.argv[sys.argv.index("--afetados") + 1]); sys.exit(0)
     erros, avisos = validar(normas)

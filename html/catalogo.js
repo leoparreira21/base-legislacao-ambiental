@@ -8630,7 +8630,10 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Cadastro Técnico Federal de instrumentos de defesa ambiental",
 "temas": {
+"certidao": "",
+"certificado-regularidade": "",
 "ctf": "",
+"validade": "",
 "redacao-alterada": "art7_cpt",
 "revogado": "art24_cpt_inc3"
 }
@@ -8700,6 +8703,7 @@ window.CATALOGO_NORMAS = [
 "area-contaminada": "",
 "area-degradada": "",
 "certidao": "",
+"certificado-regularidade": "",
 "cnpj": "",
 "cooperacao-institucional": "",
 "ctf": "",
@@ -8742,6 +8746,7 @@ window.CATALOGO_NORMAS = [
 "saneamento": "",
 "servico-utilidade": "",
 "suspensao-atividade": "",
+"taxa-ambiental": "",
 "tcfa": "",
 "transporte": "",
 "turismo": "",

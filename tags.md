@@ -126,6 +126,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#certidao` | 8 |
 | `#certidao-municipal` | 30 |
 | `#certidao-negativa-debito` | 2 |
+| `#certificado-regularidade` | 2 |
 | `#chamine` | 5 |
 | `#chumbo` | 7 |
 | `#cianobacteria` | 7 |
@@ -895,7 +896,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#uso-solo` | 42 |
 | `#usucapiao` | 1 |
 | `#utilidade-publica` | 12 |
-| `#validade` | 72 |
+| `#validade` | 73 |
 | `#valor-orientador` | 5 |
 | `#vaso-pressao` | 1 |
 | `#vazao` | 15 |
