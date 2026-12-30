@@ -1,0 +1,483 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "instrucao-normativa-iat-11-2026",
+  "norma_sha256": "f6b2661e15898c1abf6d812edc31794ebeeebecfc093734a80b48f5af0626971",
+  "data_leitura": "2026-12-30",
+  "papel": "procedimento",
+  "resumo": "Define o enquadramento de atividades de baixo risco ambiental por CNAE, porte e potencial poluidor no Paraná, indicando quando a autodeclaração pode dispensar ato público e quando não autoriza instalação ou operação.",
+  "territorio": "Paraná",
+  "atividades": [
+    "atividades econômicas por CNAE"
+  ],
+  "sinais": [
+    "CNAE e porte declarados",
+    "autodeclaração no sistema integrador",
+    "pedido de dispensa"
+  ],
+  "aplicacoes": [
+    {
+      "aspecto": "licenciamento",
+      "quando": "Há CNAE e porte declarados no pedido e o empreendedor busca enquadramento como Baixo Risco Ambiental.",
+      "exige": "Estabelecer critérios e parâmetros para a classificação das atividades econômicas consideradas de Baixo Risco Ambiental, considerando os critérios de porte, potencial poluidor e natureza da atividade, cujo Licenciamento Ambiental seja de competência do Órgão Ambiental Estadual.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art1",
+        "art1_cpt"
+      ],
+      "trecho": "Estabelecer critérios e parâmetros para a classificação das atividades econômicas consideradas de Baixo Risco Ambiental, considerando os critérios de porte, potencial poluidor e natureza da atividade, cujo Licenciamento "
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 2: Não se aplica aos atos de liberação no âmbito do INSTITUTO ÁGUA E TERRA - IAT a aprovação tácita prevista no IncisoIX, do art. 3, da Lei n. 13.874, de 20 de setembro de 2019 e no a",
+      "exige": "Na IN IAT 11/2026, o art. 2 determina: Não se aplica aos atos de liberação no âmbito do INSTITUTO ÁGUA E TERRA - IAT a aprovação tácita prevista no IncisoIX, do art. 3, da Lei n. 13.874, de 20 de setembro de 2019 e no art. 10 do Decreto n. 10.178, de 18 de dezembro de 2019, em virtude do disposto no § 3°, art. 14, da ",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art2",
+        "art2_cpt"
+      ],
+      "trecho": "Não se aplica aos atos de liberação no âmbito do INSTITUTO ÁGUA E TERRA - IAT a aprovação tácita prevista no IncisoIX, do art. 3, da Lei n. 13.874, de 20 de setembro de 2019 e no art. 10 do Decreto n. 10.178, de 18 de de"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 3: Para efeito desta Instrução Normativa, considera-se:",
+      "exige": "Na IN IAT 11/2026, o art. 3 determina: Para efeito desta Instrução Normativa, considera-se:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art3",
+        "art3_cpt"
+      ],
+      "trecho": "Para efeito desta Instrução Normativa, considera-se:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 4: A presente Instrução Normativa tem por finalidade estabelecer diretrizes para simplificação dos procedimentos de licenciamento ambiental no âmbito do Estado do Paraná, tendo como p",
+      "exige": "Na IN IAT 11/2026, o art. 4 determina: A presente Instrução Normativa tem por finalidade estabelecer diretrizes para simplificação dos procedimentos de licenciamento ambiental no âmbito do Estado do Paraná, tendo como premissas:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art4",
+        "art4_cpt"
+      ],
+      "trecho": "A presente Instrução Normativa tem por finalidade estabelecer diretrizes para simplificação dos procedimentos de licenciamento ambiental no âmbito do Estado do Paraná, tendo como premissas:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 5: Os critérios e procedimentos a serem adotados no âmbito do Licenciamento Ambiental no Estado do Paraná estão estabelecidos na Lei Estadual nº 22.252, de 12 de dezembro de 2024 e no",
+      "exige": "Na IN IAT 11/2026, o art. 5 determina: Os critérios e procedimentos a serem adotados no âmbito do Licenciamento Ambiental no Estado do Paraná estão estabelecidos na Lei Estadual nº 22.252, de 12 de dezembro de 2024 e no Decreto Estadual nº 9541, de 11 de abril de 2025, ou outra que vier a substituí-la.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art5",
+        "art5_cpt"
+      ],
+      "trecho": "Os critérios e procedimentos a serem adotados no âmbito do Licenciamento Ambiental no Estado do Paraná estão estabelecidos na Lei Estadual nº 22.252, de 12 de dezembro de 2024 e no Decreto Estadual nº 9541, de 11 de abri"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 6: Para fins desta Instrução Normativa, o órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá os seguintes atos administrativos:",
+      "exige": "Na IN IAT 11/2026, o art. 6 determina: Para fins desta Instrução Normativa, o órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá os seguintes atos administrativos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art6",
+        "art6_cpt"
+      ],
+      "trecho": "Para fins desta Instrução Normativa, o órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá os seguintes atos administrativos:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 7: Para fins desta Instrução Normativa classifica-se as atividades de risco para fins de controle ambiental:",
+      "exige": "Na IN IAT 11/2026, o art. 7 determina: Para fins desta Instrução Normativa classifica-se as atividades de risco para fins de controle ambiental:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art7",
+        "art7_cpt"
+      ],
+      "trecho": "Para fins desta Instrução Normativa classifica-se as atividades de risco para fins de controle ambiental:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 8: A classificação do grau de risco ambiental de uma atividade econômica é estabelecida de acordo com seu porte e potencial poluidor/degradador do meio ambiente, que determinam a magn",
+      "exige": "Na IN IAT 11/2026, o art. 8 determina: A classificação do grau de risco ambiental de uma atividade econômica é estabelecida de acordo com seu porte e potencial poluidor/degradador do meio ambiente, que determinam a magnitude do impacto ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art8",
+        "art8_cpt"
+      ],
+      "trecho": "A classificação do grau de risco ambiental de uma atividade econômica é estabelecida de acordo com seu porte e potencial poluidor/degradador do meio ambiente, que determinam a magnitude do impacto ambiental."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "A atividade aparece na listagem de baixo risco ou baixo risco condicionado e o requerimento é feito por autodeclaração.",
+      "exige": "São consideradas atividades de Baixo Risco Ambiental e Baixo Risco Ambiental Condicionado, observadas as condições determinadas para as mesmas nesta Instrução Normativa, inclusive a atividade econômica principal e as secundárias pretendidas pelo interessado, desde que atendam a todos os seguintes critérios:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art9",
+        "art9_cpt"
+      ],
+      "trecho": "São consideradas atividades de Baixo Risco Ambiental e Baixo Risco Ambiental Condicionado, observadas as condições determinadas para as mesmas nesta Instrução Normativa, inclusive a atividade econômica principal e as sec"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O empreendedor pede isenção de ato público de liberação por autodeclaração.",
+      "exige": "A isenção do ato público de liberação se aplica somente aos requerimentos realizados com base em auto declaração do empreendedor no sistema integrador, cuja atividade encontra-se no ANEXO ÚNICO do Decreto n° 10.590/2025, que alterou o Decreto n° 3434.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art10",
+        "art10_cpt"
+      ],
+      "trecho": "A isenção do ato público de liberação se aplica somente aos requerimentos realizados com base em auto declaração do empreendedor no sistema integrador, cuja atividade encontra-se no ANEXO ÚNICO do Decreto n° 10.590/2025,"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 11: É de responsabilidade do representante legal da atividade as informações declaradas que porventura enquadrem a atividade executada como de Baixo Risco Ambiental.",
+      "exige": "Na IN IAT 11/2026, o art. 11 determina: É de responsabilidade do representante legal da atividade as informações declaradas que porventura enquadrem a atividade executada como de Baixo Risco Ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art11",
+        "art11_cpt"
+      ],
+      "trecho": "É de responsabilidade do representante legal da atividade as informações declaradas que porventura enquadrem a atividade executada como de Baixo Risco Ambiental."
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 12: O Baixo Risco Ambiental não isenta a atividade ou empreendimento de ser fiscalizado pelos órgãos ambientais competentes.",
+      "exige": "Na IN IAT 11/2026, o art. 12 determina: O Baixo Risco Ambiental não isenta a atividade ou empreendimento de ser fiscalizado pelos órgãos ambientais competentes.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art12",
+        "art12_cpt"
+      ],
+      "trecho": "O Baixo Risco Ambiental não isenta a atividade ou empreendimento de ser fiscalizado pelos órgãos ambientais competentes."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 13: Se necessário o sistema integrador poderá emitir a Declaração de Atividade de Baixo Risco Ambiental informando que a atividade não se enquadra como atividade sujeita ao Licenciamen",
+      "exige": "Na IN IAT 11/2026, o art. 13 determina: Se necessário o sistema integrador poderá emitir a Declaração de Atividade de Baixo Risco Ambiental informando que a atividade não se enquadra como atividade sujeita ao Licenciamento Ambiental perante o Instituto Água e Terra.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art13",
+        "art13_cpt"
+      ],
+      "trecho": "Se necessário o sistema integrador poderá emitir a Declaração de Atividade de Baixo Risco Ambiental informando que a atividade não se enquadra como atividade sujeita ao Licenciamento Ambiental perante o Instituto Água e "
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O estabelecimento exerce mais de uma atividade no mesmo local.",
+      "exige": "Para a definição do grau de risco ambiental, todas as atividades exercidas pelo estabelecimento no local devem ser declaradas no requerimento de licenciamento e também no sistema da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios – REDESIM, por meio dos códigos da Classificação Nacional de ",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art14",
+        "art14_cpt"
+      ],
+      "trecho": "Para a definição do grau de risco ambiental, todas as atividades exercidas pelo estabelecimento no local devem ser declaradas no requerimento de licenciamento e também no sistema da Rede Nacional para a Simplificação do "
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 15: É de inteira responsabilidade do representante legal do empreendimento o reconhecimento formal do cumprimento dos requisitos exigidos para o exercício da atividade de Baixo Risco.",
+      "exige": "Na IN IAT 11/2026, o art. 15 determina: É de inteira responsabilidade do representante legal do empreendimento o reconhecimento formal do cumprimento dos requisitos exigidos para o exercício da atividade de Baixo Risco.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art15",
+        "art15_cpt"
+      ],
+      "trecho": "É de inteira responsabilidade do representante legal do empreendimento o reconhecimento formal do cumprimento dos requisitos exigidos para o exercício da atividade de Baixo Risco."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 16: A classificação das atividades como de Baixo Risco Ambiental, nos termos desta Instrução Normativa, não autoriza ou regulariza, em nenhuma hipótese, a instalação ou operação de ati",
+      "exige": "Na IN IAT 11/2026, o art. 16 determina: A classificação das atividades como de Baixo Risco Ambiental, nos termos desta Instrução Normativa, não autoriza ou regulariza, em nenhuma hipótese, a instalação ou operação de atividades sem os devidos controles ambientais, quando necessários, assim como a implantação do empreen",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art16",
+        "art16_cpt"
+      ],
+      "trecho": "A classificação das atividades como de Baixo Risco Ambiental, nos termos desta Instrução Normativa, não autoriza ou regulariza, em nenhuma hipótese, a instalação ou operação de atividades sem os devidos controles ambient"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 17: A classificação das atividades como de Baixo Risco Ambiental, nos termos desta Instrução Normativa, não isenta as pessoas físicas e jurídicas da aplicação da Lei Federal nº 12.651,",
+      "exige": "Na IN IAT 11/2026, o art. 17 determina: A classificação das atividades como de Baixo Risco Ambiental, nos termos desta Instrução Normativa, não isenta as pessoas físicas e jurídicas da aplicação da Lei Federal nº 12.651, de 25 de maio de 2012 e seus decretos regulamentadores.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art17",
+        "art17_cpt"
+      ],
+      "trecho": "A classificação das atividades como de Baixo Risco Ambiental, nos termos desta Instrução Normativa, não isenta as pessoas físicas e jurídicas da aplicação da Lei Federal nº 12.651, de 25 de maio de 2012 e seus decretos r"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 18: A classificação das atividades como de Baixo Risco Ambiental, nos termos desta Instrução Normativa referem-se, exclusivamente, aos aspectos ambientais da atividade determinada, e q",
+      "exige": "Na IN IAT 11/2026, o art. 18 determina: A classificação das atividades como de Baixo Risco Ambiental, nos termos desta Instrução Normativa referem-se, exclusivamente, aos aspectos ambientais da atividade determinada, e quando couber, não inibe ou restringe a ação dos demais órgãos e instituições fiscalizadoras nem deso",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art18",
+        "art18_cpt"
+      ],
+      "trecho": "A classificação das atividades como de Baixo Risco Ambiental, nos termos desta Instrução Normativa referem-se, exclusivamente, aos aspectos ambientais da atividade determinada, e quando couber, não inibe ou restringe a a"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 19: A apresentação de informações falsas ou enganosas e a omissão, ainda que parcial, dos dados de caracterização das atividades e/ou do empreendimento, bem como o exercício de qualque",
+      "exige": "Na IN IAT 11/2026, o art. 19 determina: A apresentação de informações falsas ou enganosas e a omissão, ainda que parcial, dos dados de caracterização das atividades e/ou do empreendimento, bem como o exercício de qualquer conduta ou atividade lesiva ao meio ambiente, ensejarão a aplicação das sanções administrativas pr",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art19",
+        "art19_cpt"
+      ],
+      "trecho": "A apresentação de informações falsas ou enganosas e a omissão, ainda que parcial, dos dados de caracterização das atividades e/ou do empreendimento, bem como o exercício de qualquer conduta ou atividade lesiva ao meio am"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O órgão realiza fiscalização ou auto de infração.",
+      "exige": "O disposto nesta INSTRUÇÃO NORMATIVA não se aplica ao ato ou ao procedimento administrativo de natureza fiscalizatória, decorrente do exercício de poder de polícia pelo órgão ou pela entidade, após o ato público de liberação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art20",
+        "art20_cpt"
+      ],
+      "trecho": "O disposto nesta INSTRUÇÃO NORMATIVA não se aplica ao ato ou ao procedimento administrativo de natureza fiscalizatória, decorrente do exercício de poder de polícia pelo órgão ou pela entidade, após o ato público de liber"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O licenciamento é de competência de outro órgão.",
+      "exige": "Esta INSTRUÇÃO NORMATIVA não se aplica aos empreendimentos e às atividades cuja competência para o licenciamento ambiental seja de outros órgãos ou esferas ou aos empreendimentos que exercerão suas atividades exclusivamente no território de municípios aptos a exercerem sua competência quanto ao licenciamento ambiental, sendo fac",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art21",
+        "art21_cpt"
+      ],
+      "trecho": "Esta INSTRUÇÃO NORMATIVA não se aplica aos empreendimentos e às atividades cuja competência para o licenciamento ambiental seja de outros órgãos ou esferas ou aos empreendimentos que exercerão suas atividades exclusivame"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 22: Caso as atividades elencadas em normativas legais do IAT, coincidam com aquelas consideradas de impacto ambiental local pelo Conselho Estadual de Meio Ambiente (CEMA), caberá aos m",
+      "exige": "Na IN IAT 11/2026, o art. 22 determina: Caso as atividades elencadas em normativas legais do IAT, coincidam com aquelas consideradas de impacto ambiental local pelo Conselho Estadual de Meio Ambiente (CEMA), caberá aos municípios, dentro de sua competência para o licenciamento ambiental, conforme disciplinado na legisl",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art22",
+        "art22_cpt"
+      ],
+      "trecho": "Caso as atividades elencadas em normativas legais do IAT, coincidam com aquelas consideradas de impacto ambiental local pelo Conselho Estadual de Meio Ambiente (CEMA), caberá aos municípios, dentro de sua competência par"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 23: A listagem geral das atividades econômicas, considerando os códigos da Classificação Nacional de Atividade Econômica (CNAE), será definida em normativas legais a serem publicadas p",
+      "exige": "Na IN IAT 11/2026, o art. 23 determina: A listagem geral das atividades econômicas, considerando os códigos da Classificação Nacional de Atividade Econômica (CNAE), será definida em normativas legais a serem publicadas pelo INSTITUTO ÁGUA E TERRA – IAT.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art23",
+        "art23_cpt"
+      ],
+      "trecho": "A listagem geral das atividades econômicas, considerando os códigos da Classificação Nacional de Atividade Econômica (CNAE), será definida em normativas legais a serem publicadas pelo INSTITUTO ÁGUA E TERRA – IAT."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 24: Os atos de liberação emitidos em processos de licenciamento ambiental iniciados anteriormente à data de publicação desta INSTRUÇÃO NORMATIVA permanecem vigentes e deverão seguir o ",
+      "exige": "Na IN IAT 11/2026, o art. 24 determina: Os atos de liberação emitidos em processos de licenciamento ambiental iniciados anteriormente à data de publicação desta INSTRUÇÃO NORMATIVA permanecem vigentes e deverão seguir o trâmite no órgão ambiental competente até a sua conclusão.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art24",
+        "art24_cpt"
+      ],
+      "trecho": "Os atos de liberação emitidos em processos de licenciamento ambiental iniciados anteriormente à data de publicação desta INSTRUÇÃO NORMATIVA permanecem vigentes e deverão seguir o trâmite no órgão ambiental competente at"
+    }
+  ],
+  "nao_se_aplica": [
+    "Fora do âmbito da IN IAT 11-2026: o caso não envolve atividades econômicas por CNAE nem apresenta o sinal CNAE e porte declarados."
+  ],
+  "relacoes": [],
+  "artigos_sem_efeito_no_caso": [
+    "art25"
+  ],
+  "duvidas": []
+}

@@ -1,0 +1,615 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "instrucao-normativa-iat-15-2025",
+  "norma_sha256": "2498063f9210c1417c9d30d54bbdf80fbae56e492231ec5f8a65f6e79df119fb",
+  "data_leitura": "2026-12-30",
+  "papel": "procedimento",
+  "resumo": "Define elaboração, análise, aprovação e monitoramento do Plano de Resgate da Flora vinculado à autorização de supressão de vegetação nativa no Paraná.",
+  "territorio": "Paraná",
+  "atividades": [
+    "supressão de vegetação nativa",
+    "resgate de flora"
+  ],
+  "sinais": [
+    "autorização de supressão",
+    "plano de resgate",
+    "material botânico"
+  ],
+  "aplicacoes": [
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Foi autorizada supressão de vegetação nativa e o processo exige Plano de Resgate da Flora.",
+      "exige": "Estabelecer critérios e procedimentos para elaboração, análise, aprovação e acompanhamento da execução de Planos de Resgate da Flora, decorrentes de autorização de supressão de vegetação nativa no estado do Paraná.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art1",
+        "art1_cpt"
+      ],
+      "trecho": "Estabelecer critérios e procedimentos para elaboração, análise, aprovação e acompanhamento da execução de Planos de Resgate da Flora, decorrentes de autorização de supressão de vegetação nativa no estado do Paraná."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 2: Para efeitos desta Instrução Normativa, são adotadas as seguintes definições:",
+      "exige": "Na IN IAT 15/2025, o art. 2 determina: Para efeitos desta Instrução Normativa, são adotadas as seguintes definições:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art2",
+        "art2_cpt"
+      ],
+      "trecho": "Para efeitos desta Instrução Normativa, são adotadas as seguintes definições:"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 3: Esta Instrução Normativa tem por objetivos:",
+      "exige": "Na IN IAT 15/2025, o art. 3 determina: Esta Instrução Normativa tem por objetivos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art3",
+        "art3_cpt"
+      ],
+      "trecho": "Esta Instrução Normativa tem por objetivos:"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 4: Para as formações florestais nativas no estado do Paraná, o Plano de Resgate da Flora – PRF será obrigatório de acordo com a extensão, o estágio sucessional e a localização da área",
+      "exige": "Na IN IAT 15/2025, o art. 4 determina: Para as formações florestais nativas no estado do Paraná, o Plano de Resgate da Flora – PRF será obrigatório de acordo com a extensão, o estágio sucessional e a localização da área a ser suprimida:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art4",
+        "art4_cpt"
+      ],
+      "trecho": "Para as formações florestais nativas no estado do Paraná, o Plano de Resgate da Flora – PRF será obrigatório de acordo com a extensão, o estágio sucessional e a localização da área a ser suprimida:"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 5: Para o procedimento de resgate de flora, é necessária a apresentação de Plano de Resgate de Flora (PRF), tendo como base o estudo ambiental e demais requisitos da presente Instruçã",
+      "exige": "Na IN IAT 15/2025, o art. 5 determina: Para o procedimento de resgate de flora, é necessária a apresentação de Plano de Resgate de Flora (PRF), tendo como base o estudo ambiental e demais requisitos da presente Instrução Normativa.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art5",
+        "art5_cpt"
+      ],
+      "trecho": "Para o procedimento de resgate de flora, é necessária a apresentação de Plano de Resgate de Flora (PRF), tendo como base o estudo ambiental e demais requisitos da presente Instrução Normativa."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O PRF será executado durante a supressão autorizada.",
+      "exige": "O Plano de Resgate de Flora deverá considerar a especificidade de cada tipologia da vegetação suprimida.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art6",
+        "art6_cpt"
+      ],
+      "trecho": "O Plano de Resgate de Flora deverá considerar a especificidade de cada tipologia da vegetação suprimida."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 7: O Plano de Resgate de Flora deverá ser elaborado e executado por profissional habilitado, conforme regulamentação do Conselho de Classe, devidamente acompanhado por Anotação de Res",
+      "exige": "Na IN IAT 15/2025, o art. 7 determina: O Plano de Resgate de Flora deverá ser elaborado e executado por profissional habilitado, conforme regulamentação do Conselho de Classe, devidamente acompanhado por Anotação de Responsabilidade Técnica – ART.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art7",
+        "art7_cpt"
+      ],
+      "trecho": "O Plano de Resgate de Flora deverá ser elaborado e executado por profissional habilitado, conforme regulamentação do Conselho de Classe, devidamente acompanhado por Anotação de Responsabilidade Técnica – ART."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 8: O Plano de Resgate de Flora deverá ser apresentado conforme os requisitos mínimos contidos no Termo de Referência, que consta no Anexo I desta instrução normativa.",
+      "exige": "Na IN IAT 15/2025, o art. 8 determina: O Plano de Resgate de Flora deverá ser apresentado conforme os requisitos mínimos contidos no Termo de Referência, que consta no Anexo I desta instrução normativa.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art8",
+        "art8_cpt"
+      ],
+      "trecho": "O Plano de Resgate de Flora deverá ser apresentado conforme os requisitos mínimos contidos no Termo de Referência, que consta no Anexo I desta instrução normativa."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 9: O PRF deve conter uma descrição detalhada dos procedimentos metodológicos, das áreas de abrangência das atividades de resgate e de destinação. O resgate deverá contemplar as seguin",
+      "exige": "Na IN IAT 15/2025, o art. 9 determina: O PRF deve conter uma descrição detalhada dos procedimentos metodológicos, das áreas de abrangência das atividades de resgate e de destinação. O resgate deverá contemplar as seguintes modalidades:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art9",
+        "art9_cpt"
+      ],
+      "trecho": "O PRF deve conter uma descrição detalhada dos procedimentos metodológicos, das áreas de abrangência das atividades de resgate e de destinação. O resgate deverá contemplar as seguintes modalidades:"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 10: Para a coleta do germoplasma, a metodologia do PRF deverá prever:",
+      "exige": "Na IN IAT 15/2025, o art. 10 determina: Para a coleta do germoplasma, a metodologia do PRF deverá prever:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art10",
+        "art10_cpt"
+      ],
+      "trecho": "Para a coleta do germoplasma, a metodologia do PRF deverá prever:"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 11: Plano de Resgate de Flora deve contemplar a variedade de espécies da flora nativa ocorrente na fitofisionomia local, com prioridade para espécies endêmicas, raras e ameaçadas de ex",
+      "exige": "Na IN IAT 15/2025, o art. 11 determina: Plano de Resgate de Flora deve contemplar a variedade de espécies da flora nativa ocorrente na fitofisionomia local, com prioridade para espécies endêmicas, raras e ameaçadas de extinção que constam nas listas oficiais.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art11",
+        "art11_cpt"
+      ],
+      "trecho": "Plano de Resgate de Flora deve contemplar a variedade de espécies da flora nativa ocorrente na fitofisionomia local, com prioridade para espécies endêmicas, raras e ameaçadas de extinção que constam nas listas oficiais."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 12: Nos casos em que o PRF contemplar a destinação de material para áreas de compensação ambiental, poderão ser realizadas as técnicas de transposição de topsoil, serrapilheira, banco ",
+      "exige": "Na IN IAT 15/2025, o art. 12 determina: Nos casos em que o PRF contemplar a destinação de material para áreas de compensação ambiental, poderão ser realizadas as técnicas de transposição de topsoil, serrapilheira, banco de plântulas e/ou mudas da área em que será suprimida. O material recolhido na área de supressão dev",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art12",
+        "art12_cpt"
+      ],
+      "trecho": "Nos casos em que o PRF contemplar a destinação de material para áreas de compensação ambiental, poderão ser realizadas as técnicas de transposição de topsoil, serrapilheira, banco de plântulas e/ou mudas da área em que s"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 13: Deverão ser resgatados espécimes adequados para o transplante, considerando a viabilidade para o transporte e condições fitossanitárias.",
+      "exige": "Na IN IAT 15/2025, o art. 13 determina: Deverão ser resgatados espécimes adequados para o transplante, considerando a viabilidade para o transporte e condições fitossanitárias.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art13",
+        "art13_cpt"
+      ],
+      "trecho": "Deverão ser resgatados espécimes adequados para o transplante, considerando a viabilidade para o transporte e condições fitossanitárias."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 14: As epífitas, hemiepífitas e xaxins resgatados serão prioritariamente transplantados em remanescentes de vegetação do entorno com características similares ao local de coleta, prefe",
+      "exige": "Na IN IAT 15/2025, o art. 14 determina: As epífitas, hemiepífitas e xaxins resgatados serão prioritariamente transplantados em remanescentes de vegetação do entorno com características similares ao local de coleta, preferencialmente em áreas protegidas, ou em áreas alvo de projetos de compensação florestal.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art14",
+        "art14_cpt"
+      ],
+      "trecho": "As epífitas, hemiepífitas e xaxins resgatados serão prioritariamente transplantados em remanescentes de vegetação do entorno com características similares ao local de coleta, preferencialmente em áreas protegidas, ou em "
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O responsável apresenta relatório de execução do resgate.",
+      "exige": "Cada transplante deverá ser devidamente registrado e as informações apresentadas no Relatório de Execução e Monitoramento do PRF, conforme Anexo II.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art15",
+        "art15_cpt"
+      ],
+      "trecho": "Cada transplante deverá ser devidamente registrado e as informações apresentadas no Relatório de Execução e Monitoramento do PRF, conforme Anexo II."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 16: resgate de flora deve abranger espécies matrizes presentes na área a ser suprimida, contemplando os seguintes critérios:",
+      "exige": "Na IN IAT 15/2025, o art. 16 determina: resgate de flora deve abranger espécies matrizes presentes na área a ser suprimida, contemplando os seguintes critérios:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art16",
+        "art16_cpt"
+      ],
+      "trecho": "resgate de flora deve abranger espécies matrizes presentes na área a ser suprimida, contemplando os seguintes critérios:"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 17: Em casos excepcionais, poderão ser aceitas coletas de sementes em áreas no entorno da área a ser suprimida, desde que com a devida anuência dos proprietários/possuidores.",
+      "exige": "Na IN IAT 15/2025, o art. 17 determina: Em casos excepcionais, poderão ser aceitas coletas de sementes em áreas no entorno da área a ser suprimida, desde que com a devida anuência dos proprietários/possuidores.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art17",
+        "art17_cpt"
+      ],
+      "trecho": "Em casos excepcionais, poderão ser aceitas coletas de sementes em áreas no entorno da área a ser suprimida, desde que com a devida anuência dos proprietários/possuidores."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 18: As sementes florestais coletadas deverão ser prioritariamente destinadas aos laboratórios e viveiros do IAT, desde que apresentem alta viabilidade e desde que em quantidade mínima ",
+      "exige": "Na IN IAT 15/2025, o art. 18 determina: As sementes florestais coletadas deverão ser prioritariamente destinadas aos laboratórios e viveiros do IAT, desde que apresentem alta viabilidade e desde que em quantidade mínima suficiente para atender os padrões de germinação estabelecidos pelos laboratórios e viveiros do IAT.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art18",
+        "art18_cpt"
+      ],
+      "trecho": "As sementes florestais coletadas deverão ser prioritariamente destinadas aos laboratórios e viveiros do IAT, desde que apresentem alta viabilidade e desde que em quantidade mínima suficiente para atender os padrões de ge"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 19: s padrões quali-quantitativo para recebimento, pelo IAT, do material de coleta de sementes provenientes de Planos de Resgate da Flora deverão estar de acordo com as especificações ",
+      "exige": "Na IN IAT 15/2025, o art. 19 determina: s padrões quali-quantitativo para recebimento, pelo IAT, do material de coleta de sementes provenientes de Planos de Resgate da Flora deverão estar de acordo com as especificações contidas no Anexo III.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art19",
+        "art19_cpt"
+      ],
+      "trecho": "s padrões quali-quantitativo para recebimento, pelo IAT, do material de coleta de sementes provenientes de Planos de Resgate da Flora deverão estar de acordo com as especificações contidas no Anexo III."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 20: As sementes devem ser adequadamente armazenadas, identificadas com etiqueta apropriada e, por fim, destinadas aos viveiros indicados no PRF.",
+      "exige": "Na IN IAT 15/2025, o art. 20 determina: As sementes devem ser adequadamente armazenadas, identificadas com etiqueta apropriada e, por fim, destinadas aos viveiros indicados no PRF.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art20",
+        "art20_cpt"
+      ],
+      "trecho": "As sementes devem ser adequadamente armazenadas, identificadas com etiqueta apropriada e, por fim, destinadas aos viveiros indicados no PRF."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 21: Para o aceite de PRF com a destinação das sementes para o IAT, o técnico que analisa o PRF deverá realizar consulta à coordenação do viveiro e/ou laboratório de sementes, que dever",
+      "exige": "Na IN IAT 15/2025, o art. 21 determina: Para o aceite de PRF com a destinação das sementes para o IAT, o técnico que analisa o PRF deverá realizar consulta à coordenação do viveiro e/ou laboratório de sementes, que deverá se manifestar previamente sobre a viabilidade de aceite e produção do material.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art21",
+        "art21_cpt"
+      ],
+      "trecho": "Para o aceite de PRF com a destinação das sementes para o IAT, o técnico que analisa o PRF deverá realizar consulta à coordenação do viveiro e/ou laboratório de sementes, que deverá se manifestar previamente sobre a viab"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 22: Para a coleta de sementes o PRF, em caso de não aceitação pelos viveiros do IAT, poderá prever a:",
+      "exige": "Na IN IAT 15/2025, o art. 22 determina: Para a coleta de sementes o PRF, em caso de não aceitação pelos viveiros do IAT, poderá prever a:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art22",
+        "art22_cpt"
+      ],
+      "trecho": "Para a coleta de sementes o PRF, em caso de não aceitação pelos viveiros do IAT, poderá prever a:"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 23: Nos casos em que o PRF envolver áreas de supressão, com projeto compensação ambiental, o material poderá ser resgatado através do banco de sementes, utilizando as técnicas de resga",
+      "exige": "Na IN IAT 15/2025, o art. 23 determina: Nos casos em que o PRF envolver áreas de supressão, com projeto compensação ambiental, o material poderá ser resgatado através do banco de sementes, utilizando as técnicas de resgate através do banco de sementes, topsoil, conforme previsto no Anexo V.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art23",
+        "art23_cpt"
+      ],
+      "trecho": "Nos casos em que o PRF envolver áreas de supressão, com projeto compensação ambiental, o material poderá ser resgatado através do banco de sementes, utilizando as técnicas de resgate através do banco de sementes, topsoil"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 24: resgate científico deverá contemplar todas as espécies raras e ameaçadas de extinção e também de no mínimo 30% das demais espécies, conforme o inventário de vegetação nativa, conte",
+      "exige": "Na IN IAT 15/2025, o art. 24 determina: resgate científico deverá contemplar todas as espécies raras e ameaçadas de extinção e também de no mínimo 30% das demais espécies, conforme o inventário de vegetação nativa, contemplando todos os estratos da vegetação que será suprimida.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art24",
+        "art24_cpt"
+      ],
+      "trecho": "resgate científico deverá contemplar todas as espécies raras e ameaçadas de extinção e também de no mínimo 30% das demais espécies, conforme o inventário de vegetação nativa, contemplando todos os estratos da vegetação q"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 25: resgate científico de material botânico deverá ser executado com o propósito de constituir coleções de material biológico, visando a pesquisa científica e/ou atividades de educação",
+      "exige": "Na IN IAT 15/2025, o art. 25 determina: resgate científico de material botânico deverá ser executado com o propósito de constituir coleções de material biológico, visando a pesquisa científica e/ou atividades de educação ambiental, mediante a deposição em coleções de:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art25",
+        "art25_cpt"
+      ],
+      "trecho": "resgate científico de material botânico deverá ser executado com o propósito de constituir coleções de material biológico, visando a pesquisa científica e/ou atividades de educação ambiental, mediante a deposição em cole"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 26: Deverão ser apresentados relatórios semestrais de execução e monitoramento com informações de espécimes realocados e da destinação das sementes coletadas, por um período de 3 (três",
+      "exige": "Na IN IAT 15/2025, o art. 26 determina: Deverão ser apresentados relatórios semestrais de execução e monitoramento com informações de espécimes realocados e da destinação das sementes coletadas, por um período de 3 (três) anos, sendo o primeiro relatório no máximo 3 (três) meses após o resgate.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art26",
+        "art26_cpt"
+      ],
+      "trecho": "Deverão ser apresentados relatórios semestrais de execução e monitoramento com informações de espécimes realocados e da destinação das sementes coletadas, por um período de 3 (três) anos, sendo o primeiro relatório no má"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 27: As atividades de supressão, coleta e realocação deverão ser acompanhadas pela equipe técnica responsável e os eventos registrados em fotografias, com dados georreferenciados, para ",
+      "exige": "Na IN IAT 15/2025, o art. 27 determina: As atividades de supressão, coleta e realocação deverão ser acompanhadas pela equipe técnica responsável e os eventos registrados em fotografias, com dados georreferenciados, para composição do respectivo relatório.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art27",
+        "art27_cpt"
+      ],
+      "trecho": "As atividades de supressão, coleta e realocação deverão ser acompanhadas pela equipe técnica responsável e os eventos registrados em fotografias, com dados georreferenciados, para composição do respectivo relatório."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 28: Fica terminantemente proibido ao solicitante adentrar na área de terceiros, sem autorização formal e escrita do proprietário/possuidor, adicionado à apresentação da certidão da mat",
+      "exige": "Na IN IAT 15/2025, o art. 28 determina: Fica terminantemente proibido ao solicitante adentrar na área de terceiros, sem autorização formal e escrita do proprietário/possuidor, adicionado à apresentação da certidão da matrícula ou transcrição imobiliária emitida pelo respectivo Cartório de Registro de Imóveis ou documen",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art28",
+        "art28_cpt"
+      ],
+      "trecho": "Fica terminantemente proibido ao solicitante adentrar na área de terceiros, sem autorização formal e escrita do proprietário/possuidor, adicionado à apresentação da certidão da matrícula ou transcrição imobiliária emitid"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 29: não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas na Lei Federal nº 9.605, de 12 de fevereiro de 1998 e no Decreto Federal nº 6.514",
+      "exige": "Na IN IAT 15/2025, o art. 29 determina: não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas na Lei Federal nº 9.605, de 12 de fevereiro de 1998 e no Decreto Federal nº 6.514, de 22 de julho de 2008.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art29",
+        "art29_cpt"
+      ],
+      "trecho": "não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas na Lei Federal nº 9.605, de 12 de fevereiro de 1998 e no Decreto Federal nº 6.514, de 22 de julho de 2008."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O processo exige o documento ou informação previsto no ANEXO1 da instrucao-normativa-iat-15-2025.",
+      "exige": "O ANEXO1 da instrucao-normativa-iat-15-2025 deve ser apresentado conforme o termo de referência do anexo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo1_lin1"
+      ],
+      "trecho": "1. DESCRIÇÃO AMBIENTAL DA ÁREA DE SUPRESSÃO"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O processo exige o documento ou informação previsto no ANEXO2 da instrucao-normativa-iat-15-2025.",
+      "exige": "O ANEXO2 da instrucao-normativa-iat-15-2025 deve ser apresentado conforme o termo de referência do anexo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo2_lin1"
+      ],
+      "trecho": "O Relatório de Execução e Monitoramento deverá apresentar no mínimo as seguintes informações:"
+    }
+  ],
+  "nao_se_aplica": [
+    "Fora do âmbito da IN IAT 15-2025: o caso não envolve supressão de vegetação nativa nem apresenta o sinal autorização de supressão."
+  ],
+  "relacoes": [],
+  "artigos_sem_efeito_no_caso": [
+    "art30"
+  ],
+  "duvidas": []
+}

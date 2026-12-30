@@ -1,0 +1,2208 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "instrucao-normativa-iat-14-2026",
+  "norma_sha256": "e5cae028e2214aa78549ee5484738bdce76f68d36bfa467810176fefca6158d2",
+  "data_leitura": "2026-12-30",
+  "papel": "procedimento",
+  "resumo": "Regula o licenciamento de Unidades de Gerenciamento de Lodo e o uso agrícola de lodo de esgoto higienizado e produtos derivados, com porte, documentos, controle sanitário e monitoramento.",
+  "territorio": "Paraná",
+  "atividades": [
+    "unidade de gerenciamento de lodo",
+    "tratamento de lodo",
+    "uso agrícola de lodo"
+  ],
+  "sinais": [
+    "lodo de ETE",
+    "UGL",
+    "aplicação em solo agrícola"
+  ],
+  "aplicacoes": [
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 1: Estabelecer requisitos, critérios, diretrizes e procedimentos para o Licenciamento Ambiental de Unidades de Gerenciamento de lodo e para o uso agrícola de lodo de esgoto higienizad",
+      "exige": "Na IN IAT 14/2026, o art. 1 determina: Estabelecer requisitos, critérios, diretrizes e procedimentos para o Licenciamento Ambiental de Unidades de Gerenciamento de lodo e para o uso agrícola de lodo de esgoto higienizado e produto derivados processados no estado do Paraná.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art1",
+        "art1_cpt"
+      ],
+      "trecho": "Estabelecer requisitos, critérios, diretrizes e procedimentos para o Licenciamento Ambiental de Unidades de Gerenciamento de lodo e para o uso agrícola de lodo de esgoto higienizado e produto derivados processados no est"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O empreendimento trata lodo de esgoto ou pretende usar lodo higienizado na agricultura.",
+      "exige": "Esta Instrução Normativa se aplica para empreendimento de Unidade de Gerenciamento de Lodo que realiza o tratamento de lodo de esgoto sanitário.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art2",
+        "art2_cpt"
+      ],
+      "trecho": "Esta Instrução Normativa se aplica para empreendimento de Unidade de Gerenciamento de Lodo que realiza o tratamento de lodo de esgoto sanitário."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O licenciamento prevê uso do lodo em localidade que precisa ser informada à população.",
+      "exige": "O processo de licenciamento deve prever mecanismos de prestação de informações à população da localidade em que será utilizado o lodo de esgoto ou produto derivado sobre:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art3",
+        "art3_cpt"
+      ],
+      "trecho": "O processo de licenciamento deve prever mecanismos de prestação de informações à população da localidade em que será utilizado o lodo de esgoto ou produto derivado sobre:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 4: Para fins desta Instrução Normativa consideram-se as seguintes definições:",
+      "exige": "Na IN IAT 14/2026, o art. 4 determina: Para fins desta Instrução Normativa consideram-se as seguintes definições:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art4",
+        "art4_cpt"
+      ],
+      "trecho": "Para fins desta Instrução Normativa consideram-se as seguintes definições:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 5: O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de Unidade de Gerenciamento de Lodo, os seguin",
+      "exige": "Na IN IAT 14/2026, o art. 5 determina: O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de Unidade de Gerenciamento de Lodo, os seguintes atos administrativos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art5",
+        "art5_cpt"
+      ],
+      "trecho": "O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de Unidade de Gerenciamento de Lodo, os seguintes atos administrativos:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 6: Para fins desta Instrução Normativa constituem modalidades de licenciamento ambiental:",
+      "exige": "Na IN IAT 14/2026, o art. 6 determina: Para fins desta Instrução Normativa constituem modalidades de licenciamento ambiental:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art6",
+        "art6_cpt"
+      ],
+      "trecho": "Para fins desta Instrução Normativa constituem modalidades de licenciamento ambiental:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 7: Para efeitos desta Instrução Normativa, as unidades de gerenciamento de lodo serão licenciadas de acordo com o porte.",
+      "exige": "Na IN IAT 14/2026, o art. 7 determina: Para efeitos desta Instrução Normativa, as unidades de gerenciamento de lodo serão licenciadas de acordo com o porte.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art7",
+        "art7_cpt"
+      ],
+      "trecho": "Para efeitos desta Instrução Normativa, as unidades de gerenciamento de lodo serão licenciadas de acordo com o porte."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O porte da Unidade de Gerenciamento de Lodo precisa ser definido.",
+      "exige": "Para os efeitos desta Instrução Normativa, o porte das unidades de gerenciamento de lodo será definido considerando sua aplicação de acordo com as tabelas constantes do ANEXO I.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art8",
+        "art8_cpt"
+      ],
+      "trecho": "Para os efeitos desta Instrução Normativa, o porte das unidades de gerenciamento de lodo será definido considerando sua aplicação de acordo com as tabelas constantes do ANEXO I."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 9: Para a concessão do licenciamento ambiental das unidades de gerenciamento de lodo, devem ser considerados os critérios de licenciamento estabelecidos nas tabelas constantes do ANEX",
+      "exige": "Na IN IAT 14/2026, o art. 9 determina: Para a concessão do licenciamento ambiental das unidades de gerenciamento de lodo, devem ser considerados os critérios de licenciamento estabelecidos nas tabelas constantes do ANEXO I.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art9",
+        "art9_cpt"
+      ],
+      "trecho": "Para a concessão do licenciamento ambiental das unidades de gerenciamento de lodo, devem ser considerados os critérios de licenciamento estabelecidos nas tabelas constantes do ANEXO I."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "A alteração do porte muda a modalidade de licenciamento.",
+      "exige": "Havendo qualquer alteração nas características do porte das unidades de gerenciamento de lodo que implique na mudança da modalidade de licenciamento, deverá ser requerido novo procedimento de licenciamento ambiental pelo empreendedor.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art10",
+        "art10_cpt"
+      ],
+      "trecho": "Havendo qualquer alteração nas características do porte das unidades de gerenciamento de lodo que implique na mudança da modalidade de licenciamento, deverá ser requerido novo procedimento de licenciamento ambiental pelo"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 11: Os requerimentos para Licença Ambiental Simplificada - LAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "exige": "Na IN IAT 14/2026, o art. 11 determina: Os requerimentos para Licença Ambiental Simplificada - LAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art11",
+        "art11_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença Ambiental Simplificada - LAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "A UGL concluiu a obra e pretende iniciar a operação.",
+      "exige": "A operação do empreendimento está condicionada a apresentação dos seguintes documentos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art12",
+        "art12_cpt"
+      ],
+      "trecho": "A operação do empreendimento está condicionada a apresentação dos seguintes documentos:"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "A implantação da UGL exige supressão de vegetação nativa.",
+      "exige": "Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art13",
+        "art13_cpt"
+      ],
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emi"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 14: Os empreendimentos definidos no CAPÍTULO III dessa instrução, que necessitam de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente.",
+      "exige": "Na IN IAT 14/2026, o art. 14 determina: Os empreendimentos definidos no CAPÍTULO III dessa instrução, que necessitam de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art14",
+        "art14_cpt"
+      ],
+      "trecho": "Os empreendimentos definidos no CAPÍTULO III dessa instrução, que necessitam de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 15: Os requerimentos para Licença Prévia - LP, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "exige": "Na IN IAT 14/2026, o art. 15 determina: Os requerimentos para Licença Prévia - LP, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art15",
+        "art15_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença Prévia - LP, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 16: Nos procedimentos de Licença Prévia – LP, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilid",
+      "exige": "Na IN IAT 14/2026, o art. 16 determina: Nos procedimentos de Licença Prévia – LP, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando análise integrada do licenciamento.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art16",
+        "art16_cpt"
+      ],
+      "trecho": "Nos procedimentos de Licença Prévia – LP, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando análise integr"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 17: A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
+      "exige": "Na IN IAT 14/2026, o art. 17 determina: A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art17",
+        "art17_cpt"
+      ],
+      "trecho": "A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 18: Os requerimentos para Licença de Instalação - LI, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "exige": "Na IN IAT 14/2026, o art. 18 determina: Os requerimentos para Licença de Instalação - LI, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art18",
+        "art18_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Instalação - LI, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 19: Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação – LI, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização A",
+      "exige": "Na IN IAT 14/2026, o art. 19 determina: Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação – LI, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art19",
+        "art19_cpt"
+      ],
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação – LI, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pel"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 20: Os requerimentos para Licença de Operação– LO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "exige": "Na IN IAT 14/2026, o art. 20 determina: Os requerimentos para Licença de Operação– LO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art20",
+        "art20_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Operação– LO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 21: O órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração",
+      "exige": "Na IN IAT 14/2026, o art. 21 determina: O órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração os seguintes aspectos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art21",
+        "art21_cpt"
+      ],
+      "trecho": "O órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração os seguintes aspectos:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 22: A Renovação do Licenciamento Ambiental se aplica à Licença Ambiental Simplificada e à Licença de Operação.",
+      "exige": "Na IN IAT 14/2026, o art. 22 determina: A Renovação do Licenciamento Ambiental se aplica à Licença Ambiental Simplificada e à Licença de Operação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art22",
+        "art22_cpt"
+      ],
+      "trecho": "A Renovação do Licenciamento Ambiental se aplica à Licença Ambiental Simplificada e à Licença de Operação."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 23: A Prorrogação do Licenciamento Ambiental se aplica à Licença Prévia, Licença Prévia de Ampliação, Licença de Instalação, Licença de Instalação de Ampliação e Licença de Instalação ",
+      "exige": "Na IN IAT 14/2026, o art. 23 determina: A Prorrogação do Licenciamento Ambiental se aplica à Licença Prévia, Licença Prévia de Ampliação, Licença de Instalação, Licença de Instalação de Ampliação e Licença de Instalação de Regularização desde que:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art23",
+        "art23_cpt"
+      ],
+      "trecho": "A Prorrogação do Licenciamento Ambiental se aplica à Licença Prévia, Licença Prévia de Ampliação, Licença de Instalação, Licença de Instalação de Ampliação e Licença de Instalação de Regularização desde que:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 24: Os requerimentos para Renovação da Licença Ambiental Simplificada – RLAS, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "exige": "Na IN IAT 14/2026, o art. 24 determina: Os requerimentos para Renovação da Licença Ambiental Simplificada – RLAS, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art24",
+        "art24_cpt"
+      ],
+      "trecho": "Os requerimentos para Renovação da Licença Ambiental Simplificada – RLAS, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 25: Os requerimentos para Renovação de Licença de Operação – RLO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "exige": "Na IN IAT 14/2026, o art. 25 determina: Os requerimentos para Renovação de Licença de Operação – RLO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art25",
+        "art25_cpt"
+      ],
+      "trecho": "Os requerimentos para Renovação de Licença de Operação – RLO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 26: Para as ampliações e/ou alterações definitivas, nos empreendimentos e/ou atividades detentoras de Licença de Operação – LO ou de Licença Ambiental Simplificada – LAS e que acarrete",
+      "exige": "Na IN IAT 14/2026, o art. 26 determina: Para as ampliações e/ou alterações definitivas, nos empreendimentos e/ou atividades detentoras de Licença de Operação – LO ou de Licença Ambiental Simplificada – LAS e que acarretem em impactos ambientais na sua instalação e operação, bem como caracterizem aumento de potencial po",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art26",
+        "art26_cpt"
+      ],
+      "trecho": "Para as ampliações e/ou alterações definitivas, nos empreendimentos e/ou atividades detentoras de Licença de Operação – LO ou de Licença Ambiental Simplificada – LAS e que acarretem em impactos ambientais na sua instalaç"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 27: As informações prestadas nos requerimentos de licenciamento de ampliação deverão contemplar o empreendimento em operação, bem como ampliação prevista.",
+      "exige": "Na IN IAT 14/2026, o art. 27 determina: As informações prestadas nos requerimentos de licenciamento de ampliação deverão contemplar o empreendimento em operação, bem como ampliação prevista.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art27",
+        "art27_cpt"
+      ],
+      "trecho": "As informações prestadas nos requerimentos de licenciamento de ampliação deverão contemplar o empreendimento em operação, bem como ampliação prevista."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 28: A Licença Ambiental Simplificada de Ampliação – LASA aprova a localização e a concepção de ampliações ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Li",
+      "exige": "Na IN IAT 14/2026, o art. 28 determina: A Licença Ambiental Simplificada de Ampliação – LASA aprova a localização e a concepção de ampliações ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença Ambiental Simplificada – LAS, somente nos casos em que a somatória do porte da estrutura exist",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art28",
+        "art28_cpt"
+      ],
+      "trecho": "A Licença Ambiental Simplificada de Ampliação – LASA aprova a localização e a concepção de ampliações ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença Ambiental Simplificada – LAS, some"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 29: Os requerimentos para Licença Ambiental Simplificada de Ampliação – LASA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "exige": "Na IN IAT 14/2026, o art. 29 determina: Os requerimentos para Licença Ambiental Simplificada de Ampliação – LASA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art29",
+        "art29_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença Ambiental Simplificada de Ampliação – LASA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 30: Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada de Ampliação - LASA somente poderá ser emitida acompanhada da respectiva Autorização Fl",
+      "exige": "Na IN IAT 14/2026, o art. 30 determina: Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada de Ampliação - LASA somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art30",
+        "art30_cpt"
+      ],
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada de Ampliação - LASA somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referent"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 31: A Licença Prévia de Ampliação - LPA se aplica para empreendimentos e/ou atividades detentoras de Licença Ambiental Simplificada – LAS e Licença de Operação – LO.",
+      "exige": "Na IN IAT 14/2026, o art. 31 determina: A Licença Prévia de Ampliação - LPA se aplica para empreendimentos e/ou atividades detentoras de Licença Ambiental Simplificada – LAS e Licença de Operação – LO.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art31",
+        "art31_cpt"
+      ],
+      "trecho": "A Licença Prévia de Ampliação - LPA se aplica para empreendimentos e/ou atividades detentoras de Licença Ambiental Simplificada – LAS e Licença de Operação – LO."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 32: Os requerimentos para Licença Prévia de Ampliação – LPA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "exige": "Na IN IAT 14/2026, o art. 32 determina: Os requerimentos para Licença Prévia de Ampliação – LPA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art32",
+        "art32_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença Prévia de Ampliação – LPA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 33: Nos procedimentos de Licença Prévia de Ampliação - LPA, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal ",
+      "exige": "Na IN IAT 14/2026, o art. 33 determina: Nos procedimentos de Licença Prévia de Ampliação - LPA, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando análise integrada do licenciamento.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art33",
+        "art33_cpt"
+      ],
+      "trecho": "Nos procedimentos de Licença Prévia de Ampliação - LPA, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando "
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 34: A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
+      "exige": "Na IN IAT 14/2026, o art. 34 determina: A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art34",
+        "art34_cpt"
+      ],
+      "trecho": "A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 35: A Licença de Instalação de Ampliação – LIA se aplica exclusivamente para os empreendimentos e/ou atividades detentores de Licença Prévia de Ampliação – LPA.",
+      "exige": "Na IN IAT 14/2026, o art. 35 determina: A Licença de Instalação de Ampliação – LIA se aplica exclusivamente para os empreendimentos e/ou atividades detentores de Licença Prévia de Ampliação – LPA.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art35",
+        "art35_cpt"
+      ],
+      "trecho": "A Licença de Instalação de Ampliação – LIA se aplica exclusivamente para os empreendimentos e/ou atividades detentores de Licença Prévia de Ampliação – LPA."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 36: Os requerimentos para Licença de Instalação de Ampliação – LIA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "exige": "Na IN IAT 14/2026, o art. 36 determina: Os requerimentos para Licença de Instalação de Ampliação – LIA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art36",
+        "art36_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Instalação de Ampliação – LIA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 37: Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Ampliação - LIA, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e",
+      "exige": "Na IN IAT 14/2026, o art. 37 determina: Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Ampliação - LIA, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art37",
+        "art37_cpt"
+      ],
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Ampliação - LIA, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 38: A Licença de Operação se aplica exclusivamente para os empreendimentos e/ou atividades detentores de Licença Prévia de Ampliação – LPA, no caso de licenciamento bifásico ou, de Lic",
+      "exige": "Na IN IAT 14/2026, o art. 38 determina: A Licença de Operação se aplica exclusivamente para os empreendimentos e/ou atividades detentores de Licença Prévia de Ampliação – LPA, no caso de licenciamento bifásico ou, de Licença de Instalação de Ampliação – LIA, no caso de licenciamento trifásico.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art38",
+        "art38_cpt"
+      ],
+      "trecho": "A Licença de Operação se aplica exclusivamente para os empreendimentos e/ou atividades detentores de Licença Prévia de Ampliação – LPA, no caso de licenciamento bifásico ou, de Licença de Instalação de Ampliação – LIA, n"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 39: Os requerimentos para Licença de Operação de Ampliação – LOA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "exige": "Na IN IAT 14/2026, o art. 39 determina: Os requerimentos para Licença de Operação de Ampliação – LOA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art39",
+        "art39_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Operação de Ampliação – LOA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 40: Para melhorias em sistemas ou execução de obras diversas, deverá ser solicitada uma Autorização Ambiental específica, desde que não haja alteração no porte do empreendimento, diver",
+      "exige": "Na IN IAT 14/2026, o art. 40 determina: Para melhorias em sistemas ou execução de obras diversas, deverá ser solicitada uma Autorização Ambiental específica, desde que não haja alteração no porte do empreendimento, diversificação da atividade, aumento do potencial poluidor/degrador ou qualquer mudança que implique na a",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art40",
+        "art40_cpt"
+      ],
+      "trecho": "Para melhorias em sistemas ou execução de obras diversas, deverá ser solicitada uma Autorização Ambiental específica, desde que não haja alteração no porte do empreendimento, diversificação da atividade, aumento do poten"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 41: A Autorização Ambiental –AA, deverá ser requerida por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "exige": "Na IN IAT 14/2026, o art. 41 determina: A Autorização Ambiental –AA, deverá ser requerida por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art41",
+        "art41_cpt"
+      ],
+      "trecho": "A Autorização Ambiental –AA, deverá ser requerida por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 42: Para destinação final para fins agrícolas do lodo de esgoto higienizado e produtos derivados proveniente de cada Unidade de Gerenciamento de Lodo – UGL deverá ser solicitada Autori",
+      "exige": "Na IN IAT 14/2026, o art. 42 determina: Para destinação final para fins agrícolas do lodo de esgoto higienizado e produtos derivados proveniente de cada Unidade de Gerenciamento de Lodo – UGL deverá ser solicitada Autorização Ambiental requerida pelo gerador do(s) resíduo(s), protocolada por meio do sistema informatiza",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art42",
+        "art42_cpt"
+      ],
+      "trecho": "Para destinação final para fins agrícolas do lodo de esgoto higienizado e produtos derivados proveniente de cada Unidade de Gerenciamento de Lodo – UGL deverá ser solicitada Autorização Ambiental requerida pelo gerador d"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 43: A Regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser req",
+      "exige": "Na IN IAT 14/2026, o art. 43 determina: A Regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser requerida nos seguintes casos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art43",
+        "art43_cpt"
+      ],
+      "trecho": "A Regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser requerida nos seguintes casos:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 44: As licenças de regularização somente serão emitidas quando houver viabilidade locacional, técnica e jurídica do empreendimento e/ou atividade.",
+      "exige": "Na IN IAT 14/2026, o art. 44 determina: As licenças de regularização somente serão emitidas quando houver viabilidade locacional, técnica e jurídica do empreendimento e/ou atividade.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art44",
+        "art44_cpt"
+      ],
+      "trecho": "As licenças de regularização somente serão emitidas quando houver viabilidade locacional, técnica e jurídica do empreendimento e/ou atividade."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 45: A Licença de Regularização estará condicionada à realização de vistoria por técnico habilitado.",
+      "exige": "Na IN IAT 14/2026, o art. 45 determina: A Licença de Regularização estará condicionada à realização de vistoria por técnico habilitado.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art45",
+        "art45_cpt"
+      ],
+      "trecho": "A Licença de Regularização estará condicionada à realização de vistoria por técnico habilitado."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 46: Os requerimentos para Licença Ambiental Simplificada de Regularização - LASR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo",
+      "exige": "Na IN IAT 14/2026, o art. 46 determina: Os requerimentos para Licença Ambiental Simplificada de Regularização - LASR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo, e se aplicam à empreendimentos e/ou atividades potencialmente poluidoras/degradadoras em operação:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art46",
+        "art46_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença Ambiental Simplificada de Regularização - LASR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo, e se aplicam à empreendimentos e/ou at"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 47: A Licença de Instalação de Regularização – LIR se aplica para os empreendimentos e/ou atividades sem a respectiva LI, mesmo que tenha obtido a LP, pois esta não autoriza início das",
+      "exige": "Na IN IAT 14/2026, o art. 47 determina: A Licença de Instalação de Regularização – LIR se aplica para os empreendimentos e/ou atividades sem a respectiva LI, mesmo que tenha obtido a LP, pois esta não autoriza início das obras.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art47",
+        "art47_cpt"
+      ],
+      "trecho": "A Licença de Instalação de Regularização – LIR se aplica para os empreendimentos e/ou atividades sem a respectiva LI, mesmo que tenha obtido a LP, pois esta não autoriza início das obras."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 48: Os requerimentos para Licença de Instalação de Regularização– LIR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo.",
+      "exige": "Na IN IAT 14/2026, o art. 48 determina: Os requerimentos para Licença de Instalação de Regularização– LIR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art48",
+        "art48_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Instalação de Regularização– LIR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 49: A Licença de Operação de Regularização - LOR se aplica para os empreendimentos e/ou atividades sem a respectiva LO, mesmo que tenha obtido a LI, pois esta não autoriza início de op",
+      "exige": "Na IN IAT 14/2026, o art. 49 determina: A Licença de Operação de Regularização - LOR se aplica para os empreendimentos e/ou atividades sem a respectiva LO, mesmo que tenha obtido a LI, pois esta não autoriza início de operação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art49",
+        "art49_cpt"
+      ],
+      "trecho": "A Licença de Operação de Regularização - LOR se aplica para os empreendimentos e/ou atividades sem a respectiva LO, mesmo que tenha obtido a LI, pois esta não autoriza início de operação."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 50: Os requerimentos para Licença de Operação de Regularização – LOR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplica",
+      "exige": "Na IN IAT 14/2026, o art. 50 determina: Os requerimentos para Licença de Operação de Regularização – LOR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplicam à empreendimentos e/ou atividades potencialmente poluidoras/degradadoras em operação:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art50",
+        "art50_cpt"
+      ],
+      "trecho": "Os requerimentos para Licença de Operação de Regularização – LOR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplicam à empreendimentos e/ou atividades pote"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 51: A Unidade de Gerenciamento de Lodo deverá:",
+      "exige": "Na IN IAT 14/2026, o art. 51 determina: A Unidade de Gerenciamento de Lodo deverá:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art51",
+        "art51_cpt"
+      ],
+      "trecho": "A Unidade de Gerenciamento de Lodo deverá:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 52: É vedado o lançamento de efluentes líquidos proveniente do processo da Unidade de Gerenciamento de Lodo em corpos hídricos.",
+      "exige": "Na IN IAT 14/2026, o art. 52 determina: É vedado o lançamento de efluentes líquidos proveniente do processo da Unidade de Gerenciamento de Lodo em corpos hídricos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art52",
+        "art52_cpt"
+      ],
+      "trecho": "É vedado o lançamento de efluentes líquidos proveniente do processo da Unidade de Gerenciamento de Lodo em corpos hídricos."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 53: Os resíduos sólidos e rejeitos gerados nas atividades de Unidade de Gerenciamento de Lodo deverão ser acondicionados, armazenados, tratados e destinados de forma técnica e ambienta",
+      "exige": "Na IN IAT 14/2026, o art. 53 determina: Os resíduos sólidos e rejeitos gerados nas atividades de Unidade de Gerenciamento de Lodo deverão ser acondicionados, armazenados, tratados e destinados de forma técnica e ambientalmente adequadas, de acordo com o Plano de Gerenciamento de Resíduo Sólidos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art53",
+        "art53_cpt"
+      ],
+      "trecho": "Os resíduos sólidos e rejeitos gerados nas atividades de Unidade de Gerenciamento de Lodo deverão ser acondicionados, armazenados, tratados e destinados de forma técnica e ambientalmente adequadas, de acordo com o Plano "
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 54: As emissões atmosféricas deverão atender os critérios e padrões de emissões atmosféricas estabelecidos na Resolução SEDEST Nº 02/2025 ou outra que venha substituí-la.",
+      "exige": "Na IN IAT 14/2026, o art. 54 determina: As emissões atmosféricas deverão atender os critérios e padrões de emissões atmosféricas estabelecidos na Resolução SEDEST Nº 02/2025 ou outra que venha substituí-la.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art54",
+        "art54_cpt"
+      ],
+      "trecho": "As emissões atmosféricas deverão atender os critérios e padrões de emissões atmosféricas estabelecidos na Resolução SEDEST Nº 02/2025 ou outra que venha substituí-la."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 55: A implantação de Unidade de Gerenciamento de Lodo quanto à localização, deverá atender, no mínimo, os seguintes critérios:",
+      "exige": "Na IN IAT 14/2026, o art. 55 determina: A implantação de Unidade de Gerenciamento de Lodo quanto à localização, deverá atender, no mínimo, os seguintes critérios:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art55",
+        "art55_cpt"
+      ],
+      "trecho": "A implantação de Unidade de Gerenciamento de Lodo quanto à localização, deverá atender, no mínimo, os seguintes critérios:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 56: No caso do empreendimento de Unidade de Gerenciamento de Lodo estar localizado em área de manancial, deverá solicitar manifestação da Diretoria de Saneamento ambiental e Recursos H",
+      "exige": "Na IN IAT 14/2026, o art. 56 determina: No caso do empreendimento de Unidade de Gerenciamento de Lodo estar localizado em área de manancial, deverá solicitar manifestação da Diretoria de Saneamento ambiental e Recursos Hídricos – DISAR do IAT.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art56",
+        "art56_cpt"
+      ],
+      "trecho": "No caso do empreendimento de Unidade de Gerenciamento de Lodo estar localizado em área de manancial, deverá solicitar manifestação da Diretoria de Saneamento ambiental e Recursos Hídricos – DISAR do IAT."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 57: Não será permitida a aplicação de lodo de esgoto higienizado ou produto derivado:",
+      "exige": "Na IN IAT 14/2026, o art. 57 determina: Não será permitida a aplicação de lodo de esgoto higienizado ou produto derivado:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art57",
+        "art57_cpt"
+      ],
+      "trecho": "Não será permitida a aplicação de lodo de esgoto higienizado ou produto derivado:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 58: Para aplicação de lodo de esgoto higienizado no solo para fins agrícolas devem ser atendidos os critérios estabelecidos no ANEXO VIII.",
+      "exige": "Na IN IAT 14/2026, o art. 58 determina: Para aplicação de lodo de esgoto higienizado no solo para fins agrícolas devem ser atendidos os critérios estabelecidos no ANEXO VIII.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art58",
+        "art58_cpt"
+      ],
+      "trecho": "Para aplicação de lodo de esgoto higienizado no solo para fins agrícolas devem ser atendidos os critérios estabelecidos no ANEXO VIII."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 59: Os lodos brutos gerados em sistemas de tratamento de esgoto, para terem aplicação agrícola, deverão ser submetidos a processo de redução de patógenos e da atratividade de vetores d",
+      "exige": "Na IN IAT 14/2026, o art. 59 determina: Os lodos brutos gerados em sistemas de tratamento de esgoto, para terem aplicação agrícola, deverão ser submetidos a processo de redução de patógenos e da atratividade de vetores de acordo com o descrito no ANEXO VIII desta Instrução Normativa.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art59",
+        "art59_cpt"
+      ],
+      "trecho": "Os lodos brutos gerados em sistemas de tratamento de esgoto, para terem aplicação agrícola, deverão ser submetidos a processo de redução de patógenos e da atratividade de vetores de acordo com o descrito no ANEXO VIII de"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 60: A aplicação de lodo de esgoto higienizado e produtos derivados no solo agrícola somente poderá ocorrer mediante a existência de uma UGL devidamente licenciada pelo órgão ambiental ",
+      "exige": "Na IN IAT 14/2026, o art. 60 determina: A aplicação de lodo de esgoto higienizado e produtos derivados no solo agrícola somente poderá ocorrer mediante a existência de uma UGL devidamente licenciada pelo órgão ambiental competente.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art60",
+        "art60_cpt"
+      ],
+      "trecho": "A aplicação de lodo de esgoto higienizado e produtos derivados no solo agrícola somente poderá ocorrer mediante a existência de uma UGL devidamente licenciada pelo órgão ambiental competente."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 61: Não será permitido o uso agrícola de:",
+      "exige": "Na IN IAT 14/2026, o art. 61 determina: Não será permitido o uso agrícola de:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art61",
+        "art61_cpt"
+      ],
+      "trecho": "Não será permitido o uso agrícola de:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 62: É proibida a importação de lodo de esgoto ou produto derivado de outros países e/ou outros estados da federação.",
+      "exige": "Na IN IAT 14/2026, o art. 62 determina: É proibida a importação de lodo de esgoto ou produto derivado de outros países e/ou outros estados da federação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art62",
+        "art62_cpt"
+      ],
+      "trecho": "É proibida a importação de lodo de esgoto ou produto derivado de outros países e/ou outros estados da federação."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 63: A caracterização do lodo de esgoto higienizado ou produto derivado a ser aplicado deve incluir os seguintes aspectos:",
+      "exige": "Na IN IAT 14/2026, o art. 63 determina: A caracterização do lodo de esgoto higienizado ou produto derivado a ser aplicado deve incluir os seguintes aspectos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art63",
+        "art63_cpt"
+      ],
+      "trecho": "A caracterização do lodo de esgoto higienizado ou produto derivado a ser aplicado deve incluir os seguintes aspectos:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 64: Os lotes de lodo de esgoto higienizado e de produtos derivados, para o uso agrícola, serão classificados em Classe A ou Classe B, de acordo com os limites estabelecidos nas tabelas",
+      "exige": "Na IN IAT 14/2026, o art. 64 determina: Os lotes de lodo de esgoto higienizado e de produtos derivados, para o uso agrícola, serão classificados em Classe A ou Classe B, de acordo com os limites estabelecidos nas tabelas 2 e 3. Tabela 2. Valores máximos permitidos de substâncias inorgânicas no lodo a ser destinado para",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art64",
+        "art64_cpt"
+      ],
+      "trecho": "Os lotes de lodo de esgoto higienizado e de produtos derivados, para o uso agrícola, serão classificados em Classe A ou Classe B, de acordo com os limites estabelecidos nas tabelas 2 e 3. Tabela 2. Valores máximos permit"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 65: Não poderão ser misturados lodos de esgoto que não atendam as características definidas como requisitos mínimos de qualidade do lodo de esgoto higienizado ou produto derivado desti",
+      "exige": "Na IN IAT 14/2026, o art. 65 determina: Não poderão ser misturados lodos de esgoto que não atendam as características definidas como requisitos mínimos de qualidade do lodo de esgoto higienizado ou produto derivado destinado à agricultura nas tabelas 2 e 3.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art65",
+        "art65_cpt"
+      ],
+      "trecho": "Não poderão ser misturados lodos de esgoto que não atendam as características definidas como requisitos mínimos de qualidade do lodo de esgoto higienizado ou produto derivado destinado à agricultura nas tabelas 2 e 3."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 66: Para o uso de lodo de esgoto higienizado como componente de produtos derivados destinados para uso agrícola, o lote de lodo bruto deve atender aos limites para as substâncias poten",
+      "exige": "Na IN IAT 14/2026, o art. 66 determina: Para o uso de lodo de esgoto higienizado como componente de produtos derivados destinados para uso agrícola, o lote de lodo bruto deve atender aos limites para as substâncias potencialmente tóxicas, definidos na Tabela 2.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art66",
+        "art66_cpt"
+      ],
+      "trecho": "Para o uso de lodo de esgoto higienizado como componente de produtos derivados destinados para uso agrícola, o lote de lodo bruto deve atender aos limites para as substâncias potencialmente tóxicas, definidos na Tabela 2"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 67: A caracterização do lodo de esgoto higienizado ou produto derivado deverá ser realizada por lote e posteriormente à fase de encerramento do mesmo.",
+      "exige": "Na IN IAT 14/2026, o art. 67 determina: A caracterização do lodo de esgoto higienizado ou produto derivado deverá ser realizada por lote e posteriormente à fase de encerramento do mesmo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art67",
+        "art67_cpt"
+      ],
+      "trecho": "A caracterização do lodo de esgoto higienizado ou produto derivado deverá ser realizada por lote e posteriormente à fase de encerramento do mesmo."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 68: O IAT poderá solicitar, mediante motivação, outros ensaios e análises não listados nesta Instrução Normativa.",
+      "exige": "Na IN IAT 14/2026, o art. 68 determina: O IAT poderá solicitar, mediante motivação, outros ensaios e análises não listados nesta Instrução Normativa.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art68",
+        "art68_cpt"
+      ],
+      "trecho": "O IAT poderá solicitar, mediante motivação, outros ensaios e análises não listados nesta Instrução Normativa."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 69: As UGLs poderão requerer, junto ao IAT, dispensa ou alteração da lista de substâncias a serem analisadas nos lotes de lodo de esgoto higienizados ou produto derivado, nos seguintes",
+      "exige": "Na IN IAT 14/2026, o art. 69 determina: As UGLs poderão requerer, junto ao IAT, dispensa ou alteração da lista de substâncias a serem analisadas nos lotes de lodo de esgoto higienizados ou produto derivado, nos seguintes casos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art69",
+        "art69_cpt"
+      ],
+      "trecho": "As UGLs poderão requerer, junto ao IAT, dispensa ou alteração da lista de substâncias a serem analisadas nos lotes de lodo de esgoto higienizados ou produto derivado, nos seguintes casos:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 70: Os lotes de lodo de esgoto higienizado ou produto derivado, para uso agrícola que não se enquadrarem nos limites e critérios definidos nesta Instrução Normativa deverão ter destina",
+      "exige": "Na IN IAT 14/2026, o art. 70 determina: Os lotes de lodo de esgoto higienizado ou produto derivado, para uso agrícola que não se enquadrarem nos limites e critérios definidos nesta Instrução Normativa deverão ter destinação final adequada, atendo a Portaria IAP nº 212/2019 ou outra que vier a substituí-la.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art70",
+        "art70_cpt"
+      ],
+      "trecho": "Os lotes de lodo de esgoto higienizado ou produto derivado, para uso agrícola que não se enquadrarem nos limites e critérios definidos nesta Instrução Normativa deverão ter destinação final adequada, atendo a Portaria IA"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 71: Os lotes de lodo de esgoto higienizado ou produto derivado deverão ser formados de acordo com os critérios de frequência definidos na tabela 4. Tabela 4. Frequência de formação de ",
+      "exige": "Na IN IAT 14/2026, o art. 71 determina: Os lotes de lodo de esgoto higienizado ou produto derivado deverão ser formados de acordo com os critérios de frequência definidos na tabela 4. Tabela 4. Frequência de formação de lotes. Quantidade de lodo de esgoto bruto destinado para higienização na UGL (ton/ano de sólidos tot",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art71",
+        "art71_cpt"
+      ],
+      "trecho": "Os lotes de lodo de esgoto higienizado ou produto derivado deverão ser formados de acordo com os critérios de frequência definidos na tabela 4. Tabela 4. Frequência de formação de lotes. Quantidade de lodo de esgoto brut"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 72: Os lotes de lodo de esgoto higienizado ou produto derivado deverão seguir procedimento de amostragem e caracterizados conforme metodologias estabelecidas no ANEXO VIII.",
+      "exige": "Na IN IAT 14/2026, o art. 72 determina: Os lotes de lodo de esgoto higienizado ou produto derivado deverão seguir procedimento de amostragem e caracterizados conforme metodologias estabelecidas no ANEXO VIII.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art72",
+        "art72_cpt"
+      ],
+      "trecho": "Os lotes de lodo de esgoto higienizado ou produto derivado deverão seguir procedimento de amostragem e caracterizados conforme metodologias estabelecidas no ANEXO VIII."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 73: É proibida a utilização direta de lodo de esgoto higienizado ou produto derivado em cultivo de olerícolas, tubérculos e raízes, e culturas inundadas, bem como as demais culturas cu",
+      "exige": "Na IN IAT 14/2026, o art. 73 determina: É proibida a utilização direta de lodo de esgoto higienizado ou produto derivado em cultivo de olerícolas, tubérculos e raízes, e culturas inundadas, bem como as demais culturas cuja parte comestível entre em contato com o solo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art73",
+        "art73_cpt"
+      ],
+      "trecho": "É proibida a utilização direta de lodo de esgoto higienizado ou produto derivado em cultivo de olerícolas, tubérculos e raízes, e culturas inundadas, bem como as demais culturas cuja parte comestível entre em contato com"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 74: Em solos onde for aplicado lodo de esgoto ou produto derivado, somente poderão ser cultivadas olerícolas, tubérculos, raízes e demais culturas cuja parte comestível entre em contat",
+      "exige": "Na IN IAT 14/2026, o art. 74 determina: Em solos onde for aplicado lodo de esgoto ou produto derivado, somente poderão ser cultivadas olerícolas, tubérculos, raízes e demais culturas cuja parte comestível entre em contato com o solo bem como cultivos inundáveis, após um período mínimo de 12 meses da última aplicação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art74",
+        "art74_cpt"
+      ],
+      "trecho": "Em solos onde for aplicado lodo de esgoto ou produto derivado, somente poderão ser cultivadas olerícolas, tubérculos, raízes e demais culturas cuja parte comestível entre em contato com o solo bem como cultivos inundávei"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 75: Em solos onde foi aplicado o lodo de esgoto higienizado ou produto derivado, as pastagens poderão ser implantadas após um período mínimo de 04 meses da última aplicação.",
+      "exige": "Na IN IAT 14/2026, o art. 75 determina: Em solos onde foi aplicado o lodo de esgoto higienizado ou produto derivado, as pastagens poderão ser implantadas após um período mínimo de 04 meses da última aplicação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art75",
+        "art75_cpt"
+      ],
+      "trecho": "Em solos onde foi aplicado o lodo de esgoto higienizado ou produto derivado, as pastagens poderão ser implantadas após um período mínimo de 04 meses da última aplicação."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 76: Em solos onde foi aplicado lodo de esgoto higienizado ou produto derivado, o uso da área para pastejo somente será permitido após 60 dias do plantio da pastagem ou 6 meses após apl",
+      "exige": "Na IN IAT 14/2026, o art. 76 determina: Em solos onde foi aplicado lodo de esgoto higienizado ou produto derivado, o uso da área para pastejo somente será permitido após 60 dias do plantio da pastagem ou 6 meses após aplicação na reforma de pastagens perenes.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art76",
+        "art76_cpt"
+      ],
+      "trecho": "Em solos onde foi aplicado lodo de esgoto higienizado ou produto derivado, o uso da área para pastejo somente será permitido após 60 dias do plantio da pastagem ou 6 meses após aplicação na reforma de pastagens perenes."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 77: Para o uso em forrageiras para produção de feno, silagem, capineira ou consumo in natura no cocho, deverão ser respeitadas as seguintes condições:",
+      "exige": "Na IN IAT 14/2026, o art. 77 determina: Para o uso em forrageiras para produção de feno, silagem, capineira ou consumo in natura no cocho, deverão ser respeitadas as seguintes condições:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art77",
+        "art77_cpt"
+      ],
+      "trecho": "Para o uso em forrageiras para produção de feno, silagem, capineira ou consumo in natura no cocho, deverão ser respeitadas as seguintes condições:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 78: Não há restrição no que se refere ao tempo entre a aplicação do lodo Classe A e o cultivo ou colheita nas seguintes situações:",
+      "exige": "Na IN IAT 14/2026, o art. 78 determina: Não há restrição no que se refere ao tempo entre a aplicação do lodo Classe A e o cultivo ou colheita nas seguintes situações:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art78",
+        "art78_cpt"
+      ],
+      "trecho": "Não há restrição no que se refere ao tempo entre a aplicação do lodo Classe A e o cultivo ou colheita nas seguintes situações:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 79: Lotes de lodo de esgoto ou produto derivado “Classe B”, só poderão ser utilizados no cultivo de cana-de-açúcar de finalidade sucroalcooleiro.",
+      "exige": "Na IN IAT 14/2026, o art. 79 determina: Lotes de lodo de esgoto ou produto derivado “Classe B”, só poderão ser utilizados no cultivo de cana-de-açúcar de finalidade sucroalcooleiro.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art79",
+        "art79_cpt"
+      ],
+      "trecho": "Lotes de lodo de esgoto ou produto derivado “Classe B”, só poderão ser utilizados no cultivo de cana-de-açúcar de finalidade sucroalcooleiro."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 80: As áreas agrícolas para fins de utilização de lodo de esgoto higienizado ou produto derivado deverão ser avaliadas e classificadas quanto ao potencial ambiental e aptidão dos solos",
+      "exige": "Na IN IAT 14/2026, o art. 80 determina: As áreas agrícolas para fins de utilização de lodo de esgoto higienizado ou produto derivado deverão ser avaliadas e classificadas quanto ao potencial ambiental e aptidão dos solos conforme ANEXO IX.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art80",
+        "art80_cpt"
+      ],
+      "trecho": "As áreas agrícolas para fins de utilização de lodo de esgoto higienizado ou produto derivado deverão ser avaliadas e classificadas quanto ao potencial ambiental e aptidão dos solos conforme ANEXO IX."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 81: O lodo de esgoto higienizado ou produto derivado poderão ser utilizados na zona de amortecimento de unidades de conservação, desde que sejam respeitados as restrições e os cuidados",
+      "exige": "Na IN IAT 14/2026, o art. 81 determina: O lodo de esgoto higienizado ou produto derivado poderão ser utilizados na zona de amortecimento de unidades de conservação, desde que sejam respeitados as restrições e os cuidados de aplicação previstas nesta Instrução Normativa, bem como restrições previstas no Plano de Manejo,",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art81",
+        "art81_cpt"
+      ],
+      "trecho": "O lodo de esgoto higienizado ou produto derivado poderão ser utilizados na zona de amortecimento de unidades de conservação, desde que sejam respeitados as restrições e os cuidados de aplicação previstas nesta Instrução "
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 82: No caso da identificação de qualquer efeito adverso decorrente da aplicação de lodo de esgoto higienizado ou produto derivado realizada em conformidade com esta Instrução Normativa",
+      "exige": "Na IN IAT 14/2026, o art. 82 determina: No caso da identificação de qualquer efeito adverso decorrente da aplicação de lodo de esgoto higienizado ou produto derivado realizada em conformidade com esta Instrução Normativa, e com vistas a proteger a saúde humana e o ambiente, as autoridades competentes deverão estabelece",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art82",
+        "art82_cpt"
+      ],
+      "trecho": "No caso da identificação de qualquer efeito adverso decorrente da aplicação de lodo de esgoto higienizado ou produto derivado realizada em conformidade com esta Instrução Normativa, e com vistas a proteger a saúde humana"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 83: Toda aplicação de lodo de esgoto higienizado e produtos derivados em solos agrícolas deve ser obrigatoriamente condicionada à elaboração de um projeto agronômico para as áreas de a",
+      "exige": "Na IN IAT 14/2026, o art. 83 determina: Toda aplicação de lodo de esgoto higienizado e produtos derivados em solos agrícolas deve ser obrigatoriamente condicionada à elaboração de um projeto agronômico para as áreas de aplicação, conforme diretrizes do ANEXO VIII, elaborado por profissional devidamente habilitado, acom",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art83",
+        "art83_cpt"
+      ],
+      "trecho": "Toda aplicação de lodo de esgoto higienizado e produtos derivados em solos agrícolas deve ser obrigatoriamente condicionada à elaboração de um projeto agronômico para as áreas de aplicação, conforme diretrizes do ANEXO V"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 84: Deverá ser adotado, para a taxa de aplicação máxima em matéria seca (sólidos totais), o menor valor calculado de acordo com os seguintes critérios:",
+      "exige": "Na IN IAT 14/2026, o art. 84 determina: Deverá ser adotado, para a taxa de aplicação máxima em matéria seca (sólidos totais), o menor valor calculado de acordo com os seguintes critérios:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art84",
+        "art84_cpt"
+      ],
+      "trecho": "Deverá ser adotado, para a taxa de aplicação máxima em matéria seca (sólidos totais), o menor valor calculado de acordo com os seguintes critérios:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 85: A UGL é responsável pelo procedimento de carregamento e transporte do lodo de esgoto higienizado ou produto derivado, devendo respeitar o disposto no ANEXO VIII desta Instrução Nor",
+      "exige": "Na IN IAT 14/2026, o art. 85 determina: A UGL é responsável pelo procedimento de carregamento e transporte do lodo de esgoto higienizado ou produto derivado, devendo respeitar o disposto no ANEXO VIII desta Instrução Normativa.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art85",
+        "art85_cpt"
+      ],
+      "trecho": "A UGL é responsável pelo procedimento de carregamento e transporte do lodo de esgoto higienizado ou produto derivado, devendo respeitar o disposto no ANEXO VIII desta Instrução Normativa."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 86: A estocagem do lodo de esgoto higienizado ou produto derivado na propriedade deve se restringir a um período máximo de 30 dias, devendo atender aos seguintes critérios:",
+      "exige": "Na IN IAT 14/2026, o art. 86 determina: A estocagem do lodo de esgoto higienizado ou produto derivado na propriedade deve se restringir a um período máximo de 30 dias, devendo atender aos seguintes critérios:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art86",
+        "art86_cpt"
+      ],
+      "trecho": "A estocagem do lodo de esgoto higienizado ou produto derivado na propriedade deve se restringir a um período máximo de 30 dias, devendo atender aos seguintes critérios:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 87: Para o manuseio e a aplicação do lodo de esgoto e seus produtos derivados, a UGL deverá informar ao proprietário, arrendatário, operadores e transportadores as seguintes informaçõe",
+      "exige": "Na IN IAT 14/2026, o art. 87 determina: Para o manuseio e a aplicação do lodo de esgoto e seus produtos derivados, a UGL deverá informar ao proprietário, arrendatário, operadores e transportadores as seguintes informações:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art87",
+        "art87_cpt"
+      ],
+      "trecho": "Para o manuseio e a aplicação do lodo de esgoto e seus produtos derivados, a UGL deverá informar ao proprietário, arrendatário, operadores e transportadores as seguintes informações:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 88: O solo agrícola deverá ser caracterizado pela UGL, antes da primeira aplicação de lodo de esgoto ou produto derivado, observando o constante no ANEXO VIII, quanto:",
+      "exige": "Na IN IAT 14/2026, o art. 88 determina: O solo agrícola deverá ser caracterizado pela UGL, antes da primeira aplicação de lodo de esgoto ou produto derivado, observando o constante no ANEXO VIII, quanto:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art88",
+        "art88_cpt"
+      ],
+      "trecho": "O solo agrícola deverá ser caracterizado pela UGL, antes da primeira aplicação de lodo de esgoto ou produto derivado, observando o constante no ANEXO VIII, quanto:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 89: O monitoramento dos parâmetros de fertilidade do solo deverá ser realizado antes de cada aplicação, no caso de lodo de esgoto ou produto derivado com estabilização alcalina.",
+      "exige": "Na IN IAT 14/2026, o art. 89 determina: O monitoramento dos parâmetros de fertilidade do solo deverá ser realizado antes de cada aplicação, no caso de lodo de esgoto ou produto derivado com estabilização alcalina.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art89",
+        "art89_cpt"
+      ],
+      "trecho": "O monitoramento dos parâmetros de fertilidade do solo deverá ser realizado antes de cada aplicação, no caso de lodo de esgoto ou produto derivado com estabilização alcalina."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 90: O monitoramento de substâncias inorgânicas no solo deverá ser realizado nos seguintes casos:",
+      "exige": "Na IN IAT 14/2026, o art. 90 determina: O monitoramento de substâncias inorgânicas no solo deverá ser realizado nos seguintes casos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art90",
+        "art90_cpt"
+      ],
+      "trecho": "O monitoramento de substâncias inorgânicas no solo deverá ser realizado nos seguintes casos:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 91: A critério do órgão ambiental competente, podem ser requeridos monitoramentos adicionais, incluindo-se o monitoramento das águas subterrâneas ou de cursos d’água superficiais.",
+      "exige": "Na IN IAT 14/2026, o art. 91 determina: A critério do órgão ambiental competente, podem ser requeridos monitoramentos adicionais, incluindo-se o monitoramento das águas subterrâneas ou de cursos d’água superficiais.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art91",
+        "art91_cpt"
+      ],
+      "trecho": "A critério do órgão ambiental competente, podem ser requeridos monitoramentos adicionais, incluindo-se o monitoramento das águas subterrâneas ou de cursos d’água superficiais."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 92: A aplicação de lodo de esgoto ou produto derivado em áreas agrícolas deve ser interrompida nos locais em que forem verificados danos ambientais ou à saúde pública.",
+      "exige": "Na IN IAT 14/2026, o art. 92 determina: A aplicação de lodo de esgoto ou produto derivado em áreas agrícolas deve ser interrompida nos locais em que forem verificados danos ambientais ou à saúde pública.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art92",
+        "art92_cpt"
+      ],
+      "trecho": "A aplicação de lodo de esgoto ou produto derivado em áreas agrícolas deve ser interrompida nos locais em que forem verificados danos ambientais ou à saúde pública."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 93: São de responsabilidade do gerador e do responsável legal da UGL o gerenciamento e o monitoramento do uso agrícola do lodo de esgoto ou produto derivado.",
+      "exige": "Na IN IAT 14/2026, o art. 93 determina: São de responsabilidade do gerador e do responsável legal da UGL o gerenciamento e o monitoramento do uso agrícola do lodo de esgoto ou produto derivado.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art93",
+        "art93_cpt"
+      ],
+      "trecho": "São de responsabilidade do gerador e do responsável legal da UGL o gerenciamento e o monitoramento do uso agrícola do lodo de esgoto ou produto derivado."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 94: Os resultados dos monitoramentos previstos nesta Instrução Normativa poderão a qualquer momento, ser auditados pelo órgão ambiental.",
+      "exige": "Na IN IAT 14/2026, o art. 94 determina: Os resultados dos monitoramentos previstos nesta Instrução Normativa poderão a qualquer momento, ser auditados pelo órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art94",
+        "art94_cpt"
+      ],
+      "trecho": "Os resultados dos monitoramentos previstos nesta Instrução Normativa poderão a qualquer momento, ser auditados pelo órgão ambiental."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 95: Quando comprovado o uso do lodo de esgoto ou produto derivado com negligência, imprudência, Imperícia, má-fé ou inobservância dos critérios e procedimentos previstos nesta Instruçã",
+      "exige": "Na IN IAT 14/2026, o art. 95 determina: Quando comprovado o uso do lodo de esgoto ou produto derivado com negligência, imprudência, Imperícia, má-fé ou inobservância dos critérios e procedimentos previstos nesta Instrução Normativa, a responsabilidade será de seu autor.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art95",
+        "art95_cpt"
+      ],
+      "trecho": "Quando comprovado o uso do lodo de esgoto ou produto derivado com negligência, imprudência, Imperícia, má-fé ou inobservância dos critérios e procedimentos previstos nesta Instrução Normativa, a responsabilidade será de "
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 96: São considerados responsáveis solidários pela qualidade do solo e das águas em áreas onde será aplicado o lodo de esgoto ou produto derivado:",
+      "exige": "Na IN IAT 14/2026, o art. 96 determina: São considerados responsáveis solidários pela qualidade do solo e das águas em áreas onde será aplicado o lodo de esgoto ou produto derivado:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art96",
+        "art96_cpt"
+      ],
+      "trecho": "São considerados responsáveis solidários pela qualidade do solo e das águas em áreas onde será aplicado o lodo de esgoto ou produto derivado:"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 97: O produtor, o manipulador, o transportador e o responsável técnico pelas áreas licenciadas, que irão receber aplicação de lodo de esgoto ou produto derivado, deverão informar imedi",
+      "exige": "Na IN IAT 14/2026, o art. 97 determina: O produtor, o manipulador, o transportador e o responsável técnico pelas áreas licenciadas, que irão receber aplicação de lodo de esgoto ou produto derivado, deverão informar imediatamente ao órgão ambiental competente qualquer acidente ou fato potencialmente gerador de um aciden",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art97",
+        "art97_cpt"
+      ],
+      "trecho": "O produtor, o manipulador, o transportador e o responsável técnico pelas áreas licenciadas, que irão receber aplicação de lodo de esgoto ou produto derivado, deverão informar imediatamente ao órgão ambiental competente q"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 98: Para fins de fiscalização, a UGL deverá manter em arquivo todos os documentos previstos nesta Instrução Normativa, em especial os projetos agronômicos, relatórios, resultados, Decl",
+      "exige": "Na IN IAT 14/2026, o art. 98 determina: Para fins de fiscalização, a UGL deverá manter em arquivo todos os documentos previstos nesta Instrução Normativa, em especial os projetos agronômicos, relatórios, resultados, Declaração de Movimentação de Resíduos – DMR de análises e monitoramento, por um prazo mínimo de dez ano",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art98",
+        "art98_cpt"
+      ],
+      "trecho": "Para fins de fiscalização, a UGL deverá manter em arquivo todos os documentos previstos nesta Instrução Normativa, em especial os projetos agronômicos, relatórios, resultados, Declaração de Movimentação de Resíduos – DMR"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 99: Em caso de encerramento, o responsável pelo empreendimento deverá atender aos dispositivos dos diplomas legais específicos.",
+      "exige": "Na IN IAT 14/2026, o art. 99 determina: Em caso de encerramento, o responsável pelo empreendimento deverá atender aos dispositivos dos diplomas legais específicos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art99",
+        "art99_cpt"
+      ],
+      "trecho": "Em caso de encerramento, o responsável pelo empreendimento deverá atender aos dispositivos dos diplomas legais específicos."
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 100: A Unidade de Gerenciamento de Lodo fica dispensada da obrigatoriedade de rastreabilidade e do monitoramento das áreas de aplicação de lodo de esgoto higienizado e de seus produtos ",
+      "exige": "Na IN IAT 14/2026, o art. 100 determina: A Unidade de Gerenciamento de Lodo fica dispensada da obrigatoriedade de rastreabilidade e do monitoramento das áreas de aplicação de lodo de esgoto higienizado e de seus produtos derivados, quando utilizado o processo de higienização por meio de compostagem hipertemofílica, conf",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art100",
+        "art100_cpt"
+      ],
+      "trecho": "A Unidade de Gerenciamento de Lodo fica dispensada da obrigatoriedade de rastreabilidade e do monitoramento das áreas de aplicação de lodo de esgoto higienizado e de seus produtos derivados, quando utilizado o processo d"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 101: Os casos omissos em relação ao licenciamento de Unidade de Gerenciamento de Lodo, quanto ao porte e potencial poluidor, serão definidos pelo órgão ambiental.",
+      "exige": "Na IN IAT 14/2026, o art. 101 determina: Os casos omissos em relação ao licenciamento de Unidade de Gerenciamento de Lodo, quanto ao porte e potencial poluidor, serão definidos pelo órgão ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art101",
+        "art101_cpt"
+      ],
+      "trecho": "Os casos omissos em relação ao licenciamento de Unidade de Gerenciamento de Lodo, quanto ao porte e potencial poluidor, serão definidos pelo órgão ambiental."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 102: Caso haja necessidade, o órgão ambiental competente solicitará, a qualquer momento, outros documentos e/ou informações complementares do requerente ou de outras instituições envolv",
+      "exige": "Na IN IAT 14/2026, o art. 102 determina: Caso haja necessidade, o órgão ambiental competente solicitará, a qualquer momento, outros documentos e/ou informações complementares do requerente ou de outras instituições envolvidas no licenciamento ambiental em questão, assim como, anotação ou registro de responsabilidade téc",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art102",
+        "art102_cpt"
+      ],
+      "trecho": "Caso haja necessidade, o órgão ambiental competente solicitará, a qualquer momento, outros documentos e/ou informações complementares do requerente ou de outras instituições envolvidas no licenciamento ambiental em quest"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 103: A concessão da Licença Ambiental não substitui alvarás e/ou certidões de qualquer natureza que possam ser exigidos pela legislação federal, estadual ou municipal.",
+      "exige": "Na IN IAT 14/2026, o art. 103 determina: A concessão da Licença Ambiental não substitui alvarás e/ou certidões de qualquer natureza que possam ser exigidos pela legislação federal, estadual ou municipal.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art103",
+        "art103_cpt"
+      ],
+      "trecho": "A concessão da Licença Ambiental não substitui alvarás e/ou certidões de qualquer natureza que possam ser exigidos pela legislação federal, estadual ou municipal."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 104: O órgão ambiental competente poderá complementar os critérios estabelecidos na presente Instrução Normativa de acordo com o desenvolvimento científico e tecnológico e a necessidade",
+      "exige": "Na IN IAT 14/2026, o art. 104 determina: O órgão ambiental competente poderá complementar os critérios estabelecidos na presente Instrução Normativa de acordo com o desenvolvimento científico e tecnológico e a necessidade de preservação ambiental.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art104",
+        "art104_cpt"
+      ],
+      "trecho": "O órgão ambiental competente poderá complementar os critérios estabelecidos na presente Instrução Normativa de acordo com o desenvolvimento científico e tecnológico e a necessidade de preservação ambiental."
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 105: Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, AMEP, DER, entre outros, será segu",
+      "exige": "Na IN IAT 14/2026, o art. 105 determina: Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, AMEP, DER, entre outros, será seguido o procedimento conforme estabelece o Decreto que regulamenta a Lei Estadual nº 22.252, de 12 de ",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art105",
+        "art105_cpt"
+      ],
+      "trecho": "Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, AMEP, DER, entre outros, será seguido o procedimento conforme estabelece o"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 106: Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será pre",
+      "exige": "Na IN IAT 14/2026, o art. 106 determina: Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão ambiental competente no prazo máximo de 30 (trinta) dias.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art106",
+        "art106_cpt"
+      ],
+      "trecho": "Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 107: O não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais nº 6.938 de 31 de agosto de 1981, nº 9.605 de 12 de fevereiro",
+      "exige": "Na IN IAT 14/2026, o art. 107 determina: O não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais nº 6.938 de 31 de agosto de 1981, nº 9.605 de 12 de fevereiro de 1998, Decreto Federal 6.514 de 06 de julho de 2008 e demais instrumentos normativos.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art107",
+        "art107_cpt"
+      ],
+      "trecho": "O não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais nº 6.938 de 31 de agosto de 1981, nº 9.605 de 12 de fevereiro de 1998, Decreto Federal 6.514 de 06 de"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 108: O empreendedor que no procedimento do licenciamento ambiental elaborar ou apresentar informação, estudo, laudo ou relatório ambiental total ou parcialmente falso ou enganoso, respo",
+      "exige": "Na IN IAT 14/2026, o art. 108 determina: O empreendedor que no procedimento do licenciamento ambiental elaborar ou apresentar informação, estudo, laudo ou relatório ambiental total ou parcialmente falso ou enganoso, responderá nos termos da Lei Federal 9.605 de 12 de fevereiro de 1998 e Decreto Federal 6.514 de 06 de ju",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art108",
+        "art108_cpt"
+      ],
+      "trecho": "O empreendedor que no procedimento do licenciamento ambiental elaborar ou apresentar informação, estudo, laudo ou relatório ambiental total ou parcialmente falso ou enganoso, responderá nos termos da Lei Federal 9.605 de"
+    },
+    {
+      "aspecto": "residuos",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 109: Os casos omissos nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares",
+      "exige": "Na IN IAT 14/2026, o art. 109 determina: Os casos omissos nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares de cada empreendimento",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art109",
+        "art109_cpt"
+      ],
+      "trecho": "Os casos omissos nesta Instrução Normativa serão analisados pelo Instituto Água e Terra - IAT e enquadrados na legislação ambiental vigente conforme as características particulares de cada empreendimento"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O processo exige o documento ou informação previsto no ANEXO10 da instrucao-normativa-iat-14-2026.",
+      "exige": "O ANEXO10 da instrucao-normativa-iat-14-2026 deve ser apresentado conforme o termo de referência do anexo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo10_lin1"
+      ],
+      "trecho": "PRELIMINAR – RAP O presente Termo de Referência tem o objetivo de determinar a abrangência, os procedimentos e os critérios mínimos para a elaboração do Relatório Ambiental Preliminar (RAP), instrumentos que subsidiarão "
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O processo exige o documento ou informação previsto no ANEXO3 da instrucao-normativa-iat-14-2026.",
+      "exige": "O ANEXO3 da instrucao-normativa-iat-14-2026 deve ser apresentado conforme o termo de referência do anexo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo3_lin1"
+      ],
+      "trecho": "PROJETOS DE SISTEMAS DE CONTROLE DE POLUIÇÃO AMBIENTAL O Plano De Controle Ambiental deverá ser elaborado por técnico habilitado e apresentados para análise do INSTITUTO ÁGUA E TERRA, acompanhado da respectiva Anotação d"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O processo exige o documento ou informação previsto no ANEXO4 da instrucao-normativa-iat-14-2026.",
+      "exige": "O ANEXO4 da instrucao-normativa-iat-14-2026 deve ser apresentado conforme o termo de referência do anexo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo4_lin1"
+      ],
+      "trecho": "GERENCIAMENTO DA UTILIZAÇÃO AGRÍCOLA DO LODO DE ESGOTO O Plano de Gerenciamento de Utilização Agrícola de Lodo de Esgoto, deverá ser elaborado por técnico habilitado e apresentado para análise do INSTITUTO ÁGUA E TERRA, "
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O processo exige o documento ou informação previsto no ANEXO5 da instrucao-normativa-iat-14-2026.",
+      "exige": "O ANEXO5 da instrucao-normativa-iat-14-2026 deve ser apresentado conforme o termo de referência do anexo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo5_lin1"
+      ],
+      "trecho": "CARACTERIZAÇÃO DO EMPREENDIMENTO - MCE O Memorial de Caracterização do Empreendimento deverá ser elaborado por técnico habilitado e apresentado para análise do INSTITUTO ÁGUA E TERRA, acompanhado da respectiva Anotação d"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O processo exige o documento ou informação previsto no ANEXO6 da instrucao-normativa-iat-14-2026.",
+      "exige": "O ANEXO6 da instrucao-normativa-iat-14-2026 deve ser apresentado conforme o termo de referência do anexo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo6_lin1"
+      ],
+      "trecho": "IDENTIFICAÇÃO DO EMPREENDIMENTO: Nome do Empreendimento: Localização:"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O processo exige o documento ou informação previsto no ANEXO7 da instrucao-normativa-iat-14-2026.",
+      "exige": "O ANEXO7 da instrucao-normativa-iat-14-2026 deve ser apresentado conforme o termo de referência do anexo.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "complementar",
+      "depende_de": [],
+      "dispositivos": [
+        "anexo7_lin1"
+      ],
+      "trecho": "GERENCIAMENTO DE RESÍDUOS SÓLIDOS - PGRS O PLANO DE GERENCIAMENTO DE RESÍDUOS SÓLIDOS deverá ser elaborado por técnico habilitado e apresentado para análise do INSTITUTO ÁGUA E TERRA, acompanhado da respectiva Anotação d"
+    }
+  ],
+  "nao_se_aplica": [
+    "Fora do âmbito da IN IAT 14-2026: o caso não envolve unidade de gerenciamento de lodo nem apresenta o sinal lodo de ETE."
+  ],
+  "relacoes": [],
+  "artigos_sem_efeito_no_caso": [
+    "art110"
+  ],
+  "duvidas": []
+}
