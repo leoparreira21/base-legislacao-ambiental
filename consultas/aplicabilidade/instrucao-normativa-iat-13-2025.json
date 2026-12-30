@@ -4,139 +4,168 @@
   "norma_sha256": "0a1765155729781196a5a4d0e52370c5ee740863d484b06266962139d36ffdc7",
   "data_leitura": "2026-12-30",
   "papel": "procedimento",
-  "resumo": "Define quando projetos agropecuários e plantios florestais exóticos em áreas incultas exigem EIA/RIMA e impõe regras adicionais em APA e zonas de amortecimento de unidades de conservação.",
+  "resumo": "Novos projetos agropecuários e plantios florestais exóticos em áreas incultas inferiores a 1.000 ha exigem EIA/RIMA nas cinco hipóteses do art. 2º. Plantios em APA ou zona de amortecimento de UC de proteção integral têm exigências próprias; áreas já plantadas não se submetem a esse critério específico de EIA/RIMA.",
   "territorio": "Paraná",
   "atividades": [
     "projeto agropecuário",
     "plantio florestal exótico"
   ],
   "sinais": [
-    "área inculta",
+    "projeto novo em área sem vegetação ou regeneração inicial",
     "APA",
-    "zona de amortecimento"
+    "área estratégica de biodiversidade",
+    "supressão vegetal inicial",
+    "construção ou alargamento de estradas de acesso",
+    "zona de amortecimento de UC de proteção integral"
   ],
   "aplicacoes": [
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 1: Estabelecer critérios para de exigência de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA) nos licenciamentos ambientais de projetos agropecuários e plant",
-      "exige": "Na IN IAT 13/2025, o art. 1 determina: Estabelecer critérios para de exigência de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA) nos licenciamentos ambientais de projetos agropecuários e plantios florestais de espécies exóticas que contemplem áreas incultas, menores de 1.000 hectares, quando",
+      "quando": "Novo projeto agropecuário ou plantio florestal exótico em área desprovida de vegetação ou em regeneração inicial, menor que 1.000 ha",
+      "exige": "Aplicar critérios específicos de EIA/RIMA do art. 2º; área já plantada não se submete a essa exigência específica.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "complementar",
+      "depende_de": [
+        "Área inculta e projeto novo"
+      ],
       "dispositivos": [
-        "art1",
-        "art1_cpt"
+        "art1_par_unico",
+        "art1_cpt",
+        "art5_cpt"
       ],
-      "trecho": "Estabelecer critérios para de exigência de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA) nos licenciamentos ambientais de projetos agropecuários e plantios florestais de espécies exóticas que "
+      "trecho": "Para fins desta Portaria, entendem-se por áreas incultas aquelas desprovidas de vegetação, ou em que a vegetação se encontre em estágio inicial de regeneração."
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O projeto agropecuário ou plantio florestal exótico ocupa área inculta no limite do próprio artigo.",
-      "exige": "Dependerá da apresentação de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA), projetos agropecuários e plantios florestais de espécies exóticas a serem executados em áreas incultas, menores de 1.000 hectares, quando:",
+      "aspecto": "unidade_conservacao",
+      "quando": "Novo projeto agropecuário ou plantio florestal exótico em área inculta menor que 1.000 ha, com mais de 500 ha a utilizar em APA",
+      "exige": "Apresentar EIA/RIMA.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
       "peso": "decisivo",
-      "depende_de": [],
+      "depende_de": [
+        "APA delimitada e área utilizada >500 ha"
+      ],
       "dispositivos": [
-        "art2",
+        "art2_cpt_inc1",
         "art2_cpt"
       ],
-      "trecho": "Dependerá da apresentação de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA), projetos agropecuários e plantios florestais de espécies exóticas a serem executados em áreas incultas, menores de 1"
+      "trecho": "Incidirem em Área de Proteção Ambiental (APA), cuja área a ser utilizada for superior a 500 hectares;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Novo projeto agropecuário ou plantio florestal exótico em área inculta menor que 1.000 ha, incidindo em área prioritária de conservação/recuperação maior que 750 ha",
+      "exige": "Apresentar EIA/RIMA.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Mapa oficial de áreas estratégicas e área incidente >750 ha"
+      ],
+      "dispositivos": [
+        "art2_cpt_inc2",
+        "art2_cpt"
+      ],
+      "trecho": "Incidirem em áreas prioritárias para conservação e recuperação, conforme regulamentação específica do Estado, que estabelece e define o mapeamento das Áreas Estratégicas para Conservação e Recuperação da Biodiversidade no Estado do Paraná, em área maior que 750 hectares;"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Novo projeto agropecuário ou plantio florestal exótico em área inculta menor que 1.000 ha, com supressão de vegetação nativa em estágio inicial em mais de 500 ha",
+      "exige": "Apresentar EIA/RIMA.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Estágio sucessional e extensão da supressão >500 ha"
+      ],
+      "dispositivos": [
+        "art2_cpt_inc3",
+        "art2_cpt"
+      ],
+      "trecho": "Impliquem em supressão de vegetação nativa em estágio inicial de regeneração em área maior que 500 hectares;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O plantio está em Área de Proteção Ambiental.",
-      "exige": "Quando se tratar de Áreas de Proteção Ambiental (APA), o plantio deverá obedecer aos critérios técnicos estabelecidos no Plano de Manejo, ouvido o responsável pela Unidade de Conservação.",
+      "quando": "Novo projeto agropecuário ou plantio florestal exótico em área inculta menor que 1.000 ha, com construção/alargamento de mais de 50 km de acessos",
+      "exige": "Apresentar EIA/RIMA.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
       "peso": "decisivo",
-      "depende_de": [],
+      "depende_de": [
+        "Extensão total de estradas novas ou alargadas >50 km"
+      ],
       "dispositivos": [
-        "art3",
-        "art3_cpt"
+        "art2_cpt_inc4",
+        "art2_cpt"
+      ],
+      "trecho": "Impliquem na construção ou alargamento de mais que 50 quilômetros (km) de estradas de acessos;"
+    },
+    {
+      "aspecto": "unidade_conservacao",
+      "quando": "Novo projeto agropecuário ou plantio florestal exótico em área inculta menor que 1.000 ha, mais de 300 ha em zona de amortecimento de UC de proteção integral",
+      "exige": "Apresentar EIA/RIMA.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Limite oficial da zona e área incidente >300 ha"
+      ],
+      "dispositivos": [
+        "art2_cpt_inc5",
+        "art2_cpt"
+      ],
+      "trecho": "Incidirem em área superior a 300 hectares inseridos em zona de amortecimento de Unidades de Conservação de Proteção Integral."
+    },
+    {
+      "aspecto": "unidade_conservacao",
+      "quando": "Plantio em APA, exista ou não plano de manejo aprovado",
+      "exige": "Atender critérios do plano de manejo e ouvir responsável pela UC; se não houver plano elaborado e aprovado, obter anuência expressa da diretoria responsável e suas orientações de proteção.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "Existência de plano de manejo aprovado"
+      ],
+      "dispositivos": [
+        "art3_cpt",
+        "art3_par_unico"
       ],
       "trecho": "Quando se tratar de Áreas de Proteção Ambiental (APA), o plantio deverá obedecer aos critérios técnicos estabelecidos no Plano de Manejo, ouvido o responsável pela Unidade de Conservação."
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "A área está em Zona de Amortecimento de Unidade de Conservação de Proteção Integral.",
-      "exige": "Quando a área objeto do licenciamento estiver inserida em Zonas de Amortecimento das Unidades de Conservação de Proteção Integral, o licenciamento para o plantio dependerá da anuência prévia do Gestor da Unidade de Conservação.",
+      "aspecto": "unidade_conservacao",
+      "quando": "Plantio em zona de amortecimento de UC de proteção integral",
+      "exige": "Licenciamento depende de anuência prévia do gestor da unidade.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
       "peso": "decisivo",
-      "depende_de": [],
+      "depende_de": [
+        "Localização na zona de amortecimento"
+      ],
       "dispositivos": [
-        "art4",
         "art4_cpt"
       ],
-      "trecho": "Quando a área objeto do licenciamento estiver inserida em Zonas de Amortecimento das Unidades de Conservação de Proteção Integral, o licenciamento para o plantio dependerá da anuência prévia do Gestor da Unidade de Conse"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O projeto se enquadra nos casos do art. 2º e precisa de decisão sobre EIA/RIMA.",
-      "exige": "A exigência de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA) para o licenciamento ambiental dos projetos especificados no Art. 1º aplicam-se apenas aos novos projetos agropecuários apresentados, referentes às áreas incultas, não se referindo às áreas já plantadas.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "decisivo",
-      "depende_de": [],
-      "dispositivos": [
-        "art5",
-        "art5_cpt"
-      ],
-      "trecho": "A exigência de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA) para o licenciamento ambiental dos projetos especificados no Art. 1º aplicam-se apenas aos novos projetos agropecuários apresentado"
-    },
-    {
-      "aspecto": "infracoes_sancoes",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 7: Esta Instrução Normativa entrará em vigor na data da sua publicação. EVERTON LUIZ DA COSTA SOUZA Diretor-Presidente do Instituto Água e Terra",
-      "exige": "Na IN IAT 13/2025, o art. 7 determina: Esta Instrução Normativa entrará em vigor na data da sua publicação. EVERTON LUIZ DA COSTA SOUZA Diretor-Presidente do Instituto Água e Terra",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art7",
-        "art7_cpt"
-      ],
-      "trecho": "Esta Instrução Normativa entrará em vigor na data da sua publicação. EVERTON LUIZ DA COSTA SOUZA Diretor-Presidente do Instituto Água e Terra"
+      "trecho": "Quando a área objeto do licenciamento estiver inserida em Zonas de Amortecimento das Unidades de Conservação de Proteção Integral, o licenciamento para o plantio dependerá da anuência prévia do Gestor da Unidade de Conservação."
     }
   ],
   "nao_se_aplica": [
-    "Fora do âmbito da IN IAT 13-2025: o caso não envolve projeto agropecuário nem apresenta o sinal área inculta."
+    "Área já plantada: o art. 5º exclui a exigência específica de EIA/RIMA desta IN; não exclui outros estudos.",
+    "Exatamente 500 ha em APA ou de supressão inicial, 750 ha em área prioritária, 50 km de estradas ou 300 ha na ZA não supera o respectivo limite estrito do art. 2º, sem prejuízo das outras hipóteses.",
+    "Projeto de 1.000 ha ou mais não está no recorte deste art. 2º; verificar regras gerais de EIA/RIMA."
   ],
   "relacoes": [],
   "artigos_sem_efeito_no_caso": [
-    "art6"
+    "art6",
+    "art7"
   ],
   "duvidas": []
 }

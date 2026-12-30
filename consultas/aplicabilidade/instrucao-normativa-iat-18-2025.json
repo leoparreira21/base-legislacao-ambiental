@@ -4,937 +4,1170 @@
   "norma_sha256": "0c20719bb773777e91d0418a588a52c63c5e71429e2d7233c1a169b670c93099",
   "data_leitura": "2026-12-30",
   "papel": "procedimento",
-  "resumo": "Regula o licenciamento de sistemas de transporte e distribuição de gás canalizado, definindo modalidades, ampliações, regularização, documentos, PGR e regras de segurança.",
+  "resumo": "Sistemas de transporte e distribuição de gás canalizado no Paraná: modalidade depende do tipo de rede, extensão e local (Quadro 1, Anexo I). Define DLAM, AA, LAS, trifásico, ampliação, regularização, documentação, autorizações de flora/fauna, PGR/PAE e publicidade de estudos. Não extrapolar limites de pressão típicos para enquadramento automático.",
   "territorio": "Paraná",
   "atividades": [
     "transporte de gás canalizado",
     "distribuição de gás canalizado"
   ],
   "sinais": [
-    "gasoduto",
-    "estação de distribuição",
-    "Programa de Gerenciamento de Riscos"
+    "gasoduto antes do City-Gate",
+    "rede primária ou secundária após City-Gate",
+    "ramal e pressão de operação",
+    "extensão e faixa domínio/servidão",
+    "área antropizada ou protegida",
+    "ampliação ou operação irregular",
+    "PGR/PAE e outorga de travessia"
   ],
   "aplicacoes": [
     {
       "aspecto": "licenciamento",
-      "quando": "Há sistema de transporte ou distribuição de gás canalizado.",
-      "exige": "Estabelecer requisitos, critérios, diretrizes e procedimentos para o Licenciamento Ambiental de sistemas de transporte e distribuição de gás canalizado no Estado do Paraná.",
+      "quando": "Sistema de transporte ou distribuição de gás canalizado no Paraná, inclusive rede primária/secundária",
+      "exige": "Aplicar requisitos e procedimento de licenciamento desta IN.",
       "fase": [
         "LP",
         "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
-      "peso": "decisivo",
-      "depende_de": [],
+      "peso": "complementar",
+      "depende_de": [
+        "Tipo de sistema"
+      ],
       "dispositivos": [
-        "art1",
+        "art2_cpt_inc1",
+        "art2_cpt_inc2",
+        "art2_cpt_inc3",
+        "art2_cpt_inc4",
         "art1_cpt"
       ],
-      "trecho": "Estabelecer requisitos, critérios, diretrizes e procedimentos para o Licenciamento Ambiental de sistemas de transporte e distribuição de gás canalizado no Estado do Paraná."
+      "trecho": "Sistema de Transporte de Gás Canalizado"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 2: Para fins desta Resolução, consideram-se os seguintes empreendimentos:",
-      "exige": "Na IN IAT 18/2025, o art. 2 determina: Para fins desta Resolução, consideram-se os seguintes empreendimentos:",
+      "quando": "Enquadramento de gasoduto/rede canalizada por tipo de rede, extensão e área de implantação",
+      "exige": "Distinguir transporte até City-Gate (tipicamente >35 bar) de distribuição depois City-Gate, linha tronco tipicamente ≤50 bar, ramal ≤17 bar, secundária alta ≥7 bar e baixa <7 bar. Considerar área antropizada e protegida; aplicar Quadro 1 Anexo I para modalidade e estudo. Matriz ausente na base, não concluir modalidade só pelas pressões.",
+      "fase": [
+        "LP"
+      ],
+      "peso": "decisivo",
+      "depende_de": [
+        "Tipo de rede, pressão de operação, extensão, área de implantação, Quadro 1 integral"
+      ],
+      "dispositivos": [
+        "art3_cpt_inc15",
+        "art3_cpt_inc16",
+        "art3_cpt_inc11",
+        "art3_cpt_inc12",
+        "art3_cpt_inc13",
+        "art3_cpt_inc14",
+        "art3_cpt_inc1",
+        "art3_cpt_inc4",
+        "art3_cpt_inc5",
+        "art3_cpt_inc7",
+        "art6_cpt",
+        "art6_par1",
+        "art6_par2",
+        "art4_cpt",
+        "art4_cpt_inc1",
+        "art4_cpt_inc2",
+        "art4_cpt_inc3",
+        "art4_cpt_inc4",
+        "art4_cpt_inc5",
+        "art4_cpt_inc6",
+        "art4_cpt_inc7",
+        "art4_cpt_inc8",
+        "art4_cpt_inc9",
+        "art4_cpt_inc10",
+        "art4_cpt_inc11",
+        "art4_cpt_inc12",
+        "art4_cpt_inc13",
+        "art4_cpt_inc14",
+        "art4_cpt_inc15",
+        "art5_cpt",
+        "art5_cpt_inc1",
+        "art5_cpt_inc2",
+        "art5_cpt_inc2_alia",
+        "art5_cpt_inc2_alib",
+        "art5_cpt_inc3",
+        "art5_cpt_inc3_alia",
+        "art5_cpt_inc3_alib",
+        "art5_cpt_inc3_alic",
+        "art5_cpt_inc4",
+        "art5_cpt_inc5"
+      ],
+      "trecho": "Sistema de Distribuição de Gás Canalizado: Sistema a partir do City-Gate até os consumidores finais, composto por Redes Primárias, Redes Secundárias, Ramais de Serviços, Estação de Odorização e seus componentes, instalações e equipamentos associados (duto, válvulas, compressores, separadores, reservatórios e outros);"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Gasoduto ou rede enquadrada em DLAM conforme Quadro 1 e procedimento",
+      "exige": "COD; identificação PF/PJ ou representante e procuração reconhecida; certidão município conforme zoneamento; dominialidade e contrato locação/arrendamento quando couber; CAR rural, sem embargo; mapa com imagem aérea, estruturas, recursos hídricos, APP, vegetação, acessos e referências; taxa e declaração de veracidade Anexo II.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art2",
-        "art2_cpt"
+      "depende_de": [
+        "Enquadramento DLAM, imóvel rural/locado e interessado"
       ],
-      "trecho": "Para fins desta Resolução, consideram-se os seguintes empreendimentos:"
+      "dispositivos": [
+        "art7_cpt_inc8",
+        "art7_cpt",
+        "art7_cpt_inc1",
+        "art7_cpt_inc2",
+        "art7_cpt_inc2_item1",
+        "art7_cpt_inc2_alia",
+        "art7_cpt_inc2_alib",
+        "art7_cpt_inc2_item2",
+        "art7_cpt_inc2_alia-a",
+        "art7_cpt_inc2_alib-a",
+        "art7_cpt_inc2_item3",
+        "art7_cpt_inc2_alia-b",
+        "art7_cpt_inc2_alib-b",
+        "art7_cpt_inc2_alic",
+        "art7_cpt_inc3",
+        "art7_cpt_inc4",
+        "art7_cpt_inc5",
+        "art7_cpt_inc6",
+        "art7_cpt_inc7",
+        "art7_cpt_inc8_alia",
+        "art7_cpt_inc8_alib",
+        "art7_cpt_inc8_alic",
+        "art7_cpt_inc8_alid",
+        "art7_cpt_inc8_alif",
+        "art7_cpt_inc8_alig",
+        "art7_cpt_inc9",
+        "art7_cpt_inc10"
+      ],
+      "trecho": "mapa de uso e ocupação do solo da área do empreendimento, com imagem aérea atualizada, contendo no mínimo:"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 3: Para fins desta resolução consideram-se as seguintes definições:",
-      "exige": "Na IN IAT 18/2025, o art. 3 determina: Para fins desta resolução consideram-se as seguintes definições:",
+      "quando": "Empreendimento com DLAM muda características de porte ou possui obrigações ambientais de preservação",
+      "exige": "Solicitar respectiva licença se houver alteração no porte; dispensa não elimina demais requisitos legais de preservação.",
       "fase": [
-        "LP",
         "LI",
         "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art3",
-        "art3_cpt"
-      ],
-      "trecho": "Para fins desta resolução consideram-se as seguintes definições:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 4: O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de sistemas de transporte e distribuição de gá",
-      "exige": "Na IN IAT 18/2025, o art. 4 determina: O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de sistemas de transporte e distribuição de gás canalizado e sistemas de transporte de gás canalizado os seguintes atos administrativos:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art4",
-        "art4_cpt"
-      ],
-      "trecho": "O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de sistemas de transporte e distribuição de gás canalizado e sistemas de transporte de"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 5: Para fins desta Resolução constituem modalidades de licenciamento ambiental:",
-      "exige": "Na IN IAT 18/2025, o art. 5 determina: Para fins desta Resolução constituem modalidades de licenciamento ambiental:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art5",
-        "art5_cpt"
-      ],
-      "trecho": "Para fins desta Resolução constituem modalidades de licenciamento ambiental:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O porte, extensão ou características do sistema determinam a licença.",
-      "exige": "A definição da modalidade de licenciamento ambiental a que serão submetidos os sistemas de transporte e distribuição de gás canalizado, obedecerá às seguintes condições:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "decisivo",
-      "depende_de": [],
+      "depende_de": [
+        "Alteração do porte e demais requisitos"
+      ],
       "dispositivos": [
-        "art6",
-        "art6_cpt"
-      ],
-      "trecho": "A definição da modalidade de licenciamento ambiental a que serão submetidos os sistemas de transporte e distribuição de gás canalizado, obedecerá às seguintes condições:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 7: Os requerimentos para Declaração de Dispensa de Licenciamento Ambiental – DLAM, conforme Capítulo V da presente Instrução Normativa, devem ser protocolados por meio do sistema info",
-      "exige": "Na IN IAT 18/2025, o art. 7 determina: Os requerimentos para Declaração de Dispensa de Licenciamento Ambiental – DLAM, conforme Capítulo V da presente Instrução Normativa, devem ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art7",
-        "art7_cpt"
-      ],
-      "trecho": "Os requerimentos para Declaração de Dispensa de Licenciamento Ambiental – DLAM, conforme Capítulo V da presente Instrução Normativa, devem ser protocolados por meio do sistema informatizado do IAT, instruídos na forma pr"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 8: Deverá ser solicitada a respectiva Licença Ambiental para qualquer alteração nas características do porte do empreendimento.",
-      "exige": "Na IN IAT 18/2025, o art. 8 determina: Deverá ser solicitada a respectiva Licença Ambiental para qualquer alteração nas características do porte do empreendimento.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art8",
-        "art8_cpt"
+        "art8_cpt",
+        "art9_cpt"
       ],
       "trecho": "Deverá ser solicitada a respectiva Licença Ambiental para qualquer alteração nas características do porte do empreendimento."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 9: A Dispensa do Licenciamento Ambiental - DLAM não exime das exigências legais quanto à preservação do meio ambiente.",
-      "exige": "Na IN IAT 18/2025, o art. 9 determina: A Dispensa do Licenciamento Ambiental - DLAM não exime das exigências legais quanto à preservação do meio ambiente.",
+      "quando": "Obra/atividade de gás enquadrada em AA segundo art. 4º XIII e Decreto 9.541/2025 art. 114",
+      "exige": "Requerer RLA via sistema IAT; COD, identificação, certidão município, dominialidade/contrato quando couber, CAR rural, declaração sem embargo, memorial/intervenções, projeto básico, ART(s), comprovante Ficha IPHAN quando aplicável e taxa.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art9",
-        "art9_cpt"
+      "depende_de": [
+        "Cabimento de AA, imóvel, patrimônio"
       ],
-      "trecho": "A Dispensa do Licenciamento Ambiental - DLAM não exime das exigências legais quanto à preservação do meio ambiente."
+      "dispositivos": [
+        "art10_cpt_inc9",
+        "art10_cpt",
+        "art10_cpt_item9",
+        "art10_cpt_inc1",
+        "art10_cpt_inc2",
+        "art10_cpt_inc3",
+        "art10_cpt_inc3_item1",
+        "art10_cpt_inc3_alia",
+        "art10_cpt_inc3_alib",
+        "art10_cpt_inc3_item2",
+        "art10_cpt_inc3_alia-a",
+        "art10_cpt_inc3_alib-a",
+        "art10_cpt_inc3_item3",
+        "art10_cpt_inc3_alia-b",
+        "art10_cpt_inc3_alib-b",
+        "art10_cpt_inc3_alic",
+        "art10_cpt_inc4",
+        "art10_cpt_inc5",
+        "art10_cpt_inc6",
+        "art10_cpt_inc7",
+        "art10_cpt_inc8",
+        "art10_cpt_inc10",
+        "art10_cpt_inc11",
+        "art10_cpt_inc12",
+        "art10_cpt_inc13"
+      ],
+      "trecho": "memorial descritivo do empreendimento e a descrição das intervenções necessárias;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 10: A Autorização Ambiental – AA, conforme Ar. 114 do Decreto Estadual nº",
-      "exige": "Na IN IAT 18/2025, o art. 10 determina: A Autorização Ambiental – AA, conforme Ar. 114 do Decreto Estadual nº",
+      "quando": "Empreendimento de gás enquadrado em LAS conforme Quadro 1",
+      "exige": "COD, identificação, certidão municipal, dominialidade/contrato, CAR rural, mapa do uso/ocupação do solo e imagem aérea, memorial, projeto executivo, anuência proprietários e ART, outorga/DUIO se aplicável, estudo ambiental, PGR, anuência rodovia/ferrovia se faixa domínio, Ficha IPHAN e intervenientes quando cabíveis, protocolo AF se supressão, estudos fauna, DUP se cabível, CTF, extrato DIOE e taxas.",
       "fase": [
         "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art10",
-        "art10_cpt"
+      "depende_de": [
+        "Modalidade, imóvel rural/locado, uso/travessia hídrica, faixa domínio, vegetação, fauna, intervenientes"
       ],
-      "trecho": "A Autorização Ambiental – AA, conforme Ar. 114 do Decreto Estadual nº"
+      "dispositivos": [
+        "art11_cpt_inc13",
+        "art11_cpt",
+        "art11_cpt_inc1",
+        "art11_cpt_inc2",
+        "art11_cpt_inc2_item1",
+        "art11_cpt_inc2_alia",
+        "art11_cpt_inc2_alib",
+        "art11_cpt_inc2_item2",
+        "art11_cpt_inc2_alia-a",
+        "art11_cpt_inc2_alib-a",
+        "art11_cpt_inc2_item3",
+        "art11_cpt_inc2_alia-b",
+        "art11_cpt_inc2_alib-b",
+        "art11_cpt_inc2_alic",
+        "art11_cpt_inc3",
+        "art11_cpt_inc4",
+        "art11_cpt_inc5",
+        "art11_cpt_inc6",
+        "art11_cpt_inc7",
+        "art11_cpt_inc7_alia",
+        "art11_cpt_inc7_alib",
+        "art11_cpt_inc7_alic",
+        "art11_cpt_inc7_alid",
+        "art11_cpt_inc7_alie",
+        "art11_cpt_inc7_alif",
+        "art11_cpt_inc8",
+        "art11_cpt_inc9",
+        "art11_cpt_inc10",
+        "art11_cpt_inc11",
+        "art11_cpt_inc12",
+        "art11_cpt_inc14",
+        "art11_cpt_inc15",
+        "art11_cpt_inc16",
+        "art11_cpt_inc17",
+        "art11_cpt_inc18",
+        "art11_cpt_inc19",
+        "art11_cpt_inc20",
+        "art11_cpt_inc21",
+        "art11_cpt_inc22",
+        "art11_cpt_inc23"
+      ],
+      "trecho": "estudo ambiental definido no Capítulo V;"
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 11: s requerimentos para Licença Ambiental Simplificada – LAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 18/2025, o art. 11 determina: s requerimentos para Licença Ambiental Simplificada – LAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "aspecto": "app_vegetacao",
+      "quando": "LAS para rede de gás com corte/supressão de vegetação nativa necessário",
+      "exige": "Emitir LAS somente acompanhada de AF e AA referente à fauna emitidas pelo IAT.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Supressão nativa"
+      ],
       "dispositivos": [
-        "art11",
-        "art11_cpt"
-      ],
-      "trecho": "s requerimentos para Licença Ambiental Simplificada – LAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 12: Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal e da A",
-      "exige": "Na IN IAT 18/2025, o art. 12 determina: Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal e da Autorização Ambiental – AA referente à fauna, emitidas pelo Instituto Água e Terra.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art12",
         "art12_cpt"
       ],
-      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal e da Autorização Ambiental – AA referente à fa"
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal e da Autorização Ambiental – AA referente à fauna, emitidas pelo Instituto Água e Terra."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 13: s empreendimentos que necessitam de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente.",
-      "exige": "Na IN IAT 18/2025, o art. 13 determina: s empreendimentos que necessitam de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente.",
+      "quando": "Novo sistema ou ampliação acima do porte, alteração definitiva de processo ou nova atividade que mude características, enquadrado em trifásico",
+      "exige": "Requerer LP, LI, LO sucessivamente.",
       "fase": [
         "LP",
         "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Modalidade e alteração das características"
+      ],
       "dispositivos": [
-        "art13",
-        "art13_cpt"
+        "art13_cpt",
+        "art13_par_unico"
       ],
       "trecho": "s empreendimentos que necessitam de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 14: s requerimentos para Licença Prévia – LP, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 18/2025, o art. 14 determina: s requerimentos para Licença Prévia – LP, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "quando": "Sistema de gás requer LP no IAT",
+      "exige": "COD, identificação, certidão municipal, CAR rural, declaração sem embargo, outorga prévia/DUIO se uso ou travessia, memorial, estudo conforme Quadro 1, ARTs, caracterização flora se supressão (CONAMA 02/94), protocolo estudos fauna, extrato DIOE, DUP se aplicável, ciência da concessionária se faixa domínio, Ficha IPHAN e intervenientes quando aplicável, taxas.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art14",
-        "art14_cpt"
+      "depende_de": [
+        "Modalidade, uso hídrico, faixa domínio, supressão, fauna, intervenientes"
       ],
-      "trecho": "s requerimentos para Licença Prévia – LP, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+      "dispositivos": [
+        "art14_cpt_inc8",
+        "art14_cpt",
+        "art14_cpt_inc1",
+        "art14_cpt_inc2",
+        "art14_cpt_inc2_item1",
+        "art14_cpt_inc2_alia",
+        "art14_cpt_inc2_alib",
+        "art14_cpt_inc2_item2",
+        "art14_cpt_inc2_alia-a",
+        "art14_cpt_inc2_alib-a",
+        "art14_cpt_inc2_item3",
+        "art14_cpt_inc2_alia-b",
+        "art14_cpt_inc2_alib-b",
+        "art14_cpt_inc2_alic",
+        "art14_cpt_inc3",
+        "art14_cpt_inc4",
+        "art14_cpt_inc5",
+        "art14_cpt_inc6",
+        "art14_cpt_inc7",
+        "art14_cpt_inc9",
+        "art14_cpt_inc10",
+        "art14_cpt_inc11",
+        "art14_cpt_inc12",
+        "art14_cpt_inc13",
+        "art14_cpt_inc14",
+        "art14_cpt_inc15",
+        "art14_cpt_inc16",
+        "art14_cpt_inc17"
+      ],
+      "trecho": "estudo ambiental definido no Capítulo V;"
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 15: Nos procedimentos de Licença Prévia - LP, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilid",
-      "exige": "Na IN IAT 18/2025, o art. 15 determina: Nos procedimentos de Licença Prévia - LP, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão.",
+      "aspecto": "app_vegetacao",
+      "quando": "LP do sistema de gás com supressão nativa necessária",
+      "exige": "LP somente após manifestação sobre tipologia florestal e viabilidade de supressão.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Manifestação florestal"
+      ],
       "dispositivos": [
-        "art15",
         "art15_cpt"
       ],
       "trecho": "Nos procedimentos de Licença Prévia - LP, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 16: A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
-      "exige": "Na IN IAT 18/2025, o art. 16 determina: A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
+      "quando": "LP ou LI de sistema de gás ainda válida e vencimento próximo",
+      "exige": "Não renovar LP/LI; apenas prorrogar se prazo máximo não concedido.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Tipo da licença, prazo máximo e validade"
+      ],
       "dispositivos": [
-        "art16",
-        "art16_cpt"
+        "art16_cpt",
+        "art19_cpt"
       ],
       "trecho": "A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 17: s requerimentos para Licença de Instalação – LI, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 18/2025, o art. 17 determina: s requerimentos para Licença de Instalação – LI, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "quando": "Rede de gás requer LI após LP",
+      "exige": "COD, identificação, dominialidade/contrato, anuências proprietários, CAR rural, LP e publicação, relatório condicionantes, estudo, projeto executivo, ART, SINAFLOR ou AF se corte nativo, protocolo manejo fauna quando caso, outorga/DUIO, anuência rodovia/ferrovia, manifestação favorável IPHAN e intervenientes quando aplicáveis, extrato DIOE e taxas.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art17",
-        "art17_cpt"
+      "depende_de": [
+        "LP anterior, condicionantes, documentação e intervenções"
       ],
-      "trecho": "s requerimentos para Licença de Instalação – LI, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+      "dispositivos": [
+        "art17_cpt_inc9",
+        "art17_cpt",
+        "art17_cpt_inc1",
+        "art17_cpt_inc2",
+        "art17_cpt_inc2_item1",
+        "art17_cpt_inc2_alia",
+        "art17_cpt_inc2_alib",
+        "art17_cpt_inc2_item2",
+        "art17_cpt_inc2_alia-a",
+        "art17_cpt_inc2_alib-a",
+        "art17_cpt_inc2_item3",
+        "art17_cpt_inc2_alia-b",
+        "art17_cpt_inc2_alib-b",
+        "art17_cpt_inc2_alic",
+        "art17_cpt_inc3",
+        "art17_cpt_inc4",
+        "art17_cpt_inc5",
+        "art17_cpt_inc6",
+        "art17_cpt_inc7",
+        "art17_cpt_inc8",
+        "art17_cpt_inc10",
+        "art17_cpt_inc11",
+        "art17_cpt_inc12",
+        "art17_cpt_inc13",
+        "art17_cpt_inc14",
+        "art17_cpt_inc15",
+        "art17_cpt_inc16",
+        "art17_cpt_inc17",
+        "art17_cpt_inc18",
+        "art17_cpt_inc19"
+      ],
+      "trecho": "estudo ambiental definido no Capítulo V;"
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 18: Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e da Autorização",
-      "exige": "Na IN IAT 18/2025, o art. 18 determina: Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e da Autorização Ambiental – AA referente à fauna, emitidas pelo Instituto Água e Terra – IAT.",
+      "aspecto": "app_vegetacao",
+      "quando": "LI de sistema de gás com supressão nativa necessária",
+      "exige": "Emissão somente com AF e AA de fauna do IAT.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art18",
-        "art18_cpt"
-      ],
-      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e da Autorização Ambiental – AA referente à fauna, emiti"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 19: A Licença de Instalação não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
-      "exige": "Na IN IAT 18/2025, o art. 19 determina: A Licença de Instalação não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art19",
-        "art19_cpt"
-      ],
-      "trecho": "A Licença de Instalação não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo."
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 20: s requerimentos para Licença de Operação - LO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 18/2025, o art. 20 determina: s requerimentos para Licença de Operação - LO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art20",
-        "art20_cpt"
-      ],
-      "trecho": "s requerimentos para Licença de Operação - LO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 21: s requerimentos para renovação da Licença Ambiental Simplificada – LAS, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 18/2025, o art. 21 determina: s requerimentos para renovação da Licença Ambiental Simplificada – LAS, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art21",
-        "art21_cpt"
-      ],
-      "trecho": "s requerimentos para renovação da Licença Ambiental Simplificada – LAS, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 22: s requerimentos para Renovação de Licença de Operação - RLO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 18/2025, o art. 22 determina: s requerimentos para Renovação de Licença de Operação - RLO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art22",
-        "art22_cpt"
-      ],
-      "trecho": "s requerimentos para Renovação de Licença de Operação - RLO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 23: s requerimentos de Prorrogação da Licença Prévia - PLP deverão ser protocolados por meio de sistema eletrônico mediante apresentação de:",
-      "exige": "Na IN IAT 18/2025, o art. 23 determina: s requerimentos de Prorrogação da Licença Prévia - PLP deverão ser protocolados por meio de sistema eletrônico mediante apresentação de:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art23",
-        "art23_cpt"
-      ],
-      "trecho": "s requerimentos de Prorrogação da Licença Prévia - PLP deverão ser protocolados por meio de sistema eletrônico mediante apresentação de:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 24: s requerimentos de Prorrogação da Licença de Instalação – PLI deverão ser protocolados por meio de sistema eletrônico mediante apresentação de:",
-      "exige": "Na IN IAT 18/2025, o art. 24 determina: s requerimentos de Prorrogação da Licença de Instalação – PLI deverão ser protocolados por meio de sistema eletrônico mediante apresentação de:",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art24",
-        "art24_cpt"
-      ],
-      "trecho": "s requerimentos de Prorrogação da Licença de Instalação – PLI deverão ser protocolados por meio de sistema eletrônico mediante apresentação de:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O sistema será ampliado ou alterado com aumento do potencial poluidor.",
-      "exige": "Para as ampliações e/ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença de Operação - LO ou de Licença Ambiental Simplificada – LAS e que acarretem em impactos ambientais na sua instalação e operação, bem como caracterizem aumento de potencial poluidor/degradador do meio ambiente, deve ser requer",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "decisivo",
-      "depende_de": [],
-      "dispositivos": [
-        "art25",
-        "art25_cpt"
+      "depende_de": [
+        "Necessidade de supressão"
       ],
-      "trecho": "Para as ampliações e/ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença de Operação - LO ou de Licença Ambiental Simplificada – LAS e que acarretem em impactos ambientais na sua instalaçã"
+      "dispositivos": [
+        "art18_cpt"
+      ],
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e da Autorização Ambiental – AA referente à fauna, emitidas pelo Instituto Água e Terra – IAT."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 26: A Licença Ambiental Simplificada de Ampliação - LASA aprova a localização e a concepção de ampliações ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Li",
-      "exige": "Na IN IAT 18/2025, o art. 26 determina: A Licença Ambiental Simplificada de Ampliação - LASA aprova a localização e a concepção de ampliações ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença Ambiental Simplificada - LAS, somente nos casos em que a somatória do porte da estrutura exist",
+      "quando": "Rede de gás requer LO após LI",
+      "exige": "COD, identificação, LI e publicação, relatório condicionantes, CTF, outorga/DUIO se uso/travessia, extrato DIOE, laudo conclusão/situação de obra com ART, PGR, ARTs, manifestação favorável IPHAN quando aplicável e taxas.",
+      "fase": [
+        "LO"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "LI anterior, conclusão da obra, condição hídrica e patrimônio"
+      ],
+      "dispositivos": [
+        "art20_cpt_inc8",
+        "art20_cpt",
+        "art20_cpt_inc1",
+        "art20_cpt_inc2",
+        "art20_cpt_inc2_item1",
+        "art20_cpt_inc2_alia",
+        "art20_cpt_inc2_alib",
+        "art20_cpt_inc2_item2",
+        "art20_cpt_inc2_alia-a",
+        "art20_cpt_inc2_alib-a",
+        "art20_cpt_inc2_item3",
+        "art20_cpt_inc2_alia-b",
+        "art20_cpt_inc2_alib-b",
+        "art20_cpt_inc2_alic",
+        "art20_cpt_inc3",
+        "art20_cpt_inc4",
+        "art20_cpt_inc5",
+        "art20_cpt_inc6",
+        "art20_cpt_inc7",
+        "art20_cpt_inc9",
+        "art20_cpt_inc10",
+        "art20_cpt_inc11",
+        "art20_cpt_inc12"
+      ],
+      "trecho": "laudo de conclusão/situação de obra, elaborado por profissional com a devida anotação de responsabilidade técnica - ART;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Renovação de LAS de rede de gás (RLAS)",
+      "exige": "COD, relatório condicionantes, LAS e comprovante publicação recebimento, extrato DIOE RLAS, outorga/DUIO se aplicável, automonitoramento, declaração sem embargo, PGR, CTF e taxas/publicação.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "LAS vigente e condicionantes"
+      ],
+      "dispositivos": [
+        "art21_cpt_inc6",
+        "art21_cpt",
+        "art21_cpt_inc1",
+        "art21_cpt_inc2",
+        "art21_cpt_inc3",
+        "art21_cpt_inc4",
+        "art21_cpt_inc5",
+        "art21_cpt_inc7",
+        "art21_cpt_inc8",
+        "art21_cpt_inc9",
+        "art21_cpt_inc10"
+      ],
+      "trecho": "relatório de Automonitoramento Ambiental;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Renovação de LO de rede de gás (RLO)",
+      "exige": "COD, relatório condicionantes, LO vigente e publicação recebimento, extrato DIOE RLO, outorga/DUIO se aplicável, automonitoramento, declaração sem embargo, PGR, CTF e taxas/publicação.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "LO vigente e condicionantes"
+      ],
+      "dispositivos": [
+        "art22_cpt_inc6",
+        "art22_cpt",
+        "art22_cpt_inc1",
+        "art22_cpt_inc2",
+        "art22_cpt_inc3",
+        "art22_cpt_inc4",
+        "art22_cpt_inc5",
+        "art22_cpt_inc7",
+        "art22_cpt_inc8",
+        "art22_cpt_inc9",
+        "art22_cpt_inc10"
+      ],
+      "trecho": "relatório de Automonitoramento Ambiental;"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Prorrogação de LP (PLP) de gás solicitada durante a vigência",
+      "exige": "COD, relatório condicionantes, LP e publicação recebimento, súmula pedido PLP DIOE, taxas/publicação. Não protocolar como prorrogação depois da vigência.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "LP vigente e prazo inferior ao máximo"
+      ],
+      "dispositivos": [
+        "art23_par_unico",
+        "art23_cpt",
+        "art23_cpt_inc1",
+        "art23_cpt_inc2",
+        "art23_cpt_inc3",
+        "art23_cpt_inc4",
+        "art23_cpt_inc5"
+      ],
+      "trecho": "O requerimento de Prorrogação da Licença Prévia deve ser feito na vigência da Licença Prévia."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Prorrogação de LI (PLI) durante vigência",
+      "exige": "COD, relatório situação fases executadas e atendimento condicionantes, LI/publicação, extrato DIOE, autorizações de supressão e manejo fauna em vigor se caso, taxas/publicação.",
+      "fase": [
+        "renovacao"
+      ],
+      "peso": "importante",
+      "depende_de": [
+        "LI vigente, prazo abaixo do máximo e autorizações quando aplicáveis"
+      ],
+      "dispositivos": [
+        "art24_par_unico",
+        "art24_cpt",
+        "art24_cpt_inc1",
+        "art24_cpt_inc2",
+        "art24_cpt_inc3",
+        "art24_cpt_inc4",
+        "art24_cpt_inc5",
+        "art24_cpt_inc6",
+        "art24_cpt_inc7",
+        "art24_cpt_inc8"
+      ],
+      "trecho": "O requerimento de Prorrogação da Licença de Instalação deve ser feito na vigência da Licença de Instalação."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Ampliação/alteração definitiva com impactos na instalação e operação e aumento do potencial, de sistema titular LO/LAS",
+      "exige": "Licenciamento específico trifásico da parte ampliada/alterada. LASA somente titular LAS com porte existente + novo dentro do limite; se ultrapassar, LPA. Verificar critérios sem supor que todo acréscimo exige ou dispensa ampliação.",
       "fase": [
         "LP",
         "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Licença atual, impactos, potencial e porte somado"
+      ],
       "dispositivos": [
-        "art26",
+        "art25_cpt",
         "art26_cpt"
       ],
-      "trecho": "A Licença Ambiental Simplificada de Ampliação - LASA aprova a localização e a concepção de ampliações ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença Ambiental Simplificada - LAS, some"
+      "trecho": "Para as ampliações e/ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença de Operação - LO ou de Licença Ambiental Simplificada – LAS e que acarretem em impactos ambientais na sua instalação e operação, bem como caracterizem aumento de potencial poluidor/degradador do meio ambiente, deve ser requerido o licenciamento específico, trifásico para a parte ampliada ou alterada."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 27: s requerimentos para Licença Ambiental Simplificada de Ampliação - LASA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 18/2025, o art. 27 determina: s requerimentos para Licença Ambiental Simplificada de Ampliação - LASA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "quando": "Solicitação LASA de rede de gás",
+      "exige": "COD, LAS e publicação, identificação, CTF, certidão município, dominialidade/contrato, CAR rural, declaração sem embargo, anuência proprietários, outorga/DUIO, estudo, memorial da ampliação, projeto executivo atualizado, ARTs, Ficha IPHAN, protocolo AF se necessária, estudo fauna, PGR, anuência rodovia/ferrovia se domínio, DUP quando aplicável, extrato DIOE e taxas.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art27",
-        "art27_cpt"
+      "depende_de": [
+        "LAS atual e porte somado, supressão, outorga, faixa de domínio"
       ],
-      "trecho": "s requerimentos para Licença Ambiental Simplificada de Ampliação - LASA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+      "dispositivos": [
+        "art27_cpt_inc12",
+        "art27_cpt",
+        "art27_cpt_inc1",
+        "art27_cpt_inc2",
+        "art27_cpt_inc3",
+        "art27_cpt_inc3_item1",
+        "art27_cpt_inc3_alia",
+        "art27_cpt_inc3_alib",
+        "art27_cpt_inc3_item2",
+        "art27_cpt_inc3_alia-a",
+        "art27_cpt_inc3_alib-a",
+        "art27_cpt_inc3_item3",
+        "art27_cpt_inc3_alia-b",
+        "art27_cpt_inc3_alib-b",
+        "art27_cpt_inc3_alic",
+        "art27_cpt_inc4",
+        "art27_cpt_inc5",
+        "art27_cpt_inc6",
+        "art27_cpt_inc7",
+        "art27_cpt_inc8",
+        "art27_cpt_inc9",
+        "art27_cpt_inc10",
+        "art27_cpt_inc11",
+        "art27_cpt_inc13",
+        "art27_cpt_inc14",
+        "art27_cpt_inc15",
+        "art27_cpt_inc16",
+        "art27_cpt_inc17",
+        "art27_cpt_inc18",
+        "art27_cpt_inc19",
+        "art27_cpt_inc20",
+        "art27_cpt_inc21",
+        "art27_cpt_inc22",
+        "art27_cpt_inc24"
+      ],
+      "trecho": "estudo ambiental definido no Capítulo V;"
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 28: Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e",
-      "exige": "Na IN IAT 18/2025, o art. 28 determina: Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e da Autorização Ambiental – AA referente à fauna, emitidas pelo Instituto Água e Terra – IAT.",
+      "aspecto": "app_vegetacao",
+      "quando": "Corte/supressão de vegetação nativa necessário no capítulo de LASA, art. 28 grafado LAS",
+      "exige": "Exigir AF e AA referente à fauna junto à licença conforme art. 28; confirmar denominação da licença na fonte (texto diz LAS).",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Supressão e modalidade"
+      ],
       "dispositivos": [
-        "art28",
         "art28_cpt"
       ],
-      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e da Autorização Ambiental – AA referente"
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e da Autorização Ambiental – AA referente à fauna, emitidas pelo Instituto Água e Terra – IAT."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 29: s requerimentos para Licença Prévia de Ampliação - LPA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 18/2025, o art. 29 determina: s requerimentos para Licença Prévia de Ampliação - LPA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "quando": "Solicitação LPA de sistema de gás",
+      "exige": "COD, LP e publicação (art. 29 II), identificação, certidão município, CAR rural e sem embargo, estudo, memorial intervenções ampliação, ART, outorga prévia/DUIO, Ficha IPHAN se aplicável, caracterização de flora se corte, protocolo estudo fauna, extrato DIOE, DUP, ciência concessionária se domínio, intervenientes e taxas.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art29",
-        "art29_cpt"
+      "depende_de": [
+        "Ampliação enquadrada LPA, intervenção, domínio, fauna/flora"
       ],
-      "trecho": "s requerimentos para Licença Prévia de Ampliação - LPA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+      "dispositivos": [
+        "art29_cpt_inc12",
+        "art29_cpt",
+        "art29_cpt_inc1",
+        "art29_cpt_inc2",
+        "art29_cpt_inc3",
+        "art29_cpt_inc3_item1",
+        "art29_cpt_inc3_alia",
+        "art29_cpt_inc3_alib",
+        "art29_cpt_inc3_item2",
+        "art29_cpt_inc3_alia-a",
+        "art29_cpt_inc3_alib-a",
+        "art29_cpt_inc3_item3",
+        "art29_cpt_inc3_alia-b",
+        "art29_cpt_inc3_alib-b",
+        "art29_cpt_inc3_alic",
+        "art29_cpt_inc4",
+        "art29_cpt_inc5",
+        "art29_cpt_inc6",
+        "art29_cpt_inc7",
+        "art29_cpt_inc8",
+        "art29_cpt_inc9",
+        "art29_cpt_inc10",
+        "art29_cpt_inc11",
+        "art29_cpt_inc13",
+        "art29_cpt_inc14",
+        "art29_cpt_inc15",
+        "art29_cpt_inc16",
+        "art29_cpt_inc17",
+        "art29_cpt_inc18"
+      ],
+      "trecho": "em caso de necessidade de supressão florestal, deve haver uma análise integrada do licenciamento e o requerente deverá apresentar o Relatório de Caracterização da Flora, de acordo com a Resolução CONAMA 02/94;"
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 30: Nos procedimentos de Licença Prévia de Ampliação - LPA, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal ",
-      "exige": "Na IN IAT 18/2025, o art. 30 determina: Nos procedimentos de Licença Prévia de Ampliação - LPA, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão.",
+      "aspecto": "app_vegetacao",
+      "quando": "LPA de rede de gás com supressão necessária",
+      "exige": "Emissão só após manifestação sobre tipologia florestal e viabilidade de supressão.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Manifestação sobre supressão"
+      ],
       "dispositivos": [
-        "art30",
         "art30_cpt"
       ],
       "trecho": "Nos procedimentos de Licença Prévia de Ampliação - LPA, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 31: s requerimentos para Licença de Instalação de Ampliação - LIA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 18/2025, o art. 31 determina: s requerimentos para Licença de Instalação de Ampliação - LIA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "quando": "Requerimento LIA de sistema de gás",
+      "exige": "COD, LI/publicação, identificação, dominialidade/contrato, CAR rural, anuências proprietários, LPA/publicação, relatório condicionantes, estudo, projeto executivo, ART, IPHAN favorável se aplicável, SINAFLOR/AF se corte, protocolo fauna se caso, outorga/DUIO, DUP, intervenientes, anuência concessionária se domínio, publicação e taxas.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art31",
-        "art31_cpt"
+      "depende_de": [
+        "LPA e LI anteriores, condicionantes, intervenções"
       ],
-      "trecho": "s requerimentos para Licença de Instalação de Ampliação - LIA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+      "dispositivos": [
+        "art31_cpt_inc10",
+        "art31_cpt",
+        "art31_cpt_inc1",
+        "art31_cpt_inc2",
+        "art31_cpt_inc3",
+        "art31_cpt_inc3_item1",
+        "art31_cpt_inc3_alia",
+        "art31_cpt_inc3_alib",
+        "art31_cpt_inc3_item2",
+        "art31_cpt_inc3_alia-a",
+        "art31_cpt_inc3_alib-a",
+        "art31_cpt_inc3_item3",
+        "art31_cpt_inc3_alia-b",
+        "art31_cpt_inc3_alib-b",
+        "art31_cpt_inc3_alic",
+        "art31_cpt_inc4",
+        "art31_cpt_inc5",
+        "art31_cpt_inc6",
+        "art31_cpt_inc7",
+        "art31_cpt_inc8",
+        "art31_cpt_inc9",
+        "art31_cpt_inc11",
+        "art31_cpt_inc12",
+        "art31_cpt_inc13",
+        "art31_cpt_inc14",
+        "art31_cpt_inc15",
+        "art31_cpt_inc16",
+        "art31_cpt_inc17",
+        "art31_cpt_inc18",
+        "art31_cpt_inc19",
+        "art31_cpt_inc20",
+        "art31_cpt_inc21"
+      ],
+      "trecho": "estudo ambiental definido no Capítulo V;"
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 32: Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de ampliação somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e d",
-      "exige": "Na IN IAT 18/2025, o art. 32 determina: Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de ampliação somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e da Autorização Ambiental – AA referente à fauna, emitidas pelo Instituto Água e Terra – IAT.",
+      "aspecto": "app_vegetacao",
+      "quando": "LIA de rede de gás com supressão necessária",
+      "exige": "Emissão apenas com AF e AA referente à fauna emitidas pelo IAT.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LI"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Necessidade de supressão"
+      ],
       "dispositivos": [
-        "art32",
         "art32_cpt"
       ],
-      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de ampliação somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e da Autorização Ambiental – AA referente à"
+      "trecho": "Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de ampliação somente poderá ser emitida acompanhada da respectiva Autorização Florestal – AF e da Autorização Ambiental – AA referente à fauna, emitidas pelo Instituto Água e Terra – IAT."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 33: s requerimentos para Licença de Operação de Ampliação - LOA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
-      "exige": "Na IN IAT 18/2025, o art. 33 determina: s requerimentos para Licença de Operação de Ampliação - LOA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:",
+      "quando": "Requerimento LOA de rede de gás",
+      "exige": "COD, LO/publicação, identificação, LIA/publicação, CTF, outorga/DUIO, extrato DIOE, relatório condicionantes, laudo conclusão/situação obra de ampliação com fotos, ART, IPHAN favorável quando aplicável, PGR, DUP se aplicável e taxas.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art33",
-        "art33_cpt"
+      "depende_de": [
+        "Licenças anteriores e conclusão da obra"
       ],
-      "trecho": "s requerimentos para Licença de Operação de Ampliação - LOA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:"
+      "dispositivos": [
+        "art33_cpt_inc9",
+        "art33_cpt",
+        "art33_cpt_inc1",
+        "art33_cpt_inc2",
+        "art33_cpt_inc3",
+        "art33_cpt_inc3_item1",
+        "art33_cpt_inc3_alia",
+        "art33_cpt_inc3_alib",
+        "art33_cpt_inc3_item2",
+        "art33_cpt_inc3_alia-a",
+        "art33_cpt_inc3_alib-a",
+        "art33_cpt_inc3_item3",
+        "art33_cpt_inc3_alia-b",
+        "art33_cpt_inc3_alib-b",
+        "art33_cpt_inc3_alic",
+        "art33_cpt_inc4",
+        "art33_cpt_inc5",
+        "art33_cpt_inc6",
+        "art33_cpt_inc7",
+        "art33_cpt_inc8",
+        "art33_cpt_inc10",
+        "art33_cpt_inc11",
+        "art33_cpt_inc12",
+        "art33_cpt_inc13",
+        "art33_cpt_inc14"
+      ],
+      "trecho": "laudo de conclusão/situação da obra de ampliação, acompanhado de material fotográfico;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 34: A Regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser req",
-      "exige": "Na IN IAT 18/2025, o art. 34 determina: A Regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser requerida nos seguintes casos:",
+      "quando": "Gasoduto em instalação ou operação sem licença, em desacordo, ou anterior à exigência legal",
+      "exige": "Regularização apenas com viabilidade locacional/técnica/jurídica. Se inviável TAC para mudar/encerrar; TAC reparação como condicionante obrigatória por ausência de licença ou funcionamento em desacordo; responsabilização e sanções não afastadas.",
       "fase": [
-        "LP",
         "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art34",
-        "art34_cpt"
+      "peso": "decisivo",
+      "depende_de": [
+        "Histórico de licença, viabilidade e danos"
       ],
-      "trecho": "A Regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser requerida nos seguintes casos:"
+      "dispositivos": [
+        "art34_cpt_inc1",
+        "art34_cpt_inc2",
+        "art34_cpt_inc3",
+        "art35_cpt",
+        "art35_cpt_inc1",
+        "art35_cpt_inc2",
+        "art35_cpt_inc3",
+        "art35_cpt_inc4",
+        "art35_cpt_inc5"
+      ],
+      "trecho": "nunca obtiveram licenciamento;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 35: Para o licenciamento de regularização devem ser adotados os critérios estabelecidos em normas específicas do órgão licenciador competente, devendo observar os seguintes requisitos:",
-      "exige": "Na IN IAT 18/2025, o art. 35 determina: Para o licenciamento de regularização devem ser adotados os critérios estabelecidos em normas específicas do órgão licenciador competente, devendo observar os seguintes requisitos:",
+      "quando": "Gasoduto/rede enquadrado LAS em operação sem licença: LASR",
+      "exige": "COD e identificação/CTF; certidão município, dominialidade/contrato, CAR rural, sem embargo, anuência proprietários, mapa, outorga/DUIO, estudo, anuência faixa domínio, memorial e projeto executivo, ARTs, Ficha IPHAN e intervenientes se aplicável, PGR, DUP se aplicável, protocolo estudos fauna, extrato DIOE e taxas.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art35",
-        "art35_cpt"
+      "depende_de": [
+        "Operação, enquadramento LAS, viabilidade e documentos"
       ],
-      "trecho": "Para o licenciamento de regularização devem ser adotados os critérios estabelecidos em normas específicas do órgão licenciador competente, devendo observar os seguintes requisitos:"
+      "dispositivos": [
+        "art36_cpt_inc12",
+        "art36_cpt",
+        "art36_cpt_inc1",
+        "art36_cpt_inc2",
+        "art36_cpt_inc2_item1",
+        "art36_cpt_inc2_alia",
+        "art36_cpt_inc2_alib",
+        "art36_cpt_inc2_item2",
+        "art36_cpt_inc2_alia-a",
+        "art36_cpt_inc2_alib-a",
+        "art36_cpt_inc2_item3",
+        "art36_cpt_inc2_alia-b",
+        "art36_cpt_inc2_alib-b",
+        "art36_cpt_inc2_alic",
+        "art36_cpt_inc3",
+        "art36_cpt_inc4",
+        "art36_cpt_inc5",
+        "art36_cpt_inc6",
+        "art36_cpt_inc7",
+        "art36_cpt_inc8",
+        "art36_cpt_inc9",
+        "art36_cpt_inc10",
+        "art36_cpt_inc10_alia",
+        "art36_cpt_inc10_alib",
+        "art36_cpt_inc10_alic",
+        "art36_cpt_inc10_alid",
+        "art36_cpt_inc10_alif",
+        "art36_cpt_inc10_alig",
+        "art36_cpt_inc11",
+        "art36_cpt_inc13",
+        "art36_cpt_inc14",
+        "art36_cpt_inc15",
+        "art36_cpt_inc16",
+        "art36_cpt_inc17",
+        "art36_cpt_inc18",
+        "art36_cpt_inc19",
+        "art36_cpt_inc20",
+        "art36_cpt_inc21",
+        "art36_cpt_inc22",
+        "art36_cpt_inc23"
+      ],
+      "trecho": "estudo ambiental definido no Capítulo V;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 36: s requerimentos para Licença Ambiental Simplificada de Regularização – LASR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo ",
-      "exige": "Na IN IAT 18/2025, o art. 36 determina: s requerimentos para Licença Ambiental Simplificada de Regularização – LASR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplicam à empreendimentos e/ou atividades potencialmente poluidoras/degradadoras em operação:",
+      "quando": "Sistema em instalação irregular requer LIR",
+      "exige": "COD, identificação, certidão município, dominialidade/contrato, CAR rural, sem embargo, anuências proprietários, estudo, outorga/DUIO, projeto executivo, ARTs, anuência domínio, SINAFLOR/AF se supressão, protocolo manejo fauna se for caso, IPHAN favorável/intervenientes, extrato DIOE, DUP quando aplicável e taxas.",
       "fase": [
-        "LP",
         "LI",
-        "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art36",
-        "art36_cpt"
+      "depende_de": [
+        "Instalação irregular, viabilidade e documentos"
       ],
-      "trecho": "s requerimentos para Licença Ambiental Simplificada de Regularização – LASR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplicam à empreendimentos e/ou ativ"
+      "dispositivos": [
+        "art37_cpt_inc9",
+        "art37_cpt",
+        "art37_cpt_inc1",
+        "art37_cpt_inc2",
+        "art37_cpt_inc2_item1",
+        "art37_cpt_inc2_alia",
+        "art37_cpt_inc2_alib",
+        "art37_cpt_inc2_item2",
+        "art37_cpt_inc2_alia-a",
+        "art37_cpt_inc2_alib-a",
+        "art37_cpt_inc2_item3",
+        "art37_cpt_inc2_alia-b",
+        "art37_cpt_inc2_alib-b",
+        "art37_cpt_inc2_alic",
+        "art37_cpt_inc3",
+        "art37_cpt_inc4",
+        "art37_cpt_inc5",
+        "art37_cpt_inc6",
+        "art37_cpt_inc7",
+        "art37_cpt_inc8",
+        "art37_cpt_inc10",
+        "art37_cpt_inc11",
+        "art37_cpt_inc12",
+        "art37_cpt_inc13",
+        "art37_cpt_inc14",
+        "art37_cpt_inc15",
+        "art37_cpt_inc16",
+        "art37_cpt_inc17",
+        "art37_cpt_inc18",
+        "art37_cpt_inc19",
+        "art37_cpt_inc20"
+      ],
+      "trecho": "estudo ambiental definido no Capítulo V;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 37: s requerimentos para Licença de Instalação de Regularização - LIR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo, e se apli",
-      "exige": "Na IN IAT 18/2025, o art. 37 determina: s requerimentos para Licença de Instalação de Regularização - LIR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo, e se aplicam à empreendimentos e/ou atividades potencialmente poluidoras/degradadoras em instalação:",
+      "quando": "Sistema em operação irregular requer LOR",
+      "exige": "COD e identificação/CTF, certidão município, dominialidade/contrato, CAR rural, anuências, declaração sem embargo, outorga/DUIO, mapa, PCA com ART, PGR, DUP se aplicável, anuência domínio, IPHAN favorável/intervenientes quando aplicáveis, extrato DIOE e taxas.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art37",
-        "art37_cpt"
+      "depende_de": [
+        "Operação irregular e viabilidade"
       ],
-      "trecho": "s requerimentos para Licença de Instalação de Regularização - LIR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo, e se aplicam à empreendimentos e/ou atividades po"
+      "dispositivos": [
+        "art38_cpt_inc12",
+        "art38_cpt",
+        "art38_cpt_inc1",
+        "art38_cpt_inc2",
+        "art38_cpt_inc2_item1",
+        "art38_cpt_inc2_alia",
+        "art38_cpt_inc2_alib",
+        "art38_cpt_inc2_item2",
+        "art38_cpt_inc2_alia-a",
+        "art38_cpt_inc2_alib-a",
+        "art38_cpt_inc2_item3",
+        "art38_cpt_inc2_alia-b",
+        "art38_cpt_inc2_alib-b",
+        "art38_cpt_inc2_alic",
+        "art38_cpt_inc3",
+        "art38_cpt_inc4",
+        "art38_cpt_inc5",
+        "art38_cpt_inc6",
+        "art38_cpt_inc7",
+        "art38_cpt_inc8",
+        "art38_cpt_inc9",
+        "art38_cpt_inc10",
+        "art38_cpt_inc11",
+        "art38_cpt_inc11_alia",
+        "art38_cpt_inc11_alib",
+        "art38_cpt_inc11_alic",
+        "art38_cpt_inc11_alid",
+        "art38_cpt_inc11_alif",
+        "art38_cpt_inc11_alig",
+        "art38_cpt_inc13",
+        "art38_cpt_inc14",
+        "art38_cpt_inc15",
+        "art38_cpt_inc16",
+        "art38_cpt_inc17",
+        "art38_cpt_inc18",
+        "art38_cpt_inc19"
+      ],
+      "trecho": "plano de Controle Ambiental - PCA, elaborado por profissional(is) habilitado(s), com a respectiva Anotação de Responsabilidade Técnica - ART;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 38: s requerimentos para Licença de Operação de Regularização - LOR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplicam",
-      "exige": "Na IN IAT 18/2025, o art. 38 determina: s requerimentos para Licença de Operação de Regularização - LOR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplicam à empreendimentos e/ou atividades potencialmente poluidoras/degradadoras em operação:",
+      "quando": "Definição de validade das licenças/autorização de rede de gás",
+      "exige": "DLAE e LAS até 10 anos renováveis a critério técnico; AA até 02 (unidade ausente no texto) não renovável; LP 5 anos, LI até 6 anos, sem prorrogação se máximo; LO 4–10 anos renovável. Renovação/prorrogação para não vinculados a outros empreendimentos.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
       ],
       "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art38",
-        "art38_cpt"
+      "depende_de": [
+        "Modalidade, validade e vínculo"
       ],
-      "trecho": "s requerimentos para Licença de Operação de Regularização - LOR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo e se aplicam à empreendimentos e/ou atividades poten"
+      "dispositivos": [
+        "art39_cpt_inc1",
+        "art39_cpt_inc2",
+        "art39_cpt_inc3",
+        "art39_cpt_inc4",
+        "art39_cpt_inc5",
+        "art39_cpt_inc6",
+        "art39_par_unico"
+      ],
+      "trecho": "o prazo de validade da Dispensa de Licenciamento Ambiental Estadual - DLAE será de até 10 (dez) anos, podendo ser renovada a critério técnico do órgão ambiental competente;"
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 39: órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração o",
-      "exige": "Na IN IAT 18/2025, o art. 39 determina: órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração os seguintes aspectos:",
+      "quando": "Licenciamento de gás depende de manifestação de FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER ou outro interveniente",
+      "exige": "Seguir procedimento Decreto Estadual 9.541/2025.",
       "fase": [
         "LP",
         "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LO"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "Competência e incidência do interveniente"
+      ],
       "dispositivos": [
-        "art39",
-        "art39_cpt"
-      ],
-      "trecho": "órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração os seguintes aspectos:"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 40: licenciamento ambiental de empreendimentos de geração de energia elétrica a partir de fonte solar será protocolado e analisado pelo órgão ambiental competente mediante pagamento de",
-      "exige": "Na IN IAT 18/2025, o art. 40 determina: licenciamento ambiental de empreendimentos de geração de energia elétrica a partir de fonte solar será protocolado e analisado pelo órgão ambiental competente mediante pagamento de 3 (três) taxas (quando couber) a serem recolhidas quando da solicitação do licenciamento ambiental.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art40",
-        "art40_cpt"
-      ],
-      "trecho": "licenciamento ambiental de empreendimentos de geração de energia elétrica a partir de fonte solar será protocolado e analisado pelo órgão ambiental competente mediante pagamento de 3 (três) taxas (quando couber) a serem "
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 41: Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o ",
-      "exige": "Na IN IAT 18/2025, o art. 41 determina: Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o Decreto Estadual nº 9.541/2025.",
-      "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "importante",
-      "depende_de": [],
-      "dispositivos": [
-        "art41",
         "art41_cpt"
       ],
-      "trecho": "Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o Decre"
+      "trecho": "Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o Decreto Estadual nº 9.541/2025."
     },
     {
       "aspecto": "risco_acidentes",
-      "quando": "O empreendimento não está dispensado e precisa apresentar PGR.",
-      "exige": "Exceto os empreendimentos enquadrados na modalidade de Dispensa de Licenciamento Estadual, todos os demais estarão sujeitos à apresentação de Programa de Gerenciamento de Riscos - PGR, conforme disposto na Portaria IAP nº 159/2015 ou outra que venha a substituí-la.",
+      "quando": "Sistema de gás canalizado não enquadrado na modalidade de dispensa estadual",
+      "exige": "Apresentar Programa de Gerenciamento de Riscos (PGR) conforme Portaria IAP 159/2015 ou substituta.",
       "fase": [
         "LP",
         "LI",
         "LO",
-        "renovacao",
-        "fiscalizacao"
+        "renovacao"
       ],
-      "peso": "decisivo",
-      "depende_de": [],
+      "peso": "importante",
+      "depende_de": [
+        "Modalidade diferente da dispensa"
+      ],
       "dispositivos": [
-        "art42",
         "art42_cpt"
       ],
-      "trecho": "Exceto os empreendimentos enquadrados na modalidade de Dispensa de Licenciamento Estadual, todos os demais estarão sujeitos à apresentação de Programa de Gerenciamento de Riscos - PGR, conforme disposto na Portaria IAP n"
+      "trecho": "Exceto os empreendimentos enquadrados na modalidade de Dispensa de Licenciamento Estadual, todos os demais estarão sujeitos à apresentação de Programa de Gerenciamento de Riscos - PGR, conforme disposto na Portaria IAP nº 159/2015 ou outra que venha a substituí-la."
     },
     {
       "aspecto": "risco_acidentes",
-      "quando": "A concessionária opera sistema de gás canalizado.",
-      "exige": "A concessionária responsável pelo sistema de distribuição ou sistema de transporte de gás canalizado deverá manter atualizado o Programa de Gerenciamento de Risco - PGR e o Plano de Ação de Emergência - PAE, independentemente das características operacionais (pressão nominal de projeto, diâmetro e material) e locacionais do sist",
+      "quando": "Concessionária responsável por distribuição ou transporte de gás canalizado, qualquer pressão, material, diâmetro ou localização",
+      "exige": "Manter PGR e Plano de Ação de Emergência atualizados; distribuidora mantém cadastro das redes e disponibiliza às demais concessionárias para orientar obras subterrâneas.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
-      ],
-      "peso": "decisivo",
-      "depende_de": [],
-      "dispositivos": [
-        "art43",
-        "art43_cpt"
-      ],
-      "trecho": "A concessionária responsável pelo sistema de distribuição ou sistema de transporte de gás canalizado deverá manter atualizado o Programa de Gerenciamento de Risco - PGR e o Plano de Ação de Emergência - PAE, independente"
-    },
-    {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 44: Para o acesso do empreendedor às propriedades, a fim de realizar estudos dos meios físico, biótico e socioeconômico, o mesmo deverá possuir a devida permissão dos proprietários.",
-      "exige": "Na IN IAT 18/2025, o art. 44 determina: Para o acesso do empreendedor às propriedades, a fim de realizar estudos dos meios físico, biótico e socioeconômico, o mesmo deverá possuir a devida permissão dos proprietários.",
-      "fase": [
-        "LP",
-        "LI",
         "LO",
         "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
+      "depende_de": [
+        "Responsabilidade pela rede"
+      ],
+      "dispositivos": [
+        "art43_cpt",
+        "art43_par_unico"
+      ],
+      "trecho": "A concessionária responsável pelo sistema de distribuição ou sistema de transporte de gás canalizado deverá manter atualizado o Programa de Gerenciamento de Risco - PGR e o Plano de Ação de Emergência - PAE, independentemente das características operacionais (pressão nominal de projeto, diâmetro e material) e locacionais do sistema."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "Acesso a propriedades de terceiros para estudo físico, biótico ou socioeconômico de rede de gás",
+      "exige": "Obter permissão dos proprietários.",
+      "fase": [
+        "LP",
+        "LI"
+      ],
+      "peso": "importante",
       "depende_de": [],
       "dispositivos": [
-        "art44",
         "art44_cpt"
       ],
       "trecho": "Para o acesso do empreendedor às propriedades, a fim de realizar estudos dos meios físico, biótico e socioeconômico, o mesmo deverá possuir a devida permissão dos proprietários."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 45: No caso dos licenciamentos de Sistemas de Transporte ou Distribuição de gás canalizado que exijam apresentação do Relatório Ambiental Simplificado - RAS, sempre que julgar necessár",
-      "exige": "Na IN IAT 18/2025, o art. 45 determina: No caso dos licenciamentos de Sistemas de Transporte ou Distribuição de gás canalizado que exijam apresentação do Relatório Ambiental Simplificado - RAS, sempre que julgar necessário, ou quando for solicitado por entidade civil, pelo Ministério Público, ou por pelo menos cinquent",
+      "quando": "Licenciamento de gás exige RAS e órgão considera reunião necessária ou entidade civil, MP ou pelo menos 50 pessoas maiores de 18 anos solicitam",
+      "exige": "Exigir Reunião Técnica Informativa conforme CONAMA 279/2001.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "RAS, solicitação ou avaliação do órgão"
+      ],
       "dispositivos": [
-        "art45",
         "art45_cpt"
       ],
-      "trecho": "No caso dos licenciamentos de Sistemas de Transporte ou Distribuição de gás canalizado que exijam apresentação do Relatório Ambiental Simplificado - RAS, sempre que julgar necessário, ou quando for solicitado por entidad"
+      "trecho": "No caso dos licenciamentos de Sistemas de Transporte ou Distribuição de gás canalizado que exijam apresentação do Relatório Ambiental Simplificado - RAS, sempre que julgar necessário, ou quando for solicitado por entidade civil, pelo Ministério Público, ou por pelo menos cinquenta pessoas maiores de dezoito anos, o órgão de meio ambiente exigirá realização de Reunião Técnica Informativa, conforme preconiza a Resolução CONAMA nº 279/2001 ."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 46: Instituto Água e Terra dará publicidade ao EIA/RIMA através de edital de entrada que será publicado no Diário Oficial do Estado e disponibilizado em seu sítio eletrônico.",
-      "exige": "Na IN IAT 18/2025, o art. 46 determina: Instituto Água e Terra dará publicidade ao EIA/RIMA através de edital de entrada que será publicado no Diário Oficial do Estado e disponibilizado em seu sítio eletrônico.",
+      "quando": "Licenciamento de gás com EIA/RIMA",
+      "exige": "IAT publica edital de entrada no DIOE e site; audiências conforme CONAMA 1/1986 e 9/1987.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
-        "fiscalizacao"
+        "LP"
       ],
       "peso": "importante",
-      "depende_de": [],
+      "depende_de": [
+        "EIA/RIMA exigido"
+      ],
       "dispositivos": [
-        "art46",
-        "art46_cpt"
+        "art46_cpt",
+        "art46_par_unico"
       ],
       "trecho": "Instituto Água e Terra dará publicidade ao EIA/RIMA através de edital de entrada que será publicado no Diário Oficial do Estado e disponibilizado em seu sítio eletrônico."
     },
     {
       "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 47: Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será pre",
-      "exige": "Na IN IAT 18/2025, o art. 47 determina: Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão ambiental competente no prazo máximo de 30 (trinta) dias.",
+      "quando": "Pendência judicial do empreendedor, empreendimento ou imóvel e possível suspensão do licenciamento",
+      "exige": "Decisão de eventual suspensão precedida de manifestação jurídica em até 30 dias.",
       "fase": [
-        "LP",
-        "LI",
         "LO",
         "renovacao",
         "fiscalizacao"
       ],
-      "peso": "importante",
-      "depende_de": [],
+      "peso": "decisivo",
+      "depende_de": [
+        "Pendência judicial"
+      ],
       "dispositivos": [
-        "art47",
         "art47_cpt"
       ],
-      "trecho": "Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão"
+      "trecho": "Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão ambiental competente no prazo máximo de 30 (trinta) dias."
     },
     {
-      "aspecto": "licenciamento",
-      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 48: não cumprimento do disposto nesta Resolução sujeitará os infratores às sanções previstas na Lei Federal nº 9.605 de 12 de fevereiro de 1998 e pelo Decreto Federal nº 6.514 de 22 de",
-      "exige": "Na IN IAT 18/2025, o art. 48 determina: não cumprimento do disposto nesta Resolução sujeitará os infratores às sanções previstas na Lei Federal nº 9.605 de 12 de fevereiro de 1998 e pelo Decreto Federal nº 6.514 de 22 de julho de 2008.",
+      "aspecto": "infracoes_sancoes",
+      "quando": "Descumprimento de requisitos da IN de sistema de gás",
+      "exige": "Sanções Lei 9.605/1998 e Decreto 6.514/2008.",
       "fase": [
-        "LP",
-        "LI",
-        "LO",
-        "renovacao",
         "fiscalizacao"
       ],
       "peso": "importante",
       "depende_de": [],
       "dispositivos": [
-        "art48",
         "art48_cpt"
       ],
       "trecho": "não cumprimento do disposto nesta Resolução sujeitará os infratores às sanções previstas na Lei Federal nº 9.605 de 12 de fevereiro de 1998 e pelo Decreto Federal nº 6.514 de 22 de julho de 2008."
     }
   ],
   "nao_se_aplica": [
-    "Fora do âmbito da IN IAT 18-2025: o caso não envolve transporte de gás canalizado nem apresenta o sinal gasoduto."
+    "Instalação que não é sistema de gás canalizado (por exemplo armazenamento de GLP em recipientes) não se enquadra automaticamente no art. 2º.",
+    "DLAM não afasta exigências de preservação (art. 9º), nem atualização PGR/PAE da concessionária (art. 43).",
+    "Ampliação de LAS só recebe LASA se porte somado não ultrapassar limite; caso contrário LPA (art. 26).",
+    "LP/LI vencida ou já concedida no máximo não pode ser prorrogada pelo rito dos arts. 16, 19, 23 e 24."
   ],
   "relacoes": [],
   "artigos_sem_efeito_no_caso": [
+    "art40",
     "art49"
   ],
-  "duvidas": []
+  "duvidas": [
+    "O Quadro 1 do Anexo I não foi transcrito na base; não determinar DLAM/LAS/trifásico ou tipo de estudo por pressões típicas.",
+    "Art. 40 menciona geração solar, não sistema de gás; não usar essa regra como fundamento de taxas de gás, verificar original.",
+    "Art. 39 II informa até 02 (dois) sem unidade; confirmar original, sem atribuir anos não impressos.",
+    "Art. 28 denomina LAS em capítulo de ampliação; art. 29 II pede cópia LP, art. 31 II LI e art. 33 II LO anteriores. Preservar a remissão literal sem inferir outras modalidades.",
+    "Fases do schema não incluem LAS, DLAM ou AA; considerar modalidade explícita."
+  ]
 }
