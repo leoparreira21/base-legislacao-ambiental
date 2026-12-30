@@ -74,7 +74,7 @@ Considerando que cabe ao poder público e ao setor produtivo, no processo de des
 
 ###### Art. 5º {#art5}
 
-**Art. 5º, caput** {#art5_cpt} Com a finalidade de apuração dos limites de concentração constantes do [[#anexo1|anexo I]], cada grupo fabricante/importador de detergente em pó deverá disponibilizar ao Instituto Brasileiro de Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA os dados constantes na tabela do [[#anexo1|anexo I]]I desta Resolução.
+**Art. 5º, caput** {#art5_cpt} Com a finalidade de apuração dos limites de concentração constantes do [[#anexo1|anexo I]], cada grupo fabricante/importador de detergente em pó deverá disponibilizar ao Instituto Brasileiro de Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA os dados constantes na tabela do [[#anexo2|anexo II]] desta Resolução.
 
 **Art. 5º, § 1º** {#art5_par1} As empresas de um mesmo grupo deverão ser identificadas segundo razão social e CNPJ.
 
