@@ -20,7 +20,7 @@ altera: ["[[lei-federal-6938-1981]]", "[[lei-federal-9393-1996]]", "[[lei-federa
 alterado_por: ["[[medida-provisoria-571-2012]]", "[[lei-federal-12727-2012]]", "[[lei-federal-13295-2016]]", "[[lei-federal-13465-2017]]", "[[lei-federal-13887-2019]]", "[[lei-federal-14285-2021]]", "[[lei-federal-14406-2022]]", "[[lei-federal-14595-2023]]", "[[lei-federal-14653-2023]]", "[[lei-federal-14932-2024]]", "[[lei-federal-14944-2024]]", "[[lei-federal-15042-2024]]"]
 revoga: ["[[lei-federal-4771-1965]]", "[[lei-federal-7754-1989]]", "[[medida-provisoria-2166-67-2001]]"]
 revogado_por: []
-cita: ["[[lei-federal-6938-1981]]", "[[lei-federal-11326-2006]]", "[[lei-federal-11977-2009]]", "[[constituicao-federal-1988]]", "[[lei-federal-10257-2001]]", "[[lei-federal-10267-2001]]", "[[lei-federal-9393-1996]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9985-2000]]", "[[lei-federal-9605-1998]]", "[[medida-provisoria-2166-67-2001]]", "[[lei-federal-8171-1991]]", "[[lei-federal-11428-2006]]", "[[lei-federal-4771-1965]]", "[[lei-federal-7754-1989]]", "[[lei-federal-5869-1973]]", "[[lei-federal-9649-1998]]", "[[medida-provisoria-2216-37-2001]]", "[[decreto-federal-6514-2008]]"]
+cita: ["[[constituicao-federal-1988]]", "[[decreto-federal-6514-2008]]", "[[lei-federal-10257-2001]]", "[[lei-federal-10267-2001]]", "[[lei-federal-11326-2006]]", "[[lei-federal-11428-2006]]", "[[lei-federal-11977-2009]]", "[[lei-federal-12727-2012]]", "[[lei-federal-13295-2016]]", "[[lei-federal-13465-2017]]", "[[lei-federal-13887-2019]]", "[[lei-federal-14285-2021]]", "[[lei-federal-14406-2022]]", "[[lei-federal-14595-2023]]", "[[lei-federal-14653-2023]]", "[[lei-federal-14932-2024]]", "[[lei-federal-14944-2024]]", "[[lei-federal-15042-2024]]", "[[lei-federal-4771-1965]]", "[[lei-federal-5869-1973]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7754-1989]]", "[[lei-federal-8171-1991]]", "[[lei-federal-9393-1996]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9605-1998]]", "[[lei-federal-9649-1998]]", "[[lei-federal-9985-2000]]", "[[medida-provisoria-2166-67-2001]]", "[[medida-provisoria-2216-37-2001]]", "[[medida-provisoria-571-2012]]"]
 tags: [agricultura-familiar, agropecuaria, amazonia-legal, app, aquicultura, area-rural-consolidada, area-umida, area-urbana-consolidada, area-verde-urbana, assentamento, averbacao, bacia-hidrografica, baixo-impacto-ambiental, car, carvao-vegetal, compensacao-reserva-legal, comunidade-tradicional, conservacao-solo, corpo-hidrico, cra, credito-rural, declividade, dof, embargo, especie-ameacada, especie-exotica, floresta-plantada, gee, georreferenciamento, incendio-florestal, incluido, inconstitucional, interesse-social, itr, lenha, licenciamento-ambiental, manejo-florestal, mata-atlantica, mineracao, modulo-fiscal, motosserra, nascente, plano-suprimento-sustentavel, pnma, pousio, pra, plano-recuperacao-area-degradada, redacao-alterada, regularizacao-fundiaria, reposicao-florestal, reserva-legal, reservatorio, revogado, risco-ambiental, sancao, saneamento, servidao-ambiental, sisnama, supressao-vegetacao, termo-compromisso, terra-indigena, topo-morro, turismo, unidade-conservacao, uso-alternativo-solo, utilidade-publica, zona-costeira, zoneamento]
 fonte: "Câmara dos Deputados – Centro de Documentação e Informação, texto atualizado (40 páginas, LibreOffice), enviado por Leo em 11/10/2026"
 ---
@@ -164,11 +164,11 @@ Alterações: caput, inciso I: nova redação pela [[lei-federal-12727-2012|Lei 
 
 **Art. 4º, § 3º** {#art4_par3} (VETADO).
 
-**Art. 4º, § 4º** {#art4_par4} #redacao-alterada Nas acumulações naturais ou artificiais de água com superfície inferior a 1 (um) hectare, fica dispensada a reserva da faixa de proteção prevista nos [[#art4_cpt_inc2|incisos II e III do caput]], vedada nova supressão de áreas de vegetação nativa, salvo autorização do órgão ambiental competente do Sistema Nacional do Meio Ambiente - Sisnama. *(Parágrafo com redação dada pela [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 4º, § 4º** {#art4_par4} #redacao-alterada Nas acumulações naturais ou artificiais de água com superfície inferior a 1 (um) hectare, fica dispensada a reserva da faixa de proteção prevista nos [[#art4_cpt_inc2|incisos II]] e [[#art4_cpt_inc3|III do caput]], vedada nova supressão de áreas de vegetação nativa, salvo autorização do órgão ambiental competente do Sistema Nacional do Meio Ambiente - Sisnama. *(Parágrafo com redação dada pela [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
 **Art. 4º, § 5º** {#art4_par5} É admitido, para a pequena propriedade ou posse rural familiar, de que trata o [[#art3_cpt_inc5|inciso V do art. 3º]] desta Lei, o plantio de culturas temporárias e sazonais de vazante de ciclo curto na faixa de terra que fica exposta no período de vazante dos rios ou lagos, desde que não implique supressão de novas áreas de vegetação nativa, seja conservada a qualidade da água e do solo e seja protegida a fauna silvestre.
 
-**Art. 4º, § 6º** {#art4_par6} Nos imóveis rurais com até 15 (quinze) módulos fiscais, é admitida, nas áreas de que tratam os [[#art4_cpt_inc1|incisos I e II do caput deste artigo]], a prática da aquicultura e a infraestrutura física diretamente a ela associada, desde que:
+**Art. 4º, § 6º** {#art4_par6} Nos imóveis rurais com até 15 (quinze) módulos fiscais, é admitida, nas áreas de que tratam os [[#art4_cpt_inc1|incisos I]] e [[#art4_cpt_inc2|II do caput deste artigo]], a prática da aquicultura e a infraestrutura física diretamente a ela associada, desde que:
 
 - **Art. 4º, § 6º, inciso I** {#art4_par6_inc1} sejam adotadas práticas sustentáveis de manejo de solo e água e de recursos hídricos, garantindo sua qualidade e quantidade, de acordo com norma dos Conselhos Estaduais de Meio Ambiente;
 - **Art. 4º, § 6º, inciso II** {#art4_par6_inc2} esteja de acordo com os respectivos planos de bacia ou planos de gestão de recursos hídricos;
@@ -193,7 +193,7 @@ Alterações: caput: nova redação pela [[medida-provisoria-571-2012|MP nº 571
 
 **Art. 5º, caput** {#art5_cpt} #redacao-alterada Na implantação de reservatório d'água artificial destinado a geração de energia ou abastecimento público, é obrigatória a aquisição, desapropriação ou instituição de servidão administrativa pelo empreendedor das Áreas de Preservação Permanente criadas em seu entorno, conforme estabelecido no licenciamento ambiental, observando-se a faixa mínima de 30 (trinta) metros e máxima de 100 (cem) metros em área rural, e a faixa mínima de 15 (quinze) metros e máxima de 30 (trinta) metros em área urbana. *(“Caput” do artigo com redação dada pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
-**Art. 5º, § 1º** {#art5_par1} #redacao-alterada Na implantação de reservatórios d'água artificiais de que trata o caput, o empreendedor, no âmbito do licenciamento ambiental, elaborará Plano Ambiental de Conservação e Uso do Entorno do Reservatório, em conformidade com termo de referência expedido pelo órgão competente do Sistema Nacional do Meio Ambiente - Sisnama, não podendo o uso exceder a 10% (dez por cento) do total da Área de Preservação Permanente. *(Parágrafo com redação dada pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 5º, § 1º** {#art5_par1} #redacao-alterada Na implantação de reservatórios d'água artificiais de que trata o [[#art5_cpt|caput]], o empreendedor, no âmbito do licenciamento ambiental, elaborará Plano Ambiental de Conservação e Uso do Entorno do Reservatório, em conformidade com termo de referência expedido pelo órgão competente do Sistema Nacional do Meio Ambiente - Sisnama, não podendo o uso exceder a 10% (dez por cento) do total da Área de Preservação Permanente. *(Parágrafo com redação dada pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
 **Art. 5º, § 2º** {#art5_par2} O Plano Ambiental de Conservação e Uso do Entorno de Reservatório Artificial, para os empreendimentos licitados a partir da vigência desta Lei, deverá ser apresentado ao órgão ambiental concomitantemente com o Plano Básico Ambiental e aprovado até o início da operação do empreendimento, não constituindo a sua ausência impedimento para a expedição da licença de instalação.
 
@@ -232,7 +232,7 @@ Alterações: caput, inciso IX: incluído pela [[medida-provisoria-571-2012|MP n
 
 **Art. 8º, § 1º** {#art8_par1} A supressão de vegetação nativa protetora de nascentes, dunas e restingas somente poderá ser autorizada em caso de utilidade pública.
 
-**Art. 8º, § 2º** {#art8_par2} A intervenção ou a supressão de vegetação nativa em Área de Preservação Permanente de que tratam os [[#art4_cpt_inc6|incisos VI e VII do caput do art. 4º]] poderá ser autorizada, excepcionalmente, em locais onde a função ecológica do manguezal esteja comprometida, para execução de obras habitacionais e de urbanização, inseridas em projetos de regularização fundiária de interesse social, em áreas urbanas consolidadas ocupadas por população de baixa renda.
+**Art. 8º, § 2º** {#art8_par2} A intervenção ou a supressão de vegetação nativa em Área de Preservação Permanente de que tratam os [[#art4_cpt_inc6|incisos VI]] e [[#art4_cpt_inc7|VII do caput do art. 4º]] poderá ser autorizada, excepcionalmente, em locais onde a função ecológica do manguezal esteja comprometida, para execução de obras habitacionais e de urbanização, inseridas em projetos de regularização fundiária de interesse social, em áreas urbanas consolidadas ocupadas por população de baixa renda.
 
 **Art. 8º, § 3º** {#art8_par3} É dispensada a autorização do órgão ambiental competente para a execução, em caráter de urgência, de atividades de segurança nacional e obras de interesse da defesa civil destinadas à prevenção e mitigação de acidentes em áreas urbanas.
 
@@ -247,7 +247,7 @@ Alterações: caput, inciso IX: incluído pela [[medida-provisoria-571-2012|MP n
 ###### Art. 10 {#art10}
 Alterações: artigo: nova redação pela [[medida-provisoria-571-2012|MP nº 571/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727/2012]]
 
-**Art. 10, caput** {#art10_cpt} #redacao-alterada Nos pantanais e planícies pantaneiras, é permitida a exploração ecologicamente sustentável, devendo-se considerar as recomendações técnicas dos órgãos oficiais de pesquisa, ficando novas supressões de vegetação nativa para uso alternativo do solo condicionadas à autorização do órgão estadual do meio ambiente, com base nas recomendações mencionadas neste artigo. *(Artigo com redação dada pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 10, caput** {#art10_cpt} #redacao-alterada Nos pantanais e planícies pantaneiras, é permitida a exploração ecologicamente sustentável, devendo-se considerar as recomendações técnicas dos órgãos oficiais de pesquisa, ficando novas supressões de vegetação nativa para uso alternativo do solo condicionadas à autorização do órgão estadual do meio ambiente, com base nas recomendações mencionadas [[#art10|neste artigo]]. *(Artigo com redação dada pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
 ###### Art. 11 {#art11}
 
@@ -269,7 +269,7 @@ Alterações: artigo: incluído pela [[medida-provisoria-571-2012|MP nº 571/201
 - **Art. 11-A, § 1º, inciso V** {#art11-a_par1_inc5} #incluido garantia da manutenção da qualidade da água e do solo, respeitadas as Áreas de Preservação Permanente; e
 - **Art. 11-A, § 1º, inciso V (sic; VI na publicação oficial)** {#art11-a_par1_inc6} #incluido respeito às atividades tradicionais de sobrevivência das comunidades locais.
 
-**Art. 11-A, § 2º** {#art11-a_par2} #incluido A licença ambiental, na hipótese deste artigo, será de 5 (cinco) anos, renovável apenas se o empreendedor cumprir as exigências da legislação ambiental e do próprio licenciamento, mediante comprovação anual inclusive por mídia fotográfica.
+**Art. 11-A, § 2º** {#art11-a_par2} #incluido A licença ambiental, na hipótese [[#art11-a|deste artigo]], será de 5 (cinco) anos, renovável apenas se o empreendedor cumprir as exigências da legislação ambiental e do próprio licenciamento, mediante comprovação anual inclusive por mídia fotográfica.
 
 **Art. 11-A, § 3º** {#art11-a_par3} #incluido São sujeitos à apresentação de Estudo Prévio de Impacto Ambiental - EPIA e Relatório de Impacto Ambiental - RIMA os novos empreendimentos:
 
@@ -287,7 +287,7 @@ Alterações: artigo: incluído pela [[medida-provisoria-571-2012|MP nº 571/201
 
 **Art. 11-A, § 6º** {#art11-a_par6} #incluido É assegurada a regularização das atividades e empreendimentos de carcinicultura e salinas cuja ocupação e implantação tenham ocorrido antes de 22 de julho de 2008, desde que o empreendedor, pessoa física ou jurídica, comprove sua localização em apicum ou salgado e se obrigue, por termo de compromisso, a proteger a integridade dos manguezais arbustivos adjacentes.
 
-**Art. 11-A, § 7º** {#art11-a_par7} #incluido É vedada a manutenção, licenciamento ou regularização, em qualquer hipótese ou forma, de ocupação ou exploração irregular em apicum ou salgado, ressalvadas as exceções previstas neste artigo. *(Artigo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]] , convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 11-A, § 7º** {#art11-a_par7} #incluido É vedada a manutenção, licenciamento ou regularização, em qualquer hipótese ou forma, de ocupação ou exploração irregular em apicum ou salgado, ressalvadas as exceções previstas [[#art11-a|neste artigo]]. *(Artigo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]] , convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
 ### CAPÍTULO IV – DA ÁREA DE RESERVA LEGAL
 
@@ -303,9 +303,9 @@ Alterações: artigo: incluído pela [[medida-provisoria-571-2012|MP nº 571/201
   - **Art. 12, caput, inciso I, alínea "c"** {#art12_cpt_inc1_alic} 20% (vinte por cento), no imóvel situado em área de campos gerais;
 - **Art. 12, caput, inciso II** {#art12_cpt_inc2} localizado nas demais regiões do País: 20% (vinte por cento).
 
-**Art. 12, § 1º** {#art12_par1} Em caso de fracionamento do imóvel rural, a qualquer título, inclusive para assentamentos pelo Programa de Reforma Agrária, será considerada, para fins do disposto do caput, a área do imóvel antes do fracionamento.
+**Art. 12, § 1º** {#art12_par1} Em caso de fracionamento do imóvel rural, a qualquer título, inclusive para assentamentos pelo Programa de Reforma Agrária, será considerada, para fins do disposto do [[#art12_cpt|caput]], a área do imóvel antes do fracionamento.
 
-**Art. 12, § 2º** {#art12_par2} O percentual de Reserva Legal em imóvel situado em área de formações florestais, de cerrado ou de campos gerais na Amazônia Legal será definido considerando separadamente os índices contidos nas [[#art12_cpt_inc1_alia|alíneas a, b e c do inciso I do caput]].
+**Art. 12, § 2º** {#art12_par2} O percentual de Reserva Legal em imóvel situado em área de formações florestais, de cerrado ou de campos gerais na Amazônia Legal será definido considerando separadamente os índices contidos nas [[#art12_cpt_inc1_alia|alíneas a]], [[#art12_cpt_inc1_alib|b]] e [[#art12_cpt_inc1_alic|c do inciso I do caput]].
 
 **Art. 12, § 3º** {#art12_par3} Após a implantação do CAR, a supressão de novas áreas de floresta ou outras formas de vegetação nativa apenas será autorizada pelo órgão ambiental estadual integrante do Sisnama se o imóvel estiver inserido no mencionado cadastro, ressalvado o previsto no [[#art30|art. 30]].
 
@@ -350,15 +350,15 @@ Alterações: § 3º: nova redação pela [[medida-provisoria-571-2012|MP nº 57
 
 **Art. 15, caput** {#art15_cpt} Será admitido o cômputo das Áreas de Preservação Permanente no cálculo do percentual da Reserva Legal do imóvel, desde que:
 
-- **Art. 15, caput, inciso I** {#art15_cpt_inc1} o benefício previsto neste artigo não implique a conversão de novas áreas para o uso alternativo do solo;
+- **Art. 15, caput, inciso I** {#art15_cpt_inc1} o benefício previsto [[#art15|neste artigo]] não implique a conversão de novas áreas para o uso alternativo do solo;
 - **Art. 15, caput, inciso II** {#art15_cpt_inc2} a área a ser computada esteja conservada ou em processo de recuperação, conforme comprovação do proprietário ao órgão estadual integrante do Sisnama; e
 - **Art. 15, caput, inciso III** {#art15_cpt_inc3} o proprietário ou possuidor tenha requerido inclusão do imóvel no Cadastro Ambiental Rural - CAR, nos termos desta Lei.
 
-**Art. 15, § 1º** {#art15_par1} O regime de proteção da Área de Preservação Permanente não se altera na hipótese prevista neste artigo.
+**Art. 15, § 1º** {#art15_par1} O regime de proteção da Área de Preservação Permanente não se altera na hipótese prevista [[#art15|neste artigo]].
 
 **Art. 15, § 2º** {#art15_par2} O proprietário ou possuidor de imóvel com Reserva Legal conservada e inscrita no Cadastro Ambiental Rural - CAR de que trata o [[#art29|art. 29]], cuja área ultrapasse o mínimo exigido por esta Lei, poderá utilizar a área excedente para fins de constituição de servidão ambiental, Cota de Reserva Ambiental e outros instrumentos congêneres previstos nesta Lei.
 
-**Art. 15, § 3º** {#art15_par3} #redacao-alterada O cômputo de que trata o caput aplica-se a todas as modalidades de cumprimento da Reserva Legal, abrangendo a regeneração, a recomposição e a compensação. *(Parágrafo com redação dada pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 15, § 3º** {#art15_par3} #redacao-alterada O cômputo de que trata o [[#art15_cpt|caput]] aplica-se a todas as modalidades de cumprimento da Reserva Legal, abrangendo a regeneração, a recomposição e a compensação. *(Parágrafo com redação dada pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
 **Art. 15, § 4º** {#art15_par4} #incluido É dispensada a aplicação do [[#art15_cpt_inc1|inciso I do caput deste artigo]], quando as Áreas de Preservação Permanente conservadas ou em processo de recuperação, somadas às demais florestas e outras formas de vegetação nativa existentes em imóvel, ultrapassarem: *(Parágrafo acrescido pela [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
@@ -455,7 +455,7 @@ Alterações: § 4º: nova redação pela [[lei-federal-12727-2012|Lei nº 12.72
 
 **Art. 26, § 3º** {#art26_par3} No caso de reposição florestal, deverão ser priorizados projetos que contemplem a utilização de espécies nativas do mesmo bioma onde ocorreu a supressão.
 
-**Art. 26, § 4º** {#art26_par4} O requerimento de autorização de supressão de que trata o caput conterá, no mínimo, as seguintes informações:
+**Art. 26, § 4º** {#art26_par4} O requerimento de autorização de supressão de que trata o [[#art26_cpt|caput]] conterá, no mínimo, as seguintes informações:
 
 - **Art. 26, § 4º, inciso I** {#art26_par4_inc1} a localização do imóvel, das Áreas de Preservação Permanente, da Reserva Legal e das áreas de uso restrito, por coordenada geográfica, com pelo menos um ponto de amarração do perímetro do imóvel;
 - **Art. 26, § 4º, inciso II** {#art26_par4_inc2} a reposição ou compensação florestal, nos termos do [[#art33_par4|§ 4º do art. 33]];
@@ -495,7 +495,7 @@ Alterações: § 1º: nova redação pela [[medida-provisoria-571-2012|MP nº 57
 
 **Art. 30, caput** {#art30_cpt} Nos casos em que a Reserva Legal já tenha sido averbada na matrícula do imóvel e em que essa averbação identifique o perímetro e a localização da reserva, o proprietário não será obrigado a fornecer ao órgão ambiental as informações relativas à Reserva Legal previstas no [[#art29_par1_inc3|inciso III do § 1º do art. 29]].
 
-**Art. 30, parágrafo único** {#art30_par1u} Para que o proprietário se desobrigue nos termos do caput, deverá apresentar ao órgão ambiental competente a certidão de registro de imóveis onde conste a averbação da Reserva Legal ou termo de compromisso já firmado nos casos de posse.
+**Art. 30, parágrafo único** {#art30_par1u} Para que o proprietário se desobrigue nos termos do [[#art30_cpt|caput]], deverá apresentar ao órgão ambiental competente a certidão de registro de imóveis onde conste a averbação da Reserva Legal ou termo de compromisso já firmado nos casos de posse.
 
 ### CAPÍTULO VII – DA EXPLORAÇÃO FLORESTAL
 
@@ -521,7 +521,7 @@ Alterações: § 1º: nova redação pela [[medida-provisoria-571-2012|MP nº 57
 
 **Art. 31, § 4º** {#art31_par4} O PMFS será submetido a vistorias técnicas para fiscalizar as operações e atividades desenvolvidas na área de manejo.
 
-**Art. 31, § 5º** {#art31_par5} Respeitado o disposto neste artigo, serão estabelecidas em ato do Chefe do Poder Executivo disposições diferenciadas sobre os PMFS em escala empresarial, de pequena escala e comunitário.
+**Art. 31, § 5º** {#art31_par5} Respeitado o disposto [[#art31|neste artigo]], serão estabelecidas em ato do Chefe do Poder Executivo disposições diferenciadas sobre os PMFS em escala empresarial, de pequena escala e comunitário.
 
 **Art. 31, § 6º** {#art31_par6} Para fins de manejo florestal na pequena propriedade ou posse rural familiar, os órgãos do Sisnama deverão estabelecer procedimentos simplificados de elaboração, análise e aprovação dos referidos PMFS.
 
@@ -577,7 +577,7 @@ Alterações: § 1º: nova redação pela [[medida-provisoria-571-2012|MP nº 57
 
 **Art. 34, § 4º** {#art34_par4} O PSS de empresas siderúrgicas, metalúrgicas ou outras que consumam grandes quantidades de carvão vegetal ou lenha estabelecerá a utilização exclusiva de matéria-prima oriunda de florestas plantadas ou de PMFS e será parte integrante do processo de licenciamento ambiental do empreendimento.
 
-**Art. 34, § 5º** {#art34_par5} Serão estabelecidos, em ato do Chefe do Poder Executivo, os parâmetros de utilização de matéria-prima florestal para fins de enquadramento das empresas industriais no disposto no caput.
+**Art. 34, § 5º** {#art34_par5} Serão estabelecidos, em ato do Chefe do Poder Executivo, os parâmetros de utilização de matéria-prima florestal para fins de enquadramento das empresas industriais no disposto no [[#art34_cpt|caput]].
 
 ### CAPÍTULO VIII – DO CONTROLE DA ORIGEM DOS PRODUTOS FLORESTAIS
 
@@ -592,7 +592,7 @@ Alterações: caput: nova redação pela [[medida-provisoria-571-2012|MP nº 571
 
 **Art. 35, § 3º** {#art35_par3} O corte ou a exploração de espécies nativas plantadas em área de uso alternativo do solo serão permitidos independentemente de autorização prévia, devendo o plantio ou reflorestamento estar previamente cadastrado no órgão ambiental competente e a exploração ser previamente declarada nele para fins de controle de origem.
 
-**Art. 35, § 4º** {#art35_par4} Os dados do sistema referido no caput serão disponibilizados para acesso público por meio da rede mundial de computadores, cabendo ao órgão federal coordenador do sistema fornecer os programas de informática a serem utilizados e definir o prazo para integração dos dados e as informações que deverão ser aportadas ao sistema nacional.
+**Art. 35, § 4º** {#art35_par4} Os dados do sistema referido no [[#art35_cpt|caput]] serão disponibilizados para acesso público por meio da rede mundial de computadores, cabendo ao órgão federal coordenador do sistema fornecer os programas de informática a serem utilizados e definir o prazo para integração dos dados e as informações que deverão ser aportadas ao sistema nacional.
 
 **Art. 35, § 5º** {#art35_par5} #incluido O órgão federal coordenador do sistema nacional poderá bloquear a emissão de Documento de Origem Florestal - DOF dos entes federativos não integrados ao sistema e fiscalizar os dados e relatórios respectivos. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
@@ -601,7 +601,7 @@ Alterações: § 5º: incluído pela [[medida-provisoria-571-2012|MP nº 571/201
 
 **Art. 36, caput** {#art36_cpt} O transporte, por qualquer meio, e o armazenamento de madeira, lenha, carvão e outros produtos ou subprodutos florestais oriundos de florestas de espécies nativas, para fins comerciais ou industriais, requerem licença do órgão competente do Sisnama, observado o disposto no [[#art35|art. 35]].
 
-**Art. 36, § 1º** {#art36_par1} A licença prevista no caput será formalizada por meio da emissão do DOF, que deverá acompanhar o material até o beneficiamento final.
+**Art. 36, § 1º** {#art36_par1} A licença prevista no [[#art36_cpt|caput]] será formalizada por meio da emissão do DOF, que deverá acompanhar o material até o beneficiamento final.
 
 **Art. 36, § 2º** {#art36_par2} Para a emissão do DOF, a pessoa física ou jurídica responsável deverá estar registrada no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais, previsto no [[lei-federal-6938-1981#art17|art. 17 da Lei nº 6.938, de 31 de agosto de 1981]].
 
@@ -609,13 +609,13 @@ Alterações: § 5º: incluído pela [[medida-provisoria-571-2012|MP nº 571/201
 
 **Art. 36, § 4º** {#art36_par4} No DOF deverão constar a especificação do material, sua volumetria e dados sobre sua origem e destino.
 
-**Art. 36, § 5º** {#art36_par5} #incluido O órgão ambiental federal do Sisnama regulamentará os casos de dispensa da licença prevista no caput. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 36, § 5º** {#art36_par5} #incluido O órgão ambiental federal do Sisnama regulamentará os casos de dispensa da licença prevista no [[#art36_cpt|caput]]. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
 ###### Art. 37 {#art37}
 
 **Art. 37, caput** {#art37_cpt} O comércio de plantas vivas e outros produtos oriundos da flora nativa dependerá de licença do órgão estadual competente do Sisnama e de registro no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais, previsto no [[lei-federal-6938-1981#art17|art. 17 da Lei nº 6.938, de 31 de agosto de 1981]], sem prejuízo de outras exigências cabíveis.
 
-**Art. 37, parágrafo único** {#art37_par1u} A exportação de plantas vivas e outros produtos da flora dependerá de licença do órgão federal competente do Sisnama, observadas as condições estabelecidas no caput.
+**Art. 37, parágrafo único** {#art37_par1u} A exportação de plantas vivas e outros produtos da flora dependerá de licença do órgão federal competente do Sisnama, observadas as condições estabelecidas no [[#art37_cpt|caput]].
 
 ### CAPÍTULO IX – DA PROIBIÇÃO DO USO DE FOGO E DO CONTROLE DOS INCÊNDIOS
 
@@ -627,9 +627,9 @@ Alterações: § 5º: incluído pela [[medida-provisoria-571-2012|MP nº 571/201
 - **Art. 38, caput, inciso II** {#art38_cpt_inc2} emprego da queima controlada em Unidades de Conservação, em conformidade com o respectivo plano de manejo e mediante prévia aprovação do órgão gestor da Unidade de Conservação, visando ao manejo conservacionista da vegetação nativa, cujas características ecológicas estejam associadas evolutivamente à ocorrência do fogo;
 - **Art. 38, caput, inciso III** {#art38_cpt_inc3} atividades de pesquisa científica vinculada a projeto de pesquisa devidamente aprovado pelos órgãos competentes e realizada por instituição de pesquisa reconhecida, mediante prévia aprovação do órgão ambiental competente do Sisnama.
 
-**Art. 38, § 1º** {#art38_par1} Na situação prevista no inciso I, o órgão estadual ambiental competente do Sisnama exigirá que os estudos demandados para o licenciamento da atividade rural contenham planejamento específico sobre o emprego do fogo e o controle dos incêndios.
+**Art. 38, § 1º** {#art38_par1} Na situação prevista no [[#art38_cpt_inc1|inciso I]], o órgão estadual ambiental competente do Sisnama exigirá que os estudos demandados para o licenciamento da atividade rural contenham planejamento específico sobre o emprego do fogo e o controle dos incêndios.
 
-**Art. 38, § 2º** {#art38_par2} Excetuam-se da proibição constante no caput as práticas de prevenção e combate aos incêndios e as de agricultura de subsistência exercidas pelas populações tradicionais e indígenas
+**Art. 38, § 2º** {#art38_par2} Excetuam-se da proibição constante no [[#art38_cpt|caput]] as práticas de prevenção e combate aos incêndios e as de agricultura de subsistência exercidas pelas populações tradicionais e indígenas
 
 **Art. 38, § 3º** {#art38_par3} Na apuração da responsabilidade pelo uso irregular do fogo em terras públicas ou particulares, a autoridade competente para fiscalização e autuação deverá comprovar o nexo de causalidade entre a ação do proprietário ou qualquer preposto e o dano efetivamente causado.
 
@@ -649,9 +649,9 @@ Alterações: § 3º: incluído pela [[lei-federal-14406-2022|Lei nº 14.406/202
 
 **Art. 40, caput** {#art40_cpt} O Governo Federal deverá estabelecer uma Política Nacional de Manejo e Controle de Queimadas, Prevenção e Combate aos Incêndios Florestais, que promova a articulação institucional com vistas na substituição do uso do fogo no meio rural, no controle de queimadas, na prevenção e no combate aos incêndios florestais e no manejo do fogo em áreas naturais protegidas.
 
-**Art. 40, § 1º** {#art40_par1} A Política mencionada neste artigo deverá prever instrumentos para a análise dos impactos das queimadas sobre mudanças climáticas e mudanças no uso da terra, conservação dos ecossistemas, saúde pública e fauna, para subsidiar planos estratégicos de prevenção de incêndios florestais.
+**Art. 40, § 1º** {#art40_par1} A Política mencionada [[#art40|neste artigo]] deverá prever instrumentos para a análise dos impactos das queimadas sobre mudanças climáticas e mudanças no uso da terra, conservação dos ecossistemas, saúde pública e fauna, para subsidiar planos estratégicos de prevenção de incêndios florestais.
 
-**Art. 40, § 2º** {#art40_par2} A Política mencionada neste artigo deverá observar cenários de mudanças climáticas e potenciais aumentos de risco de ocorrência de incêndios florestais.
+**Art. 40, § 2º** {#art40_par2} A Política mencionada [[#art40|neste artigo]] deverá observar cenários de mudanças climáticas e potenciais aumentos de risco de ocorrência de incêndios florestais.
 
 **Art. 40, § 3º** {#art40_par3} #incluido A Política de que trata o [[#art40_cpt|caput deste artigo]] contemplará programa de uso da aviação agrícola no combate a incêndios em todos os tipos de vegetação. *(Parágrafo acrescido pela [[lei-federal-14406-2022|Lei nº 14.406, de 12/7/2022]])*
 
@@ -688,9 +688,9 @@ Alterações: caput: nova redação pela [[medida-provisoria-571-2012|MP nº 571
 - **Art. 41, § 1º, inciso II** {#art41_par1_inc2} dedução da base de cálculo do imposto de renda do proprietário ou possuidor de imóvel rural, pessoa física ou jurídica, de parte dos gastos efetuados com a recomposição das Áreas de Preservação Permanente, de Reserva Legal e de uso restrito cujo desmatamento seja anterior a 22 de julho de 2008;
 - **Art. 41, § 1º, inciso III** {#art41_par1_inc3} utilização de fundos públicos para concessão de créditos reembolsáveis e não reembolsáveis destinados à compensação, recuperação ou recomposição das Áreas de Preservação Permanente, de Reserva Legal e de uso restrito cujo desmatamento seja anterior a 22 de julho de 2008.
 
-**Art. 41, § 2º** {#art41_par2} O programa previsto no caput poderá, ainda, estabelecer diferenciação tributária para empresas que industrializem ou comercializem produtos originários de propriedades ou posses rurais que cumpram os padrões e limites estabelecidos nos [[#art4|arts. 4º]], [[#art6|6º]], [[#art11|11]] e [[#art12|12]] desta Lei, ou que estejam em processo de cumpri-los.
+**Art. 41, § 2º** {#art41_par2} O programa previsto no [[#art41_cpt|caput]] poderá, ainda, estabelecer diferenciação tributária para empresas que industrializem ou comercializem produtos originários de propriedades ou posses rurais que cumpram os padrões e limites estabelecidos nos [[#art4|arts. 4º]], [[#art6|6º]], [[#art11|11]] e [[#art12|12]] desta Lei, ou que estejam em processo de cumpri-los.
 
-**Art. 41, § 3º** {#art41_par3} Os proprietários ou possuidores de imóveis rurais inscritos no CAR, inadimplentes em relação ao cumprimento do termo de compromisso ou PRA ou que estejam sujeitos a sanções por infrações ao disposto nesta Lei, exceto aquelas suspensas em virtude do disposto no Capítulo XIII, não são elegíveis para os incentivos previstos nas [[#art41_cpt_inc2_alia|alíneas a a e do inciso II do caput deste artigo]] até que as referidas sanções sejam extintas.
+**Art. 41, § 3º** {#art41_par3} Os proprietários ou possuidores de imóveis rurais inscritos no CAR, inadimplentes em relação ao cumprimento do termo de compromisso ou PRA ou que estejam sujeitos a sanções por infrações ao disposto nesta Lei, exceto aquelas suspensas em virtude do disposto no Capítulo XIII, não são elegíveis para os incentivos previstos nas [[#art41_cpt_inc2_alia|alíneas a]] a [[#art41_cpt_inc2_alie|e do inciso II do caput deste artigo]] até que as referidas sanções sejam extintas.
 
 **Art. 41, § 4º** {#art41_par4} As atividades de manutenção das Áreas de Preservação Permanente, de Reserva Legal e de uso restrito são elegíveis para quaisquer pagamentos ou incentivos por serviços ambientais, configurando adicionalidade para fins de mercados nacionais e internacionais de reduções de emissões certificadas de gases de efeito estufa.
 
@@ -730,7 +730,7 @@ Alterações: artigo: nova redação pela [[lei-federal-12727-2012|Lei nº 12.72
 
 **Art. 45, caput** {#art45_cpt} A CRA será emitida pelo órgão competente do Sisnama em favor de proprietário de imóvel incluído no CAR que mantenha área nas condições previstas no [[#art44|art. 44]].
 
-**Art. 45, § 1º** {#art45_par1} O proprietário interessado na emissão da CRA deve apresentar ao órgão referido no caput proposta acompanhada de:
+**Art. 45, § 1º** {#art45_par1} O proprietário interessado na emissão da CRA deve apresentar ao órgão referido no [[#art45_cpt|caput]] proposta acompanhada de:
 
 - **Art. 45, § 1º, inciso I** {#art45_par1_inc1} certidão atualizada da matrícula do imóvel expedida pelo registro de imóveis competente;
 - **Art. 45, § 1º, inciso II** {#art45_par1_inc2} cédula de identidade do proprietário, quando se tratar de pessoa física;
@@ -738,7 +738,7 @@ Alterações: artigo: nova redação pela [[lei-federal-12727-2012|Lei nº 12.72
 - **Art. 45, § 1º, inciso IV** {#art45_par1_inc4} certidão negativa de débitos do Imposto sobre a Propriedade Territorial Rural - ITR;
 - **Art. 45, § 1º, inciso V** {#art45_par1_inc5} memorial descritivo do imóvel, com a indicação da área a ser vinculada ao título, contendo pelo menos um ponto de amarração georreferenciado relativo ao perímetro do imóvel e um ponto de amarração georreferenciado relativo à Reserva Legal.
 
-**Art. 45, § 2º** {#art45_par2} Aprovada a proposta, o órgão referido no caput emitirá a CRA correspondente, identificando:
+**Art. 45, § 2º** {#art45_par2} Aprovada a proposta, o órgão referido no [[#art45_cpt|caput]] emitirá a CRA correspondente, identificando:
 
 - **Art. 45, § 2º, inciso I** {#art45_par2_inc1} o número da CRA no sistema único de controle;
 - **Art. 45, § 2º, inciso II** {#art45_par2_inc2} o nome do proprietário rural da área vinculada ao título;
@@ -748,7 +748,7 @@ Alterações: artigo: nova redação pela [[lei-federal-12727-2012|Lei nº 12.72
 
 **Art. 45, § 3º** {#art45_par3} O vínculo de área à CRA será averbado na matrícula do respectivo imóvel no registro de imóveis competente.
 
-**Art. 45, § 4º** {#art45_par4} O órgão federal referido no caput pode delegar ao órgão estadual competente atribuições para emissão, cancelamento e transferência da CRA, assegurada a implementação de sistema único de controle.
+**Art. 45, § 4º** {#art45_par4} O órgão federal referido no [[#art45_cpt|caput]] pode delegar ao órgão estadual competente atribuições para emissão, cancelamento e transferência da CRA, assegurada a implementação de sistema único de controle.
 
 ###### Art. 46 {#art46}
 
@@ -769,7 +769,7 @@ Alterações: artigo: nova redação pela [[lei-federal-12727-2012|Lei nº 12.72
 
 **Art. 48, caput** {#art48_cpt} A CRA pode ser transferida, onerosa ou gratuitamente, a pessoa física ou a pessoa jurídica de direito público ou privado, mediante termo assinado pelo titular da CRA e pelo adquirente.
 
-**Art. 48, § 1º** {#art48_par1} A transferência da CRA só produz efeito uma vez registrado o termo previsto no caput no sistema único de controle.
+**Art. 48, § 1º** {#art48_par1} A transferência da CRA só produz efeito uma vez registrado o termo previsto no [[#art48_cpt|caput]] no sistema único de controle.
 
 **Art. 48, § 2º** {#art48_par2} A CRA só pode ser utilizada para compensar Reserva Legal de imóvel rural situado no mesmo bioma da área à qual o título está vinculado. *(Vide ADC 42/2016, ADIN nº 4.901/2013 e ADIN nº 4.937/2013)*
 
@@ -781,7 +781,7 @@ Alterações: artigo: nova redação pela [[lei-federal-12727-2012|Lei nº 12.72
 
 **Art. 49, caput** {#art49_cpt} Cabe ao proprietário do imóvel rural em que se situa a área vinculada à CRA a responsabilidade plena pela manutenção das condições de conservação da vegetação nativa da área que deu origem ao título.
 
-**Art. 49, § 1º** {#art49_par1} A área vinculada à emissão da CRA com base nos [[#art44_cpt_inc1|incisos I, II e III do art. 44]] desta Lei poderá ser utilizada conforme PMFS.
+**Art. 49, § 1º** {#art49_par1} A área vinculada à emissão da CRA com base nos [[#art44_cpt_inc1|incisos I]], [[#art44_cpt_inc2|II]] e [[#art44_cpt_inc3|III do art. 44]] desta Lei poderá ser utilizada conforme PMFS.
 
 **Art. 49, § 2º** {#art49_par2} A transmissão inter vivos ou causa mortis do imóvel não elimina nem altera o vínculo de área contida no imóvel à CRA.
 
@@ -789,7 +789,7 @@ Alterações: artigo: nova redação pela [[lei-federal-12727-2012|Lei nº 12.72
 
 **Art. 50, caput** {#art50_cpt} A CRA somente poderá ser cancelada nos seguintes casos:
 
-- **Art. 50, caput, inciso I** {#art50_cpt_inc1} por solicitação do proprietário rural, em caso de desistência de manter áreas nas condições previstas nos [[#art44_cpt_inc1|incisos I e II do art. 44]];
+- **Art. 50, caput, inciso I** {#art50_cpt_inc1} por solicitação do proprietário rural, em caso de desistência de manter áreas nas condições previstas nos [[#art44_cpt_inc1|incisos I]] e [[#art44_cpt_inc2|II do art. 44]];
 - **Art. 50, caput, inciso II** {#art50_cpt_inc2} automaticamente, em razão de término do prazo da servidão ambiental;
 - **Art. 50, caput, inciso III** {#art50_cpt_inc3} por decisão do órgão competente do Sisnama, no caso de degradação da vegetação nativa da área vinculada à CRA cujos custos e prazo de recuperação ambiental inviabilizem a continuidade do vínculo entre a área e o título.
 
@@ -815,7 +815,7 @@ Alterações: artigo: nova redação pela [[lei-federal-12727-2012|Lei nº 12.72
 
 ###### Art. 52 {#art52}
 
-**Art. 52, caput** {#art52_cpt} A intervenção e a supressão de vegetação em Áreas de Preservação Permanente e de Reserva Legal para as atividades eventuais ou de baixo impacto ambiental, previstas no [[#art3_cpt_inc10|inciso X do art. 3º]], excetuadas as alíneas b e g, quando desenvolvidas nos imóveis a que se refere o [[#art3_cpt_inc5|inciso V do art. 3o]], dependerão de simples declaração ao órgão ambiental competente, desde que esteja o imóvel devidamente inscrito no CAR.
+**Art. 52, caput** {#art52_cpt} A intervenção e a supressão de vegetação em Áreas de Preservação Permanente e de Reserva Legal para as atividades eventuais ou de baixo impacto ambiental, previstas no [[#art3_cpt_inc10|inciso X do art. 3º]], excetuadas as [[#art3_cpt_inc10_alib|alíneas b]] e [[#art3_cpt_inc10_alig|g]], quando desenvolvidas nos imóveis a que se refere o [[#art3_cpt_inc5|inciso V do art. 3o]], dependerão de simples declaração ao órgão ambiental competente, desde que esteja o imóvel devidamente inscrito no CAR.
 
 ###### Art. 53 {#art53}
 
@@ -831,7 +831,7 @@ Alterações: artigo: nova redação pela [[lei-federal-12727-2012|Lei nº 12.72
 
 ###### Art. 55 {#art55}
 
-**Art. 55, caput** {#art55_cpt} A inscrição no CAR dos imóveis a que se refere o [[#art3_cpt_inc5|inciso V do art. 3º]] observará procedimento simplificado no qual será obrigatória apenas a apresentação dos documentos mencionados nos [[#art29_par1_inc1|incisos I e II do § 1º do art. 29]] e de croqui indicando o perímetro do imóvel, as Áreas de Preservação Permanente e os remanescentes que formam a Reserva Legal.
+**Art. 55, caput** {#art55_cpt} A inscrição no CAR dos imóveis a que se refere o [[#art3_cpt_inc5|inciso V do art. 3º]] observará procedimento simplificado no qual será obrigatória apenas a apresentação dos documentos mencionados nos [[#art29_par1_inc1|incisos I]] e [[#art29_par1_inc2|II do § 1º do art. 29]] e de croqui indicando o perímetro do imóvel, as Áreas de Preservação Permanente e os remanescentes que formam a Reserva Legal.
 
 ###### Art. 56 {#art56}
 
@@ -886,13 +886,13 @@ Alterações: caput: nova redação pela [[lei-federal-13887-2019|Lei nº 13.887
 
 **Art. 59, § 4º** {#art59_par4} #redacao-alterada No período entre a publicação desta Lei e o vencimento do prazo de adesão do interessado ao PRA, e enquanto estiver sendo cumprido o termo de compromisso, o proprietário ou possuidor não poderá ser autuado por infrações cometidas antes de 22 de julho de 2008, relativas à supressão irregular de vegetação em Áreas de Preservação Permanente, de Reserva Legal e de uso restrito. *(Parágrafo com redação dada pela [[lei-federal-14595-2023|Lei nº 14.595, de 5/6/2023]])* *(Vide ADC 42/2016, ADIN nº 4.902/2013 e ADIN nº 4.937/2013)*
 
-**Art. 59, § 5º** {#art59_par5} A partir da assinatura do termo de compromisso, serão suspensas as sanções decorrentes das infrações mencionadas no [[#art59_par4|§ 4º deste artigo]] e, cumpridas as obrigações estabelecidas no PRA ou no termo de compromisso para a regularização ambiental das exigências desta Lei, nos prazos e condições neles estabelecidos, as multas referidas neste artigo serão consideradas como convertidas em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, regularizando o uso de áreas rurais consolidadas conforme definido no PRA. *(Vide ADC 42/2016, ADIN nº 4.902/2013 e ADIN nº 4.937/2013)*
+**Art. 59, § 5º** {#art59_par5} A partir da assinatura do termo de compromisso, serão suspensas as sanções decorrentes das infrações mencionadas no [[#art59_par4|§ 4º deste artigo]] e, cumpridas as obrigações estabelecidas no PRA ou no termo de compromisso para a regularização ambiental das exigências desta Lei, nos prazos e condições neles estabelecidos, as multas referidas [[#art59|neste artigo]] serão consideradas como convertidas em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, regularizando o uso de áreas rurais consolidadas conforme definido no PRA. *(Vide ADC 42/2016, ADIN nº 4.902/2013 e ADIN nº 4.937/2013)*
 
 **Art. 59, § 6º** {#art59_par6} *(VETADO na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
 **Art. 59, § 7º** {#art59_par7} #incluido Caso os Estados e o Distrito Federal não implantem o PRA até 31 de dezembro de 2020, o proprietário ou possuidor de imóvel rural poderá aderir ao PRA implantado pela União, observado o disposto no [[#art59_par2|§ 2º deste artigo]]. *(Parágrafo acrescido pela [[lei-federal-13887-2019|Lei nº 13.887, de 17/10/2019]])*
 
-**Art. 59, § 8º** {#art59_par8} #incluido A partir da assinatura do termo de compromisso e durante o seu cumprimento na vigência do PRA, o proprietário ou possuidor de imóvel rural estará em processo de regularização ambiental e não poderá ter o financiamento de sua atividade negado em face do descumprimento desta Lei ou dos [[lei-federal-9605-1998#art38|arts. 38, 39 e 48 da Lei nº 9.605, de 12 de fevereiro de 1998]], devendo as instituições financeiras embasar suas decisões em informações de órgãos oficiais. *(Parágrafo acrescido pela [[lei-federal-14595-2023|Lei nº 14.595, de 5/6/2023]], vetado pelo Presidente da República, mantido pelo Congresso Nacional e publicado na Edição Extra C do DOU de 22/12/2023)*
+**Art. 59, § 8º** {#art59_par8} #incluido A partir da assinatura do termo de compromisso e durante o seu cumprimento na vigência do PRA, o proprietário ou possuidor de imóvel rural estará em processo de regularização ambiental e não poderá ter o financiamento de sua atividade negado em face do descumprimento desta Lei ou dos [[lei-federal-9605-1998#art38|arts. 38]], [[lei-federal-9605-1998#art39|39]] e [[lei-federal-9605-1998#art48|48 da Lei nº 9.605, de 12 de fevereiro de 1998]], devendo as instituições financeiras embasar suas decisões em informações de órgãos oficiais. *(Parágrafo acrescido pela [[lei-federal-14595-2023|Lei nº 14.595, de 5/6/2023]], vetado pelo Presidente da República, mantido pelo Congresso Nacional e publicado na Edição Extra C do DOU de 22/12/2023)*
 
 **Art. 59, § 9º** {#art59_par9} #incluido Os órgãos ambientais competentes devem garantir o acesso de instituições financeiras a dados do CAR e do PRA que permitam verificar a regularidade ambiental do proprietário ou possuidor de imóvel rural. *(Parágrafo acrescido pela [[lei-federal-14595-2023|Lei nº 14.595, de 5/6/2023]])*
 
@@ -900,7 +900,7 @@ Alterações: caput: nova redação pela [[lei-federal-13887-2019|Lei nº 13.887
 
 ###### Art. 60 {#art60}
 
-**Art. 60, caput** {#art60_cpt} A assinatura de termo de compromisso para regularização de imóvel ou posse rural perante o órgão ambiental competente, mencionado no [[#art59|art. 59]], suspenderá a punibilidade dos crimes previstos nos [[lei-federal-9605-1998#art38|arts. 38, 39 e 48 da Lei nº 9.605, de 12 de fevereiro de 1998]], enquanto o termo estiver sendo cumprido.
+**Art. 60, caput** {#art60_cpt} A assinatura de termo de compromisso para regularização de imóvel ou posse rural perante o órgão ambiental competente, mencionado no [[#art59|art. 59]], suspenderá a punibilidade dos crimes previstos nos [[lei-federal-9605-1998#art38|arts. 38]], [[lei-federal-9605-1998#art39|39]] e [[lei-federal-9605-1998#art48|48 da Lei nº 9.605, de 12 de fevereiro de 1998]], enquanto o termo estiver sendo cumprido.
 
 **Art. 60, § 1º** {#art60_par1} A prescrição ficará interrompida durante o período de suspensão da pretensão punitiva.
 
@@ -946,17 +946,17 @@ Alterações: caput: incluído pela [[medida-provisoria-571-2012|MP nº 571/2012
 - **Art. 61-A, § 7º, inciso I** {#art61-a_par7_inc1} #incluido 30 (trinta) metros, para imóveis rurais com área de até 4 (quatro) módulos fiscais; e
 - **Art. 61-A, § 7º, inciso II** {#art61-a_par7_inc2} #incluido 50 (cinquenta) metros, para imóveis rurais com área superior a 4 (quatro) módulos fiscais. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
-**Art. 61-A, § 8º** {#art61-a_par8} #incluido Será considerada, para os fins do disposto no caput e nos §§ 1º a 7º, a área detida pelo imóvel rural em 22 de julho de 2008. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 61-A, § 8º** {#art61-a_par8} #incluido Será considerada, para os fins do disposto no [[#art61-a_cpt|caput]] e nos [[#art61-a_par1|§§ 1º]] a [[#art61-a_par7|7º]], a área detida pelo imóvel rural em 22 de julho de 2008. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
-**Art. 61-A, § 9º** {#art61-a_par9} #incluido A existência das situações previstas no caput deverá ser informada no CAR para fins de monitoramento, sendo exigida, nesses casos, a adoção de técnicas de conservação do solo e da água que visem à mitigação dos eventuais impactos. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 61-A, § 9º** {#art61-a_par9} #incluido A existência das situações previstas no [[#art61-a_cpt|caput]] deverá ser informada no CAR para fins de monitoramento, sendo exigida, nesses casos, a adoção de técnicas de conservação do solo e da água que visem à mitigação dos eventuais impactos. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
 **Art. 61-A, § 10** {#art61-a_par10} #incluido Antes mesmo da disponibilização do CAR, no caso das intervenções já existentes, é o proprietário ou possuidor responsável pela conservação do solo e da água, por meio de adoção de boas práticas agronômicas. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
-**Art. 61-A, § 11** {#art61-a_par11} #incluido A realização das atividades previstas no caput observará critérios técnicos de conservação do solo e da água indicados no PRA previsto nesta Lei, sendo vedada a conversão de novas áreas para uso alternativo do solo nesses locais. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 61-A, § 11** {#art61-a_par11} #incluido A realização das atividades previstas no [[#art61-a_cpt|caput]] observará critérios técnicos de conservação do solo e da água indicados no PRA previsto nesta Lei, sendo vedada a conversão de novas áreas para uso alternativo do solo nesses locais. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
-**Art. 61-A, § 12** {#art61-a_par12} #incluido Será admitida a manutenção de residências e da infraestrutura associada às atividades agrossilvipastoris, de ecoturismo e de turismo rural, inclusive o acesso a essas atividades, independentemente das determinações contidas no caput e nos §§ 1º a 7º, desde que não estejam em área que ofereça risco à vida ou à integridade física das pessoas. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 61-A, § 12** {#art61-a_par12} #incluido Será admitida a manutenção de residências e da infraestrutura associada às atividades agrossilvipastoris, de ecoturismo e de turismo rural, inclusive o acesso a essas atividades, independentemente das determinações contidas no [[#art61-a_cpt|caput]] e nos [[#art61-a_par1|§§ 1º]] a [[#art61-a_par7|7º]], desde que não estejam em área que ofereça risco à vida ou à integridade física das pessoas. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
-**Art. 61-A, § 13** {#art61-a_par13} A recomposição de que trata este artigo poderá ser feita, isolada ou conjuntamente, pelos seguintes métodos:
+**Art. 61-A, § 13** {#art61-a_par13} A recomposição de que trata [[#art61-a|este artigo]] poderá ser feita, isolada ou conjuntamente, pelos seguintes métodos:
 
 - **Art. 61-A, § 13, inciso I** {#art61-a_par13_inc1} condução de regeneração natural de espécies nativas;
 - **Art. 61-A, § 13, inciso II** {#art61-a_par13_inc2} plantio de espécies nativas;
@@ -964,13 +964,13 @@ Alterações: caput: incluído pela [[medida-provisoria-571-2012|MP nº 571/2012
 - **Art. 61-A, § 13, inciso IV** {#art61-a_par13_inc4} #incluido plantio intercalado de espécies lenhosas, perenes ou de ciclo longo, exóticas com nativas de ocorrência regional, em até 50% (cinquenta por cento) da área total a ser recomposta, no caso dos imóveis a que se refere o [[#art3_cpt_inc5|inciso V do caput do art. 3º]]. *(Inciso acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 - **Art. 61-A, § 13, inciso V** {#art61-a_par13_inc5} *(VETADO na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
-**Art. 61-A, § 14** {#art61-a_par14} #incluido Em todos os casos previstos neste artigo, o Poder Público, verificada a existência de risco de agravamento de processos erosivos ou de inundações, determinará a adoção de medidas mitigadoras que garantam a estabilidade das margens e a qualidade da água, após deliberação do Conselho Estadual de Meio Ambiente ou de órgão colegiado estadual equivalente. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 61-A, § 14** {#art61-a_par14} #incluido Em todos os casos previstos [[#art61-a|neste artigo]], o Poder Público, verificada a existência de risco de agravamento de processos erosivos ou de inundações, determinará a adoção de medidas mitigadoras que garantam a estabilidade das margens e a qualidade da água, após deliberação do Conselho Estadual de Meio Ambiente ou de órgão colegiado estadual equivalente. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
-**Art. 61-A, § 15** {#art61-a_par15} #incluido A partir da data da publicação desta Lei e até o término do prazo de adesão ao PRA de que trata o [[#art59_par2|§ 2º do art. 59]], é autorizada a continuidade das atividades desenvolvidas nas áreas de que trata o caput, as quais deverão ser informadas no CAR, para fins de monitoramento, sendo exigida a adoção de medidas de conservação do solo e da água. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 61-A, § 15** {#art61-a_par15} #incluido A partir da data da publicação desta Lei e até o término do prazo de adesão ao PRA de que trata o [[#art59_par2|§ 2º do art. 59]], é autorizada a continuidade das atividades desenvolvidas nas áreas de que trata o [[#art61-a_cpt|caput]], as quais deverão ser informadas no CAR, para fins de monitoramento, sendo exigida a adoção de medidas de conservação do solo e da água. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
-**Art. 61-A, § 16** {#art61-a_par16} #incluido As Áreas de Preservação Permanente localizadas em imóveis inseridos nos limites de Unidades de Conservação de Proteção Integral criadas por ato do Poder Público até a data de publicação desta Lei não são passíveis de ter quaisquer atividades consideradas como consolidadas nos termos do caput e dos §§ 1º a 15, ressalvado o que dispuser o Plano de Manejo elaborado e aprovado de acordo com as orientações emitidas pelo órgão competente do Sisnama, nos termos do que dispuser regulamento do Chefe do Poder Executivo, devendo o proprietário, possuidor rural ou ocupante a qualquer título, adotar todas as medidas indicadas. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 61-A, § 16** {#art61-a_par16} #incluido As Áreas de Preservação Permanente localizadas em imóveis inseridos nos limites de Unidades de Conservação de Proteção Integral criadas por ato do Poder Público até a data de publicação desta Lei não são passíveis de ter quaisquer atividades consideradas como consolidadas nos termos do [[#art61-a_cpt|caput]] e dos [[#art61-a_par1|§§ 1º]] a [[#art61-a_par15|15]], ressalvado o que dispuser o Plano de Manejo elaborado e aprovado de acordo com as orientações emitidas pelo órgão competente do Sisnama, nos termos do que dispuser regulamento do Chefe do Poder Executivo, devendo o proprietário, possuidor rural ou ocupante a qualquer título, adotar todas as medidas indicadas. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
-**Art. 61-A, § 17** {#art61-a_par17} #incluido Em bacias hidrográficas consideradas críticas, conforme previsto em legislação específica, o Chefe do Poder Executivo poderá, em ato próprio, estabelecer metas e diretrizes de recuperação ou conservação da vegetação nativa superiores às definidas no caput e nos §§ 1º a 7º, como projeto prioritário, ouvidos o Comitê de Bacia Hidrográfica e o Conselho Estadual de Meio Ambiente. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
+**Art. 61-A, § 17** {#art61-a_par17} #incluido Em bacias hidrográficas consideradas críticas, conforme previsto em legislação específica, o Chefe do Poder Executivo poderá, em ato próprio, estabelecer metas e diretrizes de recuperação ou conservação da vegetação nativa superiores às definidas no [[#art61-a_cpt|caput]] e nos [[#art61-a_par1|§§ 1º]] a [[#art61-a_par7|7º]], como projeto prioritário, ouvidos o Comitê de Bacia Hidrográfica e o Conselho Estadual de Meio Ambiente. *(Parágrafo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
 **Art. 61-A, § 18** {#art61-a_par18} *(VETADO na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]])*
 
@@ -993,11 +993,11 @@ Alterações: artigo: incluído pela [[medida-provisoria-571-2012|MP nº 571/201
 
 ###### Art. 63 {#art63}
 
-**Art. 63, caput** {#art63_cpt} Nas áreas rurais consolidadas nos locais de que tratam os [[#art4_cpt_inc5|incisos V, VIII, IX e X do art. 4º]], será admitida a manutenção de atividades florestais, culturas de espécies lenhosas, perenes ou de ciclo longo, bem como da infraestrutura física associada ao desenvolvimento de atividades agrossilvipastoris, vedada a conversão de novas áreas para uso alternativo do solo.
+**Art. 63, caput** {#art63_cpt} Nas áreas rurais consolidadas nos locais de que tratam os [[#art4_cpt_inc5|incisos V]], [[#art4_cpt_inc8|VIII]], [[#art4_cpt_inc9|IX]] e [[#art4_cpt_inc10|X do art. 4º]], será admitida a manutenção de atividades florestais, culturas de espécies lenhosas, perenes ou de ciclo longo, bem como da infraestrutura física associada ao desenvolvimento de atividades agrossilvipastoris, vedada a conversão de novas áreas para uso alternativo do solo.
 
-**Art. 63, § 1º** {#art63_par1} O pastoreio extensivo nos locais referidos no caput deverá ficar restrito às áreas de vegetação campestre natural ou já convertidas para vegetação campestre, admitindo-se o consórcio com vegetação lenhosa perene ou de ciclo longo.
+**Art. 63, § 1º** {#art63_par1} O pastoreio extensivo nos locais referidos no [[#art63_cpt|caput]] deverá ficar restrito às áreas de vegetação campestre natural ou já convertidas para vegetação campestre, admitindo-se o consórcio com vegetação lenhosa perene ou de ciclo longo.
 
-**Art. 63, § 2º** {#art63_par2} A manutenção das culturas e da infraestrutura de que trata o caput é condicionada à adoção de práticas conservacionistas do solo e da água indicadas pelos órgãos de assistência técnica rural.
+**Art. 63, § 2º** {#art63_par2} A manutenção das culturas e da infraestrutura de que trata o [[#art63_cpt|caput]] é condicionada à adoção de práticas conservacionistas do solo e da água indicadas pelos órgãos de assistência técnica rural.
 
 **Art. 63, § 3º** {#art63_par3} Admite-se, nas Áreas de Preservação Permanente, previstas no [[#art4_cpt_inc8|inciso VIII do art. 4º]], dos imóveis rurais de até 4 (quatro) módulos fiscais, no âmbito do PRA, a partir de boas práticas agronômicas e de conservação do solo e da água, mediante deliberação dos Conselhos Estaduais de Meio Ambiente ou órgãos colegiados estaduais equivalentes, a consolidação de outras atividades agrossilvipastoris, ressalvadas as situações de risco de vida.
 
@@ -1036,7 +1036,7 @@ Alterações: caput: nova redação pela [[lei-federal-13465-2017|Lei nº 13.465
 - **Art. 65, § 1º, inciso IX** {#art65_par1_inc9} a comprovação da melhoria das condições de sustentabilidade urbano-ambiental e de habitabilidade dos moradores a partir da regularização; e
 - **Art. 65, § 1º, inciso X** {#art65_par1_inc10} a demonstração de garantia de acesso livre e gratuito pela população às praias e aos corpos d'água, quando couber.
 
-**Art. 65, § 2º** {#art65_par2} Para fins da regularização ambiental prevista no caput, ao longo dos rios ou de qualquer curso d'água, será mantida faixa não edificável com largura mínima de 15 (quinze) metros de cada lado.
+**Art. 65, § 2º** {#art65_par2} Para fins da regularização ambiental prevista no [[#art65_cpt|caput]], ao longo dos rios ou de qualquer curso d'água, será mantida faixa não edificável com largura mínima de 15 (quinze) metros de cada lado.
 
 **Art. 65, § 3º** {#art65_par3} Em áreas urbanas tombadas como patrimônio histórico e cultural, a faixa não edificável de que trata o § 2º poderá ser redefinida de maneira a atender aos parâmetros do ato do tombamento.
 
@@ -1051,7 +1051,7 @@ Alterações: § 3º: nova redação pela [[lei-federal-12727-2012|Lei nº 12.72
 - **Art. 66, caput, inciso II** {#art66_cpt_inc2} permitir a regeneração natural da vegetação na área de Reserva Legal;
 - **Art. 66, caput, inciso III** {#art66_cpt_inc3} compensar a Reserva Legal.
 
-**Art. 66, § 1º** {#art66_par1} A obrigação prevista no caput tem natureza real e é transmitida ao sucessor no caso de transferência de domínio ou posse do imóvel rural.
+**Art. 66, § 1º** {#art66_par1} A obrigação prevista no [[#art66_cpt|caput]] tem natureza real e é transmitida ao sucessor no caso de transferência de domínio ou posse do imóvel rural.
 
 **Art. 66, § 2º** {#art66_par2} A recomposição de que trata o [[#art66_cpt_inc1|inciso I do caput]] deverá atender os critérios estipulados pelo órgão competente do Sisnama e ser concluída em até 20 (vinte) anos, abrangendo, a cada 2 (dois) anos, no mínimo 1/10 (um décimo) da área total necessária à sua complementação.
 
@@ -1079,7 +1079,7 @@ Alterações: § 3º: nova redação pela [[lei-federal-12727-2012|Lei nº 12.72
 
 **Art. 66, § 8º** {#art66_par8} Quando se tratar de imóveis públicos, a compensação de que trata o [[#art66_cpt_inc3|inciso III do caput]] poderá ser feita mediante concessão de direito real de uso ou doação, por parte da pessoa jurídica de direito público proprietária de imóvel rural que não detém Reserva Legal em extensão suficiente, ao órgão público responsável pela Unidade de Conservação de área localizada no interior de Unidade de Conservação de domínio público, a ser criada ou pendente de regularização fundiária.
 
-**Art. 66, § 9º** {#art66_par9} As medidas de compensação previstas neste artigo não poderão ser utilizadas como forma de viabilizar a conversão de novas áreas para uso alternativo do solo.
+**Art. 66, § 9º** {#art66_par9} As medidas de compensação previstas [[#art66|neste artigo]] não poderão ser utilizadas como forma de viabilizar a conversão de novas áreas para uso alternativo do solo.
 
 ###### Art. 67 {#art67}
 
@@ -1192,7 +1192,7 @@ Alterações: caput: incluído pela [[medida-provisoria-571-2012|MP nº 571/2012
 
 **Art. 78-A, caput** {#art78-a_cpt} #incluido #redacao-alterada Após 31 de dezembro de 2017, as instituições financeiras só concederão crédito agrícola, em qualquer de suas modalidades, para proprietários de imóveis rurais que estejam inscritos no CAR. *(“Caput” do artigo acrescido pela [[medida-provisoria-571-2012|Medida Provisória nº 571, de 25/5/2012]], convertida na [[lei-federal-12727-2012|Lei nº 12.727, de 17/10/2012]], com redação dada pela [[lei-federal-13295-2016|Lei nº 13.295, de 14/6/2016]])*
 
-**Art. 78-A, parágrafo único** {#art78-a_par1u} #redacao-alterada O prazo de que trata este artigo será prorrogado em observância aos novos prazos de que trata o [[#art29_par3|§ 3º do art. 29]]. *(Parágrafo único com redação dada pela [[lei-federal-13295-2016|Lei nº 13.295, de 14/6/2016]])*
+**Art. 78-A, parágrafo único** {#art78-a_par1u} #redacao-alterada O prazo de que trata [[#art78-a|este artigo]] será prorrogado em observância aos novos prazos de que trata o [[#art29_par3|§ 3º do art. 29]]. *(Parágrafo único com redação dada pela [[lei-federal-13295-2016|Lei nº 13.295, de 14/6/2016]])*
 
 ###### Art. 78-B {#art78-b}
 Alterações: caput: vetado na [[lei-federal-14595-2023|Lei nº 14.595/2023]]
@@ -1219,7 +1219,7 @@ Alterações: caput: vetado na [[lei-federal-14595-2023|Lei nº 14.595/2023]]
 > "Art. 9º-C O contrato de alienação, cessão ou transferência da servidão ambiental deve ser averbado na matrícula do imóvel.
 
 > **Dispositivo acrescentado – Lei 6.938/1981, [[lei-federal-6938-1981#art9-c_par1|art. 9º-C, § 1º]]** {#art79_cpt_alt6}
-> § 1º O contrato referido no caput deve conter, no mínimo, os seguintes itens:
+> § 1º O contrato referido no [[lei-federal-6938-1981#art9-c_cpt|caput]] deve conter, no mínimo, os seguintes itens:
 
 > **Dispositivo acrescentado – Lei 6.938/1981, [[lei-federal-6938-1981#art9-c_par1_inc1|art. 9º-C, § 1º, inciso I]]** {#art79_cpt_alt7}
 > I - a delimitação da área submetida a preservação, conservação ou recuperação ambiental;
@@ -1311,7 +1311,7 @@ Alterações: caput: vetado na [[lei-federal-14595-2023|Lei nº 14.595/2023]]
 
 **Art. 82, caput** {#art82_cpt} São a União, os Estados, o Distrito Federal e os Municípios autorizados a instituir, adaptar ou reformular, no prazo de 6 (seis) meses, no âmbito do Sisnama, instituições florestais ou afins, devidamente aparelhadas para assegurar a plena consecução desta Lei.
 
-**Art. 82, parágrafo único** {#art82_par1u} As instituições referidas no caput poderão credenciar, mediante edital de seleção pública, profissionais devidamente habilitados para apoiar a regularização ambiental das propriedades previstas no [[#art3_cpt_inc5|inciso V do art. 3º]], nos termos de regulamento baixado por ato do Chefe do Poder Executivo.
+**Art. 82, parágrafo único** {#art82_par1u} As instituições referidas no [[#art82_cpt|caput]] poderão credenciar, mediante edital de seleção pública, profissionais devidamente habilitados para apoiar a regularização ambiental das propriedades previstas no [[#art3_cpt_inc5|inciso V do art. 3º]], nos termos de regulamento baixado por ato do Chefe do Poder Executivo.
 
 ###### Art. 83 {#art83}
 
@@ -1337,7 +1337,7 @@ Alterações: caput: vetado na [[lei-federal-14595-2023|Lei nº 14.595/2023]]
 
 ## Histórico de alterações {#historico-alteracoes}
 
-Montado a partir das anotações do texto atualizado da Câmara dos Deputados ("acrescido", "com redação dada", "Revogado", "VETADO na", "não mantido", "declaradas inconstitucionais"). A base guarda só o texto em vigor; as redações anteriores não são transcritas. "Incluído por MP e não mantido na conversão" indica dispositivo acrescido pela MP nº 571/2012 que a Lei nº 12.727/2012 não manteve (sem texto).
+Montado a partir das anotações do texto atualizado da Câmara dos Deputados ("acrescido", "com redação dada", "Revogado", "VETADO na", "não mantido", "declaradas inconstitucionais"). A base guarda só o texto em vigor; as redações anteriores não são transcritas. "Incluído por MP e não mantido na conversão" indica dispositivo acrescido pela MP nº 571/2012 que a [[lei-federal-12727-2012|Lei nº 12.727/2012]] não manteve (sem texto).
 
 | Norma | Dispositivos | Tipo |
 |---|---|---|
@@ -1379,12 +1379,12 @@ O texto foi mantido como está no PDF. Os pontos abaixo são do PDF, não erros 
 - Art. 3º, XXVII: a camada de texto do PDF desloca o subscrito ("1 tCO e (uma tonelada ₂ de dióxido..."); transcrito como na imagem da página 6: "1 tCO₂e (uma tonelada de dióxido...".
 - Art. 3º, X, alínea "j-A": ID `art3_cpt_inc10_alij-a`.
 - Art. 3º, XXVI, alínea "e": os itens 1 a 5 têm IDs `art3_cpt_inc26_alie_ite1` a `_ite5`.
-- [[#art11-a_par1|Art. 11-A, § 1º]]: o PDF traz dois incisos "V" ("V - garantia da manutenção..." e "V - respeito às atividades tradicionais..."). O segundo recebeu o ID `art11-a_par1_inc6` (é o inciso VI da publicação da Lei nº 12.727/2012), com o rótulo marcado "(sic; VI na publicação oficial)". Conferir antes de citar.
+- [[#art11-a_par1|Art. 11-A, § 1º]]: o PDF traz dois incisos "V" ("V - garantia da manutenção..." e "V - respeito às atividades tradicionais..."). O segundo recebeu o ID `art11-a_par1_inc6` (é o inciso VI da publicação da [[lei-federal-12727-2012|Lei nº 12.727/2012]]), com o rótulo marcado "(sic; VI na publicação oficial)". Conferir antes de citar.
 - [[#art15_par4|Art. 15, § 4º]]: os incisos I e II trazem a anotação "Alínea acrescida" / "VETADO", embora sejam incisos; mantida como está.
 - [[#art61-a_par6|Art. 61-A, § 6º]]: no PDF, o inciso I vem na mesma linha do caput do parágrafo ("largura mínima de: I - 5 (cinco) metros..."); foi separado em `art61-a_par6_inc1`.
 - Anotações com espaço antes da vírgula ("de 25/5/2012 , convertida"), como no PDF.
-- Incisos acrescidos pela MP nº 571/2012 e não mantidos pela Lei nº 12.727/2012 ([[#art1-a_par1u_inc7|art. 1º-A, parágrafo único, VII e VIII]] e [[#art61-a_par5_inc1|art. 61-A, § 5º, I a III]]): o PDF traz só o número e a anotação; mantidos com ID e sem texto, sem tag de controle.
-- [[#art59_par8|Art. 59, § 8º]]: "acrescido pela Lei nº 14.595/2023, vetado pelo Presidente da República, mantido pelo Congresso Nacional" (veto derrubado). Tratado como incluído.
+- Incisos acrescidos pela MP nº 571/2012 e não mantidos pela [[lei-federal-12727-2012|Lei nº 12.727/2012]] ([[#art1-a_par1u_inc7|art. 1º-A, parágrafo único, VII]] e [[#art1-a_par1u_inc8|VIII]] e [[#art61-a_par5_inc1|art. 61-A, § 5º, I]] a [[#art61-a_par5_inc3|III]]): o PDF traz só o número e a anotação; mantidos com ID e sem texto, sem tag de controle.
+- [[#art59_par8|Art. 59, § 8º]]: "acrescido pela [[lei-federal-14595-2023|Lei nº 14.595/2023]], vetado pelo Presidente da República, mantido pelo Congresso Nacional" (veto derrubado). Tratado como incluído.
 - Dispositivos vetados no texto original aparecem como "(VETADO)." ou "(VETADO);" sem tag; os vetados na lei alteradora ("VETADO na Lei nº ...") entram no histórico como "vetado na lei alteradora".
 - "Vide ADC 42/2016 e ADIN nº 4.903/2013" (art. 3º, VIII, IX e XVII; art. 4º, IV; art. 48, § 2º; art. 59, §§ 4º e 5º): mantido em itálico, com a tag `#decisao-stf`. O PDF só remete às ações; o conteúdo das decisões (por exemplo, interpretação conforme) não está no texto e não foi transcrito.
 - [[#art3_cpt_inc8_alib|Art. 3º, VIII, "b"]]: as expressões "gestão de resíduos" e "instalações necessárias à realização de competições esportivas estaduais, nacionais ou internacionais" foram declaradas inconstitucionais pelo STF (anotação do PDF); o texto foi mantido, com as tags `#inconstitucional` e `#decisao-stf`. O mesmo vale para "demarcadas" e "tituladas" no [[#art3_par1u|parágrafo único do art. 3º]].
@@ -1392,13 +1392,13 @@ O texto foi mantido como está no PDF. Os pontos abaixo são do PDF, não erros 
 - Ementa: "2.166-" / "67" partido em duas linhas no PDF; unido como "2.166-67".
 - Fecho: nomes do presidente e dos ministros como no PDF, sem os cargos.
 - A palavra "caput" está em itálico no PDF; a formatação não foi reproduzida.
-- Remissões internas: os links seguem o texto ("inciso V do art. 3º", "§ 3º do art. 29"); remissões com vários dispositivos ("incisos I e II do caput", "alíneas a, b e c") apontam para o primeiro.
+- Remissões internas: os links seguem o texto ("inciso V do art. 3º", "§ 3º do art. 29"); remissões com vários dispositivos ("incisos I e II do caput", "alíneas a, b e c") apontavam para o primeiro na importação; na revisão de links, cada dispositivo citado recebe seu próprio destino e, nos intervalos, os extremos.
 
 ## Relação com outras normas {#relacao-outras-normas}
 
 Observação do conversor (não é texto normativo):
 
-- A lei revogou o antigo Código Florestal ([[lei-federal-4771-1965|Lei 4.771/1965]]) e a [[medida-provisoria-2166-67-2001|MP 2.166-67/2001]] ([[#art83|art. 83]]). Normas da base anteriores a 2012 que ainda remetem à Lei 4.771/1965 devem ser lidas à luz desta lei.
-- Várias normas da base remetem a esta lei: o [[#art29_par3|§ 3º do art. 29]] (inscrição no CAR) é citado em dezenas de dispositivos de instruções normativas do IAT; os [[#art3|incisos VII a X do art. 3º]] (manejo sustentável, utilidade pública, interesse social, baixo impacto) e os [[#art23|arts. 23]] e [[#art56|56]] (manejo eventual sem propósito comercial) também.
+- A lei revogou o antigo Código Florestal ([[lei-federal-4771-1965|Lei 4.771/1965]]) e a [[medida-provisoria-2166-67-2001|MP 2.166-67/2001]] ([[#art83|art. 83]]). Normas da base anteriores a 2012 que ainda remetem à [[lei-federal-4771-1965|Lei 4.771/1965]] devem ser lidas à luz desta lei.
+- Várias normas da base remetem a esta lei: o [[#art29_par3|§ 3º do art. 29]] (inscrição no CAR) é citado em dezenas de dispositivos de instruções normativas do IAT; os [[#art3_cpt_inc7|incisos VII]] a [[#art3_cpt_inc10|X do art. 3º]] (manejo sustentável, utilidade pública, interesse social, baixo impacto) e os [[#art23|arts. 23]] e [[#art56|56]] (manejo eventual sem propósito comercial) também.
 - As regulamentações federais e estaduais do CAR e do PRA não estão na base. O PDF não indica decreto regulamentador; `regulamentado_por` ficou vazio.
 - O texto da Câmara remete às ADC 42/2016 e ADIs 4.901, 4.902, 4.903 e 4.937/2013 (STF). Além das expressões marcadas como inconstitucionais no próprio texto, as decisões alcançam outros dispositivos marcados com "Vide" (tag `#decisao-stf`); conferir o acórdão antes de aplicar esses dispositivos.
