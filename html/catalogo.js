@@ -27779,6 +27779,25 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-284-2001",
+"norma": "Resolução CONAMA nº 284/2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2001,
+"ementa": "Dispõe sobre o licenciamento de empreendimentos de irrigação.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Licenciamento ambiental de empreendimentos de irrigação",
+"temas": {
+"irrigacao": "",
+"licenciamento-ambiental": "",
+"licenciamento-simplificado": "",
+"outorga": "",
+"recursos-hidricos": ""
+}
+},
+{
 "arquivo": "resolucao-conama-286-2001",
 "norma": "Resolução CONAMA nº 286/2001",
 "tipo": "resolucao",
