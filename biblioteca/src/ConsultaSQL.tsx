@@ -29,6 +29,8 @@ type NormaSentido = {
   legislacao_nome: string
   legislacao_ementa: string | null
   nota: number | null
+  peso_tags?: number // soma dos pesos das tags citadas na pergunta (consultas/regras-busca.md, regra 15)
+  tags_citadas?: Record<string, number>
   ambito_citado?: string[] // expressões do âmbito da norma citadas na pergunta
   via_termo_geral?: boolean // citada por um termo específico do termo geral digitado (hierarquia.json)
   por_palavra?: { posicao: number | null; ocorrencias: number; na_sumula?: boolean } | null // também achada pela busca por palavra (híbrida)
@@ -443,6 +445,11 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
                       {!!n.ambito_citado?.length && (
                         <span className="mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title={n.via_termo_geral ? 'A pergunta cita um termo geral e esta norma trata de um termo específico dele (consultas/hierarquia.json)' : 'A pergunta cita o âmbito desta norma (consultas/ambitos.json)'}>
                           {n.via_termo_geral ? 'termo específico' : 'âmbito'}: {n.ambito_citado.join(', ')}
+                        </span>
+                      )}
+                      {!!n.peso_tags && (
+                        <span className="mr-1 mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title="Soma por tag: 4 se o assunto está na súmula ou na nota verde, 3 se a norma define o termo, 2 se tem a tag, 1 se é citada nos considerandos de norma do assunto">
+                          peso {n.peso_tags}: {Object.keys(n.tags_citadas ?? {}).join(', ')}
                         </span>
                       )}
                       {n.por_palavra?.na_sumula && (
