@@ -168,7 +168,7 @@ RESOLVE:
 ###### Art. 13 {#art13}
 
 **Art. 13, caput** {#art13_cpt} A CST é determinada por meio da população limite (PL), calculada pela equação:
-PL = 62.95⋅Qrio
+$\text{PL} = 62.95 \cdot \text{Qrio}$
 Onde,
 PL – população limite (hab);
 Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanência.
@@ -230,7 +230,7 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 
 **1. Cálculo do Índice Integrado de Vulnerabilidade**
 
-- **Anexo I, linha 3** {#anexo1_lin3} O índice é calculado por meio da soma das pontuações dos componentes: IIVBM = ∑(Pi)
+- **Anexo I, linha 3** {#anexo1_lin3} O índice é calculado por meio da soma das pontuações dos componentes: $\text{IIVBM} = \sum(\text{Pi})$
 - **Anexo I, linha 4** {#anexo1_lin4} onde: • Pi = pontuação do componente;
 - **Anexo I, linha 5** {#anexo1_lin5} O somatório das pontuações máximas é igual a 100.
 
@@ -262,7 +262,7 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 
 **2.3 Fator de forma (Kf)**
 
-- **Anexo I, linha 15** {#anexo1_lin15} • Cálculo: Kf= Ad/L²
+- **Anexo I, linha 15** {#anexo1_lin15} • Cálculo: $K_f = \frac{A_d}{L^2}$
 - **Anexo I, linha 16** {#anexo1_lin16} onde:
 - **Anexo I, linha 17** {#anexo1_lin17} Ad = área de drenagem (km²)
 - **Anexo I, linha 18** {#anexo1_lin18} L = comprimento do curso principal (km)
@@ -282,7 +282,7 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 **2.4 Declividade média (S)**
 
 - **Anexo I, linha 23** {#anexo1_lin23} • Fonte: Hidrografia Ottocodificada - Trecho de Drenagem (2020) (GeoPR), Mananciais Superficiais de Abastecimento Público - IAT (2026) (GeoPR), Modelo Digital de Terreno para a América do Sul (ANADEM).
-- **Anexo I, linha 24** {#anexo1_lin24} • Cálculo: S = ΔH/L
+- **Anexo I, linha 24** {#anexo1_lin24} • Cálculo: $S = \frac{\Delta H}{L}$
 - **Anexo I, linha 25** {#anexo1_lin25} onde:
 - **Anexo I, linha 26** {#anexo1_lin26} ΔH = diferença altimétrica ao longo do curso principal (m)
 - **Anexo I, linha 27** {#anexo1_lin27} L = comprimento do curso principal (m)
@@ -290,7 +290,7 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 
 **2.5 Tempo de concentração (Tc)**
 
-- **Anexo I, linha 29** {#anexo1_lin29} • Cálculo (Kirpich): Tc = 0,0195 × L^0,77 × S^−0,385
+- **Anexo I, linha 29** {#anexo1_lin29} • Cálculo (Kirpich): $T_c = 0{,}0195 \times L^{0{,}77} \times S^{-0{,}385}$
 - **Anexo I, linha 30** {#anexo1_lin30} Estando L em metros e o resultado Tc sendo apresentado em minutos.
 - **Anexo I, linha 31** {#anexo1_lin31} • Justificativa: Representa o tempo de deslocamento da água na bacia.
 - **Anexo I, linha 32** {#anexo1_lin32} • Relação: ↓Tc → ↑vulnerabilidade
@@ -309,7 +309,7 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 **2.6 Tipo de solo (textura arenosa)**
 
 - **Anexo I, linha 35** {#anexo1_lin35} • Fonte: Mananciais Superficiais de Abastecimento Público - IAT (2026) (GeoPR), Mapa de Solos do Paraná (EMBRAPA) (GeoPR).
-- **Anexo I, linha 36** {#anexo1_lin36} • Cálculo: %solo arenoso = área de solos arenosos/área total da bacia (considerando classes: textura arenosa, média e arenosa/média)
+- **Anexo I, linha 36** {#anexo1_lin36} • Cálculo: $\%_{\text{solo arenoso}} = \frac{\text{área de solos arenosos}}{\text{área total da bacia}}$ (considerando classes: textura arenosa, média e arenosa/média)
 - **Anexo I, linha 37** {#anexo1_lin37} • Justificativa: Solos arenosos favorecem infiltração, tornando o transporte superficial de contaminantes mais lento e difuso.
 - **Anexo I, linha 38** {#anexo1_lin38} • Relação: ↑% arenoso → ↓vulnerabilidade
 - **Anexo I, linha 39** {#anexo1_lin39} • Peso: 5
@@ -342,8 +342,8 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 
 - **Anexo I, linha 47** {#anexo1_lin47} • Fonte: Cobertura e Uso da Terra MapBiomas – Coleção 10 (2024)
 - **Anexo I, linha 48** {#anexo1_lin48} • Cálculo:
-- **Anexo I, linha 49** {#anexo1_lin49} %florestal = área florestada/área total
-- **Anexo I, linha 50** {#anexo1_lin50} %agrícola = área agrícola/área total
+- **Anexo I, linha 49** {#anexo1_lin49} $\%_{\text{florestal}} = \frac{\text{área florestada}}{\text{área total}}$
+- **Anexo I, linha 50** {#anexo1_lin50} $\%_{\text{agrícola}} = \frac{\text{área agrícola}}{\text{área total}}$
 - **Anexo I, linha 51** {#anexo1_lin51} (Considerando área florestada aquela correspondente aos gridcodes 1, 3, 4, 5, 6, 49, 10, 11, 12, 32, 29 e 50 e área agrícola aquela aos gridcodes 14, 15, 18, 19, 39, 20, 40, 62, 41, 36, 46, 47, 35, 48, 9, 21).
 - **Anexo I, linha 52** {#anexo1_lin52} • Justificativa: Cobertura florestal favorece infiltração e retenção e uso agrícola pode aumentar carga difusa.
 - **Anexo I, linha 53** {#anexo1_lin53} • Relação: ↑cobertura florestal ↓cobertura agrícola→ ↓vulnerabilidade
@@ -360,7 +360,7 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 **2.9 Uso do solo urbano**
 
 - **Anexo I, linha 56** {#anexo1_lin56} • Fonte: Cobertura e Uso da Terra MapBiomas – Coleção 10 (2024)
-- **Anexo I, linha 57** {#anexo1_lin57} • Cálculo: %urbano= área urbanizada (gridcode24)/área total
+- **Anexo I, linha 57** {#anexo1_lin57} • Cálculo: $\%_{\text{urbano}} = \frac{\text{área urbanizada (gridcode24)}}{\text{área total}}$
 - **Anexo I, linha 58** {#anexo1_lin58} • Justificativa: Aumenta escoamento superficial e geração de poluentes.
 - **Anexo I, linha 59** {#anexo1_lin59} • Relação: ↑urbano → ↑vulnerabilidade
 - **Anexo I, linha 60** {#anexo1_lin60} • Peso: 15
@@ -377,7 +377,7 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 **2.10 Densidade de domicílios**
 
 - **Anexo I, linha 62** {#anexo1_lin62} • Fonte: Censo Demográfico 2022 – IBGE
-- **Anexo I, linha 63** {#anexo1_lin63} • Cálculo: Densidade = nº de domicílios/Ad
+- **Anexo I, linha 63** {#anexo1_lin63} • Cálculo: $\text{Densidade} = \frac{\text{nº de domicílios}}{A_d}$
 - **Anexo I, linha 64** {#anexo1_lin64} • Justificativa: Indica pressão antrópica.
 - **Anexo I, linha 65** {#anexo1_lin65} • Relação: ↑densidade → ↑vulnerabilidade
 - **Anexo I, linha 66** {#anexo1_lin66} • Peso: 10
@@ -393,7 +393,7 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 **2.11 Domicílios sem coleta de esgoto**
 
 - **Anexo I, linha 68** {#anexo1_lin68} • Fonte: Censo Demográfico 2022 – IBGE
-- **Anexo I, linha 69** {#anexo1_lin69} • Cálculo: %sem coleta=domicílios sem coleta/total de domicílios
+- **Anexo I, linha 69** {#anexo1_lin69} • Cálculo: $\%_{\text{sem coleta}} = \frac{\text{domicílios sem coleta}}{\text{total de domicílios}}$
 - **Anexo I, linha 70** {#anexo1_lin70} • Justificativa: Indica potencial de lançamento direto de efluentes.
 - **Anexo I, linha 71** {#anexo1_lin71} • Relação: ↑% → ↑vulnerabilidade
 - **Anexo I, linha 72** {#anexo1_lin72} • Peso: 10
@@ -415,7 +415,7 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 - **Anexo I, linha 78** {#anexo1_lin78} A delimitação da ADA e da AID foi calibrada de modo que os limites espaciais representem, áreas com potencial de contribuição ao ponto de captação em aproximadamente 2 horas e 6 horas, respectivamente, de deslocamento superficial, tendo como referência o comportamento hidrológico da bacia hidrográfica, representado, entre outros fatores, pelo tempo de concentração. Os coeficientes utilizados na conversão do IIVBM em distância foram definidos de forma a manter proporcionalidade entre a vulnerabilidade da bacia e a extensão das áreas sujeitas a restrições, buscando alinhamento com diretrizes e práticas internacionalmente adotadas para proteção de mananciais destinados ao abastecimento público, que utilizam tempos de resposta e de deslocamento de contaminantes como referência para o estabelecimento de zonas de proteção graduadas.
 - **Anexo I, linha 79** {#anexo1_lin79} Os raios de proteção definidos nesta metodologia são expressos em quilômetros e calculados a partir do valor final do IIVBM. Os raios não são traçados por distância euclidiana (em linha reta). Os valores correspondem à extensão longitudinal da rede hidrográfica a montante do ponto de captação, calculada pela soma dos comprimentos dos segmentos de drenagem hidraulicamente conectados. Dessa forma, a delimitação acompanha os cursos d’água, considerando seus meandros, confluências e demais características da rede de drenagem, representando a distância efetiva de deslocamento ao longo do sistema hídrico.
 - **Anexo I, linha 80** {#anexo1_lin80} A aplicação dos raios resulta na delimitação das seguintes áreas:
-- **Anexo I, linha 81** {#anexo1_lin81} 3.1 Área Diretamente Afetada (ADA) (raio em quilômetros = IIVBM/4): Área delimitada pelo raio de proteção mais restritivo, correspondente à zona de maior sensibilidade à contaminação, onde devem ser adotadas restrições mais rigorosas de uso e ocupação do solo.
+- **Anexo I, linha 81** {#anexo1_lin81} 3.1 Área Diretamente Afetada (ADA) ($\text{raio em quilômetros} = \frac{\text{IIVBM}}{4}$): Área delimitada pelo raio de proteção mais restritivo, correspondente à zona de maior sensibilidade à contaminação, onde devem ser adotadas restrições mais rigorosas de uso e ocupação do solo.
 - **Anexo I, linha 82** {#anexo1_lin82} 3.2 Área de Influência Direta (AID) (raio em quilômetros = IIVBM): Área compreendida entre os limites da ADA e o raio de proteção externo, onde ainda há influência direta sobre a qualidade da água, sendo necessárias medidas de controle com grau intermediário de restrições.
 - **Anexo I, linha 83** {#anexo1_lin83} 3.3 Área de Influência Indireta (AII) (= restante da área da bacia hidrográfica contribuinte) Área correspondente ao restante da bacia hidrográfica contribuinte ao ponto de captação, não incluída na ADA e AID, onde os impactos ocorrem de forma indireta e há restrições mais brandas.
 - **Anexo I, linha 84** {#anexo1_lin84} Quando remanescem parcelas residuais da bacia hidrográfica após a aplicação dos critérios de delimitação, e as áreas já classificadas como ADA e AID correspondem conjuntamente a mais de 85% da área total considerada, tais remanescentes são incorporados à classe de restrição imediatamente anterior (ADA ou AID), conforme o caso, com o objetivo de evitar descontinuidades espaciais, fragmentação excessiva das áreas de proteção e a formação de polígonos residuais de reduzida expressão territorial, sem prejuízo aos objetivos de proteção do manancial.
@@ -459,7 +459,7 @@ O texto foi mantido como publicado. Os pontos abaixo são do original, não erro
 - [[#art5_par1u|Art. 5º, parágrafo único]]: "a relação de tipologias no item e, inciso I, do caput deste artigo é exemplificativa". Pela letra, é a alínea "e" (indústrias químicas), e o link aponta para ela (`#art5_cpt_inc1_alie`). Pelo sentido ("tais como" no inciso I), pode ser o inciso I inteiro (**ponto para decisão**).
 - [[#art7_cpt|Art. 7º, caput]]: "A instalação ... devem atender" (concordância); "Art. 7°" com o sinal de grau. [[#art7_par1|§ 1º]]: "§1°." e remissão "(Seção II e III)", ligada ao [[#art8|art. 8º]], início da Seção II. O inciso II termina com ponto e vírgula, seguido do § 1º.
 - [[#art8_cpt_inc2|Art. 8º, II]] e [[#art10_cpt_inc2|art. 10, II]]: "em caso de geração efluentes" (sem "de").
-- [[#art13|Art. 13]]: a fórmula "PL = 62.95⋅Qrio" usa ponto decimal e o sinal "⋅" de multiplicação; foi transcrita como está, em linhas separadas, com as definições das variáveis.
+- [[#art13|Art. 13]]: a fórmula "PL = 62.95⋅Qrio" usa ponto decimal e o sinal "⋅" de multiplicação; foi formatada em notação matemática, conservando ponto decimal e variáveis, em linha separada das definições.
 - [[#art18|Art. 18]]: "Os procedimentos de licenciamento ambiental de empreendimentos e/ou e para empreendimentos e/ou atividades já instalados ..., de outorga para usos de recursos hídricos já instalados, protocolados até a data ..." (redação truncada; o sentido provável é que processos protocolados antes da IN seguem as normas da época, salvo o art. 15).
 - [[#art15|Art. 15]]: remete ao art. 16 (planos de adequação); o art. 18 remete de volta ao art. 15.
 - [[#art19|Art. 19]]: "GeoPR ( https://geopr.iat.pr.gov.br)" (espaço após o parêntese) e "camada “das Áreas de Proteção de Bacias Mananciais”".
@@ -468,7 +468,7 @@ O texto foi mantido como publicado. Os pontos abaixo são do original, não erro
 [[#anexo1|Anexo I]] (tipo 3, metodologia):
 - A página não traz o título "ANEXO I"; começa pelo cabeçalho da IN e pelo título "Metodologia para Cálculo do Índice Integrado de Vulnerabilidade e Delimitação da ADA, AID e AII". A identificação como Anexo I vem do [[#art4_par1u|art. 4º, parágrafo único]] e da posição no documento (o Anexo II traz o título).
 - Os títulos numerados (1, 2, 2.1 a 2.11, 3) ficaram em negrito, sem ID; cada disposição, marcador "•" ou linha de fórmula virou uma linha com ID `anexo1_linM` (84 linhas). Os itens 3.1 a 3.3 são disposições e têm ID.
-- Índices e expoentes: "Ad", "Kf" e "Tc" têm o d, o f e o c subscritos no original; foram transcritos na mesma linha. "L²" tem o 2 sobrescrito; na fórmula de Kirpich, "L^0,77 × S^−0,385" usa "^" do conversor para os expoentes, que no original estão sobrescritos. "Kf= Ad/L²" e "%urbano= ..." sem espaço antes do "=", como no original.
+- Índices e expoentes: "Ad", "Kf" e "Tc" têm o d, o f e o c subscritos no original e foram recuperados na notação matemática, assim como os expoentes de L e da expressão de Kirpich e os subscritos das porcentagens, conferidos no [PDF oficial](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-09/instrucao_normativa_29-2026-mananciais-e_abastecimento-publico.pdf), págs. 8, 10–17. As expressões percentuais mantêm somente a divisão impressa, sem acrescentar multiplicação por 100.
 - As 9 tabelas de graduação não têm título nem número; foram numeradas pelo conversor como Tabelas 1 a 9, na ordem do anexo, com título descritivo que indica o item. Cada linha traz as duas colunas do original (critério | Pontuação). Número de linhas conferido com as imagens das páginas 11 a 16: 4, 4, 5, 4, 2, 3, 4, 3 e 3 (32 no total). Na Tabela 6, a célula "%agrícola ≤ %florestal e %florestal >50% da bacia", partida em duas linhas, foi unida.
 - Grafias mantidas: "representem, áreas com potencial" (vírgula), "(gridcode24)" (sem espaço) e a lista de gridcodes fora de ordem numérica.
 
