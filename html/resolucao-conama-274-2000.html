@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resolução CONAMA nº 274, de 29 de novembro de 2000</title>
+<style>
+:root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#0D2238;--texto:#F6F7F5;--suave:#C6D5DE;--linha:#4B6A7C;--realce:#A6D36A;--realce-fundo:#1B4B3E;--revogado:#A7B9C4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
+header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
+.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
+.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
+.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
+.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
+.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
+.barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
+.barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
+.barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
+details{margin:2px 0}
+summary{cursor:pointer;list-style:none;padding:3px 6px;border-radius:4px;font-family:system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--suave);margin:0 .5em 1px .1em;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:var(--realce-fundo)}
+.corpo{margin-left:1.1em;padding-left:10px;border-left:1px solid var(--linha)}
+.sec>summary{font-weight:700;text-transform:none}
+.sec.n2>summary{font-size:1.05rem}
+.sec.extra>summary{font-weight:500;color:var(--suave)}
+.sec.anexo>summary{font-weight:700;color:var(--texto)}
+.art>summary{font-weight:600;color:var(--realce)}
+.disp>summary{display:inline-block;font-size:.92rem;color:var(--realce)}
+.disp[open]>summary{float:left;margin-right:6px;line-height:1.6;padding-top:0;padding-bottom:0}
+.disp[open]>.corpo{margin-left:0;padding-left:0;border-left:none;display:flow-root}
+.disp[open]>.corpo>.texto:first-child{margin-top:0}
+.disp[open]>.corpo>details{margin-left:1.6em}
+p{margin:4px 0}
+.texto{margin:2px 0 6px}
+.lin{margin:3px 0}
+.nota{font:.8rem/1.4 system-ui,sans-serif;color:var(--suave);margin:6px 0}
+.item{padding-left:1em}
+.item.r1{padding-left:2em}.item.r2{padding-left:3em}.item.r3{padding-left:4em}.item.r4{padding-left:5em}
+.revogado>summary,.revogado .texto{color:var(--revogado)}
+del{color:var(--revogado)}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--linha);color:var(--suave)}
+a{color:var(--realce)}
+.pendente{border-bottom:1px dotted var(--suave)}
+.extra{font-weight:400;font-size:.85rem}
+.tabela{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+th,td{border:1px solid var(--linha);padding:4px 8px;vertical-align:top;text-align:left}
+th{background:var(--realce-fundo);font-weight:600}
+tr.revogado td{color:var(--revogado);text-decoration:line-through}
+td.alvo,tr.alvo td{background:var(--marca)}
+img{max-width:100%;height:auto}
+code{font-size:.85em}
+.alvo{background:var(--marca);color:var(--marca-texto);border-radius:4px}
+.alvo summary,.alvo a,.alvo .texto,.alvo del{color:var(--marca-texto)}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-thumb{background:var(--scrollbar);border:2px solid var(--fundo);border-radius:6px}
+*::-webkit-scrollbar-thumb:hover{background:var(--suave)}
+:focus-visible{outline:2px solid var(--realce);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important}}
+@media(forced-colors:active){*{scrollbar-color:auto}.alvo{background:Highlight;color:HighlightText}.alvo summary,.alvo a,.alvo .texto,.alvo del{color:HighlightText}}
+.niveis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0 8px;font:.78rem system-ui,sans-serif;color:var(--suave)}
+.niveis span{margin-right:2px}
+.niveis button{font:inherit;padding:2px 8px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--suave);cursor:pointer}
+.niveis button:hover{border-color:var(--realce);color:var(--realce)}
+.niveis button.ativo{background:var(--realce-fundo);border-color:var(--realce);color:var(--realce);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="resolucao-conama-274-2000">Resolução CONAMA nº 274, de 29 de novembro de 2000</h1><p class="ementa"><strong>Ementa:</strong> Define os critérios de balneabilidade em águas brasileiras.</p></header>
+<div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
+<details class="disp" id="preambulo"><summary title="Preâmbulo">Preâmbulo</summary><div class="corpo"><p class="texto">O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pela <a href="lei-federal-6938-1981.html">Lei nº 6938, de 31 de agosto de 1981</a>, regulamentada pelo <a href="decreto-federal-99274-1990.html">Decreto nº 99.274, de 6 de junho de 1990</a>, e tendo em vista o disposto na <span class="pendente" title="Norma ainda não incluída na base: resolucao-conama-20-1986">Resolução CONAMA nº 20, de 18 de junho de 1986</span>⁵⁹ e em seu Regimento Interno, e</p><p>Considerando que a saúde e o bem-estar humano podem ser afetados pelas condições de balneabilidade;</p><p>Considerando ser a classificação das águas doces, salobras e salinas essencial à defesa dos níveis de qualidade, avaliados por parâmetros e indicadores específicos, de modo a assegurar as condições de balneabilidade;</p><p>Considerando a necessidade de serem criados instrumentos para avaliar a evolução da qualidade das águas, em relação aos níveis estabelecidos para a balneabilidade, de forma a assegurar as condições necessárias à recreação de contato primário;</p><p>Considerando que a <a href="lei-federal-6938-1981.html">Política Nacional do Meio Ambiente</a>, a <a href="lei-federal-9433-1997.html">Política Nacional de Recursos Hídricos</a> e o <a href="lei-federal-7661-1988.html">Plano Nacional de Gerenciamento Costeiro (PNGC)</a> recomendam a adoção de sistemáticas de avaliação da qualidade ambiental das águas, resolve:</p></div></details><details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: alíneas">alíneas</button></div><div class="cpt" id="art1_cpt"><p class="texto">Para efeito desta Resolução são adotadas as seguintes definições:</p><details class="disp" id="art1_cpt_alia" data-p="1"><summary title="Art. 1º, caput, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">águas doces: águas com salinidade igual ou inferior a 0,50‰;</p></div></details><details class="disp" id="art1_cpt_alib" data-p="1"><summary title="Art. 1º, caput, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">águas salobras: águas com salinidade compreendida entre 0,50‰ e 30‰;</p></div></details><details class="disp" id="art1_cpt_alic" data-p="1"><summary title="Art. 1º, caput, alínea &quot;c&quot;">c)</summary><div class="corpo"><p class="texto">águas salinas: águas com salinidade igual ou superior a 30‰;</p></div></details><details class="disp" id="art1_cpt_alid" data-p="1"><summary title="Art. 1º, caput, alínea &quot;d&quot;">d)</summary><div class="corpo"><p class="texto">coliformes fecais (termotolerantes): bactérias pertencentes ao grupo dos coliformes totais caracterizadas pela presença da enzima ß-galactosidade e pela capacidade de fermentar a lactose com produção de gás em 24 horas à temperatura de 44-45°C em meios contendo sais biliares ou outros agentes tenso-ativos com propriedades inibidoras semelhantes. Além de presentes em fezes humanas e de animais podem, também, ser encontradas em solos, plantas ou quaisquer efluentes contendo matéria orgânica;</p></div></details><details class="disp" id="art1_cpt_alie" data-p="1"><summary title="Art. 1º, caput, alínea &quot;e&quot;">e)</summary><div class="corpo"><p class="texto">Escherichia coli: bactéria pertencente à família Enterobacteriaceae, caracterizada pela presença das enzimas ß-galactosidade e ß-glicuronidase. Cresce em meio complexo a 44-45°C, fermenta lactose e manitol com produção de ácido e gás e produz indol a partir do aminoácido triptofano. A Escherichia coli é abundante em fezes humanas e de animais, tendo, somente, sido encontrada em esgotos, efluentes, águas naturais e solos que tenham recebido contaminação fecal recente;</p></div></details><details class="disp" id="art1_cpt_alif" data-p="1"><summary title="Art. 1º, caput, alínea &quot;f&quot;">f)</summary><div class="corpo"><p class="texto">Enterococos: bactérias do grupo dos estreptococos fecais, pertencentes ao gênero Enterococcus (previamente considerado estreptococos do grupo D), o qual se caracteriza pela alta tolerância às condições adversas de crescimento, tais como: capacidade de crescer na presença de 6,5% de cloreto de sódio, a pH 9,6 e nas temperaturas de 10° e 45°C. A maioria das espécies dos Enterococcus são de origem fecal humana, embora possam ser isolados de fezes de animais;</p></div></details><details class="disp" id="art1_cpt_alig" data-p="1"><summary title="Art. 1º, caput, alínea &quot;g&quot;">g)</summary><div class="corpo"><p class="texto">floração: proliferação excessiva de microorganismos aquáticos, principalmente algas, com predominância de uma espécie, decorrente do aparecimento de condições ambientais favoráveis, podendo causar mudança na coloração da água e/ou formação de uma camada espessa na superfície;</p></div></details><details class="disp" id="art1_cpt_alih" data-p="1"><summary title="Art. 1º, caput, alínea &quot;h&quot;">h)</summary><div class="corpo"><p class="texto">isóbata: linha que une pontos de igual profundidade;</p></div></details><details class="disp" id="art1_cpt_alii" data-p="1"><summary title="Art. 1º, caput, alínea &quot;i&quot;">i)</summary><div class="corpo"><p class="texto">recreação de contato primário: quando existir o contato direto do usuário com os corpos de água como, por exemplo, as atividades de natação, esqui aquático e mergulho.</p></div></details></div></div></details><details class="art" id="art2"><summary>Art. 2º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" title="Abre o texto até: §§">§§</button><button type="button" data-nivel="2" class="ativo" title="Abre o texto até: alíneas">alíneas</button></div><div class="cpt" id="art2_cpt"><p class="texto">As águas doces, salobras e salinas destinadas à balneabilidade (recreação de contato primário) terão sua condição avaliada nas categorias própria e imprópria.</p></div><details class="disp" id="art2_par1" data-p="1"><summary title="Art. 2º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">As águas consideradas próprias poderão ser subdivididas nas seguintes categorias:</p><details class="disp" id="art2_par1_alia" data-p="2"><summary title="Art. 2º, § 1º, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">Excelente: quando em 80% ou mais de um conjunto de amostras obtidas em cada uma das cinco semanas anteriores, colhidas no mesmo local, houver, no máximo, 250 coliformes fecais (termotolerantes) ou 200 Escherichia coli ou 25 enterococos por l00 mililitros;</p></div></details><details class="disp" id="art2_par1_alib" data-p="2"><summary title="Art. 2º, § 1º, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">Muito Boa: quando em 80% ou mais de um conjunto de amostras obtidas em cada uma das cinco semanas anteriores, colhidas no mesmo local, houver, no máximo, 500 coliformes fecais (termotolerantes) ou 400 Escherichia coli ou 50 enterococos por 100 mililitros;</p></div></details><details class="disp" id="art2_par1_alic" data-p="2"><summary title="Art. 2º, § 1º, alínea &quot;c&quot;">c)</summary><div class="corpo"><p class="texto">Satisfatória: quando em 80% ou mais de um conjunto de amostras obtidas em cada uma das cinco semanas anteriores, colhidas no mesmo local, houver, no máximo 1.000 coliformes fecais (termotolerantes) ou 800 Escherichia coli ou 100 enterococos por 100 mililitros.</p></div></details></div></details><details class="disp" id="art2_par2" data-p="1"><summary title="Art. 2º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">Quando for utilizado mais de um indicador microbiológico, as águas terão as suas condições avaliadas, de acordo com o critério mais restritivo.</p></div></details><details class="disp" id="art2_par3" data-p="1"><summary title="Art. 2º, § 3º">§ 3º</summary><div class="corpo"><p class="texto">Os padrões referentes aos enterococos aplicam-se, somente, às águas marinhas.</p></div></details><details class="disp" id="art2_par4" data-p="1"><summary title="Art. 2º, § 4º">§ 4º</summary><div class="corpo"><p class="texto">As águas serão consideradas impróprias quando no trecho avaliado, for verificada uma das seguintes ocorrências:</p><details class="disp" id="art2_par4_alia" data-p="2"><summary title="Art. 2º, § 4º, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">não atendimento aos critérios estabelecidos para as águas próprias;</p></div></details><details class="disp" id="art2_par4_alib" data-p="2"><summary title="Art. 2º, § 4º, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">valor obtido na última amostragem for superior a 2500 coliformes fecais (termotolerantes) ou 2000 Escherichia coli ou 400 enterococos por 100 mililitros;</p></div></details><details class="disp" id="art2_par4_alic" data-p="2"><summary title="Art. 2º, § 4º, alínea &quot;c&quot;">c)</summary><div class="corpo"><p class="texto">incidência elevada ou anormal, na Região, de enfermidades transmissíveis por via hídrica, indicada pelas autoridades sanitárias;</p></div></details><details class="disp" id="art2_par4_alid" data-p="2"><summary title="Art. 2º, § 4º, alínea &quot;d&quot;">d)</summary><div class="corpo"><p class="texto">presença de resíduos ou despejos, sólidos ou líquidos, inclusive esgotos sanitários, óleos, graxas e outras substâncias, capazes de oferecer riscos à saúde ou tornar desagradável a recreação;</p></div></details><details class="disp" id="art2_par4_alie" data-p="2"><summary title="Art. 2º, § 4º, alínea &quot;e&quot;">e)</summary><div class="corpo"><p class="texto">pH &lt; 6,0 ou pH &gt; 9,0 (águas doces), à exceção das condições naturais;</p></div></details><details class="disp" id="art2_par4_alif" data-p="2"><summary title="Art. 2º, § 4º, alínea &quot;f&quot;">f)</summary><div class="corpo"><p class="texto">floração de algas ou outros organismos, até que se comprove que não oferecem riscos à saúde humana;</p></div></details><details class="disp" id="art2_par4_alig" data-p="2"><summary title="Art. 2º, § 4º, alínea &quot;g&quot;">g)</summary><div class="corpo"><p class="texto">outros fatores que contra-indiquem, temporária ou permanentemente, o exercício da recreação de contato primário.</p></div></details></div></details><details class="disp" id="art2_par5" data-p="1"><summary title="Art. 2º, § 5º">§ 5º</summary><div class="corpo"><p class="texto">Nas praias ou balneários sistematicamente impróprios, recomenda-se a pesquisa de organismos patogênicos.</p></div></details></div></details><details class="art" id="art3"><summary>Art. 3º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art3_cpt"><p class="texto">Os trechos das praias e dos balneários serão interditados se o órgão de controle ambiental, em quaisquer das suas instâncias (municipal, estadual ou federal), constatar que a má qualidade das águas de recreação de contato primário justifica a medida⁶⁰.</p></div><details class="disp" id="art3_par1" data-p="1"><summary title="Art. 3º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">Consideram-se⁶¹ como passíveis de interdição os trechos em que ocorram acidentes de médio e grande porte, tais como: derramamento de óleo e extravasamento de esgoto, a ocorrência de toxicidade ou formação de nata decorrente de floração de algas ou outros organismos e, no caso de águas doces, a presença de moluscos transmissores potenciais de esquistossomose e outras doenças de veiculação hídrica.</p></div></details><details class="disp" id="art3_par2" data-p="1"><summary title="Art. 3º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">A interdição e a sinalização, por qualquer um dos motivos mencionados no <a href="#art3_cpt">caput</a> e no <a href="#art3_par1">§ 1º deste artigo</a>, devem ser efetivadas, pelo órgão de controle ambiental competente.</p></div></details></div></details><details class="art" id="art4"><summary>Art. 4º</summary><div class="corpo"><div class="cpt" id="art4_cpt"><p class="texto">Quando a deterioração da qualidade das praias ou balneários ficar caracterizada como decorrência da lavagem de vias públicas pelas águas da chuva, ou em conseqüência de outra causa qualquer, essa circunstância deverá ser mencionada no boletim de condição das praias e balneários, assim como qualquer outra que o órgão de controle ambiental julgar relevante.</p></div></div></details><details class="art" id="art5"><summary>Art. 5º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art5_cpt"><p class="texto">A amostragem será feita, preferencialmente, nos dias de maior afluência do público às praias ou balneários, a critério do órgão de controle ambiental competente.</p></div><details class="disp" id="art5_par1u" data-p="1"><summary title="Art. 5º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">A amostragem deverá ser efetuada em local que apresentar a isóbata de um metro e onde houver maior concentração de banhistas.</p></div></details></div></details><details class="art" id="art6"><summary>Art. 6º</summary><div class="corpo"><div class="cpt" id="art6_cpt"><p class="texto">Os resultados dos exames poderão, também, abranger períodos menores que cinco semanas, desde que cada um desses períodos seja especificado e tenham sido colhidas e examinadas, pelo menos, cinco amostras durante o tempo mencionado, com intervalo mínimo de 24 horas entre as amostragens.</p></div></div></details><details class="art" id="art7"><summary>Art. 7º</summary><div class="corpo"><div class="cpt" id="art7_cpt"><p class="texto">Os métodos de amostragem e análise das águas devem ser os especificados nas normas aprovadas pelo Instituto Nacional de Metrologia, Normatização e Qualidade Industrial-INMETRO ou, na ausência destas, no Standard Methods for the Examination of Water and Wastewater-APHA-AWWA-WPCF, última edição.</p></div></div></details><details class="art" id="art8"><summary>Art. 8º</summary><div class="corpo"><div class="cpt" id="art8_cpt"><p class="texto">Recomenda-se aos órgãos ambientais a avaliação das condições parasitológicas e microbiológicas da areia, para futuras padronizações.</p></div></div></details><details class="art" id="art9"><summary>Art. 9º</summary><div class="corpo"><div class="cpt" id="art9_cpt"><p class="texto">Aos órgãos de controle ambiental compete a aplicação desta Resolução, cabendo-lhes a divulgação das condições de balneabilidade das praias e dos balneários e a fiscalização para o cumprimento da legislação pertinente.</p></div></div></details><details class="art" id="art10"><summary>Art. 10</summary><div class="corpo"><div class="cpt" id="art10_cpt"><p class="texto">Na ausência ou omissão do órgão de controle ambiental, o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA atuará, diretamente, em caráter supletivo.</p></div></div></details><details class="art" id="art11"><summary>Art. 11</summary><div class="corpo"><div class="cpt" id="art11_cpt"><p class="texto">Os órgãos de controle ambiental manterão o IBAMA informado sobre as condições de balneabilidade dos corpos de água.</p></div></div></details><details class="art" id="art12"><summary>Art. 12</summary><div class="corpo"><div class="cpt" id="art12_cpt"><p class="texto">A União, os Estados, o Distrito Federal e os Municípios articular-se-ão entre si e com a sociedade, para definir e implementar as ações decorrentes desta Resolução.</p></div></div></details><details class="art" id="art13"><summary>Art. 13</summary><div class="corpo"><div class="cpt" id="art13_cpt"><p class="texto">O não cumprimento do disposto nesta Resolução sujeitará os infratores às sanções previstas nas Leis nºs <a href="lei-federal-6938-1981.html">6.938, de 31 de agosto de 1981</a>; <a href="lei-federal-9605-1998.html">9.605, de 12 de fevereiro de 1998</a> e no <a href="decreto-federal-3179-1999.html">Decreto nº 3.179, de 21 de setembro de 1999</a>.</p></div></div></details><details class="art" id="art14"><summary>Art. 14</summary><div class="corpo"><div class="cpt" id="art14_cpt"><p class="texto">Esta Resolução entra em vigor na data de sua publicação.</p></div></div></details><details class="art" id="art15"><summary>Art. 15</summary><div class="corpo"><div class="cpt" id="art15_cpt"><p class="texto">Ficam revogados os arts. nºs 26 a 34, da <span class="pendente" title="Norma ainda não incluída na base: resolucao-conama-20-1986">Resolução do CONAMA nº 20, de 18 de junho de 1986</span>⁶².</p><blockquote>⁵⁹ [Nota editorial da coletânea referente à CONAMA 20/1986] Resolução revogada pela <a href="resolucao-conama-357-2005.html">Resolução nº 357/05</a>.</blockquote><blockquote>⁶⁰ Retificado no DOU nº 164-E, de 27 de agosto de 2001, pág. 172.</blockquote><blockquote>⁶¹ Retificado no DOU nº 164-E, de 27 de agosto de 2001, pág. 172.</blockquote><blockquote>⁶² [Nota editorial da coletânea referente à CONAMA 20/1986] Resolução revogada pela <a href="resolucao-conama-357-2005.html">Resolução nº 357/05</a>.</blockquote></div></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p class="item r0">Fonte: <a href="https://conama.mma.gov.br/?option=com_sisconama&amp;task=arquivo.download&amp;id=272">PDF oficial CONAMA</a>, DOU nº 5, 08/01/2001, p. 23; republicação: DOU nº 18, 25/01/2001, Seção 1, pp. 70-71; retificação: DOU nº 164-E, 27/08/2001, p. 172. Planilha Normas PR, linha 2690.</p><p class="item r0">Coletânea oficial, páginas 256–258, íntegra: 15 artigos; republicação por incorreções em 25/01/2001 e retificação de art. 3º e § 1º em 27/08/2001 (notas 60 e 61). Conferência visual das três páginas; notas editoriais 59–62 preservadas, sem confundir a revogação da Resolução CONAMA 20/1986 com a da 274/2000. Restituídos os indexadores f) e símbolos de por mil; preservadas grafias impressas como “l00” na primeira faixa, “ß-galactosidade” e “Normatização”.</p><p class="item r0">Vigência: art. 14, publicação original em 08/01/2001; fonte oficial republicada/retificada. A 274/2000 revogou apenas os arts. 26–34 da 20/1986 (art. 15); a 357/2005 revogou a 20/1986 integralmente. A 20/1986 já foi descartada na fila e não foi reintroduzida. IAT continua aplicando a 274/2000 no monitoramento de 2026/2027: https://www.iat.pr.gov.br/Pagina/Balneabilidade e https://www.iat.pr.gov.br/Noticia/Verao-20262027-IAT-inicia-analise-de-balneabilidade-das-aguas-do-Parana.</p><p class="item r0">Observação do conversor (não é texto normativo): art. 2º, §§ 1º–5º: avaliar água de recreação de contato primário, por 5 amostras e 80% ou mais; o critério mais restritivo se houver múltiplos indicadores; enterococos somente para águas marinhas. Para água doce, pH fora de 6–9 é causa de impropriedade salvo condição natural. A última amostra acima de 2.000 E. coli/100 mL é causa autônoma de impropriedade; não confundir com o limite de 800/100 mL da categoria satisfatória. Arts. 3º–9º: interdição, sinalização, amostragem, divulgação e fiscalização. Não são limites de lançamento de efluente.</p><p class="item r0">Observação do conversor: a aplicação aos usos de recreação de contato primário é referida pela <a href="resolucao-conama-357-2005.html">CONAMA 357/2005</a>, arts. 14, 15, 18 e 21. O Decreto nº 3.179/1999 citado no art. 13 foi revogado pelo <a href="decreto-federal-6514-2008.html">Decreto nº 6.514/2008</a>; preservada a referência histórica, sem impor sanções do ato revogado.</p></div></details>
+</main>
+<script>
+(function(){
+  // O estado fica no próprio botão (data-estado): a página salva pelo navegador
+  // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
+  // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var situacao=document.getElementById('situacao');
+  if(situacao){
+    var painel=document.getElementById('detalhes-revogacao');
+    situacao.addEventListener('click',function(){
+      var aberto=situacao.getAttribute('aria-expanded')!=='true';
+      situacao.setAttribute('aria-expanded',String(aberto));
+      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
+    });
+  }
+  var btn=document.getElementById('alternar');
+  var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
+  function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
+  btn.textContent=rotulos[estado()];
+  btn.addEventListener('click',function(){
+    var e=estado(), todos=document.querySelectorAll('main details');
+    if(e===0){todos.forEach(function(d){d.open=true;});}
+    else if(e===1){todos.forEach(function(d){d.open=d.classList.contains('estrutura');});}
+    else{todos.forEach(function(d){d.open=false;});}
+    e=(e+1)%3; btn.setAttribute('data-estado',e); btn.textContent=rotulos[e];
+  });
+  // abrir um artigo abre todos os dispositivos dele, com os textos
+  function nivel(art,n){
+    art.querySelectorAll('details.disp[data-p]').forEach(function(d){d.open=n<0||(+d.dataset.p)<=n;});
+    art.querySelectorAll('.niveis button').forEach(function(b){
+      var bn=+b.dataset.nivel, max=art.querySelectorAll('.niveis button').length-1;
+      b.classList.toggle('ativo', n<0 ? bn===max : bn===n);
+    });
+  }
+  // Refaz o layout de cada bloco recém-aberto no quadro seguinte. Alguns navegadores
+  // calculavam o espaço dos subitens antes de abri-los (sobravam vãos vazios até o
+  // usuário fechar e reabrir); display:none e de volta recria as caixas, como esse
+  // fechar/abrir, sem mudar o que está aberto.
+  var pendentes=[];
+  function reajustar(){
+    var lista=pendentes, x=window.scrollX, y=window.scrollY; pendentes=[];
+    lista.forEach(function(d){
+      for(var p=d.parentElement; p; p=p.parentElement){ if(lista.indexOf(p)>=0) return; }
+      d.style.display='none'; void d.offsetHeight; d.style.display=''; if(!d.getAttribute('style')) d.removeAttribute('style');
+    });
+    window.scrollTo(x,y);
+  }
+  document.addEventListener('toggle',function(e){
+    var d=e.target; if(!d.tagName||d.tagName!=='DETAILS'||!d.open) return;
+    if(d.classList.contains('art')&&!document.documentElement.dataset.localizarOcorrencias) nivel(d,-1);
+    if(!pendentes.length) requestAnimationFrame(reajustar);
+    pendentes.push(d);
+  },true);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.niveis button'); if(!b) return;
+    nivel(b.closest('details.art'),+b.dataset.nivel);
+  });
+  function irPara(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    for(var p=el; p; p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    document.querySelectorAll('.alvo').forEach(function(e){e.classList.remove('alvo');});
+    el.classList.add('alvo'); el.scrollIntoView({block:'center'});
+    // abrir o artigo também abre os incisos dele (evento toggle, depois desta função),
+    // o que empurra o alvo para baixo: rola de novo quando tudo já abriu
+    setTimeout(function(){ requestAnimationFrame(function(){ el.scrollIntoView({block:'center'}); }); },0);
+  }
+  window.addEventListener('hashchange',irPara); irPara();
+})();
+</script>
+</body>
+</html>
