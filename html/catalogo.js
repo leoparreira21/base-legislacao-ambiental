@@ -7669,6 +7669,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Manejo de produtos florestais não madeireiros",
 "temas": {
+"anexo-pendente": "",
 "produto-florestal-nao-madeireiro": "",
 "manejo-florestal": "",
 "comunidade-tradicional": "",

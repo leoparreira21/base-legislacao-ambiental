@@ -16,7 +16,7 @@ alterado_por: []
 revoga: ["[[portaria-iat-241-2021]]"]
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-13433-2026]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-10088-2019]]", "[[decreto-federal-10688-2021]]", "[[decreto-federal-2519-1998]]", "[[decreto-federal-4339-2002]]", "[[decreto-federal-4703-2003]]", "[[decreto-federal-5051-2004]]", "[[decreto-federal-6514-2008]]", "[[decreto-federal-6660-2008]]", "[[decreto-federal-8772-2016]]", "[[decreto-federal-9334-2018]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-11326-2006]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-13123-2015]]", "[[lei-federal-9605-1998]]", "[[portaria-iat-241-2021]]"]
-tags: [produto-florestal-nao-madeireiro, manejo-florestal, comunidade-tradicional, especie-ameacada, sinaflor]
+tags: [anexo-pendente, produto-florestal-nao-madeireiro, manejo-florestal, comunidade-tradicional, especie-ameacada, sinaflor]
 fonte: "Instituto Água e Terra; PDF oficial: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-12/instrucao_normativa_42-2026_-_procedimentos_para_licenciamento_de_manejo_sustentavel_de_produtos_florestais_nucleo_madereiros_-_pfnms.pdf; data de publicação no Diário Oficial não informada no arquivo"
 ---
 
@@ -200,3 +200,5 @@ Termo de referência para projeto agroflorestal não incluído no PDF recebido. 
 - No art. 2º, inciso VIII, a ordem de palavras embaralhada pela extração foi corrigida com base na disposição visual da página 5.
 - O art. 5º, inciso I, remete a termo de referência do Anexo único; o PDF recebido contém dez páginas e termina no art. 15, sem o anexo. O conteúdo e as exigências desse termo não foram presumidos.
 - O art. 15 revoga expressamente a Portaria IAT nº 241/2021, que consta da base.
+
+- Conferência dos anexos em 30/12/2026: a publicação oficial no DIOE Executivo nº 12.292 de 17/12/2026, [p. 2.178](https://www.dioe.pr.gov.br/portal/edicoes/download/17588/2178) (epígrafe) e [p. 2.179](https://www.dioe.pr.gov.br/portal/edicoes/download/17588/2179) (art. 5º, I, remete ao termo de referência; art. 15, assinatura e protocolo 173441/2026 encerram o ato), também não traz o Anexo único. Mantida a pendência do documento oficial específico “Termo de Referência” para projeto agroflorestal da IN nº 42, de 16/12/2026; não usar o anexo de norma anterior como substituto.

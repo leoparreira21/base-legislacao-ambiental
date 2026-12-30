@@ -614,17 +614,138 @@ conforme determina [[lei-estadual-16346-2009|Lei Estadual 16.346, de 18 de dezem
 **Art. 39º, caput** {#art39_cpt} A operação do empreendimento está condicionada a apresentação dos seguintes documentos:
 - **Art. 39º, inciso I** {#art39_cpt_inc1} Laudo de conclusão de obra, acompanhado de registro fotográfico, elaborado por profissional com a devida Anotação de Responsabilidade Técnica – ART, conforme
 
+### ANEXO I – DEFINIÇÃO DO PORTE, TIPO DE LICENCIAMENTO E DE ESTUDO AMBIENTAL {#anexo1}
+
+**Anexo I, linha 1** {#anexo1_lin1} Para os efeitos desta Instrução Normativa, os empreendimentos que contemplem biodigestores serão licenciados de acordo com sua classificação e porte.
+
+#### 1 CLASSIFICAÇÃO DO EMPREENDIMENTO {#anexo1_ite1}
+
+**Anexo I, linha 2** {#anexo1_lin2} Os empreendimentos que contemplem biodigestores são classificados por tipo, considerando a finalidade do seu uso, conforme tabela abaixo:
+
+#### Classificação do empreendimento (sem título no original) {#anexo1_tab1}
+
+- **Anexo I, Tabela 1, linha 1** {#anexo1_tab1_lin1} CLASSIFICAÇÃO: TIPO I | FINALIDADE: Biodigestor a ser implantado e licenciado juntamente com o empreendimento principal, para fins de tratamento de efluentes e/ou resíduos orgânicos gerados exclusivamente na mesma planta, em empreendimentos industriais, agropecuários, saneamento e outros.
+- **Anexo I, Tabela 1, linha 2** {#anexo1_tab1_lin2} CLASSIFICAÇÃO: TIPO II | FINALIDADE: Especificamente para aproveitamento energético do biogás para consumo próprio e/ou distribuição, de biodigestor implantado, licenciado e em operação, vinculado ou não à um empreendimento principal. Aplica-se também para o aproveitamento energético de biogás gerado em aterros sanitários já implantados e em operação.
+- **Anexo I, Tabela 1, linha 3** {#anexo1_tab1_lin3} CLASSIFICAÇÃO: TIPO III | FINALIDADE: Biodigestor a ser implantado posteriormente ao empreendimento já licenciado, para fins de tratamento de matéria orgânica gerada exclusivamente pelo empreendimento, com aproveitamento energético do biogás para consumo próprio e/ou distribuição.
+- **Anexo I, Tabela 1, linha 4** {#anexo1_tab1_lin4} CLASSIFICAÇÃO: TIPO IV | FINALIDADE: Biodigestor a ser implantado para fins de tratamento de efluentes e/ou resíduos orgânicos, inclusive de terceiros, vinculado ou não a outra atividade/empreendimento já licenciado, com aproveitamento energético do biogás para consumo próprio e/ou distribuição.
+
+#### 2 DEFINIÇÃO DO PORTE DE BIODIGESTORES {#anexo1_ite2}
+
+**Anexo I, linha 3** {#anexo1_lin3} Para os efeitos desta Resolução, o porte de biodigestores é definido considerando seu Tipo, conforme item 1.
+
+**Anexo I, linha 4** {#anexo1_lin4} Para biodigestores do tipo II, o porte do empreendimento é definido de acordo com a capacidade de utilização de biogás:
+
+#### Porte – tipo II (sem título no original) {#anexo1_tab2}
+
+- **Anexo I, Tabela 2, linha 1** {#anexo1_tab2_lin1} PORTE: Micro | CAPACIDADE DE UTILIZAÇÃO DE BIOGÁS (m³/h): Até 200
+- **Anexo I, Tabela 2, linha 2** {#anexo1_tab2_lin2} PORTE: Pequeno | CAPACIDADE DE UTILIZAÇÃO DE BIOGÁS (m³/h): De 201 até 500
+- **Anexo I, Tabela 2, linha 3** {#anexo1_tab2_lin3} PORTE: Médio | CAPACIDADE DE UTILIZAÇÃO DE BIOGÁS (m³/h): De 501 até 1.000
+- **Anexo I, Tabela 2, linha 4** {#anexo1_tab2_lin4} PORTE: Grande | CAPACIDADE DE UTILIZAÇÃO DE BIOGÁS (m³/h): De 1.001 até 2.000
+- **Anexo I, Tabela 2, linha 5** {#anexo1_tab2_lin5} PORTE: Excepcional | CAPACIDADE DE UTILIZAÇÃO DE BIOGÁS (m³/h): Acima de 2.000
+
+**Anexo I, linha 5** {#anexo1_lin5} Para biodigestores dos tipos III e IV, o porte do empreendimento é definido de acordo com a com a capacidade do biodigestor para tratamento de matéria orgânica.
+
+**Anexo I, linha 6** {#anexo1_lin6} Os biodigestores destinados ao tratamento de efluentes líquidos e da fração orgânica de origem agroindustrial, agropecuária, entre outras, excluída a parcela proveniente de Resíduos Sólidos Urbanos, deverão ser enquadrados conforme a tabela a seguir.
+
+#### Porte – tipos III e IV, exceto RSU (sem título no original) {#anexo1_tab3}
+
+- **Anexo I, Tabela 3, linha 1** {#anexo1_tab3_lin1} PORTE: Micro | CAPACIDADE DE TRATAMENTO (t./dia): Até 100
+- **Anexo I, Tabela 3, linha 2** {#anexo1_tab3_lin2} PORTE: Pequeno | CAPACIDADE DE TRATAMENTO (t./dia): De 101 até 300
+- **Anexo I, Tabela 3, linha 3** {#anexo1_tab3_lin3} PORTE: Médio | CAPACIDADE DE TRATAMENTO (t./dia): De 301 até 800
+- **Anexo I, Tabela 3, linha 4** {#anexo1_tab3_lin4} PORTE: Grande | CAPACIDADE DE TRATAMENTO (t./dia): De 801 até 1500
+- **Anexo I, Tabela 3, linha 5** {#anexo1_tab3_lin5} PORTE: Excepcional | CAPACIDADE DE TRATAMENTO (t./dia): Acima de 1500
+
+**Anexo I, linha 7** {#anexo1_lin7} Os biodigestores destinados ao tratamento da fração orgânica de Resíduos Sólidos Urbanos deverão ser enquadrados conforme disposto na tabela a seguir:
+
+#### Porte – resíduos sólidos urbanos (sem título no original) {#anexo1_tab4}
+
+- **Anexo I, Tabela 4, linha 1** {#anexo1_tab4_lin1} PORTE: Micro | CAPACIDADE DE TRATAMENTO DE RESÍDUOS SÓLIDOS URBANOS (t./dia): Até 20
+- **Anexo I, Tabela 4, linha 2** {#anexo1_tab4_lin2} PORTE: Pequeno | CAPACIDADE DE TRATAMENTO DE RESÍDUOS SÓLIDOS URBANOS (t./dia): De 21 até 120
+- **Anexo I, Tabela 4, linha 3** {#anexo1_tab4_lin3} PORTE: Médio | CAPACIDADE DE TRATAMENTO DE RESÍDUOS SÓLIDOS URBANOS (t./dia): De 121 até 500
+- **Anexo I, Tabela 4, linha 4** {#anexo1_tab4_lin4} PORTE: Grande | CAPACIDADE DE TRATAMENTO DE RESÍDUOS SÓLIDOS URBANOS (t./dia): De 501 até 1000
+- **Anexo I, Tabela 4, linha 5** {#anexo1_tab4_lin5} PORTE: Excepcional | CAPACIDADE DE TRATAMENTO DE RESÍDUOS SÓLIDOS URBANOS (t./dia): Acima de 1000
+
+#### 3 DEFINIÇÃO DO ENQUADRAMENTO {#anexo1_ite3}
+
+**Anexo I, linha 8** {#anexo1_lin8} Para a concessão do licenciamento ambiental de biodigestores, considerar o tipo de licenciamento e de estudo ambiental conforme tabela abaixo:
+
+#### PORTE/MODALIDADE DE LICENCIAMENTO/ESTUDO AMBIENTAL (sem título no original) {#anexo1_tab5}
+
+- **Anexo I, Tabela 5, linha 1** {#anexo1_tab5_lin1} CLASSIFICAÇÃO: TIPO I | MICRO: Licenciado com o empreendimento principal (de acordo com o porte da atividade principal) | PEQUENO: Licenciado com o empreendimento principal (de acordo com o porte da atividade principal) | MEDIO: Licenciado com o empreendimento principal (de acordo com o porte da atividade principal) | GRANDE: Licenciado com o empreendimento principal (de acordo com o porte da atividade principal) | EXCEPCIONAL: Licenciado com o empreendimento principal (de acordo com o porte da atividade principal)
+- **Anexo I, Tabela 5, linha 2** {#anexo1_tab5_lin2} CLASSIFICAÇÃO: TIPO II | MICRO: DLAM | PEQUENO: DLAM | MEDIO: DLAM | GRANDE: LAC⁽⁶⁾ | EXCEPCIONAL: LAS/ PBCA⁽³⁾
+- **Anexo I, Tabela 5, linha 3** {#anexo1_tab5_lin3} CLASSIFICAÇÃO: TIPO III | MICRO: DLAM | PEQUENO: DLAM | MEDIO: DLAM | GRANDE: LAC⁽⁶⁾ | EXCEPCIONAL: LAS/PBCA⁽³⁾
+- **Anexo I, Tabela 5, linha 4** {#anexo1_tab5_lin4} CLASSIFICAÇÃO: TIPO IV (exclusivamente efluentes líquidos e resíduos sólidos de origem agropecuária) | MICRO: LAC⁽⁶⁾ | PEQUENO: LAS/PBCA⁽³⁾ | MEDIO: LP⁽⁶⁾; LI/PBCA⁽³⁾; LO | GRANDE: LP⁽⁶⁾; LI/PCA⁽⁴⁾; LO | EXCEPCIONAL: LP/RAP; LI/PCA⁽⁴⁾; LO
+- **Anexo I, Tabela 5, linha 5** {#anexo1_tab5_lin5} CLASSIFICAÇÃO: TIPO IV | MICRO: LAS/PBCA⁽³⁾ | PEQUENO: LP⁽⁶⁾; LI/PBCA⁽³⁾; LO | MEDIO: LP⁽⁶⁾; LI/PCA⁽⁴⁾; LO | GRANDE: LP/RAP⁽⁵⁾; LI/PCA⁽⁴⁾; LO | EXCEPCIONAL: LP/EIA-RIMA⁽¹⁾; LI/ PCA⁽⁴⁾ PBA⁽²⁾; LO
+
+**Anexo I, linha 9** {#anexo1_lin9} (1)EIA-RIMA – Estudo de Impacto Ambiental – Relatório de Impacto Ambiental. Termo de Referência a ser definido no requerimento da LP;
+
+**Anexo I, linha 10** {#anexo1_lin10} (2)PBA – Plano Básico Ambiental: a ser definido como condicionante da LP;
+
+**Anexo I, linha 11** {#anexo1_lin11} (3)PBCA – Plano Básico de Controle Ambiental (ANEXO XII);
+
+**Anexo I, linha 12** {#anexo1_lin12} (4)PCA – Plano de Controle Ambiental (ANEXO XIII);
+
+**Anexo I, linha 13** {#anexo1_lin13} (5)RAP – Relatório Ambiental Preliminar (ANEXO XIV).
+
+**Anexo I, linha 14** {#anexo1_lin14} (6)MCE – Memorial de Caracterização do Empreendimento (ANEXO II)
+
 ### ANEXO 2 {#anexo2}
 [[instrucao-normativa-iat-24-2025-anexo2|Texto e análise técnica do Anexo 2]]
 
+### ANEXO III {#anexo3}
+
+Modelo de certidão do Município quanto ao uso e ocupação do solo
+
+### ANEXO IV {#anexo4}
+
+Modelo de declaração da veracidade das informações prestadas
+
 ### ANEXO 5 {#anexo5}
 [[instrucao-normativa-iat-24-2025-anexo5|Texto e análise técnica do Anexo 5]]
+
+### ANEXO VI {#anexo6}
+
+Modelo de declaração de responsabilidade sobre a cedência de área para a distribuição de digestato para terceiros
+
+### ANEXO VII {#anexo7}
+
+Modelo de declaração do empreendedor pelo licenciamento por adesão e compromisso
+
+### ANEXO VIII {#anexo8}
+
+Modelo de declaração do responsável técnico pelo licenciamento por adesão e compromisso
 
 ### ANEXO 9 {#anexo9}
 [[instrucao-normativa-iat-24-2025-anexo9|Texto e análise técnica do Anexo 9]]
 
 ### ANEXO 10 {#anexo10}
 [[instrucao-normativa-iat-24-2025-anexo10|Texto e análise técnica do Anexo 10]]
+
+### ANEXO XI – CRITÉRIOS PARA UTILIZAÇÃO AGRÍCOLA DE DIGESTATO {#anexo11}
+
+**Anexo XI, linha 1** {#anexo11_lin1} Para a utilização agrícola do digestato, devem ser respeitados os valores máximos estabelecidos para os seguintes parâmetros:
+
+#### Valores máximos de parâmetros (sem título no original) {#anexo11_tab1}
+
+- **Anexo XI, Tabela 1, linha 1** {#anexo11_tab1_lin1} Parâmetros: Arsênio total | Unidade: mg.l⁻¹ | Valores Máximos: 0,03
+- **Anexo XI, Tabela 1, linha 2** {#anexo11_tab1_lin2} Parâmetros: Cádmio total | Unidade: mg.l⁻¹ | Valores Máximos: 0,01
+- **Anexo XI, Tabela 1, linha 3** {#anexo11_tab1_lin3} Parâmetros: Chumbo total | Unidade: mg.l⁻¹ | Valores Máximos: 0,033
+- **Anexo XI, Tabela 1, linha 4** {#anexo11_tab1_lin4} Parâmetros: Cromo Trivalente | Unidade: mg.l⁻¹ | Valores Máximos: 1,00
+- **Anexo XI, Tabela 1, linha 5** {#anexo11_tab1_lin5} Parâmetros: Cromo Hexavalente | Unidade: mg.l⁻¹ | Valores Máximos: 0,10
+- **Anexo XI, Tabela 1, linha 6** {#anexo11_tab1_lin6} Parâmetros: Mercúrio total | Unidade: mg.l⁻¹ | Valores Máximos: 0,002
+- **Anexo XI, Tabela 1, linha 7** {#anexo11_tab1_lin7} Parâmetros: Níquel total | Unidade: mg.l⁻¹ | Valores Máximos: 0,025
+- **Anexo XI, Tabela 1, linha 8** {#anexo11_tab1_lin8} Parâmetros: Selênio total | Unidade: mg.l⁻¹ | Valores Máximos: 0,05
+- **Anexo XI, Tabela 1, linha 9** {#anexo11_tab1_lin9} Parâmetros: Boro total | Unidade: mg.l⁻¹ | Valores Máximos: 0,75
+- **Anexo XI, Tabela 1, linha 10** {#anexo11_tab1_lin10} Parâmetros: Cobalto | Unidade: mg.l⁻¹ | Valores Máximos: 0,20
+- **Anexo XI, Tabela 1, linha 11** {#anexo11_tab1_lin11} Parâmetros: Ferro dissolvido | Unidade: mg.l⁻¹ | Valores Máximos: 5,00
+- **Anexo XI, Tabela 1, linha 12** {#anexo11_tab1_lin12} Parâmetros: Manganês dissolvido | Unidade: mg.l⁻¹ | Valores Máximos: 0,50
+- **Anexo XI, Tabela 1, linha 13** {#anexo11_tab1_lin13} Parâmetros: Molibdênio | Unidade: mg.l⁻¹ | Valores Máximos: 0,50
+- **Anexo XI, Tabela 1, linha 14** {#anexo11_tab1_lin14} Parâmetros: Bário total | Unidade: mg.l⁻¹ | Valores Máximos: 1,00
+- **Anexo XI, Tabela 1, linha 15** {#anexo11_tab1_lin15} Parâmetros: Coliformes Termotolerantes (*E. coli*) | Unidade: NMP/100 ml | Valores Máximos: 1.000
+- **Anexo XI, Tabela 1, linha 16** {#anexo11_tab1_lin16} Parâmetros: Ovos Viáveis de Helmintos | Unidade: Ovos.l⁻¹ | Valores Máximos: <1,0
+- **Anexo XI, Tabela 1, linha 17** {#anexo11_tab1_lin17} Parâmetros: *Salmonella sp.* | Unidade: — | Valores Máximos: AUSENTE
+
+**Anexo XI, linha 2** {#anexo11_lin2} (1) ST: Sólidos Totais
 
 ### ANEXO 12 {#anexo12}
 [[instrucao-normativa-iat-24-2025-anexo12|Texto e análise técnica do Anexo 12]]
@@ -639,3 +760,6 @@ conforme determina [[lei-estadual-16346-2009|Lei Estadual 16.346, de 18 de dezem
 
 - Rodapés institucionais, paginação e assinaturas eletrônicas foram omitidos.
 - A grafia e a redação do PDF foram preservadas; a estrutura foi normalizada para a marcação da base.
+
+
+- Recuperação dos anexos em 30/12/2026: PDF oficial da republicação de 12/11/2025 do IAT ([arquivo, pp. 61–65, 69–70, 78–81 e 88](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-11/instrucao_normativa_24-2025-lic_amb_de_biodigestores-23746821-0-republicacao.pdf#page=61), acesso em 30/12/2026), conferido com imagens das páginas. Anexo I, cinco tabelas sem numeração (4, 5, 5, 5 e 5 linhas de dados, respectivamente); as três etapas do licenciamento de Tipo IV na última tabela foram reunidas por célula, com ponto e vírgula como separador editorial; para Tipo I repetiu-se a célula mesclada. Mantidos literalmente os intervalos e as seis notas, inclusive “com a com a”, “Resolução”, e a referência (5) ausente na célula excepcional de Tipo IV exclusivamente agropecuário. Anexo XI, 17 parâmetros, uma nota (ST), unidades e limites conforme p. 88. Anexos III, IV, VI, VII e VIII são modelos, só os títulos conforme o padrão. O modelo VI, p. 79, contém exigência de firma reconhecida e texto final truncado no próprio PDF (“deve ser informa”), igualmente na [p. 128 do DIOE nº 12.029, 13/11/2025](https://www.dioe.pr.gov.br/portal/edicoes/download/16334/128); não completar por inferência. Corpo anterior mantido sem alterações; a lacuna a partir do inciso I do art. 39 é assunto distinto desta recuperação de anexos.
