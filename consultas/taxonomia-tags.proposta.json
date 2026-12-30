@@ -125,7 +125,38 @@
     "rlac": "renovacao-licenca-ambiental",
     "rlo": "renovacao-licenca-ambiental",
     "rlas": "renovacao-licenca-ambiental",
-    "biosseguranca": "biosseguridade"
+    "biosseguranca": "biosseguridade",
+    "recursos-hidricos": "recurso-hidrico",
+    "efluentes": "efluente",
+    "area-de-preservacao-permanente": "app",
+    "area-de-protecao-ambiental": "apa",
+    "cadastro-tecnico-federal": "ctf",
+    "cadastro-ambiental-rural": "car",
+    "classificacao-corpos-dagua": "classificacao-corpo-agua",
+    "conservacao-do-solo": "conservacao-solo",
+    "oleos-e-graxas": "oleos-graxas",
+    "padroes-de-lancamento": "padrao-lancamento",
+    "limite-de-emissao": "padrao-emissao",
+    "padrao-de-emissao": "padrao-emissao",
+    "lme": "padrao-emissao",
+    "plano-de-emergencia": "plano-atendimento-emergencia",
+    "produtos-perigosos": "produto-perigoso",
+    "pra": "programa-regularizacao-ambiental",
+    "programa-de-regularizacao-ambiental": "programa-regularizacao-ambiental",
+    "voc": "cov",
+    "qualidade-do-ar": "qualidade-ar",
+    "unidade-de-conservacao": "unidade-conservacao",
+    "terras-indigenas": "terra-indigena",
+    "povos-e-comunidades-tradicionais": "comunidade-tradicional",
+    "pfnm": "produto-florestal-nao-madeireiro",
+    "infracao": "infracao-ambiental",
+    "multa-ambiental": "multa",
+    "taxa-licenciamento": "taxa-ambiental",
+    "modalidade-licenciamento": "modalidade",
+    "outorga-direito": "outorga",
+    "autorizacao-supressao": "supressao-vegetacao",
+    "monitoramento-ambiental": "monitoramento",
+    "fds": "fispq"
   },
   "nos": [
     {
@@ -1466,13 +1497,6 @@
       "anotavel": true
     },
     {
-      "id": "fds",
-      "grupo": "atividade/equipamento-insumo",
-      "pai": null,
-      "status": "proposta-de-organizacao",
-      "anotavel": true
-    },
-    {
       "id": "fertilizante",
       "grupo": "atividade/equipamento-insumo",
       "pai": null,
@@ -2229,13 +2253,6 @@
       "anotavel": true
     },
     {
-      "id": "lme",
-      "grupo": "tecnico/parametro-monitoramento",
-      "pai": null,
-      "status": "proposta-de-organizacao",
-      "anotavel": true
-    },
-    {
       "id": "lodo",
       "grupo": "tema/residuo",
       "pai": null,
@@ -2677,13 +2694,6 @@
       "anotavel": true
     },
     {
-      "id": "outorga-direito",
-      "grupo": "tema/agua",
-      "pai": null,
-      "status": "proposta-de-organizacao",
-      "anotavel": true
-    },
-    {
       "id": "outorga-previa",
       "grupo": "tema/agua",
       "pai": null,
@@ -2903,13 +2913,6 @@
     {
       "id": "pev",
       "grupo": "tema/residuo",
-      "pai": null,
-      "status": "proposta-de-organizacao",
-      "anotavel": true
-    },
-    {
-      "id": "pfnm",
-      "grupo": "tema/flora-territorio",
       "pai": null,
       "status": "proposta-de-organizacao",
       "anotavel": true
@@ -3160,13 +3163,6 @@
       "anotavel": true
     },
     {
-      "id": "pra",
-      "grupo": "tema/flora-territorio",
-      "pai": null,
-      "status": "proposta-de-organizacao",
-      "anotavel": true
-    },
-    {
       "id": "prazo",
       "grupo": "instrumento/procedimento",
       "pai": null,
@@ -3209,8 +3205,22 @@
       "anotavel": true
     },
     {
+      "id": "produto-florestal-nao-madeireiro",
+      "grupo": "tema/flora-territorio",
+      "pai": null,
+      "status": "proposta-de-organizacao",
+      "anotavel": true
+    },
+    {
       "id": "produto-perigoso",
       "grupo": "atividade/equipamento-insumo",
+      "pai": null,
+      "status": "proposta-de-organizacao",
+      "anotavel": true
+    },
+    {
+      "id": "programa-regularizacao-ambiental",
+      "grupo": "tema/flora-territorio",
       "pai": null,
       "status": "proposta-de-organizacao",
       "anotavel": true
@@ -4351,13 +4361,6 @@
     },
     {
       "id": "vmp",
-      "grupo": "tecnico/parametro-monitoramento",
-      "pai": null,
-      "status": "proposta-de-organizacao",
-      "anotavel": true
-    },
-    {
-      "id": "voc",
       "grupo": "tecnico/parametro-monitoramento",
       "pai": null,
       "status": "proposta-de-organizacao",

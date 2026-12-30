@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-complementar-federal-101-2000]]", "[[lei-federal-10650-2003]]"]
-tags: []
+tags: [qualidade-ar, emissao-atmosferica, monitoramento, inventario-emissoes, fonte-fixa, iqar]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2024-05-02;14850"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2024/lei-14850-2024-05-02.md"
 titulo: "Lei nº 14.850 de 02/05/2024"

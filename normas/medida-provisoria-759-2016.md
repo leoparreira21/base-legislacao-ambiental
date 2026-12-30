@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-lei-federal-2398-1987]]", "[[decreto-lei-federal-9760-1946]]", "[[lei-complementar-federal-76-1993]]", "[[lei-federal-10406-2002]]", "[[lei-federal-11952-2009]]", "[[lei-federal-11977-2009]]", "[[lei-federal-12024-2009]]", "[[lei-federal-12512-2011]]", "[[lei-federal-12651-2012]]", "[[lei-federal-13001-2014]]", "[[lei-federal-13139-2015]]", "[[lei-federal-13240-2015]]", "[[lei-federal-5868-1972]]", "[[lei-federal-6015-1973]]", "[[lei-federal-6634-1979]]", "[[lei-federal-6766-1979]]", "[[lei-federal-8629-1993]]", "[[lei-federal-8666-1993]]", "[[lei-federal-9636-1998]]", "[[lei-federal-9985-2000]]", "[[medida-provisoria-2220-2001]]"]
-tags: []
+tags: [regularizacao-fundiaria, imovel-urbano, imovel-rural, assentamento, condominio]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2016-12-22;759"
 origem: "ctresb-leis 15eb09b618f federal/medidas-provisorias/2016/mpv-759-2016-12-22.md"
 titulo: "Medida Provisória nº 759 de 22/12/2016"

@@ -15,7 +15,7 @@ alterado_por: []
 revoga: ["[[instrucao-normativa-ibama-22-2013]]"]
 revogado_por: []
 cita: ["[[decreto-federal-6099-2007]]", "[[decreto-federal-6514-2008]]", "[[instrucao-normativa-ibama-10-2012]]", "[[instrucao-normativa-ibama-10-2015]]", "[[instrucao-normativa-ibama-21-2014]]", "[[lei-federal-12651-2012]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-237-1997]]"]
-tags: ["sinaflor", "dof", "produto-florestal", "cadastro-tecnico-federal", "fiscalizacao"]
+tags: [sinaflor, dof, produto-florestal, ctf, fiscalizacao]
 fonte: "Portal do Ibama (gov.br/ibama), PDF da Instrução Normativa nº 1/2017; conversão e conferência em 16/12/2026"
 publicacao: "Publicada no Diário Oficial da União (data e página não constam do PDF do portal do Ibama)"
 ---

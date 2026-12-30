@@ -19,7 +19,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-12130-2024]]", "[[lei-federal-9605-1998]]", "[[portaria-ibama-73-2025]]"]
-tags: [especie-exotica, fauna, pesca, unidade-conservacao, zona-amortecimento, educacao-ambiental, monitoramento-ambiental, medida-mitigadora]
+tags: [especie-exotica, fauna, pesca, unidade-conservacao, zona-amortecimento, educacao-ambiental, monitoramento, medida-mitigadora]
 fonte: "Edições certificadas da Imprensa Nacional, DOU nº 62 de 01/04/2026 e nº 64 de 06/04/2026. Texto da republicação."
 ---
 

@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-99556-1990]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9605-1998]]", "[[lei-federal-9985-2000]]"]
-tags: []
+tags: [cavidade-natural, licenciamento-ambiental, area-influencia, compensacao, medida-compensatoria, impacto-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2022-01-12;10935"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2022/dec-10935-2022-01-12.md"
 titulo: "Decreto nº 10.935 de 12/01/2022"

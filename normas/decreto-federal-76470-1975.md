@@ -14,7 +14,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: ["conservacao-do-solo", "programa-nacional"]
+tags: [conservacao-solo, programa-nacional]
 fonte: "Portal da Câmara dos Deputados, Legislação Informatizada, \"Publicação Original\" do Decreto nº 76.470/1975; conversão e conferência em 16/12/2026"
 data_publicacao: 1975-10-17
 publicacao: "Diário Oficial da União de 17/10/1975, Seção 1, pág. 13805 (Coleção de Leis do Brasil, 1975, pág. 138)"

@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[resolucao-cema-129-2023]]", "[[resolucao-cerh-9-2020]]"]
-tags: [agua-subterranea, area-contaminada, outorga, recursos-hidricos]
+tags: [agua-subterranea, area-contaminada, outorga, recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=7121); texto digitado no sistema, não é a publicação oficial"
 ---
 

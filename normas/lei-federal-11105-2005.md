@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-10165-2000]]", "[[lei-federal-10814-2003]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7802-1989]]", "[[lei-federal-8974-1995]]", "[[lei-federal-9434-1997]]", "[[medida-provisoria-2191-9-2001]]"]
-tags: []
+tags: [ogm, ctnbio, biosseguranca, liberacao-comercial]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2005-03-24;11105"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2005/lei-11105-2005-03-24.md"
 titulo: "Lei nº 11.105 de 24/03/2005"

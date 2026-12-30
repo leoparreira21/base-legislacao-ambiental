@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-9605-1998]]"]
-tags: []
+tags: [fauna, crime-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2025-06-16;15150"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2025/lei-15150-2025-06-16.md"
 titulo: "Lei nº 15.150 de 16/06/2025"

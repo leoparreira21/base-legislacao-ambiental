@@ -15,7 +15,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-11326-2006]]", "[[lei-federal-4771-1965]]", "[[lei-federal-6938-1981]]"]
-tags: ["agricultura-familiar", "app", "interesse-social", "povos-e-comunidades-tradicionais"]
+tags: [agricultura-familiar, app, interesse-social, comunidade-tradicional]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução; conversão e conferência em 16/12/2026"
 data_publicacao: 2010-05-27
 publicacao: "DOU nº 100, de 27/05/2010, pág. 53"

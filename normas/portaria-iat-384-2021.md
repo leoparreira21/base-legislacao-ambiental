@@ -17,7 +17,7 @@ alterado_por: []
 revoga: ["[[portaria-iat-382-2020]]"]
 revogado_por: []
 cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-4696-2016]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-20070-2019]]", "[[portaria-iat-382-2020]]"]
-tags: [recursos-hidricos, uso-insignificante]
+tags: [recurso-hidrico, uso-insignificante]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5082); texto digitado no sistema, não é a publicação oficial"
 ---
 

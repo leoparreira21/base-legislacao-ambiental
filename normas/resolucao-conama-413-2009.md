@@ -17,7 +17,7 @@ revoga: []
 revogado_por: ["[[resolucao-conama-517-2026]]"]
 anexos: "tipo 1 (modelo): 3; tipo 3: 1, 2; tipo 2 (arquivos próprios): 4, 5, 6, 7, 8"
 cita: ["[[decreto-federal-4895-2003]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9984-2000]]", "[[resolucao-conama-237-1997]]", "[[resolucao-conama-312-2002]]", "[[resolucao-conama-357-2005]]", "[[resolucao-conama-369-2006]]"]
-tags: ["licenciamento-ambiental", "aquicultura", "piscicultura", "parque-aquicola", "recursos-hidricos", "especie-exotica"]
+tags: [licenciamento-ambiental, aquicultura, piscicultura, parque-aquicola, recurso-hidrico, especie-exotica]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução (texto compilado com a Resolução 459/2013); conversão e conferência em 16/12/2026"
 data_publicacao: 2009-06-30
 publicacao: "DOU nº 122, de 30/06/2009, Seção 1, págs. 126 a 129"

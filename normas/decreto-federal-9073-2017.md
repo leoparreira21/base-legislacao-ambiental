@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [mudanca-climatica, gee]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2017-06-05;9073"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2017/dec-9073-2017-06-05.md"
 titulo: "Decreto nº 9.073 de 05/06/2017"

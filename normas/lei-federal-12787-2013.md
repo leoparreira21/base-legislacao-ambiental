@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-lei-federal-271-1967]]", "[[decreto-lei-federal-9760-1946]]", "[[lei-federal-10438-2002]]", "[[lei-federal-11326-2006]]", "[[lei-federal-11478-2007]]", "[[lei-federal-12188-2010]]", "[[lei-federal-4829-1965]]", "[[lei-federal-8171-1991]]", "[[lei-federal-9636-1998]]"]
-tags: []
+tags: [irrigacao, recurso-hidrico, outorga, licenciamento-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2013-01-11;12787"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2013/lei-12787-2013-01-11.md"
 titulo: "Lei nº 12.787 de 11/01/2013"

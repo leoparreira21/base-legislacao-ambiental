@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-2315-2000]]", "[[lei-estadual-12726-1999]]"]
-tags: [bacia-hidrografica, recursos-hidricos]
+tags: [bacia-hidrografica, recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1043); texto digitado no sistema, não é a publicação oficial"
 ---
 

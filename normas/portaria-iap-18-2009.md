@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]"]
-tags: []
+tags: [ilha-do-mel, comercio]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2139); texto digitado no sistema, não é a publicação oficial"
 ---
 

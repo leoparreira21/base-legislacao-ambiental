@@ -6,7 +6,7 @@ tipo_anexo: diretriz-estudo
 estudo: "Estudos ambientais, EIA e RIMA para atividades e empreendimentos com OGM e derivados"
 atividades: [ogm]
 modalidades: [licenciamento-ambiental]
-tags: [ogm, biosseguranca, licenciamento-ambiental, eia-rima]
+tags: [ogm, biosseguranca, licenciamento-ambiental, estudo-impacto-ambiental]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da Resolução CONAMA nº 305/2002; conversão e conferência em 16/12/2026"
 ---
 

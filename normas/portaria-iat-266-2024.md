@@ -18,7 +18,7 @@ alterado_por: []
 revoga: ["[[portaria-iat-70-2024]]"]
 revogado_por: ["[[portaria-iat-276-2024]]"]
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-5711-2024]]", "[[decreto-federal-6660-2008]]", "[[instrucao-normativa-ibama-21-2014]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-10406-2002]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6766-1979]]", "[[portaria-iap-46-2010]]", "[[portaria-iap-46-2015]]", "[[portaria-iat-70-2024]]", "[[resolucao-cema-107-2020]]", "[[resolucao-conama-2-1994]]", "[[resolucao-conama-369-2006]]", "[[resolucao-sedest-50-2022]]"]
-tags: [app, drenagem]
+tags: [app, sistema-drenagem]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=6400); texto digitado no sistema, não é a publicação oficial"
 ---
 

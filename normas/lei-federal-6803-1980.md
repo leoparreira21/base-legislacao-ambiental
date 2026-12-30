@@ -17,7 +17,7 @@ alterado_por: ["[[lei-federal-7804-1989]]"]
 revoga: []
 revogado_por: []
 cita: ["[[lei-complementar-federal-14-1973]]"]
-tags: []
+tags: [zoneamento, area-critica, industria]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1980-07-02;6803"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/1980/lei-6803-1980-07-02.md"
 titulo: "Lei nº 6.803 de 02/07/1980"

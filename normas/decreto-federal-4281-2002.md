@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-9795-1999]]"]
-tags: []
+tags: [educacao-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2002-06-25;4281"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2002/dec-4281-2002-06-25.md"
 titulo: "Decreto nº 4.281 de 25/06/2002"

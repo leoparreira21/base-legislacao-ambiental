@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-9605-1998]]"]
-tags: []
+tags: [fauna, apreensao, crime-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2014-12-08;13052"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2014/lei-13052-2014-12-08.md"
 titulo: "Lei nº 13.052 de 08/12/2014"

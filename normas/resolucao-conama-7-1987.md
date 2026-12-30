@@ -17,7 +17,7 @@ alterado_por: ["[[resolucao-conama-9-1988]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-6514-2008]]", "[[decreto-federal-88351-1983]]", "[[decreto-federal-89532-1984]]", "[[decreto-federal-99274-1990]]", "[[lei-federal-7730-1989]]", "[[lei-federal-7735-1989]]", "[[resolucao-conama-19-1996]]", "[[resolucao-conama-9-1988]]"]
-tags: ["amianto", "produtos-perigosos", "rotulagem"]
+tags: [amianto, produto-perigoso, rotulagem]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução; conversão e conferência em 16/12/2026"
 data_publicacao: 1987-10-22
 publicacao: "Publicada no DOU de 22 de outubro de 1987, Seção 1, págs. 17500-17501"

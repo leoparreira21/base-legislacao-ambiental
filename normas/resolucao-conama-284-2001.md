@@ -19,7 +19,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[portaria-mma-326-1994]]", "[[portaria-mma-499-2002]]", "[[resolucao-conama-1-1986]]", "[[resolucao-conama-237-1997]]"]
-tags: [irrigacao, licenciamento-ambiental, licenciamento-simplificado, outorga, recursos-hidricos]
+tags: [irrigacao, licenciamento-ambiental, licenciamento-monofasico, outorga, recurso-hidrico]
 fonte: "Coletânea oficial CONAMA, pp. 702–705; https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=282"
 ---
 

@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-9795-1999]]"]
-tags: []
+tags: [educacao-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2022-07-04;14393"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2022/lei-14393-2022-07-04.md"
 titulo: "Lei nº 14.393 de 04/07/2022"

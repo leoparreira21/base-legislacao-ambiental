@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-lei-federal-1437-1975]]", "[[decreto-lei-federal-1876-1981]]", "[[decreto-lei-federal-1942-1982]]", "[[decreto-lei-federal-2398-1987]]", "[[decreto-lei-federal-271-1967]]", "[[decreto-lei-federal-3365-1941]]", "[[decreto-lei-federal-70-1966]]", "[[decreto-lei-federal-9760-1946]]", "[[lei-complementar-federal-76-1993]]", "[[lei-federal-10257-2001]]", "[[lei-federal-10304-2001]]", "[[lei-federal-10406-2002]]", "[[lei-federal-11124-2005]]", "[[lei-federal-11483-2007]]", "[[lei-federal-11952-2009]]", "[[lei-federal-11977-2009]]", "[[lei-federal-12024-2009]]", "[[lei-federal-12512-2011]]", "[[lei-federal-12651-2012]]", "[[lei-federal-12712-2012]]", "[[lei-federal-13001-2014]]", "[[lei-federal-13105-2015]]", "[[lei-federal-13139-2015]]", "[[lei-federal-13140-2015]]", "[[lei-federal-13240-2015]]", "[[lei-federal-13288-2016]]", "[[lei-federal-13340-2016]]", "[[lei-federal-13347-2016]]", "[[lei-federal-4132-1962]]", "[[lei-federal-4504-1964]]", "[[lei-federal-5868-1972]]", "[[lei-federal-6015-1973]]", "[[lei-federal-6634-1979]]", "[[lei-federal-6766-1979]]", "[[lei-federal-7661-1988]]", "[[lei-federal-8036-1990]]", "[[lei-federal-8629-1993]]", "[[lei-federal-8666-1993]]", "[[lei-federal-9514-1997]]", "[[lei-federal-9636-1998]]", "[[lei-federal-9985-2000]]", "[[medida-provisoria-2220-2001]]", "[[medida-provisoria-759-2016]]"]
-tags: []
+tags: [regularizacao-fundiaria, imovel-urbano, imovel-rural, assentamento, condominio, parcelamento-solo]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2017-07-11;13465"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2017/lei-13465-2017-07-11.md"
 titulo: "Lei nº 13.465 de 11/07/2017"

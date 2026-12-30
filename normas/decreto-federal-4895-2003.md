@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-3725-2001]]", "[[decreto-federal-4670-2003]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9636-1998]]", "[[lei-federal-9984-2000]]"]
-tags: []
+tags: [aquicultura, dominio-uniao, outorga, recurso-hidrico, parque-aquicola, formas-jovens]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2003-11-25;4895"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2003/dec-4895-2003-11-25.md"
 titulo: "Decreto nº 4.895 de 25/11/2003"

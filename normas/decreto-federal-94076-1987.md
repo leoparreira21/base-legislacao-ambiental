@@ -14,7 +14,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-76470-1975]]"]
-tags: ["microbacias-hidrograficas", "conservacao-do-solo", "programa-nacional"]
+tags: [microbacias-hidrograficas, conservacao-solo, programa-nacional]
 fonte: "Portal da Câmara dos Deputados, Legislação Informatizada, \"Publicação Original\" do Decreto nº 94.076/1987; conversão e conferência em 16/12/2026"
 data_publicacao: 1987-03-06
 publicacao: "Diário Oficial da União de 06/03/1987, Seção 1, pág. 3159 (Coleção de Leis do Brasil, 1987, pág. 307)"

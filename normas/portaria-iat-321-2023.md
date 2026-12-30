@@ -18,7 +18,7 @@ alterado_por: []
 revoga: ["[[portaria-iat-169-2020]]"]
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-54-2023]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[portaria-iat-169-2020]]", "[[resolucao-conama-357-2005]]"]
-tags: [outorga, recursos-hidricos]
+tags: [outorga, recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5887); texto digitado no sistema, não é a publicação oficial"
 ---
 

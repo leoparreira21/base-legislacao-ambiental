@@ -6,7 +6,7 @@ tipo_anexo: diretriz-estudo
 estudo: "Estudo de Dispersão Atmosférica (EDA)"
 atividades: [resposta-derramamento-oleo-mar]
 modalidades: [pre-queima]
-tags: [queima-controlada, poluicao-por-oleo, oleo, qualidade-do-ar]
+tags: [queima-controlada, poluicao-por-oleo, oleo, qualidade-ar]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução; conversão e conferência em 16/12/2026"
 ---
 

@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-54-2023]]", "[[decreto-estadual-9957-2014]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-20070-2019]]"]
-tags: [outorga, recursos-hidricos]
+tags: [outorga, recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5850); texto digitado no sistema, não é a publicação oficial"
 ---
 

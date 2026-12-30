@@ -18,7 +18,7 @@ alterado_por: []
 revoga: ["[[portaria-iat-125-2022]]", "[[portaria-iat-226-2022]]"]
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9957-2014]]", "[[instrucao-normativa-iat-6-2023]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-20070-2019]]", "[[portaria-iat-125-2022]]", "[[portaria-iat-226-2022]]"]
-tags: [efluente, hidraulica, lancamento, manual-tecnico, modalidade, outorga, outorga-direito, outorga-previa, recursos-hidricos, validade]
+tags: [efluente, hidraulica, lancamento, manual-tecnico, modalidade, outorga, outorga-previa, recurso-hidrico, validade]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=7386); texto digitado no sistema, não é a publicação oficial"
 ---
 

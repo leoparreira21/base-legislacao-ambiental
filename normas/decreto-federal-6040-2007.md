@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [comunidade-tradicional]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2007-02-07;6040"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2007/dec-6040-2007-02-07.md"
 titulo: "Decreto nº 6.040 de 07/02/2007"

@@ -6,7 +6,7 @@ tipo_anexo: termo-referencia
 estudo: "Plano de Emergência"
 atividades: [tratamento-termico, incineracao]
 modalidades: [lo]
-tags: [plano-de-emergencia, tratamento-termico, incineracao, acidente-ambiental]
+tags: [plano-atendimento-emergencia, tratamento-termico, incineracao, acidente-ambiental]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução (compilação Resoluções do CONAMA); conversão e conferência em 16/12/2026"
 ---
 

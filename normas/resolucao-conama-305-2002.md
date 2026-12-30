@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-11105-2005]]", "[[lei-federal-6938-1981]]", "[[lei-federal-8974-1995]]", "[[lei-federal-9605-1998]]", "[[lei-federal-9784-1999]]", "[[resolucao-conama-1-1986]]", "[[resolucao-conama-237-1997]]"]
-tags: ["licenciamento-ambiental", "ogm", "biosseguranca", "eia-rima", "ctnbio", "liberacao-comercial"]
+tags: [licenciamento-ambiental, ogm, biosseguranca, estudo-impacto-ambiental, ctnbio, liberacao-comercial]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução (coletânea \"Resoluções do CONAMA\", com correlações do MMA); conversão e conferência em 16/12/2026"
 data_publicacao: 2002-07-04
 publicacao: "DOU nº 127, de 4/7/2002, Seção 1, págs. 81-82 (republicada; a versão original, DOU nº 119, de 24/6/2002, foi tornada sem efeito pela Portaria CONAMA/MMA nº 317, de 25/6/2002)"

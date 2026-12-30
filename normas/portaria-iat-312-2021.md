@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-estadual-6722-2004]]", "[[decreto-estadual-8299-2021]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[resolucao-cerh-9-2020]]"]
-tags: [efluente, outorga, recursos-hidricos]
+tags: [efluente, outorga, recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5006); texto digitado no sistema, não é a publicação oficial"
 ---
 

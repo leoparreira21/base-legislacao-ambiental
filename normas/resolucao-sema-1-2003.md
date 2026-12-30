@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-11-2003]]", "[[decreto-estadual-4514-2001]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-8485-1987]]"]
-tags: [recursos-hidricos]
+tags: [recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1530); texto digitado no sistema, não é a publicação oficial"
 ---
 

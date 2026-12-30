@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-complementar-federal-140-2011]]", "[[lei-federal-12334-2010]]", "[[lei-federal-12340-2010]]", "[[lei-federal-9605-1998]]"]
-tags: []
+tags: [fauna, defesa-civil, situacao-emergencia]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-03-11;15355"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2026/lei-15355-2026-03-11.md"
 titulo: "Lei nº 15.355 de 11/03/2026"

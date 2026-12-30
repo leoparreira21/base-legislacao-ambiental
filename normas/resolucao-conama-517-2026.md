@@ -19,7 +19,7 @@ alterado_por: []
 revoga: ["[[resolucao-conama-413-2009]]"]
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]", "[[decreto-federal-99274-1990]]", "[[resolucao-conama-413-2009]]", "[[decreto-federal-10576-2020]]"]
-tags: [aquicultura, dominio-uniao, especie-exotica, formas-jovens, lac, licenciamento-ambiental, licenciamento-bifasico, licenciamento-monofasico, licenciamento-trifasico, lor, monitoramento-ambiental, porte, potencial-poluidor, zona-costeira]
+tags: [aquicultura, dominio-uniao, especie-exotica, formas-jovens, lac, licenciamento-ambiental, licenciamento-bifasico, licenciamento-monofasico, licenciamento-trifasico, lor, monitoramento, porte, potencial-poluidor, zona-costeira]
 fonte: "PDF da impressão do Diário Oficial da União (Imprensa Nacional, 15 páginas), enviado por Leo; texto conferido com o PDF e tabelas dos Anexos lidas das imagens das páginas 5 a 15. O PDF diz: 'Este conteúdo não substitui o publicado na versão certificada'."
 ---
 

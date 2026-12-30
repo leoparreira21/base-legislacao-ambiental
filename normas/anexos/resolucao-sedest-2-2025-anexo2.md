@@ -7,7 +7,7 @@ tipo_anexo: termo-referencia
 estudo: Relatório de Caracterização de Emissões Evaporativas em Tanques
 atividades: [armazenamento-liquido-voc, tanque-armazenamento, posto-combustivel, industria-quimica, refinaria]
 modalidades: []
-tags: [emissao-evaporativa, tanque-armazenamento, voc]
+tags: [emissao-evaporativa, tanque-armazenamento, cov]
 fonte: PDF assinado da Resolução SEDEST nº 02/2025 (SEDEST), páginas 84 a 90
 ---
 

@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-9985-2000]]"]
-tags: []
+tags: [unidade-conservacao, vegetacao-nativa]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2005-02-18;239"
 origem: "ctresb-leis 15eb09b618f federal/medidas-provisorias/2005/mpv-239-2005-02-18.md"
 titulo: "Medida Provisória nº 239 de 18/02/2005"

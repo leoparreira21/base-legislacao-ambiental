@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-3358-2000]]", "[[decreto-federal-62934-1968]]", "[[decreto-federal-98812-1990]]", "[[decreto-lei-federal-227-1967]]", "[[lei-federal-12334-2010]]", "[[lei-federal-13575-2017]]", "[[lei-federal-6567-1978]]", "[[lei-federal-7805-1989]]", "[[lei-federal-8666-1993]]"]
-tags: []
+tags: [mineracao, direito-minerario, pesquisa-mineral, residuo-mineracao, rejeito]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2018-06-12;9406"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2018/dec-9406-2018-06-12.md"
 titulo: "Decreto nº 9.406 de 12/06/2018"

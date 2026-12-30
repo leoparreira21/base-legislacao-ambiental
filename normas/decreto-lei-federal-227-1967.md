@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-24642-1934]]", "[[lei-federal-12334-2010]]", "[[lei-federal-13575-2017]]", "[[lei-federal-7990-1989]]", "[[lei-federal-8001-1990]]", "[[lei-federal-8383-1991]]", "[[lei-federal-8876-1994]]", "[[lei-federal-94-1935]]", "[[lei-federal-9605-1998]]"]
-tags: []
+tags: [mineracao, direito-minerario, pesquisa-mineral, rejeito]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1967-02-28;227"
 origem: "ctresb-leis 15eb09b618f federal/decretos-lei/1967/del-227-1967-02-28.md"
 titulo: "Decreto-Lei nº 227 de 28/02/1967"

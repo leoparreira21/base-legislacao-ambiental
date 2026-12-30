@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-12340-2010]]", "[[lei-federal-12608-2012]]", "[[lei-federal-8429-1992]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9984-2000]]"]
-tags: []
+tags: [seguranca-barragem, reservatorio, rejeito, defesa-civil, mineracao, situacao-emergencia, plano-atendimento-emergencia]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2010-09-20;12334"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2010/lei-12334-2010-09-20.md"
 titulo: "Lei nº 12.334 de 20/09/2010"

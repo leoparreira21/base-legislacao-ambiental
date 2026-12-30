@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-12187-2009]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6938-1981]]", "[[lei-federal-8069-1990]]"]
-tags: []
+tags: [educacao-ambiental, area-verde]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-09-22;15512"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2026/lei-15512-2026-09-22.md"
 titulo: "Lei nº 15.512 de 22/09/2026"

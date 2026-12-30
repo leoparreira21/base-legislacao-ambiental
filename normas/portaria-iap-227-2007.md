@@ -16,7 +16,7 @@ alterado_por: []
 revoga: ["[[portaria-iap-187-2007]]"]
 revogado_por: []
 cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-77-2007]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-9985-2000]]", "[[portaria-iap-187-2007]]"]
-tags: [compensacao-ambiental, licenciamento-ambiental]
+tags: [compensacao, licenciamento-ambiental]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2027); texto digitado no sistema, não é a publicação oficial"
 ---
 

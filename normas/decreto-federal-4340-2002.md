@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-3834-2001]]", "[[lei-federal-8666-1993]]", "[[lei-federal-9790-1999]]", "[[lei-federal-9985-2000]]"]
-tags: []
+tags: [unidade-conservacao, plano-manejo, compensacao, zona-amortecimento, conselho-consultivo, reassentamento, termo-compromisso]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2002-08-22;4340"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2002/dec-4340-2002-08-22.md"
 titulo: "Decreto nº 4.340 de 22/08/2002"

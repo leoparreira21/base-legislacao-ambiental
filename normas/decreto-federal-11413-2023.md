@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-11044-2022]]", "[[lei-federal-12305-2010]]"]
-tags: []
+tags: [logistica-reversa, reciclagem, embalagem, residuo-solido, coleta-seletiva, triagem, destinacao-final, sinir]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2023-02-13;11413"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2023/dec-11413-2023-02-13.md"
 titulo: "Decreto nº 11.413 de 13/02/2023"

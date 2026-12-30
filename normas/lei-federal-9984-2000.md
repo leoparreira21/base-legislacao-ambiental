@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-11445-2007]]", "[[lei-federal-7990-1989]]", "[[lei-federal-8001-1990]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9648-1998]]", "[[lei-federal-9986-2000]]"]
-tags: []
+tags: [ana, recurso-hidrico, outorga, dominio-uniao, saneamento]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2000-07-17;9984"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2000/lei-9984-2000-07-17.md"
 titulo: "Lei nº 9.984 de 17/07/2000"

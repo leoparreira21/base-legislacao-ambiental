@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-9605-1998]]"]
-tags: []
+tags: [crime-ambiental, tinta]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2011-05-25;12408"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2011/lei-12408-2011-05-25.md"
 titulo: "Lei nº 12.408 de 25/05/2011"

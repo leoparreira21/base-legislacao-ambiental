@@ -200,7 +200,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Regularização ambiental de propriedades rurais no Paraná",
 "temas": {
-"pra": "",
+"programa-regularizacao-ambiental": "",
 "car": "",
 "reserva-legal": "",
 "app": "",
@@ -372,7 +372,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Revitalização do Rio Iguaçu",
 "temas": {
 "bacia-hidrografica": "",
-"recursos-hidricos": "",
+"recurso-hidrico": "",
 "revogado": "art2_cpt_inc1",
 "redacao-alterada": "art2_par1u"
 },
@@ -712,7 +712,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Comitê da Bacia do Paraná III",
 "temas": {
 "bacia-hidrografica": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 },
 "ambiental": true
 },
@@ -1213,7 +1213,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Comitê das Bacias do Alto Iguaçu e Alto Ribeira",
 "temas": {
 "bacia-hidrografica": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 },
 "ambiental": true
 },
@@ -1705,7 +1705,7 @@ window.CATALOGO_NORMAS = [
 "processo-administrativo": "",
 "infracao-ambiental": "",
 "sancao": "",
-"recursos-hidricos": "",
+"recurso-hidrico": "",
 "incluido": "anexo1_art6_par1u_inc19",
 "redacao-alterada": "anexo1_art10_cpt"
 },
@@ -1882,7 +1882,6 @@ window.CATALOGO_NORMAS = [
 "multa": "",
 "obra-emergencial": "",
 "outorga": "",
-"outorga-direito": "",
 "outorga-previa": "",
 "parecer-tecnico": "",
 "passivo-ambiental": "",
@@ -2025,7 +2024,6 @@ window.CATALOGO_NORMAS = [
 "manual-tecnico": "",
 "monitoramento": "",
 "outorga": "",
-"outorga-direito": "",
 "outorga-previa": "",
 "prazo": "",
 "recurso-hidrico": "",
@@ -2106,7 +2104,15 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Logística reversa de eletroeletrônicos domésticos",
-"temas": {},
+"temas": {
+"logistica-reversa": "",
+"eletroeletronico": "",
+"fabricante": "",
+"destinacao-final": "",
+"residuo-solido": "",
+"educacao-ambiental": "",
+"armazenamento-temporario": ""
+},
 "ambiental": true
 },
 {
@@ -2160,7 +2166,15 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Aquicultura em águas da União",
-"temas": {},
+"temas": {
+"aquicultura": "",
+"dominio-uniao": "",
+"outorga": "",
+"recurso-hidrico": "",
+"reservatorio": "",
+"parque-aquicola": "",
+"formas-jovens": ""
+},
 "ambiental": true
 },
 {
@@ -2200,7 +2214,14 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Proteção de cavidades naturais subterrâneas",
-"temas": {},
+"temas": {
+"cavidade-natural": "",
+"licenciamento-ambiental": "",
+"area-influencia": "",
+"compensacao": "",
+"medida-compensatoria": "",
+"impacto-ambiental": ""
+},
 "ambiental": true
 },
 {
@@ -2277,7 +2298,16 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Certificados de crédito de reciclagem e logística reversa",
-"temas": {},
+"temas": {
+"logistica-reversa": "",
+"reciclagem": "",
+"embalagem": "",
+"residuo-solido": "",
+"coleta-seletiva": "",
+"triagem": "",
+"destinacao-final": "",
+"sinir": ""
+},
 "ambiental": true
 },
 {
@@ -2293,7 +2323,12 @@ window.CATALOGO_NORMAS = [
 "Programa Pró-Catadoras e Pró-Catadores"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"catador": "",
+"reciclagem": "",
+"coleta-seletiva": "",
+"residuo-solido": ""
+},
 "ambiental": true
 },
 {
@@ -2425,7 +2460,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Demarcação de terras indígenas",
-"temas": {}
+"temas": {
+"terra-indigena": "",
+"demarcacao": "",
+"procedimento-administrativo": ""
+}
 },
 {
 "arquivo": "decreto-federal-1922-1996",
@@ -2438,7 +2477,12 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Reconhecimento de Reservas Particulares do Patrimônio Natural",
-"temas": {},
+"temas": {
+"rppn": "",
+"unidade-conservacao": "",
+"termo-compromisso": "",
+"averbacao": ""
+},
 "ambiental": true
 },
 {
@@ -2455,7 +2499,11 @@ window.CATALOGO_NORMAS = [
 "CDB"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"biodiversidade": "",
+"especie-ameacada": "",
+"especie-exotica": ""
+},
 "ambiental": true
 },
 {
@@ -2472,7 +2520,11 @@ window.CATALOGO_NORMAS = [
 "Convenção do Clima"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"mudanca-climatica": "",
+"gee": "",
+"inventario-emissoes": ""
+},
 "ambiental": true
 },
 {
@@ -2528,7 +2580,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Extração mineral por órgãos públicos para obras próprias",
-"temas": {},
+"temas": {
+"mineracao": "",
+"direito-minerario": "",
+"construcao-civil": ""
+},
 "ambiental": true
 },
 {
@@ -2557,7 +2613,14 @@ window.CATALOGO_NORMAS = [
 "Decreto da CITES"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"cites": "",
+"fauna": "",
+"flora": "",
+"especie-ameacada": "",
+"comercio": "",
+"transporte": ""
+},
 "ambiental": true
 },
 {
@@ -2585,7 +2648,17 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Regulamento de agrotóxicos",
-"temas": {},
+"temas": {
+"agrotoxico": "",
+"fiscalizacao": "",
+"embalagem": "",
+"posto-recebimento": "",
+"armazenamento": "",
+"transporte": "",
+"rotulagem": "",
+"destinacao-final": "",
+"laboratorio": ""
+},
 "ambiental": true
 },
 {
@@ -2599,7 +2672,9 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Regulamento da Política Nacional de Educação Ambiental",
-"temas": {},
+"temas": {
+"educacao-ambiental": ""
+},
 "ambiental": true
 },
 {
@@ -2615,7 +2690,12 @@ window.CATALOGO_NORMAS = [
 "Política Nacional da Biodiversidade"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"biodiversidade": "",
+"unidade-conservacao": "",
+"especie-ameacada": "",
+"especie-exotica": ""
+},
 "ambiental": true
 },
 {
@@ -2629,7 +2709,15 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Regulamento do Sistema Nacional de Unidades de Conservação",
-"temas": {},
+"temas": {
+"unidade-conservacao": "",
+"plano-manejo": "",
+"compensacao": "",
+"zona-amortecimento": "",
+"conselho-consultivo": "",
+"reassentamento": "",
+"termo-compromisso": ""
+},
 "ambiental": true
 },
 {
@@ -2670,7 +2758,14 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Aquicultura em águas da União",
-"temas": {},
+"temas": {
+"aquicultura": "",
+"dominio-uniao": "",
+"outorga": "",
+"recurso-hidrico": "",
+"parque-aquicola": "",
+"formas-jovens": ""
+},
 "ambiental": true
 },
 {
@@ -2698,6 +2793,12 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Gerenciamento costeiro e gestão da orla marítima",
 "temas": {
+"zona-costeira": "",
+"praia": "",
+"zoneamento": "",
+"plano-intervencao": "",
+"licenciamento-ambiental": "",
+"uso-solo": "",
 "colegiado estadual": "art2_cpt_inc1",
 "colegiado municipal": "art2_cpt_inc2",
 "conurbação": "art2_cpt_inc3",
@@ -2758,7 +2859,16 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Exploração florestal, reposição e transporte de produtos florestais",
-"temas": {},
+"temas": {
+"reposicao-florestal": "",
+"manejo-florestal": "",
+"supressao-vegetacao": "",
+"uso-alternativo-solo": "",
+"materia-prima-florestal": "",
+"plano-suprimento-sustentavel": "",
+"transporte-florestal": "",
+"carvao-vegetal": ""
+},
 "ambiental": true
 },
 {
@@ -2820,7 +2930,9 @@ window.CATALOGO_NORMAS = [
 "PNPCT"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"comunidade-tradicional": ""
+},
 "ambiental": true
 },
 {
@@ -2848,7 +2960,14 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Prevenção e controle do desmatamento na Amazônia",
-"temas": {},
+"temas": {
+"amazonia-legal": "",
+"supressao-vegetacao": "",
+"embargo": "",
+"fiscalizacao": "",
+"imovel-rural": "",
+"georreferenciamento": ""
+},
 "ambiental": true
 },
 {
@@ -2915,7 +3034,13 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Proteção de cavidades naturais subterrâneas",
-"temas": {},
+"temas": {
+"cavidade-natural": "",
+"licenciamento-ambiental": "",
+"area-influencia": "",
+"compensacao": "",
+"impacto-ambiental": ""
+},
 "ambiental": true
 },
 {
@@ -2929,7 +3054,16 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Regulamento da Lei da Mata Atlântica",
-"temas": {},
+"temas": {
+"mata-atlantica": "",
+"supressao-vegetacao": "",
+"vegetacao-nativa": "",
+"pousio": "",
+"reserva-legal": "",
+"app": "",
+"compensacao": "",
+"especie-ameacada": ""
+},
 "ambiental": true
 },
 {
@@ -2958,7 +3092,13 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Compensação ambiental em unidades de conservação",
-"temas": {},
+"temas": {
+"compensacao": "",
+"unidade-conservacao": "",
+"impacto-ambiental": "",
+"licenciamento-ambiental": "",
+"zona-amortecimento": ""
+},
 "ambiental": true
 },
 {
@@ -2975,6 +3115,11 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"regularizacao": "",
+"imovel-rural": "",
+"reserva-legal": "",
+"app": "",
+"car": "",
 "regularização ambiental": "art2_cpt_inc1",
 "adesão": "art2_cpt_inc2",
 "beneficiário": "art2_cpt_inc3",
@@ -3007,6 +3152,14 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Regulamento do saneamento básico",
 "temas": {
+"saneamento": "",
+"abastecimento": "",
+"esgotamento-sanitario": "",
+"residuo-solido-urbano": "",
+"sistema-drenagem": "",
+"plano-saneamento": "",
+"consorcio-publico": "",
+"efluente": "",
 "planejamento": "art2_cpt_inc1",
 "regulação": "art2_cpt_inc2",
 "fiscalização": "art2_cpt_inc3",
@@ -3091,7 +3244,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Prevenção e controle da poluição industrial",
-"temas": {},
+"temas": {
+"industria": "",
+"area-critica": "",
+"regiao-metropolitana": ""
+},
 "ambiental": true
 },
 {
@@ -3119,7 +3276,10 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Programa Nacional de Conservação dos Solos",
-"temas": {},
+"temas": {
+"conservacao-solo": "",
+"programa-nacional": ""
+},
 "ambiental": true
 },
 {
@@ -3159,7 +3319,9 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Contratações públicas sustentáveis",
-"temas": {},
+"temas": {
+"licitacao": ""
+},
 "ambiental": true
 },
 {
@@ -3186,7 +3348,16 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Cadastro Ambiental Rural e regularização ambiental",
-"temas": {},
+"temas": {
+"car": "",
+"sicar": "",
+"programa-regularizacao-ambiental": "",
+"app": "",
+"reserva-legal": "",
+"uso-restrito": "",
+"imovel-rural": "",
+"termo-compromisso": ""
+},
 "ambiental": true
 },
 {
@@ -3213,7 +3384,17 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Programa Mais Ambiente Brasil",
-"temas": {},
+"temas": {
+"programa-regularizacao-ambiental": "",
+"car": "",
+"sicar": "",
+"reserva-legal": "",
+"app": "",
+"termo-compromisso": "",
+"compensacao-reserva-legal": "",
+"imovel-rural": "",
+"passivo-ambiental": ""
+},
 "ambiental": true
 },
 {
@@ -3227,7 +3408,15 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Tipologias de licenciamento ambiental da União",
-"temas": {},
+"temas": {
+"licenciamento-federal": "",
+"licenciamento-ambiental": "",
+"tipologia": "",
+"porto": "",
+"petroleo": "",
+"gas-natural": "",
+"geracao-energia": ""
+},
 "ambiental": true
 },
 {
@@ -3268,7 +3457,12 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Transporte rodoviário de produtos perigosos",
-"temas": {},
+"temas": {
+"produto-perigoso": "",
+"transporte-produtos-perigosos": "",
+"transporte": "",
+"vistoria": ""
+},
 "ambiental": true
 },
 {
@@ -3298,7 +3492,10 @@ window.CATALOGO_NORMAS = [
 "Acordo de Paris"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"mudanca-climatica": "",
+"gee": ""
+},
 "ambiental": true
 },
 {
@@ -3366,7 +3563,13 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Conversão de multas ambientais",
-"temas": {},
+"temas": {
+"conversao-multa": "",
+"multa": "",
+"auto-infracao": "",
+"termo-compromisso": "",
+"processo-administrativo": ""
+},
 "ambiental": true
 },
 {
@@ -3393,7 +3596,13 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Regulamento do Código de Mineração",
-"temas": {},
+"temas": {
+"mineracao": "",
+"direito-minerario": "",
+"pesquisa-mineral": "",
+"residuo-mineracao": "",
+"rejeito": ""
+},
 "ambiental": true
 },
 {
@@ -3407,7 +3616,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Programa Nacional de Microbacias Hidrográficas",
-"temas": {},
+"temas": {
+"microbacias-hidrograficas": "",
+"conservacao-solo": "",
+"programa-nacional": ""
+},
 "ambiental": true
 },
 {
@@ -3436,7 +3649,9 @@ window.CATALOGO_NORMAS = [
 "Convenção de Minamata sobre Mercúrio"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"mercurio": ""
+},
 "ambiental": true
 },
 {
@@ -3491,7 +3706,12 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Recuperação de áreas degradadas pela mineração",
-"temas": {},
+"temas": {
+"mineracao": "",
+"plano-recuperacao-area-degradada": "",
+"area-degradada": "",
+"estudo-impacto-ambiental": ""
+},
 "ambiental": true
 },
 {
@@ -3505,7 +3725,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Permissão de lavra garimpeira",
-"temas": {},
+"temas": {
+"mineracao": "",
+"direito-minerario": "",
+"impacto-ambiental": ""
+},
 "ambiental": true
 },
 {
@@ -3529,7 +3753,7 @@ window.CATALOGO_NORMAS = [
 "licenca-operacao": "",
 "unidade-conservacao": "",
 "estacao-ecologica": "",
-"area-de-protecao-ambiental": "",
+"apa": "",
 "zona-amortecimento": "",
 "infracao-ambiental": "",
 "multa": "",
@@ -3554,6 +3778,10 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Proteção de cavidades naturais subterrâneas",
 "temas": {
+"cavidade-natural": "",
+"area-influencia": "",
+"estudo-impacto-ambiental": "",
+"impacto-ambiental": "",
 "patrimônio espeleológico": "art5_cpt_inc1",
 "áreas de potencial espeleológico": "art5_cpt_inc2",
 "atividades espeleológicas": "art5_cpt_inc3"
@@ -3638,7 +3866,10 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Controle da poluição industrial",
-"temas": {},
+"temas": {
+"industria": "",
+"area-critica": ""
+},
 "ambiental": true
 },
 {
@@ -3751,6 +3982,10 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"mineracao": "",
+"direito-minerario": "",
+"pesquisa-mineral": "",
+"rejeito": "",
 "revogado": "art5_cpt"
 },
 "ambiental": true
@@ -4547,7 +4782,7 @@ window.CATALOGO_NORMAS = [
 "divida-ativa": "",
 "eprotocolo": "",
 "infracao-ambiental": "",
-"multa-ambiental": "",
+"multa": "",
 "processo-administrativo": "",
 "sancao": ""
 }
@@ -5340,7 +5575,6 @@ window.CATALOGO_NORMAS = [
 "modalidade": "",
 "monitoramento": "",
 "outorga": "",
-"outorga-direito": "",
 "outorga-previa": "",
 "pca": "",
 "pma": "",
@@ -5769,7 +6003,6 @@ window.CATALOGO_NORMAS = [
 "municipio": "",
 "oleos-graxas": "",
 "outorga": "",
-"outorga-direito": "",
 "padrao-emissao": "",
 "padrao-lancamento": "",
 "pase": "",
@@ -6093,7 +6326,6 @@ window.CATALOGO_NORMAS = [
 "encerramento": "",
 "fabricante": "",
 "fauna": "",
-"fds": "",
 "fispq": "",
 "geologia": "",
 "impermeabilizacao": "",
@@ -6124,7 +6356,6 @@ window.CATALOGO_NORMAS = [
 "mtr": "",
 "oleos-graxas": "",
 "outorga": "",
-"outorga-direito": "",
 "outorga-previa": "",
 "padrao-emissao": "",
 "padrao-lancamento": "",
@@ -8103,7 +8334,6 @@ window.CATALOGO_NORMAS = [
 "mtr": "",
 "oleo-soja": "",
 "outorga": "",
-"outorga-direito": "",
 "outorga-previa": "",
 "padrao-emissao": "",
 "padrao-lancamento": "",
@@ -8328,7 +8558,6 @@ window.CATALOGO_NORMAS = [
 "lor": "",
 "licenca-previa": "",
 "outorga": "",
-"outorga-direito": "",
 "outorga-previa": "",
 "poco": "",
 "prazo": "",
@@ -8352,7 +8581,13 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Restrição de acesso ao Documento de Origem Florestal",
-"temas": {}
+"temas": {
+"sinaflor": "",
+"dof": "",
+"produto-florestal": "",
+"ctf": "",
+"fiscalizacao": ""
+}
 },
 {
 "arquivo": "instrucao-normativa-ibama-10-2026",
@@ -8372,7 +8607,7 @@ window.CATALOGO_NORMAS = [
 "unidade-conservacao": "",
 "zona-amortecimento": "",
 "educacao-ambiental": "",
-"monitoramento-ambiental": "",
+"monitoramento": "",
 "medida-mitigadora": "",
 "arpão, arbalete e espingada de mergulho e afins": "art2_cpt_inc1",
 "conabio": "art2_cpt_inc2",
@@ -8580,6 +8815,15 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Controle da origem de produtos florestais",
 "temas": {
+"sinaflor": "",
+"dof": "",
+"produto-florestal": "",
+"car": "",
+"autorizacao-florestal": "",
+"reposicao-florestal": "",
+"plano-recuperacao-area-degradada": "",
+"industria-madeira": "",
+"glossario-produto-madeira": "",
 "incluido": "art20-a_cpt",
 "redacao-alterada": "art31_cpt",
 "revogado": "art32_cpt_inc1_alig"
@@ -8624,7 +8868,12 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Autorização para transporte interestadual de produtos perigosos",
-"temas": {}
+"temas": {
+"produto-perigoso": "",
+"transporte-produtos-perigosos": "",
+"ctf": "",
+"autorizacao-ambiental": ""
+}
 },
 {
 "arquivo": "instrucao-normativa-ibama-6-2009",
@@ -8637,7 +8886,12 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Supressão de vegetação em empreendimentos licenciados pelo Ibama",
-"temas": {}
+"temas": {
+"supressao-vegetacao": "",
+"licenciamento-federal": "",
+"materia-prima-florestal": "",
+"licenciamento-ambiental": ""
+}
 },
 {
 "arquivo": "instrucao-normativa-ibama-8-2011",
@@ -8651,6 +8905,11 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Compensação ambiental no Ibama",
 "temas": {
+"compensacao": "",
+"licenciamento-ambiental": "",
+"unidade-conservacao": "",
+"licenciamento-federal": "",
+"estudo-impacto-ambiental": "",
 "redacao-alterada": "art9_par1"
 }
 },
@@ -8665,7 +8924,13 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Procedimentos do SICAR e do CAR",
-"temas": {},
+"temas": {
+"car": "",
+"sicar": "",
+"reserva-legal": "",
+"app": "",
+"programa-regularizacao-ambiental": ""
+},
 "ambiental": true
 },
 {
@@ -8679,7 +8944,13 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Segurança da informação do SICAR",
-"temas": {},
+"temas": {
+"car": "",
+"sicar": "",
+"sistema-informacao-ambiental": "",
+"informacao-pessoal": "",
+"transparencia": ""
+},
 "ambiental": true
 },
 {
@@ -9084,7 +9355,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Criação da SEMA e do IAP",
 "temas": {
 "licenciamento-ambiental": "",
-"monitoramento-ambiental": "",
+"monitoramento": "",
 "unidade-conservacao": "",
 "agrotoxico": "",
 "fiscalizacao": "",
@@ -9232,7 +9503,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Reorganização da SEMA e do IAP",
 "temas": {
 "agrotoxico": "",
-"monitoramento-ambiental": "",
+"monitoramento": "",
 "recurso-hidrico": "",
 "unidade-conservacao": "",
 "fiscalizacao": "",
@@ -9791,7 +10062,7 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
-"pra": "",
+"programa-regularizacao-ambiental": "",
 "car": "",
 "reserva-legal": "",
 "app": "",
@@ -10543,7 +10814,12 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Contratos de gestão com agências de água",
-"temas": {},
+"temas": {
+"recurso-hidrico": "",
+"bacia-hidrografica": "",
+"ana": "",
+"cobranca-uso-agua": ""
+},
 "ambiental": true
 },
 {
@@ -10620,6 +10896,10 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"ogm": "",
+"ctnbio": "",
+"biosseguranca": "",
+"liberacao-comercial": "",
 "organismo": "art3_cpt_inc1",
 "ácido desoxirribonucléico - adn, ácido ribonucléico - arn": "art3_cpt_inc2",
 "moléculas de adn/arn recombinante": "art3_cpt_inc3",
@@ -10707,6 +10987,10 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"florestas-publicas": "",
+"concessao-florestal": "",
+"manejo-florestal": "",
+"licitacao": "",
 "florestas públicas": "art3_cpt_inc1",
 "recursos florestais": "art3_cpt_inc2",
 "produtos florestais": "art3_cpt_inc3",
@@ -10908,7 +11192,7 @@ window.CATALOGO_NORMAS = [
 "manancial": "",
 "microrregiao": "",
 "municipio": "",
-"outorga-direito": "",
+"outorga": "",
 "padrao-lancamento": "",
 "parcelamento-solo": "",
 "plano-diretor": "",
@@ -10972,7 +11256,13 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Transgênicos em unidades de conservação",
-"temas": {},
+"temas": {
+"ogm": "",
+"unidade-conservacao": "",
+"zona-amortecimento": "",
+"apa": "",
+"plano-manejo": ""
+},
 "ambiental": true
 },
 {
@@ -11031,7 +11321,10 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Criação do Instituto Chico Mendes",
-"temas": {},
+"temas": {
+"unidade-conservacao": "",
+"compensacao": ""
+},
 "ambiental": true
 },
 {
@@ -11063,6 +11356,9 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Exposição humana a campos eletromagnéticos",
 "temas": {
+"eletromagnetico": "",
+"energia-eletrica": "",
+"linha-transmissao": "",
 "área crítica": "art3_cpt_inc1",
 "campos elétricos e magnéticos": "art3_cpt_inc2",
 "campos eletromagnéticos": "art3_cpt_inc3",
@@ -11244,6 +11540,8 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"mudanca-climatica": "",
+"gee": "",
 "revogado": "art9_cpt"
 },
 "ambiental": true
@@ -11385,6 +11683,13 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"seguranca-barragem": "",
+"reservatorio": "",
+"rejeito": "",
+"defesa-civil": "",
+"mineracao": "",
+"situacao-emergencia": "",
+"plano-atendimento-emergencia": "",
 "barragem": "art2_cpt_inc1",
 "reservatório": "art2_cpt_inc2",
 "segurança de barragem": "art2_cpt_inc3",
@@ -11498,7 +11803,10 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Grafite e venda de tinta em aerossol",
-"temas": {},
+"temas": {
+"crime-ambiental": "",
+"tinta": ""
+},
 "ambiental": true
 },
 {
@@ -11558,6 +11866,10 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"incentivo": "",
+"unidade-conservacao": "",
+"assentamento": "",
+"comunidade-tradicional": "",
 "revogado": "art4_cpt_inc1"
 },
 "ambiental": true
@@ -11693,7 +12005,7 @@ window.CATALOGO_NORMAS = [
 "plano-suprimento-sustentavel": "",
 "pnma": "",
 "pousio": "",
-"pra": "",
+"programa-regularizacao-ambiental": "",
 "plano-recuperacao-area-degradada": "",
 "redacao-alterada": "art3_cpt_inc12",
 "regularizacao-fundiaria": "",
@@ -11776,10 +12088,12 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Controle da fauna perto de aeródromos",
 "temas": {
+"fauna": "",
+"aeroporto": "art2_cpt_inc4",
+"manejo-fauna": "",
 "abate": "art2_cpt_inc1",
 "aeródromo": "art2_cpt_inc2",
 "aeródromo militar": "art2_cpt_inc3",
-"aeroporto": "art2_cpt_inc4",
 "área de segurança aeroportuária - asa": "art2_cpt_inc5",
 "atividade atrativa de fauna": "art2_cpt_inc6",
 "atividade com potencial atrativo de fauna": "art2_cpt_inc7",
@@ -11814,7 +12128,12 @@ window.CATALOGO_NORMAS = [
 "Política Nacional de Irrigação"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"irrigacao": "",
+"recurso-hidrico": "",
+"outorga": "",
+"licenciamento-ambiental": ""
+},
 "ambiental": true
 },
 {
@@ -11973,7 +12292,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Bem-estar de animais apreendidos",
-"temas": {},
+"temas": {
+"fauna": "",
+"apreensao": "",
+"crime-ambiental": ""
+},
 "ambiental": true
 },
 {
@@ -12239,7 +12562,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Medição individualizada de água em condomínios",
-"temas": {},
+"temas": {
+"abastecimento": "",
+"condominio": "",
+"saneamento": ""
+},
 "ambiental": true
 },
 {
@@ -12269,6 +12596,12 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"regularizacao-fundiaria": "",
+"imovel-urbano": "",
+"imovel-rural": "",
+"assentamento": "",
+"condominio": "",
+"parcelamento-solo": "",
 "núcleo urbano": "art11_cpt_inc1",
 "núcleo urbano informal": "art11_cpt_inc2",
 "núcleo urbano informal consolidado": "art11_cpt_inc3",
@@ -12442,7 +12775,16 @@ window.CATALOGO_NORMAS = [
 "Novo Marco Legal do Saneamento"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"saneamento": "",
+"abastecimento": "",
+"esgotamento-sanitario": "",
+"residuo-solido-urbano": "",
+"sistema-drenagem": "",
+"plano-saneamento": "",
+"ana": "",
+"disposicao-final": ""
+},
 "ambiental": true
 },
 {
@@ -12677,7 +13019,9 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Campanha Junho Verde",
-"temas": {},
+"temas": {
+"educacao-ambiental": ""
+},
 "ambiental": true
 },
 {
@@ -12799,6 +13143,12 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"qualidade-ar": "",
+"emissao-atmosferica": "",
+"monitoramento": "",
+"inventario-emissoes": "",
+"fonte-fixa": "",
+"iqar": "",
 "gestão da qualidade do ar": "art2_cpt_inc1",
 "padrão de qualidade do ar": "art2_cpt_inc2",
 "poluente atmosférico": "art2_cpt_inc3",
@@ -12831,7 +13181,9 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Planos de adaptação à mudança do clima",
-"temas": {},
+"temas": {
+"mudanca-climatica": ""
+},
 "ambiental": true
 },
 {
@@ -12848,6 +13200,12 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"queima-controlada": "",
+"incendio-florestal": "",
+"corpo-bombeiros": "",
+"terra-indigena": "",
+"unidade-conservacao": "",
+"vegetacao-nativa": "",
 "incêndio florestal": "art2_cpt_inc1",
 "queima controlada": "art2_cpt_inc2",
 "queima prescrita": "art2_cpt_inc3",
@@ -12875,11 +13233,14 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Inventário Nacional de Substâncias Químicas",
 "temas": {
+"substancia-perigosa": "",
+"avaliacao-risco": "",
+"fabricante": "art2_cpt_inc5",
+"fiscalizacao": "",
 "adquirente de mercadoria importada": "art2_cpt_inc1",
 "artigo": "art2_cpt_inc2",
 "encomendante de mercadoria importada": "art2_cpt_inc3",
 "estudos inéditos no brasil": "art2_cpt_inc4",
-"fabricante": "art2_cpt_inc5",
 "importador": "art2_cpt_inc6",
 "importador direto": "art2_cpt_inc7",
 "impureza": "art2_cpt_inc8",
@@ -12911,6 +13272,9 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"gee": "",
+"mudanca-climatica": "",
+"monitoramento": "",
 "atividade": "art2_cpt_inc1",
 "cancelamento": "art2_cpt_inc2",
 "certificado de redução ou remoção verificada de emissões (crve)": "art2_cpt_inc3",
@@ -12961,8 +13325,13 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
-"biofábrica": "art2_cpt_inc1",
 "bioinsumo": "art2_cpt_inc2",
+"uso-proprio": "",
+"agropecuaria": "",
+"fiscalizacao": "",
+"comercializacao": "",
+"uso-agricola": "",
+"biofábrica": "art2_cpt_inc1",
 "bioinsumo de uso pecuário": "art2_cpt_inc3",
 "bioinsumo de uso aquícola": "art2_cpt_inc4",
 "bioinsumo com uso aprovado para a agricultura orgânica": "art2_cpt_inc5",
@@ -12991,7 +13360,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Recursos emergenciais para drenagem urbana",
-"temas": {},
+"temas": {
+"sistema-drenagem": "",
+"saneamento": "",
+"situacao-emergencia": ""
+},
 "ambiental": true
 },
 {
@@ -13005,7 +13378,10 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Proibição de tatuagem e piercing em animais",
-"temas": {},
+"temas": {
+"fauna": "",
+"crime-ambiental": ""
+},
 "ambiental": true
 },
 {
@@ -13105,7 +13481,7 @@ window.CATALOGO_NORMAS = [
 "pca": "",
 "porte": "",
 "potencial-poluidor": "",
-"pra": "",
+"programa-regularizacao-ambiental": "",
 "prazo": "",
 "prioridade": "",
 "processo-administrativo": "",
@@ -13191,7 +13567,11 @@ window.CATALOGO_NORMAS = [
 "Amar"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"fauna": "",
+"defesa-civil": "",
+"situacao-emergencia": ""
+},
 "ambiental": true
 },
 {
@@ -13297,7 +13677,10 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Direito da criança e do adolescente à natureza",
-"temas": {},
+"temas": {
+"educacao-ambiental": "",
+"area-verde": ""
+},
 "ambiental": true
 },
 {
@@ -13503,6 +13886,9 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"fauna": "",
+"defeso": "",
+"crime-ambiental": "",
 "revogado": "art5_cpt"
 },
 "ambiental": true
@@ -13856,7 +14242,11 @@ window.CATALOGO_NORMAS = [
 "Lei de Zoneamento Industrial"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"zoneamento": "",
+"area-critica": "",
+"industria": ""
+},
 "ambiental": true
 },
 {
@@ -13916,7 +14306,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Estações Ecológicas e Áreas de Proteção Ambiental",
-"temas": {},
+"temas": {
+"estacao-ecologica": "",
+"apa": "",
+"unidade-conservacao": ""
+},
 "ambiental": true
 },
 {
@@ -14029,7 +14423,10 @@ window.CATALOGO_NORMAS = [
 "Lei da Ação Civil Pública"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"dano-ambiental": "",
+"ministerio-publico": ""
+},
 "ambiental": true
 },
 {
@@ -14090,7 +14487,12 @@ window.CATALOGO_NORMAS = [
 "PNGC"
 ],
 "nota": "",
-"temas": {},
+"temas": {
+"zona-costeira": "",
+"praia": "",
+"zoneamento": "",
+"uso-solo": ""
+},
 "ambiental": true
 },
 {
@@ -14161,6 +14563,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Fundo Nacional do Meio Ambiente",
 "temas": {
+"fundo-ambiental": "",
 "revogado": "art2_par1u"
 },
 "ambiental": true
@@ -14194,7 +14597,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Faixas de preservação e reserva legal no antigo Código Florestal",
-"temas": {},
+"temas": {
+"reserva-legal": "",
+"app": "",
+"reposicao-florestal": ""
+},
 "ambiental": true
 },
 {
@@ -14256,7 +14663,7 @@ window.CATALOGO_NORMAS = [
 "divida-ativa": "",
 "multa": "",
 "parcelamento-solo": "",
-"taxa-licenciamento": ""
+"taxa-ambiental": ""
 },
 "ambiental": true
 },
@@ -14888,7 +15295,6 @@ window.CATALOGO_NORMAS = [
 "multa": "",
 "municipio": "",
 "outorga": "",
-"outorga-direito": "",
 "plano-recursos-hidricos": "",
 "poco": "",
 "prazo": "",
@@ -15257,6 +15663,12 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {
+"poluicao-por-oleo": "",
+"porto": "",
+"petroleo": "",
+"plataforma-petroleo": "",
+"plano-atendimento-emergencia": "",
+"lancamento": "",
 "marpol 73/78": "art2_cpt_inc1",
 "clc/69": "art2_cpt_inc2",
 "oprc/90": "art2_cpt_inc3",
@@ -15325,6 +15737,11 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Criação da Agência Nacional de Águas e Saneamento Básico",
 "temas": {
+"ana": "",
+"recurso-hidrico": "",
+"outorga": "",
+"dominio-uniao": "",
+"saneamento": "",
 "revogado": "art4_par2"
 },
 "ambiental": true
@@ -15499,7 +15916,10 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Limitação administrativa provisória para criar unidades de conservação",
-"temas": {},
+"temas": {
+"unidade-conservacao": "",
+"vegetacao-nativa": ""
+},
 "ambiental": true
 },
 {
@@ -15604,7 +16024,13 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Regularização fundiária rural e urbana",
-"temas": {},
+"temas": {
+"regularizacao-fundiaria": "",
+"imovel-urbano": "",
+"imovel-rural": "",
+"assentamento": "",
+"condominio": ""
+},
 "ambiental": true
 },
 {
@@ -16393,7 +16819,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Dispensa de outorga para lançamento de águas pluviais",
 "temas": {
 "outorga": "",
-"recursos-hidricos": "",
+"recurso-hidrico": "",
 "dispensa": ""
 }
 },
@@ -16408,7 +16834,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Comitê de Compensação Ambiental Federal",
-"temas": {},
+"temas": {
+"compensacao": "",
+"unidade-conservacao": "",
+"licenciamento-federal": ""
+},
 "ambiental": true
 },
 {
@@ -17196,7 +17626,9 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Proibição de fogos de artifício na Ilha do Mel",
-"temas": {}
+"temas": {
+"ilha-do-mel": ""
+}
 },
 {
 "arquivo": "portaria-iap-130-2019",
@@ -17222,7 +17654,9 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Delegação de decisões na Ilha do Mel",
-"temas": {}
+"temas": {
+"ilha-do-mel": ""
+}
 },
 {
 "arquivo": "portaria-iap-133-2009",
@@ -18317,7 +18751,10 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Comércio e serviços na Ilha do Mel",
-"temas": {}
+"temas": {
+"ilha-do-mel": "",
+"comercio": ""
+}
 },
 {
 "arquivo": "portaria-iap-180-2002",
@@ -18454,7 +18891,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "",
 "temas": {
-"compensacao-ambiental": "",
+"compensacao": "",
 "licenciamento-ambiental": ""
 }
 },
@@ -19322,7 +19759,9 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Materiais de construção na Ilha do Mel",
-"temas": {}
+"temas": {
+"ilha-do-mel": ""
+}
 },
 {
 "arquivo": "portaria-iap-212-2004",
@@ -19716,7 +20155,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Medidas compensatórias por impactos ambientais",
 "temas": {
-"compensacao-ambiental": "",
+"compensacao": "",
 "licenciamento-ambiental": ""
 }
 },
@@ -22627,7 +23066,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Controle do porco-feral no Parque Estadual de Vila Velha",
 "temas": {
-"especie-exotica-invasora": "",
+"especie-exotica": "",
 "fauna": ""
 }
 },
@@ -22697,7 +23136,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos em Cafelândia e região",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -23043,7 +23482,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Requerimento de outorga pelo SIGARH",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -23208,7 +23647,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos no Ribeirão Hong Kong",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -23224,7 +23663,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos no Córrego Pinhalzinho Segundo",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -23239,7 +23678,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Prazo de adesão ao Programa de Regularização Ambiental",
 "temas": {
-"pra": "",
+"programa-regularizacao-ambiental": "",
 "sicar": ""
 }
 },
@@ -23301,7 +23740,7 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "captacao": "",
 "pesca": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -23316,7 +23755,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Análise de termos de compromisso não cumpridos",
 "temas": {
-"recursos-hidricos": "",
+"recurso-hidrico": "",
 "termo-compromisso": ""
 }
 },
@@ -23333,7 +23772,7 @@ window.CATALOGO_NORMAS = [
 "nota": "",
 "temas": {
 "pesca": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -23388,7 +23827,9 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Fornecimento de informações e certidões",
-"temas": {}
+"temas": {
+"certidao": ""
+}
 },
 {
 "arquivo": "portaria-iat-168-2020",
@@ -23403,7 +23844,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos no Córrego Acero",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -23419,7 +23860,7 @@ window.CATALOGO_NORMAS = [
 "nota": "",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -23463,7 +23904,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Escassez hídrica na bacia do Miringuava",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -23500,7 +23941,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Proibição da pesca durante a estiagem",
 "temas": {
 "pesca": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -23531,7 +23972,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Supressão de plantas exóticas para controle do greening",
 "temas": {
 "app": "",
-"especie-exotica-invasora": "",
+"especie-exotica": "",
 "reserva-legal": ""
 }
 },
@@ -23859,7 +24300,7 @@ window.CATALOGO_NORMAS = [
 "nota": "",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -23976,7 +24417,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos no Rio Pioneiro",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24058,7 +24499,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos no Rio Isolina",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24185,7 +24626,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos no Córrego Três Angicos",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24216,7 +24657,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos no Rio Vinte e Três",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24232,7 +24673,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos no Rio Passa Dois",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24280,7 +24721,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos no Rio da Divisa",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24328,7 +24769,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos no Arroio Jaguarandi",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24344,7 +24785,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Área crítica de recursos hídricos no Rio Açu",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24391,7 +24832,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Cultivo e controle da dispersão de Pinus",
 "temas": {
-"especie-exotica-invasora": "",
+"especie-exotica": "",
 "silvicultura": ""
 }
 },
@@ -24407,7 +24848,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Controle de gramíneas exóticas invasoras",
 "temas": {
-"especie-exotica-invasora": ""
+"especie-exotica": ""
 }
 },
 {
@@ -24422,7 +24863,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Plantio de frutíferas, ornamentais e acácia-negra",
 "temas": {
-"especie-exotica-invasora": ""
+"especie-exotica": ""
 }
 },
 {
@@ -24488,7 +24929,7 @@ window.CATALOGO_NORMAS = [
 "nota": "",
 "temas": {
 "app": "",
-"drenagem": "",
+"sistema-drenagem": "",
 "drenagem de água pluvial": "art2_cpt_inc1",
 "área de preservação permanente - app": "art2_cpt_inc2",
 "dissipadores de energia": "art2_cpt_inc3",
@@ -24553,7 +24994,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Seleção de municípios para recursos do FEMA",
 "temas": {
-"recursos-hidricos": "",
+"recurso-hidrico": "",
 "saneamento": ""
 }
 },
@@ -24596,7 +25037,7 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "auto-infracao": "",
 "fiscalizacao": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24646,7 +25087,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Manual Técnico de Outorgas",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24680,7 +25121,7 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "condicionante": "",
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24759,7 +25200,7 @@ window.CATALOGO_NORMAS = [
 "agua-subterranea": "",
 "area-contaminada": "",
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24868,7 +25309,7 @@ window.CATALOGO_NORMAS = [
 "nota": "EIA/RIMA para ampliação de aterros sanitários",
 "temas": {
 "aterro-sanitario": "",
-"eia-rima": "",
+"estudo-impacto-ambiental": "",
 "residuo-solido-urbano": ""
 }
 },
@@ -24947,7 +25388,7 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "efluente": "",
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24964,7 +25405,7 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "efluente": "",
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -24993,7 +25434,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Enquadramento transitório do Rio Ligeiro",
 "temas": {
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -25009,7 +25450,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Proibição de pesca e uso da água na Represa do Capivari",
 "temas": {
 "pesca": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -25169,7 +25610,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Valoração de impactos ambientais não mitigáveis",
 "temas": {
-"compensacao-ambiental": "",
+"compensacao": "",
 "licenciamento-ambiental": ""
 }
 },
@@ -25242,7 +25683,7 @@ window.CATALOGO_NORMAS = [
 "interesse-social": "",
 "manejo-florestal": "",
 "mata-atlantica": "",
-"pfnm": "",
+"produto-florestal-nao-madeireiro": "",
 "prazo": "",
 "prorrogacao": "",
 "reposicao-florestal": "",
@@ -25266,7 +25707,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Análise de outorga na sub-bacia do Rio Azul",
 "temas": {
 "outorga": "",
-"recursos-hidricos": "",
+"recurso-hidrico": "",
 "coeficiente c": "art2_cpt_inc1"
 }
 },
@@ -25488,7 +25929,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Avaliação de documentos da gestão hídrica",
 "temas": {
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -25520,7 +25961,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Validade das declarações de uso insignificante",
 "temas": {
-"recursos-hidricos": "",
+"recurso-hidrico": "",
 "uso-insignificante": ""
 }
 },
@@ -25786,9 +26227,8 @@ window.CATALOGO_NORMAS = [
 "manual-tecnico": "",
 "modalidade": "",
 "outorga": "",
-"outorga-direito": "",
 "outorga-previa": "",
-"recursos-hidricos": "",
+"recurso-hidrico": "",
 "validade": ""
 }
 },
@@ -26359,7 +26799,7 @@ window.CATALOGO_NORMAS = [
 "licenca-instalacao": "",
 "licenca-operacao": "",
 "licenca-previa": "",
-"modalidade-licenciamento": "",
+"modalidade": "",
 "porte": "",
 "potencial-poluidor": "",
 "prazo": "",
@@ -26515,7 +26955,7 @@ window.CATALOGO_NORMAS = [
 "avaliacao-risco": "",
 "averbacao": "",
 "estudo-ambiental": "",
-"infracao": "",
+"infracao-ambiental": "",
 "laboratorio": "",
 "monitoramento": "art2_cpt_inc36",
 "mudanca-uso": "",
@@ -26753,7 +27193,7 @@ window.CATALOGO_NORMAS = [
 "estacao-de-tratamento": "",
 "laboratorio": "",
 "orgao-gestor": "",
-"padrao-de-emissao": "",
+"padrao-emissao": "",
 "porte": "",
 "prazo": "",
 "substituicao": "",
@@ -27792,9 +28232,9 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "irrigacao": "",
 "licenciamento-ambiental": "",
-"licenciamento-simplificado": "",
+"licenciamento-monofasico": "",
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -27936,7 +28376,14 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Licenciamento de organismos geneticamente modificados",
-"temas": {}
+"temas": {
+"licenciamento-ambiental": "",
+"ogm": "",
+"biosseguranca": "",
+"estudo-impacto-ambiental": "",
+"ctnbio": "",
+"liberacao-comercial": ""
+}
 },
 {
 "arquivo": "resolucao-conama-306-2002",
@@ -28504,7 +28951,7 @@ window.CATALOGO_NORMAS = [
 "industria-quimica": "",
 "lenha": "",
 "licenca-instalacao": "",
-"lme": "",
+"padrao-emissao": "",
 "material-particulado": "",
 "metodo-analise": "",
 "minerais-nao-metalicos": "",
@@ -28577,12 +29024,18 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Descarte de água de produção em plataformas de petróleo",
 "temas": {
+"plataforma-petroleo": "",
+"petroleo-gas": "",
+"agua-produzida": "",
+"efluente": "",
+"oleos-graxas": "",
+"zona-de-mistura": "",
+"monitoramento": "art2_cpt_inc6",
 "água de processo ou de produção ou água produzida": "art2_cpt_inc1",
 "área ecologicamente sensível": "art2_cpt_inc2",
 "condições de descarte": "art2_cpt_inc3",
 "descarte contínuo": "art2_cpt_inc4",
 "ensaios ecotoxicológicos": "art2_cpt_inc5",
-"monitoramento": "art2_cpt_inc6",
 "padrão de emissão": "art2_cpt_inc7",
 "plataforma": "art2_cpt_inc8",
 "zona de mistura": "art2_cpt_inc9"
@@ -28655,7 +29108,11 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Padrões de lançamento de efluentes",
-"temas": {}
+"temas": {
+"efluente": "",
+"padrao-lancamento": "",
+"classificacao-corpo-agua": ""
+}
 },
 {
 "arquivo": "resolucao-conama-398-2008",
@@ -28669,6 +29126,14 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Plano de emergência para poluição por óleo",
 "temas": {
+"plano-atendimento-emergencia": "",
+"poluicao-por-oleo": "",
+"oleo": "",
+"acidente-ambiental": "",
+"porto": "",
+"plataforma-petroleo": "",
+"petroleo": "",
+"licenciamento-ambiental": "",
 "ações suplementares": "art2_cpt_inc1",
 "áreas ecologicamente sensíveis": "art2_cpt_inc2",
 "autoridade portuária": "art2_cpt_inc3",
@@ -28835,7 +29300,7 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "cana-de-acucar": "",
 "queima-controlada": "",
-"eia-rima": ""
+"estudo-impacto-ambiental": ""
 }
 },
 {
@@ -28905,6 +29370,12 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Licenciamento de aquicultura",
 "temas": {
+"licenciamento-ambiental": "",
+"aquicultura": "",
+"piscicultura": "",
+"parque-aquicola": "",
+"recurso-hidrico": "",
+"especie-exotica": "",
 "incluido": "art6_par5",
 "redacao-alterada": "art10_cpt_inc2"
 }
@@ -29086,7 +29557,12 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Agricultura familiar consolidada em APP",
-"temas": {}
+"temas": {
+"agricultura-familiar": "",
+"app": "",
+"interesse-social": "",
+"comunidade-tradicional": ""
+}
 },
 {
 "arquivo": "resolucao-conama-426-2010",
@@ -29207,6 +29683,11 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Novas fases de emissão de motociclos e ciclomotores",
 "temas": {
+"emissao-atmosferica": "",
+"fonte-movel": "",
+"padrao-emissao": "",
+"fabricante": "",
+"ensaio": "",
 "redacao-alterada": "art11_par1"
 }
 },
@@ -29254,7 +29735,21 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Emissão de poluentes por fontes fixas antigas",
-"temas": {}
+"temas": {
+"emissao-atmosferica": "",
+"fonte-fixa": "",
+"padrao-emissao": "",
+"caldeira": "",
+"turbina-gas": "",
+"refinaria": "",
+"papel-celulose": "",
+"chumbo": "",
+"vidro": "",
+"cimento": "",
+"fertilizante": "",
+"siderurgia": "",
+"monitoramento": ""
+}
 },
 {
 "arquivo": "resolucao-conama-447-2011",
@@ -29374,6 +29869,10 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Licenciamento de energia eólica em terra",
 "temas": {
+"geracao-energia": "",
+"licenciamento-ambiental": "",
+"licenciamento-monofasico": "",
+"estudo-impacto-ambiental": "",
 "empreendimento eólico": "art2_cpt_inc1",
 "microgerador eólico": "art2_cpt_inc2",
 "sistemas associados": "art2_cpt_inc3"
@@ -29421,7 +29920,13 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Controle de organismos e contaminantes em corpos hídricos",
-"temas": {}
+"temas": {
+"corpo-hidrico": "",
+"recurso-hidrico": "",
+"autorizacao-ambiental": "",
+"cianobacteria": "",
+"controle-de-organismos": ""
+}
 },
 {
 "arquivo": "resolucao-conama-470-2015",
@@ -29530,6 +30035,13 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Queima controlada de óleo no mar",
 "temas": {
+"queima-controlada": "",
+"poluicao-por-oleo": "",
+"oleo": "",
+"acidente-ambiental": "",
+"petroleo": "",
+"zona-costeira": "",
+"qualidade-ar": "",
 "ação de resposta": "art2_cpt_inc1",
 "áreas ambientalmente sensíveis": "art2_cpt_inc2",
 "árvore de decisão": "art2_cpt_inc3",
@@ -29900,7 +30412,7 @@ window.CATALOGO_NORMAS = [
 "licenciamento-monofasico": "",
 "licenciamento-trifasico": "",
 "lor": "",
-"monitoramento-ambiental": "",
+"monitoramento": "",
 "porte": "",
 "potencial-poluidor": "",
 "zona-costeira": ""
@@ -30058,6 +30570,9 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Uso de amianto no Brasil",
 "temas": {
+"amianto": "",
+"produto-perigoso": "",
+"rotulagem": "",
 "redacao-alterada": "art6_cpt"
 }
 },
@@ -30072,7 +30587,12 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Emissão de poluentes por combustão em fontes fixas",
-"temas": {}
+"temas": {
+"qualidade-ar": "",
+"emissao-atmosferica": "",
+"fonte-fixa": "",
+"pronar": ""
+}
 },
 {
 "arquivo": "resolucao-conama-8-1991",
@@ -30308,7 +30828,7 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "sicar": "",
 "car": "",
-"pra": "",
+"programa-regularizacao-ambiental": "",
 "reserva-legal": "",
 "regularizacao": ""
 }
@@ -30620,7 +31140,7 @@ window.CATALOGO_NORMAS = [
 "averbacao": "",
 "car": "",
 "imovel-urbano": "",
-"pra": "",
+"programa-regularizacao-ambiental": "",
 "redacao-alterada": "art4_cpt",
 "reserva-legal": "",
 "termo-compromisso": "",
@@ -30790,7 +31310,7 @@ window.CATALOGO_NORMAS = [
 "tratamento-residuo": "",
 "turbina": "",
 "vidro": "",
-"voc": "",
+"cov": "",
 "xisto": "",
 "aglomerado populacional": "art2_cpt_inc1",
 "área superficial total": "art2_cpt_inc2",
@@ -31103,7 +31623,6 @@ window.CATALOGO_NORMAS = [
 "modalidade": "",
 "oleos-graxas": "",
 "outorga": "",
-"outorga-direito": "",
 "outorga-previa": "",
 "padrao-lancamento": "",
 "patio-caminhao": "",
@@ -31164,7 +31683,7 @@ window.CATALOGO_NORMAS = [
 "car": "",
 "compensacao-reserva-legal": "",
 "cra": "",
-"pra": "",
+"programa-regularizacao-ambiental": "",
 "prazo": "",
 "redacao-alterada": "art7_cpt",
 "reserva-legal": "",
@@ -31266,7 +31785,6 @@ window.CATALOGO_NORMAS = [
 "maricultura": "",
 "materiais-sedimentaveis": "",
 "outorga": "",
-"outorga-direito": "",
 "outorga-previa": "",
 "padrao-lancamento": "",
 "pca": "",
@@ -31524,7 +32042,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Avaliação de contratos e convênios da SEMA",
 "temas": {
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -31601,7 +32119,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Conselho de Chefias da SEMA",
 "temas": {
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -31679,7 +32197,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Indicadores ambientais por bacia hidrográfica",
 "temas": {
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -31911,7 +32429,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Gestão de bacias hidrográficas",
 "temas": {
 "bacia-hidrografica": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {
@@ -31969,7 +32487,7 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Doação de tubos de concreto aos municípios",
 "temas": {
-"drenagem": ""
+"sistema-drenagem": ""
 }
 },
 {
@@ -32033,7 +32551,7 @@ window.CATALOGO_NORMAS = [
 "nota": "Acompanhamento do Proágua Nacional",
 "temas": {
 "bacia-hidrografica": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {

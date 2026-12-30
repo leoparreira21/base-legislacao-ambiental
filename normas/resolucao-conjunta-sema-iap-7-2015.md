@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-16-2015]]", "[[decreto-estadual-85-2015]]", "[[decreto-estadual-8680-2013]]", "[[decreto-federal-7830-2012]]", "[[decreto-federal-8235-2014]]", "[[lei-estadual-10006-1992]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-8485-1987]]", "[[lei-federal-12651-2012]]"]
-tags: [sicar, car, pra, reserva-legal, regularizacao]
+tags: [sicar, car, programa-regularizacao-ambiental, reserva-legal, regularizacao]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=152055), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 

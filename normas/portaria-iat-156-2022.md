@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-10700-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-4696-2016]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]"]
-tags: [recursos-hidricos, termo-compromisso]
+tags: [recurso-hidrico, termo-compromisso]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5256); texto digitado no sistema, não é a publicação oficial"
 ---
 

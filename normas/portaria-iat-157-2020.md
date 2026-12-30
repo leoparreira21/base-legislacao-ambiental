@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: ["[[portaria-iat-177-2020]]"]
 cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4626-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-11959-2009]]", "[[lei-federal-7679-1988]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-135-2018]]", "[[portaria-iat-177-2020]]"]
-tags: [pesca, recursos-hidricos]
+tags: [pesca, recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4455); texto digitado no sistema, não é a publicação oficial"
 ---
 

@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-4514-2001]]", "[[decreto-estadual-6358-2006]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-8485-1987]]"]
-tags: [bacia-hidrografica, recursos-hidricos]
+tags: [bacia-hidrografica, recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=1355); texto digitado no sistema, não é a publicação oficial"
 ---
 

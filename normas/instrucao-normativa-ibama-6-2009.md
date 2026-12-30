@@ -15,7 +15,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-6099-2007]]", "[[decreto-federal-6514-2008]]", "[[decreto-federal-6686-2008]]", "[[lei-federal-9605-1998]]"]
-tags: ["supressao-vegetacao", "licenciamento-federal", "materia-prima-florestal", "licenciamento-ambiental", "autorizacao-supressao"]
+tags: [supressao-vegetacao, licenciamento-federal, materia-prima-florestal, licenciamento-ambiental]
 fonte: "Portal do Ibama (gov.br/ibama), reprodução em PDF das págs. 82-83 da Seção 1 do DOU nº 67, de 08/04/2009; conversão e conferência em 16/12/2026"
 data_publicacao: 2009-04-08
 publicacao: "Diário Oficial da União nº 67, de 08/04/2009, Seção 1, págs. 82-83"

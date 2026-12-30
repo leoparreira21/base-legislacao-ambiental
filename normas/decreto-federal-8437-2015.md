@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-complementar-federal-140-2011]]"]
-tags: []
+tags: [licenciamento-federal, licenciamento-ambiental, tipologia, porto, petroleo, gas-natural, geracao-energia]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2015-04-22;8437"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2015/dec-8437-2015-04-22.md"
 titulo: "Decreto nº 8.437 de 22/04/2015"

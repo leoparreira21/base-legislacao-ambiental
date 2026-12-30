@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]"]
-tags: []
+tags: [mineracao, plano-recuperacao-area-degradada, area-degradada, estudo-impacto-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1989-04-10;97632"
 origem: "ctresb-leis 15eb09b618f federal/decretos/1989/dec-97632-1989-04-10.md"
 titulo: "Decreto nº 97.632 de 10/04/1989"

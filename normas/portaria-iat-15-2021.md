@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-12651-2012]]", "[[lei-federal-4771-1965]]", "[[resolucao-sedest-18-2020]]"]
-tags: [pra, sicar]
+tags: [programa-regularizacao-ambiental, sicar]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4736); texto digitado no sistema, não é a publicação oficial"
 ---
 

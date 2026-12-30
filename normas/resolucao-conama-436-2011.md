@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[resolucao-conama-382-2006]]", "[[resolucao-conama-5-1989]]"]
-tags: ["emissao-atmosferica", "fonte-fixa", "limite-de-emissao", "caldeira", "turbina-gas", "refinaria", "papel-celulose", "chumbo", "vidro", "cimento", "fertilizante", "siderurgia", "monitoramento"]
+tags: [emissao-atmosferica, fonte-fixa, padrao-emissao, caldeira, turbina-gas, refinaria, papel-celulose, chumbo, vidro, cimento, fertilizante, siderurgia, monitoramento]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução; conversão e conferência em 16/12/2026"
 data_publicacao: 2011-12-26
 publicacao: "DOU nº 247, de 26/12/2011"

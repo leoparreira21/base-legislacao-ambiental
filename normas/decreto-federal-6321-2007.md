@@ -16,7 +16,7 @@ alterado_por: ["[[decreto-federal-6514-2008]]"]
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [amazonia-legal, supressao-vegetacao, embargo, fiscalizacao, imovel-rural, georreferenciamento]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2007-12-21;6321"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2007/dec-6321-2007-12-21.md"
 titulo: "Decreto nº 6.321 de 21/12/2007"

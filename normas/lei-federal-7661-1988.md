@@ -17,7 +17,7 @@ alterado_por: ["[[lei-federal-15190-2025]]"]
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]"]
-tags: []
+tags: [zona-costeira, praia, zoneamento, uso-solo]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1988-05-16;7661"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/1988/lei-7661-1988-05-16.md"
 titulo: "Lei nº 7.661 de 16/05/1988"

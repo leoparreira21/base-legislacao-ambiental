@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [industria, area-critica, regiao-metropolitana]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1975-10-03;76389"
 origem: "ctresb-leis 15eb09b618f federal/decretos/1975/dec-76389-1975-10-03.md"
 titulo: "Decreto nº 76.389 de 03/10/1975"

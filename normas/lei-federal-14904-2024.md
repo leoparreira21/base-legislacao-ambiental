@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-12114-2009]]", "[[lei-federal-12187-2009]]", "[[lei-federal-12608-2012]]"]
-tags: []
+tags: [mudanca-climatica]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2024-06-27;14904"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2024/lei-14904-2024-06-27.md"
 titulo: "Lei nº 14.904 de 27/06/2024"

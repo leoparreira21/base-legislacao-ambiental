@@ -20,7 +20,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-8680-2013]]", "[[decreto-federal-23793-1934]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-12945-2000]]", "[[lei-estadual-17134-2012]]", "[[lei-estadual-18189-2014]]", "[[lei-federal-11977-2009]]", "[[lei-federal-12651-2012]]", "[[lei-federal-4771-1965]]", "[[lei-federal-5868-1972]]", "[[lei-federal-6766-1979]]", "[[lei-federal-7803-1989]]", "[[lei-federal-9985-2000]]", "[[medida-provisoria-1956-50-2000]]", "[[medida-provisoria-2166-67-2001]]"]
-tags: [pra, car, reserva-legal, app, termo-compromisso, regularizacao, area-rural-consolidada, imovel-rural, vegetacao-nativa, utilidade-publica, interesse-social, supressao-vegetacao, modulo-fiscal]
+tags: [programa-regularizacao-ambiental, car, reserva-legal, app, termo-compromisso, regularizacao, area-rural-consolidada, imovel-rural, vegetacao-nativa, utilidade-publica, interesse-social, supressao-vegetacao, modulo-fiscal]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=132558), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 

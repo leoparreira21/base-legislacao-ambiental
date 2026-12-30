@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-2652-1998]]", "[[decreto-federal-9073-2017]]", "[[decreto-lei-federal-73-1966]]", "[[lei-complementar-federal-140-2011]]", "[[lei-federal-10406-2002]]", "[[lei-federal-11107-2005]]", "[[lei-federal-12114-2009]]", "[[lei-federal-12187-2009]]", "[[lei-federal-12651-2012]]", "[[lei-federal-12810-2013]]", "[[lei-federal-13848-2019]]", "[[lei-federal-13874-2019]]", "[[lei-federal-14129-2021]]", "[[lei-federal-6015-1973]]", "[[lei-federal-6385-1976]]", "[[lei-federal-6404-1976]]", "[[lei-federal-9430-1996]]", "[[lei-federal-9784-1999]]", "[[lei-federal-9985-2000]]"]
-tags: []
+tags: [gee, mudanca-climatica, monitoramento]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2024-12-11;15042"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2024/lei-15042-2024-12-11.md"
 titulo: "Lei nº 15.042 de 11/12/2024"

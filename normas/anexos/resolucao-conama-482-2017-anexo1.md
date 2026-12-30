@@ -6,7 +6,7 @@ tipo_anexo: diretriz-estudo
 estudo: "Informações técnicas sobre a queima controlada no PEI ou PA"
 atividades: [resposta-derramamento-oleo-mar]
 modalidades: [plano-de-emergencia-individual, plano-de-area]
-tags: [queima-controlada, poluicao-por-oleo, oleo, plano-de-emergencia]
+tags: [queima-controlada, poluicao-por-oleo, oleo, plano-atendimento-emergencia]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução; conversão e conferência em 16/12/2026"
 ---
 

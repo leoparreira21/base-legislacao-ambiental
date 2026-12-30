@@ -15,7 +15,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9966-2000]]", "[[resolucao-conama-357-2005]]"]
-tags: ["plataforma-petroleo", "petroleo-gas", "agua-produzida", "efluente", "oleos-e-graxas", "zona-de-mistura", "monitoramento"]
+tags: [plataforma-petroleo, petroleo-gas, agua-produzida, efluente, oleos-graxas, zona-de-mistura, monitoramento]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução (coletânea \"Resoluções do CONAMA\", com correlações do MMA); conversão e conferência em 16/12/2026"
 data_publicacao: 2007-08-09
 publicacao: "DOU nº 153, de 9/8/2007, Seção 1, págs. 72-73 (retificada no DOU nº 157, de 15/8/2007, pág. 104)"

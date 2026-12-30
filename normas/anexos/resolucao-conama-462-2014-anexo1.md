@@ -6,7 +6,7 @@ tipo_anexo: termo-referencia
 estudo: "Estudo de Impacto Ambiental – EIA e RIMA de empreendimento eólico"
 atividades: [energia-eolica]
 modalidades: [lp]
-tags: [energia-eolica, licenciamento-ambiental, eia-rima]
+tags: [geracao-energia, licenciamento-ambiental, estudo-impacto-ambiental]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da Resolução CONAMA nº 462/2014; conversão e conferência em 16/12/2026"
 ---
 

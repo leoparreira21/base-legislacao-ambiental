@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-76623-1975]]", "[[decreto-federal-92446-1986]]", "[[lei-federal-7735-1989]]", "[[lei-federal-9605-1998]]"]
-tags: []
+tags: [cites, fauna, flora, especie-ameacada, comercio, transporte]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2000-09-21;3607"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2000/dec-3607-2000-09-21.md"
 titulo: "Decreto nº 3.607 de 21/09/2000"

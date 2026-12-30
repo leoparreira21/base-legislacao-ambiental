@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-lei-federal-9760-1946]]", "[[lei-federal-11428-2006]]", "[[lei-federal-4771-1965]]"]
-tags: []
+tags: [mata-atlantica, supressao-vegetacao, vegetacao-nativa, pousio, reserva-legal, app, compensacao, especie-ameacada]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2008-11-21;6660"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2008/dec-6660-2008-11-21.md"
 titulo: "Decreto nº 6.660 de 21/11/2008"

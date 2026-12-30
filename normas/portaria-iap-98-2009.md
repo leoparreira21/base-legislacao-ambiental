@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-77-2007]]", "[[lei-estadual-10066-1992]]", "[[lei-federal-5197-1967]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-95-2007]]"]
-tags: [especie-exotica-invasora, fauna]
+tags: [especie-exotica, fauna]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=2214); texto digitado no sistema, não é a publicação oficial"
 ---
 

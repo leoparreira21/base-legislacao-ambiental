@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [cavidade-natural, licenciamento-ambiental, area-influencia, compensacao, impacto-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2008-11-07;6640"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2008/dec-6640-2008-11-07.md"
 titulo: "Decreto nº 6.640 de 07/11/2008"

@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-5711-2024]]", "[[decreto-estadual-7150-2024]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-20929-2021]]"]
-tags: [compensacao-ambiental, licenciamento-ambiental]
+tags: [compensacao, licenciamento-ambiental]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=6474); texto digitado no sistema, não é a publicação oficial"
 ---
 

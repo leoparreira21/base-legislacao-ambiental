@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4626-2020]]", "[[decreto-estadual-4696-2016]]", "[[decreto-estadual-8924-2013]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[resolucao-cerh-9-2020]]"]
-tags: [outorga, recursos-hidricos]
+tags: [outorga, recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4860); texto digitado no sistema, não é a publicação oficial"
 ---
 

@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-5357-1967]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7347-1985]]", "[[lei-federal-8078-1990]]", "[[lei-federal-9605-1998]]"]
-tags: []
+tags: [poluicao-por-oleo, porto, petroleo, plataforma-petroleo, plano-atendimento-emergencia, lancamento]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2000-04-28;9966"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2000/lei-9966-2000-04-28.md"
 titulo: "Lei nº 9.966 de 28/04/2000"

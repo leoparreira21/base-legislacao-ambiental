@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [regularizacao, imovel-rural, reserva-legal, app, car]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2009-12-10;7029"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2009/dec-7029-2009-12-10.md"
 titulo: "Decreto nº 7.029 de 10/12/2009"

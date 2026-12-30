@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-7878-2010]]", "[[decreto-estadual-9957-2014]]", "[[lei-estadual-12726-1999]]"]
-tags: [outorga, recursos-hidricos, dispensa]
+tags: [outorga, recurso-hidrico, dispensa]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=158294), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 

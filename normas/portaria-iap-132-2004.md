@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-1502-1992]]", "[[decreto-estadual-48-2003]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[portaria-iap-178-2003]]"]
-tags: []
+tags: [ilha-do-mel]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=255); texto digitado no sistema, não é a publicação oficial"
 ---
 

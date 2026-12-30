@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-14944-2024]]"]
-tags: []
+tags: [fundo-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1989-07-10;7797"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/1989/lei-7797-1989-07-10.md"
 titulo: "Lei nº 7.797 de 10/07/1989"

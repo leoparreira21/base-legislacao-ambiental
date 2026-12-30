@@ -16,7 +16,7 @@ alterado_por: []
 revoga: ["[[resolucao-conama-293-2001]]"]
 revogado_por: []
 cita: ["[[decreto-federal-2508-1998]]", "[[decreto-federal-2870-1998]]", "[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9966-2000]]", "[[resolucao-conama-23-1994]]"]
-tags: ["plano-de-emergencia", "poluicao-por-oleo", "oleo", "acidente-ambiental", "porto", "plataforma-petroleo", "petroleo", "licenciamento-ambiental"]
+tags: [plano-atendimento-emergencia, poluicao-por-oleo, oleo, acidente-ambiental, porto, plataforma-petroleo, petroleo, licenciamento-ambiental]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução (com quadro de correlações do MMA); conversão e conferência em 16/12/2026"
 data_publicacao: 2008-06-12
 publicacao: "DOU nº 111, de 12/06/2008, Seção 1, págs. 101-104"

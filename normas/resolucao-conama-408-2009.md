@@ -15,7 +15,7 @@ alterado_por: []
 revoga: []
 revogado_por: ["[[resolucao-conama-409-2009]]"]
 cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7347-1985]]"]
-tags: [cana-de-acucar, queima-controlada, eia-rima]
+tags: [cana-de-acucar, queima-controlada, estudo-impacto-ambiental]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução (2 páginas, imagem); transcrição e conferência em 18/12/2026"
 data_publicacao: 2009-04-15
 publicacao: "DOU nº 71, de 15/04/2009, pág. 101"

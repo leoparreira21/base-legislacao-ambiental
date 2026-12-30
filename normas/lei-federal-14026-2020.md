@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-complementar-federal-101-2000]]", "[[lei-federal-10768-2003]]", "[[lei-federal-11079-2004]]", "[[lei-federal-11107-2005]]", "[[lei-federal-11445-2007]]", "[[lei-federal-12305-2010]]", "[[lei-federal-13089-2015]]", "[[lei-federal-13312-2016]]", "[[lei-federal-13465-2017]]", "[[lei-federal-13529-2017]]", "[[lei-federal-4591-1964]]", "[[lei-federal-5868-1972]]", "[[lei-federal-6528-1978]]", "[[lei-federal-8987-1995]]", "[[lei-federal-9307-1996]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9984-2000]]"]
-tags: []
+tags: [saneamento, abastecimento, esgotamento-sanitario, residuo-solido-urbano, sistema-drenagem, plano-saneamento, ana, disposicao-final]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2020-07-15;14026"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2020/lei-14026-2020-07-15.md"
 titulo: "Lei nº 14.026 de 15/07/2020"

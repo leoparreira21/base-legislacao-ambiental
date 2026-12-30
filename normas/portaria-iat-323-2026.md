@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-13433-2026]]", "[[decreto-estadual-3813-2020]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-357-2005]]"]
-tags: [pesca, recursos-hidricos]
+tags: [pesca, recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=7910); texto digitado no sistema, não é a publicação oficial"
 ---
 

@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-8127-2013]]", "[[lei-federal-6938-1981]]"]
-tags: ["queima-controlada", "poluicao-por-oleo", "oleo", "acidente-ambiental", "petroleo", "zona-costeira", "qualidade-do-ar"]
+tags: [queima-controlada, poluicao-por-oleo, oleo, acidente-ambiental, petroleo, zona-costeira, qualidade-ar]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução; conversão e conferência em 16/12/2026"
 data_publicacao: 2017-10-06
 publicacao: "DOU nº 193, de 06/10/2017"

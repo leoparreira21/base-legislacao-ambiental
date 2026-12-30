@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [saneamento, abastecimento, esgotamento-sanitario, residuo-solido-urbano, sistema-drenagem, plano-saneamento, consorcio-publico, efluente]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2010-06-21;7217"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2010/dec-7217-2010-06-21.md"
 titulo: "Decreto nº 7.217 de 21/06/2010"

@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [mercurio]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2018-08-14;9470"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2018/dec-9470-2018-08-14.md"
 titulo: "Decreto nº 9.470 de 14/08/2018"
