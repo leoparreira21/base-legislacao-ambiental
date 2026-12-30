@@ -54,7 +54,7 @@ resolve:
 **Art. 4º, caput** {#art4_cpt} Os quantitativos referentes à parcela de volume consumido na fórmula do cálculo dos valores de cobrança correspondentes a derivações ou captação de parcela de água existente em um corpo hídrico superficial para consumo final estabelecido no [[decreto-estadual-5361-2002#art19_cpt_inc1|inciso I, do art.19, Capítulo V, do Decreto n°5.361/02]], serão:
 - **Art. 4º, caput, inciso I** {#art4_cpt_inc1} abastecimento público:
 
-    Vcn = (% Perda real - % Perda aceitável) * Vcp
+    $\text{Vcn} = (\text{% Perda real} - \text{% Perda aceitável}) \times \text{Vcp}$
 
     Sendo:  
     Vcn = Volume Consumido;  
@@ -66,7 +66,7 @@ resolve:
 - **Art. 4º, caput, inciso II** {#art4_cpt_inc2} insumo de processo produtivo:
   - **Art. 4º, caput, inciso II, alínea "a"** {#art4_cpt_inc2_alia} quando o uso consuntivo é informado na outorga:
 
-      Vcn = Vcp * % Uso Consuntivo
+      $\text{Vcn} = \text{Vcp} \times \text{% Uso Consuntivo}$
 
       Sendo:  
       Vcn = Volume Consumido;  
@@ -75,13 +75,13 @@ resolve:
       Uso Consuntivo: percentual do volume captado consumido no processo produtivo.
   - **Art. 4º, caput, inciso II, alínea "b"** {#art4_cpt_inc2_alib} quando o uso consuntivo não é informado na outorga:
 
-      Vcn = Vcp – V lançado
+      $\text{Vcn} = \text{Vcp} – \text{V lançado}$
 
       Sendo:  
       V lançado: volume de efluentes lançado no meio receptor
 - **Art. 4º, caput, inciso III** {#art4_cpt_inc3} lazer:
 
-    Vcn = 0,20 * Vcp
+    $\text{Vcn} = 0{,}20 \times \text{Vcp}$
 
     Sendo:  
     Vcn = Volume Consumido;  
@@ -92,7 +92,7 @@ resolve:
 **Art. 5º, caput** {#art5_cpt} Os quantitativos referentes à parcela de volume consumido na fórmula do cálculo dos valores de cobrança referentes à extração de água de aqüíferos subterrâneos para consumo final, serão:
 - **Art. 5º, caput, inciso I** {#art5_cpt_inc1} abastecimento público:
 
-    Vcn = (% Perda real - % Perda aceitável) * Vcp
+    $\text{Vcn} = (\text{% Perda real} - \text{% Perda aceitável}) \times \text{Vcp}$
 
     Sendo:  
     Vcn = Volume Consumido;  
@@ -103,14 +103,14 @@ resolve:
 **Art. 5º, parágrafo único** {#art5_par1u} Os Comitês de Bacia Hidrográfica desenvolverão estudos para definir valores para a Perda Aceitável.
 - **Art. 5º, caput, inciso II** {#art5_cpt_inc2} abastecimento doméstico através de captações individuais de águas subterrâneas
 
-    Vcn = 0,20 * Vcp
+    $\text{Vcn} = 0{,}20 \times \text{Vcp}$
 
     Sendo:  
     Vcn = Volume Consumido;  
     Vcp = Volume de águas subterrâneas captado.
 - **Art. 5º, caput, inciso III** {#art5_cpt_inc3} comércio e serviços através de captações individuais de águas subterrâneas
 
-    Vcn = 0,20 * Vcp
+    $\text{Vcn} = 0{,}20 \times \text{Vcp}$
 
     Sendo:  
     Vcn = Volume Consumido;  
@@ -118,7 +118,7 @@ resolve:
 - **Art. 5º, caput, inciso IV** {#art5_cpt_inc4} insumo de processo produtivo através de captações individuais de águas subterrâneas
   - **Art. 5º, caput, inciso IV, alínea "a"** {#art5_cpt_inc4_alia} quando o uso consuntivo é informado na outorga
 
-      Vcn = Vcp * % Uso Consuntivo
+      $\text{Vcn} = \text{Vcp} \times \text{% Uso Consuntivo}$
 
       Sendo:  
       Vcn = Volume Consumido;  
@@ -126,10 +126,10 @@ resolve:
       Uso Consuntivo: percentual do volume captado consumido no processo produtivo.
   - **Art. 5º, caput, inciso IV, alínea "b"** {#art5_cpt_inc4_alib} quando o uso consuntivo não é informado na outorga
 
-      Vcn = Vcp – V lançado
+      $\text{Vcn} = \text{Vcp} – \text{V lançado}$
 - **Art. 5º, caput, inciso V** {#art5_cpt_inc5} lazer através de captações individuais de águas subterrâneas
 
-    Vcn = 0,20 * Vcp
+    $\text{Vcn} = 0{,}20 \times \text{Vcp}$
 
     Sendo:  
     Vcn = Volume Consumido;  
@@ -175,7 +175,7 @@ resolve:
 
 ## Notas de transcrição {#notas-transcricao}
 
-Fonte: PDF de 6 páginas, enviado por Leo, em papel timbrado da Secretaria de Estado do Meio Ambiente e Recursos Hídricos, com repetição do cabeçalho em cada página (removido na conversão). O PDF não traz data de publicação no Diário Oficial nem o local da assinatura. O texto foi mantido como está no PDF. As fórmulas do art. 4º e do art. 5º são texto simples no PDF e foram transcritas como linhas de texto, sob o inciso (ou alínea) a que pertencem, sem ID próprio.
+Fonte: PDF de 6 páginas, enviado por Leo, em papel timbrado da Secretaria de Estado do Meio Ambiente e Recursos Hídricos, com repetição do cabeçalho em cada página (removido na conversão). O PDF não traz data de publicação no Diário Oficial nem o local da assinatura. O texto foi mantido como está no PDF. As fórmulas do art. 4º e do art. 5º são texto simples no PDF e foram formatadas em notação matemática (MathML no HTML), mantendo-as sob o inciso (ou alínea) a que pertencem, sem ID próprio.
 
 - Rótulos: o PDF imprime "Art. 1º." com ponto depois do ordinal, e o parágrafo como "Parágrafo Único."; os rótulos desta base seguem o padrão e não alteram o texto.
 - Art. 4º e art. 5º: o "Parágrafo Único" (Perda Aceitável) fica impresso entre o inciso I e o inciso II. Foi registrado como parágrafo único do respectivo artigo (`art4_par1u`, `art5_par1u`), e os incisos II a V continuam sendo incisos do caput (`art4_cpt_inc2`, `art5_cpt_inc2` etc.), na ordem do texto.

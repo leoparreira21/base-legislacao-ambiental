@@ -88,7 +88,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#bagaco-cana` | 1 |
 | `#baixo-impacto-ambiental` | 13 |
 | `#balanco-massa` | 1 |
-| `#balneabilidade` | 8 |
+| `#balneabilidade` | 9 |
 | `#barracao` | 1 |
 | `#bem-arqueologico` | 1 |
 | `#bem-cultural` | 14 |
@@ -142,8 +142,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#cnpj` | 27 |
 | `#cobertura-residuo` | 8 |
 | `#cobranca-uso-agua` | 7 |
-| `#coleta-seletiva` | 15 |
-| `#coliforme` | 6 |
+| `#coleta-seletiva` | 16 |
+| `#coliforme` | 7 |
 | `#combustivel` | 9 |
 | `#combustivel-referencia` | 4 |
 | `#comercializacao` | 2 |
@@ -308,7 +308,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#forno` | 1 |
 | `#forno-carvao` | 1 |
 | `#forno-crematorio` | 2 |
-| `#fosforo` | 7 |
+| `#fosforo` | 8 |
 | `#frequencia-monitoramento` | 6 |
 | `#frigorifico` | 4 |
 | `#funai` | 5 |
@@ -374,7 +374,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#industria-moveleira` | 1 |
 | `#industria-naval` | 1 |
 | `#industria-plastico` | 3 |
-| `#industria-quimica` | 9 |
+| `#industria-quimica` | 10 |
 | `#industria-textil` | 6 |
 | `#industrias-diversas` | 5 |
 | `#inexigibilidade` | 6 |
@@ -499,7 +499,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#mobilidade-urbana` | 1 |
 | `#modalidade` | 15 |
 | `#modulo-fiscal` | 3 |
-| `#monitoramento` | 128 |
+| `#monitoramento` | 129 |
 | `#monitoramento-continuo` | 5 |
 | `#monitoramento-descontinuo` | 2 |
 | `#monitoramento-entorno` | 2 |
@@ -696,7 +696,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#publicacao-licenca` | 2 |
 | `#publicidade` | 4 |
 | `#qualidade-ar` | 14 |
-| `#qualidade-da-agua` | 5 |
+| `#qualidade-da-agua` | 7 |
 | `#qualidade-solo` | 3 |
 | `#qualificacao` | 1 |
 | `#queima-ceu-aberto` | 7 |
@@ -713,7 +713,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#rdpa` | 5 |
 | `#reassentamento` | 2 |
 | `#recarga-artificial` | 1 |
-| `#reciclagem` | 22 |
+| `#reciclagem` | 23 |
 | `#recomposicao-vegetacao` | 2 |
 | `#recuperacao-energetica` | 2 |
 | `#recurso-hidrico` | 117 |
@@ -754,7 +754,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-perigoso` | 29 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 29 |
-| `#residuo-solido` | 134 |
+| `#residuo-solido` | 135 |
 | `#residuo-solido-urbano` | 33 |
 | `#residuo-terceiro` | 1 |
 | `#responsavel-legal` | 10 |
@@ -776,7 +776,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#saneante-desinfestante` | 1 |
 | `#saude-ocupacional` | 19 |
 | `#sedimento` | 1 |
-| `#segregacao` | 14 |
+| `#segregacao` | 15 |
 | `#segregacao-residuo` | 2 |
 | `#segrh` | 4 |
 | `#seguranca-barragem` | 1 |

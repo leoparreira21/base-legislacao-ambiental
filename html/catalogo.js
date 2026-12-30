@@ -28238,6 +28238,32 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-274-2000",
+"norma": "Resolução CONAMA nº 274/2000",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2000,
+"ementa": "Define os critérios de balneabilidade em águas brasileiras.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Qualidade de águas destinadas à recreação de contato primário",
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-275-2001",
+"norma": "Resolução CONAMA nº 275/2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2001,
+"ementa": "Estabele o código de cores para os diferentes tipos de resíduos, a ser adotado na identificação de coletores e transportadores, bem como nas campanhas informativas para a coleta seletiva.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Código de cores da coleta seletiva",
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-279-2001",
 "norma": "Resolução CONAMA nº 279/2001",
 "tipo": "resolucao",
@@ -28823,6 +28849,27 @@ window.CATALOGO_NORMAS = [
 "sistema de tratamento de resíduos de serviços de saúde": "art2_cpt_inc12",
 "disposição final de resíduos de serviços de saúde": "art2_cpt_inc13",
 "redução na fonte": "art2_cpt_inc14"
+}
+},
+{
+"arquivo": "resolucao-conama-359-2005",
+"norma": "Resolução CONAMA nº 359/2005",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2005,
+"ementa": "Dispõe sobre a regulamentação do teor de fósforo em detergentes em pó para uso em todo o território nacional e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Limites de fósforo em detergentes em pó",
+"temas": {
+"detergentes em pó": "art2_cpt_inc1",
+"média ponderada por grupo fabricante/importador (gfi)": "art2_cpt_inc2",
+"builder": "art2_cpt_inc3",
+"tripolifosfato de sódio (stpp) na<sub>5</sub>p<sub>3</sub>o<sub>10</sub>": "art2_cpt_inc4",
+"eutrofização": "art2_cpt_inc5",
+"grupo fabricante/importador (gfi)": "art2_cpt_inc6",
+"fabricação contratada": "art2_cpt_inc7"
 }
 },
 {

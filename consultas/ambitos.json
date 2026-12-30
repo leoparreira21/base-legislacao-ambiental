@@ -1,6 +1,7 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "resolucao-conama-359-2005": ["detergente em po", "detergentes em po", "fabricacao de detergente em po", "importacao de detergente em po", "grupo fabricante importador de detergentes", "tripolifosfato de sodio"],
   "resolucao-conama-284-2001": ["irrigacao", "empreendimento de irrigacao", "projeto de irrigacao", "irrigacao por aspersao", "irrigacao localizada", "irrigacao superficial"],
   "lei-estadual-17134-2012": ["pagamento por servicos ambientais", "servicos ambientais", "biocredito"],
   "decreto-estadual-9958-2014": ["orgao gestor da politica estadual de educacao ambiental", "comissao interinstitucional de educacao ambiental", "politica estadual de educacao ambiental"],

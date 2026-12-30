@@ -1,0 +1,255 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "instrucao-normativa-iat-14-2025",
+  "norma_sha256": "a541d9195deb2c9ad8922ea70431ab8eaf5b9b47e757b3231c0fcafaea1dda3b",
+  "data_leitura": "2026-12-30",
+  "papel": "procedimento",
+  "resumo": "Regula a retirada de espécies exóticas em APP, inclusive substituição por nativas, com requerimento, LAC, dispensa para até 500 árvores e sanções por dano ambiental.",
+  "territorio": "Paraná",
+  "atividades": [
+    "retirada de espécie exótica em APP"
+  ],
+  "sinais": [
+    "árvores exóticas em APP",
+    "pedido de LAC",
+    "substituição por nativas"
+  ],
+  "aplicacoes": [
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 1: Estabelecer procedimentos administrativos para a retirada de Espécies Exóticas em Áreas de Preservação Permanente – APP.",
+      "exige": "Na IN IAT 14/2025, o art. 1 determina: Estabelecer procedimentos administrativos para a retirada de Espécies Exóticas em Áreas de Preservação Permanente – APP.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art1",
+        "art1_cpt"
+      ],
+      "trecho": "Estabelecer procedimentos administrativos para a retirada de Espécies Exóticas em Áreas de Preservação Permanente – APP."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Há retirada de espécie exótica em APP.",
+      "exige": "O requerimento para a retirada de Espécies Exóticas em Áreas de Preservação Permanente deve ser feito por Requerimento de Licenciamento Ambiental - RLA, na modalidade Licença Ambiental por Adesão e Compromisso - LAC.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art2",
+        "art2_cpt"
+      ],
+      "trecho": "O requerimento para a retirada de Espécies Exóticas em Áreas de Preservação Permanente deve ser feito por Requerimento de Licenciamento Ambiental - RLA, na modalidade Licença Ambiental por Adesão e Compromisso - LAC."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 3: As solicitações de retirada de Espécies Exóticas em Áreas de Preservação Permanente (APP) no Sistema de Gestão Ambiental – SGA, na modalidade - LAC, grupo de atividade - EXPLORAÇÃO",
+      "exige": "Na IN IAT 14/2025, o art. 3 determina: As solicitações de retirada de Espécies Exóticas em Áreas de Preservação Permanente (APP) no Sistema de Gestão Ambiental – SGA, na modalidade - LAC, grupo de atividade - EXPLORAÇÃO FLORESTAL e atividade - SUBSTITUIÇÃO DE EXÓTICA POR NATIVA EM APP/RETIRADA DE EXÓTICAS EM APP, ou o",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art3",
+        "art3_cpt"
+      ],
+      "trecho": "As solicitações de retirada de Espécies Exóticas em Áreas de Preservação Permanente (APP) no Sistema de Gestão Ambiental – SGA, na modalidade - LAC, grupo de atividade - EXPLORAÇÃO FLORESTAL e atividade - SUBSTITUIÇÃO DE"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "A retirada em APP será substituída por espécie nativa.",
+      "exige": "As solicitações de retirada de Espécies Exóticas em Áreas de Preservação Permanente para substituição das espécies exóticas por nativas devem conter:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art4",
+        "art4_cpt"
+      ],
+      "trecho": "As solicitações de retirada de Espécies Exóticas em Áreas de Preservação Permanente para substituição das espécies exóticas por nativas devem conter:"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "A retirada é igual ou inferior a 500 árvores no imóvel.",
+      "exige": "Ficam dispensados do cumprimento dos incisos VII e X do artigo 4º desta resolução, os imóveis em que a retirada seja igual ou inferior a 500 (quinhentas) árvores de espécies exóticas.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art5",
+        "art5_cpt"
+      ],
+      "trecho": "Ficam dispensados do cumprimento dos incisos VII e X do artigo 4º desta resolução, os imóveis em que a retirada seja igual ou inferior a 500 (quinhentas) árvores de espécies exóticas."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 6: O procedimento administrativo de retirada de Espécies Exóticas em Áreas de Preservação Permanente (APP), nos casos em que a opção tecnicamente preconizada para a garantia da função",
+      "exige": "Na IN IAT 14/2025, o art. 6 determina: O procedimento administrativo de retirada de Espécies Exóticas em Áreas de Preservação Permanente (APP), nos casos em que a opção tecnicamente preconizada para a garantia da função ambiental das Áreas de Preservação Permanente seja a condução da regeneração natural da área, a dep",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art6",
+        "art6_cpt"
+      ],
+      "trecho": "O procedimento administrativo de retirada de Espécies Exóticas em Áreas de Preservação Permanente (APP), nos casos em que a opção tecnicamente preconizada para a garantia da função ambiental das Áreas de Preservação Perm"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 7: Ficam dispensados do cumprimento dos incisos VII e X do artigo 6º desta resolução, os imóveis em que a retirada seja igual ou inferior a 500 (quinhentas) árvores de espécies exótic",
+      "exige": "Na IN IAT 14/2025, o art. 7 determina: Ficam dispensados do cumprimento dos incisos VII e X do artigo 6º desta resolução, os imóveis em que a retirada seja igual ou inferior a 500 (quinhentas) árvores de espécies exóticas.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art7",
+        "art7_cpt"
+      ],
+      "trecho": "Ficam dispensados do cumprimento dos incisos VII e X do artigo 6º desta resolução, os imóveis em que a retirada seja igual ou inferior a 500 (quinhentas) árvores de espécies exóticas."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O requerente pede LAC para retirada em APP.",
+      "exige": "A emissão da Licença Ambiental por Adesão e Compromisso - LAC independe de vistoria prévia, podendo ser realizada a qualquer momento pelo Instituto Água e Terra.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art8",
+        "art8_cpt"
+      ],
+      "trecho": "A emissão da Licença Ambiental por Adesão e Compromisso - LAC independe de vistoria prévia, podendo ser realizada a qualquer momento pelo Instituto Água e Terra."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 9: A Licença Ambiental por Adesão e Compromisso - LAC para a retirada de Espécies Exóticas em Áreas de Preservação Permanente terá a validade de 03 (três) anos, vedada a sua prorrogaç",
+      "exige": "Na IN IAT 14/2025, o art. 9 determina: A Licença Ambiental por Adesão e Compromisso - LAC para a retirada de Espécies Exóticas em Áreas de Preservação Permanente terá a validade de 03 (três) anos, vedada a sua prorrogação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art9",
+        "art9_cpt"
+      ],
+      "trecho": "A Licença Ambiental por Adesão e Compromisso - LAC para a retirada de Espécies Exóticas em Áreas de Preservação Permanente terá a validade de 03 (três) anos, vedada a sua prorrogação."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "A vistoria encontra dano ambiental durante a retirada.",
+      "exige": "A constatação, em qualquer tempo, de ocorrência de dano ambiental durante a retirada de Espécies Exóticas em Áreas de Preservação Permanente, implicará na imediata suspensão da LAC, com Preservação Permanente, implicará na imediata suspensão da LAC, com a paralisação do corte da vegetação e embargo das atividades na área, ficand",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art10",
+        "art10_cpt"
+      ],
+      "trecho": "A constatação, em qualquer tempo, de ocorrência de dano ambiental durante a retirada de Espécies Exóticas em Áreas de Preservação Permanente, implicará na imediata suspensão da LAC, com Preservação Permanente, implicará "
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 11: s processos já deliberados de retirada de Espécies Exóticas em Áreas de Preservação Permanente (APP) permanecem em vigor até o fim do prazo de sua validade.",
+      "exige": "Na IN IAT 14/2025, o art. 11 determina: s processos já deliberados de retirada de Espécies Exóticas em Áreas de Preservação Permanente (APP) permanecem em vigor até o fim do prazo de sua validade.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art11",
+        "art11_cpt"
+      ],
+      "trecho": "s processos já deliberados de retirada de Espécies Exóticas em Áreas de Preservação Permanente (APP) permanecem em vigor até o fim do prazo de sua validade."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 12: A partir da data da sua publicação, não serão aceitos processos protocolados em desacordo com esta Resolução.",
+      "exige": "Na IN IAT 14/2025, o art. 12 determina: A partir da data da sua publicação, não serão aceitos processos protocolados em desacordo com esta Resolução.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art12",
+        "art12_cpt"
+      ],
+      "trecho": "A partir da data da sua publicação, não serão aceitos processos protocolados em desacordo com esta Resolução."
+    }
+  ],
+  "nao_se_aplica": [
+    "Fora do âmbito da IN IAT 14-2025: o caso não envolve retirada de espécie exótica em APP nem apresenta o sinal árvores exóticas em APP."
+  ],
+  "relacoes": [],
+  "artigos_sem_efeito_no_caso": [
+    "art13"
+  ],
+  "duvidas": []
+}
