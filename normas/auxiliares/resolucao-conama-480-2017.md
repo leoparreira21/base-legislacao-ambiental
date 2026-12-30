@@ -26,7 +26,7 @@ publicacao: "DOU nº 138, de 20/07/2017, Seção 1, pág. 73"
 
 > **Súmula:** Reconhece a revogação das resoluções discriminadas neste ato.
 
-**Preâmbulo** {#preambulo} O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das suas atribuições e competências que lhe são conferidas pelo art. 8º, inciso I, da [[lei-federal-6938-1981|Lei nº 6.938, de 31 de agosto de 1981]], e tendo em vista o disposto em seu Regimento Interno e o que consta no processo nº 02000.000996/2016-54, resolve:
+**Preâmbulo** {#preambulo} O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das suas atribuições e competências que lhe são conferidas pelo [[lei-federal-6938-1981#art8_cpt_inc1|art. 8º, inciso I, da Lei nº 6.938, de 31 de agosto de 1981]], e tendo em vista o disposto em seu Regimento Interno e o que consta no processo nº 02000.000996/2016-54, resolve:
 
 ###### Art. 1º {#art1}
 
@@ -43,7 +43,7 @@ publicacao: "DOU nº 138, de 20/07/2017, Seção 1, pág. 73"
 
 Observações do conversor, sem efeito sobre o texto:
 
-- **Reconhecimento de revogação.** O [[#art1|art. 1º]] reconhece a revogação das Resoluções CONAMA [[resolucao-conama-5-1985|5/1985]] (pentaclorofenol), [[resolucao-conama-14-1986|14/1986]] (referendo à 5/1985) e [[resolucao-conama-11-1990|11/1990]] (planos de manejo e licenciamento da Mata Atlântica). As três estão na base e foram marcadas como revogadas por esta resolução, com a nota na Relação de cada uma. O texto não diz que a revogação decorre desta resolução, e sim que já ocorrera pelas normas que cita: Resolução 237/1997, Lei 10.165/2000 e Lei Complementar 140/2011 (5/1985 e 14/1986) e Lei 11.428/2006 (11/1990). A revogação passou a constar da base com esta resolução como `revogado_por`, porque o portal a registra assim no quadro de correlações.
+- **Reconhecimento de revogação.** O [[#art1|art. 1º]] reconhece a revogação das Resoluções CONAMA [[resolucao-conama-5-1985|5/1985]] (pentaclorofenol), [[resolucao-conama-14-1986|14/1986]] (referendo à 5/1985) e [[resolucao-conama-11-1990|11/1990]] (planos de manejo e licenciamento da Mata Atlântica). As três estão na base e foram marcadas como revogadas por esta resolução, com a nota na Relação de cada uma. O texto não diz que a revogação decorre desta resolução, e sim que já ocorrera pelas normas que cita: [[resolucao-conama-237-1997|Resolução 237/1997]], [[lei-federal-10165-2000|Lei 10.165/2000]] e [[lei-complementar-federal-140-2011|Lei Complementar 140/2011]] (5/1985 e 14/1986) e [[lei-federal-11428-2006|Lei 11.428/2006]] (11/1990). A revogação passou a constar da base com esta resolução como `revogado_por`, porque o portal a registra assim no quadro de correlações.
 - **Vigência diferida.** Não há.
 - **Revogação tácita:** não identifiquei.
 
