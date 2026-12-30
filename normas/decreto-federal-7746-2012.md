@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-8666-1993]]"]
-tags: []
+tags: [licitacao]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2012-06-05;7746"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2012/dec-7746-2012-06-05.md"
 titulo: "Decreto nº 7.746 de 05/06/2012"

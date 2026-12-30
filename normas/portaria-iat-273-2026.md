@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-12416-2014]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-9605-1998]]"]
-tags: [auto-infracao, fiscalizacao, recursos-hidricos]
+tags: [auto-infracao, fiscalizacao, recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=7862); texto digitado no sistema, não é a publicação oficial"
 ---
 

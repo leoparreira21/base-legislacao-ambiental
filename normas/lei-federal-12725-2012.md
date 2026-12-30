@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [fauna, aeroporto, manejo-fauna]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2012-10-16;12725"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2012/lei-12725-2012-10-16.md"
 titulo: "Lei nº 12.725 de 16/10/2012"

@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-4502-2023]]", "[[decreto-estadual-54-2023]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-12651-2012]]", "[[portaria-iat-317-2021]]"]
-tags: [app, especie-exotica-invasora, reserva-legal]
+tags: [app, especie-exotica, reserva-legal]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=6154); texto digitado no sistema, não é a publicação oficial"
 ---
 

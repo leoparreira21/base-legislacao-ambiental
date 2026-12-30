@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [ogm, unidade-conservacao, zona-amortecimento, apa, plano-manejo]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2007-03-21;11460"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2007/lei-11460-2007-03-21.md"
 titulo: "Lei nº 11.460 de 21/03/2007"

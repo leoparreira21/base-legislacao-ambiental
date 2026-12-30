@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [mudanca-climatica, gee]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2009-12-29;12187"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2009/lei-12187-2009-12-29.md"
 titulo: "Lei nº 12.187 de 29/12/2009"

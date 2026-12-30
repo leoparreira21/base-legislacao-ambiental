@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-11445-2007]]"]
-tags: []
+tags: [sistema-drenagem, saneamento, situacao-emergencia]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2025-03-17;15112"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2025/lei-15112-2025-03-17.md"
 titulo: "Lei nº 15.112 de 17/03/2025"

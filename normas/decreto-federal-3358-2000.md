@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-lei-federal-227-1967]]", "[[lei-federal-9314-1996]]", "[[lei-federal-9827-1999]]"]
-tags: []
+tags: [mineracao, direito-minerario, construcao-civil]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2000-02-02;3358"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2000/dec-3358-2000-02-02.md"
 titulo: "Decreto nº 3.358 de 02/02/2000"

@@ -6,7 +6,7 @@ tipo_anexo: termo-referencia
 estudo: "PEI"
 atividades: [porto, terminal, duto, plataforma-petroleo, refinaria, estaleiro, marina]
 modalidades: [lo, lpper, lppro]
-tags: [plano-de-emergencia, poluicao-por-oleo, oleo, porto, plataforma-petroleo]
+tags: [plano-atendimento-emergencia, poluicao-por-oleo, oleo, porto, plataforma-petroleo]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução (com quadro de correlações do MMA); conversão e conferência em 16/12/2026"
 ---
 

@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-98914-1990]]", "[[lei-federal-4771-1965]]", "[[lei-federal-8171-1991]]"]
-tags: []
+tags: [rppn, unidade-conservacao, termo-compromisso, averbacao]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1996-06-05;1922"
 origem: "ctresb-leis 15eb09b618f federal/decretos/1996/dec-1922-1996-06-05.md"
 titulo: "Decreto nº 1.922 de 05/06/1996"

@@ -16,7 +16,7 @@ alterado_por: ["[[decreto-federal-11080-2022]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-6514-2008]]", "[[lei-federal-9605-1998]]"]
-tags: []
+tags: [conversao-multa, multa, auto-infracao, termo-compromisso, processo-administrativo]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2017-10-23;9179"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2017/dec-9179-2017-10-23.md"
 titulo: "Decreto nº 9.179 de 23/10/2017"

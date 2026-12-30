@@ -22,7 +22,7 @@ alterado_por: ["[[lei-estadual-11352-1996]]", "[[lei-estadual-13425-2002]]", "[[
 revoga: []
 revogado_por: []
 cita: ["[[lei-estadual-11054-1995]]"]
-tags: [licenciamento-ambiental, monitoramento-ambiental, unidade-conservacao, agrotoxico, fiscalizacao, residuo-solido, recurso-hidrico, automonitoramento, divida-ativa, plano-recuperacao-area-degradada, arborizacao-urbana, multa, autorizacao-florestal, laboratorio]
+tags: [licenciamento-ambiental, monitoramento, unidade-conservacao, agrotoxico, fiscalizacao, residuo-solido, recurso-hidrico, automonitoramento, divida-ativa, plano-recuperacao-area-degradada, arborizacao-urbana, multa, autorizacao-florestal, laboratorio]
 fonte: "Impressão do texto compilado do portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=6566), 8 páginas, impressa em 26/11/2026 e enviada por Leo. O portal diz: 'Este texto não substitui o publicado no Diário Oficial do Estado'."
 ---
 

@@ -15,7 +15,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]", "[[lei-federal-7802-1989]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-463-2014]]"]
-tags: ["corpo-hidrico", "recursos-hidricos", "autorizacao-ambiental", "cianobacteria", "controle-de-organismos"]
+tags: [corpo-hidrico, recurso-hidrico, autorizacao-ambiental, cianobacteria, controle-de-organismos]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução (texto já retificado conforme o DOU de 26/08/2015); conversão e conferência em 16/12/2026"
 data_publicacao: 2015-07-17
 publicacao: "DOU nº 135, de 17/07/2015, Seção 1, págs. 70-71 (texto retificado no DOU de 26/08/2015, Seção 1, pág. 56)"

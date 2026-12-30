@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-54-2023]]", "[[decreto-estadual-6514-2008]]", "[[decreto-estadual-6686-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-59-2015]]"]
-tags: [especie-exotica-invasora]
+tags: [especie-exotica]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5827); texto digitado no sistema, não é a publicação oficial"
 ---
 

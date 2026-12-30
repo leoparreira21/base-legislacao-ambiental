@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-4340-2002]]"]
-tags: []
+tags: [compensacao, unidade-conservacao, impacto-ambiental, licenciamento-ambiental, zona-amortecimento]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2009-05-14;6848"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2009/dec-6848-2009-05-14.md"
 titulo: "Decreto nº 6.848 de 14/05/2009"

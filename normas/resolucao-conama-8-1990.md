@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]", "[[lei-federal-8028-1990]]", "[[resolucao-cema-70-2009]]", "[[resolucao-conama-3-1990]]", "[[resolucao-conama-382-2006]]", "[[resolucao-conama-5-1989]]"]
-tags: ["qualidade-do-ar", "emissao-atmosferica", "fonte-fixa", "pronar"]
+tags: [qualidade-ar, emissao-atmosferica, fonte-fixa, pronar]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução; conversão e conferência em 16/12/2026"
 data_publicacao: 1990-12-28
 publicacao: "Publicada no DOU de 28 de dezembro de 1990, Seção 1, pág. 25539"

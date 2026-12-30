@@ -16,7 +16,7 @@ alterado_por: ["[[resolucao-conama-410-2009]]"]
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]", "[[resolucao-conama-357-2005]]", "[[resolucao-conama-370-2006]]", "[[resolucao-conama-410-2009]]", "[[resolucao-conama-430-2011]]"]
-tags: ["efluentes", "padroes-de-lancamento", "classificacao-corpos-dagua"]
+tags: [efluente, padrao-lancamento, classificacao-corpo-agua]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução; conversão e conferência em 16/12/2026"
 data_publicacao: 2008-04-07
 publicacao: "Publicada no DOU nº 66, de 7 de abril de 2008, Seção 1, págs. 68-69"

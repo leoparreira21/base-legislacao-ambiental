@@ -6,7 +6,7 @@ tipo_anexo: termo-referencia
 estudo: "Relatório Simplificado de Licenciamento de empreendimento eólico de baixo impacto"
 atividades: [energia-eolica]
 modalidades: [li]
-tags: [energia-eolica, licenciamento-ambiental, licenciamento-simplificado]
+tags: [geracao-energia, licenciamento-ambiental, licenciamento-monofasico]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da Resolução CONAMA nº 462/2014; conversão e conferência em 16/12/2026"
 ---
 

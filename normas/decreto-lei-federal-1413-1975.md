@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [industria, area-critica]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1975-08-14;1413"
 origem: "ctresb-leis 15eb09b618f federal/decretos-lei/1975/del-1413-1975-08-14.md"
 titulo: "Decreto-Lei nº 1.413 de 14/08/1975"

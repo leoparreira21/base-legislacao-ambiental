@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-complementar-federal-123-2006]]", "[[lei-federal-10836-2004]]", "[[lei-federal-11326-2006]]"]
-tags: []
+tags: [incentivo, unidade-conservacao, assentamento, comunidade-tradicional]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2011-10-14;12512"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2011/lei-12512-2011-10-14.md"
 titulo: "Lei nº 12.512 de 14/10/2011"

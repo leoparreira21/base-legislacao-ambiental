@@ -16,7 +16,7 @@ alterado_por: ["[[decreto-estadual-2491-1988]]", "[[decreto-estadual-2630-1988]]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-2491-1988]]", "[[decreto-estadual-2630-1988]]", "[[decreto-estadual-4141-1988]]", "[[decreto-federal-24643-1934]]", "[[lei-estadual-7109-1979]]"]
-tags: [poluicao, licenciamento-ambiental, multa, fiscalizacao, auto-infracao, interdicao, processo-administrativo, infracao-ambiental, sancao, recursos-hidricos]
+tags: [poluicao, licenciamento-ambiental, multa, fiscalizacao, auto-infracao, interdicao, processo-administrativo, infracao-ambiental, sancao, recurso-hidrico]
 fonte: "Reprodução em PDF do Decreto 857/1979 com o Regulamento (7 páginas, texto digital) hospedada no site do DER/PR (arquivo decreto857_1979.pdf, metadados de autoria de consultoria ambiental), não é a publicação oficial; o texto traz as alterações dos Decretos 2.491/1988, 2.630/1988 e 4.141/1988 (notas do próprio PDF)"
 ---
 

@@ -16,7 +16,7 @@ alterado_por: ["[[instrucao-normativa-ibama-13-2017]]", "[[instrucao-normativa-i
 revoga: ["[[instrucao-normativa-ibama-1-2003]]", "[[instrucao-normativa-ibama-10-2014]]", "[[instrucao-normativa-ibama-11-2011]]", "[[instrucao-normativa-ibama-16-2014]]", "[[instrucao-normativa-ibama-177-2008]]", "[[instrucao-normativa-ibama-21-2013]]"]
 revogado_por: []
 cita: ["[[decreto-federal-6099-2007]]", "[[decreto-federal-6514-2008]]", "[[decreto-federal-7830-2012]]", "[[decreto-federal-8235-2014]]", "[[instrucao-normativa-ibama-10-2012]]", "[[instrucao-normativa-ibama-10-2013]]", "[[instrucao-normativa-ibama-21-2013]]", "[[instrucao-normativa-ibama-4-2011]]", "[[instrucao-normativa-ibama-5-2009]]", "[[lei-complementar-federal-140-2011]]", "[[lei-federal-10165-2000]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9393-1996]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-411-2009]]", "[[resolucao-conama-474-2016]]"]
-tags: ["sinaflor", "dof", "produto-florestal", "cadastro-ambiental-rural", "autorizacao-florestal", "reposicao-florestal", "prad", "industria-madeira", "glossario-produto-madeira"]
+tags: [sinaflor, dof, produto-florestal, car, autorizacao-florestal, reposicao-florestal, plano-recuperacao-area-degradada, industria-madeira, glossario-produto-madeira]
 fonte: "Portal do Ibama (gov.br/ibama), PDF da Instrução Normativa nº 21/2014 compilada até nov/2022; conversão e conferência em 16/12/2026"
 data_publicacao: 2014-12-27
 publicacao: "Publicada no DOU de 27/12/2014, Seção 1, páginas 102 a 107 (texto compilado do portal do Ibama)"

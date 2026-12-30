@@ -17,7 +17,7 @@ alterado_por: ["[[lei-federal-9985-2000]]"]
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [fauna, defeso, crime-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1967-01-03;5197"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/1967/lei-5197-1967-01-03.md"
 titulo: "Lei nº 5.197 de 03/01/1967"

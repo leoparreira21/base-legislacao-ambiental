@@ -18,7 +18,7 @@ alterado_por: []
 revoga: ["[[decreto-estadual-2711-2015]]"]
 revogado_por: []
 cita: ["[[decreto-estadual-2711-2015]]", "[[decreto-estadual-8680-2013]]", "[[lei-estadual-17134-2012]]", "[[lei-estadual-18295-2014]]", "[[lei-federal-12651-2012]]", "[[lei-federal-4771-1965]]"]
-tags: [pra, car, reserva-legal, app, termo-compromisso, regularizacao, imovel-rural]
+tags: [programa-regularizacao-ambiental, car, reserva-legal, app, termo-compromisso, regularizacao, imovel-rural]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=209637), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 

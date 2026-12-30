@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-11326-2006]]", "[[lei-federal-12305-2010]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7735-1989]]", "[[lei-federal-9605-1998]]"]
-tags: []
+tags: [queima-controlada, incendio-florestal, corpo-bombeiros, terra-indigena, unidade-conservacao, vegetacao-nativa]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2024-07-31;14944"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2024/lei-14944-2024-07-31.md"
 titulo: "Lei nº 14.944 de 31/07/2024"

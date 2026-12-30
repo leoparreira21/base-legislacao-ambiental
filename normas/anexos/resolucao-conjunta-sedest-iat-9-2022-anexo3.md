@@ -6,7 +6,7 @@ tipo_anexo: diretriz-estudo
 estudo: "Relatório de Teste de Tecnologia"
 atividades: [residuo-solido-tecnologia]
 modalidades: [aa]
-tags: [residuo-solido, monitoramento-ambiental, tecnologia-inovacao]
+tags: [residuo-solido, monitoramento, tecnologia-inovacao]
 fonte: "Portal oficial Legislação Estadual do Paraná, anexo265727_62949.docx, Resolução Conjunta SEDEST/IAT 9/2022, DIOE 11189 de 02/06/2022; Apêndice III; acesso em 29/12/2026: https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=abrirAnexo&codArquivoAnexado=62949"
 ---
 

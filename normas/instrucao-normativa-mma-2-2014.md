@@ -15,7 +15,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-7830-2012]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6938-1981]]", "[[lei-federal-8629-1993]]", "[[lei-federal-9985-2000]]"]
-tags: ["cadastro-ambiental-rural", "sicar", "reserva-legal", "area-de-preservacao-permanente", "programa-de-regularizacao-ambiental"]
+tags: [car, sicar, reserva-legal, app, programa-regularizacao-ambiental]
 fonte: "Portal do SICAR/CAR (car.gov.br/leis/IN_CAR.pdf), PDF institucional da instrução normativa com a assinatura da Ministra; conversão e conferência em 16/12/2026"
 publicacao: "Instrução Normativa assinada em 06/05/2014; a data e a página de publicação no Diário Oficial da União não constam do PDF"
 ---

@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-lei-federal-719-1969]]", "[[lei-federal-10052-2000]]", "[[lei-federal-4771-1965]]", "[[lei-federal-8078-1990]]", "[[lei-federal-8987-1995]]", "[[lei-federal-9427-1996]]", "[[lei-federal-9472-1997]]"]
-tags: []
+tags: [eletromagnetico, energia-eletrica, linha-transmissao]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2009-05-05;11934"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2009/lei-11934-2009-05-05.md"
 titulo: "Lei nº 11.934 de 05/05/2009"

@@ -6,7 +6,7 @@ tipo_anexo: termo-referencia
 estudo: "Relatório Ambiental – RA"
 atividades: [aquicultura]
 modalidades: [lp, li]
-tags: [relatorio-ambiental, aquicultura, licenciamento-simplificado]
+tags: [relatorio-ambiental, aquicultura, licenciamento-monofasico]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução (texto compilado com a Resolução 459/2013); conversão e conferência em 16/12/2026"
 ---
 

@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-54-2023]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[portaria-iap-260-2014]]", "[[resolucao-cema-94-2014]]"]
-tags: [aterro-sanitario, eia-rima, residuo-solido-urbano]
+tags: [aterro-sanitario, estudo-impacto-ambiental, residuo-solido-urbano]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5863); texto digitado no sistema, não é a publicação oficial"
 ---
 

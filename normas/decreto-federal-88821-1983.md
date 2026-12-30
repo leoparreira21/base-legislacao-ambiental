@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-62127-1968]]", "[[lei-federal-7092-1983]]"]
-tags: []
+tags: [produto-perigoso, transporte-produtos-perigosos, transporte, vistoria]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1983-10-06;88821"
 origem: "ctresb-leis 15eb09b618f federal/decretos/1983/dec-88821-1983-10-06.md"
 titulo: "Decreto nº 88.821 de 06/10/1983"

@@ -16,7 +16,7 @@ alterado_por: ["[[resolucao-conama-456-2013]]", "[[resolucao-conama-493-2019]]"]
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-6938-1981]]", "[[lei-federal-8723-1993]]", "[[resolucao-conama-297-2002]]"]
-tags: ["emissao-atmosferica", "fonte-movel", "padrao-de-emissao", "fabricante", "ensaio"]
+tags: [emissao-atmosferica, fonte-movel, padrao-emissao, fabricante, ensaio]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da Resolução (texto que não substitui o publicado no DOU de 14 de julho de 2011); conversão e conferência em 15/12/2026"
 data_publicacao: 2011-07-14
 publicacao: "Publicada no DOU nº 134, de 14 de julho de 2011, pág. 69"

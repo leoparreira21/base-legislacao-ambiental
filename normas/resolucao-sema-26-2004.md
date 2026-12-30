@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-11-2003]]", "[[decreto-estadual-3471-2001]]", "[[decreto-estadual-4514-2001]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11352-1996]]", "[[lei-estadual-8495-1987]]"]
-tags: [drenagem]
+tags: [sistema-drenagem]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=369); texto digitado no sistema, não é a publicação oficial"
 ---
 

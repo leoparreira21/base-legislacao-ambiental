@@ -6,7 +6,7 @@ tipo_anexo: termo-referencia
 estudo: "Programa de Monitoramento Ambiental"
 atividades: [aquicultura]
 modalidades: [lo, lp]
-tags: [monitoramento-ambiental, aquicultura, qualidade-da-agua, efluente]
+tags: [monitoramento, aquicultura, qualidade-da-agua, efluente]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução (texto compilado com a Resolução 459/2013); conversão e conferência em 16/12/2026"
 ---
 

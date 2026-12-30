@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-complementar-federal-101-2000]]", "[[lei-federal-9433-1997]]", "[[medida-provisoria-165-2004]]"]
-tags: []
+tags: [recurso-hidrico, bacia-hidrografica, ana, cobranca-uso-agua]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2004-06-09;10881"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2004/lei-10881-2004-06-09.md"
 titulo: "Lei nº 10.881 de 09/06/2004"

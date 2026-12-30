@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [mudanca-climatica, gee, inventario-emissoes]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1998-07-01;2652"
 origem: "ctresb-leis 15eb09b618f federal/decretos/1998/dec-2652-1998-07-01.md"
 titulo: "Decreto nº 2.652 de 01/07/1998"

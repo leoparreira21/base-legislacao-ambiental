@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-5869-1973]]"]
-tags: []
+tags: [dano-ambiental, ministerio-publico]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1985-07-24;7347"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/1985/lei-7347-1985-07-24.md"
 titulo: "Lei nº 7.347 de 24/07/1985"

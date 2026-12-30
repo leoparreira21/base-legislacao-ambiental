@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-10410-2002]]", "[[lei-federal-11156-2005]]", "[[lei-federal-11284-2006]]", "[[lei-federal-11357-2006]]", "[[lei-federal-13019-2014]]", "[[lei-federal-5645-1970]]", "[[lei-federal-7735-1989]]", "[[lei-federal-7957-1989]]", "[[lei-federal-8028-1990]]", "[[lei-federal-8987-1995]]", "[[lei-federal-9985-2000]]", "[[medida-provisoria-2216-37-2001]]"]
-tags: []
+tags: [unidade-conservacao, compensacao]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2007-08-28;11516"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2007/lei-11516-2007-08-28.md"
 titulo: "Lei nº 11.516 de 28/08/2007"

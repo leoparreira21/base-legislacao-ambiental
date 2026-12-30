@@ -15,7 +15,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-6099-2007]]", "[[instrucao-normativa-ibama-31-2009]]", "[[lei-complementar-federal-140-2011]]", "[[lei-federal-6938-1981]]"]
-tags: ["produtos-perigosos", "transporte-produtos-perigosos", "cadastro-tecnico-federal", "autorizacao-ambiental"]
+tags: [produto-perigoso, transporte-produtos-perigosos, ctf, autorizacao-ambiental]
 fonte: "Edição de 10/05/2012 da Seção 1 do DOU (PDF hospedado pelo Ministério de Minas e Energia, gov.br/mme); conversão e conferência em 16/12/2026"
 data_publicacao: 2012-05-10
 publicacao: "Diário Oficial da União nº 90, de 10/05/2012, Seção 1, pág. 119"

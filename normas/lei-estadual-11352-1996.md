@@ -20,7 +20,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-8848-1987]]", "[[lei-estadual-7978-1984]]", "[[lei-estadual-8289-1986]]", "[[lei-estadual-8485-1987]]"]
-tags: [agrotoxico, monitoramento-ambiental, recurso-hidrico, unidade-conservacao, fiscalizacao, licenciamento-ambiental, residuo-solido, arborizacao-urbana, educacao-ambiental, floresta-plantada]
+tags: [agrotoxico, monitoramento, recurso-hidrico, unidade-conservacao, fiscalizacao, licenciamento-ambiental, residuo-solido, arborizacao-urbana, educacao-ambiental, floresta-plantada]
 fonte: "Impressão do texto do Sistema de Informações Ambientais do Paraná (SIA, celepar7.pr.gov.br, codigo=1330), 3 páginas, impressa em 26/11/2026 e enviada por Leo com o nome de arquivo 'LE_10066_1992'. O texto diz: 'O texto abaixo não substitui o publicado no Diário Oficial'."
 ---
 

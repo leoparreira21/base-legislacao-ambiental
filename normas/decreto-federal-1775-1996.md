@@ -14,7 +14,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-22-1991]]", "[[decreto-federal-608-1992]]", "[[lei-federal-5371-1967]]", "[[lei-federal-6001-1973]]"]
-tags: ["terras-indigenas", "demarcacao", "procedimento-administrativo"]
+tags: [terra-indigena, demarcacao, procedimento-administrativo]
 fonte: "Portal da Câmara dos Deputados, Legislação Informatizada, \"Publicação Original\" do Decreto nº 1.775/1996; conversão e conferência em 16/12/2026"
 data_publicacao: 1996-01-09
 publicacao: "Diário Oficial da União de 09/01/1996, Seção 1, pág. 265 (Coleção de Leis do Brasil, 1996, pág. 1775)"

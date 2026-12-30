@@ -16,7 +16,7 @@ alterado_por: ["[[lei-federal-7804-1989]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-88351-1983]]", "[[decreto-federal-99274-1990]]", "[[lei-federal-4771-1965]]", "[[lei-federal-5197-1967]]", "[[lei-federal-7804-1989]]"]
-tags: ["estacao-ecologica", "area-de-protecao-ambiental", "unidade-de-conservacao"]
+tags: [estacao-ecologica, apa, unidade-conservacao]
 fonte: "Portal da Câmara dos Deputados, Legislação Informatizada, \"Texto Atualizado (HTML)\" da Lei nº 6.902/1981; conversão e conferência em 16/12/2026"
 data_publicacao: 1981-04-28
 publicacao: "Diário Oficial da União de 28/04/1981, Seção 1, pág. 7557 (Coleção de Leis do Brasil, 1981, vol. 3, pág. 19)"

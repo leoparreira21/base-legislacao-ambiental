@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-6514-2008]]", "[[lei-federal-12651-2012]]"]
-tags: []
+tags: [programa-regularizacao-ambiental, car, sicar, reserva-legal, app, termo-compromisso, compensacao-reserva-legal, imovel-rural, passivo-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2014-05-05;8235"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2014/dec-8235-2014-05-05.md"
 titulo: "Decreto nº 8.235 de 05/05/2014"

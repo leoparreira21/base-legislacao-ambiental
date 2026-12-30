@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-62934-1968]]", "[[decreto-lei-federal-227-1967]]", "[[lei-federal-4425-1964]]", "[[lei-federal-6205-1975]]", "[[lei-federal-7805-1989]]"]
-tags: []
+tags: [mineracao, direito-minerario, impacto-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1990-01-09;98812"
 origem: "ctresb-leis 15eb09b618f federal/decretos/1990/dec-98812-1990-01-09.md"
 titulo: "Decreto nº 98.812 de 09/01/1990"

@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-12527-2011]]", "[[lei-federal-12813-2013]]", "[[lei-federal-9784-1999]]"]
-tags: []
+tags: [substancia-perigosa, avaliacao-risco, fabricante, fiscalizacao]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2024-11-13;15022"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2024/lei-15022-2024-11-13.md"
 titulo: "Lei nº 15.022 de 13/11/2024"

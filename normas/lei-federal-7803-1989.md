@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-4771-1965]]"]
-tags: []
+tags: [reserva-legal, app, reposicao-florestal]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1989-07-18;7803"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/1989/lei-7803-1989-07-18.md"
 titulo: "Lei nº 7.803 de 18/07/1989"

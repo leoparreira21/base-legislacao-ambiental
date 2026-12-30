@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-lei-federal-2848-1940]]", "[[lei-federal-10650-2003]]", "[[lei-federal-10683-2003]]", "[[lei-federal-12651-2012]]", "[[lei-federal-14133-2021]]", "[[lei-federal-4771-1965]]", "[[lei-federal-5868-1972]]", "[[lei-federal-6015-1973]]", "[[lei-federal-6938-1981]]", "[[lei-federal-8443-1992]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9605-1998]]", "[[lei-federal-9985-2000]]"]
-tags: []
+tags: [florestas-publicas, concessao-florestal, manejo-florestal, licitacao]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2006-03-02;11284"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2006/lei-11284-2006-03-02.md"
 titulo: "Lei nº 11.284 de 02/03/2006"

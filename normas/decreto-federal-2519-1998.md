@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: []
-tags: []
+tags: [biodiversidade, especie-ameacada, especie-exotica]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1998-03-16;2519"
 origem: "ctresb-leis 15eb09b618f federal/decretos/1998/dec-2519-1998-03-16.md"
 titulo: "Decreto nº 2.519 de 16/03/1998"

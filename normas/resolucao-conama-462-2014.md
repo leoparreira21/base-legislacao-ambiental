@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-7390-2010]]", "[[decreto-federal-99556-1990]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12187-2009]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7661-1988]]", "[[resolucao-conama-237-1997]]", "[[resolucao-conama-279-2001]]"]
-tags: ["energia-eolica", "licenciamento-ambiental", "licenciamento-simplificado", "eia-rima", "geracao-energia"]
+tags: [geracao-energia, licenciamento-ambiental, licenciamento-monofasico, estudo-impacto-ambiental]
 fonte: "Portal do CONAMA (conama.mma.gov.br), PDF da resolução (texto já retificado conforme o DOU de 23/10/2014); conversão e conferência em 16/12/2026"
 publicacao: "Texto já retificado conforme publicação no DOU de 23/10/2014, Seção 1, pág. 70 (a data da publicação original não consta do PDF)"
 ---

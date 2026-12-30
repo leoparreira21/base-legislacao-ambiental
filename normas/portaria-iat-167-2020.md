@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-12527-2011]]"]
-tags: []
+tags: [certidao]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4460); texto digitado no sistema, não é a publicação oficial"
 ---
 

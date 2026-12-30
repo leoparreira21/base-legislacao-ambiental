@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-1354-1994]]", "[[decreto-federal-2519-1998]]", "[[lei-federal-6938-1981]]"]
-tags: []
+tags: [biodiversidade, unidade-conservacao, especie-ameacada, especie-exotica]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2002-08-22;4339"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2002/dec-4339-2002-08-22.md"
 titulo: "Decreto nº 4.339 de 22/08/2002"

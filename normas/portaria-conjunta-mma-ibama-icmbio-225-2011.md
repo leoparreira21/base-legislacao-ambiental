@@ -15,7 +15,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-4340-2002]]", "[[decreto-federal-6099-2007]]", "[[decreto-federal-6100-2007]]", "[[decreto-federal-6848-2009]]", "[[lei-federal-9985-2000]]", "[[resolucao-conama-371-2006]]"]
-tags: ["compensacao-ambiental", "unidade-conservacao", "licenciamento-federal"]
+tags: [compensacao, unidade-conservacao, licenciamento-federal]
 fonte: "Portal do Ibama (gov.br/ibama), reprodução em PDF das págs. 80-81 da Seção 1 do DOU nº 125, de 01/07/2011; conversão e conferência em 16/12/2026"
 data_publicacao: 2011-07-01
 publicacao: "Diário Oficial da União nº 125, de 01/07/2011, Seção 1, págs. 80-81"

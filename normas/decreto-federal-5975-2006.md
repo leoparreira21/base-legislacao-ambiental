@@ -16,7 +16,7 @@ alterado_por: ["[[decreto-federal-6514-2008]]"]
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-4771-1965]]"]
-tags: []
+tags: [reposicao-florestal, manejo-florestal, supressao-vegetacao, uso-alternativo-solo, materia-prima-florestal, plano-suprimento-sustentavel, transporte-florestal, carvao-vegetal]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2006-11-30;5975"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2006/dec-5975-2006-11-30.md"
 titulo: "Decreto nº 5.975 de 30/11/2006"

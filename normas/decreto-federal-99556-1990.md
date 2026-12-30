@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-99274-1990]]", "[[lei-federal-6938-1981]]"]
-tags: []
+tags: [cavidade-natural, area-influencia, estudo-impacto-ambiental, impacto-ambiental]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:1990-10-01;99556"
 origem: "ctresb-leis 15eb09b618f federal/decretos/1990/dec-99556-1990-10-01.md"
 titulo: "Decreto nº 99.556 de 01/10/1990"

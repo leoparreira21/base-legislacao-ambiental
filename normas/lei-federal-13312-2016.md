@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[lei-federal-11445-2007]]"]
-tags: []
+tags: [abastecimento, condominio, saneamento]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2016-07-12;13312"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2016/lei-13312-2016-07-12.md"
 titulo: "Lei nº 13.312 de 12/07/2016"

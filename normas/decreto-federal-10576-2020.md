@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-4895-2003]]", "[[decreto-federal-6040-2007]]", "[[lei-federal-11959-2009]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9636-1998]]", "[[lei-federal-9984-2000]]"]
-tags: []
+tags: [aquicultura, dominio-uniao, outorga, recurso-hidrico, reservatorio, parque-aquicola, formas-jovens]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2020-12-14;10576"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2020/dec-10576-2020-12-14.md"
 titulo: "Decreto nº 10.576 de 14/12/2020"

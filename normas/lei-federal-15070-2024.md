@@ -17,7 +17,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-lei-federal-467-1969]]", "[[lei-federal-10603-2002]]", "[[lei-federal-13123-2015]]", "[[lei-federal-14515-2022]]", "[[lei-federal-14785-2023]]", "[[lei-federal-6894-1980]]", "[[lei-federal-6938-1981]]", "[[lei-federal-8171-1991]]", "[[lei-federal-9279-1996]]"]
-tags: []
+tags: [bioinsumo, uso-proprio, agropecuaria, fiscalizacao, comercializacao, uso-agricola]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2024-12-23;15070"
 origem: "ctresb-leis 15eb09b618f federal/leis-ordinarias/2024/lei-15070-2024-12-23.md"
 titulo: "Lei nº 15.070 de 23/12/2024"

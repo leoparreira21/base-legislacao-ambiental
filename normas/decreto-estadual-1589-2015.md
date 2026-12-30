@@ -19,7 +19,7 @@ alterado_por: ["[[decreto-estadual-9659-2018]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-9659-2018]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-8485-1987]]"]
-tags: [bacia-hidrografica, recursos-hidricos]
+tags: [bacia-hidrografica, recurso-hidrico]
 fonte: "Portal Legislação Estadual do Paraná (legislacao.pr.gov.br, codAto=142268), texto compilado a partir da visualização \"Alterado\"; o portal diz: \"Este texto não substitui o publicado no Diário Oficial do Estado\""
 ---
 

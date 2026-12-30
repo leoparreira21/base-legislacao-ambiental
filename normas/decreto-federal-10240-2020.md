@@ -16,7 +16,7 @@ alterado_por: ["[[decreto-federal-10936-2022]]"]
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-7404-2010]]", "[[decreto-federal-9177-2017]]", "[[lei-complementar-federal-140-2011]]", "[[lei-federal-12305-2010]]"]
-tags: []
+tags: [logistica-reversa, eletroeletronico, fabricante, destinacao-final, residuo-solido, educacao-ambiental, armazenamento-temporario]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2020-02-12;10240"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2020/dec-10240-2020-02-12.md"
 titulo: "Decreto nº 10.240 de 12/02/2020"

@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-6514-2008]]", "[[decreto-federal-7029-2009]]", "[[lei-complementar-federal-140-2011]]", "[[lei-federal-12651-2012]]"]
-tags: []
+tags: [car, sicar, programa-regularizacao-ambiental, app, reserva-legal, uso-restrito, imovel-rural, termo-compromisso]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2012-10-17;7830"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2012/dec-7830-2012-10-17.md"
 titulo: "Decreto nº 7.830 de 17/10/2012"

@@ -16,7 +16,7 @@ alterado_por: ["[[instrucao-normativa-ibama-11-2013]]"]
 revoga: ["[[instrucao-normativa-ibama-47-2004]]"]
 revogado_por: []
 cita: ["[[decreto-federal-4340-2002]]", "[[decreto-federal-6099-2007]]", "[[decreto-federal-6514-2008]]", "[[decreto-federal-6848-2009]]", "[[instrucao-normativa-ibama-184-2008]]", "[[instrucao-normativa-ibama-47-2004]]", "[[lei-federal-9605-1998]]", "[[lei-federal-9985-2000]]", "[[resolucao-conama-371-2006]]", "[[resolucao-conama-6-1986]]"]
-tags: ["compensacao-ambiental", "licenciamento-ambiental", "unidade-conservacao", "licenciamento-federal", "eia-rima"]
+tags: [compensacao, licenciamento-ambiental, unidade-conservacao, licenciamento-federal, estudo-impacto-ambiental]
 fonte: "Portal do Ibama (gov.br/ibama), reprodução em PDF das págs. 80-81 da Seção 1 do DOU nº 135, de 15/07/2011; conversão e conferência em 16/12/2026"
 data_publicacao: 2011-07-15
 publicacao: "Diário Oficial da União nº 135, de 15/07/2011, Seção 1, págs. 80-81"

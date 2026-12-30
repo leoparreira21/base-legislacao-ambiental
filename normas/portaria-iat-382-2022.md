@@ -18,7 +18,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-10700-2022]]", "[[decreto-estadual-10763-2022]]", "[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[portaria-iat-171-2022]]"]
-tags: [recursos-hidricos]
+tags: [recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=5471); texto digitado no sistema, não é a publicação oficial"
 ---
 

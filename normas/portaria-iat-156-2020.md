@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-3813-2020]]", "[[decreto-estadual-3820-2020]]", "[[decreto-estadual-4696-2016]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]"]
-tags: [captacao, pesca, recursos-hidricos]
+tags: [captacao, pesca, recurso-hidrico]
 fonte: "SIA/Celepar (consulta de atos normativos, Codigo=4454); texto digitado no sistema, não é a publicação oficial"
 ---
 

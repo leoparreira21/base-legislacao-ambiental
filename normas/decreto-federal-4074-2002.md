@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-2018-1996]]", "[[lei-federal-7802-1989]]", "[[lei-federal-9294-1996]]", "[[lei-federal-9605-1998]]", "[[lei-federal-9784-1999]]"]
-tags: []
+tags: [agrotoxico, fiscalizacao, embalagem, posto-recebimento, armazenamento, transporte, rotulagem, destinacao-final, laboratorio]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2002-01-04;4074"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2002/dec-4074-2002-01-04.md"
 titulo: "Decreto nº 4.074 de 04/01/2002"

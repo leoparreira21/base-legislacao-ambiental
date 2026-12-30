@@ -16,7 +16,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-3725-2001]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7661-1988]]", "[[lei-federal-9433-1997]]", "[[lei-federal-9636-1998]]"]
-tags: []
+tags: [zona-costeira, praia, zoneamento, plano-intervencao, licenciamento-ambiental, uso-solo]
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2004-12-07;5300"
 origem: "ctresb-leis 15eb09b618f federal/decretos/2004/dec-5300-2004-12-07.md"
 titulo: "Decreto nº 5.300 de 07/12/2004"
