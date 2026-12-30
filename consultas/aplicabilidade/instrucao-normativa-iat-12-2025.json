@@ -1,0 +1,239 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "instrucao-normativa-iat-12-2025",
+  "norma_sha256": "7e006ad4c3034ec751563647a895b458f999a0aee87fb3066363807460d7cc86",
+  "data_leitura": "2026-12-30",
+  "papel": "exigencia_direta",
+  "resumo": "Aplica-se à exploração, transporte e corte urbano de espécies florestais exóticas. Dispensa reposição ou autorização nos casos previstos, mas mantém licenciamento e controles para corte significativo ou de interesse especial.",
+  "territorio": "Paraná",
+  "atividades": [
+    "plantio e exploração de espécies exóticas",
+    "transporte de matéria-prima exótica",
+    "corte urbano"
+  ],
+  "sinais": [
+    "toras exóticas",
+    "corte em área pública urbana",
+    "pedido de reposição"
+  ],
+  "aplicacoes": [
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "A matéria-prima florestal usada vem comprovadamente de plantio com espécies exóticas.",
+      "exige": "Isentar da obrigatoriedade de reposição florestal aquele que comprovadamente utilize matéria prima florestal oriunda de plantio com espécies exóticas, nos termos do artigo 15, inciso II, alínea c, do Decreto Federal nº 5.975, de 30 de novembro de 2006.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art1",
+        "art1_cpt"
+      ],
+      "trecho": "Isentar da obrigatoriedade de reposição florestal aquele que comprovadamente utilize matéria prima florestal oriunda de plantio com espécies exóticas, nos termos do artigo 15, inciso II, alínea c, do Decreto Federal nº 5"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "Há exploração ou transporte de matéria-prima florestal exótica.",
+      "exige": "Isentar a exploração e o transporte de matéria prima florestal exótica da necessidade de prévia autorização do IAT, nos termos que especifica.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art2",
+        "art2_cpt"
+      ],
+      "trecho": "Isentar a exploração e o transporte de matéria prima florestal exótica da necessidade de prévia autorização do IAT, nos termos que especifica."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 3: Determinar a inexigibilidade de aprovação prévia pelo Instituto Água e Terra para o corte de árvores de espécies exóticas, situados em áreas públicas que estejam localizadas no per",
+      "exige": "Na IN IAT 12/2025, o art. 3 determina: Determinar a inexigibilidade de aprovação prévia pelo Instituto Água e Terra para o corte de árvores de espécies exóticas, situados em áreas públicas que estejam localizadas no perímetro urbano dos Municípios, ficando tal demanda sob responsabilidade dos Municípios desde que aten",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art3",
+        "art3_cpt"
+      ],
+      "trecho": "Determinar a inexigibilidade de aprovação prévia pelo Instituto Água e Terra para o corte de árvores de espécies exóticas, situados em áreas públicas que estejam localizadas no perímetro urbano dos Municípios, ficando ta"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 4: Ficam isentos da obrigatoriedade de reposição florestal aquele que comprovadamente utilize matéria prima florestal proveniente de plantio com espécies exóticas, nos termos do artig",
+      "exige": "Na IN IAT 12/2025, o art. 4 determina: Ficam isentos da obrigatoriedade de reposição florestal aquele que comprovadamente utilize matéria prima florestal proveniente de plantio com espécies exóticas, nos termos do artigo 15, inciso II, alínea c, do Decreto Federal nº 5.975, de 30 de novembro de 2006.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art4",
+        "art4_cpt"
+      ],
+      "trecho": "Ficam isentos da obrigatoriedade de reposição florestal aquele que comprovadamente utilize matéria prima florestal proveniente de plantio com espécies exóticas, nos termos do artigo 15, inciso II, alínea c, do Decreto Fe"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 5: Os responsáveis legais por reflorestamentos de espécies exóticas vinculados ao IAT por meio de Projetos Técnicos de Reflorestamento ou de Levantamentos Circunstanciados permanecem ",
+      "exige": "Na IN IAT 12/2025, o art. 5 determina: Os responsáveis legais por reflorestamentos de espécies exóticas vinculados ao IAT por meio de Projetos Técnicos de Reflorestamento ou de Levantamentos Circunstanciados permanecem com a obrigação de prestar as informações deles decorrentes até o final da rotação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art5",
+        "art5_cpt"
+      ],
+      "trecho": "Os responsáveis legais por reflorestamentos de espécies exóticas vinculados ao IAT por meio de Projetos Técnicos de Reflorestamento ou de Levantamentos Circunstanciados permanecem com a obrigação de prestar as informaçõe"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 6: Todos os débitos e compromissos de reposição florestal assumidos por pessoas físicas ou jurídicas junto ao órgão ambiental, nos termos do Decreto nº 1.940, de 03 de junho de 1996, ",
+      "exige": "Na IN IAT 12/2025, o art. 6 determina: Todos os débitos e compromissos de reposição florestal assumidos por pessoas físicas ou jurídicas junto ao órgão ambiental, nos termos do Decreto nº 1.940, de 03 de junho de 1996, que instituiu o Sistema Estadual de Reposição Florestal Obrigatória – SERFLOR, em especial os decorr",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art6",
+        "art6_cpt"
+      ],
+      "trecho": "Todos os débitos e compromissos de reposição florestal assumidos por pessoas físicas ou jurídicas junto ao órgão ambiental, nos termos do Decreto nº 1.940, de 03 de junho de 1996, que instituiu o Sistema Estadual de Repo"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 7: Os plantios de espécies florestais exóticas seguirão as normas do licenciamento ambiental pertinentes.",
+      "exige": "Na IN IAT 12/2025, o art. 7 determina: Os plantios de espécies florestais exóticas seguirão as normas do licenciamento ambiental pertinentes.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art7",
+        "art7_cpt"
+      ],
+      "trecho": "Os plantios de espécies florestais exóticas seguirão as normas do licenciamento ambiental pertinentes."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O material florestal é de espécie exótica e o interessado pretende explorar ou transportar.",
+      "exige": "Fica dispensada de prévia autorização para exploração e transporte, a matéria prima florestal de espécies exóticas.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art8",
+        "art8_cpt"
+      ],
+      "trecho": "Fica dispensada de prévia autorização para exploração e transporte, a matéria prima florestal de espécies exóticas."
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O corte de árvores exóticas em área urbana é significativo ou envolve espécie de interesse especial.",
+      "exige": "No caso de retiradas significativas de árvores ou espécies que representem interesse especial para a população, envolvendo remodelação de ruas e/ou avenidas, praças e parques, a mesma deverá ser efetuada com base em projeto com a descrição dos benefícios desta ação, aprovada pela comunidade, mediante consulta pública.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art9",
+        "art9_cpt"
+      ],
+      "trecho": "No caso de retiradas significativas de árvores ou espécies que representem interesse especial para a população, envolvendo remodelação de ruas e/ou avenidas, praças e parques, a mesma deverá ser efetuada com base em proj"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 10: O corte de árvores exóticas situadas em áreas públicas, localizadas no perímetro urbano dos Municípios deverá atender prioritariamente os seguintes objetivos:",
+      "exige": "Na IN IAT 12/2025, o art. 10 determina: O corte de árvores exóticas situadas em áreas públicas, localizadas no perímetro urbano dos Municípios deverá atender prioritariamente os seguintes objetivos:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art10",
+        "art10_cpt"
+      ],
+      "trecho": "O corte de árvores exóticas situadas em áreas públicas, localizadas no perímetro urbano dos Municípios deverá atender prioritariamente os seguintes objetivos:"
+    },
+    {
+      "aspecto": "app_vegetacao",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 11: O não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas na Lei Federal nº 9.605, de 12 de fevereiro de 1998 e no Decreto Federal nº 6.5",
+      "exige": "Na IN IAT 12/2025, o art. 11 determina: O não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas na Lei Federal nº 9.605, de 12 de fevereiro de 1998 e no Decreto Federal nº 6.514, de 22 de julho de 2008.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art11",
+        "art11_cpt"
+      ],
+      "trecho": "O não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas na Lei Federal nº 9.605, de 12 de fevereiro de 1998 e no Decreto Federal nº 6.514, de 22 de julho de 2008."
+    }
+  ],
+  "nao_se_aplica": [
+    "Fora do âmbito da IN IAT 12-2025: o caso não envolve plantio e exploração de espécies exóticas nem apresenta o sinal toras exóticas."
+  ],
+  "relacoes": [],
+  "artigos_sem_efeito_no_caso": [
+    "art12",
+    "art13"
+  ],
+  "duvidas": []
+}

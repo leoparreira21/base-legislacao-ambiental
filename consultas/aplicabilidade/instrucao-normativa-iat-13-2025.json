@@ -1,0 +1,142 @@
+{
+  "formato": "aplicabilidade/1",
+  "norma": "instrucao-normativa-iat-13-2025",
+  "norma_sha256": "0a1765155729781196a5a4d0e52370c5ee740863d484b06266962139d36ffdc7",
+  "data_leitura": "2026-12-30",
+  "papel": "procedimento",
+  "resumo": "Define quando projetos agropecuários e plantios florestais exóticos em áreas incultas exigem EIA/RIMA e impõe regras adicionais em APA e zonas de amortecimento de unidades de conservação.",
+  "territorio": "Paraná",
+  "atividades": [
+    "projeto agropecuário",
+    "plantio florestal exótico"
+  ],
+  "sinais": [
+    "área inculta",
+    "APA",
+    "zona de amortecimento"
+  ],
+  "aplicacoes": [
+    {
+      "aspecto": "licenciamento",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 1: Estabelecer critérios para de exigência de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA) nos licenciamentos ambientais de projetos agropecuários e plant",
+      "exige": "Na IN IAT 13/2025, o art. 1 determina: Estabelecer critérios para de exigência de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA) nos licenciamentos ambientais de projetos agropecuários e plantios florestais de espécies exóticas que contemplem áreas incultas, menores de 1.000 hectares, quando",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art1",
+        "art1_cpt"
+      ],
+      "trecho": "Estabelecer critérios para de exigência de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA) nos licenciamentos ambientais de projetos agropecuários e plantios florestais de espécies exóticas que "
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O projeto agropecuário ou plantio florestal exótico ocupa área inculta no limite do próprio artigo.",
+      "exige": "Dependerá da apresentação de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA), projetos agropecuários e plantios florestais de espécies exóticas a serem executados em áreas incultas, menores de 1.000 hectares, quando:",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art2",
+        "art2_cpt"
+      ],
+      "trecho": "Dependerá da apresentação de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA), projetos agropecuários e plantios florestais de espécies exóticas a serem executados em áreas incultas, menores de 1"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O plantio está em Área de Proteção Ambiental.",
+      "exige": "Quando se tratar de Áreas de Proteção Ambiental (APA), o plantio deverá obedecer aos critérios técnicos estabelecidos no Plano de Manejo, ouvido o responsável pela Unidade de Conservação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art3",
+        "art3_cpt"
+      ],
+      "trecho": "Quando se tratar de Áreas de Proteção Ambiental (APA), o plantio deverá obedecer aos critérios técnicos estabelecidos no Plano de Manejo, ouvido o responsável pela Unidade de Conservação."
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "A área está em Zona de Amortecimento de Unidade de Conservação de Proteção Integral.",
+      "exige": "Quando a área objeto do licenciamento estiver inserida em Zonas de Amortecimento das Unidades de Conservação de Proteção Integral, o licenciamento para o plantio dependerá da anuência prévia do Gestor da Unidade de Conservação.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art4",
+        "art4_cpt"
+      ],
+      "trecho": "Quando a área objeto do licenciamento estiver inserida em Zonas de Amortecimento das Unidades de Conservação de Proteção Integral, o licenciamento para o plantio dependerá da anuência prévia do Gestor da Unidade de Conse"
+    },
+    {
+      "aspecto": "licenciamento",
+      "quando": "O projeto se enquadra nos casos do art. 2º e precisa de decisão sobre EIA/RIMA.",
+      "exige": "A exigência de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA) para o licenciamento ambiental dos projetos especificados no Art. 1º aplicam-se apenas aos novos projetos agropecuários apresentados, referentes às áreas incultas, não se referindo às áreas já plantadas.",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "decisivo",
+      "depende_de": [],
+      "dispositivos": [
+        "art5",
+        "art5_cpt"
+      ],
+      "trecho": "A exigência de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA) para o licenciamento ambiental dos projetos especificados no Art. 1º aplicam-se apenas aos novos projetos agropecuários apresentado"
+    },
+    {
+      "aspecto": "infracoes_sancoes",
+      "quando": "O pedido, a vistoria ou o documento apresenta o elemento descrito no art. 7: Esta Instrução Normativa entrará em vigor na data da sua publicação. EVERTON LUIZ DA COSTA SOUZA Diretor-Presidente do Instituto Água e Terra",
+      "exige": "Na IN IAT 13/2025, o art. 7 determina: Esta Instrução Normativa entrará em vigor na data da sua publicação. EVERTON LUIZ DA COSTA SOUZA Diretor-Presidente do Instituto Água e Terra",
+      "fase": [
+        "LP",
+        "LI",
+        "LO",
+        "renovacao",
+        "fiscalizacao"
+      ],
+      "peso": "importante",
+      "depende_de": [],
+      "dispositivos": [
+        "art7",
+        "art7_cpt"
+      ],
+      "trecho": "Esta Instrução Normativa entrará em vigor na data da sua publicação. EVERTON LUIZ DA COSTA SOUZA Diretor-Presidente do Instituto Água e Terra"
+    }
+  ],
+  "nao_se_aplica": [
+    "Fora do âmbito da IN IAT 13-2025: o caso não envolve projeto agropecuário nem apresenta o sinal área inculta."
+  ],
+  "relacoes": [],
+  "artigos_sem_efeito_no_caso": [
+    "art6"
+  ],
+  "duvidas": []
+}
