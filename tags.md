@@ -357,7 +357,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#incra` | 1 |
 | `#indeferimento` | 4 |
 | `#indicador-desempenho` | 1 |
-| `#industria` | 13 |
+| `#industria` | 15 |
 | `#industria-alimenticia` | 7 |
 | `#industria-bebidas` | 2 |
 | `#industria-borracha` | 5 |
@@ -403,7 +403,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#iphan` | 11 |
 | `#iqar` | 3 |
 | `#irregularidade` | 1 |
-| `#irrigacao` | 14 |
+| `#irrigacao` | 15 |
 | `#isencao` | 12 |
 | `#isolamento-acustico` | 3 |
 | `#itr` | 1 |
@@ -434,13 +434,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 54 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 331 |
+| `#licenciamento-ambiental` | 332 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 51 |
 | `#licenciamento-municipal` | 12 |
 | `#licenciamento-ordinario` | 1 |
 | `#licenciamento-previo` | 1 |
+| `#licenciamento-simplificado` | 1 |
 | `#licenciamento-trifasico` | 18 |
 | `#licitacao` | 10 |
 | `#limite-tolerancia` | 1 |
@@ -543,7 +544,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#orgao-ambiental-capacitado` | 2 |
 | `#orgao-gestor` | 6 |
 | `#orgao-interveniente` | 1 |
-| `#outorga` | 121 |
+| `#outorga` | 122 |
 | `#outorga-onerosa` | 1 |
 | `#outorga-previa` | 18 |
 | `#oxigenio-referencia` | 4 |
@@ -716,6 +717,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#recomposicao-vegetacao` | 2 |
 | `#recuperacao-energetica` | 2 |
 | `#recurso-hidrico` | 116 |
+| `#recursos-hidricos` | 1 |
 | `#redacao-alterada` | 34 |
 | `#rede-eletrica` | 2 |
 | `#rede-esgoto` | 4 |

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resolução CONAMA nº 284, de 30 de agosto de 2001</title>
+<style>
+:root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#0D2238;--texto:#F6F7F5;--suave:#C6D5DE;--linha:#4B6A7C;--realce:#A6D36A;--realce-fundo:#1B4B3E;--revogado:#A7B9C4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
+header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
+.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
+.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
+.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
+.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
+.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
+.barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
+.barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
+.barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
+details{margin:2px 0}
+summary{cursor:pointer;list-style:none;padding:3px 6px;border-radius:4px;font-family:system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--suave);margin:0 .5em 1px .1em;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:var(--realce-fundo)}
+.corpo{margin-left:1.1em;padding-left:10px;border-left:1px solid var(--linha)}
+.sec>summary{font-weight:700;text-transform:none}
+.sec.n2>summary{font-size:1.05rem}
+.sec.extra>summary{font-weight:500;color:var(--suave)}
+.sec.anexo>summary{font-weight:700;color:var(--texto)}
+.art>summary{font-weight:600;color:var(--realce)}
+.disp>summary{display:inline-block;font-size:.92rem;color:var(--realce)}
+.disp[open]>summary{float:left;margin-right:6px;line-height:1.6;padding-top:0;padding-bottom:0}
+.disp[open]>.corpo{margin-left:0;padding-left:0;border-left:none;display:flow-root}
+.disp[open]>.corpo>.texto:first-child{margin-top:0}
+.disp[open]>.corpo>details{margin-left:1.6em}
+p{margin:4px 0}
+.texto{margin:2px 0 6px}
+.lin{margin:3px 0}
+.nota{font:.8rem/1.4 system-ui,sans-serif;color:var(--suave);margin:6px 0}
+.item{padding-left:1em}
+.item.r1{padding-left:2em}.item.r2{padding-left:3em}.item.r3{padding-left:4em}.item.r4{padding-left:5em}
+.revogado>summary,.revogado .texto{color:var(--revogado)}
+del{color:var(--revogado)}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--linha);color:var(--suave)}
+a{color:var(--realce)}
+.pendente{border-bottom:1px dotted var(--suave)}
+.extra{font-weight:400;font-size:.85rem}
+.tabela{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+th,td{border:1px solid var(--linha);padding:4px 8px;vertical-align:top;text-align:left}
+th{background:var(--realce-fundo);font-weight:600}
+tr.revogado td{color:var(--revogado);text-decoration:line-through}
+td.alvo,tr.alvo td{background:var(--marca)}
+img{max-width:100%;height:auto}
+code{font-size:.85em}
+.alvo{background:var(--marca);color:var(--marca-texto);border-radius:4px}
+.alvo summary,.alvo a,.alvo .texto,.alvo del{color:var(--marca-texto)}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-thumb{background:var(--scrollbar);border:2px solid var(--fundo);border-radius:6px}
+*::-webkit-scrollbar-thumb:hover{background:var(--suave)}
+:focus-visible{outline:2px solid var(--realce);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important}}
+@media(forced-colors:active){*{scrollbar-color:auto}.alvo{background:Highlight;color:HighlightText}.alvo summary,.alvo a,.alvo .texto,.alvo del{color:HighlightText}}
+.niveis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0 8px;font:.78rem system-ui,sans-serif;color:var(--suave)}
+.niveis span{margin-right:2px}
+.niveis button{font:inherit;padding:2px 8px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--suave);cursor:pointer}
+.niveis button:hover{border-color:var(--realce);color:var(--realce)}
+.niveis button.ativo{background:var(--realce-fundo);border-color:var(--realce);color:var(--realce);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="resolucao-conama-284-2001">Resolução CONAMA nº 284, de 30 de agosto de 2001</h1><p class="ementa"><strong>Ementa:</strong> Dispõe sobre o licenciamento de empreendimentos de irrigação.</p></header>
+<div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
+<details class="disp" id="preambulo"><summary title="Preâmbulo">Preâmbulo</summary><div class="corpo"><p class="texto">O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pela <a href="lei-federal-6938-1981.html">Lei nº 6.938, de 31 de agosto de 1981</a>, regulamentada pelo <a href="decreto-federal-99274-1990.html">Decreto nº 99.274, de 6 de julho de 1990</a>, e tendo em vista o disposto em seu Regimento Interno, anexo à <span class="pendente" title="Norma ainda não incluída na base: portaria-mma-326-1994">Portaria nº 326, de 15 de dezembro de 1994</span>¹⁸⁴, e</p><p>Considerando o que estabelecem as <a href="resolucao-conama-1-1986.html">Resoluções CONAMA nºs 1, de 23 de janeiro de 1986</a>, e <a href="resolucao-conama-237-1997.html">237, de 19 de dezembro de 1997</a>;</p><p>Considerando que os empreendimentos de irrigação podem causar modificações ambientais e, por isso, estão sujeitos ao licenciamento ambiental; e</p><p>Considerando a necessidade de serem editadas normas específicas para o licenciamento ambiental em projetos de irrigação, resolve:</p></div></details><details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="cpt" id="art1_cpt"><p class="texto">Para efeito desta Resolução, os empreendimentos de irrigação serão classificados em categorias, de acordo com a dimensão efetiva da área irrigada, por propriedade individual, e o método de irrigação empregado, conforme tabela a seguir:</p></div></div></details><details class="sec estrutura n5" id="art1_tab1"><summary>Tabela de classificação dos projetos de irrigação pelo método empregado e dimensão efetiva da área irrigada, por propriedade individual</summary><div class="corpo"><div class="tabela"><table><tbody><tr class="cab"><th rowspan="2">Método de irrigação empregado</th><th colspan="5">ÁREA IRRIGADA / CATEGORIA</th></tr><tr class="cab"><th>Área &lt; 50 ha</th><th>50 ha a 100 ha</th><th>100 ha a 500 ha</th><th>500 ha a 1000 ha</th><th>Área &gt; 1000 ha</th></tr><tr id="art1_tab1_lin1" title="Art. 1º, Tabela 1, linha 1"><td>Aspersão</td><td>A</td><td>A</td><td>B</td><td>C</td><td>C</td></tr><tr id="art1_tab1_lin2" title="Art. 1º, Tabela 1, linha 2"><td>Localizado</td><td>A</td><td>A</td><td>A</td><td>B</td><td>C</td></tr><tr id="art1_tab1_lin3" title="Art. 1º, Tabela 1, linha 3"><td>Superficial</td><td>A</td><td>B</td><td>B</td><td>C</td><td>C</td></tr></tbody></table></div><details class="disp" id="art1_par1"><summary title="Art. 1º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">Os métodos de irrigação empregados compreendem:</p><details class="disp" id="art1_par1_inc1" data-p="1"><summary title="Art. 1º, § 1º, inciso I">I</summary><div class="corpo"><p class="texto">Aspersão - pivô central, auto propelido, convencional e outros;</p></div></details><details class="disp" id="art1_par1_inc2" data-p="1"><summary title="Art. 1º, § 1º, inciso II">II</summary><div class="corpo"><p class="texto">Localizado - gotejamento, microaspersão, xique-xique e outros; e</p></div></details><details class="disp" id="art1_par1_inc3" data-p="1"><summary title="Art. 1º, § 1º, inciso III">III</summary><div class="corpo"><p class="texto">Superficial - sulco, inundação, faixa e outros.</p></div></details></div></details><details class="disp" id="art1_par2"><summary title="Art. 1º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">Entende-se como empreendimento de irrigação o conjunto de obras e atividades que o compõem, tais como: reservatório e captação, adução e distribuição de água, drenagem, caminhos internos e a lavoura propriamente dita, bem como qualquer outra ação indispensável à obtenção do produto final do sistema de irrigação.</p></div></details><details class="art" id="art2"><summary>Art. 2º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art2_cpt"><p class="texto">Os empreendimentos de irrigação deverão ser licenciados pelo órgão ambiental competente, devendo ser prestadas todas as informações técnicas, respectivas, na forma da legislação ambiental vigente e do disposto nesta Resolução.</p></div><details class="disp" id="art2_par1u" data-p="1"><summary title="Art. 2º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">O empreendedor, quando da intenção de desenvolver empreendimento de irrigação, deverá orientar-se junto ao órgão ambiental licenciador sobre os procedimentos para habilitação ao respectivo licenciamento ambiental.</p></div></details></div></details><details class="art" id="art3"><summary>Art. 3º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art3_cpt"><p class="texto">Os empreendimentos de irrigação deverão ser cadastrados junto ao órgão ambiental licenciador.</p></div><details class="disp" id="art3_par1u" data-p="1"><summary title="Art. 3º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">O órgão ambiental licenciador estabelecerá, com a participação das entidades de representação dos empreendedores, os critérios e procedimentos para o cadastramento, previsto no <a href="#art3_cpt">caput deste artigo</a>.</p></div></details></div></details><details class="art" id="art4"><summary>Art. 4º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art4_cpt"><p class="texto">O órgão ambiental licenciador, no exercício de sua competência e controle, expedirá Licença Prévia-LP, Licença de Instalação-LI e a Licença de Operação-LO, para os empreendimentos de irrigação.</p></div><details class="disp" id="art4_par1" data-p="1"><summary title="Art. 4º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">As licenças ambientais poderão ser expedidas isolada ou sucessivamente, de acordo com a natureza, características e fase do empreendimento.</p></div></details><details class="disp" id="art4_par2" data-p="1"><summary title="Art. 4º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">As solicitações das licenças estabelecidas no <a href="#art4_cpt">caput deste artigo</a> deverão ser acompanhadas dos documentos relacionados nos <a href="#anexo1">anexos I</a> e <a href="#anexo2">II</a> desta Resolução, de acordo com a categoria do respectivo empreendimento de irrigação.</p></div></details></div></details><details class="art" id="art5"><summary>Art. 5º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art5_cpt"><p class="texto">Os órgãos ambientais licenciadores poderão definir critérios diferenciados de exigibilidade e procedimentos alternativos para o licenciamento, considerando, além do porte, as características técnicas do empreendimento, localização, consumo de água e especificidades regionais, bem como a compatibilização do processo de licenciamento com as etapas de planejamento, implantação e operação.</p></div><details class="disp" id="art5_par1u" data-p="1"><summary title="Art. 5º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">Terão sempre prioridade os projetos que incorporem equipamentos e métodos de irrigação mais eficientes, em relação ao menor consumo de água e de energia.</p></div></details></div></details><details class="art" id="art6"><summary>Art. 6º</summary><div class="corpo"><div class="cpt" id="art6_cpt"><p class="texto">Os termos de referência para elaboração dos estudos e projetos ambientais necessários ao início do processo de licenciamento correspondente à licença a ser requerida, serão definidos pelo órgão ambiental licenciador, com a participação do empreendedor, nos termos da legislação vigente.</p></div></div></details><details class="art" id="art7"><summary>Art. 7º</summary><div class="corpo"><div class="cpt" id="art7_cpt"><p class="texto">Poderá ser admitido um único processo de licenciamento ambiental para pequenos empreendimentos e atividades similares e vizinhos, ou para aqueles integrantes de planos de desenvolvimento aprovados, previamente, pelo órgão ambiental licenciador, desde que definida a responsabilidade legal pelo conjunto de empreendimentos ou atividades.</p></div></div></details><details class="art" id="art8"><summary>Art. 8º</summary><div class="corpo"><div class="cpt" id="art8_cpt"><p class="texto">Os empreendimentos que estejam localizados em dois ou mais Estados, ou que gerem impactos ambientais diretos que ultrapassem os limites territoriais do País ou do Estado em que estiverem localizados, deverão ser licenciados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA, ouvidos os órgãos ambientais dos Estados envolvidos.</p></div></div></details><details class="art" id="art9"><summary>Art. 9º</summary><div class="corpo"><div class="cpt" id="art9_cpt"><p class="texto">No caso de indeferimento do pedido de licenciamento, em qualquer de suas modalidades, o órgão ambiental licenciador comunicará formalmente o fato ao empreendedor, informando os motivos do indeferimento.</p></div></div></details><details class="art" id="art10"><summary>Art. 10</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art10_cpt"><p class="texto">O disposto nesta Resolução será aplicado considerando as categorias e as fases de planejamento, execução ou operação em que se encontra o empreendimento.</p></div><details class="disp" id="art10_par1u" data-p="1"><summary title="Art. 10, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">Caso a etapa prevista para obtenção da LP ou LI já esteja superada, a respectiva licença não será expedida.</p></div></details></div></details><details class="art" id="art11"><summary>Art. 11</summary><div class="corpo"><div class="cpt" id="art11_cpt"><p class="texto">O empreendedor deverá apresentar os estudos ambientais pertinentes, mesmo superada a etapa de obtenção da LP e LI, que serão elaborados em consonância com as exigências estabelecidas pelo órgão ambiental licenciador, sem prejuízo do cumprimento das obrigações legais e aplicação das penalidades cabíveis.</p></div></div></details><details class="art" id="art12"><summary>Art. 12</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: incisos e §§">incisos e §§</button></div><div class="cpt" id="art12_cpt"><p class="texto">Os responsáveis pelos empreendimentos em operação, na data de expedição desta Resolução, deverão regularizar sua situação, em consonância com o órgão ambiental competente, mediante a obtenção de LO, nos termos da legislação em vigor, para a qual será exigida a apresentação dos estudos ambientais pertinentes, contendo:</p><details class="disp" id="art12_cpt_inc1" data-p="1"><summary title="Art. 12, caput, inciso I">I</summary><div class="corpo"><p class="texto">descrição geral do empreendimento;</p></div></details><details class="disp" id="art12_cpt_inc2" data-p="1"><summary title="Art. 12, caput, inciso II">II</summary><div class="corpo"><p class="texto">avaliação dos impactos ambientais provocados;</p></div></details><details class="disp" id="art12_cpt_inc3" data-p="1"><summary title="Art. 12, caput, inciso III">III</summary><div class="corpo"><p class="texto">medidas mitigadoras e de proteção ambiental adotadas ou em vias de adoção; e</p></div></details><details class="disp" id="art12_cpt_inc4" data-p="1"><summary title="Art. 12, caput, inciso IV">IV</summary><div class="corpo"><p class="texto">instrumentos gerenciais existentes ou previstos para assegurar a implementação das medidas preconizadas.</p></div></details></div><details class="disp" id="art12_par1u" data-p="1"><summary title="Art. 12, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">Os empreendimentos em operação, na data da publicação desta Resolução, deverão a esta adequar-se no prazo máximo de dois anos.</p></div></details></div></details><details class="art" id="art13"><summary>Art. 13</summary><div class="corpo"><div class="cpt" id="art13_cpt"><p class="texto">Os empreendimentos de irrigação da Categoria A poderão ter os seus processos de licenciamento simplificados, mediante aprovação do respectivo Conselho de Meio Ambiente.</p></div></div></details><details class="art" id="art14"><summary>Art. 14</summary><div class="corpo"><div class="cpt" id="art14_cpt"><p class="texto">Os órgãos ambientais licenciadores deverão observar a legislação ambiental vigente, em especial a <a href="resolucao-conama-237-1997.html">Resolução CONAMA nº 237, de 19 de dezembro de 1997</a>, no que couber.</p></div></div></details><details class="art" id="art15"><summary>Art. 15</summary><div class="corpo"><div class="cpt" id="art15_cpt"><p class="texto">Esta Resolução entra em vigor na data de sua publicação.</p><blockquote>¹⁸⁴ [Nota editorial da coletânea] Portaria revogada pela <span class="pendente" title="Norma ainda não incluída na base: portaria-mma-499-2002">Portaria MMA nº 499, de 18 de dezembro de 2002</span>.</blockquote></div></div></details></div></details><details class="sec anexo n2"><summary>ANEXOS</summary><div class="corpo"><details class="sec anexo n3" id="anexo1"><summary>ANEXO I</summary><div class="corpo"><p><strong>PROJETOS DA CATEGORIA B</strong></p><details class="sec extra n4" id="anexo1_tab1"><summary>Documentos necessários por licença (sem título no original)</summary><div class="corpo"><div class="tabela"><table><tbody><tr class="cab"><th>TIPO DE LICENÇA</th><th>DOCUMENTOS NECESSÁRIOS</th></tr><tr id="anexo1_tab1_lin1" title="Anexo I, Tabela 1, linha 1"><td>Licença Prévia LP</td><td>1 - Requerimento da LP; 2 - Cópia da publicação do pedido da LP; 3 - Cópia do pedido de outorga de uso da água; 4 - Certidão de anuência da Prefeitura Municipal ou do Governo do Distrito Federal; e 5 - Estudos Ambientais pertinentes.</td></tr><tr id="anexo1_tab1_lin2" title="Anexo I, Tabela 1, linha 2"><td>Licença de Instalação LI</td><td>1 - Requerimento da LI; 2 - Cópia da publicação do pedido da LI; 3 - Cópia da publicação da concessão da LP; 4 - Cópia do documento da Outorga de uso da água ou outro documento que a substitua; 5 - Autorização de desmatamento ou de supressão de ecossistemas naturais expedida pelo órgão competente, quando for o caso; 6 - Projetos Ambientais e de Engenharia; e 7 - Plano de Controle Ambiental contendo, no mínimo: I - Programa de controle e proteção de solo e água; e II - Programa de monitoramento de solo e água.</td></tr><tr id="anexo1_tab1_lin3" title="Anexo I, Tabela 1, linha 3"><td>Licença de Operação LO</td><td>1 - Requerimento da LO; 2 - Cópia da publicação do pedido de LO; e 3 - Cópia da publicação da concessão da LI.</td></tr></tbody></table></div></div></details></div></details><details class="sec anexo n3" id="anexo2"><summary>ANEXO II</summary><div class="corpo"><p><strong>PROJETOS DA CATEGORIA C</strong></p><details class="sec extra n4" id="anexo2_tab1"><summary>Documentos necessários por licença (sem título no original)</summary><div class="corpo"><div class="tabela"><table><tbody><tr class="cab"><th>TIPO DE LICENÇA</th><th>DOCUMENTOS NECESSÁRIOS</th></tr><tr id="anexo2_tab1_lin1" title="Anexo II, Tabela 1, linha 1"><td>Licença Prévia LP</td><td>1 - Requerimento da LP; 2 - Cópia da publicação do pedido da LP; 3 - Certidão de anuência da Prefeitura Municipal ou do Governo do Distrito Federal; 4 - Estudos de Viabilidade Técnica, Econômica, Social e Ambiental, inclusive EIA/RIMA, quando couber; e 5 - Cópia do pedido de outorga de uso da água.</td></tr><tr id="anexo2_tab1_lin2" title="Anexo II, Tabela 1, linha 2"><td>Licença de Instalação LI</td><td>1 - Requerimento da LI; 2 - Cópia da publicação do pedido da LI; 3 - Cópia da publicação da concessão da LP; 4 - Projetos Ambientais e de Engenharia; 5 - Autorização de desmatamento ou de supressão de ecossistemas naturais expedida pelo órgão competente, quando for o caso; 6 - Cópia do documento da Outorga de uso da água ou outro documento que a substitua; e 7 - Plano de Controle Ambiental envolvendo todas as fases do empreendimento, contendo, no mínimo: I - Programa de educação e mobilização ambiental; II - Programa de recuperação de áreas degradadas; III - Programa de controle e uso de explosivos na obra; IV - Programa de controle, proteção e monitoramento dos recursos hídricos e solos; V - Programa de gestão de resíduos sólidos e uso de agrotóxicos; e VI - Medidas de proteção da fauna e flora.</td></tr><tr id="anexo2_tab1_lin3" title="Anexo II, Tabela 1, linha 3"><td>Licença de Operação LO</td><td>1 - Requerimento da LO; 2 - Cópia da publicação do pedido de LO; e 3 - Cópia da publicação da concessão da LI.</td></tr></tbody></table></div></div></details></div></details></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p class="item r0">Fonte: <a href="https://conama.mma.gov.br/?option=com_sisconama&amp;task=arquivo.download&amp;id=282">PDF oficial da coletânea do CONAMA, pp. 702–705</a>, DOU nº 188, Seção 1, p. 153 de 01/10/2001. Texto integral (15 artigos e dois anexos), extraído e revisado seguindo as três skills. Ordinais e sobrescritos recuperados, hifens de quebra de linha reunidos, cabeçalhos, rodapés e assinatura removidos. A nota editorial 184, sobre o Regimento Interno, foi preservada separadamente.</p><p class="item r0">Três tabelas conferidas visualmente (p. 702, 704 e 705): 3 linhas de categorias e 3 linhas de licenças em cada anexo. Cabeçalho agrupado repetido nas cinco colunas da tabela do art. 1º; anexos I e II são relações de documentos exigidos, portanto conteúdo normativo (tipo 3), não termos de referência. Títulos descritivos das tabelas dos anexos são editoriais.</p><p class="item r0">O preâmbulo imprime 6 de julho de 1990 para o Decreto nº 99.274; mantida a data literal, embora a epígrafe do decreto oficial seja 6 de junho de 1990. Não se altera a remissão normativa.</p><p class="item r0">A planilha federal, aba Normas PR, linha 2226, indicava ausência de revogação expressa. Houve revogação pela Resolução CONAMA nº 500/2020, declarada inconstitucional, com restauração da vigência e eficácia da 284/2001 em decisão do STF nas ADPFs 747 e 749 (ver <a href="https://conama.mma.gov.br/index.php?id=729&amp;option=com_sisconama&amp;view=atonormativo">registro oficial CONAMA</a> e <a href="https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=478437&amp;ori=1">STF</a>). Não registrar revogação atual com base somente no ato de 2020.</p><p class="item r0">As faixas 50–100, 100–500 e 500–1000 ha foram preservadas como impressas; não se inventaram operadores nos limites compartilhados.</p></div></details><details class="sec extra n2"><summary>Relação com normas superiores</summary><div class="corpo"><p class="item r0">Observação do conversor (não é texto normativo): o art. 8º é anterior à <a href="lei-complementar-federal-140-2011.html#art7_cpt_inc14">LC nº 140/2011, art. 7º, XIV</a>; a competência deve ser aferida pela lei complementar e regulamentação aplicável, sem presumir revogação total desta resolução.</p><p class="item r0">A <a href="instrucao-normativa-iat-22-2026.html">IN IAT nº 22/2026</a> disciplina o licenciamento de irrigação no Paraná e cita esta resolução. Consulte seus arts. 7º, 8º e 12 e Anexo I junto com os arts. 1º, 5º e 13 e Anexos I–II desta resolução; os regimes não devem ser confundidos. A própria IN registra questão de compatibilidade de estudos para irrigação localizada superior a 1.000 ha; não se presume invalidade nem dispensa de EIA/RIMA onde couber.</p></div></details>
+</main>
+<script>
+(function(){
+  // O estado fica no próprio botão (data-estado): a página salva pelo navegador
+  // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
+  // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var situacao=document.getElementById('situacao');
+  if(situacao){
+    var painel=document.getElementById('detalhes-revogacao');
+    situacao.addEventListener('click',function(){
+      var aberto=situacao.getAttribute('aria-expanded')!=='true';
+      situacao.setAttribute('aria-expanded',String(aberto));
+      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
+    });
+  }
+  var btn=document.getElementById('alternar');
+  var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
+  function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
+  btn.textContent=rotulos[estado()];
+  btn.addEventListener('click',function(){
+    var e=estado(), todos=document.querySelectorAll('main details');
+    if(e===0){todos.forEach(function(d){d.open=true;});}
+    else if(e===1){todos.forEach(function(d){d.open=d.classList.contains('estrutura');});}
+    else{todos.forEach(function(d){d.open=false;});}
+    e=(e+1)%3; btn.setAttribute('data-estado',e); btn.textContent=rotulos[e];
+  });
+  // abrir um artigo abre todos os dispositivos dele, com os textos
+  function nivel(art,n){
+    art.querySelectorAll('details.disp[data-p]').forEach(function(d){d.open=n<0||(+d.dataset.p)<=n;});
+    art.querySelectorAll('.niveis button').forEach(function(b){
+      var bn=+b.dataset.nivel, max=art.querySelectorAll('.niveis button').length-1;
+      b.classList.toggle('ativo', n<0 ? bn===max : bn===n);
+    });
+  }
+  // Refaz o layout de cada bloco recém-aberto no quadro seguinte. Alguns navegadores
+  // calculavam o espaço dos subitens antes de abri-los (sobravam vãos vazios até o
+  // usuário fechar e reabrir); display:none e de volta recria as caixas, como esse
+  // fechar/abrir, sem mudar o que está aberto.
+  var pendentes=[];
+  function reajustar(){
+    var lista=pendentes, x=window.scrollX, y=window.scrollY; pendentes=[];
+    lista.forEach(function(d){
+      for(var p=d.parentElement; p; p=p.parentElement){ if(lista.indexOf(p)>=0) return; }
+      d.style.display='none'; void d.offsetHeight; d.style.display=''; if(!d.getAttribute('style')) d.removeAttribute('style');
+    });
+    window.scrollTo(x,y);
+  }
+  document.addEventListener('toggle',function(e){
+    var d=e.target; if(!d.tagName||d.tagName!=='DETAILS'||!d.open) return;
+    if(d.classList.contains('art')&&!document.documentElement.dataset.localizarOcorrencias) nivel(d,-1);
+    if(!pendentes.length) requestAnimationFrame(reajustar);
+    pendentes.push(d);
+  },true);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.niveis button'); if(!b) return;
+    nivel(b.closest('details.art'),+b.dataset.nivel);
+  });
+  function irPara(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    for(var p=el; p; p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    document.querySelectorAll('.alvo').forEach(function(e){e.classList.remove('alvo');});
+    el.classList.add('alvo'); el.scrollIntoView({block:'center'});
+    // abrir o artigo também abre os incisos dele (evento toggle, depois desta função),
+    // o que empurra o alvo para baixo: rola de novo quando tudo já abriu
+    setTimeout(function(){ requestAnimationFrame(function(){ el.scrollIntoView({block:'center'}); }); },0);
+  }
+  window.addEventListener('hashchange',irPara); irPara();
+})();
+</script>
+</body>
+</html>
