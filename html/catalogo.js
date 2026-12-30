@@ -28232,9 +28232,9 @@ window.CATALOGO_NORMAS = [
 "temas": {
 "irrigacao": "",
 "licenciamento-ambiental": "",
-"licenciamento-simplificado": "",
+"licenciamento-monofasico": "",
 "outorga": "",
-"recursos-hidricos": ""
+"recurso-hidrico": ""
 }
 },
 {

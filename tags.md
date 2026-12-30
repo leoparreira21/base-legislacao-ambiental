@@ -437,11 +437,10 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenciamento-ambiental` | 332 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
-| `#licenciamento-monofasico` | 51 |
+| `#licenciamento-monofasico` | 52 |
 | `#licenciamento-municipal` | 12 |
 | `#licenciamento-ordinario` | 1 |
 | `#licenciamento-previo` | 1 |
-| `#licenciamento-simplificado` | 1 |
 | `#licenciamento-trifasico` | 18 |
 | `#licitacao` | 10 |
 | `#limite-tolerancia` | 1 |
@@ -716,8 +715,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#reciclagem` | 22 |
 | `#recomposicao-vegetacao` | 2 |
 | `#recuperacao-energetica` | 2 |
-| `#recurso-hidrico` | 116 |
-| `#recursos-hidricos` | 1 |
+| `#recurso-hidrico` | 117 |
 | `#redacao-alterada` | 34 |
 | `#rede-eletrica` | 2 |
 | `#rede-esgoto` | 4 |
