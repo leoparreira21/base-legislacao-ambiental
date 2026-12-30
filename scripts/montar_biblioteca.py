@@ -17,6 +17,8 @@ import sys
 import unicodedata
 from pathlib import Path
 
+import pesos_tags
+
 RAIZ = Path(__file__).resolve().parent.parent
 USOS = {'norma', 'dispositivo', 'ambos'}
 LEIS = {'lei', 'lei-complementar', 'decreto-lei'}
@@ -68,6 +70,7 @@ def config_sentido(destino):
     sinonimos: consultas/sinonimos.json (equivalências: mesmo valor semântico, nos dois sentidos).
     hierarquia: consultas/hierarquia.json (termo geral → específicos, relacionados e exceções).
     grupo: tipo da norma para a ordem dos primeiros lugares (grupo_da_norma); ausente = "outra".
+    tags: expressões e pesos de cada tag por norma (scripts/pesos_tags.py).
     """
     consultas = RAIZ / 'consultas'
     ambitos = json.loads((consultas / 'ambitos.json').read_text(encoding='utf-8'))['ambitos']
@@ -87,8 +90,12 @@ def config_sentido(destino):
         grupo = grupo_da_norma(arquivo)
         if grupo != 'outra':
             normas.setdefault(arquivo.stem, {'uso': 'ambos', 'ambito': []})['grupo'] = grupo
+    formas, amplas = pesos_tags.ler_formas(RAIZ), pesos_tags.ler_amplas(RAIZ)
+    pesos, sumula = pesos_tags.calcular_com_sumula(pesos_tags.ler_normas(RAIZ), formas)
+    tags = {t: {'formas': [t.replace('-', ' '), *formas.get(t, [])], 'pesos': p, 'sumula': sumula[t], **({'ampla': True} if t in amplas else {})}
+            for t, p in pesos.items()}
     destino.parent.mkdir(parents=True, exist_ok=True)
-    destino.write_text(json.dumps({'normas': normas, 'auxiliares': sorted(f.stem for f in (RAIZ / 'normas' / 'auxiliares').glob('*.md')), 'sinonimos': sinonimos, 'hierarquia': hierarquia, 'vocabulario': vocabulario(normas, sinonimos, hierarquia, consultas)}, ensure_ascii=False), encoding='utf-8')
+    destino.write_text(json.dumps({'normas': normas, 'auxiliares': sorted(f.stem for f in (RAIZ / 'normas' / 'auxiliares').glob('*.md')), 'sinonimos': sinonimos, 'hierarquia': hierarquia, 'tags': tags, 'vocabulario': vocabulario(normas, sinonimos, hierarquia, consultas)}, ensure_ascii=False), encoding='utf-8')
 
 
 def main():

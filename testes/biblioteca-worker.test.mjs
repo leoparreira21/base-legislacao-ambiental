@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
-import worker, { construirConsultaSimples, faixaDaNorma, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, citacoesDaPergunta, termosParaEspecificar, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar, cargaCompleta } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, faixaDaNorma, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, tagsCitadas, pesosDaPergunta, citacoesDaPergunta, termosParaEspecificar, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar, cargaCompleta } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -986,4 +986,80 @@ test('número com ponto de milhar mantém a norma na faixa de título', () => {
   assert.equal(faixaDaNorma([['lei'], ['21023'], ['2022']], 'Lei Estadual nº 21.023/2022', ''), 1);
   assert.equal(faixaDaNorma([['lei'], ['21023'], ['2022']], 'Lei Estadual nº 21023/2022', ''), 1);
   assert.equal(faixaDaNorma([['21024']], 'Lei Estadual nº 21.023/2022', ''), 3);
+});
+
+// ── Pesos das tags (Leo, 30/12/2026): súmula ou nota verde 4, definição 3, tag 2, considerando 1, somados ──
+const cfgPesos = (normas = {}) => ({
+  normas,
+  sinonimos: {},
+  tags: {
+    'area-contaminada': { formas: ['area contaminada', 'solo contaminado'], pesos: { conama420: 7, lei12305: 5, in65: 2, lei6938: 1 } },
+    efluente: { formas: ['efluente'], pesos: { conama520: 9, in65: 2 } },
+  },
+});
+
+test('pesos das tags: o texto digitado cita a tag pelas palavras dela ou por expressão equivalente', () => {
+  const cfg = prepararConfig(cfgPesos());
+  assert.deepEqual(tagsCitadas('posto com áreas contaminadas', cfg), ['area-contaminada']);
+  assert.deepEqual(tagsCitadas('encontrei solo contaminado e lançamento de efluentes', cfg), ['area-contaminada', 'efluente']);
+  assert.deepEqual(tagsCitadas('área rural', cfg), []);
+  assert.deepEqual(tagsCitadas('efluente', prepararConfig()), []); // configuração antiga, sem as tags
+});
+
+test('pesos das tags: somam-se entre as tags citadas', () => {
+  const p = pesosDaPergunta('efluente em área contaminada', prepararConfig(cfgPesos()));
+  assert.deepEqual(p.get('in65'), { soma: 4, tags: { 'area-contaminada': 2, efluente: 2 } });
+  assert.equal(p.get('conama520').soma, 9);
+});
+
+test('pesos das tags ordenam a busca por sentido e trazem quem trata do assunto ou o define', async () => {
+  const chamadas = {};
+  const env = ambienteSentido({
+    chamadas,
+    config: cfgPesos({ lei12305: { uso: 'dispositivo', ambito: [] } }),
+    normasHits: [{ id: '3', score: 0.8 }, { id: '4', score: 0.7 }],
+    normas: [{ id: 3, legislacao_slug: 'in65' }, { id: 4, legislacao_slug: 'outra' }, { id: 2, legislacao_slug: 'lei12305' }, { id: 1, legislacao_slug: 'conama420' }],
+  });
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=area%20contaminada'), env)).json();
+  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.peso_tags]), [['conama420', 7], ['lei12305', 5], ['in65', 2], ['outra', 0]]);
+  assert.deepEqual(r.normas[0].tags_citadas, { 'area-contaminada': 7 });
+  // só a soma de 3 ou mais (súmula, nota verde ou definição) põe a norma no resultado
+  assert.deepEqual(JSON.parse(chamadas.sql.find((c) => SQL_NORMAS.test(c.sql)).args[1]).sort(), ['conama420', 'lei12305']);
+});
+
+test('pesos das tags: a tag específica vence a geral contida nela; a ampla não traz norma', () => {
+  const cfg = prepararConfig({ tags: {
+    combustivel: { formas: ['combustivel'], pesos: { anp: 9 } },
+    'posto-combustivel': { formas: ['posto combustivel'], pesos: { conama273: 7 } },
+    industria: { formas: ['industria', 'industrial'], pesos: { lei: 4 }, ampla: true },
+    efluente: { formas: ['efluente'], pesos: { conama520: 9 } },
+  } });
+  assert.deepEqual(tagsCitadas('posto de combustível', cfg), ['posto-combustivel']);
+  assert.deepEqual(tagsCitadas('combustível para posto', cfg), ['posto-combustivel']);
+  assert.deepEqual(tagsCitadas('combustível', cfg), ['combustivel']);
+  assert.deepEqual([...pesosDaPergunta('efluente industrial', cfg).keys()], ['conama520']); // a ampla nem conta
+  const so = pesosDaPergunta('atividade industrial', cfg);
+  assert.deepEqual(so.get('lei'), { soma: 4, tags: { industria: 4 }, ampla: true }); // ordena, mas não entra
+  assert.deepEqual(agruparPorNorma([{ id: 1, legislacao_slug: 'lei' }], new Map(), [], cfg, new Map(), 'atividade industrial', new Map(), { pesos: so }).normas, []);
+});
+
+test('súmula com o assunto vale como âmbito citado; quem cobre mais palavras digitadas continua antes', () => {
+  const cfg = prepararConfig({
+    normas: { portaria: { uso: 'norma', ambito: ['efluente'] }, in29: { uso: 'norma', ambito: ['loteamento manancial'] }, lei: { uso: 'dispositivo', ambito: [] } },
+    tags: { efluente: { formas: ['efluente'], pesos: { conama520: 9, lei: 5 }, sumula: ['conama520'] }, manancial: { formas: ['manancial'], pesos: { decreto: 9, in29: 2 }, sumula: ['decreto'] } },
+  });
+  const ordem = (q, ...slugs) => agruparPorNorma(slugs.map((s, id) => ({ id, legislacao_slug: s })), new Map(), [], cfg, ambitosCitados(q, cfg), q, new Map(), { pesos: pesosDaPergunta(q, cfg) }).normas.map((n) => n.legislacao_slug);
+  assert.deepEqual(ordem('efluente', 'lei', 'portaria', 'conama520'), ['conama520', 'portaria', 'lei']);
+  assert.deepEqual(ordem('loteamento em manancial', 'decreto', 'in29'), ['in29', 'decreto']); // regra 3
+});
+
+test('primeiros lugares por tipo não promovem norma de peso muito menor', () => {
+  const cfg = prepararConfig({ normas: { lei: { grupo: 'lei' }, in1: { grupo: 'in' } } });
+  const item = (slug, peso_tags, _assunto) => ({ legislacao_slug: slug, ambito_citado: [], peso_tags, _assunto });
+  const ordem = (...x) => primeirosPorTipo(x, cfg).map((n) => n.legislacao_slug);
+  assert.deepEqual(ordem(item('res', 9, true), item('in1', 6, true), item('lei', 4, true)), ['in1', 'res', 'lei']);
+  // a lei que só define o assunto (3 da definição + 2 da tag) não passa à frente de quem trata dele
+  assert.deepEqual(ordem(item('res', 10, true), item('lei', 5, false)), ['res', 'lei']);
+  // sem norma que trate do assunto pela súmula, vale a regra 4 como antes
+  assert.deepEqual(ordem(item('in1', 6, false), item('lei', 2, false)), ['lei', 'in1']);
 });

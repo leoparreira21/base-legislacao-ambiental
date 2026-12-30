@@ -378,6 +378,11 @@ const ENTRAM_POR_PALAVRA = 10;         // as primeiras normas da busca por palav
 // terceira lista no RRF, com peso PESO_SUMULA, e entra no resultado.
 const PESO_SUMULA = 3;
 const ENTRAM_POR_SUMULA = 10;
+// Pesos das tags (Leo, 30/12/2026; scripts/pesos_tags.py): para cada tag que o texto digitado cita,
+// a norma soma 4 (súmula ou nota verde), 3 (definição), 2 (tag) e 1 (considerando). A soma ordena o
+// resultado. A norma com o assunto na súmula vale como a de âmbito citado. Só entra
+// por ela a norma que ao menos define o assunto (tag comum e considerando só ordenam).
+const PESO_MINIMO_TAGS = 3;
 const MAX_NORMAS_SENTIDO = 20;         // normas devolvidas
 const MAX_DISPOSITIVOS_POR_NORMA = 3;  // dispositivos mostrados abaixo de cada norma
 const MAX_DISPOSITIVOS_GERAIS = 10;    // dispositivos de normas gerais (uso "dispositivo")
@@ -527,6 +532,7 @@ export function prepararConfig(bruta = {}) {
     auxiliares: (bruta.auxiliares ?? []).filter((t) => typeof t === 'string'),
     vocabT: (bruta.vocabulario ?? []).filter((t) => typeof t === 'string' && t.trim()).map(frase).filter((f) => f.t.length),
     filhos: (g) => gerais[g] ?? [],
+    tags: Object.entries(bruta.tags ?? {}).map(([tag, v]) => ({ tag, frases: v.formas.map(frase).filter((f) => f.t.length), pesos: v.pesos, sumula: new Set(v.sumula ?? []), ampla: !!v.ampla })),
   };
 }
 
@@ -605,6 +611,47 @@ export function analisarPergunta(q, cfg) {
     for (const r of cfg.relacionados?.[f.rot] ?? []) sugestoes.add(r);
   }
   return { digitadas: lista, frasesEq, frasesSobe, frasesDesc, citado, sugestoes: [...sugestoes].filter((t) => !citado(radicais(t))) };
+}
+
+// Tags que o texto digitado cita, pelas palavras da tag ou por expressão equivalente (formas-tags.json
+// e sinonimos.json), com até uma palavra alheia no meio ("águas superficiais e subterrâneas").
+// A tag específica vence a geral contida nela: "posto de combustível" não cita "combustivel" (regra 1).
+const MAX_LACUNAS_TAG = 1;
+function citacoesDeTags(q, cfg) {
+  if (!cfg.tags?.length) return [];
+  const { digitadas, frasesEq } = analisarPergunta(q, cfg);
+  const achadas = [];
+  for (const t of cfg.tags) {
+    const pos = new Set();
+    let expr = null;
+    for (const f of t.frases) {
+      const r = casa(f.t, digitadas, frasesEq, MAX_LACUNAS_TAG);
+      if (r && r.posicoes.length > pos.size) { pos.clear(); r.posicoes.forEach((k) => pos.add(k)); expr = f.rot; }
+    }
+    if (expr) achadas.push({ ...t, pos, expr });
+  }
+  return achadas.filter((a) => !achadas.some((b) => b.pos.size > a.pos.size && [...a.pos].every((k) => b.pos.has(k))));
+}
+export const tagsCitadas = (q, cfg) => citacoesDeTags(q, cfg).map((t) => t.tag);
+
+// slug → { soma, tags: { tag: peso }, expressoes (das tags que a norma traz na súmula) } das tags citadas.
+// Tags amplas ("industria", "regularizacao") só contam se nenhuma específica foi citada, e então só
+// ordenam (ampla: true): não põem norma no resultado.
+export function pesosDaPergunta(q, cfg) {
+  const citadas = citacoesDeTags(q, cfg);
+  const especificas = citadas.filter((t) => !t.ampla);
+  const ampla = !especificas.length;
+  const pesos = new Map();
+  for (const t of ampla ? citadas : especificas) {
+    for (const [slug, peso] of Object.entries(t.pesos)) {
+      const p = pesos.get(slug) ?? { soma: 0, tags: {}, ...(ampla ? { ampla } : {}) };
+      p.soma += peso;
+      p.tags[t.tag] = peso;
+      if (!ampla && t.sumula.has(slug)) (p.expressoes ??= []).push(t.expr);
+      pesos.set(slug, p);
+    }
+  }
+  return pesos;
 }
 
 // Palavras digitadas que a expressão explica: as próprias e as que trouxeram as frases usadas.
@@ -902,14 +949,17 @@ async function normasPorId(env, ids, filtros, slugs = []) {
 // - sem decreto: 1º lei, 2º IN; sem lei: 1º decreto, 2º IN; sem IN: 1º decreto, 2º lei;
 //   um tipo só: o 1º dele;
 // - nenhum dos três: as resoluções CONAMA e CEMA vêm primeiro, na ordem que já tinham.
+// Com pesos das tags (Leo, 30/12/2026), o topo é só de quem trata do assunto (súmula ou nota verde) e
+// tem ao menos metade do maior peso: a lei que só o define não passa à frente da norma que trata dele.
 // Depois dos primeiros lugares, o resto segue a ordem da lista (a pontuação).
 export function primeirosPorTipo(lista, cfg = prepararConfig()) {
   if (!lista.length) return lista;
   const nivel = (x) => x._nivel ?? (x.ambito_citado.length ? 2 : 0);
-  const topo = nivel(lista[0])
-    ? lista.filter((x) => nivel(x) === nivel(lista[0]) && x._cobertura === lista[0]._cobertura)
-    : lista;
-  const resto = lista.slice(topo.length);
+  const maior = Math.max(...lista.filter((x) => nivel(x) === nivel(lista[0])).map((x) => x.peso_tags ?? 0));
+  const topo = lista.filter((x) => (!nivel(lista[0]) || (nivel(x) === nivel(lista[0]) && x._cobertura === lista[0]._cobertura))
+    && (!lista[0]._assunto || (x._assunto && x.peso_tags >= maior / 2)));
+  const noTopo = new Set(topo);
+  const resto = lista.filter((x) => !noTopo.has(x));
   const grupo = (x) => cfg.grupoDe(x.legislacao_slug);
   const primeiro = (g) => topo.find((x) => grupo(x) === g);
   const [d, l, i] = [primeiro('decreto_reg'), primeiro('lei'), primeiro('in')];
@@ -944,12 +994,15 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
     const nota = notaNorma.has(n.id) ? arredondar(notaNorma.get(n.id)) : null;
     const disps = (porNorma.get(n.id) ?? []).sort((a, b) => b.nota - a.nota);
     const uso = cfg.usoDe(n.legislacao_slug);
-    if (uso === 'dispositivo') { gerais.push(...disps); continue; }
+    const peso = hibrida?.pesos?.get(n.legislacao_slug) ?? null;
+    const pelasTags = !peso?.ampla && (peso?.soma ?? 0) >= PESO_MINIMO_TAGS; // vale também para a norma geral
+    if (uso === 'dispositivo' && !pelasTags) { gerais.push(...disps); continue; }
     const direto = citados.get(n.legislacao_slug) ?? [];
     const ambito = direto.length ? direto : (descida.get(n.legislacao_slug) ?? []);
-    const nivel = direto.length ? 2 : ambito.length ? 1 : 0; // 2: termo digitado ou equivalente; 1: termo específico de um termo geral digitado
+    const doAssunto = peso?.expressoes ?? [];
+    const nivel = direto.length || doAssunto.length ? 2 : ambito.length ? 1 : 0; // 2: termo digitado ou equivalente; 1: termo específico de um termo geral digitado
     const palavra = hibrida?.palavra?.get(n.id) ?? null;
-    if (!ambito.length && !disps.length && !palavra && !(nota !== null && nota >= NOTA_MINIMA_NORMA)) continue;
+    if (!ambito.length && !disps.length && !palavra && !pelasTags && !(nota !== null && nota >= NOTA_MINIMA_NORMA)) continue;
     const { id, ...campos } = n;
     lista.push({
       ...campos,
@@ -958,9 +1011,12 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
       ambito_citado: ambito,
       via_termo_geral: nivel === 1,
       por_palavra: palavra, // posição e ocorrências na busca por palavra (null: não está entre as primeiras)
+      peso_tags: peso?.soma ?? 0, // soma dos pesos das tags citadas na pergunta
+      tags_citadas: peso?.tags ?? {},
       _rrf: hibrida?.rrf?.get(n.id) ?? null,
       _nivel: nivel,
-      _cobertura: cobertura(ambito),
+      _assunto: doAssunto.length > 0,
+      _cobertura: cobertura(nivel === 2 ? [...direto, ...doAssunto] : ambito),
       link: `${n.legislacao_slug}.html`,
       total_dispositivos: disps.length,
       dispositivos: disps.slice(0, MAX_DISPOSITIVOS_POR_NORMA),
@@ -969,13 +1025,15 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
   // Entre as de âmbito citado, vem antes a que cobre mais palavras da pergunta com as expressões
   // citadas ("loteamento em manancial": a norma de manancial com "loteamento manancial" cobre 2
   // palavras e passa à frente da de loteamento, que cobre 1); no empate, a nota.
-  const chave = (x) => (hibrida ? (x._rrf ?? 0) : (x.nota ?? -1));
+  const chave = (x) => (hibrida?.rrf ? (x._rrf ?? 0) : (x.nota ?? -1));
   // Ordem: âmbito pelo termo digitado (ou equivalente), depois pela descida do termo geral, depois o resto.
+  // Dentro de cada grupo, o peso das tags; no empate, a fusão dos rankings.
   lista.sort((a, b) => b._nivel - a._nivel
     || b._cobertura - a._cobertura
+    || b.peso_tags - a.peso_tags
     || chave(b) - chave(a) || (b.dispositivos[0]?.nota ?? 0) - (a.dispositivos[0]?.nota ?? 0));
   const ordenada = primeirosPorTipo(lista, cfg);
-  return { normas: ordenada.map(({ _cobertura, _nivel, _rrf, ...x }) => x), dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
+  return { normas: ordenada.map(({ _cobertura, _nivel, _rrf, _assunto, ...x }) => x), dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
 }
 
 // Notas das normas para a pergunta: as do índice e, para as que ficaram fora do topK
@@ -1038,12 +1096,15 @@ export async function buscarPorSentido(env, q, filtros) {
   const [hitsNormas, hitsDisp] = await Promise.all([notasDeNormas(env, vetor), notasPorSentido(env, vetor, filtros)]);
   const dispositivos = await dispositivosPorId(env, hitsDisp.filter((n) => n.nota >= NOTA_MINIMA), filtros);
   const hibrida = await fusaoHibrida(env, q, filtros, hitsNormas);
+  hibrida.pesos = pesosDaPergunta(q, cfg);
+  const porTags = [...hibrida.pesos].filter(([, p]) => !p.ampla && p.soma >= PESO_MINIMO_TAGS)
+    .sort((a, b) => b[1].soma - a[1].soma).slice(0, 2 * MAX_NORMAS_SENTIDO).map(([slug]) => slug);
   const ids = [...new Set([
     ...hitsNormas.filter((h) => h.nota >= NOTA_MINIMA_NORMA).map((h) => h.id),
     ...dispositivos.map((d) => d.legislacao_id),
     ...hibrida.palavra.keys(),
   ])];
-  const normas = await normasPorId(env, ids, filtros, [...citados.keys(), ...descida.keys()]);
+  const normas = await normasPorId(env, ids, filtros, [...new Set([...citados.keys(), ...descida.keys(), ...porTags])]);
   const notaNorma = await notasDasNormas(env, vetor, hitsNormas, normas.map((n) => n.id));
   const r = agruparPorNorma(normas, notaNorma, dispositivos, cfg, citados, q, descida, hibrida);
   const lista = r.normas.slice(0, MAX_NORMAS_SENTIDO);
