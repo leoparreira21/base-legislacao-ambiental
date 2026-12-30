@@ -775,6 +775,21 @@ Observações do conversor, sem efeito sobre o texto:
 
 ---
 
+## Observações de aplicação {#observacoes-aplicacao}
+
+*Análises feitas com Leo sobre casos concretos. São interpretação, não texto normativo: conferir a redação em vigor antes de citar.*
+
+### Observação 1 – Quem está sujeito à TCFA {#obs1}
+
+- **Data:** 30/12/2026
+- **Pergunta:** A inscrição no Cadastro Técnico Federal implica pagar a TCFA?
+- **Conclusão:** Não por si só. Paga quem exerce atividade do Anexo VIII, que corresponde às categorias 1 a 20 do CTF/APP. O valor é por estabelecimento e por trimestre, conforme o porte e o potencial poluidor. A coluna "Pessoa Física" do Anexo IX só traz traço, sem valor, e o Ibama trata a pessoa física como isenta. Microempresa só tem valor fixado no potencial alto.
+- **Fundamento:** [[#art17-c_cpt|art. 17-C]], [[#art17-d_cpt|art. 17-D]], [[#art17-g_cpt|art. 17-G]], [[#anexo8|Anexo VIII]] e [[#anexo9|Anexo IX]]; categorias do CTF/APP no [[instrucao-normativa-ibama-13-2021#art2_cpt_inc1|art. 2º, I, da IN Ibama 13/2021]].
+- **Isenções a conferir em cada caso:** [[#art17-f_cpt|art. 17-F]] (entidades públicas e filantrópicas, agricultura de subsistência e populações tradicionais).
+- **Ponto em aberto:** a IN Ibama 17/2011, que o Ibama cita sobre a TCFA, não está na base.
+- **Confirmação externa:** [página do Ibama sobre a TCFA](https://www.gov.br/ibama/pt-br/servicos/taxas/tcfa/sobre-a-tcfa), consultada em 30/12/2026.
+- **Dispositivos:** [[#art17-c_cpt|art. 17-C, caput]]; [[#art17-d_cpt|art. 17-D, caput]]; [[#art17-f_cpt|art. 17-F, caput]]; [[#anexo8|Anexo VIII]]; [[#anexo9|Anexo IX]]
+
 ## Notas de transcrição {#notas-transcricao}
 
 Fonte: PDF do texto compilado do Planalto impresso do navegador (21 páginas, Skia/PDF), enviado por Leo. O cabeçalho do portal (brasão, "Presidência da República / Casa Civil / Subchefia para Assuntos Jurídicos") e o aviso final ("Este texto não substitui o publicado no D.O.U. de 2.9.1981") foram removidos.

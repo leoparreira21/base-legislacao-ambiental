@@ -33,7 +33,7 @@ NEUTRO=re.compile(r"(?i)^\s*\(?\s*(vetado|revogado)\s*\)?\.?\s*$|permanece(m)? i
 VIG=re.compile(r"(?i)(entra\w* em vigor|vig[eê]ncia|vigorar[áa] a partir|produz(ir[áa])? efeitos|revogadas? as disposi[çc][õo]es em contr[áa]rio|revogam-se as disposi)")
 def blocos(t):
     corpo=t[t.find('\n---',4)+4:]
-    corpo=re.split(r'\n## (?:Relação|Notas de transcrição|Histórico de alterações|ANEXO|Anexo)',corpo)[0]
+    corpo=re.split(r'\n## (?:Relação|Observações de aplicação|Notas de transcrição|Histórico de alterações|ANEXO|Anexo)',corpo)[0]
     partes=re.split(r'\n#{6} (?:Art\.|Artigo)[^\n]*\{#(art[^}]+)\}',corpo)
     bs=list(zip(partes[1::2],partes[2::2]))
     if not bs:  # normas sem artigos: disposições numeradas pelo conversor

@@ -17,7 +17,7 @@ RAIZ = Path(__file__).resolve().parents[1]
 ID = re.compile(r'\{#([\w-]+)\}')
 LINK = re.compile(r'\[\[([a-z0-9-]+)(?:#[\w-]+)?(?:\\?\|[^\]]*)?\]\]')
 EDITORIAL = ('notas de transcricao', 'relacao com', 'relacao entre',
-             'historico de alteracoes', 'sintese do conversor')
+             'historico de alteracoes', 'sintese do conversor', 'observacoes de aplicacao')
 
 
 @lru_cache(maxsize=20000)

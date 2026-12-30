@@ -27,7 +27,7 @@ CAMPOS_RELACAO = (
 SECOES_EDITORIAIS = (
     "notas de transcricao", "historico de alteracoes",
     "sintese do conversor", "relacao com", "relacao entre",
-    "notas do conversor",
+    "notas do conversor", "observacoes de aplicacao",
 )
 TAGS_CONTROLE = {"revogado", "redacao-alterada", "incluido", "inconstitucional", "anexo-pendente"}
 FORMATO_FATIA = "fatia/1"

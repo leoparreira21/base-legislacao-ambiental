@@ -1042,6 +1042,30 @@ def prefixar(no, ancora):
         prefixar(f, ancora)
 
 
+RE_OBSERVACAO = re.compile(r'^### (.+?) \{#(obs\d+)\}\s*$')
+
+
+def ligar_observacoes(raiz, corpo):
+    """Observações de aplicação: cada dispositivo da linha "Dispositivos:" ganha, na página, o aviso com o link
+    para a observação. Só no HTML: o texto transcrito da norma não muda, e a carga do D1 ignora a classe "nota"."""
+    rotulo = ident = None
+    for linha in corpo.splitlines():
+        m = RE_OBSERVACAO.match(linha)
+        if m:
+            rotulo, ident = m.groups()
+        elif linha.startswith('#'):
+            ident = None
+        elif ident and linha.startswith('- **Dispositivos:**'):
+            for alvo in dict.fromkeys(re.findall(r'\[\[#([\w-]+)', linha)):
+                no = achar(raiz, alvo)
+                if no is None:
+                    continue
+                aviso = f'<p class="nota">Ver <a href="#{ident}">{html.escape(rotulo, quote=False)}</a></p>'
+                # depois do texto do próprio dispositivo e antes dos filhos (no anexo, no começo)
+                pos = 1 if no.tipo != 'sec' and no.conteudo and no.conteudo[0][0] == 'html' else 0
+                no.conteudo.insert(pos, ('html', aviso))
+
+
 def main():
     saida = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else RAIZ / 'html'
     saida.mkdir(parents=True, exist_ok=True)
@@ -1075,6 +1099,7 @@ def main():
             _, _, raiz_a = montar(corpo_a, conv_a)
             marcar_pais(raiz_a)
             encaixar_anexo(raiz, f.stem, anexos[fa.stem][1], raiz_a)
+        ligar_observacoes(raiz, corpo)
         titulo_html = conv.inline(titulo) if titulo else html.escape(fm.get('norma') or f.stem)
         (saida / f'{f.stem}.html').write_text(pagina(titulo_html, cabecalho, render(raiz), fm, getattr(raiz, 'id_titulo', None), nomes, existentes, corpo), encoding='utf-8')
         if f.parent.name == 'normas':

@@ -47,6 +47,42 @@ def arvore():
     return fm, titulo, cab, raiz
 
 
+class TestObservacoes(unittest.TestCase):
+    OBS = """## Observações de aplicação {#observacoes-aplicacao}
+
+### Observação 1 – Tema {#obs1}
+
+- **Data:** 30/12/2026
+- **Pergunta:** p?
+- **Conclusão:** c.
+- **Fundamento:** f.
+- **Dispositivos:** [[#art1_cpt|art. 1º]]; [[#art1_par1u|parágrafo único]]
+
+## Notas de transcrição {#notas-transcricao}"""
+
+    def corpo(self, obs):
+        return g.ler_frontmatter(MD.replace('## Notas de transcrição {#notas-transcricao}', obs))[1]
+
+    def test_aviso_no_dispositivo(self):
+        corpo = self.corpo(self.OBS)
+        _, _, raiz = g.montar(corpo, g.Conversor(set(), 'lei-teste-1-2026', Path('.'), Path('.')))
+        g.marcar_pais(raiz)
+        g.ligar_observacoes(raiz, corpo)
+        saida = g.render(raiz)
+        self.assertEqual(saida.count('<p class="nota">Ver <a href="#obs1">Observação 1 – Tema</a></p>'), 2)
+        self.assertLess(saida.index('Texto do caput'), saida.index('href="#obs1"'))
+        self.assertLess(saida.index('href="#obs1"'), saida.index('primeiro;'))
+        self.assertIn('class="sec extra n2" id="observacoes-aplicacao"', saida)
+
+    def test_validacao(self):
+        import validar as v
+        self.assertEqual(v.validar_observacoes('x', self.corpo(self.OBS)), [])
+        self.assertEqual(v.validar_observacoes('x', self.corpo('## Notas de transcrição {#notas-transcricao}')), [])
+        for a, b in (('- **Fundamento:** f.\n', ''), ('30/12/2026', '2026-12-30'), ('{#obs1}', '{#obs2}'),
+                     (' {#observacoes-aplicacao}', '')):
+            self.assertTrue(v.validar_observacoes('x', self.corpo(self.OBS.replace(a, b))), a)
+
+
 class TestGerarHtml(unittest.TestCase):
     def test_revogacao_links_e_ausencias(self):
         fm = {'situacao': 'revogada', 'revogado_por': '["[[lei-1]]", "[[lei-2]]"]'}

@@ -127,9 +127,10 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#central-recebimento` | 1 |
 | `#centro-distribuicao` | 1 |
 | `#cepct` | 1 |
-| `#certidao` | 7 |
+| `#certidao` | 8 |
 | `#certidao-municipal` | 30 |
 | `#certidao-negativa-debito` | 2 |
+| `#certificado-regularidade` | 2 |
 | `#chamine` | 5 |
 | `#chumbo` | 7 |
 | `#cianobacteria` | 7 |
@@ -866,7 +867,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tanque-rede` | 4 |
 | `#tanque-subterraneo` | 1 |
 | `#tartaruga-marinha` | 1 |
-| `#taxa-ambiental` | 64 |
+| `#taxa-ambiental` | 65 |
 | `#taxa-aplicacao` | 6 |
 | `#taxa-licenciamento` | 1 |
 | `#tcfa` | 3 |
@@ -930,7 +931,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#uso-solo` | 40 |
 | `#usucapiao` | 1 |
 | `#utilidade-publica` | 12 |
-| `#validade` | 72 |
+| `#validade` | 73 |
 | `#valor-orientador` | 5 |
 | `#vaso-pressao` | 1 |
 | `#vazao` | 15 |

@@ -13,6 +13,7 @@ Regras principais:
 - Norma setorial nova (rege uma atividade específica): acrescente o âmbito dela em `consultas/ambitos.json`, senão o site de busca a trata como transversal.
 - Lei ou decreto ambiental novo que a regra de `consultas/normas-ambientais.json` não reconheça (confira `"ambiental": true` em `html/catalogo.js`): acrescente-o em `incluir`; lei ou decreto não ambiental reconhecido por engano vai em `excluir`.
 - Norma que só altera ou revoga outras (todos os artigos são alteração, revogação ou vigência) é **auxiliar**: rode `python scripts/classificar_normas.py --aplicar` (vai para `normas/auxiliares/`, sem tags). Auxiliares nunca aparecem nas buscas; veja README, "Normas diretoras, mistas e auxiliares".
+- Análise feita com Leo sobre a aplicação de uma norma, quando ele pedir para guardar: vai na seção "Observações de aplicação" da própria norma (README, "Observações de aplicação"). Depois, rode `python scripts/validar.py --observacoes`.
 - Mensagem de commit: `norma: <arquivo> (nova | altera <arquivo> | revoga <arquivo>)`.
 
 ## Comportamento Adaptativo
