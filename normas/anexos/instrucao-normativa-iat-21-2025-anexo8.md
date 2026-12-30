@@ -113,7 +113,7 @@ fonte: "PDF IN 21 2025.pdf fornecido pelo usuário, páginas 75–86 de 108; tí
 
 - **Anexo VIII, linha 48** {#anexo8_lin48} c) Cálculo das Vazões a Escoar nas Galerias: As vazões de contribuição devem ser calculadas pelo Método Racional, para bacias contribuintes pequenas (menor que 2,5 km²), utilizando-se a equação representada abaixo.
 
-- **Anexo VIII, linha 49** {#anexo8_lin49} Q = £ . C . i . A
+- **Anexo VIII, linha 49** {#anexo8_lin49} $Q = \text{£} \cdot C \cdot i \cdot A$
 
 - **Anexo VIII, linha 50** {#anexo8_lin50} Sendo que:
 
@@ -129,7 +129,7 @@ fonte: "PDF IN 21 2025.pdf fornecido pelo usuário, páginas 75–86 de 108; tí
 
 - **Anexo VIII, linha 56** {#anexo8_lin56} d) Tempo de Concentração: O tempo de concentração para sistemas de galerias de águas pluviais nas drenagens urbanas consiste no tempo requerido para a água percorrer a superfície até a boca de lobo mais próxima, acrescido do tempo de escoamento no interior do coletor, desde a abertura de engolimento, até a seção considerada. O tempo de concentração, numa determinada seção de galerias será calculado pela seguinte equação:
 
-- **Anexo VIII, linha 57** {#anexo8_lin57} t<sub>C</sub> = t<sub>S</sub> + t<sub>E</sub>
+- **Anexo VIII, linha 57** {#anexo8_lin57} $t_C = t_S + t_E$
 
 - **Anexo VIII, linha 58** {#anexo8_lin58} Sendo que:
 
@@ -151,17 +151,17 @@ fonte: "PDF IN 21 2025.pdf fornecido pelo usuário, páginas 75–86 de 108; tí
 
 ### Tabela 1 — Equações de chuvas intensas (sem título no original) {#anexo8_tab1}
 
-- **Anexo VIII, Tabela 1, linha 1** {#anexo8_tab1_lin1} Município: Curitiba | Equação: i = (5950 . T<sub>R</sub><sup>0,217</sup>) / (t + 26)<sup>1,15</sup> | Observações: Obtida por Pedro V. Parigot de Souza
+- **Anexo VIII, Tabela 1, linha 1** {#anexo8_tab1_lin1} Município: Curitiba | Equação: $i = \frac{5950 \cdot T_R^{0{,}217}}{{(t + 26)}^{1{,}15}}$ | Observações: Obtida por Pedro V. Parigot de Souza
 
-- **Anexo VIII, Tabela 1, linha 2** {#anexo8_tab1_lin2} Município: Jacarezinho | Equação: Para T<sub>R</sub> de 3 anos: i = 31200 / (t + 50)<sup>1,38</sup>; Para T<sub>R</sub> de 10 anos: i = 59820 / (t + 50)<sup>1.49</sup> | Observações: Fonte: Projeto Noroeste
+- **Anexo VIII, Tabela 1, linha 2** {#anexo8_tab1_lin2} Município: Jacarezinho | Equação: Para T<sub>R</sub> de 3 anos: $i = \frac{31200}{{(t + 50)}^{1{,}38}}$; Para T<sub>R</sub> de 10 anos: $i = \frac{59820}{{(t + 50)}^{1.49}}$ | Observações: Fonte: Projeto Noroeste
 
-- **Anexo VIII, Tabela 1, linha 3** {#anexo8_tab1_lin3} Município: Cianorte | Equação: i = (2115,18 . T<sub>R</sub><sup>0,145</sup>) / (t + 22)<sup>0,849</sup> | Observações: Obtida por Waldir Moura Ayres e Luiz Henrique Lopes (DER-PR)
+- **Anexo VIII, Tabela 1, linha 3** {#anexo8_tab1_lin3} Município: Cianorte | Equação: $i = \frac{2115{,}18 \cdot T_R^{0{,}145}}{{(t + 22)}^{0{,}849}}$ | Observações: Obtida por Waldir Moura Ayres e Luiz Henrique Lopes (DER-PR)
 
-- **Anexo VIII, Tabela 1, linha 4** {#anexo8_tab1_lin4} Município: Cascavel | Equação: i = (1062,92 . T<sub>R</sub><sup>0,141</sup>) / (t + 5)<sup>0,776</sup> | Observações: Equações obtidas por Roberto Fendrich e Cínthia Obladen de Almendra ( ISAM/PUC-PR )
+- **Anexo VIII, Tabela 1, linha 4** {#anexo8_tab1_lin4} Município: Cascavel | Equação: $i = \frac{1062{,}92 \cdot T_R^{0{,}141}}{{(t + 5)}^{0{,}776}}$ | Observações: Equações obtidas por Roberto Fendrich e Cínthia Obladen de Almendra ( ISAM/PUC-PR )
 
-- **Anexo VIII, Tabela 1, linha 5** {#anexo8_tab1_lin5} Município: Umuarama | Equação: i = (1752,27 . T<sub>R</sub><sup>0,148</sup>) / (t + 17)<sup>0,840</sup> | Observações: Equações obtidas por Roberto Fendrich e Cínthia Obladen de Almendra ( ISAM/PUC-PR )
+- **Anexo VIII, Tabela 1, linha 5** {#anexo8_tab1_lin5} Município: Umuarama | Equação: $i = \frac{1752{,}27 \cdot T_R^{0{,}148}}{{(t + 17)}^{0{,}840}}$ | Observações: Equações obtidas por Roberto Fendrich e Cínthia Obladen de Almendra ( ISAM/PUC-PR )
 
-- **Anexo VIII, Tabela 1, linha 6** {#anexo8_tab1_lin6} Município: Telêmaco Borba | Equação: i = (3235,19 . T<sub>R</sub><sup>0,163</sup>) / (t + 24)<sup>0,968</sup> | Observações: Equações obtidas por Roberto Fendrich e Cínthia Obladen de Almendra ( ISAM/PUC-PR )
+- **Anexo VIII, Tabela 1, linha 6** {#anexo8_tab1_lin6} Município: Telêmaco Borba | Equação: $i = \frac{3235{,}19 \cdot T_R^{0{,}163}}{{(t + 24)}^{0{,}968}}$ | Observações: Equações obtidas por Roberto Fendrich e Cínthia Obladen de Almendra ( ISAM/PUC-PR )
 
 - **Anexo VIII, linha 67** {#anexo8_lin67} − Coeficiente de escoamento superficial: Para a determinação do coeficiente de escoamento superficial, existem valores determinados para cada tipo de cobertura do terreno, sendo adotados pelo Instituto Água e Terra os seguintes valores principais:
 
@@ -183,7 +183,7 @@ fonte: "PDF IN 21 2025.pdf fornecido pelo usuário, páginas 75–86 de 108; tí
 
 - **Anexo VIII, linha 76** {#anexo8_lin76} ![Figura sem título no original: C1.A1, C2.A2 e faixa de 10 m](imagens/instrucao-normativa-iat-21-2025-anexo8-fig1.png)
 
-- **Anexo VIII, linha 77** {#anexo8_lin77} C<sub>M</sub> = (C<sub>1</sub> + A<sub>1</sub> + C<sub>2</sub> + A<sub>2</sub>) / A<sub>T</sub>
+- **Anexo VIII, linha 77** {#anexo8_lin77} $C_M = \frac{C_1 + A_1 + C_2 + A_2}{A_T}$
 
 - **Anexo VIII, linha 78** {#anexo8_lin78} Sendo que:
 
@@ -197,7 +197,7 @@ fonte: "PDF IN 21 2025.pdf fornecido pelo usuário, páginas 75–86 de 108; tí
 
 - **Anexo VIII, linha 83** {#anexo8_lin83} Para o dimensionamento dos coletores será utilizada a fórmula de Manning.
 
-- **Anexo VIII, linha 84** {#anexo8_lin84} V = (1 / n) . R<sub>h</sub><sup>2/3</sup> . I<sup>1/2</sup>
+- **Anexo VIII, linha 84** {#anexo8_lin84} $V = \frac{1}{n} \cdot R_h^{2/3} \cdot I^{1/2}$
 
 - **Anexo VIII, linha 85** {#anexo8_lin85} Sendo que:
 
@@ -221,7 +221,7 @@ fonte: "PDF IN 21 2025.pdf fornecido pelo usuário, páginas 75–86 de 108; tí
 
 - **Anexo VIII, linha 95** {#anexo8_lin95} O cálculo de verificação de superfície das sarjetas consiste numa comparação entre a vazão de solicitação, determinada pelo método Racional, e a vazão correspondente à cota máxima de alagamento, definida como sendo aquela a partir da qual poderia ocorrer extravasamento, calculada com base em uma equação de canal, como a de Izzard, a seguir apresentada:
 
-- **Anexo VIII, linha 96** {#anexo8_lin96} Q = 0,375 . (Z / n) . I<sup>1/2</sup> . y<sup>8/3</sup>
+- **Anexo VIII, linha 96** {#anexo8_lin96} $Q = 0{,}375 \cdot \frac{Z}{n} \cdot I^{\frac{1}{2}} \cdot y^{\frac{8}{3}}$
 
 - **Anexo VIII, linha 97** {#anexo8_lin97} Sendo que:
 
@@ -283,7 +283,7 @@ fonte: "PDF IN 21 2025.pdf fornecido pelo usuário, páginas 75–86 de 108; tí
 
 - **Anexo VIII, linha 126** {#anexo8_lin126} Existem diversos métodos propostos para simplificar os cálculos. Sugerimos o cálculo simplificado de Wilken, baseado no Método Müller-Neuhaus, sendo que para uma relação de 20% da Vazão de Saída em relação à Vazão de Entrada, temos:
 
-- **Anexo VIII, linha 127** {#anexo8_lin127} Volume = 0,69897 . Q<sub>a</sub> . T<sub>C</sub>
+- **Anexo VIII, linha 127** {#anexo8_lin127} $\text{Volume} = 0{,}69897 \cdot Q_a \cdot T_C$
 
 - **Anexo VIII, linha 128** {#anexo8_lin128} Sendo que:
 
@@ -333,7 +333,7 @@ O [[instrucao-normativa-iat-21-2025#art30_cpt_inc11|art. 30, XI]], exige projeto
 - **Hidrologia:** identificar o posto/curva de chuva e justificar proximidade ou semelhança pluviométrica. A IN prevê Método Racional para bacias menores que 2,5 km²; coeficiente de distribuição igual a 1; tempo de concentração como soma do percurso superficial e na galeria. Recomenda recorrência de 3 anos na rede, 10 anos em emissários/canais e 50–500 anos em barragens. A tabela contém equações de seis municípios, com duas opções de recorrência para Jacarezinho. Topografia até 1:2.000 com curvas a cada metro.
 - **Cobertura e coletores:** mapear áreas impermeáveis e permeáveis, justificando C = 0,90 e C = 0,30, respectivamente, e os coeficientes agregados. Dimensionamento por Manning, concreto com n = 0,015 e seção plena; velocidade mínima indicada de 0,75 m/s e máxima de 5 m/s. O texto discute 2 m/s para limpeza e pesquisa sobre aumento a 7 m/s; esses valores não foram convertidos em limites gerais obrigatórios. Para solos facilmente carreáveis, o anexo indica declividades de 1,5% e 1,2% nos diâmetros 0,40 m e 0,60 m, respectivamente.
 - **Sarjetas e estruturas:** verificar a vazão solicitante frente à capacidade antes do extravasamento. Poços de visita nas extremidades de montante, cruzamentos, mudanças e junções; distância em torno de 120 m nos trechos longos; no máximo quatro junções por poço. Prever poços de queda em grandes declividades. Posicionar e conferir bocas de lobo; conexões de 0,40 m e declividade mínima de 1%; recomendação de capacidade por unidade até 60 L/s. A IN **proíbe caixas de ligação para mudar direção, diâmetro ou declividade**.
-- **Amortecimento de cheias:** demonstrar a solução de armazenamento e controle de saída. A IN sugere Wilken/Müller-Neuhaus, saída/entrada de 20% e V = 0,69897·Qa·Tc, com Qa em m³/s para TR = 10 anos e Tc em segundos. Sugere lâmina máxima de 1,20 m; emissário reduzido com diâmetro mínimo de 0,60 m, controlado por declividade, vertedor ou orifício. A derivação do método não foi confirmada por fonte independente nesta conversão.
+- **Amortecimento de cheias:** demonstrar a solução de armazenamento e controle de saída. A IN sugere Wilken/Müller-Neuhaus, saída/entrada de 20% e $V = 0{,}69897 \cdot \text{Qa} \cdot \text{Tc}$, com Qa em m³/s para TR = 10 anos e Tc em segundos. Sugere lâmina máxima de 1,20 m; emissário reduzido com diâmetro mínimo de 0,60 m, controlado por declividade, vertedor ou orifício. A derivação do método não foi confirmada por fonte independente nesta conversão.
 - **Entrega:** estudos e plantas em PDF digital; referências segundo ABNT, incluindo data e hora de acesso às páginas eletrônicas.
 
 ### Termos técnicos e fontes
@@ -342,7 +342,7 @@ O [[instrucao-normativa-iat-21-2025#art30_cpt_inc11|art. 30, XI]], exige projeto
 
 **Isoieta** conecta pontos com iguais quantidades de precipitação, segundo o [glossário NOAA/NWS, verbete Isohyet](https://forecast.weather.gov/glossary.php?word=isohyet). Essa definição explica o mapa citado, sem certificar a intercambialidade de curvas IDF. O mapa mencionado no anexo e os ábacos de engolimento não foram reproduzidos no termo de referência fornecido.
 
-**Manning e raio hidráulico:** para fluxo uniforme, V = R^(2/3)·I^(1/2)/n; R = área molhada/perímetro molhado, em metros no SI. **Sarjeta** conduz água até a captação; sua capacidade depende da geometria, declividade e rugosidade. Fonte efetivamente lida: [DNIT, Manual de Drenagem de Rodovias, IPR 724, 2ª ed., 2006](https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/ipr/coletanea-de-manuais/vigentes/724_manual_drenagem_rodovias.pdf), p. 37 e seção 6.2, p. 280.
+**Manning e raio hidráulico:** para fluxo uniforme, $V = \frac{R^{2/3} \cdot I^{1/2}}{n}$; $R = \frac{\text{área molhada}}{\text{perímetro molhado}}$, em metros no SI. **Sarjeta** conduz água até a captação; sua capacidade depende da geometria, declividade e rugosidade. Fonte efetivamente lida: [DNIT, Manual de Drenagem de Rodovias, IPR 724, 2ª ed., 2006](https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/ipr/coletanea-de-manuais/vigentes/724_manual_drenagem_rodovias.pdf), p. 37 e seção 6.2, p. 280.
 
 **Detenção** armazena temporariamente água para reduzir o pico de saída; não elimina, por si, o volume escoado. **Orifício** controla descarga por área e carga hidráulica; **vertedor** permite passagem sobre uma crista, com vazão dependente da largura e carga. Fonte efetivamente lida: [FHWA, HEC-22, 3ª ed., 2009/rev. 2013](https://www.fhwa.dot.gov/engineering/hydraulics/pubs/10009/10009.pdf), capítulo 8, pp. 8-1–8-2, 8-20–8-21 e 8-23. Essa edição está arquivada e substituída pela 4ª edição de 2024; foi usada somente para conceitos, sem importar critérios de dimensionamento externos à IN.
 
@@ -361,7 +361,7 @@ A síntese explica as inconsistências; não altera a IN nem certifica a validad
 - Fonte: PDF fornecido, páginas 75–86 de 108. Índice e arts. 13, XVIII; 14, XVII; 19, XV, denominam o projeto de drenagem **Anexo VIII**, mas a página 75 imprime **ANEXO VII**. O arquivo e os IDs seguem o índice/remissões; o título impresso permanece no texto.
 - Transcrição gerada por script a partir dos blocos do PDF; cabeçalhos institucionais e rodapés repetidos removidos. Parágrafos e listas partidos entre linhas/páginas unidos. Restaurados os hífens de “recomenda-se” (página 85) e de “mm/h - multiplicar” (página 80), perdidos pelo `pdftotext` sem `-layout` e conferidos nas imagens.
 - A única tabela, na página 80, foi lida na imagem: **6 linhas de municípios**, com duas equações na linha Jacarezinho. Recebeu o número 1 e título descritivo, inexistentes no original. A célula de observações mesclada de Cascavel, Umuarama e Telêmaco Borba foi repetida em cada linha. Preservado o ponto decimal “1.49” na equação de Jacarezinho para TR de 10 anos; os demais expoentes mantêm vírgula.
-- As seis equações fora da tabela foram lidas nas imagens das páginas 78, 79, 82, 83 e 85 e representadas linearmente com parênteses, barras de divisão e `<sub>`/`<sup>`. Conservados todos os operadores impressos, inclusive a soma de C e A no numerador de CM. Mantido o símbolo “£” usado como coeficiente de distribuição da precipitação.
+- As seis equações fora da tabela foram lidas nas imagens das páginas 78, 79, 82, 83 e 85 e, após reconferência visual das páginas citadas e da tabela da p. 80 no [PDF oficial](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-05/instrucao_normativa_21-2025_-_lic._amb._empreendimentos_imobiliarios_-_23.724.462-1.pdf), representadas em notação matemática (MathML na consulta). Conservados todos os operadores impressos, inclusive a soma de C e A no numerador de CM. Mantido o símbolo “£” usado como coeficiente de distribuição da precipitação.
 - A figura sem título da página 81 foi conservada por recorte do PDF, sem redesenho. Os textos C1.A1, C2.A2 e 10 m pertencem à figura; a descrição no texto alternativo é do conversor.
 - Erros e ambiguidades originais preservados: OBS 1 “fique este 5 e 20 minutos”, seguida do teto de 10 minutos; OBS 2 apresenta tempo como velocidade dividida pela extensão; CM soma coeficientes e áreas; raio hidráulico descrito “em um”; conversão de mm/h por 2,778 anunciada em “l/s” sem área; Izzard declara y em centímetros e não define unidade de Q; bibliografia escreve “WIKEN”, enquanto o corpo escreve “Wilken”; “tanto laterais com verticais”, “foi especificada caixas” e referência à “John Hopkins University”.
 - O “mapa de isoietas anexo” mencionado não está apresentado neste termo de referência; não foi localizado mapa identificado como tal na extração textual do restante do PDF. Os ábacos de engolimento também são citados sem reprodução. Nenhuma imagem ou valor externo foi inserido para suprir essas ausências.
