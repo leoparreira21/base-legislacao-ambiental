@@ -424,7 +424,7 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 ###### Art. 48 {#art48}
 
 **Art. 48, caput** {#art48_cpt} As pessoas físicas e jurídicas obrigadas à inscrição no Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental que não efetuarem seu registro estarão sujeitas às sanções previstas:
-- **Art. 48, caput, inciso I** {#art48_cpt_inc1} no [[lei-federal-6938-1981#art17_cpt_inc1|art. 17-I da Lei nº 6.938, de 1981]];
+- **Art. 48, caput, inciso I** {#art48_cpt_inc1} no [[lei-federal-6938-1981#art17-i|art. 17-I da Lei nº 6.938, de 1981]];
 - **Art. 48, caput, inciso II** {#art48_cpt_inc2} no [[decreto-federal-6514-2008#art76|art. 76 do Decreto nº 6.514, de 22 de julho de 2008]], e
 - **Art. 48, caput, inciso III** {#art48_cpt_inc3} em razão de condutas omissivas referentes à responsabilidade técnica:
   - **Art. 48, caput, inciso III, alínea "a"** {#art48_cpt_inc3_alia} em Resoluções do Conselho Nacional do Meio Ambiente;
@@ -699,7 +699,7 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 - **Norma irmã.** Esta IN rege o CTF de Atividades e Instrumentos de Defesa Ambiental (CTF/AIDA: consultores, técnicos e pessoas físicas e jurídicas que prestam serviços ambientais). O CTF de Atividades Potencialmente Poluidoras (CTF/APP) é regido pela [[instrucao-normativa-ibama-13-2021|IN Ibama nº 13/2021]].
 - **Normas revogadas por esta (art. 50).** As INs Ibama nº 10/2013 e nº 15/2015 não estão na base.
 - **Alteradora fora da base.** A IN Ibama nº 21/2024 não está na base; as relações foram registradas só aqui.
-- **Remissão imprecisa.** O art. 48, I, cita o "art. 17-I da Lei nº 6.938, de 1981"; não existe art. 17-I. O link aponta para o art. 17, inciso I, que institui o CTF de Atividades e Instrumentos de Defesa Ambiental.
+- **Sanção por falta de inscrição.** O [[#art48_cpt_inc1|art. 48, I]] remete ao [[lei-federal-6938-1981#art17-i|art. 17-I da Lei nº 6.938/1981]], que fixa as multas para quem exerce as atividades do art. 17, I e II, sem inscrição nos cadastros.
 
 ## Observações de aplicação {#observacoes-aplicacao}
 
@@ -720,7 +720,7 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 - Texto compilado sem as redações anteriores: os dispositivos com nova redação levam `#redacao-alterada` e a nota da IN 21/2024, como no PDF; os revogados (art. 24, III, e art. 37) ficam só com rótulo, `#revogado` e a nota. O PDF não traz o texto revogado nem a redação anterior.
 - O Capítulo IV (Declaração de Porte Econômico) ficou só com o título e o art. 37, revogado.
 - Os subtítulos sem numeração do original ("Objeto e âmbito de aplicação", "Definições", "Competências", "Cláusula de revogação", "Vigência") foram mantidos como títulos de nível 5.
-- Mantidos como no original: "Esta Portaria entra em vigor" (art. 51, numa Instrução Normativa); "Parágrafo único:" com dois-pontos (art. 30); "Lei nº 12.305, 2 de agosto de 2010" e "Lei nº 6.206, 7 de maio de 1975" sem "de"; "12 janeiro de 2022" sem "de" (art. 14, V); "art. 17-I" (art. 48, I); no Anexo I, "Res. CONAMA n.º 1/19..." nas atividades; no Anexo II, "sulcroalcooleira", "físicoquímicas" e "topohidrográficos".
+- Mantidos como no original: "Esta Portaria entra em vigor" (art. 51, numa Instrução Normativa); "Parágrafo único:" com dois-pontos (art. 30); "Lei nº 12.305, 2 de agosto de 2010" e "Lei nº 6.206, 7 de maio de 1975" sem "de"; "12 janeiro de 2022" sem "de" (art. 14, V); no Anexo I, "Res. CONAMA n.º 1/19..." nas atividades; no Anexo II, "sulcroalcooleira", "físicoquímicas" e "topohidrográficos".
 - Anexo II: dois códigos CBO aparecem duas vezes, como no original: 2147-40 (Engenheiro de minas e Engenheiro de minas (projeto)) e 2251-42 (Médico da estratégia de saúde da família, em duas linhas com áreas diferentes). A legenda da coluna ID (A e B) foi mantida como linhas antes da tabela.
 - Tabelas: Anexo I com 17 linhas e Anexo II com 186; o total (203) confere com o número de códigos do PDF. As tabelas não têm título próprio no original e receberam título descritivo.
 - Assinatura: "(assinado eletronicamente) EDUARDO FORTUNATO BIM – Presidente do Ibama".
