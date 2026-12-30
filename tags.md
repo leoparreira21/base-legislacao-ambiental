@@ -123,7 +123,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#central-recebimento` | 1 |
 | `#centro-distribuicao` | 1 |
 | `#cepct` | 1 |
-| `#certidao` | 8 |
+| `#certidao` | 9 |
 | `#certidao-municipal` | 30 |
 | `#certidao-negativa-debito` | 2 |
 | `#certificado-regularidade` | 2 |
@@ -835,7 +835,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tanque-rede` | 4 |
 | `#tanque-subterraneo` | 1 |
 | `#tartaruga-marinha` | 1 |
-| `#taxa-ambiental` | 65 |
+| `#taxa-ambiental` | 66 |
 | `#taxa-aplicacao` | 6 |
 | `#tcfa` | 3 |
 | `#tecnologia-controle` | 1 |
