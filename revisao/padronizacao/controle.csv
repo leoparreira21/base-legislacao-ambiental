@@ -844,24 +844,24 @@ normas/instrucao-normativa-iat-16-2025.md;pendente;;;
 normas/instrucao-normativa-iat-17-2025.md;pendente;;;
 normas/instrucao-normativa-iat-18-2025.md;pendente;;;
 normas/instrucao-normativa-iat-19-2025.md;pendente;;;
-normas/instrucao-normativa-iat-2-2021.md;pendente;;;
-normas/instrucao-normativa-iat-2-2024.md;pendente;;;
-normas/instrucao-normativa-iat-20-2025.md;pendente;;;
+normas/instrucao-normativa-iat-2-2021.md;aguarda_leo;2026-12-30;0;"p.11: art.52 contém Lei Federal nº 9.605/1998; conversão separou número no falso dispositivo art52_cpt_item9. Decidir preservação de âncora legada ao unir. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2021-10/in_002-2021_17.876.653-8_estabelece_procedimentos_para_aia.pdf"
+normas/instrucao-normativa-iat-2-2024.md;aguarda_leo;2026-12-30;0;"p.3: R$ 500.000,00 é valor do art.2, X, não item 500. ID art2_cpt_inc10_item500 precisa ser mantido/alias; sem alteração parcial. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2024-08/instrucao_normativa_02_2024.pdf"
+normas/instrucao-normativa-iat-20-2025.md;aguarda_leo;2026-12-30;0;"pp.12–13: Quadro 1 tem 5 linhas × 4 colunas, art.15 fundido ao art.14 e remissão de art.8 criou falsos IDs art5-a/art5_cpt-a; precisa preservar âncoras. Fonte recuperada, sem alterar parcialmente. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-05/instrucao_normativa_20-2025_-_empreendimentos_geradores_de_energia_fonte_solar_-_23.574.540-2.pdf"
 normas/instrucao-normativa-iat-21-2025.md;pendente;;;
 normas/instrucao-normativa-iat-22-2025.md;corrigida;2026-12-29;8 quebras de linha, 451 rótulos e recuos, 116 ordinais dos rótulos, 7 nível de subseção, 1 quadro estrutural, 28 caracteres perdidos, 12 considerandos estruturados;"Quadro 1 confrontado visualmente com PDF oficial p. 11 (portes 1–4); 28 caputs com O restituído após conferência oficial. Grafia de2017 presente no original; mantida. Lacunas de anexos fora deste escopo. IDs legados _item, _par_unico, alíneas repetidas com sufixos -a/-b preservados. Art. 41, XI, sequência d/f/g original preservada."
 normas/instrucao-normativa-iat-22-2026.md;pendente;;;
-normas/instrucao-normativa-iat-23-2025.md;pendente;;;
+normas/instrucao-normativa-iat-23-2025.md;corrigida;2026-12-30;21 O iniciais, 14 continuidades (2 falsos títulos), 314 rótulos de caput, 131 rótulos de filhos, 99 ordinais, 14 considerandos;"Original PDF confirmado: art.2 mantém especificar empreendimento/atividade, e listas d/f/g; não reescrever IDs legados (anexos pertencem à tarefa específica). Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-05/instrucao_normativa_23-2025_-_aerodromo_e_aeroporto_-_23.572.854-0.pdf"
 normas/instrucao-normativa-iat-23-2026.md;pendente;;;
-normas/instrucao-normativa-iat-24-2025.md;pendente;;;
+normas/instrucao-normativa-iat-24-2025.md;aguarda_leo;2026-12-30;0;"PDF de republicação (107 pp.) pp.37–60: corpo MD acaba art.39, original prossegue até art.90; faltam arts.40–90. Requer transcrição integral da lacuna, não mero ajuste de formato. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-11/instrucao_normativa_24-2025-lic_amb_de_biodigestores-23746821-0-republicacao.pdf"
 normas/instrucao-normativa-iat-24-2026.md;pendente;;;
 normas/instrucao-normativa-iat-25-2025.md;pendente;;;
-normas/instrucao-normativa-iat-25-2026.md;pendente;;;
+normas/instrucao-normativa-iat-25-2026.md;corrigida;2026-12-30;12 parágrafos únicos, 219 rótulos de filhos, 406 ordinais, 13 separadores, 5 considerandos;"Capítulo III, art. 17 e inciso II do art. 23 repetidos no PDF; preservados. Sem alteração em tabelas e anexos. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-08/instrucao_normativa_25-2026-estabelece_definicoes-criterios-diretrizes_e_procedimentos_para_o_licenciamento_ambiental_de_empreendimentos_de_avicultura_no_estado_do_parana.pdf"
 normas/instrucao-normativa-iat-26-2026.md;pendente;;;
 normas/instrucao-normativa-iat-27-2025.md;pendente;;;
 normas/instrucao-normativa-iat-27-2026.md;pendente;;;
 normas/instrucao-normativa-iat-28-2025.md;pendente;;;
 normas/instrucao-normativa-iat-28-2026.md;pendente;;;
-normas/instrucao-normativa-iat-29-2025.md;pendente;;;
+normas/instrucao-normativa-iat-29-2025.md;aguarda_leo;2026-12-30;0;"p.4: no art.3, III, 2024 pertence à data da Lei 22.252; ID art3_cpt_inc3_item2024 é falso. Há também itens 2 e 3 colados em alíneas. Tratar alias antes de padronizar. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-06/instrucao_normativa_29-2025-af_para_supressao_de_floresta_plantada-23754709-8-republicado.pdf"
 normas/instrucao-normativa-iat-29-2026.md;pendente;;;
 normas/instrucao-normativa-iat-3-2020.md;pendente;;;
 normas/instrucao-normativa-iat-3-2024.md;pendente;;;
@@ -877,26 +877,26 @@ normas/instrucao-normativa-iat-36-2026.md;pendente;;;
 normas/instrucao-normativa-iat-37-2025.md;pendente;;;
 normas/instrucao-normativa-iat-37-2026.md;pendente;;;
 normas/instrucao-normativa-iat-38-2025.md;pendente;;;
-normas/instrucao-normativa-iat-4-2024.md;pendente;;;
-normas/instrucao-normativa-iat-4-2025.md;pendente;;;
+normas/instrucao-normativa-iat-4-2024.md;aguarda_leo;2026-12-30;0;pp.2–3,10: ano 2008, número 18.295 e 2000 em referências viraram IDs item2008, item18, item2000. Corrigir âncoras legadas sem romper links. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2024-10/instrucao_normativa_04-2024_act_incra_iat_assentamentos_16998643-6_irara_car_sicar.pdf
+normas/instrucao-normativa-iat-4-2025.md;aguarda_leo;2026-12-30;0;"p.6: art.8, VII tem “§3º do Art. 29” da Lei 12.651; falsa unidade art8_par3 e IDs VIII–XVI atrelados a ela. Original também pula inciso II art.2 e art.25. Não mudar IDs sem decisão. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-09/instrucao_normativa_04-2025_-_terraplanagem_-_23.818.036-8_-_republicacao.pdf"
 normas/instrucao-normativa-iat-4-2026.md;pendente;;;
 normas/instrucao-normativa-iat-40-2026.md;pendente;;;
 normas/instrucao-normativa-iat-41-2025.md;pendente;;;
 normas/instrucao-normativa-iat-42-2026.md;pendente;;;
 normas/instrucao-normativa-iat-44-2025.md;pendente;;;
 normas/instrucao-normativa-iat-46-2025.md;pendente;;;
-normas/instrucao-normativa-iat-5-2023.md;pendente;;;
+normas/instrucao-normativa-iat-5-2023.md;aguarda_leo;2026-12-30;0;p.3: remissão ao Capítulo XIII da Lei 12.651 virou falso cabeçalho cap13, números 8.680/2013 e 8.629/1993 viraram itens 8. Resolver âncoras. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2023-07/instrucao_normativa_05_2023.pdf
 normas/instrucao-normativa-iat-5-2024.md;pendente;;;
 normas/instrucao-normativa-iat-5-2026.md;pendente;;;
 normas/instrucao-normativa-iat-50-2025.md;pendente;;;
-normas/instrucao-normativa-iat-52-2025.md;pendente;;;
+normas/instrucao-normativa-iat-52-2025.md;aguarda_leo;2026-12-30;0;"p.12: art.17 continua n.º 52, de 13/08/2025; falsa alínea n com ID art17_cpt_alin. Quatro O iniciais também ausentes; sem alteração parcial. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-10/instrucao_normativa_52-2025-estradas_rurais-24125932-3-republicacao_16_de_outubro.pdf"
 normas/instrucao-normativa-iat-53-2025.md;pendente;;;
 normas/instrucao-normativa-iat-54-2025.md;pendente;;;
 normas/instrucao-normativa-iat-6-2023.md;pendente;;;
 normas/instrucao-normativa-iat-6-2025.md;pendente;;;
 normas/instrucao-normativa-iat-6-2026.md;pendente;;;
 normas/instrucao-normativa-iat-60-2025.md;pendente;;;
-normas/instrucao-normativa-iat-61-2025.md;pendente;;;
+normas/instrucao-normativa-iat-61-2025.md;aguarda_leo;2026-12-30;0;"p.4: remissão ao art.3º em art.5, III virou falso artigo art3-a; IV, V e parágrafo único são do art.5, não do art.3. Precisam de âncoras compatíveis. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-09/instrucao_normativa_61-2025-cancelamento_car-23937198-1.pdf"
 normas/instrucao-normativa-iat-63-2025.md;pendente;;;
 normas/instrucao-normativa-iat-64-2025.md;pendente;;;
 normas/instrucao-normativa-iat-65-2025.md;pendente;;;
@@ -2155,3 +2155,7 @@ normas/resolucao-sema-8-2006.md;pendente;;;
 normas/resolucao-sema-80-2015.md;pendente;;;
 normas/resolucao-sema-9-2004.md;pendente;;;
 normas/resolucao-sfb-16-2012.md;pendente;;;
+normas/anexos/resolucao-conjunta-sedest-iat-9-2022-anexo1.md;pendente;;;
+normas/anexos/resolucao-conjunta-sedest-iat-9-2022-anexo2.md;pendente;;;
+normas/anexos/resolucao-conjunta-sedest-iat-9-2022-anexo3.md;pendente;;;
+normas/resolucao-conama-284-2001.md;pendente;;;
