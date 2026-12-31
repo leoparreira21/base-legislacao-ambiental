@@ -337,6 +337,17 @@ class BibliotecaUI(unittest.TestCase):
         expect(sugestoes).to_contain_text('Nenhuma sugestão passou da nota mínima')
 
 
+    def test_texto_instrutivo_muda_com_o_modo(self):
+        self.page.set_viewport_size({'width': 390, 'height': 844})
+        self.page.goto(self.url, wait_until='networkidle')
+        self.page.get_by_role('button', name='Consulta no texto dos dispositivos').click()
+        self.painel = self.page.get_by_role('complementary', name='Consulta no texto')
+        expect(self.painel).to_contain_text('Procura a expressão dentro de artigos')
+        self.painel.get_by_role('button', name='Por sentido', exact=True).click()
+        expect(self.painel).not_to_contain_text('Procura a expressão dentro de artigos')
+        for trecho in ('O que escrever.', 'A nota.', 'A ordem.'):  # pedido de Leo, 31/12/2026
+            expect(self.painel).to_contain_text(trecho)
+
     def test_sentido_pede_especificacao_antes_de_buscar(self):
         self.buscar()
         expect(self.res.locator('li').first).to_be_visible()

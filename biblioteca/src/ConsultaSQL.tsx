@@ -603,11 +603,32 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
       </header>
 
       {erro && <p className="p-4 text-sm text-destructive">{erro}</p>}
-      {!temResultados && !erro && (
+      {!temResultados && !erro && modo !== 'sentido' && (
         <p className="p-4 text-sm leading-relaxed text-muted-foreground">
           Procura a expressão dentro de artigos, parágrafos, incisos e alíneas de todas as normas. Cada norma aparece uma
           vez, com o número de dispositivos em que a expressão aparece. Clique para abrir a norma no trecho mais relevante.
         </p>
+      )}
+      {!temResultados && !erro && modo === 'sentido' && (
+        <div className="space-y-3 p-4 text-sm leading-relaxed text-muted-foreground">
+          <p>
+            <strong className="font-semibold text-foreground">O que escrever.</strong> Descreva, com as suas palavras, o
+            assunto, a atividade ou a situação da vistoria. Ex.: “lançamento de efluente em rio”, “posto de combustível”.
+            O resultado traz até 20 normas que tratam do assunto, sem os artigos.
+          </p>
+          <p>
+            <strong className="font-semibold text-foreground">A nota.</strong> Vai de 0 a 1 e junta duas medidas: o quanto
+            o sentido da norma se aproxima do que você escreveu e o peso do assunto nela. O peso é maior quando o assunto
+            está na súmula ou na nota verde, e menor quando a norma só o define, só tem a tag ou só é citada por outra que
+            trata dele.
+          </p>
+          <p>
+            <strong className="font-semibold text-foreground">A ordem.</strong> Primeiro vêm as normas que tratam
+            diretamente do que você escreveu, começando pelas que cobrem mais palavras; entre elas, a de maior nota. No
+            topo, têm preferência o decreto regulamentador, a instrução normativa e a lei; sem nenhum deles, as resoluções
+            CONAMA e CEMA. Por isso, uma norma pode aparecer acima de outra com nota maior.
+          </p>
+        </div>
       )}
       {temResultados && destino && (
         <p className="p-4 text-xs leading-relaxed text-muted-foreground">
