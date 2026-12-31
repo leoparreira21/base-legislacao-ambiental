@@ -191,7 +191,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ctnbio` | 2 |
 | `#cubagem` | 4 |
 | `#curtume` | 2 |
-| `#dano-ambiental` | 10 |
+| `#dano-ambiental` | 11 |
 | `#dcp` | 6 |
 | `#dea` | 2 |
 | `#debito-ambiental` | 2 |
@@ -294,7 +294,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#faxinal` | 2 |
 | `#fca` | 1 |
 | `#fertilizante` | 11 |
-| `#fiscalizacao` | 97 |
+| `#fiscalizacao` | 98 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
 | `#flora` | 50 |
@@ -667,7 +667,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#proconve` | 13 |
 | `#procuracao` | 16 |
 | `#producao-florestal` | 5 |
-| `#produto-florestal` | 3 |
+| `#produto-florestal` | 4 |
 | `#produto-florestal-nao-madeireiro` | 11 |
 | `#produto-perigoso` | 21 |
 | `#produto-remediador` | 2 |
@@ -867,7 +867,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#translocacao` | 2 |
 | `#transparencia` | 3 |
 | `#transporte` | 36 |
-| `#transporte-florestal` | 4 |
+| `#transporte-florestal` | 5 |
 | `#transporte-produtos-perigosos` | 2 |
 | `#transporte-residuos` | 22 |
 | `#tratamento-efluente` | 36 |

@@ -26371,6 +26371,21 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-ibama-115-2022",
+"norma": "Portaria Ibama nº 115/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Instituir o Procedimento Operacional Padrão (POP) para o Levantamento de Informações, pela Fiscalização, para a Caracterização de Dano Ambiental Causado por Transporte, Beneficiamento, Comércio, Consumo e/ou Armazenamento de Produto Florestal Madeireiro sem Origem.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Caracterização de dano ambiental por produto florestal madeireiro sem origem",
+"temas": {
+"redacao-alterada": "anexo0_lin69"
+}
+},
+{
 "arquivo": "portaria-ibama-1256-2022",
 "norma": "Portaria Ibama nº 1.256/2022",
 "tipo": "portaria",
@@ -36640,6 +36655,18 @@ window.AUXILIARES_NORMAS = [
 "orgao": "Instituto Água e Terra – IAT",
 "ano": 2024,
 "ementa": "Incluir o Parágrafo único no Art. 1º. da Portaria IAT nº 43/2022",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "portaria-ibama-151-2022",
+"norma": "Portaria Ibama nº 151/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Altera o anexo do Procedimento Operacional Padrão (POP) para o Levantamento de Informações, pela Fiscalização, para a Caracterização de Dano Ambiental Causado por Transporte, Beneficiamento, Comércio, Consumo e/ou Armazenamento de Produto Florestal Madeireiro sem Origem instituído pela PORTARIA Nº 115, DE 3 DE OUTUBRO DE 2022.",
 "situacao": "vigente",
 "apelidos": [],
 "nota": ""
