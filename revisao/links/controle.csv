@@ -837,16 +837,16 @@ normas/emenda-constitucional-federal-97-2017.md;pendente;;;
 normas/instrucao-normativa-iap-1-2019.md;pendente;;;
 normas/instrucao-normativa-iat-1-2020.md;pendente;;;
 normas/instrucao-normativa-iat-11-2026.md;pendente;;;
-normas/instrucao-normativa-iat-12-2025.md;pendente;;;
-normas/instrucao-normativa-iat-13-2025.md;pendente;;;
+normas/instrucao-normativa-iat-12-2025.md;corrigida;2026-12-30;2 criados, 2 completados;"Portaria 176/2007 ausente; citações de nomeação e organização ausentes permanecem pendentes."
+normas/instrucao-normativa-iat-13-2025.md;corrigida;2026-12-30;1 criados;"Art. 6º: Portaria IAT 65/2021, não IAP; ato 22/02, publicação 23/02. Relação revoga não alterada; revisar em tarefa própria."
 normas/instrucao-normativa-iat-13-2026.md;pendente;;;
-normas/instrucao-normativa-iat-14-2025.md;pendente;;;
+normas/instrucao-normativa-iat-14-2025.md;corrigida;2026-12-30;10 criados;"Arts. 5º e 7º: remissões individualizadas. Art. 6º §2º remete ao VI (CAR), não VII (projeto): não linkado por incompatibilidade, revisar. Anexos I–III sem IDs; art. 10 duplicado e 11 truncado."
 normas/instrucao-normativa-iat-14-2026.md;pendente;;;
 normas/instrucao-normativa-iat-15-2025.md;pendente;;;
 normas/instrucao-normativa-iat-16-2025.md;pendente;;;
 normas/instrucao-normativa-iat-17-2025.md;pendente;;;
 normas/instrucao-normativa-iat-18-2025.md;pendente;;;
-normas/instrucao-normativa-iat-19-2025.md;pendente;;;
+normas/instrucao-normativa-iat-19-2025.md;corrigida;2026-12-30;4 criados, 5 completados;"CONAMA 369/2006 ausente, cita art. 1º §1º sem ID. Anexo único sem ID; art. 9º §6º ano 2002 convertido em item, preservado."
 normas/instrucao-normativa-iat-2-2021.md;pendente;;;
 normas/instrucao-normativa-iat-2-2024.md;pendente;;;
 normas/instrucao-normativa-iat-20-2025.md;pendente;;;
@@ -860,11 +860,11 @@ normas/instrucao-normativa-iat-24-2026.md;pendente;;;
 normas/instrucao-normativa-iat-25-2025.md;pendente;;;
 normas/instrucao-normativa-iat-25-2026.md;pendente;;;
 normas/instrucao-normativa-iat-26-2026.md;pendente;;;
-normas/instrucao-normativa-iat-27-2025.md;pendente;;;
+normas/instrucao-normativa-iat-27-2025.md;corrigida;2026-12-30;1 criados;"Art. 7º cita IAP, mas publicação confirma IAT 699/2024. Relação revoga não alterada; revisar. Art. 3º III cita Decreto 9.541 sem artigo e data 10/04; considerando tem 11/04."
 normas/instrucao-normativa-iat-27-2026.md;pendente;;;
 normas/instrucao-normativa-iat-28-2025.md;pendente;;;
 normas/instrucao-normativa-iat-28-2026.md;pendente;;;
-normas/instrucao-normativa-iat-29-2025.md;pendente;;;
+normas/instrucao-normativa-iat-29-2025.md;corrigida;2026-12-30;10 criados;"Art. 14 revoga Portarias IAP 63/2006 e 256/2011, mas ambas ainda vigentes na base e revoga vazio. Conferido PDF oficial p.7; corrigir relações em tarefa própria. Art. 3º III data 2024 virou item; preservado."
 normas/instrucao-normativa-iat-29-2026.md;pendente;;;
 normas/instrucao-normativa-iat-3-2020.md;pendente;;;
 normas/instrucao-normativa-iat-3-2024.md;pendente;;;
@@ -905,7 +905,7 @@ normas/instrucao-normativa-iat-64-2025.md;pendente;;;
 normas/instrucao-normativa-iat-65-2025.md;pendente;;;
 normas/instrucao-normativa-iat-66-2025.md;pendente;;;
 normas/instrucao-normativa-iat-7-2026.md;pendente;;;
-normas/instrucao-normativa-iat-8-2025.md;pendente;;;
+normas/instrucao-normativa-iat-8-2025.md;corrigida;2026-12-30;2 criados;"Portarias IAP 117/1996 e 121/1996 fora da base; destinos pendentes."
 normas/instrucao-normativa-iat-9-2025.md;pendente;;;
 normas/instrucao-normativa-iat-9-2026.md;pendente;;;
 normas/instrucao-normativa-ibama-1-2017.md;pendente;;;
@@ -2158,3 +2158,11 @@ normas/resolucao-sema-8-2006.md;pendente;;;
 normas/resolucao-sema-80-2015.md;pendente;;;
 normas/resolucao-sema-9-2004.md;pendente;;;
 normas/resolucao-sfb-16-2012.md;pendente;;;
+normas/auxiliares/lei-estadual-21490-2023.md;pendente;;;
+normas/auxiliares/lei-estadual-21752-2023.md;pendente;;;
+normas/auxiliares/lei-estadual-23500-2026.md;pendente;;;
+normas/lei-estadual-20656-2021.md;pendente;;;
+normas/resolucao-conama-274-2000.md;pendente;;;
+normas/resolucao-conama-275-2001.md;pendente;;;
+normas/resolucao-conama-284-2001.md;pendente;;;
+normas/resolucao-conama-359-2005.md;pendente;;;

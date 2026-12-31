@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: ["[[portaria-iap-96-2007]]", "[[portaria-iap-176-2007]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-9415-2025]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-11977-2022]]", "[[lei-estadual-22252-2024]]", "[[decreto-estadual-9541-2025]]", "[[lei-estadual-11054-1995]]", "[[decreto-estadual-1940-1996]]", "[[decreto-federal-5975-2006]]", "[[lei-federal-9605-1998]]", "[[decreto-federal-6514-2008]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-1940-1996]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-5975-2006]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-9605-1998]]", "[[portaria-iap-176-2007]]", "[[portaria-iap-96-2007]]"]
 tags: [app, arborizacao-urbana, especie-exotica, licenciamento-ambiental, materia-prima-florestal, perimetro-urbano, reposicao-florestal, reserva-legal, sancao, serflor, transporte-florestal]
 anexos: nenhum
 fonte: PDF assinado digitalmente pelo Diretor-Presidente do IAT em 24/04/2025 (eProtocolo nº 23.754.347-5, 4 páginas)
@@ -43,7 +43,7 @@ RESOLVE
 
 ###### Art. 1º {#art1}
 
-**Art. 1º, caput** {#art1_cpt} Isentar da obrigatoriedade de reposição florestal aquele que comprovadamente utilize matéria prima florestal oriunda de plantio com espécies exóticas, nos termos do artigo 15, inciso II, alínea c, do [[decreto-federal-5975-2006|Decreto Federal nº 5.975, de 30 de novembro de 2006]].
+**Art. 1º, caput** {#art1_cpt} Isentar da obrigatoriedade de reposição florestal aquele que comprovadamente utilize matéria prima florestal oriunda de plantio com espécies exóticas, nos termos do [[decreto-federal-5975-2006#art15_cpt_inc2_alic|artigo 15, inciso II, alínea c, do Decreto Federal nº 5.975, de 30 de novembro de 2006]].
 
 ###### Art. 2º {#art2}
 
@@ -57,7 +57,7 @@ RESOLVE
 
 ###### Art. 4º {#art4}
 
-**Art. 4º, caput** {#art4_cpt} Ficam isentos da obrigatoriedade de reposição florestal aquele que comprovadamente utilize matéria prima florestal proveniente de plantio com espécies exóticas, nos termos do artigo 15, inciso II, alínea c, do [[decreto-federal-5975-2006|Decreto Federal nº 5.975, de 30 de novembro de 2006]].
+**Art. 4º, caput** {#art4_cpt} Ficam isentos da obrigatoriedade de reposição florestal aquele que comprovadamente utilize matéria prima florestal proveniente de plantio com espécies exóticas, nos termos do [[decreto-federal-5975-2006#art15_cpt_inc2_alic|artigo 15, inciso II, alínea c, do Decreto Federal nº 5.975, de 30 de novembro de 2006]].
 
 **Art. 4º, parágrafo único** {#art4_par_unico} Os plantios efetivados através de incentivos fiscais e reposição florestal, além da isenção da reposição florestal obrigatória, ficam dispensados da comunicação de corte ao IAT, devendo observar as normas específicas emitidas pelo IBAMA para fins de prestação de contas junto ao FISET, de acordo com a norma especifica do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – Ibama.
 
@@ -101,7 +101,7 @@ RESOLVE
 
 ###### Art. 12 {#art12}
 
-**Art. 12, caput** {#art12_cpt} Ficam revogadas as Portarias IAP nºs 96, de 22 de maio de 2007 e 176, de 19 de setembro de 2007.
+**Art. 12, caput** {#art12_cpt} Ficam revogadas as [[portaria-iap-96-2007|Portarias IAP nºs 96, de 22 de maio de 2007]] e [[portaria-iap-176-2007|176, de 19 de setembro de 2007]].
 
 ###### Art. 13 {#art13}
 

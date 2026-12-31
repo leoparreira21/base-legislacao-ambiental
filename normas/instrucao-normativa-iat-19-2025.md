@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: ["[[portaria-iat-70-2024]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6660-2008]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-10406-2002]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6766-1979]]", "[[portaria-iat-70-2024]]", "[[resolucao-conama-369-2006]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6660-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-10406-2002]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6766-1979]]", "[[portaria-iat-70-2024]]", "[[resolucao-conama-2-1994]]", "[[resolucao-conama-369-2006]]"]
 tags: [app, sistema-drenagem, fauna, flora, licenciamento-ambiental, outorga, reserva-legal, supressao-vegetacao]
 anexos: "tipo 1 (modelo): Anexo Único"
 fonte: "PDF fornecido pelo usuário (instrucao_normativa_19-2025_-_drenagem_de_agua_pluvial_em_app_-_23.754.266-5.pdf, 11 páginas)"
@@ -27,7 +27,7 @@ fonte: "PDF fornecido pelo usuário (instrucao_normativa_19-2025_-_drenagem_de_a
 
 > **Súmula:** Estabelece critérios e procedimentos para instalações necessárias à drenagem de água pluvial em Áreas de Preservação Permanente, no Estado do Paraná.
 
-**Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 02 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela Lei Estadual nº 10.066, de 27 de julho 1992, [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
+**Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 02 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
 Considerando a [[lei-federal-12651-2012|Lei Federal no 12.651, de 25 de maio de 2012]], que estabelece normas gerais sobre a proteção da vegetação, APPs e as áreas de Reserva Legal; a exploração florestal, o suprimento de matéria-prima florestal, controle e prevenção dos incêndios florestais, bem como prevê instrumentos econômicos e financeiros para o alcance de seus objetivos;
 
@@ -35,9 +35,9 @@ Considerando a [[lei-federal-11428-2006|Lei Federal nº 11.428, de 22 de dezembr
 
 Considerando o [[decreto-federal-6660-2008|Decreto Federal nº 6.660, de 21 de novembro de 2008]], que regulamenta os dispositivos da [[lei-federal-11428-2006|Lei Federal nº 11.428/2006]];
 
-Considerando o disposto na Resolução do Conselho Nacional do Meio Ambiente - CONAMA nº 369, de 28 de março de 2006, que dispõe sobre os casos excepcionais, de utilidade pública, interesse social ou baixo impacto ambiental, que possibilitam a intervenção ou supressão de vegetação em Área de Preservação Permanente – APP;
+Considerando o disposto na [[resolucao-conama-369-2006|Resolução do Conselho Nacional do Meio Ambiente - CONAMA nº 369, de 28 de março de 2006]], que dispõe sobre os casos excepcionais, de utilidade pública, interesse social ou baixo impacto ambiental, que possibilitam a intervenção ou supressão de vegetação em Área de Preservação Permanente – APP;
 
-Considerando o disposto na Resolução do Conselho Nacional do Meio Ambiente - CONAMA nº 02, de 18 de março de 1994, que define as formações vegetais primárias, bem como os estágios sucessionais de vegetação secundária, com a finalidade de orientar os procedimentos de licenciamento de exploração da vegetação nativa no Estado do Paraná;
+Considerando o disposto na [[resolucao-conama-2-1994|Resolução do Conselho Nacional do Meio Ambiente - CONAMA nº 02, de 18 de março de 1994]], que define as formações vegetais primárias, bem como os estágios sucessionais de vegetação secundária, com a finalidade de orientar os procedimentos de licenciamento de exploração da vegetação nativa no Estado do Paraná;
 
 Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
 
@@ -59,22 +59,22 @@ RESOLVE
 - **Art. 2º, inciso I** {#art2_cpt_inc1} Drenagem de água pluvial: Remoção de água, superficial ou subterrânea, de uma área determinada, por bombeamento ou por gravidade;
 - **Art. 2º, inciso II** {#art2_cpt_inc2} Área de preservação permanente - APP: área protegida, coberta ou não por vegetação nativa, com a função ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica e a biodiversidade, facilitar o fluxo gênico de fauna
 
-e flora, proteger o solo e assegurar o bem-estar das populações humanas, conforme descrito na [[lei-federal-12651-2012|Lei Federal nº 12.651/2012]];
+e flora, proteger o solo e assegurar o bem-estar das populações humanas, conforme descrito na [[lei-federal-12651-2012#art3_cpt_inc2|Lei Federal nº 12.651/2012]];
 - **Art. 2º, inciso III** {#art2_cpt_inc3} Dissipadores de energia: dispositivo que visa promover a dissipação da energia de fluxos d’água escoados através de canalizações, de modo a reduzir os riscos dos efeitos de erosão nos próprios dispositivos ou nas áreas adjacentes;
 - **Art. 2º, inciso IV** {#art2_cpt_inc4} Estruturas de fomentação de dissipação de energia: blocos de impacto, escadas hidráulicas, rampas dentadas, dissipador de ressalto, dentre outras;
 - **Art. 2º, inciso V** {#art2_cpt_inc5} Emissários: É um conjunto de condutos que escoa e lança as águas pluviais provenientes da drenagem no fundo de um vale.
 
 ###### Art. 3º {#art3}
 
-**Art. 3º, caput** {#art3_cpt} A intervenção ou a supressão de vegetação nativa em APP somente ocorrerá nas hipóteses de utilidade pública, de interesse social ou de baixo impacto ambiental, conforme o Art. 8° da [[lei-federal-12651-2012|Lei Federal n° 12.651/2012]].
+**Art. 3º, caput** {#art3_cpt} A intervenção ou a supressão de vegetação nativa em APP somente ocorrerá nas hipóteses de utilidade pública, de interesse social ou de baixo impacto ambiental, conforme o [[lei-federal-12651-2012#art8|Art. 8° da Lei Federal n° 12.651/2012]].
 
 ###### Art. 4º {#art4}
 
-**Art. 4º, caput** {#art4_cpt} A implantação de dissipadores de energia, após avaliação do órgão competente, poderá ser considerada atividade de baixo impacto ambiental, conforme inciso X do Art. 3º da [[lei-federal-12651-2012|Lei Federal nº 12.651/2012]].
+**Art. 4º, caput** {#art4_cpt} A implantação de dissipadores de energia, após avaliação do órgão competente, poderá ser considerada atividade de baixo impacto ambiental, conforme [[lei-federal-12651-2012#art3_cpt_inc10|inciso X do Art. 3º da Lei Federal nº 12.651/2012]].
 
 ###### Art. 5º {#art5}
 
-**Art. 5º, caput** {#art5_cpt} Não será permitida a implantação de dissipadores de energia em área de preservação permanente de nascentes, salvo nos casos de utilidade pública em que não existam alternativas locacionais, considerando o Art. 1º, § 1º da [[resolucao-conama-369-2006|Resolução CONAMA nº 369/2006]] e a fragilidade ambiental dessas áreas.
+**Art. 5º, caput** {#art5_cpt} Não será permitida a implantação de dissipadores de energia em área de preservação permanente de nascentes, salvo nos casos de utilidade pública em que não existam alternativas locacionais, considerando o [[resolucao-conama-369-2006|Art. 1º, § 1º da Resolução CONAMA nº 369/2006]] e a fragilidade ambiental dessas áreas.
 
 ###### Art. 6º {#art6}
 
@@ -114,7 +114,7 @@ que venha a substituí-la, com documentação própria para requerimento de Auto
 
 **Art. 9º, § 5º** {#art9_par5} Deverão ser previstas estruturas de fundação, como por exemplo o estaqueamento, de forma a garantir a estabilidade do dissipador.
 
-**Art. 9º, § 6º** {#art9_par6} Não é permitido o encaminhamento de águas pluviais para imóveis de terceiros quando este causar o agravamento da condição natural do terreno à jusante, em conformidade ao previsto no Art. 1.288 da Lei Federal n° 10.406, de 10 de janeiro de
+**Art. 9º, § 6º** {#art9_par6} Não é permitido o encaminhamento de águas pluviais para imóveis de terceiros quando este causar o agravamento da condição natural do terreno à jusante, em conformidade ao previsto no [[lei-federal-10406-2002#art1288|Art. 1.288 da Lei Federal n° 10.406]], de 10 de janeiro de
   - **item 2002** {#art9_par6_item2002} 
 
 **Art. 9º, § 7º** {#art9_par7} A intervenção ou supressão de vegetação nativa em APP para implantação de dissipadores de águas pluviais, em empreendimentos imobiliários ou industriais, não deverá comprometer as funções ambientais, em especial:
@@ -133,7 +133,7 @@ que venha a substituí-la, com documentação própria para requerimento de Auto
 
 ###### Art. 11º {#art11}
 
-**Art. 11º, caput** {#art11_cpt} No caso de dissipadores componentes da rede de drenagem do empreendimento que não serão transferidos ao poder público, o empreendedor é responsável pela manutenção periódica do dissipador, assegurando seu pleno funcionamento. Quando houver transferência ao Município, nos moldes do Art. 22 da [[lei-federal-6766-1979|Lei Federal no 6.766/1979]], este será o responsável por sua manutenção.
+**Art. 11º, caput** {#art11_cpt} No caso de dissipadores componentes da rede de drenagem do empreendimento que não serão transferidos ao poder público, o empreendedor é responsável pela manutenção periódica do dissipador, assegurando seu pleno funcionamento. Quando houver transferência ao Município, nos moldes do [[lei-federal-6766-1979#art22|Art. 22 da Lei Federal no 6.766/1979]], este será o responsável por sua manutenção.
 
 ###### Art. 12º {#art12}
 
