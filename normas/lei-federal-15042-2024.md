@@ -11,7 +11,7 @@ situacao: vigente
 nomes_alternativos: ["Lei do Mercado de Carbono", "SBCE"]
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
-regulamentado_por: []
+regulamentado_por: ["[[decreto-federal-12768-2025]]"]
 altera: ["[[lei-federal-12651-2012]]"]
 alterado_por: []
 revoga: []

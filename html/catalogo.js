@@ -2345,6 +2345,62 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "decreto-federal-12044-2024",
+"norma": "Decreto Federal nº 12.044, de 5 de junho de 2024",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2024,
+"ementa": "Institui a Estratégia Nacional de Bioeconomia.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Desenvolvimento da bioeconomia e conservação da biodiversidade",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12087-2024",
+"norma": "Decreto Federal nº 12.087, de 3 de julho de 2024",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2024,
+"ementa": "Institui o Programa Nacional de Florestas Produtivas.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Recuperação produtiva de áreas degradadas na agricultura familiar",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12097-2024",
+"norma": "Decreto Federal nº 12.097, de 3 de julho de 2024",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2024,
+"ementa": "Institui a Política Nacional de Conservação e Uso Sustentável dos Recursos Genéticos para a Alimentação, a Agricultura e a Pecuária.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Conservação de recursos genéticos de interesse agropecuário",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12106-2024",
+"norma": "Decreto Federal nº 12.106, de 10 de julho de 2024",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2024,
+"ementa": "Regulamenta o incentivo fiscal à cadeia produtiva da reciclagem estabelecido na Lei nº 14.260, de 8 de dezembro de 2021.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Incentivo fiscal a projetos da cadeia da reciclagem",
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "decreto-federal-12130-2024",
 "norma": "Decreto Federal nº 12.130/2024",
 "tipo": "decreto",
@@ -2383,6 +2439,62 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Valores atualizados da Lei de Licitações",
 "temas": {}
+},
+{
+"arquivo": "decreto-federal-12451-2025",
+"norma": "Decreto Federal nº 12.451, de 6 de maio de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Regulamenta o art. 49, § 1º, da Lei nº 12.305, de 2 de agosto de 2010, para dispor sobre as exceções à proibição de importação de resíduos sólidos.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Exceções à proibição de importação de resíduos sólidos",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12488-2025",
+"norma": "Decreto Federal nº 12.488, de 3 de junho de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Define os limites do Parque Nacional de Saint-Hilaire/Lange, no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Limites do Parque Nacional de Saint-Hilaire/Lange",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12538-2025",
+"norma": "Decreto Federal nº 12.538, de 30 de junho de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Institui o Programa Nacional de Redução de Agrotóxicos.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Transição agroecológica e redução do uso de agrotóxicos",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12539-2025",
+"norma": "Decreto Federal nº 12.539, de 30 de junho de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Regulamenta os art. 1º a art. 3º da Lei nº 8.427, de 27 de maio de 1992, no âmbito da Política de Garantia de Preços Mínimos, para os produtos extrativos, e institui o Programa de Valorização da Sociobiodiversidade e do Extrativismo.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Subvenção a produtos extrativos da sociobiodiversidade",
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-12688-2025",
@@ -2437,6 +2549,48 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "decreto-federal-12705-2025",
+"norma": "Decreto Federal nº 12.705, de 31 de outubro de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Estabelece a Taxonomia Sustentável Brasileira - TSB como instrumento do Plano de Transformação Ecológica do Poder Executivo federal.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Classificação de atividades, ativos e projetos sustentáveis",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12768-2025",
+"norma": "Decreto Federal nº 12.768, de 5 de dezembro de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Dispõe sobre o Comitê Técnico Consultivo Permanente do Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Governança consultiva do comércio de emissões",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12783-2025",
+"norma": "Decreto Federal nº 12.783, de 19 de dezembro de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Institui o Programa Nacional de Investimento na Reciclagem Popular.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Apoio técnico e financeiro à reciclagem popular",
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "decreto-federal-12807-2025",
 "norma": "Decreto Federal nº 12.807/2025",
 "tipo": "decreto",
@@ -2448,6 +2602,34 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Valores atualizados da Lei de Licitações",
 "temas": {}
+},
+{
+"arquivo": "decreto-federal-13015-2026",
+"norma": "Decreto Federal nº 13.015, de 10 de junho de 2026",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2026,
+"ementa": "Institui o Sistema Nacional de Trilhas.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Implantação, sinalização e gestão de trilhas",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-13018-2026",
+"norma": "Decreto Federal nº 13.018, de 11 de junho de 2026",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2026,
+"ementa": "Regulamenta a Lei nº 14.119, de 13 de janeiro de 2021, que institui a Política Nacional de Pagamento por Serviços Ambientais e o Programa Federal de Pagamento por Serviços Ambientais, e dispõe sobre o Comitê Estratégico do Programa Federal de Pagamento por Serviços Ambientais e a Rede Nacional de Conhecimento sobre Pagamento por Serviços Ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Contratos e governança do pagamento por serviços ambientais",
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-1775-1996",
@@ -8830,8 +9012,8 @@ window.CATALOGO_NORMAS = [
 "plano-recuperacao-area-degradada": "",
 "industria-madeira": "",
 "glossario-produto-madeira": "",
-"incluido": "art20-a_cpt",
-"redacao-alterada": "art31_cpt",
+"redacao-alterada": "art17_cpt",
+"incluido": "art17_cpt_inc7",
 "revogado": "art32_cpt_inc1_alig"
 }
 },
@@ -8861,6 +9043,24 @@ window.CATALOGO_NORMAS = [
 "incluido": "art1_par1u",
 "redacao-alterada": "art2_cpt_inc8",
 "revogado": "art9_cpt_inc1"
+}
+},
+{
+"arquivo": "instrucao-normativa-ibama-3-2025",
+"norma": "Instrução Normativa IBAMA nº 3, de 5 de fevereiro de 2025",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2025,
+"ementa": "Disciplina, no âmbito do Sistema Nacional de Controle da Origem dos Produtos Florestais - Sinaflor, a migração de saldos das autorizações de exploração exclusivamente para o Sistema de Documento de Origem Florestal Rastreabilidade - DOF+.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Migração de créditos florestais do Sinaflor para o DOF+",
+"temas": {
+"autorizacao-florestal": "",
+"dof": "",
+"produto-florestal": "",
+"sinaflor": ""
 }
 },
 {
@@ -8918,6 +9118,48 @@ window.CATALOGO_NORMAS = [
 "estudo-impacto-ambiental": "",
 "redacao-alterada": "art9_par1"
 }
+},
+{
+"arquivo": "instrucao-normativa-icmbio-12-2026",
+"norma": "Instrução Normativa ICMBio nº 12, de 4 de fevereiro de 2026",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Chico Mendes de Conservação da Biodiversidade",
+"ano": 2026,
+"ementa": "Dispõe sobre diretrizes e procedimentos administrativos para o monitoramento da visitação em Unidades de Conservação federais (processo ICMBio nº 02070.002802/2018-93).",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Monitoramento da visitação em unidades de conservação federais",
+"temas": {}
+},
+{
+"arquivo": "instrucao-normativa-icmbio-3-2023",
+"norma": "Instrução Normativa ICMBio nº 3, de 31 de março de 2023",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Chico Mendes de Conservação da Biodiversidade",
+"ano": 2023,
+"ementa": "Estabelece e regulamenta a apreensão e destinação de bens apreendidos pelo ICMBio em razão da prática de infração ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Destinação de bens apreendidos pelo ICMBio",
+"temas": {
+"redacao-alterada": "art13_par1",
+"revogado": "art13_par3_alia"
+}
+},
+{
+"arquivo": "instrucao-normativa-icmbio-7-2023",
+"norma": "Instrução Normativa ICMBio nº 7, de 19 de junho de 2023",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Chico Mendes de Conservação da Biodiversidade",
+"ano": 2023,
+"ementa": "Estabelece normas gerais e procedimentos para a realização da atividade de voo livre em unidades de conservação federais (Processo 02070.005240/2020-54).",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Voo livre em unidades de conservação federais",
+"temas": {}
 },
 {
 "arquivo": "instrucao-normativa-mma-2-2014",
@@ -13473,6 +13715,20 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "lei-federal-15180-2025",
+"norma": "Lei Federal nº 15.180, de 25 de julho de 2025",
+"tipo": "lei",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Institui a Política Nacional de Incentivo à Visitação a Unidades de Conservação e autoriza o Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio) e os órgãos estaduais e municipais executores do Sistema Nacional de Unidades de Conservação da Natureza (SNUC) a contratar instituição financeira oficial para criar e gerir fundo privado com os objetivos de financiar e de apoiar a visitação a unidades de conservação.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Visitação e financiamento do uso público em unidades de conservação",
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "lei-federal-15190-2025",
 "norma": "Lei Federal nº 15.190/2025",
 "tipo": "lei",
@@ -13589,6 +13845,20 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Modernização do setor elétrico",
 "temas": {}
+},
+{
+"arquivo": "lei-federal-15299-2025",
+"norma": "Lei Federal nº 15.299, de 22 de dezembro de 2025",
+"tipo": "lei",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais), para estabelecer que não configura crime a poda ou o corte de árvore em logradouros públicos ou em propriedades privadas no caso de não atendimento pelo órgão ambiental do pedido de supressão feito em razão da possibilidade de ocorrência de acidente, e permite a contratação de profissional habilitado para a execução do serviço de poda ou de corte de árvore.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Poda ou corte de árvore com risco de acidente",
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15300-2025",
@@ -26356,6 +26626,153 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-ibama-110-2025",
+"norma": "Portaria Ibama nº 110/2025",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2025,
+"ementa": "Regulamenta a situação de suspensão para averiguações de inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Suspensão e restabelecimento da inscrição no CTF/APP",
+"temas": {
+"redacao-alterada": "art28_cpt"
+}
+},
+{
+"arquivo": "portaria-ibama-115-2022",
+"norma": "Portaria Ibama nº 115/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Instituir o Procedimento Operacional Padrão (POP) para o Levantamento de Informações, pela Fiscalização, para a Caracterização de Dano Ambiental Causado por Transporte, Beneficiamento, Comércio, Consumo e/ou Armazenamento de Produto Florestal Madeireiro sem Origem.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Caracterização de dano ambiental por produto florestal madeireiro sem origem",
+"temas": {
+"redacao-alterada": "anexo0_lin69"
+}
+},
+{
+"arquivo": "portaria-ibama-1256-2022",
+"norma": "Portaria Ibama nº 1.256/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Institui o Procedimento Operacional Padrão nº 3, de 19 de maio de 2022, que estabelece os procedimentos para processamento do pedido de alteração do objeto do licenciamento ambiental federal.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Alteração do objeto do licenciamento ambiental federal",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-128-2025",
+"norma": "Portaria Ibama nº 128/2025",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2025,
+"ementa": "Institui o Plano de Ação para a Efetividade dos Protestos Extrajudiciais das Multas Ambientais no âmbito do Ibama.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Protesto extrajudicial de multas ambientais",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-139-2026",
+"norma": "Portaria Ibama nº 139/2026",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2026,
+"ementa": "Institui o Programa de Conversão de Multas Ambientais do Ibama - PCMAI, contendo as diretrizes estratégicas para a conversão de multas ambientais de natureza administrativa, composto por temas, eixos e áreas prioritários, bem como metas e indicadores que irão orientar a apresentação de projetos ambientais para a obtenção de benefícios ambientais em escala.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Programa de Conversão de Multas Ambientais do Ibama",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-149-2022",
+"norma": "Portaria Ibama nº 149/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Institui Orientação Técnica Normativa sobre obrigação de inscrição de companhias aéreas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais (CTF/APP).",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Inscrição de companhias aéreas no CTF/APP",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-15-2026",
+"norma": "Portaria Ibama nº 15/2026",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2026,
+"ementa": "Dispõe sobre o restabelecimento do procedimento de adesão à conversão de multas ambientais, suspenso em razão da Portaria Ibama nº 109, de 5 de agosto de 2025, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Conversão direta de multas ambientais",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-157-2022",
+"norma": "Portaria Ibama nº 157/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Organizar de forma sistemática reuniões anuais de articulação e comunicação com órgãos e entidades envolvidos no licenciamento ambiental federal (LAF), para acompanhamento de projetos de competência da União, para as quais podem ser convidados empreendedores, ministérios setoriais e outros órgãos públicos.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Articulação institucional no licenciamento ambiental federal",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-241-2023",
+"norma": "Portaria Ibama nº 241/2023",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2023,
+"ementa": "Institui a Orientação Técnica Normativa sobre classificação de produtos remediadores registráveis junto ao Ibama.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Classificação de produtos remediadores para registro ambiental",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-260-2023",
+"norma": "Portaria Ibama nº 260/2023",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2023,
+"ementa": "Dispõe sobre a utilização de documentação comprobatória fiscal padrão para fins de retificação de porte declarado pelas pessoas jurídicas junto ao Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais (CTF/APP), em cumprimento ao que estabelece o art. 17-D da Lei nº 6.938, de 31 de agosto de 1981 e o inciso II do art. 61-C da Instrução Normativa nº 17, de 30 de dezembro de 2011.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Retificação do porte econômico declarado no CTF/APP",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-51-2022",
+"norma": "Portaria Ibama nº 51/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Instituir a Orientação Técnica Normativa nº 01/2022-Dilic, que consolida o tratamento técnico e regulatório a ser dado ao tema abertura de picadas e trilhas no âmbito dos processos de licenciamento ambiental federal, na forma do Anexo desta Portaria.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Abertura de picadas e trilhas no licenciamento ambiental federal",
+"temas": {}
+},
+{
 "arquivo": "portaria-ibama-73-2025",
 "norma": "Portaria Ibama nº 73/2025",
 "tipo": "portaria",
@@ -26366,6 +26783,19 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Regimento interno do Ibama",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-94-2023",
+"norma": "Portaria Ibama nº 94/2023",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2023,
+"ementa": "Institui, no âmbito das Superintendências do Ibama, a Equipe Técnica de Fiscalização de Comércio Exterior - Efex, com a finalidade de integrar e apoiar os processos internos de gestão da fiscalização ambiental de atividades de comércio exterior de competência da Ibama",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Fiscalização ambiental do comércio exterior",
 "temas": {}
 },
 {
@@ -26406,6 +26836,19 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Divulgação de dados do Manifesto de Transporte de Resíduos",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-232-2022",
+"norma": "Portaria MMA nº 232, de 14 de setembro de 2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2022,
+"ementa": "Define critérios que incentivam o financiamento de programas e os projetos para Escolas +Verdes.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Financiamento de projetos de sustentabilidade em escolas",
 "temas": {}
 },
 {
@@ -26474,6 +26917,45 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-mma-355-2023",
+"norma": "Portaria MMA nº 355, de 27 de janeiro de 2023",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente e Mudança do Clima – Gabinete da Ministra",
+"ano": 2023,
+"ementa": "Reconhece como passível de exploração, estudo ou pesquisa pela pesca a espécie Pseudoplatystoma corruscans, de nome popular pintado ou surubim, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Pesca sustentável do pintado ou surubim",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-386-2021",
+"norma": "Portaria MMA nº 386, de 23 de agosto de 2021",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2021,
+"ementa": "Institui o Sistema Nacional de Gestão da Qualidade do Ar - MonitorAr e o Programa Nacional Ar Puro.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Monitoramento da qualidade do ar",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-403-2023",
+"norma": "Portaria MMA nº 403, de 10 de março de 2023",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente e Mudança do Clima – Gabinete da Ministra",
+"ano": 2023,
+"ementa": "Disciplina o processo de seleção do representante dos povos e comunidades tradicionais e seu suplente no Plenário do CONAMA, conforme previsto no Art. 5º-A, inciso X, alínea \"g\", do Decreto nº 99.274, de 6 de junho 1990.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Representação dos povos e comunidades tradicionais no CONAMA",
+"temas": {}
+},
+{
 "arquivo": "portaria-mma-422-2011",
 "norma": "Portaria MMA nº 422/2011",
 "tipo": "portaria",
@@ -26484,6 +26966,71 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Licenciamento de petróleo e gás no mar",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-439-2021",
+"norma": "Portaria MMA nº 439, de 16 de setembro de 2021",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2021,
+"ementa": "Institui o Programa Rios + Limpos.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Despoluição de rios e qualidade da água",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-48-2020",
+"norma": "Portaria MMA nº 48, de 30 de janeiro de 2020",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2020,
+"ementa": "Estabelece os prazos para fins de aprovação tácita para os atos públicos de liberação de responsabilidade deste órgão, conforme o disposto no caput do art. 10 do Decreto nº 10.178, de 18 de dezembro de 2019, bem como listar aqueles que não são passíveis de aprovação tácita.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Prazos e exceções à aprovação tácita no MMA",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-603-2020",
+"norma": "Portaria MMA nº 603, de 10 de dezembro de 2020",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2020,
+"ementa": "Institui o Programa Nacional de Recuperação de Áreas Contaminadas.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Programa de recuperação de áreas contaminadas",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-71-2022",
+"norma": "Portaria MMA nº 71, de 21 de março de 2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2022,
+"ementa": "Institui o Programa Nacional de Redução de Emissões de Metano - Metano Zero.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Redução de emissões de metano",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-89-2022",
+"norma": "Portaria MMA nº 89, de 28 de março de 2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2022,
+"ementa": "Dispõe sobre as Comissões Tripartites Estaduais e Comissão Bipartite no Distrito Federal.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Comissões de cooperação ambiental no Sisnama",
 "temas": {}
 },
 {
@@ -28030,6 +28577,19 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-2-1991",
+"norma": "Resolução CONAMA nº 2, de 22 de agosto de 1991",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 1991,
+"ementa": "Dispõe sobre o tratamento a ser dado às cargas deterioradas, contaminadas ou fora de especificações.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Gestão de cargas deterioradas, contaminadas ou abandonadas",
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-2-1994",
 "norma": "Resolução CONAMA nº 2/1994",
 "tipo": "resolucao",
@@ -28053,6 +28613,19 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Licenciamento de exploração de petróleo e gás natural",
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-230-1997",
+"norma": "Resolução CONAMA nº 230, de 22 de agosto de 1997",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 1997,
+"ementa": "Dispõe sobre a proibição do uso de equipamentos que possam reduzir, nos veículos automotores, a eficácia do controle de emissão de ruídos e de poluentes atmosféricos.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Controle de dispositivos que interferem nas emissões veiculares",
 "temas": {}
 },
 {
@@ -28203,6 +28776,19 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-272-2000",
+"norma": "Resolução CONAMA nº 272, de 14 de setembro de 2000",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2000,
+"ementa": "Dispõe sobre os limites máximos de ruído para os veículos nacionais e importados em aceleração, exceto motocicletas, motonetas, ciclomotores e veículos assemelhados.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Limites de ruído de veículos automotores em aceleração",
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-273-2000",
 "norma": "Resolução CONAMA nº 273/2000",
 "tipo": "resolucao",
@@ -28307,6 +28893,19 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-282-2001",
+"norma": "Resolução CONAMA nº 282, de 12 de julho de 2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2001,
+"ementa": "Estabelece os requisitos para os conversores catalíticos destinados à reposição, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Conformidade ambiental de catalisadores de reposição",
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-284-2001",
 "norma": "Resolução CONAMA nº 284/2001",
 "tipo": "resolucao",
@@ -28339,6 +28938,19 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-291-2001",
+"norma": "Resolução CONAMA nº 291, de 25 de outubro de 2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2001,
+"ementa": "Regulamenta os conjuntos para conversão de veículos para o uso do gás natural e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Certificação de componentes para conversão veicular a gás natural",
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-297-2002",
 "norma": "Resolução CONAMA nº 297/2002",
 "tipo": "resolucao",
@@ -28351,6 +28963,21 @@ window.CATALOGO_NORMAS = [
 "nota": "Emissão de gases por motociclos e ciclomotores",
 "temas": {
 "revogado": "art10_cpt"
+}
+},
+{
+"arquivo": "resolucao-conama-299-2001",
+"norma": "Resolução CONAMA nº 299, de 25 de outubro de 2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2001,
+"ementa": "Estabelece procedimentos para elaboração de Relatório de Valores para o Controle das Emissões dos veículos novos produzidos e/ou importados.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Relatórios de valores de emissão na produção de veículos e motores",
+"temas": {
+"redacao-alterada": "anexo1_lin32"
 }
 },
 {
@@ -28663,6 +29290,45 @@ window.CATALOGO_NORMAS = [
 "turismo": "",
 "zona-costeira": ""
 }
+},
+{
+"arquivo": "resolucao-conama-342-2003",
+"norma": "Resolução CONAMA nº 342, de 25 de setembro de 2003",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2003,
+"ementa": "Estabelece novos limites para emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos, em observância à Resolução nº 297, de 26 de fevereiro de 2002, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Limites de emissões nas fases iniciais do PROMOT",
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-350-2004",
+"norma": "Resolução CONAMA nº 350, de 6 de julho de 2004",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2004,
+"ementa": "Dispõe sobre o licenciamento ambiental específico das atividades de aquisição de dados sísmicos marítimos e em zonas de transição.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Licenciamento de pesquisa sísmica marítima e em zonas de transição",
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-354-2004",
+"norma": "Resolução CONAMA nº 354, de 13 de dezembro de 2004",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2004,
+"ementa": "Dispõe sobre os requisitos para adoção de sistemas de diagnose de bordo - OBD nos veículos automotores leves objetivando preservar a funcionalidade dos sistemas de controle de emissão.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Diagnose de bordo para veículos leves no PROCONVE",
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-357-2005",
@@ -30399,6 +31065,29 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-503-2021",
+"norma": "Resolução CONAMA nº 503, de 14 de dezembro de 2021",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2021,
+"ementa": "Define critérios e procedimentos para o reúso em sistemas de fertirrigação de efluentes provenientes de indústrias de alimentos, bebidas, laticínios, frigoríficos e graxarias.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Reúso de efluentes industriais em fertirrigação",
+"temas": {
+"anotação de responsabilidade técnica (art)": "art2_cpt_inc1",
+"área degradada": "art2_cpt_inc2",
+"efluente estabilizado": "art2_cpt_inc3",
+"extrator de solução do solo": "art2_cpt_inc4",
+"fertirrigação": "art2_cpt_inc5",
+"recuperação de área degradada": "art2_cpt_inc6",
+"taxa de aplicação do efluente (tae)": "art2_cpt_inc7",
+"titular da autorização": "art2_cpt_inc8",
+"reúso": "art2_cpt_inc9"
+}
+},
+{
 "arquivo": "resolucao-conama-506-2024",
 "norma": "Resolução CONAMA nº 506/2024",
 "tipo": "resolucao",
@@ -30703,6 +31392,19 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Tratamento de resíduos de saúde, portos e aeroportos",
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-6-1993",
+"norma": "Resolução CONAMA nº 6, de 31 de agosto de 1993",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 1993,
+"ementa": "Dispõe sobre as normas para a divulgação das recomendações e especificações de calibração, regulagem e manutenção dos veículos automotores.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Divulgação de especificações de regulagem e manutenção veicular",
 "temas": {}
 },
 {
@@ -34364,6 +35066,30 @@ window.AUXILIARES_NORMAS = [
 "nota": ""
 },
 {
+"arquivo": "instrucao-normativa-ibama-19-2024",
+"norma": "Instrução Normativa IBAMA nº 19, de 8 de novembro de 2024",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2024,
+"ementa": "Altera a Instrução Normativa Ibama nº 21, de 23 de dezembro de 2014, que institui o Sistema Nacional de Controle da Origem dos Produtos Florestais - Sinaflor.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "instrucao-normativa-ibama-21-2024",
+"norma": "Instrução Normativa IBAMA nº 21, de 17 de outubro de 2024",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2024,
+"ementa": "Altera a Instrução Normativa Ibama nº 12, de 20 de agosto de 2021, para eliminar a obrigação de declaração de porte econômico na inscrição de pessoas jurídicas no Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
 "arquivo": "instrucao-normativa-ibama-23-2025",
 "norma": "Instrução Normativa IBAMA nº 23/2025",
 "tipo": "instrucao-normativa",
@@ -34395,6 +35121,18 @@ window.AUXILIARES_NORMAS = [
 "orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
 "ano": 2026,
 "ementa": "Altera a Instrução Normativa nº 28, de 11 de dezembro de 2024, que estabelece os procedimentos relativos às atividades de Manejo Florestal Sustentável das espécies listadas no Anexo II da Convenção sobre o Comércio Internacional das Espécies da Flora e Fauna Selvagens em Perigo de Extinção - CITES.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "instrucao-normativa-icmbio-17-2025",
+"norma": "Instrução Normativa ICMBio nº 17, de 9 de abril de 2025",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Chico Mendes de Conservação da Biodiversidade",
+"ano": 2025,
+"ementa": "Altera o art. 13 da Instrução Normativa nº 3/2023/GABIN/ICMBio, de 31 de março de 2023 que estabelece e regulamenta a apreensão e destinação de bens apreendidos pelo ICMBio em razão da prática de infração ambiental (processo nº 02070.008555/2022-15).",
 "situacao": "vigente",
 "apelidos": [],
 "nota": ""
@@ -36500,6 +37238,30 @@ window.AUXILIARES_NORMAS = [
 "nota": ""
 },
 {
+"arquivo": "portaria-ibama-151-2022",
+"norma": "Portaria Ibama nº 151/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Altera o anexo do Procedimento Operacional Padrão (POP) para o Levantamento de Informações, pela Fiscalização, para a Caracterização de Dano Ambiental Causado por Transporte, Beneficiamento, Comércio, Consumo e/ou Armazenamento de Produto Florestal Madeireiro sem Origem instituído pela PORTARIA Nº 115, DE 3 DE OUTUBRO DE 2022.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "portaria-ibama-21-2025",
+"norma": "Portaria Ibama nº 21/2025",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2025,
+"ementa": "Altera a Portaria Ibama nº 95, de 19 de abril de 2023.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
 "arquivo": "portaria-ibama-27-2026",
 "norma": "Portaria Ibama nº 27/2026",
 "tipo": "portaria",
@@ -36507,6 +37269,18 @@ window.AUXILIARES_NORMAS = [
 "orgao": "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
 "ano": 2026,
 "ementa": "Altera a Portaria Ibama, nº 95, de 19 de abril de 2023.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "portaria-ibama-74-2026",
+"norma": "Portaria Ibama nº 74/2026",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2026,
+"ementa": "Altera a Portaria Ibama nº 110, de 15 de agosto de 2025, publicada na Seção 1 do Diário Oficial da União em 18 de agosto de 2025.",
 "situacao": "vigente",
 "apelidos": [],
 "nota": ""

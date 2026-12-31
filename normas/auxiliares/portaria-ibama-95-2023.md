@@ -17,12 +17,12 @@ texto: "compilado (atualizado até a Portaria Ibama nº 27/2026, em vigor desde 
 regulamenta: []
 regulamentado_por: []
 altera: []
-alterado_por: ["[[portaria-ibama-27-2026]]"]
+alterado_por: ["[[portaria-ibama-21-2025]]", "[[portaria-ibama-27-2026]]"]
 revoga: ["[[portaria-ibama-1155-2020]]"]
 revogado_por: []
 cita: ["[[decreto-federal-10411-2020]]", "[[decreto-federal-11095-2022]]", "[[decreto-federal-11531-2023]]", "[[decreto-federal-12002-2024]]", "[[decreto-federal-12091-2024]]", "[[decreto-federal-12130-2024]]", "[[decreto-federal-8510-2015]]", "[[decreto-federal-8539-2015]]", "[[decreto-federal-9094-2017]]", "[[instrucao-normativa-ibama-13-2021]]", "[[instrucao-normativa-ibama-17-2011]]", "[[instrucao-normativa-ibama-22-2021]]", "[[lei-complementar-federal-123-2006]]", "[[lei-complementar-federal-140-2011]]", "[[lei-complementar-federal-95-1998]]", "[[lei-federal-12527-2011]]", "[[lei-federal-13196-2015]]", "[[lei-federal-13460-2017]]", "[[lei-federal-13709-2018]]", "[[lei-federal-13726-2018]]", "[[lei-federal-13874-2019]]", "[[lei-federal-14129-2021]]", "[[lei-federal-14133-2021]]", "[[lei-federal-5172-1966]]", "[[lei-federal-6938-1981]]", "[[portaria-ibama-17-2012]]", "[[portaria-ibama-561-2020]]", "[[portaria-ibama-73-2025]]", "[[portaria-ibama-92-2022]]", "[[portaria-interministerial-mf-mma-812-2015]]", "[[portaria-normativa-agu-178-2025]]", "[[portaria-seges-mgi-3506-2025]]"]
 tags: []
-fonte: "Markdown da skill norma-para-markdown (portaria-ibama-95-2023.md), revisado contra o PDF do DOU nº 78, de 25/04/2023 (14 páginas em imagem, sem camada de texto; conferência por OCR e leitura das páginas), enviado por Leo; Anexo na redação dada pela Portaria Ibama nº 27/2026 (DOU nº 38, de 26/02/2026)"
+fonte: "Markdown da skill norma-para-markdown (portaria-ibama-95-2023.md), revisado contra o PDF do DOU nº 78, de 25/04/2023 (14 páginas em imagem, sem camada de texto; conferência por OCR e leitura das páginas), enviado por Leo; Anexo na redação dada pela Portaria Ibama nº 27/2026 (DOU nº 38, de 26/02/2026); art. 2º na redação dada pela Portaria Ibama nº 21/2025 (DOU nº 34, de 18/02/2025, p. 55)"
 ---
 
 # Portaria Ibama nº 95, de 19 de abril de 2023 {#portaria-ibama-95-2023}
@@ -39,7 +39,9 @@ fonte: "Markdown da skill norma-para-markdown (portaria-ibama-95-2023.md), revis
 
 ###### Art. 2º {#art2}
 
-**Art. 2º, caput** {#art2_cpt} Em até 2 (dois) anos, o Ibama promoverá, junto aos partícipes dos ACT vigentes, a adequação a regras estabelecidas pelo novo modelo de ACT, por meio de termo aditivo ou de substituição integral dos acordos, salvo justificativa fundamentada para dilação do prazo.
+Alterações: [[portaria-ibama-21-2025#art1_cpt|Portaria Ibama nº 21/2025]] (nova redação do caput)
+
+**Art. 2º, caput** {#art2_cpt} #redacao-alterada Em até 5 (cinco) anos, o Ibama promoverá, junto aos partícipes dos ACT vigentes, a adequação a regras estabelecidas pelo novo modelo de ACT, por meio de termo aditivo ou de substituição integral dos acordos, salvo justificativa fundamentada para dilação do prazo. *(Redação dada pela [[portaria-ibama-21-2025#art1_cpt_alt1|Portaria Ibama nº 21/2025]])*
 
 ###### Art. 3º {#art3}
 
@@ -271,6 +273,7 @@ A base guarda só o texto em vigor; as redações anteriores não são transcrit
 
 | Norma | Dispositivos | Tipo |
 |---|---|---|
+| [[portaria-ibama-21-2025#art1_cpt_alt1\|Portaria Ibama nº 21/2025]] | [[#art2_cpt\|Art. 2º]]: prazo de adequação dos acordos de cooperação técnica vigentes, de dois para cinco anos | nova redação |
 | [[portaria-ibama-27-2026#art1_cpt|Portaria Ibama 27/2026, art. 1º]] | [[#anexo1|Anexo]]: nova redação de todo o anexo (versão 3, no lugar da versão 2; a Portaria 27 substitui o Anexo inteiro, sem alterar dispositivo a dispositivo). Entre as mudanças: o quadro do item 4.1 e a lista de siglas trocam Coavi/NQA por Cogiq/EAA/EQA; o item 3.3.2 passa a citar EAA, EQA e Nufin; as referências normativas (item 7) vão de 10 para 38 entradas; entram requisitos novos no parecer técnico (AIR e dispensa de análise prévia da PFE, item 6.7), regras sobre dados pessoais e sigilo fiscal (itens 6.5 e 6.6) e sobre a competência e a participação dos órgãos estaduais (itens 6.13 e 6.14) | nova redação |
 
 ## Relação com outras normas {#relacao-normas-superiores}
@@ -278,8 +281,8 @@ A base guarda só o texto em vigor; as redações anteriores não são transcrit
 Observação do conversor (não é texto normativo; nada foi marcado como revogado):
 
 - **Norma revogada fora da base:** o [[#art3_cpt|art. 3º]] revoga a [[portaria-ibama-1155-2020|Portaria nº 1.155, de 25 de maio de 2020]] (versão 1 do procedimento), que não está na base; a relação fica no frontmatter (`revoga`).
-- **Alterada por norma que está na base:** a [[portaria-ibama-27-2026|Portaria Ibama nº 27/2026]] substitui todo o Anexo (versão 3), conforme o [[portaria-ibama-27-2026#art1_cpt|art. 1º]]. O Anexo transcrito aqui é a cópia desse texto, com os mesmos IDs (`anexo1_linN`, `anexo1_tab1_linM`). Os Arts. 1º a 4º continuam como publicados em 2023.
-- **Prazo do art. 2º:** o [[#art2_cpt|art. 2º]] dá 2 anos, a contar da vigência ([[#art4_cpt|art. 4º]], 02/05/2023), para o Ibama adequar os ACT vigentes ao novo modelo, "salvo justificativa fundamentada para dilação do prazo". O prazo já correu, e a versão 3 do Anexo (Portaria 27/2026) trouxe outro modelo de ACT (item 8.2.4, "versão nº 3"). **Ponto para decisão:** se o art. 2º ainda produz efeito para os ACT assinados pelo modelo da versão 2, ou se perdeu o objeto.
+- **Alterada por norma que está na base:** a [[portaria-ibama-27-2026|Portaria Ibama nº 27/2026]] substitui todo o Anexo (versão 3), conforme o [[portaria-ibama-27-2026#art1_cpt|art. 1º]]. O Anexo transcrito aqui é a cópia desse texto, com os mesmos IDs (`anexo1_linN`, `anexo1_tab1_linM`). Os arts. 1º, 3º e 4º continuam como publicados em 2023.
+- **Prazo do art. 2º:** a [[portaria-ibama-21-2025#art1_cpt_alt1|Portaria Ibama nº 21/2025]] ampliou para cinco anos o prazo de adequação dos ACT vigentes. A Portaria Ibama nº 27/2026 atualizou o Anexo, com o modelo de ACT da versão 3.
 - **Competência citada no preâmbulo:** o preâmbulo fundamenta a edição no art. 15 do Anexo I do [[decreto-federal-11095-2022|Decreto nº 11.095/2022]] e no art. 195, VI, do Regimento Interno aprovado pela [[portaria-ibama-92-2022|Portaria Ibama nº 92/2022]]. O preâmbulo da [[portaria-ibama-27-2026|Portaria 27/2026]] cita, para a mesma competência, o [[decreto-federal-12130-2024|Decreto nº 12.130/2024]] e a [[portaria-ibama-73-2025|Portaria Ibama nº 73/2025]]. O texto de 2023 fica como publicado; verificar se os atos citados em 2023 ainda estão em vigor.
 - **Remissões erradas do Anexo (versão 3):** os itens 4.3, 6.8 e 6.21 remetem a números errados da seção 8; estão descritas, com os links, na [[portaria-ibama-27-2026#relacao-normas-superiores|Relação da Portaria 27/2026]].
 - **Modelos e guia não transcritos:** o item 8.2.1 (guia de análise de lei estadual, com o quadro de dispositivos-modelo citado no item 3.3.2) e o 8.2.3 (lista de verificação) têm conteúdo próprio e ficaram como modelo (tipo 1), porque as páginas correspondentes do DOU são imagem. **Ponto para decisão:** ler essas páginas como imagem, se Leo quiser transcrevê-los como diretriz (tipo 2).

@@ -260,7 +260,7 @@ Modelo de formulário de características do veículo
 
 Observações do conversor, sem efeito sobre o texto:
 
-- **Complementação.** O quadro "Correlações" do PDF indica que a Resolução CONAMA 342/2003 (que não está na base) a complementa, com limites de emissão para motociclos e veículos similares novos. A [[resolucao-conama-432-2011|Resolução CONAMA 432/2011]], que está na base, cita esta resolução (§ 1º do art. 8º) e estabelece as novas fases de controle.
+- **Complementação.** O quadro "Correlações" do PDF indica que a [[resolucao-conama-342-2003#art1|Resolução CONAMA nº 342/2003]] a complementa, com limites de emissão para motociclos e veículos similares novos. A [[resolucao-conama-432-2011|Resolução CONAMA 432/2011]], que está na base, cita esta resolução (§ 1º do art. 8º) e estabelece as novas fases de controle.
 - **Programa.** O [[#art15|art. 15]] integra os limites desta resolução ao Programa de Controle da Poluição do Ar por Motociclos e Veículos Similares – PROMOT.
 - **Vigência diferida.** Datas passadas: LCM obrigatória a partir de 1º/1/2003 ([[#art2|art. 2º]]); limites do art. 7º, II e III, a partir de 1º/1/2005 e 1º/1/2006; garantia de durabilidade (art. 12, § 1º) e Relatório de Emissão dos Veículos em Produção (art. 19) a partir de 1º/1/2006. Os prazos para o IBAMA propor ao CONAMA novos limites (art. 8º, § 1º; art. 12, § 2º; art. 19, parágrafo único; art. 20) venceram em 2002 e 2003.
 - **Revogação tácita (possível):** o § 1º do art. 8º previa novos limites para motociclos, que vieram em 2003 (Resolução 342/2003) e em 2011 (Resolução 432/2011). Mantive esta resolução como vigente, porque não há revogação expressa; os limites do art. 8º, I, foram substituídos na prática pelas fases posteriores. Confirmar.

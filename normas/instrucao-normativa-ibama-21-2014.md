@@ -9,10 +9,10 @@ ano: 2014
 data_assinatura: 2014-12-24
 ementa: "Institui o Sistema Nacional de Controle da Origem dos Produtos Florestais – Sinaflor, em observância ao disposto no art. 35 da Lei nº 12.651, de 2012, com a finalidade de controlar a origem da madeira, do carvão e de outros produtos e subprodutos florestais e integrar os respectivos dados dos diferentes entes federativos."
 situacao: vigente
-texto: compilado (atualizado até a Instrução Normativa nº 16, de 25/11/2022)
+texto: "compilado do Ibama até a IN nº 16/2022, com os arts. alterados e acrescentados pela IN Ibama nº 19/2024"
 regulamenta: []
 altera: []
-alterado_por: ["[[instrucao-normativa-ibama-13-2017]]", "[[instrucao-normativa-ibama-16-2022]]", "[[instrucao-normativa-ibama-19-2020]]", "[[instrucao-normativa-ibama-3-2020]]", "[[instrucao-normativa-ibama-9-2016]]"]
+alterado_por: ["[[instrucao-normativa-ibama-13-2017]]", "[[instrucao-normativa-ibama-16-2022]]", "[[instrucao-normativa-ibama-19-2020]]", "[[instrucao-normativa-ibama-3-2020]]", "[[instrucao-normativa-ibama-9-2016]]", "[[instrucao-normativa-ibama-19-2024]]"]
 revoga: ["[[instrucao-normativa-ibama-1-2003]]", "[[instrucao-normativa-ibama-10-2014]]", "[[instrucao-normativa-ibama-11-2011]]", "[[instrucao-normativa-ibama-16-2014]]", "[[instrucao-normativa-ibama-177-2008]]", "[[instrucao-normativa-ibama-21-2013]]"]
 revogado_por: []
 cita: ["[[decreto-federal-6099-2007]]", "[[decreto-federal-6514-2008]]", "[[decreto-federal-7830-2012]]", "[[decreto-federal-8235-2014]]", "[[instrucao-normativa-ibama-10-2012]]", "[[instrucao-normativa-ibama-10-2013]]", "[[instrucao-normativa-ibama-21-2013]]", "[[instrucao-normativa-ibama-4-2011]]", "[[instrucao-normativa-ibama-5-2009]]", "[[lei-complementar-federal-140-2011]]", "[[lei-federal-10165-2000]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9393-1996]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-411-2009]]", "[[resolucao-conama-474-2016]]"]
@@ -190,15 +190,18 @@ Considerando o que consta nos Processos Administrativos 02001.010375/2009-40 e n
 
 ###### Art. 17 {#art17}
 
-**Art. 17, caput** {#art17_cpt} Após análise e aprovação do projeto técnico o órgão ambiental competente poderá emitir, sem prejuízo da inclusão de outros tipos, as seguintes autorizações:
-- **Art. 17, caput, inciso I** {#art17_cpt_inc1} Autorização de Exploração de Planos de Manejo Florestal – PMFS;
-- **Art. 17, caput, inciso II** {#art17_cpt_inc2} Autorização de Exploração de Plano Operacional Anual – POA;
-- **Art. 17, caput, inciso III** {#art17_cpt_inc3} Autorização de Supressão de Vegetação – ASV;
-- **Art. 17, caput, inciso IV** {#art17_cpt_inc4} Uso Alternativo do Solo – AUS;
-- **Art. 17, caput, inciso V** {#art17_cpt_inc5} Autorização de Corte de Árvores Isoladas – CAI; e
-- **Art. 17, caput, inciso VI** {#art17_cpt_inc6} Autorização para Utilização de Matéria Prima Florestal – AUMPF.
+Alterações: [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]] (nova redação e inciso VII).
 
-**Art. 17, parágrafo único** {#art17_par1u} Na hipótese de necessidade de reconhecimento de estoques de produtos florestais em situações extraordinárias, que não envolvam o corte e cujos procedimentos não se enquadrem nos tipos previstos nos incisos I a VI deste art., o interessado poderá requerer ao órgão ambiental competente a emissão de Autorização Especial, na qual serão detalhados os tipos de produtos e respectivos volumes, com a inserção dos créditos referentes diretamente no Módulo de Utilização de Recursos Florestais do Sinaflor.
+**Art. 17, caput** {#art17_cpt} #redacao-alterada Após análise e aprovação do projeto técnico, o órgão ambiental competente poderá emitir, sem prejuízo da inclusão de outros tipos, as seguintes autorizações, assim definidas para efeitos desta Instrução Normativa: *(Redação dada pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 17, caput, inciso I** {#art17_cpt_inc1} #redacao-alterada Autorização de Plano de Manejo Florestal - PMFS: Aprovação prévia para implantação de infraestruturas primárias de exploração, mediante análise de um processo de licenciamento de Plano de Manejo Florestal Sustentável - PMFS que contemple técnicas de condução, exploração, reposição florestal e manejo compatíveis com os variados ecossistemas de cobertura arbórea; *(Redação dada pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 17, caput, inciso II** {#art17_cpt_inc2} #redacao-alterada Autorização de Exploração de Plano Operacional Anual - POA: Autorização expedida pelo órgão competente que permite o início da exploração da Unidade de Produção Anual - UPA e especifica o volume máximo por espécie permitido para exploração nos termos da [[resolucao-conama-406-2009|Resolução Conama nº 406, de 2 de fevereiro de 2009]], [[instrucao-normativa-mma-5-2006|Instrução Normativa MMA nº 5, de 11 de dezembro de 2006]] e [[instrucao-normativa-mma-1-2009|Instrução Normativa MMA nº 1, de 25 de junho de 2009]]; *(Redação dada pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 17, caput, inciso III** {#art17_cpt_inc3} #redacao-alterada Autorização de Corte de Árvores Isoladas - CAI: Autorização de supressão de indivíduos arbóreos nativos situados em área rural ou urbana, fora de remanescentes de vegetação nativa, observando a distribuição natural das espécies no respectivo ecossistema; *(Redação dada pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 17, caput, inciso IV** {#art17_cpt_inc4} #redacao-alterada Autorização para Uso Alternativo do Solo - UAS: Autoriza a substituição de vegetação nativa e formações sucessoras por outras coberturas do solo para atividades agrossilvipastoris, contemplando procedimentos relacionados ao aproveitamento comercial do material lenhoso, com análise de inventário florestal e vinculação de créditos relacionados à expectativa de volume de produto florestal, nos termos da [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]]; *(Redação dada pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 17, caput, inciso V** {#art17_cpt_inc5} #redacao-alterada Autorização de Supressão de Vegetação - ASV: Instrumento que disciplina os procedimentos de supressão de vegetação nativa para atividades consideradas efetiva ou potencialmente poluidoras ou daquelas que, sob qualquer forma, possam causar degradação ambiental, considerando as disposições legais e regulamentares e as normas técnicas aplicáveis ao caso, sem contemplar etapas de aproveitamento , vinculação de volume e respectiva comercialização do produto florestal, nos termos da [[resolucao-conama-237-1997|Resolução Conama nº 237, de 19 de dezembro de 1997]]. *(Redação dada pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 17, caput, inciso VI** {#art17_cpt_inc6} #redacao-alterada Exploração de Florestas Plantadas - EFP: documento emitido pelo órgão ambiental competente para exploração de plantios florestais com espécies nativas executados na área de uso do imóvel rural, os quais poderão ser colhidos a corte raso de uma só vez ou por cortes seletivos de acordo com o crescimento das espécies, desde que seja apresentado inventário comprobatório de volumetria por espécie; e *(Redação dada pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 17, caput, inciso VII** {#art17_cpt_inc7} #incluido Autorização de Utilização de Matéria-Prima Florestal - AUMPF: documento que legitima a retirada de matéria prima florestal proveniente de uma área autorizada previamente, desde que não envolva a supressão de novos indivíduos, conforme disposto na [[instrucao-normativa-ibama-9-2015|Instrução Normativa Ibama nº 9, de 8 de maio de 2015]]. *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+
+**Art. 17, parágrafo único** {#art17_par1u} #redacao-alterada Na hipótese de necessidade de reconhecimento de estoques de produtos florestais em situações extraordinárias, que não envolvam o corte e cujos procedimentos não se enquadrem nos tipos previstos nos incisos I a VII, o interessado poderá requerer ao órgão ambiental competente a emissão de Autorização Especial, na qual serão detalhados os tipos de produtos e respectivos volumes, com a inserção dos créditos referentes diretamente no Módulo de Utilização de Recursos Florestais do Sinaflor. *(Redação dada pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
 
 ###### Art. 18 {#art18}
 
@@ -545,6 +548,12 @@ Considerando o que consta nos Processos Administrativos 02001.010375/2009-40 e n
 
 #### SUBCAPÍTULO V – DO RECEBIMENTO DE PRODUTOS FLORESTAIS
 
+###### Art. 50-A {#art50-a}
+
+Alterações: [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]] (inclusão).
+
+**Art. 50-A, caput** {#art50-a_cpt} #incluido Para a emissão das autorizações previstas nos [[#art17|incisos I a IV do art. 17]] é obrigatório que o CAR do imóvel rural de origem tenha sido analisado e que contenha ato formal do órgão ambiental competente atestando sua regularidade ambiental, especialmente quanto ao cumprimento dos percentuais de Reserva Legal e Área de Preservação Permanente, estabelecidos pela [[lei-federal-12651-2012|Lei 12.651/2012]]. *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+
 ###### Art. 51 {#art51}
 
 **Art. 51, caput** {#art51_cpt} O recebimento do DOF ou documento estadual de controle deverá ser informado no Módulo de Utilização de Recursos Florestais do Sinaflor pelo destinatário, por meio do código de controle, no ato do recebimento da carga, para fins de lançamento contábil do respectivo crédito no pátio de destino.
@@ -742,6 +751,34 @@ Considerando o que consta nos Processos Administrativos 02001.010375/2009-40 e n
 ###### Art. 72 {#art72}
 
 **Art. 72, caput** {#art72_cpt} O IBAMA disponibilizará, na sua página oficial na rede mundial de computadores, dados do Sinaflor para consulta pública, com os fins de atender ao disposto no §4º do art. 35 da [[lei-federal-12651-2012|Lei nº 12.651/2012]].
+
+###### Art. 72-A {#art72-a}
+
+Alterações: [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]] (inclusão).
+
+**Art. 72-A, caput** {#art72-a_cpt} #incluido As autorizações previstas no [[#art17|art. 17]] deverão ser incluídas no Sinaflor, independentemente de ocorrer o aproveitamento de produto florestal. *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+
+**Art. 72-A, § 1º** {#art72-a_par1} #incluido Os dados das autorizações que trata o caput, emitidas a partir 2 de maio de 2018 e que não foram devidamente emitidas ou enviadas ao Sinaflor deverão ser lançadas no sistema federal pelo órgão ambiental responsável pela sua análise, contendo, no mínimo: *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 72-A, § 1º, inciso I** {#art72-a_par1_inc1} #incluido tipo autorização; *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 72-A, § 1º, inciso II** {#art72-a_par1_inc2} #incluido número da autorização; *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 72-A, § 1º, inciso III** {#art72-a_par1_inc3} #incluido órgão emissor; *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 72-A, § 1º, inciso IV** {#art72-a_par1_inc4} #incluido data de emissão; *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 72-A, § 1º, inciso V** {#art72-a_par1_inc5} #incluido data de validade; *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 72-A, § 1º, inciso VI** {#art72-a_par1_inc6} #incluido área autorizada (hectare); *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 72-A, § 1º, inciso VII** {#art72-a_par1_inc7} #incluido número de registro do imóvel rural no CAR; *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 72-A, § 1º, inciso VIII** {#art72-a_par1_inc8} #incluido nome ou razão social da pessoa autorizada; *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 72-A, § 1º, inciso IX** {#art72-a_par1_inc9} #incluido número do CPF ou CNPJ da pessoa autorizada; e *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+- **Art. 72-A, § 1º, inciso X** {#art72-a_par1_inc10} #incluido poligonal georreferenciada da área autorizada. *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+
+**Art. 72-A, § 2º** {#art72-a_par2} #incluido Em caso de delegação de competência para a emissão das autorizações que trata o caput, o órgão que tem a competência original será corresponsável por informar os dados no Sinaflor. *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+
+**Art. 72-A, § 3º** {#art72-a_par3} #incluido Os dados das autorizações que trata o caput serão disponibilizados publicamente na rede mundial de computadores em até 60 (sessenta) dias a partir da publicação desta Instrução Normativa, conforme [[lei-federal-10650-2003#art4_cpt_inc2|art. 4º, inciso II, da Lei nº 10.650, de 16 de abril de 2003]]. *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+
+**Art. 72-A, § 4º** {#art72-a_par4} #incluido As autorizações cujos dados que deixarem de ser informados parcial ou totalmente, ou ainda informados erroneamente no Sinaflor serão consideradas inválidas para todos os efeitos. *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+
+**Art. 72-A, § 5º** {#art72-a_par5} #incluido As áreas com supressão ou exploração de vegetação nativa, cuja autorização não tiver sido informada no Sinaflor estarão passíveis de aplicação da medida administrativa de embargo. *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
+
+**Art. 72-A, § 6º** {#art72-a_par6} #incluido O embargo de que trata o §5º somente será levantado após comprovação da regularidade ambiental da atividade e disponibilização das informações relativa à autorização no Sinaflor. *(Incluído pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]])*
 
 ###### Art. 73 {#art73}
 
@@ -985,7 +1022,7 @@ MODELO DO DOF. *(Tipo 1: modelo, conteúdo não transcrito. modelo do Documento 
 Observações do conversor, sem efeito sobre o texto:
 
 - **Revogação expressa.** O art. 74 revoga as Instruções Normativas Ibama nº 1/2003, 177/2008, 11/2011, 21/2013, 10/2014 e 16/2014 (nenhuma está na base; as relações `revoga` ficam pendentes).
-- **Alterações.** O texto é o compilado do portal do Ibama até a IN nº 16, de 25/11/2022. As cinco alteradoras (INs 9/2016, 13/2017, 3/2020, 19/2020 e 16/2022) não estão na base; os links das notas ficam pendentes. O PDF traz no rodapé a publicação de **30/7/2019**, que não corresponde a nenhuma alteradora do cabeçalho: pode haver outra alteração (a fila tem as INs Ibama 8/2019 e 9/2019) que não está refletida neste texto. **Conferir antes de tratar o texto como atualizado.**
+- **Alterações.** O texto é o compilado do portal do Ibama até a IN nº 16, de 25/11/2022, com a incorporação dos arts. 17, 50-A e 72-A pela [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]]. As cinco alteradoras (INs 9/2016, 13/2017, 3/2020, 19/2020 e 16/2022) não estão na base; os links das notas ficam pendentes. O PDF traz no rodapé a publicação de **30/7/2019**, que não corresponde a nenhuma alteradora do cabeçalho: pode haver outra alteração (a fila tem as INs Ibama 8/2019 e 9/2019) que não está refletida neste texto. **Conferir antes de tratar o texto como atualizado.**
 - **Regra anterior.** A IN foi citada na base pelas normas do IAT que tratam de autorização florestal, e pela IN Ibama 1/2017 (bloqueio no Módulo DOF).
 - **Vigência diferida, já exaurida.** Art. 69 (Sinaflor nacional a partir de 1º/1/2017), art. 70 (obrigatoriedade a partir de 2/5/2018) e parágrafo único do art. 70 (órgãos municipais, até 31/1/2021): todas as datas já passaram.
 - **Sobreposição com o CONAMA.** Os coeficientes de rendimento volumétrico do Anexo II e o glossário do Anexo III convivem com o Anexo II e o Anexo VII da [[resolucao-conama-411-2009|Resolução CONAMA nº 411/2009]] (com a redação da [[resolucao-conama-474-2016|Resolução CONAMA nº 474/2016]]). Os valores coincidem em boa parte; conferir antes de usar, porque a norma do Ibama foi alterada depois da 474/2016. **Possível conflito parcial, a decidir por quem aplica a norma.**
@@ -1003,6 +1040,7 @@ Observações do conversor, sem efeito sobre o texto:
 | [[instrucao-normativa-ibama-16-2022|Instrução Normativa nº 16, de 25/11/2022]] | [[#art35_par4|Art. 35, § 4º]]; [[#art48_par1u|Art. 48, parágrafo único]]; [[#art61_par3|Art. 61, § 3º]]; [[#art61_par4|Art. 61, § 4º]] | Nova redação |
 | [[instrucao-normativa-ibama-13-2017|Instrução Normativa nº 13, de 18/12/2017]] | [[#anexo2|Anexo II]] | Nova redação (tabela de coeficientes de rendimento volumétrico) |
 | [[instrucao-normativa-ibama-9-2016|Instrução Normativa nº 9, de 12/12/2016]] | [[#anexo2|Anexo II]] (linhas marcadas com asterisco); [[#anexo3|Anexo III]] (itens 1, 2, 15, 25, 26, 28, 29 e 32) | Incluídos / nova redação |
+| [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Ibama nº 19/2024]] | [[#art17|Art. 17]]; [[#art50-a|art. 50-A]]; [[#art72-a|art. 72-A]] | Nova redação do art. 17, inciso VII incluído e inclusão dos arts. 50-A e 72-A; vigência de 09/02/2025. |
 
 ## Notas de transcrição {#notas-transcricao}
 

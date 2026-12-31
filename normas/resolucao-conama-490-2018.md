@@ -417,7 +417,7 @@ Observações do conversor, sem efeito sobre o texto:
 - **Não altera nem revoga expressamente nenhuma norma.** O art. 34 dispensa os veículos que atendam à Fase P8 das exigências da [[resolucao-conama-16-1995|Resolução CONAMA 16/1995]]; é dispensa, não revogação, e a relação fica só em `cita`.
 - **Possível superação parcial da [[resolucao-conama-403-2008|Resolução CONAMA 403/2008]] (Fase P7).** A P8 vale a partir de 1/1/2022 para novos modelos sem LCVM e de 1/1/2023 para os demais veículos pesados ([[#art1|art. 1º]]). A 490/2018 não revoga a 403/2008 de forma expressa; mantida como vigente, com alerta nas notas da 403/2008.
 - **Complementa a [[resolucao-conama-418-2009|Resolução CONAMA 418/2009]]** (art. 10, § 4º: a regulamentação do OBD fornecerá os parâmetros de inspeção complementares). Não a altera.
-- **Remissões a normas fora da base:** Resolução CONAMA 299/2001 (art. 22, RVEP), Resolução ANP 29/2009 (art. 5º), Lei 8.723/1993 (preâmbulo e art. 4º), Decreto 7.724/2012 e Decreto 8.777/2016 (art. 32).
+- **Remissões a normas fora da base:** Resolução ANP 29/2009 (art. 5º), Lei 8.723/1993 (preâmbulo e art. 4º), Decreto 7.724/2012 e Decreto 8.777/2016 (art. 32).
 - **Sanções (art. 35):** remete à [[lei-federal-9605-1998|Lei 9.605/1998]] e ao [[decreto-federal-6514-2008|Decreto 6.514/2008]].
 - **Vigência diferida.**
   - Já passaram: Fase P8 (1/1/2022 para novos modelos e 1/1/2023 para os demais); declaração de ruído do sistema de arrefecimento de ônibus urbanos no INFOSERV (art. 19, 1/1/2022); ruído, etapa 1 (início da P8).

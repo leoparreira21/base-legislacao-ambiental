@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resolução CONAMA nº 342, de 25 de setembro de 2003</title>
+<style>
+:root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#0D2238;--texto:#F6F7F5;--suave:#C6D5DE;--linha:#4B6A7C;--realce:#A6D36A;--realce-fundo:#1B4B3E;--revogado:#A7B9C4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
+header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
+.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
+.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
+.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
+.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
+.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
+.barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
+.barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
+.barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
+details{margin:2px 0}
+summary{cursor:pointer;list-style:none;padding:3px 6px;border-radius:4px;font-family:system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--suave);margin:0 .5em 1px .1em;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:var(--realce-fundo)}
+.corpo{margin-left:1.1em;padding-left:10px;border-left:1px solid var(--linha)}
+.sec>summary{font-weight:700;text-transform:none}
+.sec.n2>summary{font-size:1.05rem}
+.sec.extra>summary{font-weight:500;color:var(--suave)}
+.sec.anexo>summary{font-weight:700;color:var(--texto)}
+.art>summary{font-weight:600;color:var(--realce)}
+.disp>summary{display:inline-block;font-size:.92rem;color:var(--realce)}
+.disp[open]>summary{float:left;margin-right:6px;line-height:1.6;padding-top:0;padding-bottom:0}
+.disp[open]>.corpo{margin-left:0;padding-left:0;border-left:none;display:flow-root}
+.disp[open]>.corpo>.texto:first-child{margin-top:0}
+.disp[open]>.corpo>details{margin-left:1.6em}
+p{margin:4px 0}
+.texto{margin:2px 0 6px}
+.lin{margin:3px 0}
+.nota{font:.8rem/1.4 system-ui,sans-serif;color:var(--suave);margin:6px 0}
+.item{padding-left:1em}
+.item.r1{padding-left:2em}.item.r2{padding-left:3em}.item.r3{padding-left:4em}.item.r4{padding-left:5em}
+.revogado>summary,.revogado .texto{color:var(--revogado)}
+del{color:var(--revogado)}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--linha);color:var(--suave)}
+a{color:var(--realce)}
+.pendente{border-bottom:1px dotted var(--suave)}
+.extra{font-weight:400;font-size:.85rem}
+.tabela{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+th,td{border:1px solid var(--linha);padding:4px 8px;vertical-align:top;text-align:left}
+th{background:var(--realce-fundo);font-weight:600}
+tr.revogado td{color:var(--revogado);text-decoration:line-through}
+td.alvo,tr.alvo td{background:var(--marca)}
+img{max-width:100%;height:auto}
+code{font-size:.85em}
+.alvo{background:var(--marca);color:var(--marca-texto);border-radius:4px}
+.alvo summary,.alvo a,.alvo .texto,.alvo del{color:var(--marca-texto)}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-thumb{background:var(--scrollbar);border:2px solid var(--fundo);border-radius:6px}
+*::-webkit-scrollbar-thumb:hover{background:var(--suave)}
+:focus-visible{outline:2px solid var(--realce);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important}}
+@media(forced-colors:active){*{scrollbar-color:auto}.alvo{background:Highlight;color:HighlightText}.alvo summary,.alvo a,.alvo .texto,.alvo del{color:HighlightText}}
+.niveis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0 8px;font:.78rem system-ui,sans-serif;color:var(--suave)}
+.niveis span{margin-right:2px}
+.niveis button{font:inherit;padding:2px 8px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--suave);cursor:pointer}
+.niveis button:hover{border-color:var(--realce);color:var(--realce)}
+.niveis button.ativo{background:var(--realce-fundo);border-color:var(--realce);color:var(--realce);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="resolucao-conama-342-2003">Resolução CONAMA nº 342, de 25 de setembro de 2003</h1><p class="ementa"><strong>Súmula:</strong> Estabelece novos limites para emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos, em observância à <a href="resolucao-conama-297-2002.html">Resolução nº 297, de 26 de fevereiro de 2002</a>, e dá outras providências.</p></header>
+<div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
+<details class="disp" id="preambulo"><summary title="Preâmbulo">Preâmbulo</summary><div class="corpo"><p class="texto">O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pelos arts. 6º e 8º da <a href="lei-federal-6938-1981.html">Lei nº 6.938, de 31 de agosto de 1981</a>, regulamentada pelo <a href="decreto-federal-99274-1990.html">Decreto nº 99.274, de 6 de junho de 1990</a>, e tendo em vista o disposto em seu Regimento Interno, anexo à <span class="pendente" title="Norma ainda não incluída na base: portaria-mma-499-2002">Portaria nº 499, de 18 de dezembro de 2002</span>¹⁰⁷, e</p><p>Considerando o disposto na <span class="pendente" title="Norma ainda não incluída na base: lei-federal-8723-1993">Lei nº 8.723, de 28 de outubro de 1993</span>, que dispõe sobre a redução de poluentes por veículos automotores, e na <a href="resolucao-conama-297-2002.html">Resolução nº 297, de 26 de fevereiro de 2002</a>, que estabelece limites para emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos; e</p><p>Considerando o expressivo crescimento da frota de ciclomotores, motociclos e similares nas principais regiões metropolitanas do país; e</p><p>Considerando a existência de tecnologias adequadas, de eficácia comprovada, que permitem atender as necessidades de controle da poluição, resolve:</p></div></details><details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" title="Abre o texto até: incisos">incisos</button><button type="button" data-nivel="2" title="Abre o texto até: alíneas">alíneas</button><button type="button" data-nivel="3" class="ativo" title="Abre o texto até: itens">itens</button></div><div class="cpt" id="art1_cpt"><p class="texto">Estabelecer limites para emissões de gases poluentes pelo escapamento para motociclos e veículos similares novos, em observância ao <a href="resolucao-conama-297-2002.html#art8_par1">§ 1º do art. 8º da Resolução CONAMA nº 297, de 26 de fevereiro de 2002</a>, nos seguintes termos:</p><details class="disp" id="art1_cpt_inc1" data-p="1"><summary title="Art. 1º, caput, inciso I">I</summary><div class="corpo"><p class="texto">para lançamentos de novos modelos de veículos, dotados de novas configurações de motor, sistema de alimentação, transmissão e exaustão, produzidos a partir de 1º de janeiro de 2005:</p><details class="disp" id="art1_cpt_inc1_alia" data-p="2"><summary title="Art. 1º, caput, inciso I, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">veículos com motor de deslocamento volumétrico &lt; 150 cm³:</p><details class="disp" id="art1_cpt_inc1_alia_ite1" data-p="3"><summary title="Art. 1º, caput, inciso I, alínea &quot;a&quot;, item 1">item 1</summary><div class="corpo"><p class="texto">monóxido de carbono: 5,5 g/km;</p></div></details><details class="disp" id="art1_cpt_inc1_alia_ite2" data-p="3"><summary title="Art. 1º, caput, inciso I, alínea &quot;a&quot;, item 2">item 2</summary><div class="corpo"><p class="texto">hidrocarbonetos: 1,2 g/km;</p></div></details><details class="disp" id="art1_cpt_inc1_alia_ite3" data-p="3"><summary title="Art. 1º, caput, inciso I, alínea &quot;a&quot;, item 3">item 3</summary><div class="corpo"><p class="texto">óxidos de nitrogênio: 0,3 g/km.</p></div></details></div></details><details class="disp" id="art1_cpt_inc1_alib" data-p="2"><summary title="Art. 1º, caput, inciso I, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">veículos com motor de deslocamento volumétrico &lt; 150 cm³:</p><details class="disp" id="art1_cpt_inc1_alib_ite1" data-p="3"><summary title="Art. 1º, caput, inciso I, alínea &quot;b&quot;, item 1">item 1</summary><div class="corpo"><p class="texto">monóxido de carbono: 5,5 g/km;</p></div></details><details class="disp" id="art1_cpt_inc1_alib_ite2" data-p="3"><summary title="Art. 1º, caput, inciso I, alínea &quot;b&quot;, item 2">item 2</summary><div class="corpo"><p class="texto">hidrocarbonetos: 1,0 g/km;</p></div></details><details class="disp" id="art1_cpt_inc1_alib_ite3" data-p="3"><summary title="Art. 1º, caput, inciso I, alínea &quot;b&quot;, item 3">item 3</summary><div class="corpo"><p class="texto">óxidos de nitrogênio: 0,3 g/km.</p></div></details></div></details></div></details><details class="disp" id="art1_cpt_inc2" data-p="1"><summary title="Art. 1º, caput, inciso II">II</summary><div class="corpo"><p class="texto">para todos os modelos de veículos em produção a partir de 1º de janeiro de 2006, os limites de emissão serão os mesmos estabelecidos nas alíneas “a” e “b” do inciso I deste artigo.</p></div></details><details class="disp" id="art1_cpt_inc3" data-p="1"><summary title="Art. 1º, caput, inciso III">III</summary><div class="corpo"><p class="texto">para os motociclos de três rodas (triciclos) e os de quatro rodas (quadriciclos) os limites são:</p><details class="disp" id="art1_cpt_inc3_alia" data-p="2"><summary title="Art. 1º, caput, inciso III, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">para lançamentos de novos modelos de veículos, dotados de novas configurações de motor, sistema de alimentação, transmissão e exaustão, produzidos a partir de 1º de janeiro de 2005:</p><details class="disp" id="art1_cpt_inc3_alia_ite1" data-p="3"><summary title="Art. 1º, caput, inciso III, alínea &quot;a&quot;, item 1">item 1</summary><div class="corpo"><p class="texto">monóxido de carbono: 7,0 g/km;</p></div></details><details class="disp" id="art1_cpt_inc3_alia_ite2" data-p="3"><summary title="Art. 1º, caput, inciso III, alínea &quot;a&quot;, item 2">item 2</summary><div class="corpo"><p class="texto">hidrocarbonetos: 1,5 g/km;</p></div></details><details class="disp" id="art1_cpt_inc3_alia_ite3" data-p="3"><summary title="Art. 1º, caput, inciso III, alínea &quot;a&quot;, item 3">item 3</summary><div class="corpo"><p class="texto">óxidos de nitrogênio: 0,4 g/km.</p></div></details></div></details><details class="disp" id="art1_cpt_inc3_alib" data-p="2"><summary title="Art. 1º, caput, inciso III, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">para todos os modelos de veículos em produção a partir de 1º de janeiro de 2006, os limites de emissões serão os mesmos estabelecidos na alínea “a” deste inciso.</p></div></details></div></details><details class="disp" id="art1_cpt_inc4" data-p="1"><summary title="Art. 1º, caput, inciso IV">IV</summary><div class="corpo"><p class="texto">para todos os modelos de veículos em produção a partir de 1º de janeiro de 2009:</p><details class="disp" id="art1_cpt_inc4_alia" data-p="2"><summary title="Art. 1º, caput, inciso IV, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">veículos com motor de capacidade volumétrica &lt; 150 cm³:</p><details class="disp" id="art1_cpt_inc4_alia_ite1" data-p="3"><summary title="Art. 1º, caput, inciso IV, alínea &quot;a&quot;, item 1">item 1</summary><div class="corpo"><p class="texto">monóxido de carbono: 2,0 g/km;</p></div></details><details class="disp" id="art1_cpt_inc4_alia_ite2" data-p="3"><summary title="Art. 1º, caput, inciso IV, alínea &quot;a&quot;, item 2">item 2</summary><div class="corpo"><p class="texto">hidrocarbonetos: 0,8 g/km;</p></div></details><details class="disp" id="art1_cpt_inc4_alia_ite3" data-p="3"><summary title="Art. 1º, caput, inciso IV, alínea &quot;a&quot;, item 3">item 3</summary><div class="corpo"><p class="texto">óxidos de nitrogênio: 0,15 g/km.</p></div></details></div></details><details class="disp" id="art1_cpt_inc4_alib" data-p="2"><summary title="Art. 1º, caput, inciso IV, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">veículos com motor de capacidade volumétrica &lt; 150 cm³:</p><details class="disp" id="art1_cpt_inc4_alib_ite1" data-p="3"><summary title="Art. 1º, caput, inciso IV, alínea &quot;b&quot;, item 1">item 1</summary><div class="corpo"><p class="texto">monóxido de carbono: 2,0 g/km;</p></div></details><details class="disp" id="art1_cpt_inc4_alib_ite2" data-p="3"><summary title="Art. 1º, caput, inciso IV, alínea &quot;b&quot;, item 2">item 2</summary><div class="corpo"><p class="texto">hidrocarbonetos: 0,3 g/km;</p></div></details><details class="disp" id="art1_cpt_inc4_alib_ite3" data-p="3"><summary title="Art. 1º, caput, inciso IV, alínea &quot;b&quot;, item 3">item 3</summary><div class="corpo"><p class="texto">óxidos de nitrogênio: 0,15 g/km.</p></div></details></div></details></div></details></div></div></details><details class="art" id="art2"><summary>Art. 2º</summary><div class="corpo"><div class="cpt" id="art2_cpt"><p class="texto">Os procedimentos de ensaios para a determinação dos gases de escapamento nas diversas etapas de controle, previstos na <a href="resolucao-conama-297-2002.html">Resolução CONAMA nº 297, de 2002</a>, deverão acompanhar as modificações dos regulamentos técnicos equivalentes adotados pela Comunidade Européia.</p></div></div></details><details class="art" id="art3"><summary>Art. 3º</summary><div class="corpo"><div class="cpt" id="art3_cpt"><p class="texto">A regulamentação para os critérios de garantia de durabilidade das emissões de escapamento de que trata o <a href="resolucao-conama-297-2002.html#art12_par1">§ 1º, do art. 12 da Resolução CONAMA nº 297, de 26 de fevereiro de 2002</a>, deverá ser apresentada ao CONAMA até 30/12/2003.</p></div></div></details><details class="art" id="art4"><summary>Art. 4º</summary><div class="corpo"><div class="cpt" id="art4_cpt"><p class="texto">Os limites de emissão de poluentes e os procedimentos específicos relativos à inspeção periódica dos veículos em uso para os Programas de Inspeção Veicular de que trata o <a href="resolucao-conama-297-2002.html#art20">artigo 20 da Resolução CONAMA nº 297, de 26 de fevereiro de 2002</a>, deverão ser propostos ao CONAMA até 30/12/2003.</p></div></div></details><details class="art" id="art5"><summary>Art. 5º</summary><div class="corpo"><div class="cpt" id="art5_cpt"><p class="texto">Os relatórios de emissões de gases de escapamento, no âmbito do Programa de Controle da Poluição do Ar por Motociclos e Veículos Similares-PROMOT, deverão apresentar dados referentes à emissão do dióxido de carbono, visando subsidiar os estudos brasileiros sobre as emissões de aquecimento global (efeito estufa).</p></div></div></details><details class="art" id="art6"><summary>Art. 6º</summary><div class="corpo"><div class="cpt" id="art6_cpt"><p class="texto">Os prazos estabelecidos no inciso IV do <a href="#art1">art. 1º</a> desta Resolução, poderão ser revistos pelo CONAMA, mediante motivação técnica e ambiental, até 30 de junho de 2008.</p></div></div></details><details class="art" id="art7"><summary>Art. 7º</summary><div class="corpo"><div class="cpt" id="art7_cpt"><p class="texto">O não-cumprimento ao disposto nesta Resolução sujeitará os infratores, entre outras, às penalidades e sanções, respectivamente, previstas na <a href="lei-federal-9605-1998.html">Lei nº 9.605, de 12 de fevereiro de 1998</a> e no <a href="decreto-federal-3179-1999.html">Decreto nº 3.179, de 21 de setembro de 1999</a>.</p></div></div></details><details class="art" id="art8"><summary>Art. 8º</summary><div class="corpo"><div class="cpt" id="art8_cpt"><p class="texto">Esta Resolução entra em vigor na data de sua publicação.</p><blockquote>¹⁰⁷ Portaria revogada pela <span class="pendente" title="Norma ainda não incluída na base: portaria-mma-168-2005">Portaria MMA nº 168, de 10 de junho de 2005</span>.</blockquote></div></div></details><details class="sec extra n2" id="relacao-outras-normas"><summary>Relação com outras normas</summary><div class="corpo"><p class="item r0">O art. 1º complementa o <a href="resolucao-conama-297-2002.html#art8_par1">art. 8º, § 1º, da Resolução CONAMA nº 297/2002</a>. As fases posteriores têm limites na <a href="resolucao-conama-432-2011.html">Resolução CONAMA nº 432/2011</a> e na <a href="resolucao-conama-493-2019.html#art1">Resolução CONAMA nº 493/2019, art. 1º</a>, esta aplicável a todos os modelos abrangidos desde 01/01/2025. Os limites da 342/2003 são das fases anteriores, e o art. 5º disciplina os dados de CO₂ nos relatórios do PROMOT.</p></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p class="item r0">Fonte: <a href="https://conama.mma.gov.br/index.php?id=408&amp;option=com_sisconama&amp;task=arquivo.download">PDF oficial do CONAMA</a>. DOU nº 240, de 10/12/2003, Seção 1, p. 95. Vigência em 10/12/2003, conforme o dispositivo de vigência.</p><p class="item r0">Recompostos cabeçalho e ordinais. Realocada a nota 107. Conferidos oito artigos e as unidades dos limites. Nas alíneas “a” e “b” dos incisos I e IV do art. 1º, o PDF do CONAMA imprime “&lt; 150 cm³” nas quatro ocorrências. Mantidos os sinais conforme a imagem, sem inferir uma faixa diferente. Sem anexos ou tabelas.</p></div></details>
+</main>
+<script>
+(function(){
+  // O estado fica no próprio botão (data-estado): a página salva pelo navegador
+  // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
+  // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var situacao=document.getElementById('situacao');
+  if(situacao){
+    var painel=document.getElementById('detalhes-revogacao');
+    situacao.addEventListener('click',function(){
+      var aberto=situacao.getAttribute('aria-expanded')!=='true';
+      situacao.setAttribute('aria-expanded',String(aberto));
+      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
+    });
+  }
+  var btn=document.getElementById('alternar');
+  var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
+  function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
+  btn.textContent=rotulos[estado()];
+  btn.addEventListener('click',function(){
+    var e=estado(), todos=document.querySelectorAll('main details');
+    if(e===0){todos.forEach(function(d){d.open=true;});}
+    else if(e===1){todos.forEach(function(d){d.open=d.classList.contains('estrutura');});}
+    else{todos.forEach(function(d){d.open=false;});}
+    e=(e+1)%3; btn.setAttribute('data-estado',e); btn.textContent=rotulos[e];
+  });
+  // abrir um artigo abre todos os dispositivos dele, com os textos
+  function nivel(art,n){
+    art.querySelectorAll('details.disp[data-p]').forEach(function(d){d.open=n<0||(+d.dataset.p)<=n;});
+    art.querySelectorAll('.niveis button').forEach(function(b){
+      var bn=+b.dataset.nivel, max=art.querySelectorAll('.niveis button').length-1;
+      b.classList.toggle('ativo', n<0 ? bn===max : bn===n);
+    });
+  }
+  // Refaz o layout de cada bloco recém-aberto no quadro seguinte. Alguns navegadores
+  // calculavam o espaço dos subitens antes de abri-los (sobravam vãos vazios até o
+  // usuário fechar e reabrir); display:none e de volta recria as caixas, como esse
+  // fechar/abrir, sem mudar o que está aberto.
+  var pendentes=[];
+  function reajustar(){
+    var lista=pendentes, x=window.scrollX, y=window.scrollY; pendentes=[];
+    lista.forEach(function(d){
+      for(var p=d.parentElement; p; p=p.parentElement){ if(lista.indexOf(p)>=0) return; }
+      d.style.display='none'; void d.offsetHeight; d.style.display=''; if(!d.getAttribute('style')) d.removeAttribute('style');
+    });
+    window.scrollTo(x,y);
+  }
+  document.addEventListener('toggle',function(e){
+    var d=e.target; if(!d.tagName||d.tagName!=='DETAILS'||!d.open) return;
+    if(d.classList.contains('art')&&!document.documentElement.dataset.localizarOcorrencias) nivel(d,-1);
+    if(!pendentes.length) requestAnimationFrame(reajustar);
+    pendentes.push(d);
+  },true);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.niveis button'); if(!b) return;
+    nivel(b.closest('details.art'),+b.dataset.nivel);
+  });
+  function irPara(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    for(var p=el; p; p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    document.querySelectorAll('.alvo').forEach(function(e){e.classList.remove('alvo');});
+    el.classList.add('alvo'); el.scrollIntoView({block:'center'});
+    // abrir o artigo também abre os incisos dele (evento toggle, depois desta função),
+    // o que empurra o alvo para baixo: rola de novo quando tudo já abriu
+    setTimeout(function(){ requestAnimationFrame(function(){ el.scrollIntoView({block:'center'}); }); },0);
+  }
+  window.addEventListener('hashchange',irPara); irPara();
+})();
+</script>
+</body>
+</html>
