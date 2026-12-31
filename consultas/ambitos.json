@@ -1,6 +1,12 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "portaria-ibama-51-2022": ["abertura de picada", "abertura de trilha", "desbaste para estudo ambiental", "picadas no licenciamento ambiental federal"],
+  "portaria-ibama-128-2025": ["protesto extrajudicial de multa ambiental", "cobranca administrativa de multa ambiental", "credito de sancao ambiental"],
+  "portaria-ibama-157-2022": ["reuniao de articulacao no licenciamento federal", "acompanhamento de projeto de competencia da uniao"],
+  "portaria-ibama-139-2026": ["programa de conversao de multas ambientais", "pcmai", "projeto ambiental para conversao de multa"],
+  "portaria-ibama-1256-2022": ["alteracao de objeto de licenciamento ambiental", "fusao cisao incorporacao no licenciamento", "transferencia de titularidade de licenca federal"],
+  "portaria-ibama-241-2023": ["produto remediador", "registro de produto remediador", "remediador biologico", "remediacao de area contaminada"],
   "portaria-ibama-149-2022": ["inscricao de companhia aerea no ctf app", "companhia aerea", "transporte aereo"],
   "portaria-ibama-110-2025": ["suspensao de inscricao no ctf app", "restabelecimento de inscricao no ctf app", "certificado de regularidade do ibama"],
   "portaria-ibama-260-2023": ["retificacao de porte declarado", "porte economico da pessoa juridica", "tcfa", "ctf app", "porte de matriz e filial"],

@@ -39,7 +39,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#aquicultura` | 26 |
 | `#arborizacao-urbana` | 4 |
 | `#area-construida` | 7 |
-| `#area-contaminada` | 27 |
+| `#area-contaminada` | 28 |
 | `#area-contigua` | 3 |
 | `#area-critica` | 4 |
 | `#area-degradada` | 12 |
@@ -174,8 +174,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#controle-de-organismos` | 1 |
 | `#convencao-basileia` | 1 |
 | `#convenio` | 4 |
-| `#conversao-multa` | 9 |
-| `#cooperacao-institucional` | 13 |
+| `#conversao-multa` | 10 |
+| `#cooperacao-institucional` | 14 |
 | `#coprocessamento` | 8 |
 | `#corpo-bombeiros` | 4 |
 | `#corpo-hidrico` | 39 |
@@ -437,7 +437,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-vencida` | 7 |
 | `#licenciamento-ambiental` | 333 |
 | `#licenciamento-bifasico` | 11 |
-| `#licenciamento-federal` | 7 |
+| `#licenciamento-federal` | 10 |
 | `#licenciamento-monofasico` | 52 |
 | `#licenciamento-municipal` | 12 |
 | `#licenciamento-ordinario` | 1 |
@@ -515,7 +515,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#mtr` | 15 |
 | `#mudanca-climatica` | 7 |
 | `#mudanca-uso` | 1 |
-| `#multa` | 40 |
+| `#multa` | 42 |
 | `#multa-diaria` | 1 |
 | `#municipio` | 21 |
 | `#municipio-capacitado` | 4 |
@@ -670,7 +670,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#produto-florestal` | 3 |
 | `#produto-florestal-nao-madeireiro` | 11 |
 | `#produto-perigoso` | 21 |
-| `#produto-remediador` | 1 |
+| `#produto-remediador` | 2 |
 | `#programa-ambiental` | 9 |
 | `#programa-inspecao-manutencao` | 2 |
 | `#programa-nacional` | 2 |
@@ -735,7 +735,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#relatorio-caracterizacao-flora` | 9 |
 | `#relatorio-encerramento` | 1 |
 | `#relatorio-semestral` | 1 |
-| `#remediacao` | 1 |
+| `#remediacao` | 2 |
 | `#renovacao` | 87 |
 | `#renovacao-extemporanea` | 2 |
 | `#renovacao-licenca-ambiental` | 13 |
@@ -771,7 +771,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#rppn` | 6 |
 | `#ruido` | 14 |
 | `#ruido-veicular` | 4 |
-| `#sancao` | 94 |
+| `#sancao` | 95 |
 | `#saneamento` | 43 |
 | `#saneante-desinfestante` | 1 |
 | `#saude-ocupacional` | 19 |
@@ -862,7 +862,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#trabalho-ceu-aberto` | 1 |
 | `#transbordo-residuos` | 13 |
 | `#transferencia-direito-construir` | 1 |
-| `#transferencia-titularidade` | 4 |
+| `#transferencia-titularidade` | 5 |
 | `#transicao` | 13 |
 | `#translocacao` | 2 |
 | `#transparencia` | 3 |
@@ -900,7 +900,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#valor-orientador` | 5 |
 | `#vaso-pressao` | 1 |
 | `#vazao` | 15 |
-| `#vegetacao-nativa` | 50 |
+| `#vegetacao-nativa` | 51 |
 | `#veiculo-leve` | 5 |
 | `#veiculo-pesado` | 3 |
 | `#veterinario` | 1 |

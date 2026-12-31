@@ -26371,6 +26371,45 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-ibama-1256-2022",
+"norma": "Portaria Ibama nº 1.256/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Institui o Procedimento Operacional Padrão nº 3, de 19 de maio de 2022, que estabelece os procedimentos para processamento do pedido de alteração do objeto do licenciamento ambiental federal.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Alteração do objeto do licenciamento ambiental federal",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-128-2025",
+"norma": "Portaria Ibama nº 128/2025",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2025,
+"ementa": "Institui o Plano de Ação para a Efetividade dos Protestos Extrajudiciais das Multas Ambientais no âmbito do Ibama.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Protesto extrajudicial de multas ambientais",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-139-2026",
+"norma": "Portaria Ibama nº 139/2026",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2026,
+"ementa": "Institui o Programa de Conversão de Multas Ambientais do Ibama - PCMAI, contendo as diretrizes estratégicas para a conversão de multas ambientais de natureza administrativa, composto por temas, eixos e áreas prioritários, bem como metas e indicadores que irão orientar a apresentação de projetos ambientais para a obtenção de benefícios ambientais em escala.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Programa de Conversão de Multas Ambientais do Ibama",
+"temas": {}
+},
+{
 "arquivo": "portaria-ibama-149-2022",
 "norma": "Portaria Ibama nº 149/2022",
 "tipo": "portaria",
@@ -26397,6 +26436,32 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-ibama-157-2022",
+"norma": "Portaria Ibama nº 157/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Organizar de forma sistemática reuniões anuais de articulação e comunicação com órgãos e entidades envolvidos no licenciamento ambiental federal (LAF), para acompanhamento de projetos de competência da União, para as quais podem ser convidados empreendedores, ministérios setoriais e outros órgãos públicos.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Articulação institucional no licenciamento ambiental federal",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-241-2023",
+"norma": "Portaria Ibama nº 241/2023",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2023,
+"ementa": "Institui a Orientação Técnica Normativa sobre classificação de produtos remediadores registráveis junto ao Ibama.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Classificação de produtos remediadores para registro ambiental",
+"temas": {}
+},
+{
 "arquivo": "portaria-ibama-260-2023",
 "norma": "Portaria Ibama nº 260/2023",
 "tipo": "portaria",
@@ -26407,6 +26472,19 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Retificação do porte econômico declarado no CTF/APP",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-51-2022",
+"norma": "Portaria Ibama nº 51/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Instituir a Orientação Técnica Normativa nº 01/2022-Dilic, que consolida o tratamento técnico e regulatório a ser dado ao tema abertura de picadas e trilhas no âmbito dos processos de licenciamento ambiental federal, na forma do Anexo desta Portaria.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Abertura de picadas e trilhas no licenciamento ambiental federal",
 "temas": {}
 },
 {
