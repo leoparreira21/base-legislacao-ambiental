@@ -26356,6 +26356,34 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-ibama-110-2025",
+"norma": "Portaria Ibama nº 110/2025",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2025,
+"ementa": "Regulamenta a situação de suspensão para averiguações de inscrição no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Suspensão e restabelecimento da inscrição no CTF/APP",
+"temas": {
+"redacao-alterada": "art28_cpt"
+}
+},
+{
+"arquivo": "portaria-ibama-149-2022",
+"norma": "Portaria Ibama nº 149/2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2022,
+"ementa": "Institui Orientação Técnica Normativa sobre obrigação de inscrição de companhias aéreas no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais (CTF/APP).",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Inscrição de companhias aéreas no CTF/APP",
+"temas": {}
+},
+{
 "arquivo": "portaria-ibama-15-2026",
 "norma": "Portaria Ibama nº 15/2026",
 "tipo": "portaria",
@@ -36558,6 +36586,18 @@ window.AUXILIARES_NORMAS = [
 "orgao": "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
 "ano": 2026,
 "ementa": "Altera a Portaria Ibama, nº 95, de 19 de abril de 2023.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "portaria-ibama-74-2026",
+"norma": "Portaria Ibama nº 74/2026",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2026,
+"ementa": "Altera a Portaria Ibama nº 110, de 15 de agosto de 2025, publicada na Seção 1 do Diário Oficial da União em 18 de agosto de 2025.",
 "situacao": "vigente",
 "apelidos": [],
 "nota": ""

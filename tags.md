@@ -126,7 +126,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#certidao` | 9 |
 | `#certidao-municipal` | 30 |
 | `#certidao-negativa-debito` | 2 |
-| `#certificado-regularidade` | 2 |
+| `#certificado-regularidade` | 3 |
 | `#chamine` | 5 |
 | `#chumbo` | 7 |
 | `#cianobacteria` | 7 |
@@ -187,7 +187,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#credito-rural` | 2 |
 | `#crematorio` | 1 |
 | `#crime-ambiental` | 14 |
-| `#ctf` | 32 |
+| `#ctf` | 34 |
 | `#ctnbio` | 2 |
 | `#cubagem` | 4 |
 | `#curtume` | 2 |
@@ -866,7 +866,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#transicao` | 13 |
 | `#translocacao` | 2 |
 | `#transparencia` | 3 |
-| `#transporte` | 35 |
+| `#transporte` | 36 |
 | `#transporte-florestal` | 4 |
 | `#transporte-produtos-perigosos` | 2 |
 | `#transporte-residuos` | 22 |
