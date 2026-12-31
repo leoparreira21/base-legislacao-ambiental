@@ -9,7 +9,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#advertencia` | 5 |
 | `#aecr` | 1 |
 | `#aeroporto` | 13 |
-| `#agricultura-familiar` | 11 |
+| `#agricultura-familiar` | 13 |
 | `#agroindustria` | 1 |
 | `#agropecuaria` | 14 |
 | `#agrotoxico` | 34 |
@@ -94,8 +94,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#bem-cultural` | 14 |
 | `#beneficiamento` | 3 |
 | `#biodigestor` | 7 |
-| `#biodiversidade` | 17 |
-| `#bioeconomia` | 1 |
+| `#biodiversidade` | 19 |
+| `#bioeconomia` | 2 |
 | `#biogas` | 8 |
 | `#bioinsumo` | 1 |
 | `#biomassa` | 2 |
@@ -117,7 +117,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#carga-poluidora` | 5 |
 | `#carvao-vegetal` | 6 |
 | `#casos-omissos` | 20 |
-| `#catador` | 7 |
+| `#catador` | 8 |
 | `#cavidade-natural` | 9 |
 | `#cemiterio` | 4 |
 | `#central-recebimento` | 1 |
@@ -172,7 +172,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#contratacao-terceiro` | 6 |
 | `#contrato-administrativo` | 4 |
 | `#controle-de-organismos` | 1 |
-| `#convencao-basileia` | 1 |
+| `#convencao-basileia` | 2 |
 | `#convenio` | 4 |
 | `#conversao-multa` | 8 |
 | `#cooperacao-institucional` | 13 |
@@ -348,7 +348,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#impacto-regional` | 1 |
 | `#impedimento-suspeicao` | 3 |
 | `#impermeabilizacao` | 24 |
-| `#importacao-residuos` | 1 |
+| `#importacao-residuos` | 2 |
 | `#improbidade-administrativa` | 1 |
 | `#incendio-florestal` | 7 |
 | `#incentivo` | 13 |
@@ -713,9 +713,10 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#rdpa` | 5 |
 | `#reassentamento` | 2 |
 | `#recarga-artificial` | 1 |
-| `#reciclagem` | 23 |
+| `#reciclagem` | 24 |
 | `#recomposicao-vegetacao` | 2 |
 | `#recuperacao-energetica` | 2 |
+| `#recurso-genetico` | 1 |
 | `#recurso-hidrico` | 117 |
 | `#redacao-alterada` | 34 |
 | `#rede-eletrica` | 2 |
@@ -751,15 +752,15 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-mineracao` | 5 |
 | `#residuo-nao-perigoso` | 7 |
 | `#residuo-outro-estado` | 3 |
-| `#residuo-perigoso` | 29 |
+| `#residuo-perigoso` | 30 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 29 |
-| `#residuo-solido` | 135 |
+| `#residuo-solido` | 136 |
 | `#residuo-solido-urbano` | 33 |
 | `#residuo-terceiro` | 1 |
 | `#responsavel-legal` | 10 |
 | `#responsavel-tecnico` | 98 |
-| `#restauracao` | 3 |
+| `#restauracao` | 4 |
 | `#restauracao-ecologica` | 16 |
 | `#restinga` | 2 |
 | `#restricao-locacional` | 1 |
@@ -883,7 +884,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#turbina-gas` | 2 |
 | `#turismo` | 13 |
 | `#ugl` | 6 |
-| `#unidade-conservacao` | 228 |
+| `#unidade-conservacao` | 229 |
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 9 |
 | `#uso-agricola-efluente` | 7 |
@@ -900,7 +901,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#valor-orientador` | 5 |
 | `#vaso-pressao` | 1 |
 | `#vazao` | 15 |
-| `#vegetacao-nativa` | 50 |
+| `#vegetacao-nativa` | 52 |
 | `#veiculo-leve` | 5 |
 | `#veiculo-pesado` | 3 |
 | `#veterinario` | 1 |

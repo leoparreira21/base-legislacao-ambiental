@@ -2345,6 +2345,48 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "decreto-federal-12044-2024",
+"norma": "Decreto Federal nº 12.044, de 5 de junho de 2024",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2024,
+"ementa": "Institui a Estratégia Nacional de Bioeconomia.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Desenvolvimento da bioeconomia e conservação da biodiversidade",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12087-2024",
+"norma": "Decreto Federal nº 12.087, de 3 de julho de 2024",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2024,
+"ementa": "Institui o Programa Nacional de Florestas Produtivas.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Recuperação produtiva de áreas degradadas na agricultura familiar",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12097-2024",
+"norma": "Decreto Federal nº 12.097, de 3 de julho de 2024",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2024,
+"ementa": "Institui a Política Nacional de Conservação e Uso Sustentável dos Recursos Genéticos para a Alimentação, a Agricultura e a Pecuária.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Conservação de recursos genéticos de interesse agropecuário",
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "decreto-federal-12130-2024",
 "norma": "Decreto Federal nº 12.130/2024",
 "tipo": "decreto",
@@ -2383,6 +2425,34 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Valores atualizados da Lei de Licitações",
 "temas": {}
+},
+{
+"arquivo": "decreto-federal-12451-2025",
+"norma": "Decreto Federal nº 12.451, de 6 de maio de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Regulamenta o art. 49, § 1º, da Lei nº 12.305, de 2 de agosto de 2010, para dispor sobre as exceções à proibição de importação de resíduos sólidos.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Exceções à proibição de importação de resíduos sólidos",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12488-2025",
+"norma": "Decreto Federal nº 12.488, de 3 de junho de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Define os limites do Parque Nacional de Saint-Hilaire/Lange, no Estado do Paraná.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Limites do Parque Nacional de Saint-Hilaire/Lange",
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "decreto-federal-12688-2025",
