@@ -1021,10 +1021,10 @@ test('pesos das tags ordenam a busca por sentido e trazem quem trata do assunto 
     normas: [{ id: 3, legislacao_slug: 'in65' }, { id: 4, legislacao_slug: 'outra' }, { id: 2, legislacao_slug: 'lei12305' }, { id: 1, legislacao_slug: 'conama420' }],
   });
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=area%20contaminada'), env)).json();
-  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.peso_tags]), [['conama420', 7], ['lei12305', 5]]);
-  // nota de corte 0,5 (Leo, 31/12/2026): a in65 (0,38) e a 'outra' (sem peso, 0) não aparecem
-  assert.equal(r.nota_corte, 0.5);
-  assert.equal(r.total, 2);
+  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.peso_tags]), [['conama420', 7], ['lei12305', 5], ['in65', 2]]);
+  // corte p·x >= 0,3 (Leo, 31/12/2026): a in65 (1,6) fica; a 'outra' (sem peso, 0) não aparece
+  assert.equal(r.corte_produto, 0.3);
+  assert.equal(r.total, 3);
   assert.deepEqual(r.normas[0].tags_citadas, { 'area-contaminada': 7 });
   // só a soma de 3 ou mais (súmula, nota verde ou definição) põe a norma no resultado
   assert.deepEqual(JSON.parse(chamadas.sql.find((c) => SQL_NORMAS.test(c.sql)).args[1]).sort(), ['conama420', 'lei12305']);
@@ -1077,18 +1077,22 @@ test('a nota unificada ordena as normas de mesmo grupo e vem na resposta', () =>
   const cfg = prepararConfig({ tags: { efluente: { formas: ['efluente'], pesos: { a: 6, b: 5, c: 4 }, sumula: ['a', 'b', 'c'] } } });
   const normas = ['a', 'b', 'c'].map((s, id) => ({ id, legislacao_slug: s }));
   const r = agruparPorNorma(normas, new Map([[0, 0.4], [1, 0.6], [2, 0.5]]), [], cfg, new Map(), 'efluente', new Map(), { pesos: pesosDaPergunta('efluente', cfg), rrf: new Map() }).normas;
-  assert.deepEqual(r.map((n) => [n.legislacao_slug, n.nota, n.nota_unificada]), [['b', 0.6, 0.635], ['a', 0.4, 0.537]]); // c: 0,462, abaixo do corte
+  assert.deepEqual(r.map((n) => [n.legislacao_slug, n.nota, n.nota_unificada]), [['b', 0.6, 0.635], ['a', 0.4, 0.537], ['c', 0.5, 0.462]]);
 });
 
-test('nota de corte 0,5: norma sem peso ou só com o âmbito (peso 2) não aparece (Leo, 31/12/2026)', () => {
+test('corte p·x >= 0,3: sai a norma sem peso ou de produto menor; a de âmbito citado (peso 2) fica (Leo, 31/12/2026)', () => {
   const cfg = prepararConfig({
     normas: { rdc: { uso: 'norma', ambito: ['clinica'] }, a: { uso: 'norma', ambito: ['efluente'] } },
     tags: { efluente: { formas: ['efluente'], pesos: { a: 6 }, sumula: ['a'] } },
   });
   const ver = (q, c = cfg) => agruparPorNorma(['a', 'rdc', 'x'].map((s, id) => ({ id, legislacao_slug: s })), new Map([[0, 0.5], [1, 0.5], [2, 0.9]]), [], c, ambitosCitados(q, c), q, new Map(), { pesos: pesosDaPergunta(q, c) }).normas.map((n) => [n.legislacao_slug, n.peso_tags, n.nota_unificada]);
-  assert.deepEqual(ver('clinica'), []); // rdc: 0,245; x passa da nota de sentido, mas não tem peso
+  assert.deepEqual(ver('clinica'), [['rdc', 2, 0.245]]); // x passa da nota de sentido, mas não tem peso
   assert.deepEqual(ver('efluente'), [['a', 6, 0.635]]); // o âmbito não soma a quem já tem peso
   assert.deepEqual(ver('assunto sem tag'), []);
+  // o limite: 1 × 0,3 fica (menor que 0,3 é que sai); 1 × 0,29 sai
+  const um = prepararConfig({ tags: { efluente: { formas: ['efluente'], pesos: { a: 1, b: 1 }, sumula: [] } } });
+  const hibrida = { pesos: pesosDaPergunta('efluente', um), palavra: new Map([[0, { posicao: 1, ocorrencias: 1 }], [1, { posicao: 2, ocorrencias: 1 }]]) };
+  assert.deepEqual(agruparPorNorma(['a', 'b'].map((s, id) => ({ id, legislacao_slug: s })), new Map([[0, 0.3], [1, 0.29]]), [], um, new Map(), 'efluente', new Map(), hibrida).normas.map((n) => n.legislacao_slug), ['a']);
   assert.deepEqual(ver('assunto sem tag', prepararConfig()).map((n) => n[0]), ['x']); // sem as tags publicadas, não há o que cortar
 });
 

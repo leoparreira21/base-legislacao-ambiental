@@ -383,11 +383,11 @@ const ENTRAM_POR_SUMULA = 10;
 // resultado. A norma com o assunto na súmula vale como a de âmbito citado. Só entra
 // por ela a norma que ao menos define o assunto (tag comum e considerando só ordenam).
 const PESO_MINIMO_TAGS = 3;
-// O âmbito citado (ambitos.json) vale como tag comum para a norma sem peso. Sozinho,
-// não alcança a nota de corte: com p = 2, a nota unificada não passa de 0,46.
+// O âmbito citado (ambitos.json) vale como tag comum para a norma sem peso. Sem isso, o corte
+// tiraria normas que Leo mandou aparecer, como as de serviço de saúde em "exames complementares".
 const PESO_AMBITO = 2;
-// Nota de corte da nota unificada (Leo, 31/12/2026): a norma abaixo dela não aparece.
-export const NOTA_CORTE = 0.5;
+// Corte (Leo, 31/12/2026): sai a norma cujo produto peso × nota de sentido (p·x) é menor que isto.
+export const CORTE_PRODUTO = 0.3;
 const MAX_IDS_VECTORIZE = 20; // limite do getByIds: com 21 ids o Vectorize recusa o pedido
 const MAX_NORMAS_SENTIDO = 20;         // normas devolvidas
 const MAX_DISPOSITIVOS_POR_NORMA = 3;  // dispositivos mostrados abaixo de cada norma
@@ -1010,8 +1010,8 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
     const direto = citados.get(n.legislacao_slug) ?? [];
     const ambito = direto.length ? direto : (descida.get(n.legislacao_slug) ?? []);
     const soma = peso?.soma || (ambito.length ? PESO_AMBITO : 0);
-    // Nota de corte (Leo, 31/12/2026). Norma ainda sem vetor não tem nota: só sai se também não tiver peso.
-    if (cfg.tags?.length && (!soma || (nota !== null && notaUnificada(nota, soma) < NOTA_CORTE))) {
+    // Corte pelo produto p·x (Leo, 31/12/2026). Norma ainda sem vetor não tem nota: só sai se também não tiver peso.
+    if (cfg.tags?.length && (!soma || (nota !== null && soma * nota < CORTE_PRODUTO))) {
       if (uso === 'dispositivo') gerais.push(...disps); // os dispositivos da norma geral seguem a nota deles
       continue;
     }
@@ -1130,7 +1130,7 @@ export async function buscarPorSentido(env, q, filtros) {
   const lista = r.normas.slice(0, MAX_NORMAS_SENTIDO);
   const gerais = r.dispositivos_gerais.slice(0, MAX_DISPOSITIVOS_GERAIS);
   return {
-    nota_minima: NOTA_MINIMA, nota_minima_norma: NOTA_MINIMA_NORMA, nota_corte: NOTA_CORTE,
+    nota_minima: NOTA_MINIMA, nota_minima_norma: NOTA_MINIMA_NORMA, corte_produto: CORTE_PRODUTO,
     total: lista.length + gerais.length, normas: lista, dispositivos_gerais: gerais,
     sugestoes_pesquisa: sugestoes, // termo geral, irmãos e relacionados: só sugestão, fora do resultado
   };
@@ -1664,7 +1664,7 @@ async function api(request, env, url, ctx) {
       consulta: {
         simples: 'Termos separados por espaço. Acentos e palavras vazias (de, para, com...) são removidos e todos os termos restantes, no singular ou no plural, precisam aparecer no dispositivo. A expressão inteira e os termos próximos vêm primeiro.',
         avancado: 'Expressão FTS5 livre: AND, OR, NOT, NEAR(a b, N), "frase", prefixo*, parênteses.',
-        sentido: `Sugestões por semelhança de sentido (vetores bge-m3). normas: uma linha por norma de tema definido (uso "norma" ou "ambos"), com âmbito citado na pergunta primeiro e depois pela nota unificada (nota de sentido + peso das tags), e os dispositivos dela abaixo; só entra norma de nota_unificada >= ${NOTA_CORTE}. dispositivos_gerais: dispositivos de normas gerais (uso "dispositivo") com nota >= ${NOTA_MINIMA}. lacuna=0 não grava a busca vazia nas lacunas.`,
+        sentido: `Sugestões por semelhança de sentido (vetores bge-m3). normas: uma linha por norma de tema definido (uso "norma" ou "ambos"), com âmbito citado na pergunta primeiro e depois pela nota unificada (nota de sentido + peso das tags), e os dispositivos dela abaixo; só entra norma com peso_tags × nota >= ${CORTE_PRODUTO}. dispositivos_gerais: dispositivos de normas gerais (uso "dispositivo") com nota >= ${NOTA_MINIMA}. lacuna=0 não grava a busca vazia nas lacunas.`,
       },
       endpoints: {
         'GET /api/buscar?q=termos': 'Consulta (params: modo=simples|avancado|sentido, tipo_norma, esfera, ano, tipo, ocultar_revogados, limit, agrupar=norma, slug, offset)',
