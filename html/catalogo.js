@@ -28229,6 +28229,19 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-272-2000",
+"norma": "Resolução CONAMA nº 272, de 14 de setembro de 2000",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2000,
+"ementa": "Dispõe sobre os limites máximos de ruído para os veículos nacionais e importados em aceleração, exceto motocicletas, motonetas, ciclomotores e veículos assemelhados.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Limites de ruído de veículos automotores em aceleração",
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-273-2000",
 "norma": "Resolução CONAMA nº 273/2000",
 "tipo": "resolucao",
@@ -28403,6 +28416,21 @@ window.CATALOGO_NORMAS = [
 "nota": "Emissão de gases por motociclos e ciclomotores",
 "temas": {
 "revogado": "art10_cpt"
+}
+},
+{
+"arquivo": "resolucao-conama-299-2001",
+"norma": "Resolução CONAMA nº 299, de 25 de outubro de 2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2001,
+"ementa": "Estabelece procedimentos para elaboração de Relatório de Valores para o Controle das Emissões dos veículos novos produzidos e/ou importados.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Relatórios de valores de emissão na produção de veículos e motores",
+"temas": {
+"redacao-alterada": "anexo1_lin32"
 }
 },
 {

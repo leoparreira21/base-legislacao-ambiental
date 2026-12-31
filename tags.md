@@ -251,7 +251,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#embalagem` | 18 |
 | `#embalagem-agrotoxico` | 1 |
 | `#embargo` | 26 |
-| `#emissao-atmosferica` | 93 |
+| `#emissao-atmosferica` | 94 |
 | `#emissao-evaporativa` | 5 |
 | `#emissario-submarino` | 2 |
 | `#emolumento` | 1 |
@@ -261,7 +261,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#encerramento` | 28 |
 | `#encerramento-parcial` | 2 |
 | `#energia-eletrica` | 2 |
-| `#ensaio` | 3 |
+| `#ensaio` | 5 |
 | `#ensaio-percolacao` | 1 |
 | `#episodio-critico` | 5 |
 | `#eprotocolo` | 2 |
@@ -287,7 +287,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#eta` | 1 |
 | `#evento-hidrologico-critico` | 3 |
 | `#expansao-urbana` | 3 |
-| `#fabricante` | 13 |
+| `#fabricante` | 14 |
 | `#fator-deterioracao` | 1 |
 | `#fauna` | 96 |
 | `#fauna-marinha` | 1 |
@@ -302,7 +302,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#florestas-publicas` | 2 |
 | `#fonte-existente` | 1 |
 | `#fonte-fixa` | 8 |
-| `#fonte-movel` | 23 |
+| `#fonte-movel` | 25 |
 | `#fonte-radioativa` | 1 |
 | `#formas-jovens` | 5 |
 | `#forno` | 1 |
@@ -550,7 +550,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#oxigenio-referencia` | 4 |
 | `#pacuera` | 7 |
 | `#padrao-condicionamento` | 1 |
-| `#padrao-emissao` | 28 |
+| `#padrao-emissao` | 29 |
 | `#padrao-intermediario` | 1 |
 | `#padrao-lancamento` | 13 |
 | `#padrao-qualidade` | 16 |
@@ -727,7 +727,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#reincidencia` | 6 |
 | `#rejeito` | 17 |
 | `#rejeito-radioativo` | 14 |
-| `#relatorio` | 17 |
+| `#relatorio` | 18 |
 | `#relatorio-ambiental` | 1 |
 | `#relatorio-ambiental-preliminar` | 37 |
 | `#relatorio-atendimento-condicionante` | 6 |
@@ -770,7 +770,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#rotulagem` | 2 |
 | `#rppn` | 6 |
 | `#ruido` | 14 |
-| `#ruido-veicular` | 5 |
+| `#ruido-veicular` | 6 |
 | `#sancao` | 94 |
 | `#saneamento` | 43 |
 | `#saneante-desinfestante` | 1 |
