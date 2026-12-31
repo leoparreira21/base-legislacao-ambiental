@@ -8830,8 +8830,8 @@ window.CATALOGO_NORMAS = [
 "plano-recuperacao-area-degradada": "",
 "industria-madeira": "",
 "glossario-produto-madeira": "",
-"incluido": "art20-a_cpt",
-"redacao-alterada": "art31_cpt",
+"redacao-alterada": "art17_cpt",
+"incluido": "art17_cpt_inc7",
 "revogado": "art32_cpt_inc1_alig"
 }
 },
@@ -34377,6 +34377,30 @@ window.AUXILIARES_NORMAS = [
 "orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
 "ano": 2013,
 "ementa": "Altera a Instrução Normativa nº 08/2011, que regulamenta, no âmbito do IBAMA, o procedimento para a Compensação Ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "instrucao-normativa-ibama-19-2024",
+"norma": "Instrução Normativa IBAMA nº 19, de 8 de novembro de 2024",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2024,
+"ementa": "Altera a Instrução Normativa Ibama nº 21, de 23 de dezembro de 2014, que institui o Sistema Nacional de Controle da Origem dos Produtos Florestais - Sinaflor.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "instrucao-normativa-ibama-21-2024",
+"norma": "Instrução Normativa IBAMA nº 21, de 17 de outubro de 2024",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2024,
+"ementa": "Altera a Instrução Normativa Ibama nº 12, de 20 de agosto de 2021, para eliminar a obrigação de declaração de porte econômico na inscrição de pessoas jurídicas no Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental.",
 "situacao": "vigente",
 "apelidos": [],
 "nota": ""
