@@ -349,9 +349,9 @@ async function buscarNaNorma(env, expressao, filtros, slug, offset = 0) {
 //   Texto: nome + súmula (ementa). É o que diz do que a norma trata como um todo.
 // O resultado é uma lista de NORMAS, ordenada pela nota da norma (semelhança da pergunta
 // com nome + súmula); abaixo de cada uma, os dispositivos dela que passaram da nota.
-// Os resultados são SUGESTÕES: uma norma entra se a nota dela passar de NOTA_MINIMA_NORMA
-// ou se algum dispositivo dela passar de NOTA_MINIMA (similaridade de cosseno). As notas
-// são fixas; se nada passar delas, a lista volta vazia (é uma lacuna) e nunca se afrouxa
+// Os resultados são SUGESTÕES: uma norma entra pelo produto peso × nota de sentido (CORTE_PRODUTO);
+// um dispositivo, se passar de NOTA_MINIMA (similaridade de cosseno). Os cortes
+// são fixos; se nada passar delas, a lista volta vazia (é uma lacuna) e nunca se afrouxa
 // a nota para preencher a lista.
 // Rodada "normal" do cron: minutos múltiplos de 10 (as outras só rodam durante a carga)
 export const deveSincronizar = (horario) => new Date(horario).getUTCMinutes() % 10 === 0;
@@ -362,9 +362,7 @@ export const MODELO_EMBEDDING = '@cf/baai/bge-m3';
 // 0,60 já trazia ruído (terminal portuário para "posto de gasolina") e 0,55, um artigo da CLT.
 // Decisão de Leo: manter 0,65 (precisão acima de volume).
 export const NOTA_MINIMA = 0.65;
-// Nota mínima da norma (pergunta × nome + súmula). PROVISÓRIA: igual à dos dispositivos
-// até ser calibrada com as mesmas perguntas em /api/sentido-diagnostico (lista "normas").
-export const NOTA_MINIMA_NORMA = 0.65;
+// Vale só para os dispositivos. A norma não tem mais nota de sentido mínima (Leo, 31/12/2026).
 const TOPK_SENTIDO = 50;               // dispositivos lidos do índice (máximo do Vectorize com returnValues)
 const TOPK_NORMAS = 50;                // normas lidas do índice
 // Busca híbrida (Leo, 05/12/2026): a busca por palavra (FTS5, todos os termos, como a consulta
@@ -984,7 +982,7 @@ export function primeirosPorTipo(lista, cfg = prepararConfig()) {
 // - Norma de uso "dispositivo" (normas gerais): não vira linha; os dispositivos dela vão
 //   para `dispositivos_gerais`, em ordem de nota.
 // - As demais viram linha se o âmbito delas foi citado na pergunta, se a nota da norma
-//   passa de NOTA_MINIMA_NORMA ou se têm dispositivo acima de NOTA_MINIMA. Ordem: âmbito
+//   (peso das tags) existe, se a busca por palavra a achou ou se têm dispositivo acima de NOTA_MINIMA. Ordem: âmbito
 //   citado primeiro (entre elas, a que cobre mais palavras da pergunta); depois a nota da
 //   norma (sem nota, ainda sem vetor, no fim); no empate, o melhor dispositivo.
 // hibrida: { rrf: Map id → pontos da fusão, palavra: Map id → { posicao, ocorrencias } (só as que entram) }
@@ -1018,7 +1016,7 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
     const doAssunto = peso?.expressoes ?? [];
     const nivel = direto.length || doAssunto.length ? 2 : ambito.length ? 1 : 0; // 2: termo digitado ou equivalente; 1: termo específico de um termo geral digitado
     const palavra = hibrida?.palavra?.get(n.id) ?? null;
-    if (!ambito.length && !disps.length && !palavra && !pelasTags && !(nota !== null && nota >= NOTA_MINIMA_NORMA)) continue;
+    if (!ambito.length && !disps.length && !palavra && (!peso?.soma || peso.ampla)) continue; // só a nota de sentido, ou só tag ampla, não traz norma
     const { id, ...campos } = n;
     lista.push({
       ...campos,
@@ -1120,7 +1118,7 @@ export async function buscarPorSentido(env, q, filtros) {
   const porTags = [...hibrida.pesos].filter(([, p]) => !p.ampla && p.soma >= PESO_MINIMO_TAGS)
     .sort((a, b) => b[1].soma - a[1].soma).slice(0, 2 * MAX_NORMAS_SENTIDO).map(([slug]) => slug);
   const ids = [...new Set([
-    ...hitsNormas.filter((h) => h.nota >= NOTA_MINIMA_NORMA).map((h) => h.id),
+    ...hitsNormas.map((h) => h.id),
     ...dispositivos.map((d) => d.legislacao_id),
     ...hibrida.palavra.keys(),
   ])];
@@ -1130,7 +1128,7 @@ export async function buscarPorSentido(env, q, filtros) {
   const lista = r.normas.slice(0, MAX_NORMAS_SENTIDO);
   const gerais = r.dispositivos_gerais.slice(0, MAX_DISPOSITIVOS_GERAIS);
   return {
-    nota_minima: NOTA_MINIMA, nota_minima_norma: NOTA_MINIMA_NORMA, corte_produto: CORTE_PRODUTO,
+    nota_minima: NOTA_MINIMA, corte_produto: CORTE_PRODUTO,
     total: lista.length + gerais.length, normas: lista, dispositivos_gerais: gerais,
     sugestoes_pesquisa: sugestoes, // termo geral, irmãos e relacionados: só sugestão, fora do resultado
   };
@@ -1553,7 +1551,7 @@ async function api(request, env, url, ctx) {
       primeiras = await dispositivosPorId(env, hitsDisp, { ...filtros, ocultarRevogados: false });
       const semFiltro = { ...filtros, ocultarRevogados: false };
       const porId = new Map((await normasPorId(env, hitsNormas.map((h) => h.id), semFiltro)).map((x) => [x.id, x]));
-      normas = hitsNormas.filter((h) => porId.has(h.id)).map((h) => ({ nota: arredondar(h.nota), passa: h.nota >= NOTA_MINIMA_NORMA, norma: porId.get(h.id).legislacao_slug, uso: cfg.usoDe(porId.get(h.id).legislacao_slug), situacao: porId.get(h.id).legislacao_situacao ?? 'vigente', ementa: porId.get(h.id).legislacao_ementa }));
+      normas = hitsNormas.filter((h) => porId.has(h.id)).map((h) => ({ nota: arredondar(h.nota), norma: porId.get(h.id).legislacao_slug, uso: cfg.usoDe(porId.get(h.id).legislacao_slug), situacao: porId.get(h.id).legislacao_situacao ?? 'vigente', ementa: porId.get(h.id).legislacao_ementa }));
       const pedidas = String(url.searchParams.get('esperadas') ?? '').split(',').map((x) => x.trim()).filter(Boolean).slice(0, 20);
       if (pedidas.length) {
         const achadas = await normasPorId(env, [], semFiltro, pedidas);
@@ -1572,7 +1570,7 @@ async function api(request, env, url, ctx) {
     const cobertura = await env.DB.prepare(`SELECT (SELECT COUNT(*) FROM vetores) AS indexados, (SELECT COUNT(*) FROM dispositivos) AS dispositivos,
       (SELECT COUNT(*) FROM vetores_normas) AS normas_indexadas, (SELECT COUNT(*) FROM legislacoes) AS normas`).first();
     return Response.json({
-      query: q, nota_minima: NOTA_MINIMA, nota_minima_norma: NOTA_MINIMA_NORMA, cobertura,
+      query: q, nota_minima: NOTA_MINIMA, cobertura,
       ambitos_citados: ambitos,
       ambitos_por_termo_geral: ambitosDescida,
       sugestoes_pesquisa: sugestoesPesquisa,

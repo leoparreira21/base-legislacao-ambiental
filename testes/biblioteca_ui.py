@@ -115,7 +115,7 @@ class BibliotecaUI(unittest.TestCase):
                        'por_palavra': {'posicao': 1, 'ocorrencias': 4, 'na_sumula': True},
                        'total_dispositivos': len(disps), 'dispositivos': disps[:3]}] if itens else []
             gerais = [{**CF, 'nota': 0.671, 'link': f"{CF['legislacao_slug']}.html#{CF['dispositivo_id_html']}"}] if itens else []
-            route.fulfill(json={'modo': 'sentido', 'nota_minima': 0.65, 'nota_minima_norma': 0.65,
+            route.fulfill(json={'modo': 'sentido', 'nota_minima': 0.65, 'corte_produto': 0.3,
                                 'total': len(normas) + len(gerais), 'normas': normas, 'dispositivos_gerais': gerais,
                                 'sugestoes_pesquisa': ['efluentes'] if itens else []})
             return
