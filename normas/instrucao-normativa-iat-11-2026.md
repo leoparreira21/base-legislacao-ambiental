@@ -27,39 +27,39 @@ fonte: PDF oficial do site do IAT (instrucao_normativa_11-2026-baixo_risco-25841
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 02 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
-Considerando a [[lei-complementar-federal-123-2006|Lei Complementar Federal nº 123, de 14 de dezembro de 2006]], e suas alterações, que exara orientação no sentido de que durante a elaboração de normas de sua competência, os órgãos e entidades envolvidos na abertura e fechamento de empresas, devem considerar a unicidade do processo de registro e de legalização de empresários e de pessoas jurídicas, devendo, para isso, compatibilizar e integrar procedimentos, de modo a evitar a duplicidade de exigências e garantir a linearidade do processo;
+**Considerando 1** {#preambulo_cons1} Considerando a [[lei-complementar-federal-123-2006|Lei Complementar Federal nº 123, de 14 de dezembro de 2006]], e suas alterações, que exara orientação no sentido de que durante a elaboração de normas de sua competência, os órgãos e entidades envolvidos na abertura e fechamento de empresas, devem considerar a unicidade do processo de registro e de legalização de empresários e de pessoas jurídicas, devendo, para isso, compatibilizar e integrar procedimentos, de modo a evitar a duplicidade de exigências e garantir a linearidade do processo;
 
-Considerando a [[lei-federal-11598-2007|Lei Federal nº 11.598, de 03 de dezembro de 2007]], que dispõe sobre a criação da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - REDESIM;
+**Considerando 2** {#preambulo_cons2} Considerando a [[lei-federal-11598-2007|Lei Federal nº 11.598, de 03 de dezembro de 2007]], que dispõe sobre a criação da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - REDESIM;
 
-Considerando a [[lei-federal-12305-2010|Lei Federal nº 12.305, de 2 de agosto de 2010]], que institui a política nacional de resíduos sólidos;
+**Considerando 3** {#preambulo_cons3} Considerando a [[lei-federal-12305-2010|Lei Federal nº 12.305, de 2 de agosto de 2010]], que institui a política nacional de resíduos sólidos;
 
-Considerando as disposições da [[lei-federal-13726-2018|Lei Federal nº 13.726/2018]], que racionaliza atos e procedimentos administrativos dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios;
+**Considerando 4** {#preambulo_cons4} Considerando as disposições da [[lei-federal-13726-2018|Lei Federal nº 13.726/2018]], que racionaliza atos e procedimentos administrativos dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios;
 
-Considerando a [[lei-federal-13874-2019|Lei Federal nº 13.874, de 20 de setembro de 2019]] que institui a Declaração de Direitos de Liberdade Econômica, estabelece garantias de livre mercado, análise de impacto regulatório, e dá outras providências;
+**Considerando 5** {#preambulo_cons5} Considerando a [[lei-federal-13874-2019|Lei Federal nº 13.874, de 20 de setembro de 2019]] que institui a Declaração de Direitos de Liberdade Econômica, estabelece garantias de livre mercado, análise de impacto regulatório, e dá outras providências;
 
-Considerando a [[resolucao-conama-237-1997|Instrução Normativa CONAMA nº 237/1997]], que prevê a possibilidade de estabelecer procedimentos específicos para o licenciamento ambiental, observadas a natureza, características e peculiaridades da atividade ou empreendimento e também atribui ao órgão ambiental municipal o licenciamento ambiental de empreendimentos e atividades de impacto ambiental local;
+**Considerando 6** {#preambulo_cons6} Considerando a [[resolucao-conama-237-1997|Instrução Normativa CONAMA nº 237/1997]], que prevê a possibilidade de estabelecer procedimentos específicos para o licenciamento ambiental, observadas a natureza, características e peculiaridades da atividade ou empreendimento e também atribui ao órgão ambiental municipal o licenciamento ambiental de empreendimentos e atividades de impacto ambiental local;
 
-Considerando as disposições da [[instrucao-normativa-cgsim-22-2010|Instrução Normativa nº 22, de 22 de junho de 2010, do Comitê para Gestão da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM]], que dispõe sobre regras a serem seguidas quanto às pesquisas prévias e à regulamentação da classificação de risco da atividade para a concessão do Alvará de Funcionamento Provisório ou Definitivo de empresários e de sociedades empresárias de qualquer porte, atividade econômica ou composição societária, no âmbito da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - REDESIM;
+**Considerando 7** {#preambulo_cons7} Considerando as disposições da [[instrucao-normativa-cgsim-22-2010|Instrução Normativa nº 22, de 22 de junho de 2010, do Comitê para Gestão da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM]], que dispõe sobre regras a serem seguidas quanto às pesquisas prévias e à regulamentação da classificação de risco da atividade para a concessão do Alvará de Funcionamento Provisório ou Definitivo de empresários e de sociedades empresárias de qualquer porte, atividade econômica ou composição societária, no âmbito da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - REDESIM;
 
-Considerando o [[decreto-federal-10178-2019|Decreto Federal nº 10.178, de 18 de dezembro de 2019]], que regulamenta dispositivos da [[lei-federal-13874-2019|Lei nº 13.874, de 20 de setembro de 2019]], para dispor sobre os critérios e os procedimentos para a classificação de risco de atividade econômica e para fixar o prazo para aprovação tácita e altera o [[decreto-federal-9094-2017|Decreto nº 9.094, de 17 de julho de 2017]];
+**Considerando 8** {#preambulo_cons8} Considerando o [[decreto-federal-10178-2019|Decreto Federal nº 10.178, de 18 de dezembro de 2019]], que regulamenta dispositivos da [[lei-federal-13874-2019|Lei nº 13.874, de 20 de setembro de 2019]], para dispor sobre os critérios e os procedimentos para a classificação de risco de atividade econômica e para fixar o prazo para aprovação tácita e altera o [[decreto-federal-9094-2017|Decreto nº 9.094, de 17 de julho de 2017]];
 
-Considerando a [[instrucao-normativa-cgsim-51-2019|Instrução Normativa nº 51, de 11 de junho de 2019, do Comitê para Gestão da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM]], que versa sobre a definição de baixo risco para os fins da [[lei-federal-13874-2019|Lei nº 13.874, de 20 de setembro de 2019]];
+**Considerando 9** {#preambulo_cons9} Considerando a [[instrucao-normativa-cgsim-51-2019|Instrução Normativa nº 51, de 11 de junho de 2019, do Comitê para Gestão da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM]], que versa sobre a definição de baixo risco para os fins da [[lei-federal-13874-2019|Lei nº 13.874, de 20 de setembro de 2019]];
 
-Considerando a [[lei-estadual-20436-2020|Lei n° 20436, de 17 de dezembro de 2020, do Estado do Paraná]] que dispõe sobre a Lei Estadual de Liberdade Econômica e dá outras providências;
+**Considerando 10** {#preambulo_cons10} Considerando a [[lei-estadual-20436-2020|Lei n° 20436, de 17 de dezembro de 2020, do Estado do Paraná]] que dispõe sobre a Lei Estadual de Liberdade Econômica e dá outras providências;
 
-Considerando a [[lei-estadual-20626-2021|Lei nº 20.626, de 25 de junho de 2021, do Estado do Paraná]], que cria o Programa Estadual de Desburocratização e Simplificação – Descomplica Paraná
+**Considerando 11** {#preambulo_cons11} Considerando a [[lei-estadual-20626-2021|Lei nº 20.626, de 25 de junho de 2021, do Estado do Paraná]], que cria o Programa Estadual de Desburocratização e Simplificação – Descomplica Paraná
 
-Considerando o [[decreto-estadual-3434-2023|Decreto Nº 3434 DE 14/09/2023]] e suas alterações, que Regulamenta a [[lei-estadual-20436-2020|Lei Nº 20436/2020]], que dispõe sobre a Lei de Liberdade Econômica, e institui parâmetros para classificação das atividades econômicas consideradas de Baixo Risco nos termos da [[lei-federal-13874-2019|Lei Federal Nº 13874/2019]].
+**Considerando 12** {#preambulo_cons12} Considerando o [[decreto-estadual-3434-2023|Decreto Nº 3434 DE 14/09/2023]] e suas alterações, que Regulamenta a [[lei-estadual-20436-2020|Lei Nº 20436/2020]], que dispõe sobre a Lei de Liberdade Econômica, e institui parâmetros para classificação das atividades econômicas consideradas de Baixo Risco nos termos da [[lei-federal-13874-2019|Lei Federal Nº 13874/2019]].
 
-Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
+**Considerando 13** {#preambulo_cons13} Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
 
-Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9541, de 11 de abril de 2025]], o qual regulamentou a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]].
+**Considerando 14** {#preambulo_cons14} Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9541, de 11 de abril de 2025]], o qual regulamentou a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]].
 
-Considerando a [[resolucao-cema-110-2021|Instrução Normativa CEMA nº 110, de 04 de maio de 2021]], que Estabelece critérios, procedimentos e tipologias de atividades, empreendimentos e obras que causem ou possam causar impacto ambiental de âmbito local.
+**Considerando 15** {#preambulo_cons15} Considerando a [[resolucao-cema-110-2021|Instrução Normativa CEMA nº 110, de 04 de maio de 2021]], que Estabelece critérios, procedimentos e tipologias de atividades, empreendimentos e obras que causem ou possam causar impacto ambiental de âmbito local.
 
-Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente ([[lei-federal-6938-1981#art2|artigo 2º, incisos I, IV e IX da Lei Federal n.º 6.938, de 31 de agosto de 1.981]]) e na Declaração do Rio de Janeiro de 1992 (Princípio n.º 15);
+**Considerando 16** {#preambulo_cons16} Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente ([[lei-federal-6938-1981#art2|artigo 2º, incisos I, IV e IX da Lei Federal n.º 6.938, de 31 de agosto de 1.981]]) e na Declaração do Rio de Janeiro de 1992 (Princípio n.º 15);
 
-Considerando a necessidade de simplificação e desburocratização dos processos de licenciamento, com segurança ambiental;
+**Considerando 17** {#preambulo_cons17} Considerando a necessidade de simplificação e desburocratização dos processos de licenciamento, com segurança ambiental;
 
 RESOLVE:
 
@@ -257,7 +257,7 @@ RESOLVE:
 
 **Art. 25, caput** {#art25_cpt} Esta Instrução Normativa entra em vigor na data da sua publicação.
 
-- EVERTON LUIZ DA COSTA SOUZA – Diretor-Presidente do Instituto Água e Terra (assinado digitalmente em 30/04/2026)
+**Assinatura** {#assinatura} EVERTON LUIZ DA COSTA SOUZA – Diretor-Presidente do Instituto Água e Terra (assinado digitalmente em 30/04/2026)
 
 ## ANEXOS
 
@@ -1300,3 +1300,5 @@ Anexo tipo 3 (conteúdo normativo): lista das atividades (subclasses CNAE) que p
   - Linha 372 (3250-7/07, artigos ópticos): "Desde que não haja fabricação de escova dental", condição que parece vir da linha 373 (3291-4/00, escovas).
   - Linha 484 (4520-0/06): remete ao CNAE 2212-9/00 (reforma de pneumáticos), que é a [[#anexo1_tab1_lin214|linha 214]].
   - Linha 414 (3316-3/02): condição "Desde que o empreendimento principal esteja devidamente licenciado".
+
+- Revisão de padronização de 31/12/2026: fonte oficial IAT ([PDF integral](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-04/instrucao_normativa_11-2026-baixo_risco-25841233-8.pdf)). Rótulos editoriais, hierarquia, espaços e continuidades conferidos; preservados todos os IDs, links e conteúdo normativo. Tabela CNAE conferida integralmente: 974 códigos na mesma ordem, 940 linhas de uma página e 34 continuadas na página seguinte, descrições e condições equivalentes por tokens. A descrição sem numeral “forma de atuação” após VIII é do original; mantido o ID legado VIII-a.

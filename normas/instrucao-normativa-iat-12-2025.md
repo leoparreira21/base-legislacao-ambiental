@@ -29,15 +29,15 @@ fonte: PDF assinado digitalmente pelo Diretor-Presidente do IAT em 24/04/2025 (e
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 2 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
-Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252. de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
+**Considerando 1** {#preambulo_cons1} Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252. de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
 
-Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 11 de abril de 2025]], o qual regulamentou a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]].
+**Considerando 2** {#preambulo_cons2} Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 11 de abril de 2025]], o qual regulamentou a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]].
 
-Considerando a [[lei-estadual-11054-1995|Lei Estadual nº 11.054, de 11 de janeiro de 1995]], que dispõe sobre a Lei Florestal do Estado do Paraná;
+**Considerando 3** {#preambulo_cons3} Considerando a [[lei-estadual-11054-1995|Lei Estadual nº 11.054, de 11 de janeiro de 1995]], que dispõe sobre a Lei Florestal do Estado do Paraná;
 
-Considerando o [[decreto-estadual-1940-1996|Decreto Estadual nº 1.940, de 03 de junho de 1996]], que instituiu o Sistema Estadual de Reposição Florestal Obrigatória (SERFLOR) no estado do Paraná;
+**Considerando 4** {#preambulo_cons4} Considerando o [[decreto-estadual-1940-1996|Decreto Estadual nº 1.940, de 03 de junho de 1996]], que instituiu o Sistema Estadual de Reposição Florestal Obrigatória (SERFLOR) no estado do Paraná;
 
-Considerando que a arborização urbana é patrimônio público;
+**Considerando 5** {#preambulo_cons5} Considerando que a arborização urbana é patrimônio público;
 
 RESOLVE
 
@@ -107,5 +107,8 @@ RESOLVE
 
 **Art. 13, caput** {#art13_cpt} Esta Instrução Normativa entra em vigor na data de sua publicação.
 
-EVERTON LUIZ DA COSTA SOUZA  
-Diretor-Presidente do Instituto Água e Terra
+**Assinatura** {#assinatura} EVERTON LUIZ DA COSTA SOUZA Diretor-Presidente do Instituto Água e Terra
+
+## Notas de transcrição {#notas-transcricao}
+
+- Revisão de padronização de 31/12/2026: fonte oficial IAT ([PDF integral](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-05/instrucao_normativa_12-2025_-_remocao_de_exoticas_em_app_-_23.754.347-5.pdf)). Rótulos editoriais, hierarquia, espaços e continuidades conferidos; preservados todos os IDs, links e conteúdo normativo.
