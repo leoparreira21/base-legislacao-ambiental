@@ -68,10 +68,10 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
   - **Art. 3º, caput, inciso II, alínea "c"** {#art3_cpt_inc2_alic} NOx: refere-se à soma das concentrações de monóxido de nitrogênio (NO) e dióxido de nitrogênio (NO2), sendo expresso como (NO2);
   - **Art. 3º, caput, inciso II, alínea "d"** {#art3_cpt_inc2_alid} SOx: refere-se à soma das concentrações de dióxido de enxofre (SO2) e trióxido de enxofre (SO3), sendo expresso como (SO2);
 - **Art. 3º, caput, inciso III** {#art3_cpt_inc3} definições referentes às unidades e forma obrigatória de expressão de resultados:
-  - **Art. 3º, caput, inciso III, alínea "a"** {#art3_cpt_inc3_alia} concentração: relação entre a massa de um poluente e o volume em que ele está contido (C = m/V), devendo ser sempre relatada em miligramas por normal metro cúbico (Nm3), isto é, referido às condições normais de temperatura e pressão (CNTP), em base seca e, quando aplicável, na condição referencial de oxigênio estabelecida, utilizando-se sempre a notação: mg/Nm3;
+  - **Art. 3º, caput, inciso III, alínea "a"** {#art3_cpt_inc3_alia} concentração: relação entre a massa de um poluente e o volume em que ele está contido ($C = \frac{m}{V}$), devendo ser sempre relatada em miligramas por normal metro cúbico (Nm3), isto é, referido às condições normais de temperatura e pressão (CNTP), em base seca e, quando aplicável, na condição referencial de oxigênio estabelecida, utilizando-se sempre a notação: mg/Nm3;
   - **Art. 3º, caput, inciso III, alínea "b"** {#art3_cpt_inc3_alib} condições normais de temperatura e pressão (CNTP): condições de referência de pressão e temperatura, em que a pressão é 1013,25 mbar, correspondente a 1 atmosfera ou 760 mmHg, e a temperatura é 273 K, correspondente a 0º C;
   - **Art. 3º, caput, inciso III, alínea "c"** {#art3_cpt_inc3_alic} conversão às condições referenciais de oxigênio: a conversão da concentração medida para a condição referencial de oxigênio é apresentada abaixo, não sendo aplicável quando ocorrer injeção de oxigênio puro no processo:
-  - CR = [(21 − OR) / (21 − OM)] ∗ CM, sendo:
+  - $C_R = \frac{21-O_R}{21-O_M}\times C_M$, sendo:
     - **Art. 3º, caput, inciso III, alínea "c", item 1** {#art3_cpt_inc3_alic_ite1} CR - Concentração do poluente corrigida para a condição estabelecida nesta Resolução;
     - **Art. 3º, caput, inciso III, alínea "c", item 2** {#art3_cpt_inc3_alic_ite2} OR - Percentagem de oxigênio de Referência, conforme esta Resolução; estabelecida para cada fonte fixa de emissão;
     - **Art. 3º, caput, inciso III, alínea "c", item 3** {#art3_cpt_inc3_alic_ite3} OM - Percentagem de oxigênio medido durante a amostragem;
@@ -123,8 +123,8 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo I, linha 2** {#anexo1_lin2} 2. Para aplicação deste anexo devem ser consideradas as seguintes definições:
 - **Anexo I, linha 3** {#anexo1_lin3} 2.1. capacidade nominal: condição máxima de operação da unidade de geração de calor para o qual o equipamento foi projetado, determinado em termos de potência térmica, com base no Poder Calorífico Inferior (PCI), calculado a partir da multiplicação do PCI do combustível pela quantidade máxima de combustível queimada por unidade de tempo como exemplo a seguir:
 - **Anexo I, linha 4** {#anexo1_lin4} a) Para uma caldeira cujo consumo de óleo é 2.752 kg/h; com óleo de PCI = 39,25 MJ/kg
-- **Anexo I, linha 5** {#anexo1_lin5} b) Potência Térmica (MJ/h) = 2.752 kg/h x 39,25 MJ/kg = 108.016 MJ/h
-- **Anexo I, linha 6** {#anexo1_lin6} c) Potência Térmica (MW) = (108.016 MJ/h) / (3.600 s/h) = 30 MW
+- **Anexo I, linha 5** {#anexo1_lin5} b) $\text{Potência Térmica (MJ/h)}=2.752\,\text{kg/h}\times39{,}25\,\text{MJ/kg}=108.016\,\text{MJ/h}$
+- **Anexo I, linha 6** {#anexo1_lin6} c) $\text{Potência Térmica (MW)}=\frac{108.016\,\text{MJ/h}}{3.600\,\text{s/h}}=30\,\text{MW}$
 - **Anexo I, linha 7** {#anexo1_lin7} 2.2 óleo combustível: derivado líquido obtido de material fóssil;
 - **Anexo I, linha 8** {#anexo1_lin8} 2.3 processo de geração de calor por combustão externa: processo de queima de óleo combustível realizado em qualquer forno ou caldeira cujos produtos de combustão não entram em contato direto com o material ou produto processado.
 - **Anexo I, linha 9** {#anexo1_lin9} 3. Ficam estabelecidos os seguintes limites máximos de emissão para poluentes atmosféricos provenientes de processos de geração de calor a partir da combustão externa de óleo combustível:
@@ -141,14 +141,14 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo I, linha 13** {#anexo1_lin13} 3.3. Os limites estabelecidos nesta resolução não se aplicam a fontes de combustão a óleo localizadas além do mar territorial brasileiro, cujas emissões não atingem significativamente as comunidades.
 - **Anexo I, linha 14** {#anexo1_lin14} 4. Na ocorrência de duas ou mais fontes cujo lançamento final seja efetuado em duto ou chaminé comum, as medições devem ser feitas individualmente.
 - **Anexo I, linha 15** {#anexo1_lin15} 4.1. Quando houver impossibilidade de realização de medições individuais, de acordo com a metodologia normatizada ou equivalente aceita pelo órgão ambiental licenciador, estas poderão ser efetuadas no duto ou chaminé comum e os limites máximos de emissão devem ser ponderados individualmente com as respectivas potências térmicas nominais das fontes em questão para o cálculo do novo limite de emissão resultante, conforme o exemplo a seguir:
-- **Anexo I, linha 16** {#anexo1_lin16} LEres = (∑ PNn ∗ LEn) / (∑ PNn), com os somatórios de 1 a n, sendo:
+- **Anexo I, linha 16** {#anexo1_lin16} $\text{LEres}=\frac{\sum_1^n\text{PNn}\times\text{LEn}}{\sum_1^n\text{PNn}}$, com os somatórios de 1 a n, sendo:
 - **Anexo I, linha 17** {#anexo1_lin17} LEres = limite de emissão resultante;
 - **Anexo I, linha 18** {#anexo1_lin18} PN = potência térmica nominal;
 - **Anexo I, linha 19** {#anexo1_lin19} LE = limite de emissão individual.
 - **Anexo I, linha 20** {#anexo1_lin20} Exemplo:
 - **Anexo I, linha 21** {#anexo1_lin21} Caldeira 1 - potência térmica nominal = 5 MW e LE = 300 mg/Nm3 para MP
 - **Anexo I, linha 22** {#anexo1_lin22} Caldeira 2 - potência térmica nominal = 35 MW e LE = 250 mg/Nm3 para MP
-- **Anexo I, linha 23** {#anexo1_lin23} LEres = (5 ∗ 300 + 35 ∗ 250) / (5 + 35) = 256,3 mg / Nm3
+- **Anexo I, linha 23** {#anexo1_lin23} $\text{LEres}=\frac{5\times300+35\times250}{5+35}=256{,}3\,\text{mg}/\text{Nm}^3$
 - **Anexo I, linha 24** {#anexo1_lin24} 5. Deverão ser atendidos os limites de emissão estabelecidos neste anexo em um prazo de até 5 (cinco) anos, a partir da data de publicação desta Resolução.
 
 ### ANEXO II {#anexo2}
@@ -160,8 +160,8 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo II, linha 3** {#anexo2_lin3} 2. Para aplicação deste anexo, devem ser consideradas as seguintes definições:
 - **Anexo II, linha 4** {#anexo2_lin4} 2.1. capacidade nominal: condição máxima de operação da unidade de geração de calor para a qual o equipamento foi projetado, determinado em termos de potência térmica, com base no Poder Calorífico Inferior (PCI) calculado a partir da multiplicação do PCI do combustível pela quantidade máxima de combustível queimada por unidade de tempo, como exemplo a seguir:
 - **Anexo II, linha 5** {#anexo2_lin5} a) Para uma caldeira cujo consumo de gás natural é 2.876 Nm3/h; com PCI do gás natural = 37,53 MJ/Nm3 (1 atm, 273,15 K)
-- **Anexo II, linha 6** {#anexo2_lin6} b) Potência Térmica (MJ/h) = 2.876 Nm3/h x 37,53 MJ/Nm3 = 107.936,28 MJ/h
-- **Anexo II, linha 7** {#anexo2_lin7} c) Potência Térmica (MW) = (107.936,28 MJ/h) / (3.600 s/h) = 30 MW
+- **Anexo II, linha 6** {#anexo2_lin6} b) $\text{Potência Térmica (MJ/h)}=2.876\,\text{Nm}^3/\text{h}\times37{,}53\,\text{MJ}/\text{Nm}^3=107.936{,}28\,\text{MJ/h}$
+- **Anexo II, linha 7** {#anexo2_lin7} c) $\text{Potência Térmica (MW)}=\frac{107.936{,}28\,\text{MJ/h}}{3.600\,\text{s/h}}=30\,\text{MW}$
 - **Anexo II, linha 8** {#anexo2_lin8} 2.2. gás natural: combustível fóssil gasoso conforme especificação da Agência Nacional do Petróleo - ANP;
 - **Anexo II, linha 9** {#anexo2_lin9} 2.3. processo de geração de calor por combustão externa: processo de queima de gás natural realizado em qualquer forno ou caldeira, cujos produtos de combustão não entram em contato direto com o material ou produto processado.
 - **Anexo II, linha 10** {#anexo2_lin10} 3. Ficam estabelecidos os seguintes limites de emissão para poluentes atmosféricos provenientes de processos de geração de calor a partir da combustão externa de gás natural:
@@ -178,14 +178,14 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo II, linha 14** {#anexo2_lin14} 3.2. Os limites estabelecidos nessa resolução não se aplicam as fontes de combustão a gás natural localizadas além do mar territorial brasileiro, cujas emissões não atingem significativamente as comunidades.
 - **Anexo II, linha 15** {#anexo2_lin15} 4. Na ocorrência de duas ou mais fontes cujo lançamento final seja efetuado em duto ou chaminé comum, as medições devem ser feitas individualmente.
 - **Anexo II, linha 16** {#anexo2_lin16} 4.1. Quando houver impossibilidade de realização de medições individuais, de acordo com a metodologia normatizada ou equivalente aceita pelo órgão ambiental licenciador, estas poderão ser efetuadas no duto ou chaminé comum e os limites de emissão devem ser ponderados individualmente com as respectivas potências térmicas nominais das fontes em questão para o cálculo do novo limite de emissão resultante, conforme o exemplo a seguir:
-- **Anexo II, linha 17** {#anexo2_lin17} LEres = (∑ PNn ∗ LEn) / (∑ PNn), com os somatórios de 1 a n, sendo:
+- **Anexo II, linha 17** {#anexo2_lin17} $\text{LEres}=\frac{\sum_1^n\text{PNn}\times\text{LEn}}{\sum_1^n\text{PNn}}$, com os somatórios de 1 a n, sendo:
 - **Anexo II, linha 18** {#anexo2_lin18} LEres = limite de emissão resultante;
 - **Anexo II, linha 19** {#anexo2_lin19} PN = potência térmica nominal;
 - **Anexo II, linha 20** {#anexo2_lin20} LE = limite de emissão individual.
 - **Anexo II, linha 21** {#anexo2_lin21} Exemplo:
 - **Anexo II, linha 22** {#anexo2_lin22} Caldeira 1 - potência térmica nominal = 30 MW e LE = 400 mg/Nm3 para NOx
 - **Anexo II, linha 23** {#anexo2_lin23} Caldeira 2 - potência térmica nominal = 70 MW e LE = 320 mg/Nm3 para NOx
-- **Anexo II, linha 24** {#anexo2_lin24} LEres = (30 ∗ 400 + 70 ∗ 320) / (30 + 70) = 344 mg / Nm3
+- **Anexo II, linha 24** {#anexo2_lin24} $\text{LEres}=\frac{30\times400+70\times320}{30+70}=344\,\text{mg}/\text{Nm}^3$
 - **Anexo II, linha 25** {#anexo2_lin25} 5. Deverão ser atendidos os limites de emissão estabelecidos neste anexo em um prazo de até 7 (sete) anos, a partir da data de publicação desta Resolução.
 
 ### ANEXO III {#anexo3}
@@ -197,8 +197,8 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo III, linha 3** {#anexo3_lin3} 2.1 biomassa de cana-de-açúcar: subprodutos da colheita e processamento industrial da cana-de-açúcar;
 - **Anexo III, linha 4** {#anexo3_lin4} 2.2 capacidade nominal: condição máxima de operação da unidade de geração de calor para a qual o equipamento foi projetado, determinada em termos de potência térmica, com base no poder calorífico inferior (PCI), calculada a partir da multiplicação do PCI do combustível pela quantidade de combustível queimado por unidade de tempo, por exemplo:
 - **Anexo III, linha 5** {#anexo3_lin5} a) Para uma caldeira cujo consumo de biomassa de cana-de-açúcar é 50 t/h; com PCI da biomassa de cana-de-açúcar a 50% de umidade = 1.700 kcal/kg
-- **Anexo III, linha 6** {#anexo3_lin6} b) Para a conversão de kcal/h para MW deve-se multiplicar por 1,16x10-6
-- **Anexo III, linha 7** {#anexo3_lin7} c) Capacidade nominal = 50.000 x 1.700 x 1,16x10-6 = 98,6 MW
+- **Anexo III, linha 6** {#anexo3_lin6} b) Para a conversão de kcal/h para MW deve-se multiplicar por $1{,}16\times10^{-6}$
+- **Anexo III, linha 7** {#anexo3_lin7} c) $\text{Capacidade nominal}=50.000\times1.700\times1{,}16\times10^{-6}=98{,}6\,\text{MW}$
 - **Anexo III, linha 8** {#anexo3_lin8} 2.3 processo de geração de calor por combustão externa: processo de queima da biomassa de cana-de-açúcar, realizado em qualquer forno ou caldeira cujos produtos de combustão não entram em contato direto com o material ou produto processado.
 - **Anexo III, linha 9** {#anexo3_lin9} 3. Ficam estabelecidos, na tabela a seguir, os seguintes limites de emissão para poluentes atmosféricos provenientes de processos de geração de calor, a partir da combustão externa de biomassa de cana-de-açúcar:
 
@@ -224,14 +224,14 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo III, linha 15** {#anexo3_lin15} (1) os resultados devem ser expressos na unidade de concentração mg/Nm3, em base seca a 8% de oxigênio.
 - **Anexo III, linha 16** {#anexo3_lin16} 4. Na ocorrência de duas ou mais fontes cujo lançamento final seja efetuado em duto ou chaminé comum, as medições devem ser feitas individualmente;
 - **Anexo III, linha 17** {#anexo3_lin17} 4.1 Quando houver impossibilidade de realização de medições individuais, de acordo com a metodologia normatizada ou equivalente aceita pelo órgão ambiental licenciador, estas poderão ser efetuadas no duto ou chaminé comum e os limites de emissão devem ser ponderados individualmente com as respectivas potências térmicas nominais das fontes em questão para o cálculo do novo limite de emissão resultante conforme o exemplo a seguir:
-- **Anexo III, linha 18** {#anexo3_lin18} LEres = (∑ PNn ∗ LEn) / (∑ PNn), com os somatórios de 1 a n, sendo:
+- **Anexo III, linha 18** {#anexo3_lin18} $\text{LEres}=\frac{\sum_1^n\text{PNn}\times\text{LEn}}{\sum_1^n\text{PNn}}$, com os somatórios de 1 a n, sendo:
 - **Anexo III, linha 19** {#anexo3_lin19} LEres = limite de emissão resultante;
 - **Anexo III, linha 20** {#anexo3_lin20} PN = potência térmica nominal;
 - **Anexo III, linha 21** {#anexo3_lin21} LE = limite de emissão individual.
 - **Anexo III, linha 22** {#anexo3_lin22} Exemplo:
 - **Anexo III, linha 23** {#anexo3_lin23} Caldeira 1 - potência térmica nominal = 100 MW e LE = 450 mg/Nm3 para MP
 - **Anexo III, linha 24** {#anexo3_lin24} Caldeira 2 - potência térmica nominal = 180 MW e LE = 390 mg/Nm3 para MP
-- **Anexo III, linha 25** {#anexo3_lin25} LEres = (100 ∗ 450 + 180 ∗ 390) / (100 + 180) = 411,4 mg / Nm3
+- **Anexo III, linha 25** {#anexo3_lin25} $\text{LEres}=\frac{100\times450+180\times390}{100+180}=411{,}4\,\text{mg}/\text{Nm}^3$
 - **Anexo III, linha 26** {#anexo3_lin26} 5. Deverão ser atendidos os limites de emissão estabelecidos neste anexo em um prazo de até 5 (cinco) anos, a partir da data de publicação desta Resolução.
 
 ### ANEXO IV {#anexo4}
@@ -266,14 +266,14 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo IV, linha 12** {#anexo4_lin12} 3.1.2 Avaliação periódica de material particulado através da opacidade, sendo que neste caso, o valor máximo permissível para a emissão deste poluente não deverá exceder o padrão 1 da Escala de Ringelmann.
 - **Anexo IV, linha 13** {#anexo4_lin13} 4. Na ocorrência de duas ou mais fontes, cujo lançamento final seja efetuado em duto ou chaminé comum, as medições devem ser feitas individualmente.
 - **Anexo IV, linha 14** {#anexo4_lin14} 4.1 Quando houver impossibilidade de realização de medições individuais, de acordo com a metodologia normatizada ou equivalente aceita pelo órgão ambiental licenciador, estas poderão ser efetuadas no duto ou chaminé comum e os limites de emissão devem ser ponderados individualmente com as respectivas potências térmicas nominais das fontes em questão para o cálculo do novo limite de emissão resultante conforme o exemplo a seguir:
-- **Anexo IV, linha 15** {#anexo4_lin15} LEres = (∑ PNn ∗ LEn) / (∑ PNn), com os somatórios de 1 a n
+- **Anexo IV, linha 15** {#anexo4_lin15} $\text{LEres}=\frac{\sum_1^n\text{PNn}\times\text{LEn}}{\sum_1^n\text{PNn}}$, com os somatórios de 1 a n
 - **Anexo IV, linha 16** {#anexo4_lin16} LEres = limite de emissão resultante;
 - **Anexo IV, linha 17** {#anexo4_lin17} PN = potência térmica nominal;
 - **Anexo IV, linha 18** {#anexo4_lin18} LE = limite de emissão individual.
 - **Anexo IV, linha 19** {#anexo4_lin19} Exemplo:
 - **Anexo IV, linha 20** {#anexo4_lin20} Caldeira 1 - potência térmica nominal = 5 MW e LE = 730 mg/Nm3 para MP
 - **Anexo IV, linha 21** {#anexo4_lin21} Caldeira 2 - potência térmica nominal = 35 MW e LE =520 mg/Nm3 para MP
-- **Anexo IV, linha 22** {#anexo4_lin22} LEres = (5 ∗ 730 + 35 ∗ 520) / (5 + 35) = 546,3 mg / Nm3
+- **Anexo IV, linha 22** {#anexo4_lin22} $\text{LEres}=\frac{5\times730+35\times520}{5+35}=546{,}3\,\text{mg}/\text{Nm}^3$
 - **Anexo IV, linha 23** {#anexo4_lin23} 5. Deverão ser atendidos os limites de emissão estabelecidos neste anexo em um prazo de até 5 (cinco) anos, a partir da data de publicação desta Resolução.
 
 ### ANEXO V {#anexo5}
@@ -308,14 +308,14 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo V, linha 14** {#anexo5_lin14} 3.4 As turbinas que utilizam água para abatimento de emissões terão seus limites de emissão definidos pelo órgão ambiental licenciador.
 - **Anexo V, linha 15** {#anexo5_lin15} 4. Na ocorrência de duas ou mais fontes cujo lançamento final seja efetuado em duto ou chaminé comum, as medições devem ser feitas individualmente.
 - **Anexo V, linha 16** {#anexo5_lin16} 4.1 Quando houver impossibilidade de realização de medições individuais, de acordo com a metodologia normatizada ou equivalente aceita pelo órgão ambiental licenciador, estas poderão ser efetuadas no duto ou chaminé comum e os limites de emissão devem ser ponderados individualmente com as respectivas potências térmicas nominais das fontes em questão para o cálculo do novo limite de emissão resultante, conforme o exemplo a seguir:
-- **Anexo V, linha 17** {#anexo5_lin17} LEres = (∑ PNn ∗ LEn) / (∑ PNn), com os somatórios de 1 a n, sendo:
+- **Anexo V, linha 17** {#anexo5_lin17} $\text{LEres}=\frac{\sum_1^n\text{PNn}\times\text{LEn}}{\sum_1^n\text{PNn}}$, com os somatórios de 1 a n, sendo:
 - **Anexo V, linha 18** {#anexo5_lin18} LEres = limite de emissão resultante;
 - **Anexo V, linha 19** {#anexo5_lin19} PN = potência elétrica nominal;
 - **Anexo V, linha 20** {#anexo5_lin20} LE = limite de emissão individual.
 - **Anexo V, linha 21** {#anexo5_lin21} Exemplo:
 - **Anexo V, linha 22** {#anexo5_lin22} Unidade 1 - utilizando gás natural = 100 MW e LE= 50 mg/Nm3 para NOx
 - **Anexo V, linha 23** {#anexo5_lin23} Unidade 2 - utilizando combustível líquido = 150 MW e LE= 135 mg/Nm3 para NOx
-- **Anexo V, linha 24** {#anexo5_lin24} LEres = (100 * 50 + 150 *135) / (100 + 150) = 101 mg / Nm3
+- **Anexo V, linha 24** {#anexo5_lin24} $\text{LEres}=\frac{100\times50+150\times135}{100+150}=101\,\text{mg}/\text{Nm}^3$
 - **Anexo V, linha 25** {#anexo5_lin25} 5. Os limites de emissão deste anexo entram em vigor na data de publicação desta Resolução.
 
 ### ANEXO VI {#anexo6}
@@ -361,7 +361,7 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 
 - **Anexo VI, linha 21** {#anexo6_lin21} 3.3.1 UREs com capacidade de produção menor que 15 t/dia que não estejam instaladas em refinarias, devem ser submetidas a limites específicos estabelecidos pelo órgão ambiental licenciador.
 - **Anexo VI, linha 22** {#anexo6_lin22} 3.3.2 Para a verificação do atendimento à eficiência estabelecida, cada unidade deverá calcular a sua Taxa Máxima de Emissão (TE SOx), utilizando a fórmula a seguir, devendo comprovar o atendimento à TE SOx mediante amostragem em chaminé.
-- **Anexo VI, linha 23** {#anexo6_lin23} TE SOx = 2SP * [(100 - Ef)/Ef]
+- **Anexo VI, linha 23** {#anexo6_lin23} $\text{TE SO}_x=2\text{SP}\times\left[\frac{100-\text{Ef}}{\text{Ef}}\right]$
 - **Anexo VI, linha 24** {#anexo6_lin24} Sendo:
 - **Anexo VI, linha 25** {#anexo6_lin25} TE SOx = taxa máxima de emissão da URE (massa de SO x, expressa como SO2/período de tempo);
 - **Anexo VI, linha 26** {#anexo6_lin26} SP = taxa de produção de enxofre (S) prevista para a unidade (massa de enxofre produzido/ período de tempo);
@@ -369,7 +369,7 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo VI, linha 28** {#anexo6_lin28} 2 = fator de conversão de S para SO2 obtido de [PM SO2/PM S];
 - **Anexo VI, linha 29** {#anexo6_lin29} Exemplo: URE de 3 estágios licenciada para produzir 50 t/dia de S;
 - **Anexo VI, linha 30** {#anexo6_lin30} O limite de emissão expresso em SO2 é:
-- **Anexo VI, linha 31** {#anexo6_lin31} Taxa de Emissão Máxima = 2 x 50 (t/dia) x [(100 - 96)/96] = 4,17 t/dia de SOx;
+- **Anexo VI, linha 31** {#anexo6_lin31} $\text{Taxa de Emissão Máxima}=2\times50\,(\text{t/dia})\times\left[\frac{100-96}{96}\right]=4{,}17\,\text{t/dia de SO}_x$;
 - **Anexo VI, linha 32** {#anexo6_lin32} 3.3.3 As unidades devem dispor de equipamentos e procedimentos que permitam o acompanhamento da eficiência da Unidade, devendo instalar no prazo estabelecido no item 6 (seis), analisadores de relação H2S/SOx no gás residual.
 - **Anexo VI, linha 33** {#anexo6_lin33} 3.4 Conversor de amônia.
 
@@ -379,7 +379,7 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 
 - **Anexo VI, linha 34** {#anexo6_lin34} 3.4.1 A taxa de emissão de SOx deve ser calculada em função da carga de H2S da unidade de águas ácidas que alimenta o conversor, portanto, o limite de emissão de SOx deve ser definido pelo órgão ambiental licenciador.
 - **Anexo VI, linha 35** {#anexo6_lin35} 4. Instalações de combustão mista, ou seja, que utilizem simultaneamente dois ou mais combustíveis, deverão ter limites de emissão diferenciados, obtidos a partir da média ponderada dos limites máximos de emissão em relação às potências térmicas, calculados da seguinte forma:
-- **Anexo VI, linha 36** {#anexo6_lin36} LEt = (∑ LE ∗ C * PCI) / (∑ C * PCI), com os somatórios de 1 a n
+- **Anexo VI, linha 36** {#anexo6_lin36} $\text{LEt}=\frac{\sum_1^n\text{LE}\times C\times\text{PCI}}{\sum_1^n C\times\text{PCI}}$, com os somatórios de 1 a n
 - **Anexo VI, linha 37** {#anexo6_lin37} Sendo:
 - **Anexo VI, linha 38** {#anexo6_lin38} LE: é o limite de emissão de cada combustível utilizado;
 - **Anexo VI, linha 39** {#anexo6_lin39} LEt: é o limite de emissão para a instalação mista;
@@ -387,7 +387,7 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo VI, linha 41** {#anexo6_lin41} PCI: é o poder calorífico inferior de cada combustível utilizado.
 - **Anexo VI, linha 42** {#anexo6_lin42} 5. Na ocorrência de duas ou mais fontes cujo lançamento final seja efetuado em duto ou chaminé comum, as medições devem ser feitas individualmente.
 - **Anexo VI, linha 43** {#anexo6_lin43} 5.1 Quando houver impossibilidade de realização de medições individuais, de acordo com a metodologia normatizada ou equivalente aceita pelo órgão ambiental licenciador, estas poderão ser efetuadas no duto ou chaminé comum e os limites de emissão devem ser ponderados individualmente com as respectivas potências térmicas nominais das fontes em questão para o cálculo do novo limite de emissão resultante, conforme o exemplo a seguir:
-- **Anexo VI, linha 44** {#anexo6_lin44} LEres = (∑ PNn ∗ LEn) / (∑ PNn), com os somatórios de 1 a n
+- **Anexo VI, linha 44** {#anexo6_lin44} $\text{LEres}=\frac{\sum_1^n\text{PNn}\times\text{LEn}}{\sum_1^n\text{PNn}}$, com os somatórios de 1 a n
 - **Anexo VI, linha 45** {#anexo6_lin45} Sendo:
 - **Anexo VI, linha 46** {#anexo6_lin46} LEres = limite de emissão resultante;
 - **Anexo VI, linha 47** {#anexo6_lin47} PN = potência térmica nominal;
@@ -395,7 +395,7 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo VI, linha 49** {#anexo6_lin49} Exemplo:
 - **Anexo VI, linha 50** {#anexo6_lin50} Caldeira 1 - potência térmica nominal = 5 MW e LE = 150 mg/Nm3 para MP
 - **Anexo VI, linha 51** {#anexo6_lin51} Caldeira 2 - potência térmica nominal = 45 MW e LE = 125 mg/Nm3 para MP
-- **Anexo VI, linha 52** {#anexo6_lin52} LEres = (5 ∗ 150 + 45 ∗ 125) / (5 + 45) = 127,5 mg / Nm3
+- **Anexo VI, linha 52** {#anexo6_lin52} $\text{LEres}=\frac{5\times150+45\times125}{5+45}=127{,}5\,\text{mg}/\text{Nm}^3$
 - **Anexo VI, linha 53** {#anexo6_lin53} 6. Deverão ser atendidos os limites de emissão estabelecidos neste anexo, conforme a seguir:
 - **Anexo VI, linha 54** {#anexo6_lin54} 6.1 Para fornos e caldeiras a gás de refinaria:
 - **Anexo VI, linha 55** {#anexo6_lin55} 6.1.1 O limite de emissão de MP entra em vigor na data de publicação desta Resolução.
@@ -438,7 +438,7 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo VII, linha 14** {#anexo7_lin14} (2) tSS - toneladas de sólidos secos;
 - **Anexo VII, linha 15** {#anexo7_lin15} (3) N.A. - não aplicável.
 - **Anexo VII, linha 16** {#anexo7_lin16} Fórmula para o Cálculo das concentraçoes de SOx em parte por milhão, em volume (ppmv)
-- **Anexo VII, linha 17** {#anexo7_lin17} ppmv = (C /MM) x 22,4
+- **Anexo VII, linha 17** {#anexo7_lin17} $\text{ppm}_v = \frac{C}{\text{MM}}\times22{,}4$
 - **Anexo VII, linha 18** {#anexo7_lin18} onde:
 - **Anexo VII, linha 19** {#anexo7_lin19} C = concentração em mg/Nm3
 - **Anexo VII, linha 20** {#anexo7_lin20} MM= massa molecular
@@ -448,7 +448,7 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo VII, linha 24** {#anexo7_lin24} 3.1. Os gases não condensáveis (GNC), concentrados e diluídos, gerados nas unidades produtivas do processo de fabricação deverão ser coletados e encaminhados ao forno de cal, caldeira de recuperação ou outro sistema de tratamento específico com limite de emissão estabelecido pelo órgão ambiental licenciador.
 - **Anexo VII, linha 25** {#anexo7_lin25} 4. Na ocorrência de duas ou mais fontes cujo lançamento final seja efetuado em duto ou chaminé comum, as medições devem ser feitas individualmente.
 - **Anexo VII, linha 26** {#anexo7_lin26} 4.1. Quando houver impossibilidade de realização de medições individuais, de acordo com a metodologia normatizada ou equivalente aceita pelo órgão ambiental licenciador, estas poderão ser efetuadas no duto ou chaminé comum e os limites de emissão devem ser ponderados individualmente com as respectivas vazões das fontes em questão para o cálculo do novo limite de emissão resultante.
-- **Anexo VII, linha 27** {#anexo7_lin27} Le = (∑ Qn * Ln) / (∑ Qn), com os somatórios de 1 a n, sendo:
+- **Anexo VII, linha 27** {#anexo7_lin27} $\text{Le}=\frac{\sum_1^n\text{Qn}\times\text{Ln}}{\sum_1^n\text{Qn}}$, com os somatórios de 1 a n, sendo:
 - **Anexo VII, linha 28** {#anexo7_lin28} Le = limite equivalente nos gases de exaustão totais (mg/Nm3, base seca);
 - **Anexo VII, linha 29** {#anexo7_lin29} L = limite de emissão de chumbo de cada corrente gasosa direcionada ao equipamento de controle (mg/Nm3, base seca).
 - **Anexo VII, linha 30** {#anexo7_lin30} N = número total de correntes direcionadas ao equipamento de controle;
@@ -502,7 +502,7 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo VIII, linha 23** {#anexo8_lin23} 3.1. Quando os processos não forem contínuos, deverão ser amostradas as fases do processo com maior emissão como, por exemplo, carregamento ou descarregamento de forno;
 - **Anexo VIII, linha 24** {#anexo8_lin24} 3.2. As emissões secundárias provenientes das operações de carregamento e vazamento dos fornos deverão ser captadas e encaminhadas para o equipamento de controle de poluição atmosférica, por meio de um sistema de ventilação local exaustora, incluindo-se as mesmas como emissões da recuperação de chumbo.
 - **Anexo VIII, linha 25** {#anexo8_lin25} 4. Emissões oriundas de duas ou mais operações (exceto para a unidade de produção de óxidos de chumbo) sejam captadas e conduzidas a um único sistema de controle, um limite de emissão equivalente deve ser determinado pela seguinte equação:
-- **Anexo VIII, linha 26** {#anexo8_lin26} Le = (∑ Qn * Ln) / (∑ Qn), com os somatórios de 1 a n, sendo:
+- **Anexo VIII, linha 26** {#anexo8_lin26} $\text{Le}=\frac{\sum_1^n\text{Qn}\times\text{Ln}}{\sum_1^n\text{Qn}}$, com os somatórios de 1 a n, sendo:
 - **Anexo VIII, linha 27** {#anexo8_lin27} Le = limite equivalente para chumbo nos gases de exaustão totais (mg/Nm3 , base seca);
 - **Anexo VIII, linha 28** {#anexo8_lin28} L = limite de emissão de chumbo de cada corrente gasosa direcionada ao equipamento de controle (mg/Nm3, base seca).
 - **Anexo VIII, linha 29** {#anexo8_lin29} N = número total de correntes direcionadas ao equipamento de controle;
@@ -611,18 +611,18 @@ Considerando a necessidade do estabelecimento de uma referência nacional dos li
 - **Anexo X, linha 23** {#anexo10_lin23} 5. No caso de produção de vidros incolores e coloridos no mesmo forno, deverá ser comprovado o atendimento para as duas situações;
 - **Anexo X, linha 24** {#anexo10_lin24} 6. No caso de utilização concomitante de gás e óleo combustível em fornos de fusão de vidro, tendo em vista os limites máximos estabelecidos ou acordados para queima de gás, poderão ser alterados:
 - **Anexo X, linha 25** {#anexo10_lin25} 6.1 No caso de emissões de MP, mediante a Fórmula 1 a seguir:
-- **Anexo X, linha 26** {#anexo10_lin26} Fórmula 1: LEf = LEi [1,3 (Fd) + (A)], onde:
+- **Anexo X, linha 26** {#anexo10_lin26} Fórmula 1: $\text{LE}_f=\text{LE}_i[1{,}3(F_d)+(A)]$, onde:
 - **Anexo X, linha 27** {#anexo10_lin27} LEf - Limite de Emissão final, em kg/tvf
 - **Anexo X, linha 28** {#anexo10_lin28} LEi - Limite de Emissão inicial estabelecido ou acordado para uso só de gás, em kg/tvf
 - **Anexo X, linha 29** {#anexo10_lin29} Fd - Fração decimal entre o valor de aquecimento do combustível líquido e o valor total de aquecimento do novo combustível (gás + líquido), queimado no forno de fusão de vidro, em Joule/Joule (J/J), calculado pela Fórmula 2.
-- **Anexo X, linha 30** {#anexo10_lin30} A= (1-Fd)
-- **Anexo X, linha 31** {#anexo10_lin31} Fórmula 2: Fd = (HlL)/(HlL + HgG), onde:
+- **Anexo X, linha 30** {#anexo10_lin30} $A=(1-F_d)$
+- **Anexo X, linha 31** {#anexo10_lin31} Fórmula 2: $F_d=\frac{H_l L}{H_l L+H_g G}$, onde:
 - **Anexo X, linha 32** {#anexo10_lin32} Hl - Poder Calorífico Superior do combustível líquido, em J/kg
 - **Anexo X, linha 33** {#anexo10_lin33} Hg - Poder Calorífico Superior do combustível gasoso, em J/kg
 - **Anexo X, linha 34** {#anexo10_lin34} L - Quantidade de combustível líquido queimado, kg/h
 - **Anexo X, linha 35** {#anexo10_lin35} G - Quantidade de combustível gasoso queimado, kg/h
 - **Anexo X, linha 36** {#anexo10_lin36} 6.2. No caso de emissões de SOx, por meio da Fórmula 3 a seguir:
-- **Anexo X, linha 37** {#anexo10_lin37} Fórmula 3: LEf = (500-3,5Pg) / 100, onde:
+- **Anexo X, linha 37** {#anexo10_lin37} Fórmula 3: $\text{LE}_f=\frac{500-3{,}5P_g}{100}$, onde:
 - **Anexo X, linha 38** {#anexo10_lin38} LEf - Limite de Emissão final, em kg/tvf
 - **Anexo X, linha 39** {#anexo10_lin39} Pg - Porcentagem de gás utilizado (%)
 - **Anexo X, linha 40** {#anexo10_lin40} 7. O atendimento aos limites máximos de emissão estabelecidos neste anexo, se dará quando das reconstruções dos fornos de fusão de vidro existentes, no prazo máximo de 10 (dez) anos, após a publicação desta Resolução;
@@ -925,7 +925,7 @@ Observações do conversor, sem efeito sobre o texto:
 - Fonte: PDF do portal do CONAMA (42 páginas), com a linha "Publicada no DOU Nº 247, 26 de dezembro de 2011" e a observação "Este texto não substitui o publicado no DOU de 26/12/2011". Não traz página do Diário Oficial. A assinatura (IZABELLA TEIXEIRA, Presidente do Conselho) não faz parte do texto transcrito.
 - **Epígrafe.** O PDF imprime "RESOLUÇÃO No 436"; transcrita como "Resolução CONAMA nº 436". A súmula do portal tem duas frases ("Complementa as Resoluções nº 05/1989 e nº 382/2006." e "Estabelece os limites máximos ..."), e as duas ficaram na ementa.
 - **Ordinais.** O PDF usa "o" no lugar de "º" ("Art. 1o", "§ 1o", "Lei no 6.938"); transcritos com "º".
-- **Fórmulas (imagens).** As fórmulas do PDF são imagens ou texto desmembrado, transcritas em linha única: art. 3º, III, "c" (CR = [(21 − OR) / (21 − OM)] ∗ CM, lida na imagem da página 2); ponderação por potência térmica ou por vazão nos Anexos I a VI, VII e VIII (LEres = (∑ PNn ∗ LEn) / (∑ PNn), com os somatórios de 1 a n; Le = (∑ Qn * Ln) / (∑ Qn)); LEt do Anexo VI, item 4 (média ponderada de LE ∗ C * PCI por C * PCI); e os exemplos numéricos (256,3; 344; 411,4; 546,3; 101; 127,5 mg/Nm3). A Fórmula 3 do Anexo X (LEf = 500-3,5Pg, sobre 100) ficou como (500-3,5Pg) / 100, conforme a imagem da página 27. A "Fórmula 1" do Anexo X traz "A= (1-Fd)" em linha separada, como no PDF. Os sobrescritos do PDF ("Nm3", "O2", "H2S") saíram soltos na extração e foram recolocados.
+- **Fórmulas (imagens).** As fórmulas do PDF são imagens ou texto desmembrado; em 31/12/2026 foram reconferidas e representadas em notação matemática: art. 3º, III, "c" (CR = [(21 − OR) / (21 − OM)] ∗ CM, lida na imagem da página 2); ponderação por potência térmica ou por vazão nos Anexos I a VI, VII e VIII (LEres = (∑ PNn ∗ LEn) / (∑ PNn), com os somatórios de 1 a n; Le = (∑ Qn * Ln) / (∑ Qn)); LEt do Anexo VI, item 4 (média ponderada de LE ∗ C * PCI por C * PCI); e os exemplos numéricos (256,3; 344; 411,4; 546,3; 101; 127,5 mg/Nm3). A Fórmula 3 do Anexo X (LEf = 500-3,5Pg, sobre 100) foi representada como fração com todo o numerador 500-3,5Pg sobre 100, conforme a imagem da página 27. A "Fórmula 1" do Anexo X traz "A= (1-Fd)" em linha separada, como no PDF. Os sobrescritos do PDF ("Nm3", "O2", "H2S") saíram soltos na extração e foram recolocados.
 - **Texto deslocado na extração.** Trechos de duas linhas que o PDF deslocou foram recolocados no lugar: "Resolução." no fim do item 5 do Anexo V; "seguir:" no item 6 do Anexo VI; "3" de "MJ/Nm3" no item 2.1 do Anexo II.
 - **Tabelas (24).** Todas foram refeitas a partir da grade do PDF e conferidas nas imagens: células mescladas foram repetidas em cada linha; cabeçalhos de dois níveis saíram como "Grupo — Sub"; o PDF tem tabelas partidas entre páginas, que ficaram inteiras. As tabelas sem título no original receberam título descritivo, marcado "(sem título no original)": Anexos I, II, III, IV, VI, VII, VIII, X, XI e XIII. As dos Anexos V, IX e XII têm "Tabela N" no original.
 - **Anexo VI.** A primeira coluna da Tabela de eficiência das URE vem sem cabeçalho no PDF; mantida vazia.
@@ -935,3 +935,5 @@ Observações do conversor, sem efeito sobre o texto:
 - **Numeração.** O PDF traz "2.6." (com ponto) no Anexo XII, "3.1." e "4." nos Anexos VII e VIII e "6.2." no Anexo X; mantidos. O art. 1º, § 1º, diz "Anexos I a XIII", e o Anexo XIV trata do monitoramento (§ 2º).
 - **Anexo XIV.** Só tem texto (itens 1 a 9, com subitens), transcrito como lista; não tem tabelas.
 - **Anexos de limites (I a XIII).** Tratados como normativos (tipo 3): lista de itens e tabelas, com IDs `anexoN_linM` e `anexoN_tabT_linM`.
+
+- Revisão de fórmulas em 31/12/2026: [PDF oficial do CONAMA](https://conama.mma.gov.br/?id=640&option=com_sisconama&task=arquivo.download#page=2), pp. 2, 4–9, 11, 13, 15–18, 20, 26–27. Os limites dos somatórios (1 a n) estão impressos; PNn, LEn, LEres, Qn, Ln e Le aparecem na mesma linha nas fórmulas; conservar essa grafia. Já C_R/O_R/O_M/C_M, F_d, H_l, H_g, P_g, LE_f e LE_i têm subscritos nas imagens. A conversão de kcal/h para MW usa expoente negativo −6. Os sinais de multiplicação presentes na camada de texto dos somatórios e exemplos foram mantidos mesmo quando a fonte de símbolo não os desenha no leitor de PDF. Não se alteraram os resultados, os limites simples nem a ordem dos termos.
