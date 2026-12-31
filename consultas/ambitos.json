@@ -1,6 +1,11 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "portaria-mma-48-2020": ["aprovacao tacita mma", "prazo de aprovacao tacita", "reparticao de beneficios fnrb"],
+  "instrucao-normativa-icmbio-7-2023": ["voo livre em unidade de conservacao", "asa delta", "parapente"],
+  "instrucao-normativa-icmbio-3-2023": ["destinacao de bens apreendidos pelo icmbio", "doacao de bens apreendidos", "apreensao por infracao ambiental"],
+  "portaria-mma-403-2023": ["representacao de povos e comunidades tradicionais no conama", "plenario do conama"],
+  "portaria-mma-71-2022": ["metano zero", "reducao de emissoes de metano", "biogas e biometano"],
   "instrucao-normativa-icmbio-12-2026": ["monitoramento da visitacao em unidade de conservacao", "protocolo de monitoramento do numero de visitas", "uso publico em unidade de conservacao"],
   "portaria-mma-232-2022": ["escolas mais verdes", "selo escola mais verde", "sustentabilidade em escolas"],
   "portaria-mma-603-2020": ["recuperacao de areas contaminadas", "programa nacional de recuperacao de areas contaminadas"],

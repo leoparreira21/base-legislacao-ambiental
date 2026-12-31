@@ -8933,6 +8933,35 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "instrucao-normativa-icmbio-3-2023",
+"norma": "Instrução Normativa ICMBio nº 3, de 31 de março de 2023",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Chico Mendes de Conservação da Biodiversidade",
+"ano": 2023,
+"ementa": "Estabelece e regulamenta a apreensão e destinação de bens apreendidos pelo ICMBio em razão da prática de infração ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Destinação de bens apreendidos pelo ICMBio",
+"temas": {
+"redacao-alterada": "art13_par1",
+"revogado": "art13_par3_alia"
+}
+},
+{
+"arquivo": "instrucao-normativa-icmbio-7-2023",
+"norma": "Instrução Normativa ICMBio nº 7, de 19 de junho de 2023",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Chico Mendes de Conservação da Biodiversidade",
+"ano": 2023,
+"ementa": "Estabelece normas gerais e procedimentos para a realização da atividade de voo livre em unidades de conservação federais (Processo 02070.005240/2020-54).",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Voo livre em unidades de conservação federais",
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-mma-2-2014",
 "norma": "Instrução Normativa MMA nº 2/2014",
 "tipo": "instrucao-normativa",
@@ -26526,6 +26555,19 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-mma-403-2023",
+"norma": "Portaria MMA nº 403, de 10 de março de 2023",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente e Mudança do Clima – Gabinete da Ministra",
+"ano": 2023,
+"ementa": "Disciplina o processo de seleção do representante dos povos e comunidades tradicionais e seu suplente no Plenário do CONAMA, conforme previsto no Art. 5º-A, inciso X, alínea \"g\", do Decreto nº 99.274, de 6 de junho 1990.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Representação dos povos e comunidades tradicionais no CONAMA",
+"temas": {}
+},
+{
 "arquivo": "portaria-mma-422-2011",
 "norma": "Portaria MMA nº 422/2011",
 "tipo": "portaria",
@@ -26552,6 +26594,19 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-mma-48-2020",
+"norma": "Portaria MMA nº 48, de 30 de janeiro de 2020",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2020,
+"ementa": "Estabelece os prazos para fins de aprovação tácita para os atos públicos de liberação de responsabilidade deste órgão, conforme o disposto no caput do art. 10 do Decreto nº 10.178, de 18 de dezembro de 2019, bem como listar aqueles que não são passíveis de aprovação tácita.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Prazos e exceções à aprovação tácita no MMA",
+"temas": {}
+},
+{
 "arquivo": "portaria-mma-603-2020",
 "norma": "Portaria MMA nº 603, de 10 de dezembro de 2020",
 "tipo": "portaria",
@@ -26562,6 +26617,19 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Programa de recuperação de áreas contaminadas",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-71-2022",
+"norma": "Portaria MMA nº 71, de 21 de março de 2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2022,
+"ementa": "Institui o Programa Nacional de Redução de Emissões de Metano - Metano Zero.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Redução de emissões de metano",
 "temas": {}
 },
 {
@@ -34486,6 +34554,18 @@ window.AUXILIARES_NORMAS = [
 "orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
 "ano": 2026,
 "ementa": "Altera a Instrução Normativa nº 28, de 11 de dezembro de 2024, que estabelece os procedimentos relativos às atividades de Manejo Florestal Sustentável das espécies listadas no Anexo II da Convenção sobre o Comércio Internacional das Espécies da Flora e Fauna Selvagens em Perigo de Extinção - CITES.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "instrucao-normativa-icmbio-17-2025",
+"norma": "Instrução Normativa ICMBio nº 17, de 9 de abril de 2025",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Chico Mendes de Conservação da Biodiversidade",
+"ano": 2025,
+"ementa": "Altera o art. 13 da Instrução Normativa nº 3/2023/GABIN/ICMBio, de 31 de março de 2023 que estabelece e regulamenta a apreensão e destinação de bens apreendidos pelo ICMBio em razão da prática de infração ambiental (processo nº 02070.008555/2022-15).",
 "situacao": "vigente",
 "apelidos": [],
 "nota": ""
