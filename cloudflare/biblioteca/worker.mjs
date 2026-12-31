@@ -383,6 +383,9 @@ const ENTRAM_POR_SUMULA = 10;
 // resultado. A norma com o assunto na súmula vale como a de âmbito citado. Só entra
 // por ela a norma que ao menos define o assunto (tag comum e considerando só ordenam).
 const PESO_MINIMO_TAGS = 3;
+// O âmbito citado (ambitos.json) vale como tag comum para a norma sem peso. Sem isso, a nota 0 tiraria
+// normas que Leo mandou aparecer, como as de serviço de saúde em "exames complementares".
+const PESO_AMBITO = 2;
 const MAX_NORMAS_SENTIDO = 20;         // normas devolvidas
 const MAX_DISPOSITIVOS_POR_NORMA = 3;  // dispositivos mostrados abaixo de cada norma
 const MAX_DISPOSITIVOS_GERAIS = 10;    // dispositivos de normas gerais (uso "dispositivo")
@@ -1003,6 +1006,8 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
     if (uso === 'dispositivo' && !pelasTags) { gerais.push(...disps); continue; }
     const direto = citados.get(n.legislacao_slug) ?? [];
     const ambito = direto.length ? direto : (descida.get(n.legislacao_slug) ?? []);
+    const soma = peso?.soma || (ambito.length ? PESO_AMBITO : 0);
+    if (cfg.tags?.length && !soma) continue; // nota unificada 0: não aparece (Leo, 31/12/2026)
     const doAssunto = peso?.expressoes ?? [];
     const nivel = direto.length || doAssunto.length ? 2 : ambito.length ? 1 : 0; // 2: termo digitado ou equivalente; 1: termo específico de um termo geral digitado
     const palavra = hibrida?.palavra?.get(n.id) ?? null;
@@ -1015,8 +1020,8 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
       ambito_citado: ambito,
       via_termo_geral: nivel === 1,
       por_palavra: palavra, // posição e ocorrências na busca por palavra (null: não está entre as primeiras)
-      nota_unificada: nota === null ? null : arredondar(notaUnificada(nota, peso?.soma)), // a que aparece na tela
-      peso_tags: peso?.soma ?? 0, // soma dos pesos das tags citadas na pergunta
+      nota_unificada: nota === null ? null : arredondar(notaUnificada(nota, soma)), // a que aparece na tela
+      peso_tags: soma, // soma dos pesos das tags citadas na pergunta (ou do âmbito)
       tags_citadas: peso?.tags ?? {},
       _rrf: hibrida?.rrf?.get(n.id) ?? null,
       _nivel: nivel,
