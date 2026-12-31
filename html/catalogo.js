@@ -8920,6 +8920,19 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-icmbio-12-2026",
+"norma": "Instrução Normativa ICMBio nº 12, de 4 de fevereiro de 2026",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Chico Mendes de Conservação da Biodiversidade",
+"ano": 2026,
+"ementa": "Dispõe sobre diretrizes e procedimentos administrativos para o monitoramento da visitação em Unidades de Conservação federais (processo ICMBio nº 02070.002802/2018-93).",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Monitoramento da visitação em unidades de conservação federais",
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-mma-2-2014",
 "norma": "Instrução Normativa MMA nº 2/2014",
 "tipo": "instrucao-normativa",
@@ -26409,6 +26422,19 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "portaria-mma-232-2022",
+"norma": "Portaria MMA nº 232, de 14 de setembro de 2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2022,
+"ementa": "Define critérios que incentivam o financiamento de programas e os projetos para Escolas +Verdes.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Financiamento de projetos de sustentabilidade em escolas",
+"temas": {}
+},
+{
 "arquivo": "portaria-mma-280-2020",
 "norma": "Portaria MMA nº 280/2020",
 "tipo": "portaria",
@@ -26474,6 +26500,32 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-mma-355-2023",
+"norma": "Portaria MMA nº 355, de 27 de janeiro de 2023",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente e Mudança do Clima – Gabinete da Ministra",
+"ano": 2023,
+"ementa": "Reconhece como passível de exploração, estudo ou pesquisa pela pesca a espécie Pseudoplatystoma corruscans, de nome popular pintado ou surubim, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Pesca sustentável do pintado ou surubim",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-386-2021",
+"norma": "Portaria MMA nº 386, de 23 de agosto de 2021",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2021,
+"ementa": "Institui o Sistema Nacional de Gestão da Qualidade do Ar - MonitorAr e o Programa Nacional Ar Puro.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Monitoramento da qualidade do ar",
+"temas": {}
+},
+{
 "arquivo": "portaria-mma-422-2011",
 "norma": "Portaria MMA nº 422/2011",
 "tipo": "portaria",
@@ -26484,6 +26536,45 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Licenciamento de petróleo e gás no mar",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-439-2021",
+"norma": "Portaria MMA nº 439, de 16 de setembro de 2021",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2021,
+"ementa": "Institui o Programa Rios + Limpos.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Despoluição de rios e qualidade da água",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-603-2020",
+"norma": "Portaria MMA nº 603, de 10 de dezembro de 2020",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2020,
+"ementa": "Institui o Programa Nacional de Recuperação de Áreas Contaminadas.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Programa de recuperação de áreas contaminadas",
+"temas": {}
+},
+{
+"arquivo": "portaria-mma-89-2022",
+"norma": "Portaria MMA nº 89, de 28 de março de 2022",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Ministério do Meio Ambiente – Gabinete do Ministro",
+"ano": 2022,
+"ementa": "Dispõe sobre as Comissões Tripartites Estaduais e Comissão Bipartite no Distrito Federal.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Comissões de cooperação ambiental no Sisnama",
 "temas": {}
 },
 {

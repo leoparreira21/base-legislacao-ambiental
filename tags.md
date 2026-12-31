@@ -16,7 +16,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#agua` | 1 |
 | `#agua-doce` | 3 |
 | `#agua-produzida` | 1 |
-| `#agua-reuso` | 13 |
+| `#agua-reuso` | 14 |
 | `#agua-salina` | 2 |
 | `#agua-salobra` | 3 |
 | `#agua-subterranea` | 43 |
@@ -39,7 +39,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#aquicultura` | 26 |
 | `#arborizacao-urbana` | 4 |
 | `#area-construida` | 7 |
-| `#area-contaminada` | 27 |
+| `#area-contaminada` | 28 |
 | `#area-contigua` | 3 |
 | `#area-critica` | 4 |
 | `#area-degradada` | 12 |
@@ -96,7 +96,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#biodigestor` | 7 |
 | `#biodiversidade` | 17 |
 | `#bioeconomia` | 1 |
-| `#biogas` | 8 |
+| `#biogas` | 9 |
 | `#bioinsumo` | 1 |
 | `#biomassa` | 2 |
 | `#biosseguranca` | 3 |
@@ -175,7 +175,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#convencao-basileia` | 1 |
 | `#convenio` | 4 |
 | `#conversao-multa` | 8 |
-| `#cooperacao-institucional` | 13 |
+| `#cooperacao-institucional` | 14 |
 | `#coprocessamento` | 8 |
 | `#corpo-bombeiros` | 4 |
 | `#corpo-hidrico` | 39 |
@@ -244,14 +244,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ecotoxicidade` | 2 |
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
-| `#educacao-ambiental` | 28 |
-| `#efluente` | 117 |
+| `#educacao-ambiental` | 29 |
+| `#efluente` | 118 |
 | `#eletroeletronico` | 4 |
 | `#eletromagnetico` | 5 |
 | `#embalagem` | 18 |
 | `#embalagem-agrotoxico` | 1 |
 | `#embargo` | 26 |
-| `#emissao-atmosferica` | 87 |
+| `#emissao-atmosferica` | 88 |
 | `#emissao-evaporativa` | 5 |
 | `#emissario-submarino` | 2 |
 | `#emolumento` | 1 |
@@ -272,7 +272,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#esgotamento-sanitario` | 17 |
 | `#esgoto-sanitario` | 29 |
 | `#espaco-confinado` | 1 |
-| `#especie-ameacada` | 28 |
+| `#especie-ameacada` | 29 |
 | `#especie-exotica` | 38 |
 | `#estabilidade-solo` | 1 |
 | `#estacao-de-tratamento` | 1 |
@@ -452,7 +452,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#localizacao` | 1 |
 | `#lodo` | 9 |
 | `#lodo-esgoto` | 17 |
-| `#logistica-reversa` | 29 |
+| `#logistica-reversa` | 30 |
 | `#londrina` | 1 |
 | `#lor` | 26 |
 | `#loteamento` | 12 |
@@ -499,7 +499,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#mobilidade-urbana` | 1 |
 | `#modalidade` | 15 |
 | `#modulo-fiscal` | 3 |
-| `#monitoramento` | 129 |
+| `#monitoramento` | 131 |
 | `#monitoramento-continuo` | 5 |
 | `#monitoramento-descontinuo` | 2 |
 | `#monitoramento-entorno` | 2 |
@@ -586,7 +586,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#periculosidade-ambiental` | 1 |
 | `#periculosidade-ocupacional` | 1 |
 | `#perimetro-urbano` | 1 |
-| `#pesca` | 62 |
+| `#pesca` | 63 |
 | `#pesquisa` | 2 |
 | `#pesquisa-cientifica` | 3 |
 | `#pesquisa-mineral` | 7 |
@@ -695,8 +695,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#publicacao-dioe` | 29 |
 | `#publicacao-licenca` | 2 |
 | `#publicidade` | 4 |
-| `#qualidade-ar` | 14 |
-| `#qualidade-da-agua` | 7 |
+| `#qualidade-ar` | 15 |
+| `#qualidade-da-agua` | 8 |
 | `#qualidade-solo` | 3 |
 | `#qualificacao` | 1 |
 | `#queima-ceu-aberto` | 7 |
@@ -713,7 +713,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#rdpa` | 5 |
 | `#reassentamento` | 2 |
 | `#recarga-artificial` | 1 |
-| `#reciclagem` | 23 |
+| `#reciclagem` | 24 |
 | `#recomposicao-vegetacao` | 2 |
 | `#recuperacao-energetica` | 2 |
 | `#recurso-hidrico` | 117 |
@@ -803,7 +803,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sinima` | 2 |
 | `#sinir` | 15 |
 | `#sinisa` | 2 |
-| `#sisnama` | 16 |
+| `#sisnama` | 17 |
 | `#sistema-drenagem` | 77 |
 | `#sistema-gerenciamento-riscos` | 1 |
 | `#sistema-informacao-ambiental` | 3 |
@@ -881,9 +881,9 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#turbidez` | 3 |
 | `#turbina` | 1 |
 | `#turbina-gas` | 2 |
-| `#turismo` | 13 |
+| `#turismo` | 14 |
 | `#ugl` | 6 |
-| `#unidade-conservacao` | 228 |
+| `#unidade-conservacao` | 229 |
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 9 |
 | `#uso-agricola-efluente` | 7 |

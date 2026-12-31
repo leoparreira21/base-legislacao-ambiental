@@ -1,6 +1,13 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "instrucao-normativa-icmbio-12-2026": ["monitoramento da visitacao em unidade de conservacao", "protocolo de monitoramento do numero de visitas", "uso publico em unidade de conservacao"],
+  "portaria-mma-232-2022": ["escolas mais verdes", "selo escola mais verde", "sustentabilidade em escolas"],
+  "portaria-mma-603-2020": ["recuperacao de areas contaminadas", "programa nacional de recuperacao de areas contaminadas"],
+  "portaria-mma-439-2021": ["programa rios mais limpos", "despoluicao de rios", "tratamento descentralizado de efluentes"],
+  "portaria-mma-89-2022": ["comissao tripartite estadual", "comissao bipartite distrito federal"],
+  "portaria-mma-386-2021": ["monitoramento da qualidade do ar", "monitorar", "programa nacional ar puro"],
+  "portaria-mma-355-2023": ["pesca de pintado", "pesca de surubim", "pseudoplatystoma corruscans"],
   "resolucao-conama-510-2025": ["autorizacao de supressao de vegetacao nativa", "asv nativa", "asv", "supressao de vegetacao nativa", "uso alternativo do solo", "uas", "limpeza de area rural em pousio", "sinaflor"],
   "resolucao-conama-479-2017": ["ferrovia", "empreendimento ferroviario", "obras ferroviarias", "transporte ferroviario", "via ferrea", "via permanente ferroviaria", "faixa de dominio ferroviaria", "unidade de apoio ferroviaria"],
   "resolucao-conama-359-2005": ["detergente em po", "detergentes em po", "fabricacao de detergente em po", "importacao de detergente em po", "grupo fabricante importador de detergentes", "tripolifosfato de sodio"],
