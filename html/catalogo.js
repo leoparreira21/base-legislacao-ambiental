@@ -30103,6 +30103,31 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-479-2017",
+"norma": "Resolução CONAMA nº 479/2017",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2017,
+"ementa": "Dispõe sobre o licenciamento ambiental de empreendimentos ferroviários de baixo potencial de impacto ambiental e a regularização dos empreendimentos em operação.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Licenciamento e regularização de ferrovias",
+"temas": {
+"empreendimento ferroviário": "art2_cpt_inc1",
+"regularização ambiental": "art2_cpt_inc2",
+"obra ferroviária": "art2_cpt_inc3",
+"operação ferroviária": "art2_cpt_inc4",
+"via permanente": "art2_cpt_inc5",
+"unidade de apoio": "art2_cpt_inc6",
+"faixa de domínio": "art2_cpt_inc7",
+"relatório ambiental simplificado – ras": "art2_cpt_inc8",
+"relatório de controle ambiental-rca": "art2_cpt_inc9",
+"serviços e obras de rotina": "art2_cpt_inc10",
+"obras emergenciais": "art2_cpt_inc11"
+}
+},
+{
 "arquivo": "resolucao-conama-481-2017",
 "norma": "Resolução CONAMA nº 481/2017",
 "tipo": "resolucao",
@@ -30405,6 +30430,19 @@ window.CATALOGO_NORMAS = [
 "partículas totais em suspensão - pts": "art2_cpt_inc8",
 "índice de qualidade do ar - iqar": "art2_cpt_inc9"
 }
+},
+{
+"arquivo": "resolucao-conama-510-2025",
+"norma": "Resolução CONAMA nº 510/2025",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2025,
+"ementa": "Dispõe sobre critérios técnicos, condições de validade, transparência, integração e publicidade de informações relacionadas à emissão de Autorizações de Supressão de Vegetação nativa em imóveis rurais e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Autorização de supressão de vegetação nativa em imóveis rurais",
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-513-2026",

@@ -28,13 +28,13 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ana` | 5 |
 | `#analise-de-risco` | 1 |
 | `#analise-solo` | 5 |
-| `#anexo-pendente` | 13 |
+| `#anexo-pendente` | 14 |
 | `#animal-morto` | 6 |
 | `#anuencia` | 32 |
 | `#anvisa` | 4 |
 | `#apa` | 28 |
 | `#apicultura` | 1 |
-| `#app` | 130 |
+| `#app` | 131 |
 | `#apreensao` | 7 |
 | `#aquicultura` | 26 |
 | `#arborizacao-urbana` | 4 |
@@ -77,7 +77,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#autodiagnose` | 6 |
 | `#automonitoramento` | 31 |
 | `#autorizacao-ambiental` | 95 |
-| `#autorizacao-florestal` | 66 |
+| `#autorizacao-florestal` | 67 |
 | `#avaliacao-ambiental-estrategica` | 2 |
 | `#avaliacao-risco` | 8 |
 | `#averbacao` | 9 |
@@ -110,7 +110,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#canalizacao` | 3 |
 | `#cancelamento-licenca` | 7 |
 | `#captacao` | 26 |
-| `#car` | 77 |
+| `#car` | 78 |
 | `#caracterizacao-agronomica` | 2 |
 | `#caracterizacao-empreendimento` | 3 |
 | `#carcinicultura` | 3 |
@@ -435,7 +435,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-previa` | 54 |
 | `#licenca-sanitaria` | 4 |
 | `#licenca-vencida` | 7 |
-| `#licenciamento-ambiental` | 332 |
+| `#licenciamento-ambiental` | 333 |
 | `#licenciamento-bifasico` | 11 |
 | `#licenciamento-federal` | 7 |
 | `#licenciamento-monofasico` | 52 |
@@ -525,8 +525,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#nox` | 1 |
 | `#numero-funcionarios` | 1 |
 | `#obra-civil` | 8 |
-| `#obra-emergencial` | 3 |
-| `#obra-engenharia` | 3 |
+| `#obra-emergencial` | 4 |
+| `#obra-engenharia` | 4 |
 | `#od` | 1 |
 | `#odor` | 18 |
 | `#ogm` | 5 |
@@ -707,8 +707,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#radiologia` | 6 |
 | `#radioterapia` | 1 |
 | `#ranicultura` | 2 |
-| `#ras` | 5 |
-| `#rca` | 2 |
+| `#ras` | 6 |
+| `#rca` | 3 |
 | `#rce` | 1 |
 | `#rdpa` | 5 |
 | `#reassentamento` | 2 |
@@ -722,7 +722,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#rede-esgoto` | 4 |
 | `#refinaria` | 4 |
 | `#regiao-metropolitana` | 22 |
-| `#regularizacao` | 44 |
+| `#regularizacao` | 45 |
 | `#regularizacao-fundiaria` | 12 |
 | `#reincidencia` | 6 |
 | `#rejeito` | 17 |
@@ -740,7 +740,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#renovacao-extemporanea` | 2 |
 | `#renovacao-licenca-ambiental` | 13 |
 | `#reposicao-florestal` | 27 |
-| `#reserva-legal` | 108 |
+| `#reserva-legal` | 109 |
 | `#reservatorio` | 38 |
 | `#resgate-flora` | 3 |
 | `#residuo-agrossilvopastoril` | 3 |
@@ -797,7 +797,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sicar` | 14 |
 | `#siderurgia` | 2 |
 | `#silvicultura` | 1 |
-| `#sinaflor` | 24 |
+| `#sinaflor` | 25 |
 | `#sinalizacao-seguranca` | 3 |
 | `#singreh` | 2 |
 | `#sinima` | 2 |
@@ -824,7 +824,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sucroalcooleira` | 5 |
 | `#suderhsa` | 2 |
 | `#suinocultura` | 7 |
-| `#supressao-vegetacao` | 126 |
+| `#supressao-vegetacao` | 127 |
 | `#suspensao-atividade` | 4 |
 | `#suspensao-licenca` | 14 |
 | `#suspensao-outorga` | 3 |
@@ -866,7 +866,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#transicao` | 13 |
 | `#translocacao` | 2 |
 | `#transparencia` | 3 |
-| `#transporte` | 34 |
+| `#transporte` | 35 |
 | `#transporte-florestal` | 4 |
 | `#transporte-produtos-perigosos` | 2 |
 | `#transporte-residuos` | 22 |
@@ -887,7 +887,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 9 |
 | `#uso-agricola-efluente` | 7 |
-| `#uso-alternativo-solo` | 10 |
+| `#uso-alternativo-solo` | 11 |
 | `#uso-habitacional` | 2 |
 | `#uso-insignificante` | 14 |
 | `#uso-proprio` | 2 |
