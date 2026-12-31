@@ -26356,6 +26356,32 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "portaria-ibama-15-2026",
+"norma": "Portaria Ibama nº 15/2026",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2026,
+"ementa": "Dispõe sobre o restabelecimento do procedimento de adesão à conversão de multas ambientais, suspenso em razão da Portaria Ibama nº 109, de 5 de agosto de 2025, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Conversão direta de multas ambientais",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-260-2023",
+"norma": "Portaria Ibama nº 260/2023",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2023,
+"ementa": "Dispõe sobre a utilização de documentação comprobatória fiscal padrão para fins de retificação de porte declarado pelas pessoas jurídicas junto ao Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais (CTF/APP), em cumprimento ao que estabelece o art. 17-D da Lei nº 6.938, de 31 de agosto de 1981 e o inciso II do art. 61-C da Instrução Normativa nº 17, de 30 de dezembro de 2011.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Retificação do porte econômico declarado no CTF/APP",
+"temas": {}
+},
+{
 "arquivo": "portaria-ibama-73-2025",
 "norma": "Portaria Ibama nº 73/2025",
 "tipo": "portaria",
@@ -26366,6 +26392,19 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Regimento interno do Ibama",
+"temas": {}
+},
+{
+"arquivo": "portaria-ibama-94-2023",
+"norma": "Portaria Ibama nº 94/2023",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2023,
+"ementa": "Institui, no âmbito das Superintendências do Ibama, a Equipe Técnica de Fiscalização de Comércio Exterior - Efex, com a finalidade de integrar e apoiar os processos internos de gestão da fiscalização ambiental de atividades de comércio exterior de competência da Ibama",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Fiscalização ambiental do comércio exterior",
 "temas": {}
 },
 {
@@ -36495,6 +36534,18 @@ window.AUXILIARES_NORMAS = [
 "orgao": "Instituto Água e Terra – IAT",
 "ano": 2024,
 "ementa": "Incluir o Parágrafo único no Art. 1º. da Portaria IAT nº 43/2022",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "portaria-ibama-21-2025",
+"norma": "Portaria Ibama nº 21/2025",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
+"ano": 2025,
+"ementa": "Altera a Portaria Ibama nº 95, de 19 de abril de 2023.",
 "situacao": "vigente",
 "apelidos": [],
 "nota": ""

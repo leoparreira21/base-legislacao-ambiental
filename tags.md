@@ -94,7 +94,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#bem-cultural` | 14 |
 | `#beneficiamento` | 3 |
 | `#biodigestor` | 7 |
-| `#biodiversidade` | 17 |
+| `#biodiversidade` | 18 |
 | `#bioeconomia` | 1 |
 | `#biogas` | 8 |
 | `#bioinsumo` | 1 |
@@ -148,7 +148,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#combustivel-referencia` | 4 |
 | `#comercializacao` | 2 |
 | `#comercializacao-de-residuo` | 1 |
-| `#comercio` | 6 |
+| `#comercio` | 7 |
 | `#comissao-acompanhamento` | 1 |
 | `#compactacao-solo` | 3 |
 | `#compensacao` | 45 |
@@ -174,7 +174,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#controle-de-organismos` | 1 |
 | `#convencao-basileia` | 1 |
 | `#convenio` | 4 |
-| `#conversao-multa` | 8 |
+| `#conversao-multa` | 9 |
 | `#cooperacao-institucional` | 13 |
 | `#coprocessamento` | 8 |
 | `#corpo-bombeiros` | 4 |
@@ -187,7 +187,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#credito-rural` | 2 |
 | `#crematorio` | 1 |
 | `#crime-ambiental` | 14 |
-| `#ctf` | 31 |
+| `#ctf` | 32 |
 | `#ctnbio` | 2 |
 | `#cubagem` | 4 |
 | `#curtume` | 2 |
@@ -273,7 +273,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#esgoto-sanitario` | 29 |
 | `#espaco-confinado` | 1 |
 | `#especie-ameacada` | 28 |
-| `#especie-exotica` | 38 |
+| `#especie-exotica` | 39 |
 | `#estabilidade-solo` | 1 |
 | `#estacao-de-tratamento` | 1 |
 | `#estacao-ecologica` | 2 |
@@ -294,7 +294,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#faxinal` | 2 |
 | `#fca` | 1 |
 | `#fertilizante` | 11 |
-| `#fiscalizacao` | 96 |
+| `#fiscalizacao` | 97 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
 | `#flora` | 50 |
@@ -515,7 +515,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#mtr` | 15 |
 | `#mudanca-climatica` | 7 |
 | `#mudanca-uso` | 1 |
-| `#multa` | 39 |
+| `#multa` | 40 |
 | `#multa-diaria` | 1 |
 | `#municipio` | 21 |
 | `#municipio-capacitado` | 4 |
@@ -644,7 +644,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#poluicao-veicular` | 3 |
 | `#ponto-abastecimento` | 1 |
 | `#pop` | 2 |
-| `#porte` | 48 |
+| `#porte` | 49 |
 | `#porte-excepcional` | 10 |
 | `#porto` | 17 |
 | `#posto-combustivel` | 13 |
@@ -751,7 +751,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-mineracao` | 5 |
 | `#residuo-nao-perigoso` | 7 |
 | `#residuo-outro-estado` | 3 |
-| `#residuo-perigoso` | 29 |
+| `#residuo-perigoso` | 30 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 29 |
 | `#residuo-solido` | 135 |
@@ -837,7 +837,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tartaruga-marinha` | 1 |
 | `#taxa-ambiental` | 66 |
 | `#taxa-aplicacao` | 6 |
-| `#tcfa` | 3 |
+| `#tcfa` | 4 |
 | `#tecnologia-controle` | 1 |
 | `#tecnologia-inovacao` | 3 |
 | `#teleatendimento` | 1 |
