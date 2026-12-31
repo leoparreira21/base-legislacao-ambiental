@@ -21,25 +21,20 @@ const ROTULO_FAIXA: Record<number, [string, string]> = {
   1: ['no título', 'Todos os termos estão no título da norma'],
   2: ['na súmula', 'Todos os termos estão na súmula (ou parte no título e o resto na súmula)'],
 }
-type Sugestao = Resultado & { nota: number; link: string }
 // Busca por sentido: uma linha por norma. nota = semelhança com nome + súmula (null: norma
-// ainda sem vetor); dispositivos = os dela que passaram da nota mínima (até 3).
+// ainda sem vetor). Só normas: os artigos saíram em 31/12/2026, até serem reconstruídos.
 type NormaSentido = {
   legislacao_slug: string
   legislacao_nome: string
   legislacao_ementa: string | null
   nota: number | null
-  peso_tags?: number // soma dos pesos das tags citadas na pergunta (consultas/regras-busca.md, regra 15)
-  tags_citadas?: Record<string, number>
+  nota_unificada?: number | null // a mostrada: 2 / (1 + exp(-peso das tags × nota / 2)) - 1 (consultas/regras-busca.md, regra 15)
   ambito_citado?: string[] // expressões do âmbito da norma citadas na pergunta
   via_termo_geral?: boolean // citada por um termo específico do termo geral digitado (hierarquia.json)
   por_palavra?: { posicao: number | null; ocorrencias: number; na_sumula?: boolean } | null // também achada pela busca por palavra (híbrida)
-  total_dispositivos: number
-  dispositivos: Sugestao[]
 }
-// normas: de tema definido (uma linha por norma); gerais: dispositivos de normas gerais
 // termos: sugestões de pesquisa (termo geral, irmãos e relacionados), fora do resultado
-type RespostaSentido = { normas: NormaSentido[]; gerais: Sugestao[]; termos: string[] }
+type RespostaSentido = { normas: NormaSentido[]; termos: string[] }
 // "sentido" é só da faixa: o leitor e o localizador continuam com simples/avançada
 type ModoFaixa = ModoConsulta | 'sentido'
 
@@ -85,10 +80,7 @@ const AJUDA: Record<ModoFaixa, ReactNode> = {
     elas (palavras como “de” e “para” são ignoradas); os que trazem a expressão inteira vêm primeiro.</>,
   avancado: <>Combine com <code>AND</code>, <code>OR</code>, <code>NOT</code> (em maiúsculas), <code>NEAR(a b, 10)</code>{' '}
     para palavras próximas, aspas para expressão exata, <code>*</code> para prefixo (<code>resid*</code>) e parênteses.</>,
-  sentido: <>Escreva a pergunta ou o assunto com suas palavras. Aparecem as normas do tema, mesmo sem as mesmas
-    palavras (primeiro as que têm o âmbito citado na pergunta, depois pela nota da súmula), com os dispositivos mais
-    próximos abaixo; das normas gerais, como as políticas nacionais e estaduais, aparecem só os dispositivos. Só entra
-    o que passa de uma nota mínima fixa. Confira sempre o texto.</>,
+  sentido: <>Na busca por sentido, a busca leva para termos de busca. Selecione para refinar a sua busca.</>,
 }
 
 export async function apiDisponivel(): Promise<boolean> {
@@ -235,13 +227,13 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
         }
       }
       if (modo === 'sentido') {
-        // sugestões por sentido: uma linha por norma, com os dispositivos dela; sem destaque de termos nem localizador
+        // sugestões por sentido: uma linha por norma, sem os artigos; sem destaque de termos nem localizador
         const { modo: _, ...filtros } = parametrosBusca(parametros(termo))
         const r = await fetch('/api/buscar?' + new URLSearchParams({ ...filtros, modo: 'sentido' }), { signal: controle.signal })
         const d = await r.json().catch(() => ({ erro: `Erro ${r.status} no servidor.` }))
         if (!r.ok || d.erro) throw new Error(d.erro || `Erro ${r.status} no servidor.`)
         if (controle.signal.aborted) return
-        setSugestoes({ normas: (d.normas ?? []) as NormaSentido[], gerais: (d.dispositivos_gerais ?? []) as Sugestao[], termos: (d.sugestoes_pesquisa ?? []) as string[] })
+        setSugestoes({ normas: (d.normas ?? []) as NormaSentido[], termos: (d.sugestoes_pesquisa ?? []) as string[] })
         setFeita(parametros(termo))
         setTermos([])
         return
@@ -392,11 +384,10 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
         )}
         {sugestoes && (() => {
           const normasVis = sugestoes.normas.filter((n) => esferaDe(n.legislacao_slug) !== undefined)
-          const geraisVis = sugestoes.gerais.filter((x) => esferaDe(x.legislacao_slug) !== undefined)
           return (
           <section aria-label="Sugestões por sentido" className="m-3 rounded-md border border-dashed border-primary/60 bg-secondary/40">
             <p className="border-b border-dashed border-primary/40 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-primary">
-              Sugestões por sentido · {normasVis.length + geraisVis.length}
+              Sugestões por sentido · {normasVis.length}
             </p>
             <p className="px-3 pt-1.5 text-[11px] leading-snug text-muted-foreground">
               Sugestões por semelhança de sentido, não por palavra: confira o texto antes de usar.
@@ -417,13 +408,10 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
                 ))}
               </div>
             )}
-            {!normasVis.length && !geraisVis.length && (
+            {!normasVis.length && (
               <p className="px-3 py-3 text-sm text-muted-foreground">
                 Nenhuma sugestão passou da nota mínima{filtrosAtivos ? ' nesses filtros' : ''}. Pode ser uma lacuna da base; tente também a consulta simples.
               </p>
-            )}
-            {normasVis.length > 0 && geraisVis.length > 0 && (
-              <p className="px-3 pt-2 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Normas do tema · {normasVis.length}</p>
             )}
             <ul className="divide-y divide-dashed">
               {normasVis.map((n) => {
@@ -436,20 +424,15 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
                     >
                       <span className="flex items-start justify-between gap-2">
                         <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(n.legislacao_slug) ?? n.legislacao_nome}{ambientalDe(n.legislacao_slug) && <Folhinha />}</span>
-                        {n.nota !== null && (
-                          <span className="shrink-0 rounded-full border border-primary/40 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-primary" title="Semelhança de sentido entre a pergunta e o nome + súmula da norma (0 a 1)">
-                            nota {n.nota.toFixed(2)}
+                        {n.nota_unificada != null && (
+                          <span className="shrink-0 rounded-full border border-primary/40 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-primary" title="Junta a semelhança de sentido com a pergunta e o peso do assunto na norma (0 a 1)">
+                            nota {n.nota_unificada.toFixed(2)}
                           </span>
                         )}
                       </span>
                       {!!n.ambito_citado?.length && (
                         <span className="mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title={n.via_termo_geral ? 'A pergunta cita um termo geral e esta norma trata de um termo específico dele (consultas/hierarquia.json)' : 'A pergunta cita o âmbito desta norma (consultas/ambitos.json)'}>
                           {n.via_termo_geral ? 'termo específico' : 'âmbito'}: {n.ambito_citado.join(', ')}
-                        </span>
-                      )}
-                      {!!n.peso_tags && (
-                        <span className="mr-1 mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title="Soma por tag: 4 se o assunto está na súmula ou na nota verde, 3 se a norma define o termo, 2 se tem a tag, 1 se é citada nos considerandos de norma do assunto">
-                          peso {n.peso_tags}: {Object.keys(n.tags_citadas ?? {}).join(', ')}
                         </span>
                       )}
                       {n.por_palavra?.na_sumula && (
@@ -464,59 +447,10 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
                       )}
                       {ementa && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-muted-foreground">{ementa}</span>}
                     </button>
-                    {n.dispositivos.length > 0 && (
-                      <ul className="ml-3 border-l border-primary/30">
-                        {n.dispositivos.map((x) => (
-                          <li key={x.link}>
-                            <button
-                              onClick={() => abrir(x.legislacao_slug, x.dispositivo_id_html ?? '')}
-                              className={`block w-full px-2 py-1 text-left transition-colors ${ativoEm(x) ? 'bg-accent' : 'hover:bg-muted'}`}
-                            >
-                              <span className="flex flex-wrap items-center gap-1.5 text-xs">
-                                <span className="font-medium text-primary"><RotuloDispositivo rotulo={x.dispositivo_rotulo} /></span>
-                                <span className="text-[10px] tabular-nums text-muted-foreground" title="Semelhança de sentido entre a pergunta e o dispositivo (0 a 1)">{x.nota.toFixed(2)}</span>
-                                {revogado(x)}
-                              </span>
-                              {x.dispositivo_texto && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-foreground/85">{x.dispositivo_texto}</span>}
-                            </button>
-                          </li>
-                        ))}
-                        {n.total_dispositivos > n.dispositivos.length && (
-                          <li className="px-2 py-0.5 text-[11px] text-muted-foreground">
-                            e mais {n.total_dispositivos - n.dispositivos.length} dispositivo{n.total_dispositivos - n.dispositivos.length === 1 ? '' : 's'} com sentido parecido
-                          </li>
-                        )}
-                      </ul>
-                    )}
                   </li>
                 )
               })}
             </ul>
-            {geraisVis.length > 0 && (
-              <section aria-label="Dispositivos em normas gerais" className="border-t border-dashed border-primary/40">
-                <p className="px-3 pt-2 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Dispositivos em normas gerais · {geraisVis.length}</p>
-                <ul className="divide-y divide-dashed">
-                  {geraisVis.map((x) => (
-                    <li key={x.link}>
-                      <button
-                        onClick={() => abrir(x.legislacao_slug, x.dispositivo_id_html ?? '')}
-                        className={`block w-full px-3 py-1.5 text-left transition-colors ${ativoEm(x) ? 'bg-accent' : 'hover:bg-muted'}`}
-                      >
-                        <span className="flex items-start justify-between gap-2">
-                          <span className="serif text-[12px] font-semibold leading-snug">{nomeDe(x.legislacao_slug) ?? x.legislacao_nome}{ambientalDe(x.legislacao_slug) && <Folhinha />}</span>
-                          <span className="shrink-0 text-[10px] tabular-nums text-muted-foreground" title="Semelhança de sentido entre a pergunta e o dispositivo (0 a 1)">{x.nota.toFixed(2)}</span>
-                        </span>
-                        <span className="flex flex-wrap items-center gap-1.5 text-xs">
-                          <span className="font-medium text-primary"><RotuloDispositivo rotulo={x.dispositivo_rotulo} /></span>
-                          {revogado(x)}
-                        </span>
-                        {x.dispositivo_texto && <span className="mt-0.5 line-clamp-2 block text-[12px] leading-snug text-foreground/85">{x.dispositivo_texto}</span>}
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            )}
           </section>
           )
         })()}

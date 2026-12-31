@@ -108,15 +108,12 @@ class BibliotecaUI(unittest.TestCase):
         if p.get('tipo') == ['caput']:
             itens = []
         if p.get('modo') == ['sentido']:
-            disps = [{**i, 'nota': 0.7, 'link': f"{i['legislacao_slug']}.html#{i['dispositivo_id_html']}"} for i in itens]
             normas = [{'legislacao_slug': itens[0]['legislacao_slug'], 'legislacao_nome': itens[0]['legislacao_nome'],
-                       'legislacao_ementa': 'Súmula da API.', 'nota': 0.812, 'link': f"{itens[0]['legislacao_slug']}.html",
+                       'legislacao_ementa': 'Súmula da API.', 'nota': 0.51, 'nota_unificada': 0.99, 'peso_tags': 9, 'tags_citadas': {'efluente': 9}, 'link': f"{itens[0]['legislacao_slug']}.html",
                        'ambito_citado': ['posto de combustivel'],
-                       'por_palavra': {'posicao': 1, 'ocorrencias': 4, 'na_sumula': True},
-                       'total_dispositivos': len(disps), 'dispositivos': disps[:3]}] if itens else []
-            gerais = [{**CF, 'nota': 0.671, 'link': f"{CF['legislacao_slug']}.html#{CF['dispositivo_id_html']}"}] if itens else []
-            route.fulfill(json={'modo': 'sentido', 'nota_minima': 0.65, 'nota_minima_norma': 0.65,
-                                'total': len(normas) + len(gerais), 'normas': normas, 'dispositivos_gerais': gerais,
+                       'por_palavra': {'posicao': 1, 'ocorrencias': 4, 'na_sumula': True}}] if itens else []
+            route.fulfill(json={'modo': 'sentido', 'corte_produto': 0.3,
+                                'total': len(normas), 'normas': normas,
                                 'sugestoes_pesquisa': ['efluentes'] if itens else []})
             return
         if q == 'falha':
@@ -314,25 +311,21 @@ class BibliotecaUI(unittest.TestCase):
         expect(self.res.locator('li').first).to_be_visible()
         self.painel.get_by_role('button', name='Por sentido', exact=True).click()
         sugestoes = self.res.get_by_role('region', name='Sugestões por sentido')
-        expect(sugestoes).to_contain_text('Sugestões por sentido · 2')
-        expect(sugestoes).to_contain_text('nota 0.81')  # nota da norma (súmula)
+        expect(sugestoes).to_contain_text('Sugestões por sentido · 1')
+        expect(sugestoes).to_contain_text('nota 0.99')  # nota unificada
+        expect(sugestoes).not_to_contain_text('nota 0.51')
+        expect(sugestoes).not_to_contain_text('peso')
+        expect(self.painel).to_contain_text('Na busca por sentido, a busca leva para termos de busca. Selecione para refinar a sua busca.')
         expect(sugestoes).to_contain_text('âmbito: posto de combustivel')
         expect(sugestoes).to_contain_text('palavra: 4 dispositivos')  # também achada pela busca por palavra
         expect(sugestoes).to_contain_text('termos na súmula')  # súmula pesa mais
-        # dispositivo de norma geral, em bloco próprio
-        gerais = sugestoes.get_by_role('region', name='Dispositivos em normas gerais')
-        expect(gerais).to_contain_text('Dispositivos em normas gerais · 1')
-        expect(gerais).to_contain_text('0.67')
-        expect(sugestoes).to_contain_text('e mais 1 dispositivo com sentido parecido')  # 4 dispositivos, 3 mostrados
+        expect(sugestoes.get_by_role('listitem')).to_have_count(1)  # só a norma, sem os artigos
         self.assertEqual(self.pedidos[-1]['modo'], ['sentido'])
         self.assertNotIn('agrupar', self.pedidos[-1])
         # a lista por norma da consulta simples não aparece junto
         expect(self.res.get_by_role('button', name='Ver os 4 dispositivos')).to_have_count(0)
         sugestoes.locator('li > button').first.click()  # a norma
         expect(self.page.locator('iframe')).to_have_attribute('title', re.compile(r'28/2026'))
-        dispositivo = sugestoes.locator('li li > button').first  # o dispositivo, abaixo dela
-        dispositivo.click()
-        expect(dispositivo).to_have_class(re.compile(r'\bbg-accent\b'))  # aberto nesse dispositivo
         # sugestão de pesquisa (termo relacionado): fora do resultado; o clique faz a nova busca
         termos = sugestoes.locator('[aria-label="Pesquisar também"]')
         expect(termos).to_contain_text('Pesquisar também:')

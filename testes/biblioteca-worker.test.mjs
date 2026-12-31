@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
-import worker, { construirConsultaSimples, faixaDaNorma, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, tagsCitadas, pesosDaPergunta, citacoesDaPergunta, termosParaEspecificar, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar, cargaCompleta } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, faixaDaNorma, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, tagsCitadas, pesosDaPergunta, notaUnificada, citacoesDaPergunta, termosParaEspecificar, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar, cargaCompleta } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -298,78 +298,56 @@ function ambienteSentido({ matches = [], normasHits = [], linhas = [], normas = 
 }
 const SQL_NORMAS = /FROM legislacoes l\s+WHERE \(l\.id IN/;
 
-test('busca por sentido agrupa por norma e ordena pela nota da norma', async () => {
+test('busca por sentido devolve só normas: não lê nem mostra dispositivos (Leo, 31/12/2026)', async () => {
   const chamadas = {};
   const env = ambienteSentido({
     chamadas,
-    // dispositivos: o 20 (norma 2, mineração) tem nota um pouco maior que o 10 (norma 1, indústria)
-    matches: [{ id: '20', score: NOTA_MINIMA + 0.04 }, { id: '10', score: NOTA_MINIMA + 0.03 }, { id: '11', score: NOTA_MINIMA + 0.01 }, { id: '30', score: NOTA_MINIMA - 0.01 }],
-    // normas: a súmula da norma 1 é a mais próxima; a 3 passa só pela súmula; a 4 não passa
-    normasHits: [{ id: '1', score: 0.84 }, { id: '3', score: 0.7 }, { id: '4', score: NOTA_MINIMA_NORMA - 0.1 }, { id: '2', score: 0.62 }],
-    linhas: [
-      { dispositivo_id: 10, legislacao_id: 1, legislacao_slug: 'in-industria', dispositivo_id_html: 'art4_cpt_inc8' },
-      { dispositivo_id: 11, legislacao_id: 1, legislacao_slug: 'in-industria', dispositivo_id_html: 'art4' },
-      { dispositivo_id: 20, legislacao_id: 2, legislacao_slug: 'in-mineracao', dispositivo_id_html: 'art4_cpt_inc7' },
-    ],
+    config: { normas: { lei: { uso: 'dispositivo', ambito: [] } }, sinonimos: {}, tags: { industria: { formas: ['industrial'], pesos: { 'in-industria': 6, 'in-mineracao': 2, lei: 2 }, sumula: ['in-industria'] } } },
+    matches: [{ id: '20', score: 0.9 }], // dispositivo muito próximo: não conta mais
+    normasHits: [{ id: '1', score: 0.84 }, { id: '3', score: 0.7 }, { id: '2', score: 0.62 }, { id: '4', score: 0.5 }],
+    linhas: [{ dispositivo_id: 20, legislacao_id: 3, legislacao_slug: 'res-geral', dispositivo_id_html: 'art4' }],
     normas: [
-      { id: 2, legislacao_slug: 'in-mineracao', legislacao_ementa: 'licenciamento de empreendimentos minerários' },
-      { id: 1, legislacao_slug: 'in-industria', legislacao_ementa: 'licenciamento de empreendimentos industriais' },
-      { id: 3, legislacao_slug: 'res-geral', legislacao_ementa: 'licenciamento ambiental' },
+      { id: 2, legislacao_slug: 'in-mineracao' }, { id: 1, legislacao_slug: 'in-industria' },
+      { id: 3, legislacao_slug: 'res-geral' }, { id: 4, legislacao_slug: 'lei' },
     ],
   });
-  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=licenciamento%20de%20atividades%20industriais'), env)).json();
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=licenciamento%20industrial'), env)).json();
   assert.equal(r.modo, 'sentido');
-  assert.equal(r.nota_minima, NOTA_MINIMA);
-  assert.equal(r.nota_minima_norma, NOTA_MINIMA_NORMA);
-  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.nota]), [['in-industria', 0.84], ['res-geral', 0.7], ['in-mineracao', 0.62]]);
-  const [industria, geral, mineracao] = r.normas;
-  assert.equal(industria.link, 'in-industria.html');
-  assert.equal(industria.total_dispositivos, 2);
-  assert.deepEqual(industria.dispositivos.map((d) => d.link), ['in-industria.html#art4_cpt_inc8', 'in-industria.html#art4']);
-  assert.deepEqual(geral.dispositivos, []); // entrou só pela súmula
-  assert.equal(mineracao.dispositivos.length, 1); // entrou só pelo dispositivo
-  assert.equal(chamadas.ai.length, 1); // um vetor só para os dois índices
+  // a res-geral só tem a nota de sentido: não entra; a lei geral (uso "dispositivo") entra como norma
+  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.nota]), [['in-industria', 0.84], ['in-mineracao', 0.62], ['lei', 0.5]]);
+  assert.equal(r.total, 3);
+  assert.equal(r.normas[0].link, 'in-industria.html');
+  assert.ok(!('dispositivos_gerais' in r) && r.normas.every((n) => !('dispositivos' in n) && !('total_dispositivos' in n)));
+  assert.equal(chamadas.query?.length ?? 0, 0); // o índice dos dispositivos nem é consultado
+  assert.equal(chamadas.ai.length, 1);
   assert.equal(chamadas.ai[0].modelo, '@cf/baai/bge-m3');
-  assert.deepEqual(chamadas.query[0], { topK: 50, returnValues: true, returnMetadata: 'none', filter: { revogado: 0 } });
   assert.deepEqual(chamadas.queryNormas[0], { topK: 50, returnValues: true, returnMetadata: 'none' });
-  assert.deepEqual(JSON.parse(chamadas.sql[0].args[0]), [20, 10, 11]); // o 30 ficou abaixo da nota e nem vai ao D1
-  assert.match(chamadas.sql[0].sql, /d\.revogado = 0/); // mesmos filtros das outras consultas
   const sqlNormas = chamadas.sql.find((c) => SQL_NORMAS.test(c.sql));
-  assert.deepEqual(JSON.parse(sqlNormas.args[0]).sort(), [1, 2, 3]); // a 4 não passou e nem vai ao D1
+  assert.deepEqual(JSON.parse(sqlNormas.args[0]).sort(), [1, 2, 3, 4]); // todas as do índice são candidatas
   assert.match(sqlNormas.sql, /situacao, 'vigente'\) <> 'revogada'/);
   assert.equal(chamadas.getByIds.length, 0); // todas as notas vieram do índice
 });
 
-test('norma que veio só por dispositivo, fora do topK das normas, recebe a nota exata pelo vetor guardado', async () => {
+test('norma fora do topK recebe a nota exata pelo vetor guardado; sem vetor, entra sem nota, depois das outras', async () => {
   const chamadas = {};
   const env = ambienteSentido({
     chamadas,
-    matches: [{ id: '7', score: NOTA_MINIMA + 0.02 }],
-    linhas: [{ dispositivo_id: 7, legislacao_id: 9, legislacao_slug: 'norma-x', dispositivo_id_html: 'art1' }],
-    normas: [{ id: 9, legislacao_slug: 'norma-x' }],
+    config: { normas: {}, sinonimos: {}, tags: { assunto: { formas: ['assunto'], pesos: { 'norma-x': 6, 'norma-y': 6 }, sumula: ['norma-x', 'norma-y'] } } },
+    normas: [{ id: 8, legislacao_slug: 'norma-y' }, { id: 9, legislacao_slug: 'norma-x' }],
     guardados: [{ id: '9', values: [1, 1, 0] }],
   });
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=assunto'), env)).json();
-  assert.deepEqual(chamadas.getByIds, [['9']]);
-  assert.equal(r.normas[0].nota, Math.round(1000 / Math.sqrt(2)) / 1000); // cosseno de [1,0,0] e [1,1,0]
+  assert.deepEqual(chamadas.getByIds, [['8', '9']]);
+  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.nota]), [['norma-x', Math.round(1000 / Math.sqrt(2)) / 1000], ['norma-y', null]]); // cosseno de [1,0,0] e [1,1,0]
 });
 
-test('norma ainda sem vetor entra pelo dispositivo, sem nota, depois das que têm nota', () => {
-  const normas = [{ id: 1, legislacao_slug: 'a' }, { id: 2, legislacao_slug: 'b' }];
-  const notas = new Map([[2, 0.7]]);
-  const disps = [{ legislacao_id: 1, nota: 0.9, link: 'a.html#art1' }];
-  assert.deepEqual(agruparPorNorma(normas, notas, disps).normas.map((n) => [n.legislacao_slug, n.nota]), [['b', 0.7], ['a', null]]);
-});
-
-test('busca por sentido sem nota suficiente volta vazia e não consulta o D1', async () => {
+test('busca por sentido sem nota suficiente volta vazia', async () => {
   const chamadas = {};
-  const env = ambienteSentido({ chamadas, matches: [{ id: '1', score: NOTA_MINIMA - 0.05 }], normasHits: [{ id: '1', score: NOTA_MINIMA_NORMA - 0.05 }] });
+  const env = ambienteSentido({ chamadas, normasHits: [{ id: '1', score: 0.6 }] });
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=assunto%20sem%20norma&ocultar_revogados=false'), env)).json();
   assert.equal(r.total, 0);
   assert.deepEqual(r.normas, []);
-  assert.equal(chamadas.sql.length, 2); // só a busca por palavra (súmula e dispositivos), que não achou nada
   assert.ok(chamadas.sql.some((c) => /dispositivos_fts MATCH/.test(c.sql)));
-  assert.equal(chamadas.query[0].filter, undefined); // revogados à mostra: sem filtro no Vectorize
 });
 
 test('busca por sentido vazia não gera vetor', async () => {
@@ -514,13 +492,7 @@ test('busca por sentido: norma geral vai para os dispositivos gerais e âmbito c
       },
       sinonimos: {},
     },
-    matches: [{ id: '20', score: 0.69 }, { id: '40', score: 0.68 }, { id: '41', score: 0.66 }],
     normasHits: [{ id: '2', score: 0.61 }],
-    linhas: [
-      { dispositivo_id: 20, legislacao_id: 2, legislacao_slug: 'in-mineracao', dispositivo_id_html: 'art4_cpt_inc7' },
-      { dispositivo_id: 40, legislacao_id: 4, legislacao_slug: 'pnrs', dispositivo_id_html: 'art20' },
-      { dispositivo_id: 41, legislacao_id: 4, legislacao_slug: 'pnrs', dispositivo_id_html: 'art21' },
-    ],
     normas: [
       { id: 2, legislacao_slug: 'in-mineracao' },
       { id: 4, legislacao_slug: 'pnrs' },
@@ -529,11 +501,8 @@ test('busca por sentido: norma geral vai para os dispositivos gerais e âmbito c
     guardados: [{ id: '1', values: [1, 1, 0] }, { id: '4', values: [0, 1, 0] }],
   });
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=licenciamento%20de%20atividades%20industriais'), env)).json();
-  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.ambito_citado]), [['in-industria', ['industrial']], ['in-mineracao', []]]);
+  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.ambito_citado]), [['in-industria', ['industrial']]]);
   assert.equal(r.normas[0].nota, Math.round(1000 / Math.sqrt(2)) / 1000); // nota exata pelo vetor guardado
-  assert.deepEqual(r.normas[0].dispositivos, []);
-  assert.deepEqual(r.dispositivos_gerais.map((d) => d.link), ['pnrs.html#art20', 'pnrs.html#art21']);
-  assert.equal(r.total, 4);
   const sqlNormas = chamadas.sql.find((c) => SQL_NORMAS.test(c.sql));
   assert.deepEqual(JSON.parse(sqlNormas.args[1]), ['in-industria']); // pedida pelo slug
 });
@@ -670,11 +639,11 @@ test('âmbito citado: a norma cuja expressão cobre mais palavras da pergunta ve
   }, sinonimos: {} });
   const normas = [{ id: 1, legislacao_slug: 'in-manancial' }, { id: 2, legislacao_slug: 'lei-loteamento' }];
   const notas = new Map([[1, 0.5], [2, 0.6]]);
-  const ordem = (q) => agruparPorNorma(normas, notas, [], cfg, ambitosCitados(q, cfg), q).normas.map((n) => n.legislacao_slug);
+  const ordem = (q) => agruparPorNorma(normas, notas, cfg, ambitosCitados(q, cfg), q).map((n) => n.legislacao_slug);
   assert.deepEqual(ordem('loteamento em manancial'), ['in-manancial', 'lei-loteamento']); // cobre 2 palavras contra 1
   assert.deepEqual(ordem('loteamento'), ['lei-loteamento']); // só a de loteamento é citada
   assert.deepEqual(ordem('desmembramento ou loteamento'), ['lei-loteamento']);
-  assert.equal('_cobertura' in agruparPorNorma(normas, notas, [], cfg, ambitosCitados('loteamento', cfg)).normas[0], false);
+  assert.equal('_cobertura' in agruparPorNorma(normas, notas, cfg, ambitosCitados('loteamento', cfg))[0], false);
 });
 
 test('primeiros lugares por tipo: decreto regulamentador, IN e lei; depois a pontuação', () => {
@@ -733,7 +702,7 @@ test('termo geral desce para os específicos, abaixo do próprio termo geral; ir
   assert.deepEqual([...c.diretos.keys()], ['in-agricola']);
   assert.deepEqual([...c.descida.keys()].sort(), ['in-agrotoxico', 'lei-fertilizante']);
   const normas = [{ id: 1, legislacao_slug: 'in-agrotoxico' }, { id: 2, legislacao_slug: 'in-agricola' }, { id: 3, legislacao_slug: 'lei-fertilizante' }];
-  const r = agruparPorNorma(normas, new Map([[1, 0.9], [2, 0.5], [3, 0.8]]), [], cfg, c.diretos, 'insumo agricola', c.descida).normas;
+  const r = agruparPorNorma(normas, new Map([[1, 0.9], [2, 0.5], [3, 0.8]]), cfg, c.diretos, 'insumo agricola', c.descida);
   assert.deepEqual(r.map((n) => [n.legislacao_slug, n.via_termo_geral]), [['in-agricola', false], ['in-agrotoxico', true], ['lei-fertilizante', true]]);
   const especifico = citacoesDaPergunta('agrotoxico', cfg);
   assert.deepEqual([...especifico.diretos.keys(), ...especifico.descida.keys()], ['in-agrotoxico']); // nem fertilizante, nem o termo geral
@@ -762,10 +731,9 @@ test('busca híbrida: a busca por palavra traz normas que o sentido não achou e
     normas: [{ id: 1, legislacao_slug: 'norma-a' }, { id: 2, legislacao_slug: 'norma-b' }, { id: 3, legislacao_slug: 'norma-sumidouro' }],
   });
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=sumidouro'), env)).json();
-  // norma-b está nas duas listas (2º no sentido, 2º na palavra) e passa à frente da norma-a (1º só no sentido)
-  assert.deepEqual(r.normas.map((n) => n.legislacao_slug), ['norma-b', 'norma-a', 'norma-sumidouro']);
+  // norma-b está nas duas listas (2º no sentido, 2º na palavra) e passa à frente; a norma-a, só com a nota de sentido, não entra
+  assert.deepEqual(r.normas.map((n) => n.legislacao_slug), ['norma-b', 'norma-sumidouro']);
   assert.deepEqual(r.normas.find((n) => n.legislacao_slug === 'norma-sumidouro').por_palavra, { posicao: 1, ocorrencias: 4, na_sumula: false });
-  assert.equal(r.normas.find((n) => n.legislacao_slug === 'norma-a').por_palavra, null);
   const fts = chamadas.sql.find((c) => /dispositivos_fts MATCH/.test(c.sql));
   assert.equal(fts.args[0], 'sumidouro OR sumidouros'); // a mesma expressão da consulta simples
 });
@@ -1017,11 +985,14 @@ test('pesos das tags ordenam a busca por sentido e trazem quem trata do assunto 
   const env = ambienteSentido({
     chamadas,
     config: cfgPesos({ lei12305: { uso: 'dispositivo', ambito: [] } }),
-    normasHits: [{ id: '3', score: 0.8 }, { id: '4', score: 0.7 }],
+    normasHits: [{ id: '3', score: 0.8 }, { id: '4', score: 0.7 }, { id: '1', score: 0.5 }, { id: '2', score: 0.45 }],
     normas: [{ id: 3, legislacao_slug: 'in65' }, { id: 4, legislacao_slug: 'outra' }, { id: 2, legislacao_slug: 'lei12305' }, { id: 1, legislacao_slug: 'conama420' }],
   });
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=area%20contaminada'), env)).json();
-  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.peso_tags]), [['conama420', 7], ['lei12305', 5], ['in65', 2], ['outra', 0]]);
+  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.peso_tags]), [['conama420', 7], ['lei12305', 5], ['in65', 2]]);
+  // corte p·x >= 0,3 (Leo, 31/12/2026): a in65 (1,6) fica; a 'outra' (sem peso, 0) não aparece
+  assert.equal(r.corte_produto, 0.3);
+  assert.equal(r.total, 3);
   assert.deepEqual(r.normas[0].tags_citadas, { 'area-contaminada': 7 });
   // só a soma de 3 ou mais (súmula, nota verde ou definição) põe a norma no resultado
   assert.deepEqual(JSON.parse(chamadas.sql.find((c) => SQL_NORMAS.test(c.sql)).args[1]).sort(), ['conama420', 'lei12305']);
@@ -1040,7 +1011,7 @@ test('pesos das tags: a tag específica vence a geral contida nela; a ampla não
   assert.deepEqual([...pesosDaPergunta('efluente industrial', cfg).keys()], ['conama520']); // a ampla nem conta
   const so = pesosDaPergunta('atividade industrial', cfg);
   assert.deepEqual(so.get('lei'), { soma: 4, tags: { industria: 4 }, ampla: true }); // ordena, mas não entra
-  assert.deepEqual(agruparPorNorma([{ id: 1, legislacao_slug: 'lei' }], new Map(), [], cfg, new Map(), 'atividade industrial', new Map(), { pesos: so }).normas, []);
+  assert.deepEqual(agruparPorNorma([{ id: 1, legislacao_slug: 'lei' }], new Map(), cfg, new Map(), 'atividade industrial', new Map(), { pesos: so }), []);
 });
 
 test('súmula com o assunto vale como âmbito citado; quem cobre mais palavras digitadas continua antes', () => {
@@ -1048,7 +1019,7 @@ test('súmula com o assunto vale como âmbito citado; quem cobre mais palavras d
     normas: { portaria: { uso: 'norma', ambito: ['efluente'] }, in29: { uso: 'norma', ambito: ['loteamento manancial'] }, lei: { uso: 'dispositivo', ambito: [] } },
     tags: { efluente: { formas: ['efluente'], pesos: { conama520: 9, lei: 5 }, sumula: ['conama520'] }, manancial: { formas: ['manancial'], pesos: { decreto: 9, in29: 2 }, sumula: ['decreto'] } },
   });
-  const ordem = (q, ...slugs) => agruparPorNorma(slugs.map((s, id) => ({ id, legislacao_slug: s })), new Map(), [], cfg, ambitosCitados(q, cfg), q, new Map(), { pesos: pesosDaPergunta(q, cfg) }).normas.map((n) => n.legislacao_slug);
+  const ordem = (q, ...slugs) => agruparPorNorma(slugs.map((s, id) => ({ id, legislacao_slug: s })), new Map(), cfg, ambitosCitados(q, cfg), q, new Map(), { pesos: pesosDaPergunta(q, cfg) }).map((n) => n.legislacao_slug);
   assert.deepEqual(ordem('efluente', 'lei', 'portaria', 'conama520'), ['conama520', 'portaria', 'lei']);
   assert.deepEqual(ordem('loteamento em manancial', 'decreto', 'in29'), ['in29', 'decreto']); // regra 3
 });
@@ -1062,4 +1033,56 @@ test('primeiros lugares por tipo não promovem norma de peso muito menor', () =>
   assert.deepEqual(ordem(item('res', 10, true), item('lei', 5, false)), ['res', 'lei']);
   // sem norma que trate do assunto pela súmula, vale a regra 4 como antes
   assert.deepEqual(ordem(item('in1', 6, false), item('lei', 2, false)), ['lei', 'in1']);
+});
+
+test('nota unificada (Leo, 31/12/2026): n(x, p) = 2 / (1 + exp(-p x / 2)) - 1', () => {
+  assert.equal(notaUnificada(0.51, 9), 2 / (1 + Math.exp(-9 * 0.51 / 2)) - 1);
+  assert.equal(notaUnificada(0.8, 0), 0); // sem peso
+  assert.equal(notaUnificada(null, 9), 0); // norma ainda sem vetor: x = 0
+});
+
+test('a nota unificada ordena as normas de mesmo grupo e vem na resposta', () => {
+  const cfg = prepararConfig({ tags: { efluente: { formas: ['efluente'], pesos: { a: 6, b: 5, c: 4 }, sumula: ['a', 'b', 'c'] } } });
+  const normas = ['a', 'b', 'c'].map((s, id) => ({ id, legislacao_slug: s }));
+  const r = agruparPorNorma(normas, new Map([[0, 0.4], [1, 0.6], [2, 0.5]]), cfg, new Map(), 'efluente', new Map(), { pesos: pesosDaPergunta('efluente', cfg), rrf: new Map() });
+  assert.deepEqual(r.map((n) => [n.legislacao_slug, n.nota, n.nota_unificada]), [['b', 0.6, 0.635], ['a', 0.4, 0.537], ['c', 0.5, 0.462]]);
+});
+
+test('corte p·x >= 0,3: sai a norma sem peso ou de produto menor; a de âmbito citado (peso 2) fica (Leo, 31/12/2026)', () => {
+  const cfg = prepararConfig({
+    normas: { rdc: { uso: 'norma', ambito: ['clinica'] }, a: { uso: 'norma', ambito: ['efluente'] } },
+    tags: { efluente: { formas: ['efluente'], pesos: { a: 6 }, sumula: ['a'] } },
+  });
+  const ver = (q, c = cfg) => agruparPorNorma(['a', 'rdc', 'x'].map((s, id) => ({ id, legislacao_slug: s })), new Map([[0, 0.5], [1, 0.5], [2, 0.9]]), c, ambitosCitados(q, c), q, new Map(), { pesos: pesosDaPergunta(q, c) }).map((n) => [n.legislacao_slug, n.peso_tags, n.nota_unificada]);
+  assert.deepEqual(ver('clinica'), [['rdc', 2, 0.245]]); // x passa da nota de sentido, mas não tem peso
+  assert.deepEqual(ver('efluente'), [['a', 6, 0.635]]); // o âmbito não soma a quem já tem peso
+  assert.deepEqual(ver('assunto sem tag'), []);
+  // o limite: 1 × 0,3 fica (menor que 0,3 é que sai); 1 × 0,29 sai
+  const um = prepararConfig({ tags: { efluente: { formas: ['efluente'], pesos: { a: 1, b: 1 }, sumula: [] } } });
+  const hibrida = { pesos: pesosDaPergunta('efluente', um), palavra: new Map([[0, { posicao: 1, ocorrencias: 1 }], [1, { posicao: 2, ocorrencias: 1 }]]) };
+  assert.deepEqual(agruparPorNorma(['a', 'b'].map((s, id) => ({ id, legislacao_slug: s })), new Map([[0, 0.3], [1, 0.29]]), um, new Map(), 'efluente', new Map(), hibrida).map((n) => n.legislacao_slug), ['a']);
+});
+
+test('os vetores das normas são pedidos em lotes de 20 (limite do Vectorize)', async () => {
+  const chamadas = {};
+  const slugs = Array.from({ length: 30 }, (_, i) => `n${i}`);
+  const env = ambienteSentido({
+    chamadas,
+    config: { normas: {}, sinonimos: {}, tags: { efluente: { formas: ['efluente'], pesos: Object.fromEntries(slugs.map((s) => [s, 6])), sumula: slugs } } },
+    normas: slugs.map((s, i) => ({ id: i + 1, legislacao_slug: s })),
+    guardados: slugs.map((s, i) => ({ id: String(i + 1), values: [1, 0, 0] })),
+  });
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=efluente'), env)).json();
+  assert.deepEqual(chamadas.getByIds.map((l) => l.length), [20, 10]);
+  assert.ok(r.normas.every((n) => n.nota === 1));
+});
+
+test('sem o corte de 0,65: norma de peso baixo e nota de sentido abaixo dele entra pelo produto p·x (Leo, 31/12/2026)', async () => {
+  const env = ambienteSentido({
+    config: { normas: {}, sinonimos: {}, tags: { efluente: { formas: ['efluente'], pesos: { conama393: 2, leiGeral: 1 }, sumula: [] } } },
+    normasHits: [{ id: '1', score: 0.45 }, { id: '2', score: 0.29 }, { id: '3', score: 0.64 }],
+    normas: [{ id: 1, legislacao_slug: 'conama393' }, { id: 2, legislacao_slug: 'leiGeral' }, { id: 3, legislacao_slug: 'semPeso' }],
+  });
+  const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=efluente'), env)).json();
+  assert.deepEqual(r.normas.map((n) => [n.legislacao_slug, n.peso_tags, n.nota]), [['conama393', 2, 0.45]]);
 });
