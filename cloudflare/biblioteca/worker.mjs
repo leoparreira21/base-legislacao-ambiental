@@ -347,11 +347,10 @@ async function buscarNaNorma(env, expressao, filtros, slug, offset = 0) {
 //   Texto: identificação da norma + estrutura (título, capítulo...) + rótulo + texto.
 // - legislacao-normas (VECTORIZE_NORMAS): um vetor por norma, id = legislacoes.id.
 //   Texto: nome + súmula (ementa). É o que diz do que a norma trata como um todo.
-// O resultado é uma lista de NORMAS, ordenada pela nota da norma (semelhança da pergunta
-// com nome + súmula); abaixo de cada uma, os dispositivos dela que passaram da nota.
+// O resultado é só uma lista de NORMAS, pela nota unificada (os dispositivos saíram em 31/12/2026, por
+// decisão de Leo, até serem reconstruídos; o índice deles continua mantido pelo cron).
 // Os resultados são SUGESTÕES: uma norma entra pelo produto peso × nota de sentido (CORTE_PRODUTO);
-// um dispositivo, se passar de NOTA_MINIMA (similaridade de cosseno). Os cortes
-// são fixos; se nada passar delas, a lista volta vazia (é uma lacuna) e nunca se afrouxa
+// o corte é fixo; se nada passar dele, a lista volta vazia (é uma lacuna) e nunca se afrouxa
 // a nota para preencher a lista.
 // Rodada "normal" do cron: minutos múltiplos de 10 (as outras só rodam durante a carga)
 export const deveSincronizar = (horario) => new Date(horario).getUTCMinutes() % 10 === 0;
@@ -362,7 +361,8 @@ export const MODELO_EMBEDDING = '@cf/baai/bge-m3';
 // 0,60 já trazia ruído (terminal portuário para "posto de gasolina") e 0,55, um artigo da CLT.
 // Decisão de Leo: manter 0,65 (precisão acima de volume).
 export const NOTA_MINIMA = 0.65;
-// Vale só para os dispositivos. A norma não tem mais nota de sentido mínima (Leo, 31/12/2026).
+// Vale só para os dispositivos do diagnóstico (/api/sentido-diagnostico): a busca devolve só normas, e
+// a norma não tem mais nota de sentido mínima (Leo, 31/12/2026).
 const TOPK_SENTIDO = 50;               // dispositivos lidos do índice (máximo do Vectorize com returnValues)
 const TOPK_NORMAS = 50;                // normas lidas do índice
 // Busca híbrida (Leo, 05/12/2026): a busca por palavra (FTS5, todos os termos, como a consulta
@@ -388,8 +388,6 @@ const PESO_AMBITO = 2;
 export const CORTE_PRODUTO = 0.3;
 const MAX_IDS_VECTORIZE = 20; // limite do getByIds: com 21 ids o Vectorize recusa o pedido
 const MAX_NORMAS_SENTIDO = 20;         // normas devolvidas
-const MAX_DISPOSITIVOS_POR_NORMA = 3;  // dispositivos mostrados abaixo de cada norma
-const MAX_DISPOSITIVOS_GERAIS = 10;    // dispositivos de normas gerais (uso "dispositivo")
 const MAX_CARACTERES_INDEXADOS = 8000; // bge-m3 foi treinado até ~8 mil tokens; 28 dispositivos passam disso
 const LOTE_EMBEDDING = 50;             // textos por chamada ao Workers AI
 // O limite de 60 mil tokens do bge-m3 vale para a chamada inteira, e o modelo conta cada
@@ -978,45 +976,31 @@ export function primeirosPorTipo(lista, cfg = prepararConfig()) {
   return [...cabeca, ...topo.filter((x) => !usados.has(x)), ...resto];
 }
 
-// Monta a resposta a partir das normas candidatas e dos dispositivos que passaram da nota.
-// - Norma de uso "dispositivo" (normas gerais): não vira linha; os dispositivos dela vão
-//   para `dispositivos_gerais`, em ordem de nota.
-// - As demais viram linha se o âmbito delas foi citado na pergunta, se a nota da norma
-//   (peso das tags) existe, se a busca por palavra a achou ou se têm dispositivo acima de NOTA_MINIMA. Ordem: âmbito
-//   citado primeiro (entre elas, a que cobre mais palavras da pergunta); depois a nota da
-//   norma (sem nota, ainda sem vetor, no fim); no empate, o melhor dispositivo.
+// Monta a lista de normas a partir das candidatas. Só normas: os dispositivos saíram do resultado
+// (Leo, 31/12/2026), e por isso a norma geral (uso "dispositivo"), que só aparecia pelos dispositivos
+// dela, passa a virar linha como as outras. Entra a norma com peso de tag, âmbito citado ou achada pela
+// busca por palavra, se p·x chegar a CORTE_PRODUTO. Ordem: âmbito citado primeiro (entre elas, a que
+// cobre mais palavras da pergunta); depois a nota unificada.
 // hibrida: { rrf: Map id → pontos da fusão, palavra: Map id → { posicao, ocorrencias } (só as que entram) }
-export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararConfig(), citados = new Map(), q = '', descida = new Map(), hibrida = null) {
+export function agruparPorNorma(normas, notaNorma, cfg = prepararConfig(), citados = new Map(), q = '', descida = new Map(), hibrida = null) {
   // Cobertura: quantas palavras digitadas as expressões citadas explicam. Uma palavra que veio de
   // equivalência ou de termo geral conta pela palavra digitada que a trouxe (o conceito, não o sinônimo).
   const analise = analisarPergunta(q, cfg);
   const cobertura = (exprs) => (q ? coberturaDaPergunta(exprs, analise) : new Set(exprs.flatMap(radicais)).size);
-  const porNorma = new Map();
-  for (const d of dispositivos) {
-    if (!porNorma.has(d.legislacao_id)) porNorma.set(d.legislacao_id, []);
-    porNorma.get(d.legislacao_id).push(d);
-  }
   const lista = [];
-  const gerais = [];
   for (const n of normas) {
     const nota = notaNorma.has(n.id) ? arredondar(notaNorma.get(n.id)) : null;
-    const disps = (porNorma.get(n.id) ?? []).sort((a, b) => b.nota - a.nota);
     const uso = cfg.usoDe(n.legislacao_slug);
     const peso = hibrida?.pesos?.get(n.legislacao_slug) ?? null;
-    const pelasTags = !peso?.ampla && (peso?.soma ?? 0) >= PESO_MINIMO_TAGS; // vale também para a norma geral
-    if (uso === 'dispositivo' && !pelasTags) { gerais.push(...disps); continue; }
     const direto = citados.get(n.legislacao_slug) ?? [];
     const ambito = direto.length ? direto : (descida.get(n.legislacao_slug) ?? []);
     const soma = peso?.soma || (ambito.length ? PESO_AMBITO : 0);
     // Corte pelo produto p·x (Leo, 31/12/2026). Norma ainda sem vetor não tem nota: só sai se também não tiver peso.
-    if (cfg.tags?.length && (!soma || (nota !== null && soma * nota < CORTE_PRODUTO))) {
-      if (uso === 'dispositivo') gerais.push(...disps); // os dispositivos da norma geral seguem a nota deles
-      continue;
-    }
+    if (cfg.tags?.length && (!soma || (nota !== null && soma * nota < CORTE_PRODUTO))) continue;
     const doAssunto = peso?.expressoes ?? [];
     const nivel = direto.length || doAssunto.length ? 2 : ambito.length ? 1 : 0; // 2: termo digitado ou equivalente; 1: termo específico de um termo geral digitado
     const palavra = hibrida?.palavra?.get(n.id) ?? null;
-    if (!ambito.length && !disps.length && !palavra && (!peso?.soma || peso.ampla)) continue; // só a nota de sentido, ou só tag ampla, não traz norma
+    if (!ambito.length && !palavra && (!peso?.soma || peso.ampla)) continue; // só a nota de sentido, ou só tag ampla, não traz norma
     const { id, ...campos } = n;
     lista.push({
       ...campos,
@@ -1033,8 +1017,6 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
       _assunto: doAssunto.length > 0,
       _cobertura: cobertura(nivel === 2 ? [...direto, ...doAssunto] : ambito),
       link: `${n.legislacao_slug}.html`,
-      total_dispositivos: disps.length,
-      dispositivos: disps.slice(0, MAX_DISPOSITIVOS_POR_NORMA),
     });
   }
   // Entre as de âmbito citado, vem antes a que cobre mais palavras da pergunta com as expressões
@@ -1047,9 +1029,9 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
     || b._cobertura - a._cobertura
     || notaUnificada(b.nota, b.peso_tags) - notaUnificada(a.nota, a.peso_tags)
     || b.peso_tags - a.peso_tags
-    || chave(b) - chave(a) || (b.dispositivos[0]?.nota ?? 0) - (a.dispositivos[0]?.nota ?? 0));
+    || chave(b) - chave(a));
   const ordenada = primeirosPorTipo(lista, cfg);
-  return { normas: ordenada.map(({ _cobertura, _nivel, _rrf, _assunto, ...x }) => x), dispositivos_gerais: gerais.sort((a, b) => b.nota - a.nota) };
+  return ordenada.map(({ _cobertura, _nivel, _rrf, _assunto, ...x }) => x);
 }
 
 // Notas das normas para a pergunta: as do índice e, para as que ficaram fora do topK
@@ -1111,25 +1093,21 @@ export async function fusaoHibrida(env, q, filtros, hitsNormas) {
 export async function buscarPorSentido(env, q, filtros) {
   const [cfg, vetor] = await Promise.all([lerConfigSentido(env), vetorDaPergunta(env, q)]);
   const { diretos: citados, descida, sugestoes } = citacoesDaPergunta(q, cfg);
-  const [hitsNormas, hitsDisp] = await Promise.all([notasDeNormas(env, vetor), notasPorSentido(env, vetor, filtros)]);
-  const dispositivos = await dispositivosPorId(env, hitsDisp.filter((n) => n.nota >= NOTA_MINIMA), filtros);
+  const hitsNormas = await notasDeNormas(env, vetor);
   const hibrida = await fusaoHibrida(env, q, filtros, hitsNormas);
   hibrida.pesos = pesosDaPergunta(q, cfg);
   const porTags = [...hibrida.pesos].filter(([, p]) => !p.ampla && p.soma >= PESO_MINIMO_TAGS)
     .sort((a, b) => b[1].soma - a[1].soma).slice(0, 2 * MAX_NORMAS_SENTIDO).map(([slug]) => slug);
   const ids = [...new Set([
     ...hitsNormas.map((h) => h.id),
-    ...dispositivos.map((d) => d.legislacao_id),
     ...hibrida.palavra.keys(),
   ])];
   const normas = await normasPorId(env, ids, filtros, [...new Set([...citados.keys(), ...descida.keys(), ...porTags])]);
   const notaNorma = await notasDasNormas(env, vetor, hitsNormas, normas.map((n) => n.id));
-  const r = agruparPorNorma(normas, notaNorma, dispositivos, cfg, citados, q, descida, hibrida);
-  const lista = r.normas.slice(0, MAX_NORMAS_SENTIDO);
-  const gerais = r.dispositivos_gerais.slice(0, MAX_DISPOSITIVOS_GERAIS);
+  const lista = agruparPorNorma(normas, notaNorma, cfg, citados, q, descida, hibrida).slice(0, MAX_NORMAS_SENTIDO);
   return {
-    nota_minima: NOTA_MINIMA, corte_produto: CORTE_PRODUTO,
-    total: lista.length + gerais.length, normas: lista, dispositivos_gerais: gerais,
+    corte_produto: CORTE_PRODUTO,
+    total: lista.length, normas: lista,
     sugestoes_pesquisa: sugestoes, // termo geral, irmãos e relacionados: só sugestão, fora do resultado
   };
 }
@@ -1662,7 +1640,7 @@ async function api(request, env, url, ctx) {
       consulta: {
         simples: 'Termos separados por espaço. Acentos e palavras vazias (de, para, com...) são removidos e todos os termos restantes, no singular ou no plural, precisam aparecer no dispositivo. A expressão inteira e os termos próximos vêm primeiro.',
         avancado: 'Expressão FTS5 livre: AND, OR, NOT, NEAR(a b, N), "frase", prefixo*, parênteses.',
-        sentido: `Sugestões por semelhança de sentido (vetores bge-m3). normas: uma linha por norma de tema definido (uso "norma" ou "ambos"), com âmbito citado na pergunta primeiro e depois pela nota unificada (nota de sentido + peso das tags), e os dispositivos dela abaixo; só entra norma com peso_tags × nota >= ${CORTE_PRODUTO}. dispositivos_gerais: dispositivos de normas gerais (uso "dispositivo") com nota >= ${NOTA_MINIMA}. lacuna=0 não grava a busca vazia nas lacunas.`,
+        sentido: `Sugestões por semelhança de sentido (vetores bge-m3). normas: uma linha por norma, com âmbito citado na pergunta primeiro e depois pela nota unificada (nota de sentido + peso das tags); só entra norma com peso_tags × nota >= ${CORTE_PRODUTO}. Não devolve dispositivos. lacuna=0 não grava a busca vazia nas lacunas.`,
       },
       endpoints: {
         'GET /api/buscar?q=termos': 'Consulta (params: modo=simples|avancado|sentido, tipo_norma, esfera, ano, tipo, ocultar_revogados, limit, agrupar=norma, slug, offset)',
