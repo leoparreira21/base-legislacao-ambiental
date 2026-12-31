@@ -29,8 +29,7 @@ type NormaSentido = {
   legislacao_nome: string
   legislacao_ementa: string | null
   nota: number | null
-  peso_tags?: number // soma dos pesos das tags citadas na pergunta (consultas/regras-busca.md, regra 15)
-  tags_citadas?: Record<string, number>
+  nota_unificada?: number | null // a mostrada: 1 / (1 + exp(-peso das tags × nota)) (consultas/regras-busca.md, regra 15)
   ambito_citado?: string[] // expressões do âmbito da norma citadas na pergunta
   via_termo_geral?: boolean // citada por um termo específico do termo geral digitado (hierarquia.json)
   por_palavra?: { posicao: number | null; ocorrencias: number; na_sumula?: boolean } | null // também achada pela busca por palavra (híbrida)
@@ -85,10 +84,7 @@ const AJUDA: Record<ModoFaixa, ReactNode> = {
     elas (palavras como “de” e “para” são ignoradas); os que trazem a expressão inteira vêm primeiro.</>,
   avancado: <>Combine com <code>AND</code>, <code>OR</code>, <code>NOT</code> (em maiúsculas), <code>NEAR(a b, 10)</code>{' '}
     para palavras próximas, aspas para expressão exata, <code>*</code> para prefixo (<code>resid*</code>) e parênteses.</>,
-  sentido: <>Escreva a pergunta ou o assunto com suas palavras. Aparecem as normas do tema, mesmo sem as mesmas
-    palavras (primeiro as que têm o âmbito citado na pergunta, depois pela nota da súmula), com os dispositivos mais
-    próximos abaixo; das normas gerais, como as políticas nacionais e estaduais, aparecem só os dispositivos. Só entra
-    o que passa de uma nota mínima fixa. Confira sempre o texto.</>,
+  sentido: <>Na busca por sentido, a busca leva para termos de busca. Selecione para refinar a sua busca.</>,
 }
 
 export async function apiDisponivel(): Promise<boolean> {
@@ -436,20 +432,15 @@ export default function ConsultaSQL({ esferaDe, nomeDe, ementaDe, ambientalDe, p
                     >
                       <span className="flex items-start justify-between gap-2">
                         <span className="serif text-[13px] font-semibold leading-snug">{nomeDe(n.legislacao_slug) ?? n.legislacao_nome}{ambientalDe(n.legislacao_slug) && <Folhinha />}</span>
-                        {n.nota !== null && (
-                          <span className="shrink-0 rounded-full border border-primary/40 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-primary" title="Semelhança de sentido entre a pergunta e o nome + súmula da norma (0 a 1)">
-                            nota {n.nota.toFixed(2)}
+                        {n.nota_unificada != null && (
+                          <span className="shrink-0 rounded-full border border-primary/40 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-primary" title="Junta a semelhança de sentido com a pergunta e o peso do assunto na norma (0 a 1)">
+                            nota {n.nota_unificada.toFixed(2)}
                           </span>
                         )}
                       </span>
                       {!!n.ambito_citado?.length && (
                         <span className="mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title={n.via_termo_geral ? 'A pergunta cita um termo geral e esta norma trata de um termo específico dele (consultas/hierarquia.json)' : 'A pergunta cita o âmbito desta norma (consultas/ambitos.json)'}>
                           {n.via_termo_geral ? 'termo específico' : 'âmbito'}: {n.ambito_citado.join(', ')}
-                        </span>
-                      )}
-                      {!!n.peso_tags && (
-                        <span className="mr-1 mt-0.5 inline-block rounded bg-primary/10 px-1.5 text-[10px] font-semibold text-primary" title="Soma por tag: 4 se o assunto está na súmula ou na nota verde, 3 se a norma define o termo, 2 se tem a tag, 1 se é citada nos considerandos de norma do assunto">
-                          peso {n.peso_tags}: {Object.keys(n.tags_citadas ?? {}).join(', ')}
                         </span>
                       )}
                       {n.por_palavra?.na_sumula && (

@@ -110,7 +110,7 @@ class BibliotecaUI(unittest.TestCase):
         if p.get('modo') == ['sentido']:
             disps = [{**i, 'nota': 0.7, 'link': f"{i['legislacao_slug']}.html#{i['dispositivo_id_html']}"} for i in itens]
             normas = [{'legislacao_slug': itens[0]['legislacao_slug'], 'legislacao_nome': itens[0]['legislacao_nome'],
-                       'legislacao_ementa': 'Súmula da API.', 'nota': 0.812, 'link': f"{itens[0]['legislacao_slug']}.html",
+                       'legislacao_ementa': 'Súmula da API.', 'nota': 0.51, 'nota_unificada': 0.99, 'peso_tags': 9, 'tags_citadas': {'efluente': 9}, 'link': f"{itens[0]['legislacao_slug']}.html",
                        'ambito_citado': ['posto de combustivel'],
                        'por_palavra': {'posicao': 1, 'ocorrencias': 4, 'na_sumula': True},
                        'total_dispositivos': len(disps), 'dispositivos': disps[:3]}] if itens else []
@@ -315,7 +315,10 @@ class BibliotecaUI(unittest.TestCase):
         self.painel.get_by_role('button', name='Por sentido', exact=True).click()
         sugestoes = self.res.get_by_role('region', name='Sugestões por sentido')
         expect(sugestoes).to_contain_text('Sugestões por sentido · 2')
-        expect(sugestoes).to_contain_text('nota 0.81')  # nota da norma (súmula)
+        expect(sugestoes).to_contain_text('nota 0.99')  # nota unificada
+        expect(sugestoes).not_to_contain_text('nota 0.51')
+        expect(sugestoes).not_to_contain_text('peso')
+        expect(self.painel).to_contain_text('Na busca por sentido, a busca leva para termos de busca. Selecione para refinar a sua busca.')
         expect(sugestoes).to_contain_text('âmbito: posto de combustivel')
         expect(sugestoes).to_contain_text('palavra: 4 dispositivos')  # também achada pela busca por palavra
         expect(sugestoes).to_contain_text('termos na súmula')  # súmula pesa mais

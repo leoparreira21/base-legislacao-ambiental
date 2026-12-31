@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
-import worker, { construirConsultaSimples, faixaDaNorma, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, tagsCitadas, pesosDaPergunta, citacoesDaPergunta, termosParaEspecificar, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar, cargaCompleta } from '../cloudflare/biblioteca/worker.mjs';
+import worker, { construirConsultaSimples, faixaDaNorma, NOTA_MINIMA, NOTA_MINIMA_NORMA, textoIndexado, textoNorma, cosseno, agruparPorNorma, primeirosPorTipo, prepararConfig, ambitosCitados, tagsCitadas, pesosDaPergunta, notaUnificada, citacoesDaPergunta, termosParaEspecificar, sortearTermos, quantizar, desquantizar, sincronizarVetores, montarLotes, deveSincronizar, cargaCompleta } from '../cloudflare/biblioteca/worker.mjs';
 
 test('lista de dispositivos oferece continuação sem truncar o localizador', async () => {
   const chamadas = [];
@@ -1017,7 +1017,7 @@ test('pesos das tags ordenam a busca por sentido e trazem quem trata do assunto 
   const env = ambienteSentido({
     chamadas,
     config: cfgPesos({ lei12305: { uso: 'dispositivo', ambito: [] } }),
-    normasHits: [{ id: '3', score: 0.8 }, { id: '4', score: 0.7 }],
+    normasHits: [{ id: '3', score: 0.8 }, { id: '4', score: 0.7 }, { id: '1', score: 0.5 }, { id: '2', score: 0.45 }],
     normas: [{ id: 3, legislacao_slug: 'in65' }, { id: 4, legislacao_slug: 'outra' }, { id: 2, legislacao_slug: 'lei12305' }, { id: 1, legislacao_slug: 'conama420' }],
   });
   const r = await (await worker.fetch(new Request('https://biblioteca.test/api/buscar?modo=sentido&q=area%20contaminada'), env)).json();
@@ -1062,4 +1062,17 @@ test('primeiros lugares por tipo não promovem norma de peso muito menor', () =>
   assert.deepEqual(ordem(item('res', 10, true), item('lei', 5, false)), ['res', 'lei']);
   // sem norma que trate do assunto pela súmula, vale a regra 4 como antes
   assert.deepEqual(ordem(item('in1', 6, false), item('lei', 2, false)), ['lei', 'in1']);
+});
+
+test('nota unificada (Leo, 31/12/2026): n(x, p) = 1 / (1 + exp(-p x))', () => {
+  assert.equal(notaUnificada(0.51, 9), 1 / (1 + Math.exp(-9 * 0.51)));
+  assert.equal(notaUnificada(0.8, 0), 0.5); // sem peso
+  assert.equal(notaUnificada(null, 9), 0.5); // norma ainda sem vetor: x = 0
+});
+
+test('a nota unificada ordena as normas de mesmo grupo e vem na resposta', () => {
+  const cfg = prepararConfig({ tags: { efluente: { formas: ['efluente'], pesos: { a: 6, b: 5, c: 4 }, sumula: ['a', 'b', 'c'] } } });
+  const normas = ['a', 'b', 'c'].map((s, id) => ({ id, legislacao_slug: s }));
+  const r = agruparPorNorma(normas, new Map([[0, 0.4], [1, 0.6], [2, 0.5]]), [], cfg, new Map(), 'efluente', new Map(), { pesos: pesosDaPergunta('efluente', cfg), rrf: new Map() }).normas;
+  assert.deepEqual(r.map((n) => [n.legislacao_slug, n.nota, n.nota_unificada]), [['b', 0.6, 0.953], ['a', 0.4, 0.917], ['c', 0.5, 0.881]]);
 });

@@ -654,6 +654,10 @@ export function pesosDaPergunta(q, cfg) {
   return pesos;
 }
 
+// Nota unificada (fórmula de Leo, 31/12/2026): x é a nota de sentido da norma, de 0 a 1, e p a soma dos
+// pesos das tags. Vai de 0,5 (sem peso ou sem semelhança) até perto de 1.
+export const notaUnificada = (x, p) => 1 / (1 + Math.exp(-(p ?? 0) * (x ?? 0)));
+
 // Palavras digitadas que a expressão explica: as próprias e as que trouxeram as frases usadas.
 function explicadas(exprT, a, frases) {
   const r = casa(exprT, a.digitadas, frases, MAX_LACUNAS_AMBITO);
@@ -1011,6 +1015,7 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
       ambito_citado: ambito,
       via_termo_geral: nivel === 1,
       por_palavra: palavra, // posição e ocorrências na busca por palavra (null: não está entre as primeiras)
+      nota_unificada: nota === null ? null : arredondar(notaUnificada(nota, peso?.soma)), // a que aparece na tela
       peso_tags: peso?.soma ?? 0, // soma dos pesos das tags citadas na pergunta
       tags_citadas: peso?.tags ?? {},
       _rrf: hibrida?.rrf?.get(n.id) ?? null,
@@ -1027,9 +1032,10 @@ export function agruparPorNorma(normas, notaNorma, dispositivos, cfg = prepararC
   // palavras e passa à frente da de loteamento, que cobre 1); no empate, a nota.
   const chave = (x) => (hibrida?.rrf ? (x._rrf ?? 0) : (x.nota ?? -1));
   // Ordem: âmbito pelo termo digitado (ou equivalente), depois pela descida do termo geral, depois o resto.
-  // Dentro de cada grupo, o peso das tags; no empate, a fusão dos rankings.
+  // Dentro de cada grupo, a nota unificada; no empate, o peso das tags e a fusão dos rankings.
   lista.sort((a, b) => b._nivel - a._nivel
     || b._cobertura - a._cobertura
+    || notaUnificada(b.nota, b.peso_tags) - notaUnificada(a.nota, a.peso_tags)
     || b.peso_tags - a.peso_tags
     || chave(b) - chave(a) || (b.dispositivos[0]?.nota ?? 0) - (a.dispositivos[0]?.nota ?? 0));
   const ordenada = primeirosPorTipo(lista, cfg);
