@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resolução CONAMA nº 354, de 13 de dezembro de 2004</title>
+<style>
+:root{color-scheme:light;--fundo:#F6F7F5;--texto:#143154;--suave:#466570;--linha:#C6D5DE;--realce:#155442;--realce-fundo:#E7F3EA;--revogado:#626F78;--marca:#C6A556;--marca-texto:#143154;--scrollbar:#7797A5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#0D2238;--texto:#F6F7F5;--suave:#C6D5DE;--linha:#4B6A7C;--realce:#A6D36A;--realce-fundo:#1B4B3E;--revogado:#A7B9C4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-size:1.5rem;line-height:1.3;margin:0 0 12px}
+header .ementa{color:var(--suave);font-style:italic;margin:0 0 6px}
+.situacao{display:inline-flex;align-items:center;gap:6px;font:600 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#a33;border:0;border-radius:4px;padding:3px 8px;margin-bottom:8px;cursor:pointer;transition:background-color .2s ease}
+.situacao:hover{background:#872828}.situacao:focus-visible{outline:3px solid var(--realce);outline-offset:3px}
+.situacao::after{content:'▾';transition:transform .2s ease}.situacao[aria-expanded="true"]::after{transform:rotate(180deg)}
+.revogacao-painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.revogacao-painel.aberto{grid-template-rows:1fr;visibility:visible}.revogacao-conteudo{overflow:hidden;min-height:0}
+.revogacao-conteudo p{font:.9rem/1.5 system-ui,sans-serif;margin:0 0 12px;color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.situacao,.situacao::after,.revogacao-painel{transition:none}}
+.barra{position:sticky;top:0;z-index:2;background:var(--fundo);padding:10px 0;margin:12px 0 8px;border-bottom:1px solid var(--linha);display:flex;gap:12px;align-items:center}
+.barra button{font:600 .9rem system-ui,sans-serif;padding:8px 16px;border-radius:6px;border:1px solid var(--realce);background:var(--realce);color:var(--fundo);cursor:pointer;min-width:160px}
+.barra a{font:.85rem system-ui,sans-serif;color:var(--suave)}
+details{margin:2px 0}
+summary{cursor:pointer;list-style:none;padding:3px 6px;border-radius:4px;font-family:system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--suave);margin:0 .5em 1px .1em;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+summary:hover{background:var(--realce-fundo)}
+.corpo{margin-left:1.1em;padding-left:10px;border-left:1px solid var(--linha)}
+.sec>summary{font-weight:700;text-transform:none}
+.sec.n2>summary{font-size:1.05rem}
+.sec.extra>summary{font-weight:500;color:var(--suave)}
+.sec.anexo>summary{font-weight:700;color:var(--texto)}
+.art>summary{font-weight:600;color:var(--realce)}
+.disp>summary{display:inline-block;font-size:.92rem;color:var(--realce)}
+.disp[open]>summary{float:left;margin-right:6px;line-height:1.6;padding-top:0;padding-bottom:0}
+.disp[open]>.corpo{margin-left:0;padding-left:0;border-left:none;display:flow-root}
+.disp[open]>.corpo>.texto:first-child{margin-top:0}
+.disp[open]>.corpo>details{margin-left:1.6em}
+p{margin:4px 0}
+.texto{margin:2px 0 6px}
+.lin{margin:3px 0}
+.nota{font:.8rem/1.4 system-ui,sans-serif;color:var(--suave);margin:6px 0}
+.item{padding-left:1em}
+.item.r1{padding-left:2em}.item.r2{padding-left:3em}.item.r3{padding-left:4em}.item.r4{padding-left:5em}
+.revogado>summary,.revogado .texto{color:var(--revogado)}
+del{color:var(--revogado)}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid var(--linha);color:var(--suave)}
+a{color:var(--realce)}
+.pendente{border-bottom:1px dotted var(--suave)}
+.extra{font-weight:400;font-size:.85rem}
+.tabela{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font:.85rem/1.4 system-ui,sans-serif}
+th,td{border:1px solid var(--linha);padding:4px 8px;vertical-align:top;text-align:left}
+th{background:var(--realce-fundo);font-weight:600}
+tr.revogado td{color:var(--revogado);text-decoration:line-through}
+td.alvo,tr.alvo td{background:var(--marca)}
+img{max-width:100%;height:auto}
+code{font-size:.85em}
+.alvo{background:var(--marca);color:var(--marca-texto);border-radius:4px}
+.alvo summary,.alvo a,.alvo .texto,.alvo del{color:var(--marca-texto)}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-thumb{background:var(--scrollbar);border:2px solid var(--fundo);border-radius:6px}
+*::-webkit-scrollbar-thumb:hover{background:var(--suave)}
+:focus-visible{outline:2px solid var(--realce);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important}}
+@media(forced-colors:active){*{scrollbar-color:auto}.alvo{background:Highlight;color:HighlightText}.alvo summary,.alvo a,.alvo .texto,.alvo del{color:HighlightText}}
+.niveis{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0 8px;font:.78rem system-ui,sans-serif;color:var(--suave)}
+.niveis span{margin-right:2px}
+.niveis button{font:inherit;padding:2px 8px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--suave);cursor:pointer}
+.niveis button:hover{border-color:var(--realce);color:var(--realce)}
+.niveis button.ativo{background:var(--realce-fundo);border-color:var(--realce);color:var(--realce);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="resolucao-conama-354-2004">Resolução CONAMA nº 354, de 13 de dezembro de 2004</h1><p class="ementa"><strong>Súmula:</strong> Dispõe sobre os requisitos para adoção de sistemas de diagnose de bordo - OBD nos veículos automotores leves objetivando preservar a funcionalidade dos sistemas de controle de emissão.</p></header>
+<div class="barra"><button id="alternar" type="button">Expandir tudo</button><a href="index.html">Todas as normas</a></div>
+<details class="disp" id="preambulo"><summary title="Preâmbulo">Preâmbulo</summary><div class="corpo"><p class="texto">O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das atribuições que lhe são conferidas pelos arts. 225 e 170, inciso VI, da <a href="constituicao-federal-1988.html">Constituição Federal</a>, pela <a href="lei-federal-6938-1981.html">Lei nº 6.938, de 31 de agosto de 1981</a>, em especial os seus arts. 6º e 8º, bem como sua regulamentação pelo <a href="decreto-federal-99274-1990.html">Decreto nº 99.274, de 6 de junho de 1990</a>, e tendo em vista o disposto em seu Regimento Interno, anexo à <span class="pendente" title="Norma ainda não incluída na base: portaria-mma-499-2002">Portaria nº 499, de 18 de dezembro de 2002</span>¹⁰⁸, e</p><p>Considerando a necessidade de contínua atualização do Programa de Controle da Poluição do Ar por Veículos Automotores - PROCONVE, instituído pela <span class="pendente" title="Norma ainda não incluída na base: resolucao-conama-18-1986">Resolução nº 18, de 6 de maio de 1986</span>, do Conselho Nacional do Meio Ambiente-CONAMA, <span class="pendente" title="Norma ainda não incluída na base: lei-federal-8723-1993">Lei nº 8.723, de 29 de outubro de 1993</span> e demais regulamentações complementares;</p><p>Considerando que a alteração da regulagem das características dos veículos resultantes de seu uso contribui para o mau funcionamento dos sistemas de controle de emissão e resulta em aumento dos níveis de emissão de poluentes atmosféricos;</p><p>Considerando que a <a href="resolucao-conama-315-2002.html">Resolução CONAMA nº 315, de 2002</a>, estabelece a utilização de Sistemas de Diagnose de Bordo OBD por constituírem tecnologia de ação comprovada na identificação de mau funcionamento dos sistemas de controle de emissão possibilitando a antecipação de medidas corretivas e a conseqüente prevenção no aumento da emissão de poluentes atmosféricos;</p><p>Considerando que a adoção do OBD nos veículos automotores representa expressivo avanço tecnológico que possibilita ao usuário do veículo prevenir a ocorrência de danos severos aos sistemas de controle de emissão, contribuindo para a melhoria da qualidade ambiental, e dessa forma salvaguardar os interesses do consumidor e da sociedade em geral;</p><p>Considerando a importância do Programa de Inspeção e Manutenção de Veículos em Uso - I/M adquirir os dados fornecidos no Sistema OBD para melhor avaliar o estado de manutenção dos veículos inspecionados, resolve:</p></div></details><details class="art" id="art1"><summary>Art. 1º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" title="Abre o texto até: §§">§§</button><button type="button" data-nivel="2" class="ativo" title="Abre o texto até: alíneas">alíneas</button></div><div class="cpt" id="art1_cpt"><p class="texto">Estabelecer para veículos leves de passageiros e leves comerciais, nacionais e importados, destinados ao mercado brasileiro, equipados com motores do ciclo Otto, a utilização de sistema de diagnose de bordo (OBD) introduzidos em duas etapas consecutivas e complementares denominadas OBDBr-1 e OBDBr-2, em atendimento ao <a href="resolucao-conama-315-2002.html#art10">art. 10 da Resolução nº 315, de 29 de outubro de 2002</a>, do Conselho Nacional do Meio Ambiente-CONAMA.</p></div><details class="disp" id="art1_par1" data-p="1"><summary title="Art. 1º, § 1º">§ 1º</summary><div class="corpo"><p class="texto">O sistema OBDBr-1 deve possuir as características mínimas para a detecção de falhas nos seguintes componentes (quando aplicável) para a avaliação de funcionamento dos sistemas de ignição e de injeção de combustível:</p><details class="disp" id="art1_par1_alia" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">sensor pressão absoluta ou fluxo de ar;</p></div></details><details class="disp" id="art1_par1_alib" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">sensor posição da borboleta;</p></div></details><details class="disp" id="art1_par1_alic" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;c&quot;">c)</summary><div class="corpo"><p class="texto">sensor de temperatura de arrefecimento;</p></div></details><details class="disp" id="art1_par1_alid" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;d&quot;">d)</summary><div class="corpo"><p class="texto">sensor temperatura de ar;</p></div></details><details class="disp" id="art1_par1_alie" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;e&quot;">e)</summary><div class="corpo"><p class="texto">sensor oxigênio (somente o sensor pré-catalisador);</p></div></details><details class="disp" id="art1_par1_alif" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;f&quot;">f)</summary><div class="corpo"><p class="texto">sensor de velocidade do veículo;</p></div></details><details class="disp" id="art1_par1_alig" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;g&quot;">g)</summary><div class="corpo"><p class="texto">sensor de posição do eixo comando de válvulas;</p></div></details><details class="disp" id="art1_par1_alih" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;h&quot;">h)</summary><div class="corpo"><p class="texto">sensor de posição do virabrequim;</p></div></details><details class="disp" id="art1_par1_alii" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;i&quot;">i)</summary><div class="corpo"><p class="texto">sistemas de recirculação dos gases de escape (EGR);</p></div></details><details class="disp" id="art1_par1_alij" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;j&quot;">j)</summary><div class="corpo"><p class="texto">sensor para detecção de detonação;</p></div></details><details class="disp" id="art1_par1_alil" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;l&quot;">l)</summary><div class="corpo"><p class="texto">válvulas injetoras;</p></div></details><details class="disp" id="art1_par1_alim" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;m&quot;">m)</summary><div class="corpo"><p class="texto">sistema de ignição;</p></div></details><details class="disp" id="art1_par1_alin" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;n&quot;">n)</summary><div class="corpo"><p class="texto">módulo controle eletrônico do motor;</p></div></details><details class="disp" id="art1_par1_alio" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;o&quot;">o)</summary><div class="corpo"><p class="texto">lâmpada indicadora de mau funcionamento (LIM); e</p></div></details><details class="disp" id="art1_par1_alip" data-p="2"><summary title="Art. 1º, § 1º, alínea &quot;p&quot;">p)</summary><div class="corpo"><p class="texto">outros componentes que o fabricante julgue relevantes para a correta avaliação do funcionamento do veículo e controle de emissões de poluentes.</p></div></details></div></details><details class="disp" id="art1_par2" data-p="1"><summary title="Art. 1º, § 2º">§ 2º</summary><div class="corpo"><p class="texto">O sistema OBDBr-2, complementarmente às funções e características do Sistema OBDBr-1, deve detectar e registrar a existência de falhas de combustão, deterioração do(s) sensor(es) de oxigênio primário(s) e eficiência de conversão do catalisador que acarretem aumento de emissões, bem como apresentar características mínimas para a detecção de falhas nos seguintes componentes, quando aplicável:</p><details class="disp" id="art1_par2_alia" data-p="2"><summary title="Art. 1º, § 2º, alínea &quot;a&quot;">a)</summary><div class="corpo"><p class="texto">sensores de oxigênio (pré e pós-catalisador);</p></div></details><details class="disp" id="art1_par2_alib" data-p="2"><summary title="Art. 1º, § 2º, alínea &quot;b&quot;">b)</summary><div class="corpo"><p class="texto">válvula de controle da purga do cânister; e</p></div></details><details class="disp" id="art1_par2_alic" data-p="2"><summary title="Art. 1º, § 2º, alínea &quot;c&quot;">c)</summary><div class="corpo"><p class="texto">outros componentes que o fabricante julgue relevantes para a correta avaliação do funcionamento do veículo e controle de emissões de poluentes.</p></div></details></div></details></div></details><details class="art" id="art2"><summary>Art. 2º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: incisos">incisos</button></div><div class="cpt" id="art2_cpt"><p class="texto">Os fabricantes ou importadores de veículos são responsáveis pela implantação do sistema OBDBr-1, sendo que:</p><details class="disp" id="art2_cpt_inc1" data-p="1"><summary title="Art. 2º, caput, inciso I">I</summary><div class="corpo"><p class="texto">a partir de 1º de janeiro de 2007, no mínimo para 40% do total anual de veículos leves de passageiros, produzidos ou importados para o mercado interno;</p></div></details><details class="disp" id="art2_cpt_inc2" data-p="1"><summary title="Art. 2º, caput, inciso II">II</summary><div class="corpo"><p class="texto">a partir de 1º de janeiro de 2008, no mínimo para 70% do total anual de veículos leves de passageiros, produzidos ou importados para o mercado interno; e</p></div></details><details class="disp" id="art2_cpt_inc3" data-p="1"><summary title="Art. 2º, caput, inciso III">III</summary><div class="corpo"><p class="texto">a partir de 1º de janeiro de 2009, para a totalidade de veículos leves de passageiros, produzidos ou importados para o mercado interno.</p></div></details></div></div></details><details class="art" id="art3"><summary>Art. 3º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: incisos">incisos</button></div><div class="cpt" id="art3_cpt"><p class="texto">Os fabricantes ou importadores de veículos são responsáveis pela implantação do sistema OBDBr-2, sendo que:</p><details class="disp" id="art3_cpt_inc1" data-p="1"><summary title="Art. 3º, caput, inciso I">I</summary><div class="corpo"><p class="texto">a partir de 1º de janeiro de 2010, no mínimo para 60% do total anual de veículos leves de passageiros e leves comerciais, produzidos ou importados para o mercado interno; e</p></div></details><details class="disp" id="art3_cpt_inc2" data-p="1"><summary title="Art. 3º, caput, inciso II">II</summary><div class="corpo"><p class="texto">a partir de 1º de janeiro de 2011, para a totalidade de veículos leves de passageiros e leves comerciais, produzidos ou importados para o mercado interno.</p></div></details></div></div></details><details class="art" id="art4"><summary>Art. 4º</summary><div class="corpo"><div class="cpt" id="art4_cpt"><p class="texto">O IBAMA poderá dispensar o atendimento de alguns requisitos do sistema, para veículos a gás natural, bi-combustível e multi-combustível, no caso de projetos específicos, onde o fabricante demonstre a inviabilidade de atendimento, até que novas regras sejam fixadas para estes casos.</p></div></div></details><details class="art" id="art5"><summary>Art. 5º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art5_cpt"><p class="texto">Os sistemas OBDBr-1 e OBDBr-2 deverão ser certificados no processo de obtenção de Licença para Uso da Configuração do Veículo ou Motor-LCVM, conforme procedimento a ser definido em portaria específica do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA.</p></div><details class="disp" id="art5_par1u" data-p="1"><summary title="Art. 5º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">O sistema OBDBr-2 deve indicar a falha de um componente ou sistema, conforme § 2º do <a href="#art1">art. 1º</a>, quando esta produzir incrementos dos níveis de emissões do veículo em teste superiores a valores a serem definidos na portaria mencionada no caput deste artigo.</p></div></details></div></details><details class="art" id="art6"><summary>Art. 6º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art6_cpt"><p class="texto">Modelos de diferentes veículos de um mesmo fabricante que apresentam sistemas de OBD com as mesmas características e parâmetros funcionais poderão ser classificados como pertencentes a uma mesma família veículo-OBD.</p></div><details class="disp" id="art6_par1u" data-p="1"><summary title="Art. 6º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">A aprovação do sistema de OBD, concedida a um tipo de veículo, pode ser estendida a tipos de veículo diferentes que pertencem a mesma família de veículo-OBD, de acordo com portaria específica do IBAMA.</p></div></details></div></details><details class="art" id="art7"><summary>Art. 7º</summary><div class="corpo"><div class="cpt" id="art7_cpt"><p class="texto">A conformidade da produção de uma família veículo-OBD, quando requerida, deve ser comprovada por meio de ensaio mediante a retirada de um veículo, aleatoriamente, da produção e submetido aos testes prescritos em portaria específica do IBAMA.</p></div></div></details><details class="art" id="art8"><summary>Art. 8º</summary><div class="corpo"><div class="cpt" id="art8_cpt"><p class="texto">Portaria específica do IBAMA, baseada em normas internacionais, deverá padronizar as comunicações dos equipamentos de aquisição de dados, inspeção e diagnóstico do veículo, os sistemas OBD, suas interfaces, protocolos de comunicação, formatação, meios de proteção e linguagem das informações armazenadas.</p></div></div></details><details class="art" id="art9"><summary>Art. 9º</summary><div class="corpo"><div class="niveis" role="group" aria-label="Níveis do artigo"><span>Abrir até:</span><button type="button" data-nivel="0" title="Só os índices do caput e dos parágrafos">Índices</button><button type="button" data-nivel="1" class="ativo" title="Abre o texto até: §§">§§</button></div><div class="cpt" id="art9_cpt"><p class="texto">Os programas definidos para a inspeção periódica de veículos em uso devem utilizar equipamentos apropriados à aquisição de dados de sistemas OBD, através das suas interfaces de comunicação padronizadas, a partir da disponibilidade destes sistemas no mercado, respeitados os prazos da regulamentação do I/M.</p></div><details class="disp" id="art9_par1u" data-p="1"><summary title="Art. 9º, parágrafo único">Parágrafo único</summary><div class="corpo"><p class="texto">Os fabricantes e importadores de veículos e de sistemas de diagnose de bordo deverão disponibilizar as informações técnicas necessárias, referentes aos sistemas OBD de seus modelos de veículos, quando solicitado pelo IBAMA.</p></div></details></div></details><details class="art" id="art10"><summary>Art. 10</summary><div class="corpo"><div class="cpt" id="art10_cpt"><p class="texto">O não cumprimento desta Resolução ensejará a aplicação das sanções estabelecidas na <a href="lei-federal-9605-1998.html">Lei nº 9.605, de 12 de fevereiro de 1998</a>, regulamentada pelo <a href="decreto-federal-3179-1999.html">Decreto nº 3.179, de 21 de setembro de 1999</a>.</p></div></div></details><details class="art" id="art11"><summary>Art. 11</summary><div class="corpo"><div class="cpt" id="art11_cpt"><p class="texto">Esta Resolução entra em vigor na data de sua publicação.</p><blockquote>¹⁰⁸ Portaria revogada pela <span class="pendente" title="Norma ainda não incluída na base: portaria-mma-168-2005">Portaria MMA nº 168, de 10 de junho de 2005</span>.</blockquote></div></div></details><details class="sec extra n2" id="relacao-outras-normas"><summary>Relação com outras normas</summary><div class="corpo"><p class="item r0">O art. 1º regulamenta o <a href="resolucao-conama-315-2002.html#art10">art. 10 da Resolução CONAMA nº 315/2002</a>. A <a href="resolucao-conama-492-2018.html#art18_par5">Resolução CONAMA nº 492/2018, art. 18, § 5º</a>, remete a esta resolução durante a transição para o OBD Br3.</p></div></details><details class="sec extra n2" id="notas-transcricao"><summary>Notas de transcrição</summary><div class="corpo"><p class="item r0">Fonte: <a href="https://conama.mma.gov.br/index.php?id=447&amp;option=com_sisconama&amp;task=arquivo.download">PDF oficial do CONAMA</a>. DOU nº 239, de 14/12/2004, Seção 1, pp. 62–63. Vigência em 14/12/2004, conforme o dispositivo de vigência.</p><p class="item r0">Restaurados ordinais, separada a alínea “f” do art. 1º, § 1º, recomposto “veículo-OBD” na virada da página e movida a nota 108. Mantida a sequência “j” → “l” publicada. Conferidos os 11 artigos. Sem anexos ou tabelas.</p></div></details>
+</main>
+<script>
+(function(){
+  // O estado fica no próprio botão (data-estado): a página salva pelo navegador
+  // ("Salvar como") guarda o DOM já alterado, e um contador em variável voltava a 0
+  // enquanto o rótulo salvo dizia outra coisa (o 1º clique não fazia nada).
+  var situacao=document.getElementById('situacao');
+  if(situacao){
+    var painel=document.getElementById('detalhes-revogacao');
+    situacao.addEventListener('click',function(){
+      var aberto=situacao.getAttribute('aria-expanded')!=='true';
+      situacao.setAttribute('aria-expanded',String(aberto));
+      painel.classList.toggle('aberto',aberto); painel.inert=!aberto;
+    });
+  }
+  var btn=document.getElementById('alternar');
+  var rotulos=['Expandir tudo','Recolher artigos','Recolher tudo'];
+  function estado(){var e=+btn.getAttribute('data-estado'); return e===1||e===2?e:0;}
+  btn.textContent=rotulos[estado()];
+  btn.addEventListener('click',function(){
+    var e=estado(), todos=document.querySelectorAll('main details');
+    if(e===0){todos.forEach(function(d){d.open=true;});}
+    else if(e===1){todos.forEach(function(d){d.open=d.classList.contains('estrutura');});}
+    else{todos.forEach(function(d){d.open=false;});}
+    e=(e+1)%3; btn.setAttribute('data-estado',e); btn.textContent=rotulos[e];
+  });
+  // abrir um artigo abre todos os dispositivos dele, com os textos
+  function nivel(art,n){
+    art.querySelectorAll('details.disp[data-p]').forEach(function(d){d.open=n<0||(+d.dataset.p)<=n;});
+    art.querySelectorAll('.niveis button').forEach(function(b){
+      var bn=+b.dataset.nivel, max=art.querySelectorAll('.niveis button').length-1;
+      b.classList.toggle('ativo', n<0 ? bn===max : bn===n);
+    });
+  }
+  // Refaz o layout de cada bloco recém-aberto no quadro seguinte. Alguns navegadores
+  // calculavam o espaço dos subitens antes de abri-los (sobravam vãos vazios até o
+  // usuário fechar e reabrir); display:none e de volta recria as caixas, como esse
+  // fechar/abrir, sem mudar o que está aberto.
+  var pendentes=[];
+  function reajustar(){
+    var lista=pendentes, x=window.scrollX, y=window.scrollY; pendentes=[];
+    lista.forEach(function(d){
+      for(var p=d.parentElement; p; p=p.parentElement){ if(lista.indexOf(p)>=0) return; }
+      d.style.display='none'; void d.offsetHeight; d.style.display=''; if(!d.getAttribute('style')) d.removeAttribute('style');
+    });
+    window.scrollTo(x,y);
+  }
+  document.addEventListener('toggle',function(e){
+    var d=e.target; if(!d.tagName||d.tagName!=='DETAILS'||!d.open) return;
+    if(d.classList.contains('art')&&!document.documentElement.dataset.localizarOcorrencias) nivel(d,-1);
+    if(!pendentes.length) requestAnimationFrame(reajustar);
+    pendentes.push(d);
+  },true);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.niveis button'); if(!b) return;
+    nivel(b.closest('details.art'),+b.dataset.nivel);
+  });
+  function irPara(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    for(var p=el; p; p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    document.querySelectorAll('.alvo').forEach(function(e){e.classList.remove('alvo');});
+    el.classList.add('alvo'); el.scrollIntoView({block:'center'});
+    // abrir o artigo também abre os incisos dele (evento toggle, depois desta função),
+    // o que empurra o alvo para baixo: rola de novo quando tudo já abriu
+    setTimeout(function(){ requestAnimationFrame(function(){ el.scrollIntoView({block:'center'}); }); },0);
+  }
+  window.addEventListener('hashchange',irPara); irPara();
+})();
+</script>
+</body>
+</html>

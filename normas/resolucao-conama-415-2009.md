@@ -209,7 +209,7 @@ Considerando a necessidade de promover a conscientização da população, com r
 
 ###### Art. 27 {#art27}
 
-**Art. 27, caput** {#art27_cpt} Os Itens 3.3, 3.4, 3.5 e 3.7 do Anexo da Resolução nº 299, de 25 de outubro de 2001, do CONAMA, terão as amostragens reduzidas de 0,1 ponto percentual, sendo aplicados os novos valores de amostragem a partir do semestre civil seguinte à data de publicação desta Resolução.
+**Art. 27, caput** {#art27_cpt} Os Itens 3.3, 3.4, 3.5 e 3.7 do [[resolucao-conama-299-2001#anexo1|Anexo da Resolução nº 299, de 25 de outubro de 2001, do CONAMA]], terão as amostragens reduzidas de 0,1 ponto percentual, sendo aplicados os novos valores de amostragem a partir do semestre civil seguinte à data de publicação desta Resolução.
 
 ###### Art. 28 {#art28}
 
@@ -234,7 +234,7 @@ Observações do conversor, sem efeito sobre o texto:
 - **Complementa a [[resolucao-conama-403-2008|Resolução CONAMA 403/2008]].** Foi editada em cumprimento ao art. 10 da 403/2008, que mandou propor limites de emissão para veículos leves com motor Diesel; a 403/2008 trata dos veículos pesados (fase P-7).
 - **Revoga o art. 23 da [[resolucao-conama-315-2002|Resolução CONAMA 315/2002]] a partir de 1/1/2013** ([[#art30|art. 30]]). A revogação já está em vigor; o art. 23 da 315/2002 (veículos leves comerciais do ciclo Diesel que podiam atender às exigências dos pesados) consta no arquivo dessa resolução como revogado. É uma revogação parcial; por isso a relação é `altera`.
 - **Revoga o § 2º do art. 15 da Resolução CONAMA 8/1993 a partir de 1/1/2013** (mesmo art. 30). A 8/1993 não está na base (pendente na fila).
-- **Altera os itens 3.3, 3.4, 3.5 e 3.7 do Anexo da Resolução CONAMA 299/2001** ([[#art27|art. 27]]: reduz de 0,1 ponto percentual as amostragens). A 299/2001 não está na base (pendente na fila).
+- **Altera os itens 3.3, 3.4, 3.5 e 3.7 do Anexo da Resolução CONAMA 299/2001** ([[#art27|art. 27]]: reduz de 0,1 ponto percentual as amostragens). A redução foi aplicada no [[resolucao-conama-299-2001#historico-alteracoes|texto compilado da 299/2001]].
 - **Remissões a normas fora da base:** Resolução CONAMA 18/1986 (art. 12), 14/1995 (art. 16, § 1º), 373/2006 (art. 10, § 1º) e as Resoluções ANP citadas no art. 9º, § 2º.
 - **Vigência.** O portal não anota revogação. A Resolução CONAMA 492/2018 (fases PROCONVE L7, a partir de 1/1/2022, e L8, a partir de 1/1/2025) estabelece novos limites para veículos leves e não traz cláusula expressa de revogação da 415/2009 (conferido no PDF da 492); os limites da L6 ficam, na prática, superados pelas fases novas, mas o texto foi mantido como vigente por falta de revogação expressa. A 492/2018 ainda não está na base; verificar ao incluí-la.
 

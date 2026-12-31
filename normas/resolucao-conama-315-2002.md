@@ -12,6 +12,7 @@ situacao: vigente
 texto: compilado (atualizado até a Resolução CONAMA nº 415/2009)
 anexos: "tipo 3: 1"
 regulamenta: []
+regulamentado_por: ["[[resolucao-conama-354-2004]]"]
 altera: ["[[resolucao-conama-14-1995]]", "[[resolucao-conama-18-1986]]"]
 alterado_por: ["[[resolucao-conama-415-2009]]"]
 revoga: []
@@ -133,6 +134,8 @@ Considerando a necessidade de estabelecer novos padrões de emissão para os mot
 ###### Art. 10 {#art10}
 
 **Art. 10, caput** {#art10_cpt} Fica estabelecido o porte de dispositivos/sistemas para auto diagnose (OBD), das funções de gerenciamento do motor que exerçam influência sobre as emissões de poluentes do ar, para todos os veículos leves de passageiros e veículos leves comerciais.
+
+*(Regulamentado pela [[resolucao-conama-354-2004#art1|Resolução CONAMA nº 354/2004]].)*
 
 **Art. 10, parágrafo único** {#art10_par1u} O Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis- IBAMA deverá propor ao Conselho Nacional do Meio Ambiente-CONAMA especificação de datas de implantação, as características tecnológicas e o alcance desejado para dispositivos e sistemas citados no caput deste artigo.
 
@@ -373,7 +376,7 @@ Observações do conversor, sem efeito sobre o texto:
 
 - **Altera a [[resolucao-conama-14-1995|Resolução CONAMA 14/1995]].** Os arts. 29 a 32 acrescentam parágrafos aos arts. 2º, 4º, 7º e 9º da 14/1995, que está na base já compilada com esta resolução.
 - **Revoga o item 1.9 do inciso VI da [[resolucao-conama-18-1986|Resolução CONAMA 18/1986]].** O [[#art38|art. 38]] é uma revogação parcial; por isso a relação é `altera`. A 18/1986 não está na base (pendente na fila); o art. 19 desta resolução mantém para a medição de emissões os critérios dela.
-- **Regulamentada pela Resolução CONAMA 354/2004** (art. 10, autodiagnose OBD), segundo as correlações do portal; a 354/2004 não está na base.
+- **Regulamentação.** O art. 10 é regulamentado pelo [[resolucao-conama-354-2004#art1|art. 1º da Resolução CONAMA nº 354/2004]], sobre diagnose de bordo.
 - **Vigência.** Os limites das fases L-4, L-5, P-5 e P-6 têm datas de 2006 a 2009, já vencidas. O portal não anota revogação; fases posteriores do PROCONVE podem ter superado partes dela, o que não foi verificado. Mantida como vigente.
 
 ## Histórico de alterações {#historico-alteracoes}

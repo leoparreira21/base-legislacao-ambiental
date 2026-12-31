@@ -92,6 +92,8 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 
 ###### Art. 7º {#art7}
 
+Alterações: [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]] (redação do dispositivo).
+
 **Art. 7º, caput** {#art7_cpt} #redacao-alterada Compete à Coordenação de Gestão e Integração de Instrumentos de Qualidade Ambiental: *(Redação dada pela [[instrucao-normativa-ibama-21-2024|Instrução Normativa Ibama nº 21, de 17 de outubro de 2024]])*
 - **Art. 7º, caput, inciso I** {#art7_cpt_inc1} promover a implementação dos Acordos de Cooperação Técnica referentes ao Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental, junto aos Estados e demais instituições federais;
 - **Art. 7º, caput, inciso II** {#art7_cpt_inc2} propor revisões normativas referentes ao Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental;
@@ -112,6 +114,8 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 
 ###### Art. 8º {#art8}
 
+Alterações: [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]] (redação do dispositivo).
+
 **Art. 8º, caput** {#art8_cpt} #redacao-alterada Compete à Coordenação-Geral de Gestão da Qualidade Ambiental disponibilizar os meios para a consecução das competências no âmbito da Coordenação de Gestão e Integração de Instrumentos de Qualidade Ambiental. *(Redação dada pela [[instrucao-normativa-ibama-21-2024|Instrução Normativa Ibama nº 21, de 17 de outubro de 2024]])*
 
 ###### Art. 9º {#art9}
@@ -122,6 +126,8 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 - **Art. 9º, caput, inciso III** {#art9_cpt_inc3} executar normas e procedimentos de uniformização decorrentes desta Instrução Normativa.
 
 ###### Art. 10 {#art10}
+
+Alterações: [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]] (redação do dispositivo).
 
 **Art. 10, caput** {#art10_cpt} #redacao-alterada Compete às Divisões Técnicas, no âmbito das Superintendências: *(Redação dada pela [[instrucao-normativa-ibama-21-2024|Instrução Normativa Ibama nº 21, de 17 de outubro de 2024]])*
 - **Art. 10, caput, inciso I** {#art10_cpt_inc1} analisar solicitações de usuários externos referentes ao Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental, conforme orientações emanadas da Diretoria de Qualidade Ambiental;
@@ -136,6 +142,8 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 ### Seção I – Inscrição de pessoa jurídica
 
 ###### Art. 11 {#art11}
+
+Alterações: [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]] (redação do dispositivo).
 
 **Art. 11, caput** {#art11_cpt} São obrigadas à inscrição no Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental as pessoas jurídicas que:
 - **Art. 11, caput, inciso I** {#art11_cpt_inc1} exerçam atividade de elaboração do projeto, fabricação, comercialização, instalação ou manutenção de equipamentos, aparelhos e instrumentos destinados ao controle de atividades efetiva ou potencialmente poluidoras;
@@ -179,6 +187,8 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 
 ###### Art. 14 {#art14}
 
+Alterações: [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]] (redação do dispositivo).
+
 **Art. 14, caput** {#art14_cpt} São obrigadas à inscrição Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental, as pessoas físicas que exerçam uma ou mais atividades na forma descrita no [[#anexo2|Anexo II]] e quando se referirem à:
 - **Art. 14, caput, inciso I** {#art14_cpt_inc1} responsabilidade técnica por projeto, industrialização, comércio, instalação e manutenção de equipamentos, aparelhos e instrumentos destinados ao controle de atividades poluidoras;
 - **Art. 14, caput, inciso II** {#art14_cpt_inc2} responsabilidade técnica por pessoa jurídica que preste consultoria na solução de problemas ecológicos e ambientais;
@@ -201,6 +211,8 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 ### Seção III – Atos cadastrais
 
 ###### Art. 17 {#art17}
+
+Alterações: [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]] (redação do dispositivo).
 
 **Art. 17, caput** {#art17_cpt} São atos cadastrais do Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental:
 - **Art. 17, caput, inciso I** {#art17_cpt_inc1} a inscrição;
@@ -226,6 +238,8 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 **Art. 20, parágrafo único** {#art20_par1u} Para as pessoas físicas e jurídicas passíveis de inscrição no Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental e no Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais haverá apenas um número de inscrição.
 
 ###### Art. 21 {#art21}
+
+Alterações: [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]] (redação do dispositivo).
 
 **Art. 21, caput** {#art21_cpt} São dados obrigatórios da inscrição no Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental:
 - **Art. 21, caput, inciso I** {#art21_cpt_inc1} identificação da pessoa inscrita e do declarante, constando, no mínimo, de:
@@ -253,6 +267,8 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 
 ###### Art. 23 {#art23}
 
+Alterações: [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]] (redação do dispositivo).
+
 **Art. 23, caput** {#art23_cpt} A pessoa inscrita deverá modificar sua inscrição no Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental, para fins de atualização cadastral e no que se refere à:
 - **Art. 23, caput, inciso I** {#art23_cpt_inc1} alteração de dados de identificação;
 - **Art. 23, caput, inciso II** {#art23_cpt_inc2} inclusão, alteração e exclusão de:
@@ -262,6 +278,8 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 - **Art. 23, caput, inciso IV** {#art23_cpt_inc4} alteração da situação cadastral.
 
 ###### Art. 24 {#art24}
+
+Alterações: [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]] (redação do inciso II e revogação do inciso III).
 
 **Art. 24, caput** {#art24_cpt} A Administração, de ofício ou no interesse da pessoa inscrita, modificará a inscrição do Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental por meio da:
 - **Art. 24, caput, inciso I** {#art24_cpt_inc1} alteração de nome e endereço da pessoa inscrita e dados do responsável legal;
@@ -354,6 +372,8 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 
 ###### Art. 37 {#art37}
 
+Alterações: [[instrucao-normativa-ibama-21-2024#art2|Instrução Normativa Ibama nº 21/2024]] (revogação do Capítulo IV).
+
 **Art. 37, caput** {#art37_cpt} #revogado *(Revogado pela [[instrucao-normativa-ibama-21-2024|Instrução Normativa Ibama nº 21, de 17 de outubro de 2024]])*
 
 ## CAPÍTULO V – CERTIDÕES
@@ -415,9 +435,11 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 
 ###### Art. 47 {#art47}
 
+Alterações: [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]] (redação do dispositivo).
+
 **Art. 47, caput** {#art47_cpt} Serão instruídas em processo as solicitações de alteração de dados cadastrais que atenderem ao disposto nos §§ 1º e 2º do [[#art24|art. 24]].
 
-**Art. 47, § 1º** {#art47_par1} Na hipótese de indeferimento de solicitação de pessoa inscrita, diretamente ou por meio de prepostos e sucessores legais, o interessado será notificado sob prazo de vinte dias para recorrer do indeferimento, em segunda e última instância administrativa, à Coordenação de Avaliação e Instrumentos de Qualidade Ambiental.
+**Art. 47, § 1º** {#art47_par1} #redacao-alterada Na hipótese de indeferimento de solicitação de pessoa inscrita, diretamente ou por meio de prepostos e sucessores legais, o interessado será notificado sob prazo de vinte dias para recorrer do indeferimento, em segunda e última instância administrativa, à Coordenação de Gestão e Integração de Instrumentos de Qualidade Ambiental. *(Redação dada pela [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]])*
 
 **Art. 47, § 2º** {#art47_par2} A motivação do indeferimento poderá consistir em declaração de concordância com fundamentos em normas, pareceres técnicos, Orientações Técnicas Normativas, decisões administrativas, Orientações Jurídicas Normativas da Procuradoria Federal Especializada e decisões judiciais, que, neste caso, serão parte integrante do ato.
 
@@ -676,6 +698,8 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 
 ### ANEXO III {#anexo3}
 
+Alterações: [[instrucao-normativa-ibama-21-2024#art1|Instrução Normativa Ibama nº 21/2024]] (redação do dispositivo).
+
 **IMPEDITIVOS PARA EMISSÃO DE CERTIFICADO DE REGULARIDADE DO CADASTRO TÉCNICO FEDERAL DE ATIVIDADES E INSTRUMENTOS DE DEFESA AMBIENTAL**
 
 *(Redação dada pela [[instrucao-normativa-ibama-21-2024|Instrução Normativa Ibama nº 21, de 17 de outubro de 2024]])* #redacao-alterada
@@ -690,7 +714,7 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 
 | Norma | Data | O que mudou |
 |---|---|---|
-| [[instrucao-normativa-ibama-21-2024\|Instrução Normativa Ibama nº 21/2024]] | 17/10/2024 | Nova redação dos arts. 7º (caput e §§ 1º a 3º), 8º, 10, 11, § 4º, 14, V, 17, II, 21, V, 23, II, "b", 24, II, e do Anexo III; revogação do art. 24, III, e do art. 37 (Capítulo IV, Declaração de Porte Econômico). Aplicada a partir do texto compilado do Ibama; o PDF da IN 21/2024 não foi conferido. |
+| [[instrucao-normativa-ibama-21-2024\|Instrução Normativa Ibama nº 21/2024]] | 17/10/2024 | Nova redação dos arts. 7º (caput e §§ 1º a 3º), 8º, 10, 11, § 4º, 14, V, 17, II, 21, V, 23, II, "b", 24, II, 47, § 1º, e do Anexo III; revogação do art. 24, III, e do art. 37 (Capítulo IV, Declaração de Porte Econômico). Conferida contra o HTML oficial da Imprensa Nacional; aplicado ao § 1º do art. 47 o texto que faltava no compilado. |
 
 ## Relação com outras normas {#relacao-normas}
 
@@ -698,7 +722,7 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 
 - **Norma irmã.** Esta IN rege o CTF de Atividades e Instrumentos de Defesa Ambiental (CTF/AIDA: consultores, técnicos e pessoas físicas e jurídicas que prestam serviços ambientais). O CTF de Atividades Potencialmente Poluidoras (CTF/APP) é regido pela [[instrucao-normativa-ibama-13-2021|IN Ibama nº 13/2021]].
 - **Normas revogadas por esta (art. 50).** As INs Ibama nº 10/2013 e nº 15/2015 não estão na base.
-- **Alteradora fora da base.** A IN Ibama nº 21/2024 não está na base; as relações foram registradas só aqui.
+- **Alterações de 2024.** A [[instrucao-normativa-ibama-21-2024|Instrução Normativa Ibama nº 21/2024]] altera os dispositivos indicados e revoga o art. 24, III, e o Capítulo IV. A publicação oficial permitiu conferir o § 1º do art. 47.
 - **Sanção por falta de inscrição.** O [[#art48_cpt_inc1|art. 48, I]] remete ao [[lei-federal-6938-1981#art17-i|art. 17-I da Lei nº 6.938/1981]], que fixa as multas para quem exerce as atividades do art. 17, I e II, sem inscrição nos cadastros.
 
 ## Observações de aplicação {#observacoes-aplicacao}
@@ -724,3 +748,5 @@ fonte: "Texto compilado do Ibama em PDF enviado por Leo (\"Este texto não subst
 - Anexo II: dois códigos CBO aparecem duas vezes, como no original: 2147-40 (Engenheiro de minas e Engenheiro de minas (projeto)) e 2251-42 (Médico da estratégia de saúde da família, em duas linhas com áreas diferentes). A legenda da coluna ID (A e B) foi mantida como linhas antes da tabela.
 - Tabelas: Anexo I com 17 linhas e Anexo II com 186; o total (203) confere com o número de códigos do PDF. As tabelas não têm título próprio no original e receberam título descritivo.
 - Assinatura: "(assinado eletronicamente) EDUARDO FORTUNATO BIM – Presidente do Ibama".
+
+- O § 1º do art. 47 foi atualizado de acordo com o art. 1º da [[instrucao-normativa-ibama-21-2024|IN Ibama nº 21/2024]].
