@@ -122,6 +122,18 @@ RESOLVE:
 
 ---
 
+### ANEXO I {#anexo1}
+
+Modelo de declaração da veracidade das informações prestadas.
+
+### ANEXO II {#anexo2}
+
+Modelo de declaração do empreendedor pelo Licenciamento por Adesão e Compromisso.
+
+### ANEXO III {#anexo3}
+
+Modelo de declaração do responsável técnico pelo Licenciamento por Adesão e Compromisso.
+
 ## Relação com outras normas {#relacao-outras-normas}
 
 Observação do conversor (não é texto normativo):
@@ -132,6 +144,6 @@ Observação do conversor (não é texto normativo):
 
 Fonte: portal Legislação Estadual do Paraná, Casa Civil (https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=248154&tipoVisualizacao=alterado), visualização "Alterado" (todas as redações; a base guarda só a em vigor: as anteriores, tachadas no portal, não foram transcritas). O portal diz: "Este texto não substitui o publicado no Diário Oficial do Estado". 
 
-- O texto cita anexo(s) que não constam do SIA (não transcritos).
+- Anexos I–III recuperados no [arquivo oficial da Casa Civil (58957), pp. 1–3](https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=abrirAnexo&codArquivoAnexado=58957), acesso em 31/12/2026. Três modelos (tipo 1); somente os nomes, conforme padrão da base.
 - Convertido automaticamente pelo `scripts/conversor_sia/portal.py` (texto do portal, parser do `sia.py`).
 - Título no portal: "Resolução SEDEST 027 - 14 de Maio de 2021".

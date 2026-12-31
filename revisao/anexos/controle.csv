@@ -1,7 +1,7 @@
 arquivo;situacao;data;alteracoes;observacao
-normas/anexos/instrucao-normativa-iat-13-2026-anexo4.md;pendente;;;
-normas/anexos/instrucao-normativa-iat-13-2026-anexo5.md;pendente;;;
-normas/anexos/instrucao-normativa-iat-13-2026-anexo6.md;pendente;;;
+normas/anexos/instrucao-normativa-iat-13-2026-anexo4.md;sem_alteracao;2026-12-31;"Conferência integral do texto; sem conteúdo faltante";"IAT pp. 21–31; conteúdo normativo cotejado com imagens e tokens; formatação dos títulos fora do escopo."
+normas/anexos/instrucao-normativa-iat-13-2026-anexo5.md;sem_alteracao;2026-12-31;"Conferência integral do texto; sem conteúdo faltante";"IAT pp. 21–31; conteúdo normativo cotejado com imagens e tokens; formatação dos títulos fora do escopo."
+normas/anexos/instrucao-normativa-iat-13-2026-anexo6.md;sem_alteracao;2026-12-31;"Conferência integral do texto; sem conteúdo faltante";"IAT pp. 21–31; conteúdo normativo cotejado com imagens e tokens; formatação dos títulos fora do escopo."
 normas/anexos/instrucao-normativa-iat-14-2026-anexo10.md;pendente;;;
 normas/anexos/instrucao-normativa-iat-14-2026-anexo3.md;pendente;;;
 normas/anexos/instrucao-normativa-iat-14-2026-anexo4.md;pendente;;;
@@ -371,7 +371,10 @@ normas/auxiliares/lei-estadual-10671-1993.md;pendente;;;
 normas/auxiliares/lei-estadual-15001-2006.md;pendente;;;
 normas/auxiliares/lei-estadual-15431-2007.md;pendente;;;
 normas/auxiliares/lei-estadual-18189-2014.md;pendente;;;
+normas/auxiliares/lei-estadual-21490-2023.md;pendente;;;
+normas/auxiliares/lei-estadual-21752-2023.md;pendente;;;
 normas/auxiliares/lei-estadual-22996-2026.md;pendente;;;
+normas/auxiliares/lei-estadual-23500-2026.md;pendente;;;
 normas/auxiliares/lei-federal-10352-2001.md;pendente;;;
 normas/auxiliares/lei-federal-10358-2001.md;pendente;;;
 normas/auxiliares/lei-federal-10932-2004.md;pendente;;;
@@ -839,13 +842,13 @@ normas/instrucao-normativa-iat-1-2020.md;pendente;;;
 normas/instrucao-normativa-iat-11-2026.md;pendente;;;
 normas/instrucao-normativa-iat-12-2025.md;pendente;;;
 normas/instrucao-normativa-iat-13-2025.md;pendente;;;
-normas/instrucao-normativa-iat-13-2026.md;pendente;;;
-normas/instrucao-normativa-iat-14-2025.md;pendente;;;
+normas/instrucao-normativa-iat-13-2026.md;corrigida;2026-12-31;"3 modelos I–III; TRs IV–VI conferidos";"IAT pp.16–31; modelo I declara pendência ou embargo perante vários órgãos; TR VI tópicos 3/4/9 sem itens no original, preservados."
+normas/instrucao-normativa-iat-14-2025.md;corrigida;2026-12-31;3 modelos I–III;"PDF oficial IAT pp. 8–10; tipo 1"
 normas/instrucao-normativa-iat-14-2026.md;pendente;;;
 normas/instrucao-normativa-iat-15-2025.md;pendente;;;
 normas/instrucao-normativa-iat-16-2025.md;pendente;;;
 normas/instrucao-normativa-iat-17-2025.md;pendente;;;
-normas/instrucao-normativa-iat-18-2025.md;pendente;;;
+normas/instrucao-normativa-iat-18-2025.md;aguarda_leo;2026-12-31;"Divergência documental; matriz e modelos não publicados neste lote";"DIOE 11.891, 28/04/2025, p.64 (https://www.dioe.pr.gov.br/portal/edicoes/download/15760/64): PCA nas três faixas primárias; PDF IAT p.49: PCA/RAS/EIA-RIMA. Ambas imprimem 10 km < L > 30 km. Confirmar retificação/republicação ou autorizar incorporar original com ressalva. Modelos II/III repetem II no cabeçalho. Nenhuma alteração na norma ou ficha."
 normas/instrucao-normativa-iat-19-2025.md;pendente;;;
 normas/instrucao-normativa-iat-2-2021.md;pendente;;;
 normas/instrucao-normativa-iat-2-2024.md;pendente;;;
@@ -980,6 +983,7 @@ normas/lei-estadual-20070-2019.md;pendente;;;
 normas/lei-estadual-20223-2020.md;pendente;;;
 normas/lei-estadual-20448-2020.md;pendente;;;
 normas/lei-estadual-20607-2021.md;pendente;;;
+normas/lei-estadual-20656-2021.md;pendente;;;
 normas/lei-estadual-20929-2021.md;pendente;;;
 normas/lei-estadual-21023-2022.md;pendente;;;
 normas/lei-estadual-22252-2024.md;pendente;;;
@@ -1919,7 +1923,7 @@ normas/resolucao-cema-89-2013.md;pendente;;;
 normas/resolucao-cema-90-2013.md;pendente;;;
 normas/resolucao-cema-94-2014.md;pendente;;;
 normas/resolucao-cema-98-2016.md;pendente;;;
-normas/resolucao-cerh-100-2016.md;pendente;;;
+normas/resolucao-cerh-100-2016.md;pendente;;;"Deliberação 11/2016 e Anexo I recuperados no PDF oficial IAT (18 pp.); tabelas em imagem pp. 7–16, transcrição integral e dupla conferência de coordenadas pendentes; nenhum trecho incorporado."
 normas/resolucao-cerh-102-2017.md;pendente;;;
 normas/resolucao-cerh-122-2023.md;pendente;;;
 normas/resolucao-cerh-18-2021.md;pendente;;;
@@ -1964,8 +1968,11 @@ normas/resolucao-conama-241-1998.md;pendente;;;
 normas/resolucao-conama-242-1998.md;pendente;;;
 normas/resolucao-conama-248-1999.md;pendente;;;
 normas/resolucao-conama-273-2000.md;pendente;;;
+normas/resolucao-conama-274-2000.md;pendente;;;
+normas/resolucao-conama-275-2001.md;pendente;;;
 normas/resolucao-conama-279-2001.md;pendente;;;
 normas/resolucao-conama-281-2001.md;pendente;;;
+normas/resolucao-conama-284-2001.md;pendente;;;
 normas/resolucao-conama-286-2001.md;pendente;;;
 normas/resolucao-conama-297-2002.md;pendente;;;
 normas/resolucao-conama-3-1988.md;pendente;;;
@@ -1984,6 +1991,7 @@ normas/resolucao-conama-335-2003.md;pendente;;;
 normas/resolucao-conama-341-2003.md;pendente;;;
 normas/resolucao-conama-357-2005.md;pendente;;;
 normas/resolucao-conama-358-2005.md;pendente;;;
+normas/resolucao-conama-359-2005.md;pendente;;;
 normas/resolucao-conama-362-2005.md;pendente;;;
 normas/resolucao-conama-368-2006.md;pendente;;;
 normas/resolucao-conama-375-2006.md;pendente;;;
@@ -2035,6 +2043,7 @@ normas/resolucao-conama-467-2015.md;pendente;;;
 normas/resolucao-conama-470-2015.md;pendente;;;
 normas/resolucao-conama-472-2015.md;pendente;;;
 normas/resolucao-conama-474-2016.md;pendente;;;
+normas/resolucao-conama-479-2017.md;pendente;;;
 normas/resolucao-conama-481-2017.md;pendente;;;
 normas/resolucao-conama-482-2017.md;pendente;;;
 normas/resolucao-conama-490-2018.md;pendente;;;
@@ -2048,6 +2057,7 @@ normas/resolucao-conama-5-1985.md;pendente;;;
 normas/resolucao-conama-5-1988.md;pendente;;;
 normas/resolucao-conama-5-1993.md;pendente;;;
 normas/resolucao-conama-506-2024.md;pendente;;;
+normas/resolucao-conama-510-2025.md;pendente;;;
 normas/resolucao-conama-513-2026.md;pendente;;;
 normas/resolucao-conama-516-2026.md;pendente;;;
 normas/resolucao-conama-517-2026.md;pendente;;;
@@ -2082,7 +2092,7 @@ normas/resolucao-sedest-17-2020.md;pendente;;;
 normas/resolucao-sedest-18-2020.md;pendente;;;
 normas/resolucao-sedest-2-2020.md;pendente;;;
 normas/resolucao-sedest-2-2025.md;pendente;;;
-normas/resolucao-sedest-27-2021.md;pendente;;;
+normas/resolucao-sedest-27-2021.md;corrigida;2026-12-31;3 modelos I–III;"Casa Civil arquivo 58957 pp. 1–3; tipo 1"
 normas/resolucao-sedest-3-2020.md;pendente;;;
 normas/resolucao-sedest-30-2022.md;pendente;;;
 normas/resolucao-sedest-32-2022.md;pendente;;;
@@ -2158,4 +2168,3 @@ normas/resolucao-sema-8-2006.md;pendente;;;
 normas/resolucao-sema-80-2015.md;corrigida;2026-12-29;"Anexo I: tabela 17 linhas x 6 colunas; 3 notas";"PDF oficial ato 151160/anexo 37473; pontuação em branco como original."
 normas/resolucao-sema-9-2004.md;pendente;;;
 normas/resolucao-sfb-16-2012.md;pendente;;;
-normas/resolucao-conama-284-2001.md;pendente;;;
