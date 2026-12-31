@@ -1,7 +1,7 @@
 {
   "formato": "aplicabilidade/1",
   "norma": "instrucao-normativa-iat-13-2026",
-  "norma_sha256": "8973c83b54713547efd3d9903e89486f1714556f9c8c7e55ccccffb265a712d1",
+  "norma_sha256": "ee03ab7e2bbc2be5c4d0ed396dee6f1c93708b5af30306f0915b83060bbca9c6",
   "data_leitura": "2026-12-30",
   "papel": "procedimento",
   "resumo": "Estações comerciais de telecomunicações regulamentadas pela ANATEL (9 kHz a 300 GHz) no Paraná: DLAM só com todos os critérios locacionais e ausência de supressão; LAS quando critério falha; LASR para regularização. Exige documentação específica, laudos radiométricos, regularidade ANATEL, PCAS/RCA e automonitoramento conforme a modalidade.",

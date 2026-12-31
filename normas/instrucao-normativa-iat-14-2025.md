@@ -138,9 +138,23 @@ RESOLVE
 **Art. 13, caput** {#art13_cpt} Esta Instrução Normativa entra em vigor na data de sua publicação.
 
 
+### ANEXO I {#anexo1}
+
+Modelo de declaração da veracidade das informações prestadas.
+
+### ANEXO II {#anexo2}
+
+Modelo de declaração do empreendedor pelo Licenciamento por Adesão e Compromisso.
+
+### ANEXO III {#anexo3}
+
+Modelo de declaração do responsável técnico pelo Licenciamento por Adesão e Compromisso.
+
 ## Notas de transcrição
 
 - Rodapés institucionais, paginação e assinaturas eletrônicas foram omitidos.
 - A grafia e a redação do PDF foram preservadas; a estrutura foi normalizada para a marcação da base.
 
 - Revisão de padronização de 31/12/2026: fonte oficial IAT ([PDF integral](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-05/instrucao_normativa_14-2025_-_retirada_de_especies_exoticas_em_app_-_23.754.517-6.pdf)). Rótulos editoriais, hierarquia, espaços e continuidades conferidos; preservados todos os IDs, links e conteúdo normativo. Restituído o O em “Os processos” no art. 11 e unidas três continuidades confirmadas; hífen em “matéria-prima” restituído conforme imagem da p. 1.
+
+- Anexos I–III recuperados no [PDF oficial do IAT, pp. 8–10](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-05/instrucao_normativa_14-2025_-_retirada_de_especies_exoticas_em_app_-_23.754.517-6.pdf#page=8), e no [DIOE nº 11.890, 25/04/2025, p. 57](https://www.dioe.pr.gov.br/portal/edicoes/download/15759/57), acesso em 31/12/2026. Três modelos (tipo 1); somente os nomes, conforme padrão da base.

@@ -19,7 +19,7 @@ revoga: []
 revogado_por: []
 cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-13433-2026]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-8680-2013]]", "[[decreto-estadual-9541-2025]]", "[[instrucao-normativa-iat-4-2025]]", "[[instrucao-normativa-ibama-13-2021]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-11934-2009]]", "[[lei-federal-12651-2012]]", "[[lei-federal-13116-2015]]", "[[lei-federal-6938-1981]]", "[[portaria-iat-429-2026]]", "[[resolucao-conama-6-1986]]"]
 tags: [autorizacao-ambiental, car, condicionante, fauna, licenciamento-ambiental, monitoramento, outorga, renovacao, responsavel-tecnico, sancao, supressao-vegetacao, taxa-ambiental, terraplanagem, unidade-conservacao, validade]
-anexos: "tipo 2 (arquivos próprios): 4, 5, 6"
+anexos: "tipo 1 (modelos): I, II e III; tipo 2 (arquivos próprios): 4, 5, 6"
 fonte: "PDF fornecido pelo usuário (instrucao_normativa_13-2026-estabelece_criterios_para_licenciamento_ambiental_de_estacoes_comerciais_de_campos_eletromagneticos.pdf, 32 páginas)"
 ---
 
@@ -270,6 +270,18 @@ CAPÍTULOIII DOS PRAZOS DE VALIDADE DAS LICENÇAS
 
 IVONETE COELHO DA SILVA CHAVES Diretora-Presidente do Instituto Água e Terra em exercício [[portaria-iat-429-2026|Portaria IAT nº 429, de 12 de junho de 2026]]
 
+### ANEXO I {#anexo1}
+
+Modelo de declaração de ausência de embargo.
+
+### ANEXO II {#anexo2}
+
+Modelo de declaração de veracidade das informações prestadas.
+
+### ANEXO III {#anexo3}
+
+Modelo de anuência do proprietário em imóvel locado.
+
 ### ANEXO 4 {#anexo4}
 [[instrucao-normativa-iat-13-2026-anexo4|Texto e análise técnica do Anexo 4]]
 
@@ -283,3 +295,6 @@ IVONETE COELHO DA SILVA CHAVES Diretora-Presidente do Instituto Água e Terra em
 
 - Rodapés institucionais, paginação e assinaturas eletrônicas foram omitidos.
 - A grafia e a redação do PDF foram preservadas; a estrutura foi normalizada para a marcação da base.
+
+- Anexos I–III recuperados no [PDF oficial do IAT, pp. 16–20](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-07/instrucao_normativa_13-2026-estabelece_criterios_para_licenciamento_ambiental_de_estacoes_comerciais_de_campos_eletromagneticos.pdf#page=16), acesso em 31/12/2026. Três modelos (tipo 1); somente os nomes. Anexo I: o modelo declara ausência de “pendência ou embargo” perante Ministério do Trabalho, IBAMA, Corpo de Bombeiros da Polícia Militar do Paraná, IAT, Defesa Civil, Prefeitura e outros órgãos com competência para tal; os arts. 8, 9, 11 e 12 mencionam a ausência de embargo da área. Não confundir declaração com certidão emitida por tais órgãos.
+- Os TRs IV–VI existentes foram conferidos integralmente com as pp. 21–31 do mesmo PDF. No Anexo VI, os tópicos 3 (campos eletromagnéticos), 4 (ruído) e 9 (condicionantes anteriores) constam apenas como títulos no original; não há itens impressos abaixo deles. Não completar por inferência.
