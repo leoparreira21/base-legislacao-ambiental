@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-1940-1996]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6660-2008]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-1940-1996]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6660-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[portaria-iat-17-2025]]", "[[resolucao-conama-2-1994]]", "[[resolucao-conjunta-ibama-sema-iap-7-2008]]"]
 tags: [car, condicionante, licenciamento-ambiental, monitoramento, reserva-legal, responsavel-tecnico, sancao, taxa-ambiental, validade]
 anexos: "tipo 1 (modelos): I, II e III"
 fonte: "PDF fornecido pelo usuário (instrucao_normativa_14-2025_-_retirada_de_especies_exoticas_em_app_-_23.754.517-6.pdf, 10 páginas)"
@@ -27,7 +27,7 @@ fonte: "PDF fornecido pelo usuário (instrucao_normativa_14-2025_-_retirada_de_e
 
 > **Súmula:** Estabelece procedimentos administrativos para retirada de Espécies Exóticas em Áreas de Preservação Permanente - APP.
 
-**Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 2 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela Lei Estadual nº 10.066, de 27 de julho 1992, [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
+**Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 2 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
 Considerando a [[lei-federal-11428-2006|Lei Federal nº 11.428, de 22 de dezembro de 2006]], que dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica, e dá outras providências;
 
@@ -43,9 +43,9 @@ Considerando a [[lei-estadual-11054-1995|Lei Estadual nº 11.054, de 11 de janei
 
 Considerando o [[decreto-estadual-1940-1996|Decreto Estadual nº 1.940, de 03 de junho de 1996]], que instituiu o Sistema Estadual de Reposição Florestal Obrigatória (SERFLOR) no estado do Paraná;
 
-Considerando o disposto na Resolução do Conselho Nacional do Meio Ambiente - CONAMA, nº 02, de 18 de março de 1994, que define as formações vegetais primárias e estágios sucessionais de vegetação secundária, com finalidade de orientar os procedimentos de licenciamento de exploração da vegetação nativa no estado do Paraná;
+Considerando o disposto na [[resolucao-conama-2-1994|Resolução do Conselho Nacional do Meio Ambiente - CONAMA, nº 02, de 18 de março de 1994]], que define as formações vegetais primárias e estágios sucessionais de vegetação secundária, com finalidade de orientar os procedimentos de licenciamento de exploração da vegetação nativa no estado do Paraná;
 
-Considerando a Resolução Conjunta IBAMA/SEMA/IAP nº 07, de 18 de abril de 2008, que regulamenta a exploração eventual de espécies arbóreas nativas em remanescentes de vegetação nativa do Bioma Mata Atlântica, em ambientes rurais e em áreas urbanas;
+Considerando a [[resolucao-conjunta-ibama-sema-iap-7-2008|Resolução Conjunta IBAMA/SEMA/IAP nº 07, de 18 de abril de 2008]], que regulamenta a exploração eventual de espécies arbóreas nativas em remanescentes de vegetação nativa do Bioma Mata Atlântica, em ambientes rurais e em áreas urbanas;
 
 Considerando a necessidade de disciplinar e padronizar os procedimentos relativos quanto a retirada de Espécies Exóticas em Áreas de Preservação Permanente no Estado do Paraná;
 
@@ -71,10 +71,10 @@ RESOLVE
 - **Art. 4º, inciso III** {#art4_cpt_inc3} Comprovante de pagamento da taxa ambiental, de acordo com as tabelas e normas vigentes;
 - **Art. 4º, inciso IV** {#art4_cpt_inc4} Transcrição ou matricula do cartório de registro de imóveis atualizada, no máximo 90 dias; ou prova de justa posse, com anuência dos confrontantes, no caso do requerente não possuir documentação legal do imóvel;
 - **Art. 4º, inciso V** {#art4_cpt_inc5} Contrato de comodato ou de arrendamento da área pelo prazo compatível com o ciclo da espécie manejada constante no requerimento, quando couber;
-- **Art. 4º, inciso VI** {#art4_cpt_inc6} Recibo do Cadastro Ambiental Rural - CAR, conforme Lei Federal nº 12.651/12;
+- **Art. 4º, inciso VI** {#art4_cpt_inc6} Recibo do Cadastro Ambiental Rural - CAR, conforme [[lei-federal-12651-2012|Lei Federal nº 12.651/12]];
 - **Art. 4º, inciso VII** {#art4_cpt_inc7} Projeto técnico georreferenciado da substituição de espécies exóticas por floresta heterogênea com espécies nativas em APP, objetivando recuperar a diversidade biológica original do local, conforme Termo de Referência constante no Plano de
 
-Recuperação de Áreas Degradadas – PRAD conforme Portaria do IAT nº 17, de 15 de janeiro de 2025 ou outra que vier substituí-la;
+Recuperação de Áreas Degradadas – PRAD conforme [[portaria-iat-17-2025|Portaria do IAT nº 17, de 15 de janeiro de 2025]] ou outra que vier substituí-la;
 - **Art. 4º, inciso VIII** {#art4_cpt_inc8} Declaração de verdade das informações prestadas, conforme modelo do ANEXO I;
 - **Art. 4º, inciso IX** {#art4_cpt_inc9} Declaração do empreendedor pelo Licenciamento por Adesão e Compromisso conforme modelo do ANEXO II e;
 - **Art. 4º, inciso X** {#art4_cpt_inc10} Declaração do Responsável Técnico pelo Licenciamento Por Adesão e Compromisso conforme modelo do ANEXO III, acompanhada da respectiva Anotação de Responsabilidade Técnica.
@@ -83,7 +83,7 @@ Recuperação de Áreas Degradadas – PRAD conforme Portaria do IAT nº 17, de 
 
 ###### Art. 5º {#art5}
 
-**Art. 5º, caput** {#art5_cpt} Ficam dispensados do cumprimento dos incisos VII e X do artigo 4º desta resolução, os imóveis em que a retirada seja igual ou inferior a 500 (quinhentas) árvores de espécies exóticas.
+**Art. 5º, caput** {#art5_cpt} Ficam dispensados do cumprimento dos [[#art4_cpt_inc7|incisos VII]] e [[#art4_cpt_inc10|X do artigo 4º]] desta resolução, os imóveis em que a retirada seja igual ou inferior a 500 (quinhentas) árvores de espécies exóticas.
 
 ###### Art. 6º {#art6}
 
@@ -93,7 +93,7 @@ Recuperação de Áreas Degradadas – PRAD conforme Portaria do IAT nº 17, de 
 - **Art. 6º, inciso III** {#art6_cpt_inc3} Comprovante de pagamento da taxa ambiental, de acordo com as tabelas e normas vigentes;
 - **Art. 6º, inciso IV** {#art6_cpt_inc4} Transcrição ou matricula do cartório de registro de imóveis atualizada, no máximo 90 dias; ou prova de justa posse, com anuência dos confrontantes, no caso do requerente não possuir documentação legal do imóvel;
 - **Art. 6º, inciso V** {#art6_cpt_inc5} Contrato de comodato ou de arrendamento da área pelo prazo compatível com o ciclo da espécie manejada constante no requerimento, quando couber;
-- **Art. 6º, inciso VI** {#art6_cpt_inc6} Recibo do Cadastro Ambiental Rural - CAR, conforme Lei Federal nº 12.651/12;
+- **Art. 6º, inciso VI** {#art6_cpt_inc6} Recibo do Cadastro Ambiental Rural - CAR, conforme [[lei-federal-12651-2012|Lei Federal nº 12.651/12]];
 - **Art. 6º, inciso VII** {#art6_cpt_inc7} Projeto técnico de recuperação por meio da condução da regeneração natural da área, a depender da melhor opção técnica para cada caso; para garantia da função ambiental das Áreas de Preservação Permanente;
 - **Art. 6º, inciso VIII** {#art6_cpt_inc8} Declaração de verdade das informações prestadas, conforme modelo do ANEXO I;
 - **Art. 6º, inciso IX** {#art6_cpt_inc9} Declaração do empreendedor pelo Licenciamento por Adesão e Compromisso conforme modelo do ANEXO II e;
@@ -110,7 +110,7 @@ pioneiras e áreas com vegetação natural próximas, capacidade de resiliência
 
 ###### Art. 7º {#art7}
 
-**Art. 7º, caput** {#art7_cpt} Ficam dispensados do cumprimento dos incisos VII e X do artigo 6º desta resolução, os imóveis em que a retirada seja igual ou inferior a 500 (quinhentas) árvores de espécies exóticas.
+**Art. 7º, caput** {#art7_cpt} Ficam dispensados do cumprimento dos [[#art6_cpt_inc7|incisos VII]] e [[#art6_cpt_inc10|X do artigo 6º]] desta resolução, os imóveis em que a retirada seja igual ou inferior a 500 (quinhentas) árvores de espécies exóticas.
 
 ###### Art. 8º {#art8}
 

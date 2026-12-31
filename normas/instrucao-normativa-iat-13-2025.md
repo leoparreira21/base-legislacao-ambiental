@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: ["[[portaria-iap-65-2021]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-9415-2025]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-11977-2022]]", "[[lei-federal-11428-2006]]", "[[decreto-federal-6660-2008]]", "[[lei-federal-12651-2012]]", "[[lei-estadual-22252-2024]]", "[[decreto-estadual-9541-2025]]", "[[lei-estadual-11054-1995]]", "[[decreto-estadual-1940-1996]]", "[[resolucao-conjunta-ibama-sema-iap-5-2008]]", "[[resolucao-conama-2-1994]]", "[[resolucao-conjunta-ibama-sema-iap-7-2008]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-1940-1996]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6660-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[portaria-iat-65-2021]]", "[[resolucao-conama-2-1994]]", "[[resolucao-conjunta-ibama-sema-iap-5-2008]]", "[[resolucao-conjunta-ibama-sema-iap-7-2008]]"]
 tags: [anuencia, area-prioritaria, estudo-impacto-ambiental, especie-exotica, licenciamento-ambiental, plantio-florestal, supressao-vegetacao, unidade-conservacao, zona-amortecimento]
 anexos: nenhum
 fonte: PDF assinado digitalmente pelo Diretor-Presidente do IAT em 24/04/2025 (eProtocolo nº 23.754.411-0, 4 páginas)
@@ -82,7 +82,7 @@ RESOLVE
 
 ###### Art. 6º {#art6}
 
-**Art. 6º, caput** {#art6_cpt} Fica revogada a Portaria IAP nº 65, de 23 de fevereiro de 2021.
+**Art. 6º, caput** {#art6_cpt} Fica revogada a [[portaria-iat-65-2021|Portaria IAP nº 65, de 23 de fevereiro de 2021]].
 
 ###### Art. 7º {#art7}
 
@@ -90,3 +90,7 @@ RESOLVE
 
 EVERTON LUIZ DA COSTA SOUZA  
 Diretor-Presidente do Instituto Água e Terra
+
+## Notas de transcrição
+
+- O art. 6º cita a Portaria IAP nº 65, de 23/02/2021; a [publicação original, p. 65](https://www.dioe.pr.gov.br/portal/edicoes/download/11523/65) identifica a Portaria IAT nº 65, de 22/02/2021, sobre EIA/RIMA de projetos agropecuários e plantios exóticos. Manteve-se a redação e apontou-se o link ao ato identificado.

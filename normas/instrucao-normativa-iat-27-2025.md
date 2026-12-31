@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: ["[[portaria-iap-699-2024]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-9415-2025]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-11977-2022]]", "[[lei-federal-11428-2006]]", "[[decreto-federal-6660-2008]]", "[[lei-federal-12651-2012]]", "[[lei-estadual-22252-2024]]", "[[decreto-estadual-9541-2025]]", "[[lei-estadual-11054-1995]]", "[[decreto-estadual-1940-1996]]", "[[resolucao-conjunta-ibama-sema-iap-7-2008]]", "[[lei-federal-9605-1998]]", "[[decreto-federal-6514-2008]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-1940-1996]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6514-2008]]", "[[decreto-federal-6660-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-11054-1995]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-9605-1998]]", "[[portaria-iat-699-2024]]", "[[resolucao-conjunta-ibama-sema-iap-7-2008]]"]
 tags: [autorizacao-ambiental, car, cnpj, ctf, dominialidade, embargo, eprotocolo, licenciamento-ambiental, procuracao, renovacao, sancao, serraria, taxa-ambiental, validade]
 anexos: nenhum
 fonte: PDF da republicação assinado digitalmente pelo Diretor-Presidente do IAT em 30/05/2025 (eProtocolo nº 23.754.787-0, 4 páginas)
@@ -96,7 +96,7 @@ RESOLVE
 
 ###### Art. 7º {#art7}
 
-**Art. 7º, caput** {#art7_cpt} Fica revogada a Portaria IAP nº 699, de 18 de dezembro de 2024.
+**Art. 7º, caput** {#art7_cpt} Fica revogada a [[portaria-iat-699-2024|Portaria IAP nº 699, de 18 de dezembro de 2024]].
 
 ###### Art. 8º {#art8}
 
@@ -104,3 +104,7 @@ RESOLVE
 
 EVERTON LUIZ DA COSTA SOUZA  
 Diretor-Presidente do Instituto Água e Terra
+
+## Notas de transcrição
+
+- O art. 7º cita Portaria IAP nº 699/2024; a [epígrafe oficial](https://www.dioe.pr.gov.br/portal/edicoes/download/15470/45) e o [art. 1º](https://www.dioe.pr.gov.br/portal/edicoes/download/15470/46) identificam a Portaria IAT nº 699, de 18/12/2024, sobre serraria móvel. Manteve-se a redação e apontou-se o link ao ato identificado.
