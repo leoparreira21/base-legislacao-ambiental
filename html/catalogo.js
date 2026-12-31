@@ -28333,6 +28333,19 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-282-2001",
+"norma": "Resolução CONAMA nº 282, de 12 de julho de 2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2001,
+"ementa": "Estabelece os requisitos para os conversores catalíticos destinados à reposição, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Conformidade ambiental de catalisadores de reposição",
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-284-2001",
 "norma": "Resolução CONAMA nº 284/2001",
 "tipo": "resolucao",
@@ -28362,6 +28375,19 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Licenciamento em regiões endêmicas de malária",
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-291-2001",
+"norma": "Resolução CONAMA nº 291, de 25 de outubro de 2001",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2001,
+"ementa": "Regulamenta os conjuntos para conversão de veículos para o uso do gás natural e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Certificação de componentes para conversão veicular a gás natural",
 "temas": {}
 },
 {
@@ -28689,6 +28715,32 @@ window.CATALOGO_NORMAS = [
 "turismo": "",
 "zona-costeira": ""
 }
+},
+{
+"arquivo": "resolucao-conama-342-2003",
+"norma": "Resolução CONAMA nº 342, de 25 de setembro de 2003",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2003,
+"ementa": "Estabelece novos limites para emissões de gases poluentes por ciclomotores, motociclos e veículos similares novos, em observância à Resolução nº 297, de 26 de fevereiro de 2002, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Limites de emissões nas fases iniciais do PROMOT",
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-350-2004",
+"norma": "Resolução CONAMA nº 350, de 6 de julho de 2004",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2004,
+"ementa": "Dispõe sobre o licenciamento ambiental específico das atividades de aquisição de dados sísmicos marítimos e em zonas de transição.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Licenciamento de pesquisa sísmica marítima e em zonas de transição",
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-354-2004",

@@ -130,7 +130,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#chamine` | 5 |
 | `#chumbo` | 7 |
 | `#cianobacteria` | 7 |
-| `#ciclomotor` | 1 |
+| `#ciclomotor` | 2 |
 | `#cimento` | 5 |
 | `#cipa` | 1 |
 | `#cites` | 2 |
@@ -251,7 +251,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#embalagem` | 18 |
 | `#embalagem-agrotoxico` | 1 |
 | `#embargo` | 26 |
-| `#emissao-atmosferica` | 90 |
+| `#emissao-atmosferica` | 93 |
 | `#emissao-evaporativa` | 5 |
 | `#emissario-submarino` | 2 |
 | `#emolumento` | 1 |
@@ -261,7 +261,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#encerramento` | 28 |
 | `#encerramento-parcial` | 2 |
 | `#energia-eletrica` | 2 |
-| `#ensaio` | 2 |
+| `#ensaio` | 3 |
 | `#ensaio-percolacao` | 1 |
 | `#episodio-critico` | 5 |
 | `#eprotocolo` | 2 |
@@ -281,7 +281,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#estagio-sucessional` | 10 |
 | `#estrutura-nautica` | 6 |
 | `#estudo-ambiental` | 60 |
-| `#estudo-impacto-ambiental` | 65 |
+| `#estudo-impacto-ambiental` | 66 |
 | `#estudo-impacto-vizinhanca` | 4 |
 | `#estudo-tecnico-preliminar` | 1 |
 | `#eta` | 1 |
@@ -302,7 +302,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#florestas-publicas` | 2 |
 | `#fonte-existente` | 1 |
 | `#fonte-fixa` | 8 |
-| `#fonte-movel` | 21 |
+| `#fonte-movel` | 23 |
 | `#fonte-radioativa` | 1 |
 | `#formas-jovens` | 5 |
 | `#forno` | 1 |
@@ -317,7 +317,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fundo-ambiental` | 5 |
 | `#galvanoplastia` | 4 |
 | `#garantia-contratual` | 1 |
-| `#gas-natural` | 5 |
+| `#gas-natural` | 6 |
 | `#gee` | 8 |
 | `#geologia` | 12 |
 | `#georreferenciamento` | 27 |
@@ -437,7 +437,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#licenca-vencida` | 7 |
 | `#licenciamento-ambiental` | 333 |
 | `#licenciamento-bifasico` | 11 |
-| `#licenciamento-federal` | 7 |
+| `#licenciamento-federal` | 8 |
 | `#licenciamento-monofasico` | 52 |
 | `#licenciamento-municipal` | 12 |
 | `#licenciamento-ordinario` | 1 |
@@ -466,7 +466,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#manguezal` | 2 |
 | `#manifestacao-juridica` | 3 |
 | `#manual-tecnico` | 3 |
-| `#manutencao-reparacao` | 7 |
+| `#manutencao-reparacao` | 8 |
 | `#maquina-agricola` | 2 |
 | `#maquina-rodoviaria` | 2 |
 | `#maricultura` | 6 |
@@ -507,7 +507,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#monitoramento-participativo` | 1 |
 | `#monitoramento-preventivo` | 2 |
 | `#motivacao` | 2 |
-| `#motociclo` | 4 |
+| `#motociclo` | 5 |
 | `#motor-diesel` | 8 |
 | `#motor-estacionario` | 1 |
 | `#motosserra` | 1 |
@@ -550,7 +550,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#oxigenio-referencia` | 4 |
 | `#pacuera` | 7 |
 | `#padrao-condicionamento` | 1 |
-| `#padrao-emissao` | 27 |
+| `#padrao-emissao` | 28 |
 | `#padrao-intermediario` | 1 |
 | `#padrao-lancamento` | 13 |
 | `#padrao-qualidade` | 16 |
@@ -590,7 +590,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#pesquisa` | 2 |
 | `#pesquisa-cientifica` | 3 |
 | `#pesquisa-mineral` | 7 |
-| `#pesquisa-sismica` | 1 |
+| `#pesquisa-sismica` | 2 |
 | `#petroleo` | 13 |
 | `#petroleo-gas` | 3 |
 | `#pev` | 4 |
@@ -664,7 +664,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#processo-industrial` | 2 |
 | `#processo-produtivo` | 1 |
 | `#processo-termico` | 1 |
-| `#proconve` | 15 |
+| `#proconve` | 16 |
 | `#procuracao` | 16 |
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 3 |
@@ -682,7 +682,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#projeto-executivo` | 5 |
 | `#projeto-instalacao` | 3 |
 | `#projeto-tecnico` | 1 |
-| `#promot` | 2 |
+| `#promot` | 3 |
 | `#pronar` | 4 |
 | `#prorrogacao` | 13 |
 | `#prorrogacao-automatica` | 4 |
@@ -919,6 +919,6 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#vrq` | 1 |
 | `#xisto` | 1 |
 | `#zona-amortecimento` | 19 |
-| `#zona-costeira` | 16 |
+| `#zona-costeira` | 17 |
 | `#zona-de-mistura` | 1 |
 | `#zoneamento` | 66 |
