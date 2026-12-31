@@ -82,7 +82,7 @@ RESOLVE:
 - **Art. 2º, caput, inciso IX** {#art2_cpt_inc9} CAS (Chemical Abstract Service): numeração internacional de informações sobre produtos químicos;
 - **Art. 2º, caput, inciso X** {#art2_cpt_inc10} combustão externa: processo de queima realizado em câmara de combustão cujos produtos de combustão não entram em contato direto com o material ou produto processado;
 - **Art. 2º, caput, inciso XI** {#art2_cpt_inc11} combustão não externa: processo de queima realizado em câmara de combustão cujos produtos de combustão entram em contato direto com o material ou produto processado;
-- **Art. 2º, caput, inciso XII** {#art2_cpt_inc12} concentração: relação entre a massa de um poluente e o volume em que ele está contido (C = m/V), devendo ser sempre relatada em miligramas por normal metro cúbico (Nm3), isto é, referido as condições normais de temperatura e pressão (CNTP), em base seca e, quando aplicável, na condição referencial de oxigênio estabelecida, utilizando-se sempre a notação mg/Nm3, CNTP - Condições Normais de Temperatura e Pressão:
+- **Art. 2º, caput, inciso XII** {#art2_cpt_inc12} concentração: relação entre a massa de um poluente e o volume em que ele está contido ($C = \frac{m}{V}$), devendo ser sempre relatada em miligramas por normal metro cúbico (Nm3), isto é, referido as condições normais de temperatura e pressão (CNTP), em base seca e, quando aplicável, na condição referencial de oxigênio estabelecida, utilizando-se sempre a notação mg/Nm3, CNTP - Condições Normais de Temperatura e Pressão:
   - **Art. 2º, caput, inciso XII, alínea "a"** {#art2_cpt_inc12_alia} pressão = 1013 mar (correspondente a 1 atmosfera ou 760 mmHg);
   - **Art. 2º, caput, inciso XII, alínea "b"** {#art2_cpt_inc12_alib} temperatura = 273 K (correspondente a 0°C).
 - **Art. 2º, caput, inciso XIII** {#art2_cpt_inc13} condição referencial de oxigênio: concentração de oxigênio definida para processos de combustão, com o objetivo de reverter o efeito da diluição dos gases em dutos e chaminés, devido ao excesso de ar, sendo que a conversão da concentração medida para a condição referencial de oxigênio deve ser realizada utilizando a equação especificada no [[#anexo1_lin1|Item 1 do Anexo I]], exceto nos casos em que houver injeção de oxigênio puro no processo;
@@ -974,7 +974,7 @@ RESOLVE:
 - **Art. 48, Tabela 1, linha 3** {#art48_tab1_lin3} Parâmetro: Material Particulado total (MPtotal) | Padrão: 50 mg/Nm³ (ref. 11% O2) | Frequência Monitoramento: Contínuo
 - **Art. 48, Tabela 1, linha 4** {#art48_tab1_lin4} Parâmetro: SOx (exceto quando o enxofre for proveniente da matéria-prima) | Padrão: 280 mg/Nm³, (ref. 11% de O₂) (1) | Frequência Monitoramento: Semestral
 - **Art. 48, Tabela 1, linha 5** {#art48_tab1_lin5} Parâmetro: SOx (exceto quando o enxofre for proveniente da matéria-prima) | Padrão: 400 mg/Nm³, expresso como SO₂ (teor de até 0,2% de SO₃ na farinha) (2) | Frequência Monitoramento: Semestral
-- **Art. 48, Tabela 1, linha 6** {#art48_tab1_lin6} Parâmetro: SOx (exceto quando o enxofre for proveniente da matéria-prima) | Padrão: 400/Nm³+(%SO₃-0,2).4.000 mg/Nm³, expresso como SO₂ (teor de SO3 na farinha entre 0,2% e 0,4%) (2) | Frequência Monitoramento: Semestral
+- **Art. 48, Tabela 1, linha 6** {#art48_tab1_lin6} Parâmetro: SOx (exceto quando o enxofre for proveniente da matéria-prima) | Padrão: $400/\text{Nm}^3 + (\%\text{SO}_3 - 0{,}2)\cdot 4.000\,\text{mg}/\text{Nm}^3$, expresso como SO₂ (teor de SO3 na farinha entre 0,2% e 0,4%) (2) | Frequência Monitoramento: Semestral
 - **Art. 48, Tabela 1, linha 7** {#art48_tab1_lin7} Parâmetro: SOx (exceto quando o enxofre for proveniente da matéria-prima) | Padrão: 1.200 mg/Nm³, expresso como SO₂ (teor acima de 0,4% de SO3 na farinha) (2) | Frequência Monitoramento: Semestral
 - **Art. 48, Tabela 1, linha 8** {#art48_tab1_lin8} Parâmetro: NOx (expresso como NO2) | Padrão: Fontes existentes: 800 mg/Nm³ (ref. 10% O2) | Frequência Monitoramento: Contínuo
 - **Art. 48, Tabela 1, linha 9** {#art48_tab1_lin9} Parâmetro: NOx (expresso como NO2) | Padrão: Fontes novas: 650 mg/Nm³ (ref. 10% O2) | Frequência Monitoramento: Contínuo
@@ -1757,19 +1757,19 @@ RESOLVE:
 **EQUAÇÕES APLICADAS**
 
 - **Anexo I, item I, linha 1** {#anexo1_lin1} I. Equação para conversão da concentração medida para concentração corrigida para condição referencial de oxigênio.
-- **Anexo I, item I, linha 2** {#anexo1_lin2} C<sub>R</sub> = (21 − O<sub>R</sub>) / (21 − O<sub>M</sub>) · C<sub>M</sub>
+- **Anexo I, item I, linha 2** {#anexo1_lin2} $C_R = \frac{21 - O_R}{21 - O_M}\cdot C_M$
 - **Anexo I, item I, linha 3** {#anexo1_lin3} Na qual:
 - **Anexo I, item I, linha 4** {#anexo1_lin4} C<sub>R</sub>: Concentração corrigida para condições referenciais em mg/Nm<sup>3</sup> ou ppmv
 - **Anexo I, item I, linha 5** {#anexo1_lin5} O<sub>R</sub>: Concentração referencial de Oxigênio em % por volume, não podendo ser maior que 19%
 - **Anexo I, item I, linha 6** {#anexo1_lin6} O<sub>M</sub>: Concentração medida de Oxigênio em % por volume, ou 19% quando a O<sub>M</sub> for maior que 19%
 - **Anexo I, item I, linha 7** {#anexo1_lin7} C<sub>M</sub>: concentração medida em mg/Nm<sup>3</sup> ou ppmv.
 - **Anexo I, item II, linha 8** {#anexo1_lin8} II. Equação para cálculo da superfície de eletroforese
-- **Anexo I, item II, linha 9** {#anexo1_lin9} Superfície de eletroforese (m<sup>2</sup>) = 2 massa objeto metálico (kg) / [espessura média da lâmina (m) · densidade média da lâmina (kg/m<sup>3</sup>)]
+- **Anexo I, item II, linha 9** {#anexo1_lin9} $\text{Superfície de eletroforese}\,(\text{m}^2) = \frac{2\,\text{massa objeto metálico (kg)}}{\text{espessura média da lâmina (m)}\cdot\text{densidade média da lâmina}\,(\text{kg}/\text{m}^3)}$
 - **Anexo I, item III, linha 10** {#anexo1_lin10} III. Equações para cálculo da altura de dutos ou chaminés.
-- **Anexo I, item III, linha 11** {#anexo1_lin11} A<sub>f</sub> = A<sub>t</sub> − E
-- **Anexo I, item III, linha 12** {#anexo1_lin12} A<sub>t</sub> = 3,5 · (T · f|p)<sup>0,52</sup>
-- **Anexo I, item III, linha 13** {#anexo1_lin13} E = (v<sub>c</sub> · d<sub>c</sub> / v) · (1,5 + (0,00268 · P · (Δt · d<sub>c</sub> / t<sub>c</sub>)))
-- **Anexo I, item III, linha 14** {#anexo1_lin14} v = v<sub>10</sub> ((A<sub>t</sub> / 10)<sup>0,28</sup>)
+- **Anexo I, item III, linha 11** {#anexo1_lin11} $A_f = A_t - E$
+- **Anexo I, item III, linha 12** {#anexo1_lin12} $A_t = 3{,}5\cdot(T\cdot f\lvert p)^{0{,}52}$
+- **Anexo I, item III, linha 13** {#anexo1_lin13} $E = \frac{v_c\cdot d_c}{v}\cdot\left(1{,}5+\left(0{,}00268\cdot P\cdot\frac{\Delta t\cdot d_c}{t_c}\right)\right)$
+- **Anexo I, item III, linha 14** {#anexo1_lin14} $v = v_{10}\left(\left(\frac{A_t}{10}\right)^{0{,}28}\right)$
 - **Anexo I, item III, linha 15** {#anexo1_lin15} Na qual:
 - **Anexo I, item III, linha 16** {#anexo1_lin16} A<sub>f</sub>: Altura física da chaminé em metros;
 - **Anexo I, item III, linha 17** {#anexo1_lin17} A<sub>t</sub>: Altura teórica da chaminé em metros;
@@ -1786,7 +1786,7 @@ RESOLVE:
 - **Anexo I, item III, linha 28** {#anexo1_lin28} Δt: diferença entre a temperatura prevista dos gases na chaminé (K) e a temperatura média ambiente (K)
 - **Anexo I, item III, linha 29** {#anexo1_lin29} t<sub>c</sub>: temperatura prevista dos gases na chaminé (K)
 - **Anexo I, item IV, linha 30** {#anexo1_lin30} IV. Equação para cálculo do limite de emissões atmosféricas quando do lançamento de efluentes gasosos provenientes de duas ou mais fontes distintas.
-- **Anexo I, item IV, linha 31** {#anexo1_lin31} Σ<sub>1</sub><sup>n</sup> P<sub>n</sub> · LME<sub>n</sub> / Σ<sub>1</sub><sup>n</sup> P<sub>n</sub>
+- **Anexo I, item IV, linha 31** {#anexo1_lin31} $\frac{\sum_1^n P_n\cdot\text{LME}_n}{\sum_1^n P_n}$
 - **Anexo I, item IV, linha 32** {#anexo1_lin32} Na qual:
 - **Anexo I, item IV, linha 33** {#anexo1_lin33} LE = limite de emissão para a chaminé em comum;
 - **Anexo I, item IV, linha 34** {#anexo1_lin34} P<sub>n</sub> = potência térmica nominal do processo n;
@@ -1795,7 +1795,7 @@ RESOLVE:
 - **Anexo I, item IV, linha 37** {#anexo1_lin37} Exemplo 1: Lançamento das emissões atmosféricas provenientes de duas caldeiras distintas que utilizam o mesmo combustível.
 - **Anexo I, item IV, linha 38** {#anexo1_lin38} Caldeira 1 – P<sub>1</sub>= 5 MW e LME<sub>1</sub> = 300 mg/Nm<sup>3</sup>
 - **Anexo I, item IV, linha 39** {#anexo1_lin39} Caldeira 2 – P<sub>2</sub>= 35 MW e LME<sub>2</sub> = 250 mg/Nm<sup>3</sup>
-- **Anexo I, item IV, linha 40** {#anexo1_lin40} (5 · 300 + 35 · 250) / (5 + 35) = 256,3 mg/Nm<sup>3</sup>
+- **Anexo I, item IV, linha 40** {#anexo1_lin40} $\frac{5\cdot300+35\cdot250}{5+35}=256{,}3\,\text{mg}/\text{Nm}^3$
 - **Anexo I, item IV, linha 41** {#anexo1_lin41} Exemplo 2: Padrões de emissão de turbinas com queima suplementar
 - **Anexo I, item IV, linha 42** {#anexo1_lin42} Turbina:
 - **Anexo I, item IV, linha 43** {#anexo1_lin43} - Potência de 20 (MW)e e potência térmica nominal de 57 (MW) operada com gás natural:
@@ -1806,13 +1806,13 @@ RESOLVE:
 - **Anexo I, item IV, linha 48** {#anexo1_lin48} - Padrão de CO: 80 mg/Nm3, ref. 3% de O2
 - **Anexo I, item IV, linha 49** {#anexo1_lin49} - Padrão de NOx: 320 mg/Nm3, ref. 3% de O2
 - **Anexo I, item IV, linha 50** {#anexo1_lin50} 1º) Conversão dos padrões de CO e NOx da Caldeira de 3% para 15%
-- **Anexo I, item IV, linha 51** {#anexo1_lin51} CO<sub>15%</sub> = (21 − 15) / (21 − 3) · 80 = 26,7 mg/Nm<sup>3</sup>
-- **Anexo I, item IV, linha 52** {#anexo1_lin52} NOx<sub>15%</sub> = (21 − 15) / (21 − 3) · 320 = 106,7 mg/Nm<sup>3</sup>
+- **Anexo I, item IV, linha 51** {#anexo1_lin51} $\text{CO}_{15\%}=\frac{21-15}{21-3}\cdot80=26{,}7\,\text{mg}/\text{Nm}^3$
+- **Anexo I, item IV, linha 52** {#anexo1_lin52} $\text{NOx}_{15\%}=\frac{21-15}{21-3}\cdot320=106{,}7\,\text{mg}/\text{Nm}^3$
 - **Anexo I, item IV, linha 53** {#anexo1_lin53} 2º) Cálculo das concentrações limites de emissões para o ciclo combinado com queima suplementar:
 - **Anexo I, item IV, linha 54** {#anexo1_lin54} - A turbina de 20 (MW)e tem uma potência térmica de 57 (MW) ou 59% da potência total de 97 (MW) (tipicamente 35% da potência térmica é a potência elétrica)
 - **Anexo I, item IV, linha 55** {#anexo1_lin55} - A caldeira de 40 (MW) corresponde com 41% da potência total
-- **Anexo I, item IV, linha 56** {#anexo1_lin56} CO = (57 × 100 + 40 × 26,7) / (57 + 40) = 70 mg/Nm<sup>3</sup>
-- **Anexo I, item IV, linha 57** {#anexo1_lin57} NOx = (57 × 320 + 40 × 106,7) / (57 + 40) = 232 mg/Nm<sup>3</sup>
+- **Anexo I, item IV, linha 56** {#anexo1_lin56} $\text{CO}=\frac{57\times100+40\times26{,}7}{57+40}=70\,\text{mg}/\text{Nm}^3$
+- **Anexo I, item IV, linha 57** {#anexo1_lin57} $\text{NOx}=\frac{57\times320+40\times106{,}7}{57+40}=232\,\text{mg}/\text{Nm}^3$
 - **Anexo I, item V, linha 58** {#anexo1_lin58} V. Cálculo dos padrões de emissões para fontes fixas que utilizem mais de um combustível
 - **Anexo I, item V, linha 59** {#anexo1_lin59} a) Os padrões a serem somados devem ter a mesma referência de oxigênio.
 - **Anexo I, item V, linha 60** {#anexo1_lin60} b) Se um padrão de emissão para um dos combustíveis não está definido nesta Resolução, deve ser considerado o padrão dos demais combustíveis sem alteração.
@@ -1833,12 +1833,12 @@ RESOLVE:
 - **Anexo I, item V, linha 75** {#anexo1_lin75} - Padrão de NOx: 620 mg/Nm<sup>3</sup>, ref. 3% de O<sub>2</sub> e a faixa de 50 – 100 (MW)
 - **Anexo I, item V, linha 76** {#anexo1_lin76} - Padrão de SOx: 1800 mg/Nm<sup>3</sup>, ref. 3% de O<sub>2</sub> e a faixa de 50 – 100 (MW)
 - **Anexo I, item V, linha 77** {#anexo1_lin77} Combustão conjunta:
-- **Anexo I, item V, linha 78** {#anexo1_lin78} CO = (0,33 × 80 + 0,66 × 250) = 193 mg/Nm<sup>3</sup>
-- **Anexo I, item V, linha 79** {#anexo1_lin79} NOx = (0,33 × 320 + 0,66 × 620) = 515 mg/Nm<sup>3</sup>
+- **Anexo I, item V, linha 78** {#anexo1_lin78} $\text{CO}=(0{,}33\times80+0{,}66\times250)=193\,\text{mg}/\text{Nm}^3$
+- **Anexo I, item V, linha 79** {#anexo1_lin79} $\text{NOx}=(0{,}33\times320+0{,}66\times620)=515\,\text{mg}/\text{Nm}^3$
 - **Anexo I, item V, linha 80** {#anexo1_lin80} MP − total = 100 mg/Nm<sup>3</sup>
 - **Anexo I, item V, linha 81** {#anexo1_lin81} SOx = 1.800 mg/Nm<sup>3</sup>
 - **Anexo I, item VI, linha 82** {#anexo1_lin82} VI. Cálculo da Taxa Máxima de Emissão (TE SOx) para Unidades de recuperação de enxofre em refinarias de petróleo (URE).
-- **Anexo I, item VI, linha 83** {#anexo1_lin83} TE(SO<sub>x</sub>) = 2 · SP · [(100 − E<sub>f</sub>) / E<sub>f</sub>]
+- **Anexo I, item VI, linha 83** {#anexo1_lin83} $\text{TE}(\text{SO}_x)=2\cdot\text{SP}\cdot\left[\frac{100-E_f}{E_f}\right]$
 - **Anexo I, item VI, linha 84** {#anexo1_lin84} Na qual:
 - **Anexo I, item VI, linha 85** {#anexo1_lin85} TE(SOx) = taxa máxima de emissão da URE (massa de SOx, expressa como SO<sub>2</sub>/período de tempo);
 - **Anexo I, item VI, linha 86** {#anexo1_lin86} SP = taxa de produção de enxofre (S) prevista para a unidade (massa de enxofre produzido/período de tempo);
@@ -1846,19 +1846,19 @@ RESOLVE:
 - **Anexo I, item VI, linha 88** {#anexo1_lin88} 2 = fator de conversão de S para SO<sub>2</sub> obtido de [Peso molecular SO<sub>2</sub>/Peso molecular S];
 - **Anexo I, item VI, linha 89** {#anexo1_lin89} Exemplo: URE de 3 estágios licenciada para produzir 50 t/dia de S;
 - **Anexo I, item VI, linha 90** {#anexo1_lin90} O limite de emissão expresso em SO<sub>2</sub> é:
-- **Anexo I, item VI, linha 91** {#anexo1_lin91} TE(SO<sub>x</sub>) = 2 · SP · [(100 − E<sub>f</sub>) / E<sub>f</sub>]
-- **Anexo I, item VI, linha 92** {#anexo1_lin92} TE(SO<sub>x</sub>) = 2 · 50 · [(100 − 96) / 96]
-- **Anexo I, item VI, linha 93** {#anexo1_lin93} TE(SO<sub>x</sub>) = 4,17 t/dia de SO<sub>x</sub>
+- **Anexo I, item VI, linha 91** {#anexo1_lin91} $\text{TE}(\text{SO}_x)=2\cdot\text{SP}\cdot\left[\frac{100-E_f}{E_f}\right]$
+- **Anexo I, item VI, linha 92** {#anexo1_lin92} $\text{TE}(\text{SO}_x)=2\cdot50\cdot\left[\frac{100-96}{96}\right]$
+- **Anexo I, item VI, linha 93** {#anexo1_lin93} $\text{TE}(\text{SO}_x)=4{,}17\,\frac{t}{\text{dia}}\,\text{de}\,\text{SO}_x$
 - **Anexo I, item VII, linha 94** {#anexo1_lin94} VII. Cálculo da Taxa Máxima de Emissão (TE NH3) para Conversores de Amônia.
-- **Anexo I, item VII, linha 95** {#anexo1_lin95} TE(NH<sub>3</sub>) = M(NH|3) · [100 − E<sub>f</sub>]
+- **Anexo I, item VII, linha 95** {#anexo1_lin95} $\text{TE}(\text{NH}_3)=M(\text{NH}\lvert 3)\cdot[100-E_f]$
 - **Anexo I, item VII, linha 96** {#anexo1_lin96} Na qual:
 - **Anexo I, item VII, linha 97** {#anexo1_lin97} TE(NH<sub>3</sub>) = Taxa máxima de emissão do conversor de amônia (massa de NH<sub>3</sub>/período de tempo);
 - **Anexo I, item VII, linha 98** {#anexo1_lin98} M(NH<sub>3</sub>) = Vazão mássica de amônia incinerada (massa de NH<sub>3</sub>/período de tempo);
 - **Anexo I, item VII, linha 99** {#anexo1_lin99} Ef = 98% - Eficiência de destruição de amônia requerida;
 - **Anexo I, item VII, linha 100** {#anexo1_lin100} Exemplo: Conversor de amônia queimando 800 kg/h de gás amoniacal com 100% de NH<sub>3</sub>;O limite de emissão expresso em NH<sub>3</sub> é:
-- **Anexo I, item VII, linha 101** {#anexo1_lin101} TE(NH<sub>3</sub>) = M(NH|3) · [100 − E<sub>f</sub>]
-- **Anexo I, item VII, linha 102** {#anexo1_lin102} TE(NH<sub>3</sub>) = 800 · [100 − 0,98]
-- **Anexo I, item VII, linha 103** {#anexo1_lin103} TE(NH<sub>3</sub>) = 16 kg/h de NH<sub>3</sub>
+- **Anexo I, item VII, linha 101** {#anexo1_lin101} $\text{TE}(\text{NH}_3)=M(\text{NH}\lvert 3)\cdot[100-E_f]$
+- **Anexo I, item VII, linha 102** {#anexo1_lin102} $\text{TE}(\text{NH}_3)=800\cdot[100-0{,}98]$
+- **Anexo I, item VII, linha 103** {#anexo1_lin103} $\text{TE}(\text{NH}_3)=16\,\frac{\text{kg}}{h}\,\text{de}\,\text{NH}_3$
 
 ### ANEXO II {#anexo2}
 
@@ -2308,8 +2308,8 @@ Diretriz de estudo (tipo 2), em arquivo próprio: [[resolucao-sedest-2-2025-anex
 
 **MÉTODO DE BALANÇO DE MASSA PARA A EMISSÃO DE COMPOSTOS ORGÂNICOS VOLÁTEIS (VOC)**
 
-- **Anexo XIV, linha 1** {#anexo14_lin1} VE = 1000 · [Σ<sub>i</sub>(VCixVOCi) + Σ<sub>j</sub> SOLVj − Σ<sub>k</sub> RSk] / BxS
-- **Anexo XIV, linha 2** {#anexo14_lin2} VC = [Σ<sub>i</sub>(VCixVOCixTCOi) + Σ<sub>j</sub>(SOLVjxTCOj) − Σ<sub>k</sub>(RSkxTCOk)] / horas trabalhadas por mês
+- **Anexo XIV, linha 1** {#anexo14_lin1} $\text{VE}=1000\frac{\sum_i(\text{VCi}\times\text{VOCi})+\sum_j\text{SOLVj}-\sum_k\text{RSk}}{B\times S}$
+- **Anexo XIV, linha 2** {#anexo14_lin2} $\text{VC}=\frac{\sum_i(\text{VCi}\times\text{VOCi}\times\text{TCOi})+\sum_j(\text{SOLVj}\times\text{TCOj})-\sum_k(\text{RSk}\times\text{TCOk})}{\text{horas trabalhadas por mês}}$
 - **Anexo XIV, linha 3** {#anexo14_lin3} VE = emissão média mensal de VOC em g/m<sup>2</sup>
 - **Anexo XIV, linha 4** {#anexo14_lin4} VC = emissão em kg/h expresso como carbono total
 - **Anexo XIV, linha 5** {#anexo14_lin5} Variável i: corresponde ao produto i utilizado para o revestimento, contendo VOC
@@ -2337,13 +2337,13 @@ Diretriz de estudo (tipo 2), em arquivo próprio: [[resolucao-sedest-2-2025-anex
 - **Anexo XIV, Tabela 1, linha 4** {#anexo14_tab1_lin4} Variável: variável j | Produto: solvente 2 | VC [litros/mês]: - | VOC [kg/litro]: - | SOLV [kg/mês]: 80 | RS [kg/mês]: - | TCO* [kg C/kg]: 0,600
 - **Anexo XIV, Tabela 1, linha 5** {#anexo14_tab1_lin5} Variável: variável k | Produto: Remoção por devolução | VC [litros/mês]: - | VOC [kg/litro]: - | SOLV [kg/mês]: - | RS [kg/mês]: 35 | TCO* [kg C/kg]: 0,906
 - **Anexo XIV, Tabela 1, linha 6** {#anexo14_tab1_lin6} Variável: variável k | Produto: Remoção por abatimento | VC [litros/mês]: - | VOC [kg/litro]: - | SOLV [kg/mês]: - | RS [kg/mês]: 8 | TCO* [kg C/kg]: 0,750
-- **Anexo XIV, Tabela 1, linha 7** {#anexo14_tab1_lin7} Produto: Soma VOC | VC [litros/mês] e VOC [kg/litro]: 500·0,2+200·0,05 = 110 | SOLV [kg/mês]: 300 | RS [kg/mês]: 43 | TCO* [kg C/kg]: -
-- **Anexo XIV, Tabela 1, linha 8** {#anexo14_tab1_lin8} Produto: Soma Carbono | Valor: 500·0,2·0,906+200·0,05·0,522+220·0,906+80·0,6-35·0,906-8·0,75 = 305,43
+- **Anexo XIV, Tabela 1, linha 7** {#anexo14_tab1_lin7} Produto: Soma VOC | VC [litros/mês] e VOC [kg/litro]: $500\cdot0{,}2+200\cdot0{,}05=110$ | SOLV [kg/mês]: 300 | RS [kg/mês]: 43 | TCO* [kg C/kg]: -
+- **Anexo XIV, Tabela 1, linha 8** {#anexo14_tab1_lin8} Produto: Soma Carbono | Valor: $500\cdot0{,}2\cdot0{,}906+200\cdot0{,}05\cdot0{,}522+220\cdot0{,}906+80\cdot0{,}6-35\cdot0{,}906-8\cdot0{,}75=305{,}43$
 - **Anexo XIV, Tabela 1, linha 9** {#anexo14_tab1_lin9} Produção: B=60 veículos/mês
 - **Anexo XIV, Tabela 1, linha 10** {#anexo14_tab1_lin10} Área superficial total por veículo: S=50m<sup>2</sup>
-- **Anexo XIV, Tabela 1, linha 11** {#anexo14_tab1_lin11} VE = 1000 · (110 + 300 − 43)g / (60 × 50m<sup>2</sup>) = 122 gVOC/m<sup>2</sup>
+- **Anexo XIV, Tabela 1, linha 11** {#anexo14_tab1_lin11} $\text{VE}=1000\frac{(110+300-43)\,g}{60\times50\,m^2}=122\,\frac{g\text{VOC}}{m^2}$
 - **Anexo XIV, Tabela 1, linha 12** {#anexo14_tab1_lin12} Horas trabalhadas por mês: 192
-- **Anexo XIV, Tabela 1, linha 13** {#anexo14_tab1_lin13} VC = (95,82 + 247,32 − 37,71)kg / 192horas = 1,59 kgC/h
+- **Anexo XIV, Tabela 1, linha 13** {#anexo14_tab1_lin13} $\text{VC}=\frac{(95{,}82+247{,}32-37{,}71)\,\text{kg}}{192\,\text{horas}}=1{,}59\,\frac{\text{kg}C}{h}$
 - **Anexo XIV, Tabela 1, nota** {#anexo14_tab1_nota} * Determinado em função da principal substância orgânica do produto
 
 ---
@@ -2401,14 +2401,14 @@ Diretriz de estudo (tipo 2), em arquivo próprio: [[resolucao-sedest-2-2025-anex
 - O índice dos anexos (pág. 76) dá ao Anexo II o título "TERMO DE REFERÊNCIA PARA APRESENTAÇÃO DE RELATÓRIO DE CARACTERIZAÇÃO..." e ao Anexo XI "...RELATÓRIO DE AUTOMONITORAMENTO..."; nas páginas dos anexos os títulos são "DIRETRIZES PARA APRESENTAÇÃO DE RELATÓRIO DE CARACTERIZAÇÃO..." e "...RELATÓRIO SIMPLIFICADO DE AUTOMONITORAMENTO...". Foram usados os títulos das páginas dos anexos.
 
 **Anexos tipo 3 (neste arquivo).**
-- Anexo I: as equações (editor de equações do Word) foram transcritas pelas imagens das págs. 77 a 83, com subscritos e sobrescritos em HTML; frações em linha com "/" e colchetes. Na equação do item II, o editor colou as palavras ("Superfíciede", "2massaobjetometálico", "espessuramédia dalâmina"); foram separadas. A equação do item IV não traz "LE =" no lado esquerdo; o item III usa "f|p" na fórmula e "fp" na legenda; o item VII usa "M(NH|3)". O exemplo do item VII dá "800 · [100 − 0,98]" = 16 kg/h (o resultado corresponde a 800 × (1 − 0,98)). "NH3;O limite" sem espaço. O texto do corpo remete a "Item 1" a "Item 7" do Anexo I (algarismos arábicos), e o anexo numera os itens em romanos; os links apontam para a linha do título de cada item. 103 linhas.
+- Anexo I: as equações (editor de equações do Word) foram transcritas pelas imagens das págs. 77 a 83, com subscritos e sobrescritos; em 31/12/2026, equações reconferidas no PDF oficial de anexos (pp. 2–8) e representadas em notação matemática, com frações, índices e expoentes. Na equação do item II, o editor colou as palavras ("Superfíciede", "2massaobjetometálico", "espessuramédia dalâmina"); foram separadas. A equação do item IV não traz "LE =" no lado esquerdo; o item III usa "f|p" na fórmula e "fp" na legenda; o item VII usa "M(NH|3)". O exemplo do item VII dá "800 · [100 − 0,98]" = 16 kg/h (o resultado corresponde a 800 × (1 − 0,98)). "NH3;O limite" sem espaço. O texto do corpo remete a "Item 1" a "Item 7" do Anexo I (algarismos arábicos), e o anexo numera os itens em romanos; os links apontam para a linha do título de cada item. 103 linhas.
 - Anexo III: o "±" (fonte Symbol) some na extração e foi restaurado pela imagem (itens 1.1 e 1.10); os marcadores "•" do item 2.7 e das referências também. "será feito" (concordância). 33 linhas.
 - Anexo IV: tabela de 2 colunas (objetivo × norma) com linhas de grupo ("Critérios Gerais", "Material Particulado Geral" etc.), transcritas como campo "Grupo" de cada linha. Cada norma ocupa uma linha da célula no original; foram separadas por "; ". Linhas partidas entre páginas unidas (densidade colorimétrica; dióxido de enxofre + "VDI 2462, parte 3 (2011)"; compostos de flúor + "L9.213"; aldeídos + "VDI 3862, parte 4"; metais em material particulado em suspensão). Linha vazia no alto da pág. 95 omitida. Hifens de fim de linha das células justificadas removidos ("Sulfur", "Nitrogen", "Stationary", "Procedure", "Carbon"). Mantidos: "de acordo Anexo VI" para material particulado de pequenas instalações (o método é o do Anexo III; link para o Anexo VI, conforme a letra — **ponto para decisão**), "ISO 10155: 1955" (provavelmente 1995), "Mercurio", "Metais em fluxo gasosos", "Emissions fron", "(Abril 1987))", "DIN 33692" no NOx contínuo e "DIN 33962" no NOx descontínuo, "Norma Européia". Negrito de algumas células não reproduzido. 62 linhas + 13 siglas.
 - Anexo V: os dois quadros (dibenzo-p-dioxinas e dibenzo-p-furanos) viraram uma tabela com o campo "Grupo"; decimais com vírgula e ponto como no original ("0,5", "0.1"). 17 linhas.
 - Anexos VII e XII: listas por classe; cada entrada traz a classe. 20 e 15 linhas.
 - Anexo VIII: 177 linhas (págs. 109 a 116, sem cabeçalho repetido); CAS em branco no original marcado "(em branco)" e "-" mantido. Anexo IX: 10 linhas; o cabeçalho diz "SUBSTÂNCIA ORGÂNICA CLASSE I" (deveria ser II), mantido.
 - Anexo XIII: 22 linhas.
-- Anexo XIV: equações transcritas pela imagem da pág. 134 ("x" como sinal de multiplicação, como no original; "horastrabalhadaspormês" separado em palavras). Tabela de exemplo (pág. 135): células mescladas desfeitas; nas linhas "Soma" o sinal de multiplicação é o ponto médio "·" na imagem (a camada de texto dá "."); as linhas finais (produção, área, cálculo de VE e VC) ocupam toda a largura e viraram linhas próprias. 20 linhas de texto + 13 de tabela + nota.
+- Anexo XIV: equações representadas em notação matemática após reconferir as imagens das págs. 59–60 do PDF oficial de anexos (págs. 134–135 do PDF integral) ("x" como sinal de multiplicação, como no original; "horastrabalhadaspormês" separado em palavras). Tabela de exemplo (pág. 135): células mescladas desfeitas; nas linhas "Soma" o sinal de multiplicação é o ponto médio "·" na imagem (a camada de texto dá "."); as linhas finais (produção, área, cálculo de VE e VC) ocupam toda a largura e viraram linhas próprias. 20 linhas de texto + 13 de tabela + nota.
 
 **Anexos tipo 2** (II, VI, X e XI): transcrição, síntese e notas próprias em `normas/anexos/resolucao-sedest-2-2025-anexoN.md`.
 
@@ -2417,3 +2417,5 @@ Diretriz de estudo (tipo 2), em arquivo próprio: [[resolucao-sedest-2-2025-anex
 Conferência em 12/12/2026 contra Resolucao SEDEST 02 2025.pdf (25 páginas do DIOE, pp. 24–48). A súmula publicada no DIOE usa “Definir critérios”, em lugar de “Define critérios” da fonte anterior; adotada a forma do DIOE. Separados corpo da resolução (até art. 102), índice editorial de anexos e início da Portaria IAT 17/2025 na última página. O PDF novo não contém os textos dos anexos: foram preservados os anexos I–XIV já conferidos anteriormente contra a publicação integral, inclusive arquivos próprios de termos de referência.
 
 Na revisão de 12/12/2026, fecho e assinatura foram retirados do corpo para cumprir o contrato de transcrição limpa; datas e dados de publicação permanecem nos metadados.
+
+- Revisão das fórmulas em 31/12/2026: DIOE 11.825, [p. 24](https://www.dioe.pr.gov.br/portal/edicoes/download/15499/24) e [p. 37](https://www.dioe.pr.gov.br/portal/edicoes/download/15499/37) e [anexos oficiais SEDEST, pp. 2–8 e 59–60](https://www.sedest.pr.gov.br/sites/sedest/files/documento/2025-01/resolucao_sedest_02-2025_-_anexos.pdf#page=2). Preservados o primeiro termo sem mg no art. 48, as barras verticais literais (não índices) nos itens III e VII do Anexo I, o exemplo de amônia que imprime 100 − 0,98 e resultado 16, a diferença entre NOx 300 na descrição e 320 na conta, a ausência de membro esquerdo em IV, o g no numerador de VE e os nomes VCi/VOCi/TCOi na linha de base no Anexo XIV. O 1000 multiplicando a fração em VE é por justaposição, como impresso. Nenhum cálculo foi corrigido.
