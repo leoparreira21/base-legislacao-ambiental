@@ -16,6 +16,7 @@ revogado_por: []
 cita: ["[[constituicao-federal-1988]]", "[[lei-federal-13123-2015]]"]
 tags: ["biodiversidade", "bioeconomia", "vegetacao-nativa"]
 fonte: "Transcrição de publicação original em HTML, Câmara dos Deputados. https://www2.camara.leg.br/legin/fed/decret/2024/decreto-12044-5-junho-2024-795723-publicacaooriginal-171976-pe.html"
+data_publicacao: 2024-06-06
 publicacao: "Diário Oficial da União, Seção 1, 06/06/2024"
 vigencia: "06/06/2024 (art. 11, na data da publicação)"
 orgao: "Presidência da República"

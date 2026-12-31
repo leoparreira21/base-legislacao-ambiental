@@ -9,10 +9,11 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#advertencia` | 5 |
 | `#aecr` | 1 |
 | `#aeroporto` | 13 |
-| `#agricultura-familiar` | 13 |
+| `#agricultura-familiar` | 14 |
+| `#agroecologia` | 1 |
 | `#agroindustria` | 1 |
 | `#agropecuaria` | 14 |
-| `#agrotoxico` | 34 |
+| `#agrotoxico` | 35 |
 | `#agua` | 1 |
 | `#agua-doce` | 3 |
 | `#agua-produzida` | 1 |
@@ -94,10 +95,10 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#bem-cultural` | 14 |
 | `#beneficiamento` | 3 |
 | `#biodigestor` | 7 |
-| `#biodiversidade` | 19 |
+| `#biodiversidade` | 21 |
 | `#bioeconomia` | 2 |
 | `#biogas` | 8 |
-| `#bioinsumo` | 1 |
+| `#bioinsumo` | 2 |
 | `#biomassa` | 2 |
 | `#biosseguranca` | 3 |
 | `#biosseguridade` | 2 |
@@ -117,7 +118,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#carga-poluidora` | 5 |
 | `#carvao-vegetal` | 6 |
 | `#casos-omissos` | 20 |
-| `#catador` | 8 |
+| `#catador` | 9 |
 | `#cavidade-natural` | 9 |
 | `#cemiterio` | 4 |
 | `#central-recebimento` | 1 |
@@ -142,7 +143,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#cnpj` | 27 |
 | `#cobertura-residuo` | 8 |
 | `#cobranca-uso-agua` | 7 |
-| `#coleta-seletiva` | 16 |
+| `#coleta-seletiva` | 17 |
 | `#coliforme` | 7 |
 | `#combustivel` | 9 |
 | `#combustivel-referencia` | 4 |
@@ -314,11 +315,11 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#funai` | 5 |
 | `#fundicao` | 3 |
 | `#fundicao-chumbo` | 5 |
-| `#fundo-ambiental` | 5 |
+| `#fundo-ambiental` | 6 |
 | `#galvanoplastia` | 4 |
 | `#garantia-contratual` | 1 |
 | `#gas-natural` | 5 |
-| `#gee` | 8 |
+| `#gee` | 9 |
 | `#geologia` | 12 |
 | `#georreferenciamento` | 27 |
 | `#geotecnia` | 7 |
@@ -351,7 +352,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#importacao-residuos` | 2 |
 | `#improbidade-administrativa` | 1 |
 | `#incendio-florestal` | 7 |
-| `#incentivo` | 13 |
+| `#incentivo` | 15 |
 | `#incineracao` | 17 |
 | `#incluido` | 31 |
 | `#inconstitucional` | 1 |
@@ -513,7 +514,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#motosserra` | 1 |
 | `#movimentacao-solo` | 15 |
 | `#mtr` | 15 |
-| `#mudanca-climatica` | 7 |
+| `#mudanca-climatica` | 9 |
 | `#mudanca-uso` | 1 |
 | `#multa` | 39 |
 | `#multa-diaria` | 1 |
@@ -668,7 +669,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#procuracao` | 16 |
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 3 |
-| `#produto-florestal-nao-madeireiro` | 11 |
+| `#produto-florestal-nao-madeireiro` | 12 |
 | `#produto-perigoso` | 21 |
 | `#produto-remediador` | 1 |
 | `#programa-ambiental` | 9 |
@@ -713,7 +714,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#rdpa` | 5 |
 | `#reassentamento` | 2 |
 | `#recarga-artificial` | 1 |
-| `#reciclagem` | 24 |
+| `#reciclagem` | 26 |
 | `#recomposicao-vegetacao` | 2 |
 | `#recuperacao-energetica` | 2 |
 | `#recurso-genetico` | 1 |
@@ -838,6 +839,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#tartaruga-marinha` | 1 |
 | `#taxa-ambiental` | 66 |
 | `#taxa-aplicacao` | 6 |
+| `#taxonomia-sustentavel` | 1 |
 | `#tcfa` | 3 |
 | `#tecnologia-controle` | 1 |
 | `#tecnologia-inovacao` | 3 |

@@ -2387,6 +2387,20 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "decreto-federal-12106-2024",
+"norma": "Decreto Federal nº 12.106, de 10 de julho de 2024",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2024,
+"ementa": "Regulamenta o incentivo fiscal à cadeia produtiva da reciclagem estabelecido na Lei nº 14.260, de 8 de dezembro de 2021.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Incentivo fiscal a projetos da cadeia da reciclagem",
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "decreto-federal-12130-2024",
 "norma": "Decreto Federal nº 12.130/2024",
 "tipo": "decreto",
@@ -2455,6 +2469,34 @@ window.CATALOGO_NORMAS = [
 "ambiental": true
 },
 {
+"arquivo": "decreto-federal-12538-2025",
+"norma": "Decreto Federal nº 12.538, de 30 de junho de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Institui o Programa Nacional de Redução de Agrotóxicos.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Transição agroecológica e redução do uso de agrotóxicos",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12539-2025",
+"norma": "Decreto Federal nº 12.539, de 30 de junho de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Regulamenta os art. 1º a art. 3º da Lei nº 8.427, de 27 de maio de 1992, no âmbito da Política de Garantia de Preços Mínimos, para os produtos extrativos, e institui o Programa de Valorização da Sociobiodiversidade e do Extrativismo.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Subvenção a produtos extrativos da sociobiodiversidade",
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "decreto-federal-12688-2025",
 "norma": "Decreto Federal nº 12.688/2025",
 "tipo": "decreto",
@@ -2504,6 +2546,48 @@ window.CATALOGO_NORMAS = [
 "transporte": "",
 "triagem": ""
 },
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12705-2025",
+"norma": "Decreto Federal nº 12.705, de 31 de outubro de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Estabelece a Taxonomia Sustentável Brasileira - TSB como instrumento do Plano de Transformação Ecológica do Poder Executivo federal.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Classificação de atividades, ativos e projetos sustentáveis",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12768-2025",
+"norma": "Decreto Federal nº 12.768, de 5 de dezembro de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Dispõe sobre o Comitê Técnico Consultivo Permanente do Sistema Brasileiro de Comércio de Emissões de Gases de Efeito Estufa.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Governança consultiva do comércio de emissões",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-12783-2025",
+"norma": "Decreto Federal nº 12.783, de 19 de dezembro de 2025",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Institui o Programa Nacional de Investimento na Reciclagem Popular.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Apoio técnico e financeiro à reciclagem popular",
+"temas": {},
 "ambiental": true
 },
 {

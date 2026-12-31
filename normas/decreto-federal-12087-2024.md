@@ -16,6 +16,7 @@ revogado_por: []
 cita: ["[[constituicao-federal-1988]]", "[[decreto-federal-11687-2023]]", "[[lei-federal-11326-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6938-1981]]", "[[lei-federal-8629-1993]]"]
 tags: ["agricultura-familiar", "restauracao", "vegetacao-nativa"]
 fonte: "Transcrição de publicação original em HTML, Câmara dos Deputados. https://www2.camara.leg.br/legin/fed/decret/2024/decreto-12087-3-julho-2024-795888-publicacaooriginal-172285-pe.html"
+data_publicacao: 2024-07-04
 publicacao: "Diário Oficial da União, Seção 1, 04/07/2024"
 vigencia: "04/07/2024 (art. 7, na data da publicação)"
 orgao: "Presidência da República"

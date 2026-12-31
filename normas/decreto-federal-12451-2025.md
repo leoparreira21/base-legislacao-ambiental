@@ -16,6 +16,7 @@ revogado_por: []
 cita: ["[[constituicao-federal-1988]]", "[[decreto-federal-11413-2023]]", "[[decreto-federal-11414-2023]]", "[[decreto-federal-12082-2024]]", "[[decreto-federal-875-1993]]", "[[lei-federal-9605-1998]]"]
 tags: ["catador", "convencao-basileia", "importacao-residuos", "reciclagem", "residuo-perigoso", "residuo-solido"]
 fonte: "Transcrição de publicação original em HTML, Câmara dos Deputados. https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12451-6-maio-2025-797414-publicacaooriginal-175294-pe.html"
+data_publicacao: 2025-05-07
 publicacao: "Diário Oficial da União, Seção 1, 07/05/2025"
 vigencia: "07/05/2025 (art. 13, na data da publicação)"
 orgao: "Presidência da República"

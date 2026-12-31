@@ -16,6 +16,7 @@ revogado_por: []
 cita: ["[[constituicao-federal-1988]]", "[[decreto-federal-2519-1998]]", "[[decreto-federal-6476-2008]]", "[[decreto-federal-8772-2016]]", "[[lei-federal-13123-2015]]"]
 tags: ["agricultura-familiar", "biodiversidade", "recurso-genetico"]
 fonte: "Transcrição de publicação original em HTML, Câmara dos Deputados. https://www2.camara.leg.br/legin/fed/decret/2024/decreto-12097-3-julho-2024-795898-publicacaooriginal-172297-pe.html"
+data_publicacao: 2024-07-04
 publicacao: "Diário Oficial da União, Seção 1, 04/07/2024"
 vigencia: "04/07/2024 (art. 9, na data da publicação)"
 orgao: "Presidência da República"

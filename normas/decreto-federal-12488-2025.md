@@ -16,6 +16,7 @@ revogado_por: []
 cita: ["[[constituicao-federal-1988]]", "[[lei-federal-10227-2001]]", "[[lei-federal-9985-2000]]"]
 tags: ["unidade-conservacao"]
 fonte: "Transcrição de publicação original em HTML, Câmara dos Deputados. https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12488-3-junho-2025-797552-publicacaooriginal-175557-pe.html"
+data_publicacao: 2025-06-04
 publicacao: "Diário Oficial da União, Seção 1, 04/06/2025"
 vigencia: "04/06/2025 (art. 5, na data da publicação)"
 orgao: "Presidência da República"
