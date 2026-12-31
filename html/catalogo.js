@@ -8864,6 +8864,24 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-3-2025",
+"norma": "Instrução Normativa IBAMA nº 3, de 5 de fevereiro de 2025",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2025,
+"ementa": "Disciplina, no âmbito do Sistema Nacional de Controle da Origem dos Produtos Florestais - Sinaflor, a migração de saldos das autorizações de exploração exclusivamente para o Sistema de Documento de Origem Florestal Rastreabilidade - DOF+.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Migração de créditos florestais do Sinaflor para o DOF+",
+"temas": {
+"autorizacao-florestal": "",
+"dof": "",
+"produto-florestal": "",
+"sinaflor": ""
+}
+},
+{
 "arquivo": "instrucao-normativa-ibama-5-2012",
 "norma": "Instrução Normativa IBAMA nº 5/2012",
 "tipo": "instrucao-normativa",

@@ -77,7 +77,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#autodiagnose` | 6 |
 | `#automonitoramento` | 31 |
 | `#autorizacao-ambiental` | 95 |
-| `#autorizacao-florestal` | 67 |
+| `#autorizacao-florestal` | 68 |
 | `#avaliacao-ambiental-estrategica` | 2 |
 | `#avaliacao-risco` | 8 |
 | `#averbacao` | 9 |
@@ -236,7 +236,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#divida-ativa` | 14 |
 | `#doacao` | 2 |
 | `#doacao-area` | 1 |
-| `#dof` | 10 |
+| `#dof` | 11 |
 | `#dominialidade` | 18 |
 | `#dominio-uniao` | 6 |
 | `#dragagem` | 4 |
@@ -667,7 +667,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#proconve` | 13 |
 | `#procuracao` | 16 |
 | `#producao-florestal` | 5 |
-| `#produto-florestal` | 3 |
+| `#produto-florestal` | 4 |
 | `#produto-florestal-nao-madeireiro` | 11 |
 | `#produto-perigoso` | 21 |
 | `#produto-remediador` | 1 |
@@ -797,7 +797,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sicar` | 14 |
 | `#siderurgia` | 2 |
 | `#silvicultura` | 1 |
-| `#sinaflor` | 25 |
+| `#sinaflor` | 26 |
 | `#sinalizacao-seguranca` | 3 |
 | `#singreh` | 2 |
 | `#sinima` | 2 |
