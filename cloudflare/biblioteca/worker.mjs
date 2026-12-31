@@ -655,8 +655,8 @@ export function pesosDaPergunta(q, cfg) {
 }
 
 // Nota unificada (fórmula de Leo, 31/12/2026): x é a nota de sentido da norma, de 0 a 1, e p a soma dos
-// pesos das tags. Vai de 0,5 (sem peso ou sem semelhança) até perto de 1.
-export const notaUnificada = (x, p) => 1 / (1 + Math.exp(-(p ?? 0) * (x ?? 0)));
+// pesos das tags. Vai de 0 (sem peso ou sem semelhança) até perto de 1.
+export const notaUnificada = (x, p) => 2 / (1 + Math.exp(-(p ?? 0) * (x ?? 0) / 2)) - 1;
 
 // Palavras digitadas que a expressão explica: as próprias e as que trouxeram as frases usadas.
 function explicadas(exprT, a, frases) {

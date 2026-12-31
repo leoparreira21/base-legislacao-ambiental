@@ -1064,15 +1064,15 @@ test('primeiros lugares por tipo não promovem norma de peso muito menor', () =>
   assert.deepEqual(ordem(item('in1', 6, false), item('lei', 2, false)), ['lei', 'in1']);
 });
 
-test('nota unificada (Leo, 31/12/2026): n(x, p) = 1 / (1 + exp(-p x))', () => {
-  assert.equal(notaUnificada(0.51, 9), 1 / (1 + Math.exp(-9 * 0.51)));
-  assert.equal(notaUnificada(0.8, 0), 0.5); // sem peso
-  assert.equal(notaUnificada(null, 9), 0.5); // norma ainda sem vetor: x = 0
+test('nota unificada (Leo, 31/12/2026): n(x, p) = 2 / (1 + exp(-p x / 2)) - 1', () => {
+  assert.equal(notaUnificada(0.51, 9), 2 / (1 + Math.exp(-9 * 0.51 / 2)) - 1);
+  assert.equal(notaUnificada(0.8, 0), 0); // sem peso
+  assert.equal(notaUnificada(null, 9), 0); // norma ainda sem vetor: x = 0
 });
 
 test('a nota unificada ordena as normas de mesmo grupo e vem na resposta', () => {
   const cfg = prepararConfig({ tags: { efluente: { formas: ['efluente'], pesos: { a: 6, b: 5, c: 4 }, sumula: ['a', 'b', 'c'] } } });
   const normas = ['a', 'b', 'c'].map((s, id) => ({ id, legislacao_slug: s }));
   const r = agruparPorNorma(normas, new Map([[0, 0.4], [1, 0.6], [2, 0.5]]), [], cfg, new Map(), 'efluente', new Map(), { pesos: pesosDaPergunta('efluente', cfg), rrf: new Map() }).normas;
-  assert.deepEqual(r.map((n) => [n.legislacao_slug, n.nota, n.nota_unificada]), [['b', 0.6, 0.953], ['a', 0.4, 0.917], ['c', 0.5, 0.881]]);
+  assert.deepEqual(r.map((n) => [n.legislacao_slug, n.nota, n.nota_unificada]), [['b', 0.6, 0.635], ['a', 0.4, 0.537], ['c', 0.5, 0.462]]);
 });

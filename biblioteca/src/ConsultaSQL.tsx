@@ -29,7 +29,7 @@ type NormaSentido = {
   legislacao_nome: string
   legislacao_ementa: string | null
   nota: number | null
-  nota_unificada?: number | null // a mostrada: 1 / (1 + exp(-peso das tags × nota)) (consultas/regras-busca.md, regra 15)
+  nota_unificada?: number | null // a mostrada: 2 / (1 + exp(-peso das tags × nota / 2)) - 1 (consultas/regras-busca.md, regra 15)
   ambito_citado?: string[] // expressões do âmbito da norma citadas na pergunta
   via_termo_geral?: boolean // citada por um termo específico do termo geral digitado (hierarquia.json)
   por_palavra?: { posicao: number | null; ocorrencias: number; na_sumula?: boolean } | null // também achada pela busca por palavra (híbrida)
