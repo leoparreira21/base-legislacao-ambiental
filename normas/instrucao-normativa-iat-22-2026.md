@@ -28,39 +28,39 @@ fonte: "PDF IN 22 2026.pdf fornecido por Leo; eProtocolo nº 23.774.495-0, fls. 
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-13433-2026|Decreto Estadual nº 13.433, de 23 de abril de 2026]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]];
 
-Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e o [[decreto-estadual-9541-2025|Decreto Estadual 9.541 de 11 de abril de 2025]], o qual regulamentou a referida Lei.
+**Considerando 1** {#preambulo_cons1} Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e o [[decreto-estadual-9541-2025|Decreto Estadual 9.541 de 11 de abril de 2025]], o qual regulamentou a referida Lei.
 
-Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado no Princípio n. º 15, da Declaração do Rio de Janeiro de 1992, bem como no artigo 2º, incisos I, IV e IX, da Lei Federal n.º 6.938, de 31 de agosto de 1.981, que institui a Política Nacional do Meio Ambiente;
+**Considerando 2** {#preambulo_cons2} Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado no Princípio n. º 15, da Declaração do Rio de Janeiro de 1992, bem como no artigo 2º, incisos I, IV e IX, da Lei Federal n.º 6.938, de 31 de agosto de 1.981, que institui a Política Nacional do Meio Ambiente;
 
-Considerando o inciso XVI, art.4.º da [[lei-estadual-19848-2019|Lei 19.848, de 03 de maio de 2019]] que estabelece competências para os Secretários de Estado para propor, planejar, coordenar e sugerir a adoção de medidas de desburocratização e eficiência na gestão;
+**Considerando 3** {#preambulo_cons3} Considerando o inciso XVI, art.4.º da [[lei-estadual-19848-2019|Lei 19.848, de 03 de maio de 2019]] que estabelece competências para os Secretários de Estado para propor, planejar, coordenar e sugerir a adoção de medidas de desburocratização e eficiência na gestão;
 
-Considerando o §2.º do art.3.º da [[lei-estadual-19857-2019|Lei 19.857 de 29 de maio de 2019]], que institui o Programa de Integridade e Compliance da Administração Pública Estadual, cujos mecanismos visam proteger o órgão e a entidade, bem como impor aos agentes públicos e políticos o compromisso com a ética, o respeito, a integridade e a eficiência na prestação do serviço público.
+**Considerando 4** {#preambulo_cons4} Considerando o §2.º do art.3.º da [[lei-estadual-19857-2019|Lei 19.857 de 29 de maio de 2019]], que institui o Programa de Integridade e Compliance da Administração Pública Estadual, cujos mecanismos visam proteger o órgão e a entidade, bem como impor aos agentes públicos e políticos o compromisso com a ética, o respeito, a integridade e a eficiência na prestação do serviço público.
 
-Considerando o [[decreto-estadual-2432-2019|Decreto Estadual 2.432, de 15 de agosto de 2019]] que criou o Comitê Permanente de Desburocratização, com o objetivo de identificar os principais entraves burocráticos para a categoria empresarial no Estado do Paraná e trabalhar em função de soluções, melhorando o ambiente de negócios;
+**Considerando 5** {#preambulo_cons5} Considerando o [[decreto-estadual-2432-2019|Decreto Estadual 2.432, de 15 de agosto de 2019]] que criou o Comitê Permanente de Desburocratização, com o objetivo de identificar os principais entraves burocráticos para a categoria empresarial no Estado do Paraná e trabalhar em função de soluções, melhorando o ambiente de negócios;
 
-Considerando o Plano de Ação “Descomplica” da SEDEST, aprovado pelo Comitê Permanente de Desburocratização, cujo objetivo é a simplificação dos procedimentos de licenciamento;
+**Considerando 6** {#preambulo_cons6} Considerando o Plano de Ação “Descomplica” da SEDEST, aprovado pelo Comitê Permanente de Desburocratização, cujo objetivo é a simplificação dos procedimentos de licenciamento;
 
-Considerando que o [[lei-federal-12651-2012#art3_cpt_inc9_alie|art. 3°, inc. IX, alínea “e” da Lei Federal n° 12.651, de 25 de maio de 2012]] dispõe que interesse social compreende a implantação de instalações necessárias à captação e condução de água e de efluentes tratados para projetos cujos recursos hídricos são partes integrantes e essenciais da atividade;
+**Considerando 7** {#preambulo_cons7} Considerando que o [[lei-federal-12651-2012#art3_cpt_inc9_alie|art. 3°, inc. IX, alínea “e” da Lei Federal n° 12.651, de 25 de maio de 2012]] dispõe que interesse social compreende a implantação de instalações necessárias à captação e condução de água e de efluentes tratados para projetos cujos recursos hídricos são partes integrantes e essenciais da atividade;
 
-Considerando que o [[lei-federal-12651-2012#art3_cpt_inc10_alib|art. 3°, inc. X, alínea “b” da Lei Federal n° 12.651, de 25 de maio de 2012]] dispõe que estão compreendidas em atividades eventuais ou de baixo impacto ambiental a implantação de instalações necessárias à captação e condução de água e efluentes tratados, desde que comprovada a outorga do direito de uso da água, quando couber;
+**Considerando 8** {#preambulo_cons8} Considerando que o [[lei-federal-12651-2012#art3_cpt_inc10_alib|art. 3°, inc. X, alínea “b” da Lei Federal n° 12.651, de 25 de maio de 2012]] dispõe que estão compreendidas em atividades eventuais ou de baixo impacto ambiental a implantação de instalações necessárias à captação e condução de água e efluentes tratados, desde que comprovada a outorga do direito de uso da água, quando couber;
 
-Considerando o que estabelece a Política Nacional de Irrigação [[lei-federal-12787-2013|Lei nº 12.787, de 11 de janeiro de 2013]];
+**Considerando 9** {#preambulo_cons9} Considerando o que estabelece a Política Nacional de Irrigação [[lei-federal-12787-2013|Lei nº 12.787, de 11 de janeiro de 2013]];
 
-Considerando o que estabelece a [[resolucao-conama-284-2001|Resolução CONAMA 284, de 30 de agosto de 2001]];
+**Considerando 10** {#preambulo_cons10} Considerando o que estabelece a [[resolucao-conama-284-2001|Resolução CONAMA 284, de 30 de agosto de 2001]];
 
-Considerando o que estabelece a [[resolucao-conama-1-1986|Resolução CONAMA 001, de 23 de janeiro de 1986]];
+**Considerando 11** {#preambulo_cons11} Considerando o que estabelece a [[resolucao-conama-1-1986|Resolução CONAMA 001, de 23 de janeiro de 1986]];
 
-Considerando o que estabelece a [[resolucao-conama-237-1997|Resolução CONAMA 237, de 19 de dezembro de 1997]];
+**Considerando 12** {#preambulo_cons12} Considerando o que estabelece a [[resolucao-conama-237-1997|Resolução CONAMA 237, de 19 de dezembro de 1997]];
 
-Considerando o que estabelece a [[resolucao-conama-357-2005|Resolução CONAMA 357, de 17 de março de 2005]];
+**Considerando 13** {#preambulo_cons13} Considerando o que estabelece a [[resolucao-conama-357-2005|Resolução CONAMA 357, de 17 de março de 2005]];
 
-Considerando o que estabelece a [[resolucao-conama-503-2021|Resolução CONAMA Nº 503 DE 14/12/2021]];
+**Considerando 14** {#preambulo_cons14} Considerando o que estabelece a [[resolucao-conama-503-2021|Resolução CONAMA Nº 503 DE 14/12/2021]];
 
-Considerando a necessidade de adotar critérios diferenciados e procedimentos alternativos para o licenciamento ambiental;
+**Considerando 15** {#preambulo_cons15} Considerando a necessidade de adotar critérios diferenciados e procedimentos alternativos para o licenciamento ambiental;
 
-Considerando a necessidade de compatibilização do processo de licenciamento com as necessidades do Programa Estadual de Irrigação;
+**Considerando 16** {#preambulo_cons16} Considerando a necessidade de compatibilização do processo de licenciamento com as necessidades do Programa Estadual de Irrigação;
 
-Considerando o contido no protocolo 23.774.495-0.
+**Considerando 17** {#preambulo_cons17} Considerando o contido no protocolo 23.774.495-0.
 
 RESOLVE
 
@@ -69,7 +69,7 @@ RESOLVE
 
 **Art. 1º, caput** {#art1_cpt} Estabelecer requisitos, critérios, diretrizes e procedimentos para o Licenciamento Ambiental de empreendimentos de irrigação no Estado do Paraná.
 
-## CAPÍTULO I DOS EMPREENDIMENTOS DE IRRIGAÇÃO {#cap1}
+## CAPÍTULO I – DOS EMPREENDIMENTOS DE IRRIGAÇÃO {#cap1}
 
 ###### Art. 2º {#art2}
 
@@ -84,7 +84,7 @@ RESOLVE
 
 - **Art. 2, caput, inciso IV** {#art2_cpt_inc4} Outros métodos tecnologicamente equivalentes, desde que comprovada sua eficiência hídrica e baixo impacto ambiental.
 
-## CAPÍTULO II DAS DEFINIÇÕES {#cap2}
+## CAPÍTULO II – DAS DEFINIÇÕES {#cap2}
 
 ###### Art. 3º {#art3}
 
@@ -135,7 +135,7 @@ RESOLVE
 
 - **Art. 3, caput, inciso XXII** {#art3_cpt_inc22} Termo de Compromisso de Recuperação Ambiental - TCRA: documento que formaliza o compromisso de recuperar áreas degradadas por um empreendimento.
 
-## CAPÍTULO III DOS ATOS ADMINISTRATIVOS NO LICENCIAMENTO AMBIENTAL DE EMPREENDIMENTO DE IRRIGAÇÃO {#cap3}
+## CAPÍTULO III – DOS ATOS ADMINISTRATIVOS NO LICENCIAMENTO AMBIENTAL DE EMPREENDIMENTO DE IRRIGAÇÃO {#cap3}
 
 ###### Art. 4º {#art4}
 
@@ -174,7 +174,7 @@ RESOLVE
 
 - **Art. 4, caput, inciso XVI** {#art4_cpt_inc16} Outorga de Recursos Hídricos: ato administrativo mediante o qual a autoridade outorgante declara a disponibilidade de água para os usos requeridos e faculta ao outorgado o direito de uso de recurso hídrico, por prazo determinado, nos termos e nas condições expressas no respectivo ato.
 
-## CAPÍTULO IV DAS MODALIDADES DE LICENCIAMENTO AMBIENTAL {#cap4}
+## CAPÍTULO IV – DAS MODALIDADES DE LICENCIAMENTO AMBIENTAL {#cap4}
 
 ###### Art. 5º {#art5}
 
@@ -203,14 +203,14 @@ RESOLVE
 
 - **Art. 5, caput, inciso VI** {#art5_cpt_inc6} Autorização: procedimento que gera o ato administrativo discricionário a ser emitido para execução de obras, atividades, pesquisas e serviços não enquadrados nas outras modalidades.
 
-## CAPÍTULO V DOS CRITÉRIOS PARA O ENQUADRAMENTO NO LICENCIAMENTO AMBIENTAL {#cap5}
+## CAPÍTULO V – DOS CRITÉRIOS PARA O ENQUADRAMENTO NO LICENCIAMENTO AMBIENTAL {#cap5}
 
 ###### Art. 6º {#art6}
 
 
 **Art. 6º, caput** {#art6_cpt} Para efeitos desta Instrução Normativa, os empreendimentos de irrigação serão licenciados de acordo com o porte e seu sistema de criação.
 
-### Seção I Da Definição do Método de Irrigação {#cap5_sec1}
+### Seção I – Da Definição do Método de Irrigação {#cap5_sec1}
 
 ###### Art. 7º {#art7}
 
@@ -223,7 +223,7 @@ RESOLVE
 
 - **Art. 7, caput, inciso III** {#art7_cpt_inc3} irrigação de superfície.
 
-### Seção II Da Definição do Porte e Enquadramento {#cap5_sec2}
+### Seção II – Da Definição do Porte e Enquadramento {#cap5_sec2}
 
 ###### Art. 8º {#art8}
 
@@ -247,16 +247,16 @@ RESOLVE
 
 **Art. 11, caput** {#art11_cpt} Havendo qualquer alteração nas características do porte do empreendimento que implique na mudança da modalidade de licenciamento, deverá ser requerido novo procedimento de licenciamento ambiental pelo empreendedor.
 
-### Seção III Da Definição dos Estudos Ambientais {#cap5_sec3}
+### Seção III – Da Definição dos Estudos Ambientais {#cap5_sec3}
 
 ###### Art. 12. {#art12}
 
 
 **Art. 12, caput** {#art12_cpt} Para a concessão do licenciamento ambiental de empreendimentos de irrigação, devem ser considerados os critérios de licenciamento estabelecidos nas tabelas constantes do [[#anexo1|ANEXO I]].
 
-## CAPÍTULO VI DA DOCUMENTAÇÃO PARA O LICENCIAMENTO AMBIENTAL {#cap6}
+## CAPÍTULO VI – DA DOCUMENTAÇÃO PARA O LICENCIAMENTO AMBIENTAL {#cap6}
 
-### Seção I Da Declaração de Dispensa de Licenciamento Ambiental – DLAM {#cap6_sec1}
+### Seção I – Da Declaração de Dispensa de Licenciamento Ambiental – DLAM {#cap6_sec1}
 
 ###### Art. 13. {#art13}
 
@@ -305,7 +305,7 @@ RESOLVE
 
 **Art. 13, parágrafo único** {#art13_par1u} A efetiva operação do empreendimento deve ser condicionada à emissão da(s) respectiva(s) Portaria(s) de Outorga de Direito e/ou Declaração(ões) de Uso Independente ou Declaração(ões) de Uso Insignificante de Outorga de Uso de Recursos Hídricos, se aplicável.
 
-### Seção I Da Licença Ambiental por Adesão e Compromisso – LAC {#cap6_sec1-a}
+### Seção I – Da Licença Ambiental por Adesão e Compromisso – LAC {#cap6_sec1-a}
 
 ###### Art. 14. {#art14}
 
@@ -369,7 +369,7 @@ RESOLVE
 
 **Art. 15, caput** {#art15_cpt} A Licença Ambiental por Adesão e Compromisso – LAC não exime das exigências legais quanto à preservação do meio ambiente.
 
-### Seção II Da Licença Ambiental Simplificada – LAS {#cap6_sec2}
+### Seção II – Da Licença Ambiental Simplificada – LAS {#cap6_sec2}
 
 ###### Art. 16. {#art16}
 
@@ -458,7 +458,7 @@ RESOLVE
 
 **Art. 18, parágrafo único** {#art18_par1u} A LAS contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental - AA referente à fauna.
 
-### Seção III Do Licenciamento Trifásico {#cap6_sec3}
+### Seção III – Do Licenciamento Trifásico {#cap6_sec3}
 
 ###### Art. 19. {#art19}
 
@@ -467,7 +467,7 @@ RESOLVE
 
 **Art. 19, parágrafo único** {#art19_par1u} Este procedimento se aplica à novos empreendimentos.
 
-#### Subseção I Da Licença Prévia – LP {#cap6_sec3_subsec1}
+#### Subseção I – Da Licença Prévia – LP {#cap6_sec3_subsec1}
 
 ###### Art. 20. {#art20}
 
@@ -548,7 +548,7 @@ RESOLVE
 
 **Art. 22, caput** {#art22_cpt} A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.
 
-#### Subseção II Da Licença de Instalação – LI {#cap6_sec3_subsec2}
+#### Subseção II – Da Licença de Instalação – LI {#cap6_sec3_subsec2}
 
 ###### Art. 23. {#art23}
 
@@ -604,7 +604,7 @@ RESOLVE
 
 **Art. 24, parágrafo único** {#art24_par1u} A LI contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental - AA referente à fauna.
 
-#### Subseção III Da Licença de Operação – LO {#cap6_sec3_subsec3}
+#### Subseção III – Da Licença de Operação – LO {#cap6_sec3_subsec3}
 
 ###### Art. 25. {#art25}
 
@@ -633,7 +633,7 @@ RESOLVE
 
 - **Art. 25, caput, inciso XI** {#art25_cpt_inc11} recolhimento da taxa ambiental, bem como dos demais valores cabíveis referentes à publicação da súmula da concessão da Licença requerida, no Diário Oficial do Estado, a ser efetivada pelo IAT.
 
-## CAPÍTULO VII DOS PRAZOS DE VALIDADE DAS LICENÇAS {#cap7}
+## CAPÍTULO VII – DOS PRAZOS DE VALIDADE DAS LICENÇAS {#cap7}
 
 ###### Art. 26. {#art26}
 
@@ -662,7 +662,7 @@ RESOLVE
 
 **Art. 26, § 2º** {#art26_par2} O órgão ambiental competente poderá estabelecer prazos de validade diferenciados para a Licença de Operação – LO de empreendimentos ou atividades, considerando sua natureza e peculiaridades excepcionais, respeitado o prazo máximo estabelecido nesta Resolução.
 
-## CAPÍTULO VIII DA RENOVAÇÃO E PRORROGAÇÃO DO LICENCIAMENTO AMBIENTAL {#cap8}
+## CAPÍTULO VIII – DA RENOVAÇÃO E PRORROGAÇÃO DO LICENCIAMENTO AMBIENTAL {#cap8}
 
 ###### Art. 27. {#art27}
 
@@ -680,7 +680,7 @@ RESOLVE
 
 - **Art. 28, caput, inciso III** {#art28_cpt_inc3} não ultrapasse o prazo máximo estabelecido no [[#cap7|CAPÍTULO VII]], sob pena de requerer uma nova licença de instalação.
 
-### Seção I Da Renovação da Licença Ambiental por Adesão e Compromisso – RLAC {#cap8_sec1}
+### Seção I – Da Renovação da Licença Ambiental por Adesão e Compromisso – RLAC {#cap8_sec1}
 
 ###### Art. 29. {#art29}
 
@@ -729,7 +729,7 @@ RESOLVE
 
 - **Art. 29, caput, inciso XIII** {#art29_cpt_inc13} recolhimento da taxa ambiental, bem como dos demais valores cabíveis referentes à publicação da súmula da concessão da Licença requerida, no Diário Oficial do Estado, a ser efetivada pelo IAT.
 
-### Seção II Da Renovação da Licença Ambiental Simplificada – RLAS {#cap8_sec2}
+### Seção II – Da Renovação da Licença Ambiental Simplificada – RLAS {#cap8_sec2}
 
 ###### Art. 30. {#art30}
 
@@ -776,7 +776,7 @@ RESOLVE
 
 - **Art. 30, caput, inciso XI (repetido no original)** {#art30_cpt_inc11-a} recolhimento da taxa ambiental, bem como dos demais valores cabíveis referentes à publicação da súmula da concessão da Licença requerida, no Diário Oficial do Estado, a ser efetivada pelo IAT.
 
-### Seção III Da Renovação da Licença de Operação – RLO {#cap8_sec3}
+### Seção III – Da Renovação da Licença de Operação – RLO {#cap8_sec3}
 
 ###### Art. 31. {#art31}
 
@@ -825,7 +825,7 @@ RESOLVE
 
 - **Art. 31, caput, inciso XIII** {#art31_cpt_inc13} recolhimento da taxa ambiental, bem como dos demais valores cabíveis referentes à publicação da súmula da concessão da Licença requerida, no Diário Oficial do Estado, a ser efetivada pelo IAT.
 
-## CAPÍTULO IX DO LICENCIAMENTO AMBIENTAL DE AMPLIAÇÃO {#cap9}
+## CAPÍTULO IX – DO LICENCIAMENTO AMBIENTAL DE AMPLIAÇÃO {#cap9}
 
 ###### Art. 32. {#art32}
 
@@ -843,7 +843,7 @@ RESOLVE
 
 **Art. 33, § 2º** {#art33_par2} Caberá ao empreendedor demonstrar a compatibilidade ambiental entre a operação atual e o projeto de ampliação.
 
-### Seção I Da Licença Ambiental Simplificada de Ampliação – LASA {#cap9_sec1}
+### Seção I – Da Licença Ambiental Simplificada de Ampliação – LASA {#cap9_sec1}
 
 ###### Art. 34. {#art34}
 
@@ -941,7 +941,7 @@ RESOLVE
 
 **Art. 37, parágrafo único** {#art37_par1u} A LASA contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental - AA referente à fauna.
 
-### Seção II Da Licença Prévia de Ampliação – LPA {#cap9_sec2}
+### Seção II – Da Licença Prévia de Ampliação – LPA {#cap9_sec2}
 
 ###### Art. 38. {#art38}
 
@@ -1027,7 +1027,7 @@ RESOLVE
 
 **Art. 41, caput** {#art41_cpt} A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.
 
-### Seção III Da Licença de Instalação de Ampliação – LIA {#cap9_sec3}
+### Seção III – Da Licença de Instalação de Ampliação – LIA {#cap9_sec3}
 
 ###### Art. 42. {#art42}
 
@@ -1068,7 +1068,7 @@ RESOLVE
 
 **Art. 44, parágrafo único** {#art44_par1u} A LIA contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental - AA referente à fauna.
 
-### Seção IV Da Licença de Operação de Ampliação – LOA {#cap9_sec4}
+### Seção IV – Da Licença de Operação de Ampliação – LOA {#cap9_sec4}
 
 ###### Art. 45. {#art45}
 
@@ -1104,7 +1104,7 @@ RESOLVE
 
 - **Art. 46, caput, inciso XII** {#art46_cpt_inc12} Recolhimento da taxa ambiental, bem como dos demais valores cabíveis referentes à publicação da súmula da concessão da licença requerida, no Diário Oficial do Estado, a ser efetivada pelo IAT.
 
-### Seção V Da Autorização Ambiental – AA {#cap9_sec5}
+### Seção V – Da Autorização Ambiental – AA {#cap9_sec5}
 
 ###### Art. 47. {#art47}
 
@@ -1156,7 +1156,7 @@ RESOLVE
 
 - **Art. 48, caput, inciso X** {#art48_cpt_inc10} Recolhimento da Taxa Ambiental.
 
-## CAPÍTULO X DA REGULARIZAÇÃO DO LICENCIAMENTO AMBIENTAL {#cap10}
+## CAPÍTULO X – DA REGULARIZAÇÃO DO LICENCIAMENTO AMBIENTAL {#cap10}
 
 ###### Art. 49. {#art49}
 
@@ -1192,7 +1192,7 @@ RESOLVE
 
 **Art. 52, caput** {#art52_cpt} A Licença de Regularização estará condicionada à realização de vistoria por técnico habilitado.
 
-### Seção I Da Licença Ambiental Simplificada de Regularização – LASR {#cap10_sec1}
+### Seção I – Da Licença Ambiental Simplificada de Regularização – LASR {#cap10_sec1}
 
 ###### Art. 53. {#art53}
 
@@ -1265,7 +1265,7 @@ RESOLVE
 
 **Art. 53, parágrafo único** {#art53_par1u} A Licença Ambiental Simplificada de Regularização – LASR somente poderá ser emitida acompanhada da(s) respectiva(s) Portaria(s) de Outorga de Direito de Uso de Recursos Hídricos ou a Declaração(ões) de Uso Independente de Outorga ou Declaração(ões) de Uso Insignificante de Outorga.
 
-### Seção I Da Licença de Instalação de Regularização – LIR {#cap10_sec1-a}
+### Seção I – Da Licença de Instalação de Regularização – LIR {#cap10_sec1-a}
 
 ###### Art. 54. {#art54}
 
@@ -1330,7 +1330,7 @@ RESOLVE
 
 - **Art. 54, caput, inciso XI** {#art54_cpt_inc11} recolhimento da taxa ambiental, bem como dos demais valores cabíveis referentes à publicação da súmula da concessão da Licença requerida, no Diário Oficial do Estado, a ser efetivada pelo IAT.
 
-### Seção III Da Licença de Operação de Regularização – LOR {#cap10_sec3}
+### Seção III – Da Licença de Operação de Regularização – LOR {#cap10_sec3}
 
 ###### Art. 55. {#art55}
 
@@ -1406,7 +1406,7 @@ RESOLVE
 
 **Art. 56, parágrafo único** {#art56_par1u} A Licença de Operação de Regularização – LOR somente poderá ser emitida acompanhada da(s) respectiva(s) Portaria(s) de Outorga de Direito de Uso de Recursos Hídricos ou a Declaração(ões) de Uso Independente de Outorga ou Declaração(ões) de Uso Insignificante de Outorga.
 
-## CAPÍTULO XI OUTORGA DE USO RECURSOS HÍDRICOS {#cap11}
+## CAPÍTULO XI – OUTORGA DE USO RECURSOS HÍDRICOS {#cap11}
 
 ###### Art. 57. {#art57}
 
@@ -1423,7 +1423,7 @@ RESOLVE
 
 **Art. 59, caput** {#art59_cpt} A Licença de Operação de Regularização – LOR, somente poderá ser emitida acompanhada da respectiva Portaria de Outorga de Direito de Uso de Recursos Hídricos e/ou a Declaração de Uso Independente de Outorga.
 
-## CAPÍTULO XII ASPECTOS TÉCNICOS {#cap12}
+## CAPÍTULO XII – ASPECTOS TÉCNICOS {#cap12}
 
 ###### Art. 60. {#art60}
 
@@ -1440,7 +1440,7 @@ RESOLVE
 
 **Art. 62, caput** {#art62_cpt} As captações superficiais que envolvem barragem no recurso hídrico devem, obrigatoriamente, apresentar a Outorga de Barragem ou, quando aplicável, a Declaração de Intervenção Independente de Outorga.
 
-## CAPÍTULO XIII DISPOSIÇÕES GERAIS {#cap13}
+## CAPÍTULO XIII – DISPOSIÇÕES GERAIS {#cap13}
 
 ###### Art. 63. {#art63}
 
@@ -1482,11 +1482,10 @@ RESOLVE
 
 **Art. 70, caput** {#art70_cpt} Esta Instrução Normativa entra em vigor na data de sua publicação, tornando sem efeito a [[instrucao-normativa-iat-40-2025|Instrução Normativa nº 40, de 29 de abril de 2025]].
 
-Curitiba, 14 de agosto de 2026.
+**Fecho** {#fecho} Curitiba, 14 de agosto de 2026.
 
-JOSÉ VOLNEI BISOGNIN
+**Assinatura** {#assinatura} JOSÉ VOLNEI BISOGNIN Diretor–Presidente do Instituto Água e Terra
 
-Diretor–Presidente do Instituto Água e Terra
 
 ## Anexos
 
@@ -1600,3 +1599,5 @@ Observações do conversor, sem alteração do texto normativo:
 - Anexo I: tabela sem título no original numerada Tabela 1. Conferidas visualmente cinco linhas de porte e três colunas de métodos (15 combinações); células de porte/área repetidas para cada método. As chamadas (1), (2), (3) são mantidas e explicitadas nas disposições seguintes. Faixas literais “Inferior a 10,0”, “10,1 a 100,0”, “100,1 a 500,0”, “500,1 a 1.000,0” e “Acima de 1.000,00” não foram completadas/arredondadas; os pontos e intervalos sem enquadramento explícito demandam revisão.
 - Anexos II, VII, VIII e IX: termos de referência em arquivos próprios, com texto fiel separado das sínteses. Anexos III–VI: modelos representados somente pelo nome. O índice descreve Anexo III como “TERMO DE REFERÊNCIA PARA ELABORAÇÃO DA DECLARAÇÃO DE AUSÊNCIA DE EMBARGOS”, mas a página 62 traz “MODELO DE DECLARAÇÃO DE AUSÊNCIA DE EMBARGO”; adotado o título da página. Anexos VII/IX também apresentam títulos de página mais específicos que os do índice.
 - RAP: a nota (3) do Anexo I anuncia diretrizes “a serem disponibilizada pelo IAT”; nenhum TR de RAP acompanha este PDF. Não foi criado anexo adicional.
+
+- Revisão de padronização de 31/12/2026: fonte oficial IAT ([PDF integral](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-08/instrucao_normativa_22-2026-estabelece_definicoes-criterios-diretrizes_e_procedimentos_aplicaveis_ao_licenciamento_ambiental_de_empreendimentos_de_irrigacao_no_ambito_do_estado_do_parana.pdf)). Rótulos editoriais, hierarquia, espaços e continuidades conferidos; preservados todos os IDs, links e conteúdo normativo. Níveis e separadores de capítulos/seções; a matriz de métodos de irrigação original p. 58 tem cinco faixas e 15 células de modalidade, todas mantidas com os IDs; não preencher lacunas nos limites de área.
