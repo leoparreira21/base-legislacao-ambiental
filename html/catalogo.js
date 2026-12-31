@@ -2604,6 +2604,34 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "decreto-federal-13015-2026",
+"norma": "Decreto Federal nº 13.015, de 10 de junho de 2026",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2026,
+"ementa": "Institui o Sistema Nacional de Trilhas.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Implantação, sinalização e gestão de trilhas",
+"temas": {},
+"ambiental": true
+},
+{
+"arquivo": "decreto-federal-13018-2026",
+"norma": "Decreto Federal nº 13.018, de 11 de junho de 2026",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2026,
+"ementa": "Regulamenta a Lei nº 14.119, de 13 de janeiro de 2021, que institui a Política Nacional de Pagamento por Serviços Ambientais e o Programa Federal de Pagamento por Serviços Ambientais, e dispõe sobre o Comitê Estratégico do Programa Federal de Pagamento por Serviços Ambientais e a Rede Nacional de Conhecimento sobre Pagamento por Serviços Ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Contratos e governança do pagamento por serviços ambientais",
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "decreto-federal-1775-1996",
 "norma": "Decreto Federal nº 1.775/1996",
 "tipo": "decreto",
@@ -13627,6 +13655,20 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "lei-federal-15180-2025",
+"norma": "Lei Federal nº 15.180, de 25 de julho de 2025",
+"tipo": "lei",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Institui a Política Nacional de Incentivo à Visitação a Unidades de Conservação e autoriza o Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio) e os órgãos estaduais e municipais executores do Sistema Nacional de Unidades de Conservação da Natureza (SNUC) a contratar instituição financeira oficial para criar e gerir fundo privado com os objetivos de financiar e de apoiar a visitação a unidades de conservação.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Visitação e financiamento do uso público em unidades de conservação",
+"temas": {},
+"ambiental": true
+},
+{
 "arquivo": "lei-federal-15190-2025",
 "norma": "Lei Federal nº 15.190/2025",
 "tipo": "lei",
@@ -13743,6 +13785,20 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Modernização do setor elétrico",
 "temas": {}
+},
+{
+"arquivo": "lei-federal-15299-2025",
+"norma": "Lei Federal nº 15.299, de 22 de dezembro de 2025",
+"tipo": "lei",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2025,
+"ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais), para estabelecer que não configura crime a poda ou o corte de árvore em logradouros públicos ou em propriedades privadas no caso de não atendimento pelo órgão ambiental do pedido de supressão feito em razão da possibilidade de ocorrência de acidente, e permite a contratação de profissional habilitado para a execução do serviço de poda ou de corte de árvore.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Poda ou corte de árvore com risco de acidente",
+"temas": {},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-15300-2025",

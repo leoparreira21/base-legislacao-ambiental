@@ -38,7 +38,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#app` | 131 |
 | `#apreensao` | 7 |
 | `#aquicultura` | 26 |
-| `#arborizacao-urbana` | 4 |
+| `#arborizacao-urbana` | 5 |
 | `#area-construida` | 7 |
 | `#area-contaminada` | 27 |
 | `#area-contigua` | 3 |
@@ -95,7 +95,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#bem-cultural` | 14 |
 | `#beneficiamento` | 3 |
 | `#biodigestor` | 7 |
-| `#biodiversidade` | 21 |
+| `#biodiversidade` | 22 |
 | `#bioeconomia` | 2 |
 | `#biogas` | 8 |
 | `#bioinsumo` | 2 |
@@ -157,7 +157,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#compostagem` | 20 |
 | `#comprovante-destinacao` | 1 |
 | `#comunicacao-ambiental` | 2 |
-| `#comunidade-tradicional` | 23 |
+| `#comunidade-tradicional` | 24 |
 | `#concessao-florestal` | 2 |
 | `#concessao-uso` | 1 |
 | `#condicao-hiperbarica` | 1 |
@@ -187,7 +187,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#cral` | 2 |
 | `#credito-rural` | 2 |
 | `#crematorio` | 1 |
-| `#crime-ambiental` | 14 |
+| `#crime-ambiental` | 15 |
 | `#ctf` | 31 |
 | `#ctnbio` | 2 |
 | `#cubagem` | 4 |
@@ -245,7 +245,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ecotoxicidade` | 2 |
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
-| `#educacao-ambiental` | 28 |
+| `#educacao-ambiental` | 30 |
 | `#efluente` | 117 |
 | `#eletroeletronico` | 4 |
 | `#eletromagnetico` | 5 |
@@ -315,7 +315,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#funai` | 5 |
 | `#fundicao` | 3 |
 | `#fundicao-chumbo` | 5 |
-| `#fundo-ambiental` | 6 |
+| `#fundo-ambiental` | 7 |
 | `#galvanoplastia` | 4 |
 | `#garantia-contratual` | 1 |
 | `#gas-natural` | 5 |
@@ -352,7 +352,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#importacao-residuos` | 2 |
 | `#improbidade-administrativa` | 1 |
 | `#incendio-florestal` | 7 |
-| `#incentivo` | 15 |
+| `#incentivo` | 16 |
 | `#incineracao` | 17 |
 | `#incluido` | 31 |
 | `#inconstitucional` | 1 |
@@ -826,7 +826,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#sucroalcooleira` | 5 |
 | `#suderhsa` | 2 |
 | `#suinocultura` | 7 |
-| `#supressao-vegetacao` | 127 |
+| `#supressao-vegetacao` | 128 |
 | `#suspensao-atividade` | 4 |
 | `#suspensao-licenca` | 14 |
 | `#suspensao-outorga` | 3 |
@@ -884,9 +884,9 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#turbidez` | 3 |
 | `#turbina` | 1 |
 | `#turbina-gas` | 2 |
-| `#turismo` | 13 |
+| `#turismo` | 15 |
 | `#ugl` | 6 |
-| `#unidade-conservacao` | 229 |
+| `#unidade-conservacao` | 231 |
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 9 |
 | `#uso-agricola-efluente` | 7 |

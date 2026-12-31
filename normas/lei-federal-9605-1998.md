@@ -13,7 +13,7 @@ orgao: Presidência da República
 ementa: "Dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente, e dá outras providências."
 situacao: vigente
 nomes_alternativos: ["Lei de Crimes Ambientais", "Lei dos Crimes Ambientais"]
-texto: "compilado (atualizado até a Lei nº 15.190/2025, conforme as anotações do Planalto); sem as redações anteriores"
+texto: "compilado (com as alterações registradas no histórico, inclusive a Lei nº 15.299/2025 no art. 49); sem as redações anteriores"
 aplicacao: "Sanções penais e administrativas por condutas e atividades lesivas ao meio ambiente: aplicação da pena (arts. 6º a 24), apreensão (art. 25), ação e processo penal (arts. 26 a 28), crimes contra a fauna, a flora, a poluição, o ordenamento urbano e a administração ambiental (arts. 29 a 69-A), infração administrativa e suas sanções (arts. 70 a 76: advertência, multa, embargo, suspensão, apreensão), cooperação internacional (arts. 77 e 78) e disposições finais, com o termo de compromisso do art. 79-A. Os arts. 60 e 67 ligam a pena ao licenciamento ambiental."
 regulamenta: []
 regulamentado_por: ["[[decreto-federal-6514-2008]]"]
@@ -413,13 +413,13 @@ Alterações: caput: redação dada pela [[lei-federal-14944-2024|Lei nº 14.944
 **Art. 48, caput** {#art48_cpt} Impedir ou dificultar a regeneração natural de florestas e demais formas de vegetação: Pena - detenção, de seis meses a um ano, e multa.
 
 ###### Art. 49 {#art49}
-Alterações: § 1º: redação dada pela [[lei-federal-15299-2025|Lei nº 15.299, de 2025]]; § 2º: incluído pela [[lei-federal-15299-2025|Lei nº 15.299, de 2025]]
+Alterações: parágrafo único renumerado como § 1º e § 2º incluído pelo [[lei-federal-15299-2025#art2|art. 2º da Lei nº 15.299, de 2025]]
 
 **Art. 49, caput** {#art49_cpt} Destruir, danificar, lesar ou maltratar, por qualquer modo ou meio, plantas de ornamentação de logradouros públicos ou em propriedade privada alheia: Pena - detenção, de três meses a um ano, ou multa, ou ambas as penas cumulativamente.
 
-**Art. 49, § 1º** {#art49_par1} #redacao-alterada No crime culposo, a pena é de um a seis meses, ou multa. *(Redação dada pela [[lei-federal-15299-2025|Lei nº 15.299, de 2025]])*
+**Art. 49, § 1º** {#art49_par1} #redacao-alterada No crime culposo, a pena é de um a seis meses, ou multa. *(Parágrafo único renumerado pelo [[lei-federal-15299-2025#art2|art. 2º da Lei nº 15.299, de 2025]])*
 
-**Art. 49, § 2º** {#art49_par2} #incluido Não incorre em crime quem procede à poda ou ao corte de árvore quando o órgão ambiental responsável não responder de maneira fundamentada, no prazo máximo de 45 (quarenta e cinco) dias, a requerimento que solicita o corte ou a poda em razão da possibilidade de ocorrência de acidente devidamente atestada por empresa ou profissional habilitado, considerada tacitamente autorizada sua realização quando esgotado o referido prazo. *(Incluído pela [[lei-federal-15299-2025|Lei nº 15.299, de 2025]])*
+**Art. 49, § 2º** {#art49_par2} #incluido Não incorre em crime quem procede à poda ou ao corte de árvore quando o órgão ambiental responsável não responder de maneira fundamentada, no prazo máximo de 45 (quarenta e cinco) dias, a requerimento que solicita o corte ou a poda em razão da possibilidade de ocorrência de acidente devidamente atestada por empresa ou profissional habilitado, considerada tacitamente autorizada sua realização quando esgotado o referido prazo. *(Incluído pelo [[lei-federal-15299-2025#art2_cpt_alt3|art. 2º da Lei nº 15.299, de 2025]])*
 
 ###### Art. 50 {#art50}
 
@@ -773,8 +773,8 @@ Montado a partir das anotações do Planalto no texto compilado. A base guarda s
 | [[lei-federal-15190-2025#art62_cpt_alt2|Lei nº 15.190, de 2025]] | Art. 60, parágrafo único | inclusão |
 | [[lei-federal-15190-2025#art62_cpt_alt3|Lei nº 15.190, de 2025]] | Art. 67, caput | nova redação |
 | [[lei-federal-15190-2025#art66|Lei nº 15.190, de 2025]] | Art. 67, parágrafo único | revogação |
-| [[lei-federal-15299-2025|Lei nº 15.299, de 2025]] | Art. 49, § 2º | inclusão |
-| [[lei-federal-15299-2025|Lei nº 15.299, de 2025]] | Art. 49, § 1º | nova redação |
+| [[lei-federal-15299-2025#art2|Lei nº 15.299, de 2025]] | [[#art49_par1|Art. 49, § 1º]] | renumeração do parágrafo único |
+| [[lei-federal-15299-2025#art2_cpt_alt3|Lei nº 15.299, de 2025]] | [[#art49_par2|Art. 49, § 2º]] | inclusão |
 | [[lei-federal-15355-2026|Lei nº 15.355, de 2026]] | Art. 32, § 1º-C | inclusão |
 | [[lei-federal-9985-2000|Lei nº 9.985, de 2000]] | Art. 40-A, caput, § 1º, § 2º, § 3º | inclusão |
 | [[lei-federal-9985-2000|Lei nº 9.985, de 2000]] | Art. 40, § 1º, § 2º | nova redação |
