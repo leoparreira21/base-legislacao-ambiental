@@ -12,6 +12,7 @@ situacao: vigente
 texto: compilado (atualizado até a Resolução CONAMA nº 415/2009)
 anexos: "tipo 3: 1"
 regulamenta: []
+regulamentado_por: ["[[resolucao-conama-354-2004]]"]
 altera: ["[[resolucao-conama-14-1995]]", "[[resolucao-conama-18-1986]]"]
 alterado_por: ["[[resolucao-conama-415-2009]]"]
 revoga: []
@@ -133,6 +134,8 @@ Considerando a necessidade de estabelecer novos padrões de emissão para os mot
 ###### Art. 10 {#art10}
 
 **Art. 10, caput** {#art10_cpt} Fica estabelecido o porte de dispositivos/sistemas para auto diagnose (OBD), das funções de gerenciamento do motor que exerçam influência sobre as emissões de poluentes do ar, para todos os veículos leves de passageiros e veículos leves comerciais.
+
+*(Regulamentado pela [[resolucao-conama-354-2004#art1|Resolução CONAMA nº 354/2004]].)*
 
 **Art. 10, parágrafo único** {#art10_par1u} O Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis- IBAMA deverá propor ao Conselho Nacional do Meio Ambiente-CONAMA especificação de datas de implantação, as características tecnológicas e o alcance desejado para dispositivos e sistemas citados no caput deste artigo.
 

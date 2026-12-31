@@ -28030,6 +28030,19 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-2-1991",
+"norma": "Resolução CONAMA nº 2, de 22 de agosto de 1991",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 1991,
+"ementa": "Dispõe sobre o tratamento a ser dado às cargas deterioradas, contaminadas ou fora de especificações.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Gestão de cargas deterioradas, contaminadas ou abandonadas",
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-2-1994",
 "norma": "Resolução CONAMA nº 2/1994",
 "tipo": "resolucao",
@@ -28053,6 +28066,19 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Licenciamento de exploração de petróleo e gás natural",
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-230-1997",
+"norma": "Resolução CONAMA nº 230, de 22 de agosto de 1997",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 1997,
+"ementa": "Dispõe sobre a proibição do uso de equipamentos que possam reduzir, nos veículos automotores, a eficácia do controle de emissão de ruídos e de poluentes atmosféricos.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Controle de dispositivos que interferem nas emissões veiculares",
 "temas": {}
 },
 {
@@ -28663,6 +28689,19 @@ window.CATALOGO_NORMAS = [
 "turismo": "",
 "zona-costeira": ""
 }
+},
+{
+"arquivo": "resolucao-conama-354-2004",
+"norma": "Resolução CONAMA nº 354, de 13 de dezembro de 2004",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2004,
+"ementa": "Dispõe sobre os requisitos para adoção de sistemas de diagnose de bordo - OBD nos veículos automotores leves objetivando preservar a funcionalidade dos sistemas de controle de emissão.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Diagnose de bordo para veículos leves no PROCONVE",
+"temas": {}
 },
 {
 "arquivo": "resolucao-conama-357-2005",
@@ -30399,6 +30438,29 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-503-2021",
+"norma": "Resolução CONAMA nº 503, de 14 de dezembro de 2021",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 2021,
+"ementa": "Define critérios e procedimentos para o reúso em sistemas de fertirrigação de efluentes provenientes de indústrias de alimentos, bebidas, laticínios, frigoríficos e graxarias.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Reúso de efluentes industriais em fertirrigação",
+"temas": {
+"anotação de responsabilidade técnica (art)": "art2_cpt_inc1",
+"área degradada": "art2_cpt_inc2",
+"efluente estabilizado": "art2_cpt_inc3",
+"extrator de solução do solo": "art2_cpt_inc4",
+"fertirrigação": "art2_cpt_inc5",
+"recuperação de área degradada": "art2_cpt_inc6",
+"taxa de aplicação do efluente (tae)": "art2_cpt_inc7",
+"titular da autorização": "art2_cpt_inc8",
+"reúso": "art2_cpt_inc9"
+}
+},
+{
 "arquivo": "resolucao-conama-506-2024",
 "norma": "Resolução CONAMA nº 506/2024",
 "tipo": "resolucao",
@@ -30703,6 +30765,19 @@ window.CATALOGO_NORMAS = [
 "situacao": "vigente",
 "apelidos": [],
 "nota": "Tratamento de resíduos de saúde, portos e aeroportos",
+"temas": {}
+},
+{
+"arquivo": "resolucao-conama-6-1993",
+"norma": "Resolução CONAMA nº 6, de 31 de agosto de 1993",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente (CONAMA)",
+"ano": 1993,
+"ementa": "Dispõe sobre as normas para a divulgação das recomendações e especificações de calibração, regulagem e manutenção dos veículos automotores.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Divulgação de especificações de regulagem e manutenção veicular",
 "temas": {}
 },
 {
