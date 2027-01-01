@@ -15,7 +15,7 @@ situacao: vigente
 nomes_alternativos: ["Decreto de infrações e sanções ambientais"]
 texto: compilado
 regulamenta: ["[[lei-federal-9605-1998]]"]
-regulamentado_por: []
+regulamentado_por: ["[[instrucao-normativa-ibama-16-2023]]"]
 altera: ["[[decreto-federal-5975-2006]]", "[[decreto-federal-6321-2007]]"]
 alterado_por: ["[[decreto-federal-10936-2022]]", "[[decreto-federal-11080-2022]]", "[[decreto-federal-11373-2023]]", "[[decreto-federal-12189-2024]]", "[[decreto-federal-12877-2026]]", "[[decreto-federal-6686-2008]]", "[[decreto-federal-6695-2008]]", "[[decreto-federal-7029-2009]]", "[[decreto-federal-7719-2012]]", "[[decreto-federal-9179-2017]]", "[[decreto-federal-9760-2019]]"]
 revoga: ["[[decreto-federal-3179-1999]]", "[[decreto-federal-3919-2001]]", "[[decreto-federal-4592-2003]]", "[[decreto-federal-5523-2005]]"]

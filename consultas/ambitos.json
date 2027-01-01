@@ -1,6 +1,15 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "lei-federal-14260-2021": ["incentivo fiscal a reciclagem", "projetos de reciclagem", "cadeia produtiva da reciclagem", "prorecicle"],
+  "decreto-federal-12041-2024": ["programa cidades verdes resilientes", "resiliencia climatica urbana", "verde urbano"],
+  "instrucao-normativa-ibama-8-2021": ["transporte interestadual de residuos eletroeletronicos", "transporte de residuos eletroeletronicos", "transporte de rejeitos eletroeletronicos"],
+  "instrucao-normativa-ibama-9-2021": ["pneu inservivel", "pneus inserviveis", "destinacao de pneus", "relatorio de pneumaticos", "fabricacao de pneus", "importacao de pneus"],
+  "instrucao-normativa-ibama-1-2025": ["rapp", "relatorio anual de atividades potencialmente poluidoras", "rapp transporte de produtos perigosos", "rapp transporte de combustiveis"],
+  "instrucao-normativa-ibama-8-2020": ["corte de arvore isolada", "arborizacao urbana", "dispensa de sinaflor"],
+  "instrucao-normativa-ibama-3-2020": ["sinaflor municipal", "autorizacao florestal municipal", "bloqueio de dof", "transporte de produto florestal"],
+  "instrucao-normativa-ibama-16-2022": ["documento de origem florestal rastreabilidade", "dof rastreabilidade", "dof legado", "rastreabilidade de produto florestal", "conversao de madeira serrada"],
+  "instrucao-normativa-ibama-16-2023": ["agrotoxico", "multa aberta por agrotoxicos", "dosimetria de multa por agrotoxicos"],
   "resolucao-conama-272-2000": ["ruido veicular em aceleracao", "limite de ruido veicular", "declaracao de atendimento aos limites de ruido"],
   "resolucao-conama-299-2001": ["rvep", "relatorio de valores de emissao da producao", "amostragem de emissao veicular", "controle de emissao da producao"],
   "resolucao-conama-342-2003": ["promot", "emissao de motociclos", "emissao de ciclomotores", "emissao de triciclos", "emissao de quadriciclos"],
