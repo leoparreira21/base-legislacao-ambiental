@@ -742,7 +742,7 @@ Alterações: [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Iba
 
 **Art. 70, caput** {#art70_cpt} #redacao-alterada A partir de 2 de maio de 2018, todas as atividades florestais, empreendimentos de base florestal e processos correlatos sujeitos ao controle por parte dos órgãos do Sistema Nacional do Meio Ambiente – Sisnama serão efetuadas necessariamente por meio do Sinaflor ou por sistema estadual a ele integrado. *(Redação dada pela [[instrucao-normativa-ibama-13-2017|Instrução Normativa nº 13, de 18/12/2017]])*
 
-**Art. 70, parágrafo único** {#art70_par1u} #incluido As solicitações de autorização de atividades florestais sob competência dos órgãos municipais de meio ambiente terão prazo até o dia 31 de janeiro de 2021 para inclusão no sistema referido no caput. *(Incluído pela [[instrucao-normativa-ibama-3-2020|Instrução Normativa nº 3, de 23/1/2020]])*
+**Art. 70, parágrafo único** {#art70_par1u} #incluido As solicitações de autorização de atividades florestais sob competência dos órgãos municipais de meio ambiente terão prazo até o dia 31 de janeiro de 2021 para inclusão no sistema referido no caput. *(Incluído pela [[instrucao-normativa-ibama-3-2020#art1_cpt_alt2|Instrução Normativa nº 3, de 23/1/2020]])*
 
 ###### Art. 71 {#art71}
 
