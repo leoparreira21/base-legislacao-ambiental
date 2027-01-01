@@ -10,7 +10,7 @@ Validação da base com `python scripts/validar.py`: 2.226 documentos, 0 erros e
 | 214 | 2285 | `lei-federal-14260-2021` | Diretora, convertida e conferida | [Revisão](lei-federal-14260-2021.revisao.md) · [Norma](../../normas/lei-federal-14260-2021.md) |
 | 190 | 1772 | `decreto-federal-11310-2022` | Pendente | A conferir |
 | 804 | 1922 | `decreto-federal-9640-2018` | Pendente | A conferir. A fila reproduz o ano de assinatura `20218` da planilha. |
-| 589 | 3732 | `resolucao-conama-511-2025` | Pendente | A conferir |
+| 589 | 3732 | `resolucao-conama-511-2025` | Diretora, convertida e conferida | [Revisão](resolucao-conama-511-2025.revisao.md) · [Norma](../../normas/resolucao-conama-511-2025.md) |
 | 557 | 2280 | `lei-federal-13576-2017` | Pendente | A conferir |
 | 562 | 1930 | `decreto-federal-9888-2019` | Pendente | A conferir |
 | 2177 | 2286 | `lei-federal-14590-2023` | Pendente | A conferir |
