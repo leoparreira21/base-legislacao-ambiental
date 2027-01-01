@@ -7,7 +7,7 @@ Validação da base com `python scripts/validar.py`: 2.226 documentos, 0 erros e
 | Linha | Fila | Slug | Triagem | Fonte oficial e pendência |
 |---:|---:|---|---|---|
 | 205 | 1627 | `decreto-federal-12041-2024` | Diretora, convertida e conferida | [Revisão](decreto-federal-12041-2024.revisao.md) · [Norma](../../normas/decreto-federal-12041-2024.md) |
-| 214 | 2285 | `lei-federal-14260-2021` | Piloto, diretora em análise | [Evidências](#lei-nº-142602021) |
+| 214 | 2285 | `lei-federal-14260-2021` | Diretora, convertida e conferida | [Revisão](lei-federal-14260-2021.revisao.md) · [Norma](../../normas/lei-federal-14260-2021.md) |
 | 190 | 1772 | `decreto-federal-11310-2022` | Pendente | A conferir |
 | 804 | 1922 | `decreto-federal-9640-2018` | Pendente | A conferir. A fila reproduz o ano de assinatura `20218` da planilha. |
 | 589 | 3732 | `resolucao-conama-511-2025` | Pendente | A conferir |
@@ -34,7 +34,7 @@ Validação da base com `python scripts/validar.py`: 2.226 documentos, 0 erros e
 
 - Assinatura em 08/12/2021. Publicação no DOU, Seção 1, p. 1, em 09/12/2021. A promulgação das partes inicialmente vetadas saiu no DOU, Seção 1, p. 2, em 05/08/2022 e integra a mesma lei. A lei estabelece incentivos e medidas próprias para projetos de reciclagem, o que sustenta o enquadramento preliminar como diretora. [DOU original](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=09%2F12%2F2021&jornal=515&pagina=1), [DOU da promulgação](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=05%2F08%2F2022&jornal=515&pagina=2), [ficha da Câmara](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14260-8-dezembro-2021-792071-norma-pl.html).
 - A promulgação abrange o art. 2º, inciso I, e os arts. 3º e 4º. O art. 22 da Lei Complementar nº 222/2025 alterou os incisos I e II do caput do art. 4º. O art. 23, II, da mesma lei complementar prevê regra de transição até o ano-calendário de 2027, inclusive. A compilação deve distinguir a vigência da produção de efeitos a que se refere o art. 15. [Promulgação na Câmara](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14260-8-dezembro-2021-792071-promulgacaodevetos-165857-pl.html), [LC nº 222/2025](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-222-26-novembro-2025-798353-publicacaooriginal-177116-pl.html), [texto atualizado em PDF](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14260-8-dezembro-2021-792071-normaatualizada-pl.pdf).
-- `normas/decreto-federal-12106-2024.md` já declara `regulamenta` para esta lei. A inclusão deve fechar a relação com `regulamentado_por`. Conferir também a relação com a Lei nº 12.305/2010, citada no art. 1º. Arquivo normativo previsto `normas/lei-federal-14260-2021.md`. Transcrição e revisão pendentes.
+- `normas/decreto-federal-12106-2024.md` já declara `regulamenta` para esta lei. A relação foi fechada com `regulamentado_por` na nova lei. A Lei nº 12.305/2010 foi registrada como citação, com link para o art. 44. Arquivo normativo `normas/lei-federal-14260-2021.md`. Transcrição e revisão concluídas. A LC nº 222/2025, alteradora do art. 4º, está fora da base.
 - SHA-256 dos PDFs baixados: publicação original `62ace90f7df0b4f8e51d8a5127d67df98feb5efeb9a7bd0e4bb3cefa9b928eef`, promulgação `d25064ba890322d412e98cce1ee26787ab368bc12f5dd3267d37229319cadf0a`, compilação da Câmara `0c7568b00e985097e8d55315806fecf1ea75fed6ccf9ed6e8e950ebd3c40e5fa`.
 
 ## Disponibilidade do fluxo

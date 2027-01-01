@@ -1,6 +1,7 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "lei-federal-14260-2021": ["incentivo fiscal a reciclagem", "projetos de reciclagem", "cadeia produtiva da reciclagem", "prorecicle"],
   "decreto-federal-12041-2024": ["programa cidades verdes resilientes", "resiliencia climatica urbana", "verde urbano"],
   "resolucao-conama-272-2000": ["ruido veicular em aceleracao", "limite de ruido veicular", "declaracao de atendimento aos limites de ruido"],
   "resolucao-conama-299-2001": ["rvep", "relatorio de valores de emissao da producao", "amostragem de emissao veicular", "controle de emissao da producao"],
