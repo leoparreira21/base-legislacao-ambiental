@@ -15,7 +15,7 @@ altera: []
 alterado_por: []
 revoga: ["[[portaria-iat-241-2021]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-13433-2026]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-10088-2019]]", "[[decreto-federal-10688-2021]]", "[[decreto-federal-2519-1998]]", "[[decreto-federal-4339-2002]]", "[[decreto-federal-4703-2003]]", "[[decreto-federal-5051-2004]]", "[[decreto-federal-6514-2008]]", "[[decreto-federal-6660-2008]]", "[[decreto-federal-8772-2016]]", "[[decreto-federal-9334-2018]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-11326-2006]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-13123-2015]]", "[[lei-federal-9605-1998]]", "[[portaria-iat-241-2021]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-13433-2026]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-10088-2019]]", "[[decreto-federal-10688-2021]]", "[[decreto-federal-2519-1998]]", "[[decreto-federal-4339-2002]]", "[[decreto-federal-4703-2003]]", "[[decreto-federal-5051-2004]]", "[[decreto-federal-6040-2007]]", "[[decreto-federal-6514-2008]]", "[[decreto-federal-6660-2008]]", "[[decreto-federal-8772-2016]]", "[[decreto-federal-9334-2018]]", "[[decreto-lei-federal-9760-1946]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-11326-2006]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12188-2010]]", "[[lei-federal-12651-2012]]", "[[lei-federal-13123-2015]]", "[[lei-federal-9605-1998]]", "[[portaria-iat-241-2021]]", "[[portaria-mma-148-2022]]", "[[portaria-mma-43-2014]]", "[[portaria-mma-443-2014]]", "[[portaria-mma-444-2014]]", "[[portaria-mma-445-2014]]", "[[resolucao-conama-278-2001]]", "[[resolucao-conama-300-2002]]", "[[resolucao-conama-317-2002]]"]
 tags: [anexo-pendente, produto-florestal-nao-madeireiro, manejo-florestal, comunidade-tradicional, especie-ameacada, sinaflor]
 fonte: "Instituto Água e Terra; PDF oficial: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-12/instrucao_normativa_42-2026_-_procedimentos_para_licenciamento_de_manejo_sustentavel_de_produtos_florestais_nucleo_madereiros_-_pfnms.pdf; data de publicação no Diário Oficial não informada no arquivo"
 ---
@@ -28,7 +28,7 @@ fonte: "Instituto Água e Terra; PDF oficial: https://www.iat.pr.gov.br/sites/ag
 
 Considerando o [[decreto-federal-2519-1998|Decreto Federal nº 2.519]], de 16 de março de 1998, que promulgou a Convenção sobre Diversidade Biológica (CDB), reconhecendo o dever do Estado em adotar medidas para evitar impactos à diversidade biológica, compatíveis com as exigências de conservação ou utilização sustentável;
 
-Considerando as Resoluções do Conselho Nacional do Meio Ambiente – CONAMA, de nº 278, de 24 de maio de 2001, nº 300, de 20 de março de 2002 e nº 317, de 04 de dezembro de 2002, que dispõem e regulamentam o corte e a exploração de espécies ameaçadas de extinção da flora da Mata Atlântica;
+Considerando as Resoluções do Conselho Nacional do Meio Ambiente – CONAMA, de [[resolucao-conama-278-2001|nº 278, de 24 de maio de 2001]], [[resolucao-conama-300-2002|nº 300, de 20 de março de 2002]] e [[resolucao-conama-317-2002|nº 317, de 04 de dezembro de 2002]], que dispõem e regulamentam o corte e a exploração de espécies ameaçadas de extinção da flora da Mata Atlântica;
 
 Considerando os princípios e diretrizes para a implementação da Política Nacional da Biodiversidade, o Programa Nacional da Diversidade Biológica – PRONABIO e a Comissão Nacional da Biodiversidade - CONABIO, constantes no [[decreto-federal-4339-2002|Decreto nº 4.339]], de 22 de agosto de 2002, e no [[decreto-federal-4703-2003|Decreto nº 4.703]], de 21 de maio de 2003;
 
@@ -38,21 +38,21 @@ Considerando a [[lei-federal-11326-2006|Lei Federal nº 11.326]], de 09 de julho
 
 Considerando a [[lei-federal-11428-2006|Lei Federal nº 11.428]], de 22 de dezembro de 2006, que estabelece as diretrizes para a conservação, proteção, regeneração e utilização do Bioma Mata Atlântica;
 
-Considerando o Decreto Federal nº 6.040, de 07 de fevereiro de 2007, que institui a Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais;
+Considerando o [[decreto-federal-6040-2007|Decreto Federal nº 6.040, de 07 de fevereiro de 2007]], que institui a Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais;
 
-Considerando o [[decreto-federal-6660-2008|Decreto Federal nº 6.660]], de 21 de novembro de 2008, que regulamenta os dispositivos da Lei nº 11.428, de 22 de dezembro de 2006;
+Considerando o [[decreto-federal-6660-2008|Decreto Federal nº 6.660]], de 21 de novembro de 2008, que regulamenta os dispositivos da [[lei-federal-11428-2006|Lei nº 11.428, de 22 de dezembro de 2006]];
 
-Considerando a Lei Federal nº 12.188, de 11 de janeiro de 2010, que institui a Política Nacional de Assistência Técnica e Extensão Rural para a Agricultura Familiar e Reforma Agrária - PNATER e o Programa Nacional de Assistência Técnica e Extensão Rural na Agricultura Familiar e na Reforma Agrária - Pronater;
+Considerando a [[lei-federal-12188-2010|Lei Federal nº 12.188, de 11 de janeiro de 2010]], que institui a Política Nacional de Assistência Técnica e Extensão Rural para a Agricultura Familiar e Reforma Agrária - PNATER e o Programa Nacional de Assistência Técnica e Extensão Rural na Agricultura Familiar e na Reforma Agrária - Pronater;
 
 Considerando a [[lei-federal-12651-2012|Lei Federal nº 12.651]], de 25 de maio de 2012, que dispõe sobre a Proteção da Vegetação Nativa;
 
-Considerando a Portaria Ministério do Meio Ambiente (MMA) nº 43, de 31 de janeiro de 2014, e nº que institui o Programa Nacional de Conservação das Espécies Ameaçadas de Extinção - Pró-Espécies, com o objetivo de adotar ações de prevenção, conservação, manejo e gestão, com vistas a minimizar as ameaças e o risco de extinção de espécies;
+Considerando a [[portaria-mma-43-2014|Portaria Ministério do Meio Ambiente (MMA) nº 43, de 31 de janeiro de 2014]], e nº que institui o Programa Nacional de Conservação das Espécies Ameaçadas de Extinção - Pró-Espécies, com o objetivo de adotar ações de prevenção, conservação, manejo e gestão, com vistas a minimizar as ameaças e o risco de extinção de espécies;
 
 Considerando a [[lei-federal-13123-2015|Lei Federal nº 13.123]], de 20 de maio de 2015, e o [[decreto-federal-8772-2016|Decreto Federal nº 8.772]], de 11 de maio de 2016, que dispõem e regulamentam o acesso e a proteção ao patrimônio genético, o conhecimento tradicional associado e a repartição de benefícios para conservação e uso sustentável da biodiversidade;
 
 Considerando o [[decreto-federal-9334-2018|Decreto Federal nº 9.334]], de 05 de abril de 2018, que institui o Plano Nacional de Fortalecimento das Comunidades Extrativistas e Ribeirinhas – PLANAFE;
 
-Considerando a Portaria MMA nº 148, de 7 de junho de 2022, que altera os Anexos da Portaria nº 443, de 17 de dezembro de 2014, da Portaria nº 444, de 17 de dezembro de 2014, e da Portaria nº 445, de 17 de dezembro de 2014, referentes à atualização da Lista Nacional de Espécies Ameaçadas de Extinção.
+Considerando a [[portaria-mma-148-2022|Portaria MMA nº 148, de 7 de junho de 2022]], que altera os Anexos da [[portaria-mma-443-2014|Portaria nº 443, de 17 de dezembro de 2014]], da [[portaria-mma-444-2014|Portaria nº 444, de 17 de dezembro de 2014]], e da [[portaria-mma-445-2014|Portaria nº 445, de 17 de dezembro de 2014]], referentes à atualização da Lista Nacional de Espécies Ameaçadas de Extinção.
 
 Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252]], de 12 de dezembro de 2024, que dispõe sobre as normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
 
@@ -87,7 +87,7 @@ RESOLVE:
 
 ###### Art. 3º {#art3}
 
-**Art. 3º, caput** {#art3_cpt} É livre a coleta de Produto Florestal Não Madeireiro (PFNM), exceto para as espécies discriminadas nos artigos 4º e 6º da presente Instrução Normativa, desde que seguidas as medidas de conservação da espécie e de seus ambientes naturais, conforme art. 18 da [[lei-federal-11428-2006|Lei Federal nº 11.428]], de 22 de dezembro de 2006, e de acordo com o disposto a seguir:
+**Art. 3º, caput** {#art3_cpt} É livre a coleta de Produto Florestal Não Madeireiro (PFNM), exceto para as espécies discriminadas nos [[#art4|artigos 4º]] e [[#art6|6º]] da presente Instrução Normativa, desde que seguidas as medidas de conservação da espécie e de seus ambientes naturais, conforme [[lei-federal-11428-2006#art18|art. 18 da Lei Federal nº 11.428]], de 22 de dezembro de 2006, e de acordo com o disposto a seguir:
 - **Art. 3º, caput, inciso I** {#art3_cpt_inc1} não descaracterizar a cobertura vegetal e não prejudicar a conservação da vegetação nativa da área;
 - **Art. 3º, caput, inciso II** {#art3_cpt_inc2} assegurar a manutenção da diversidade das espécies;
 - **Art. 3º, caput, inciso III** {#art3_cpt_inc3} conduzir o manejo de espécies exóticas com adoção de medidas que favoreçam a regeneração de espécies nativas;
@@ -117,12 +117,12 @@ RESOLVE:
 
 ###### Art. 5º {#art5}
 
-**Art. 5º, caput** {#art5_cpt} A coleta, via manejo sustentável, de folhas xaxim (Dicksonia sellowiana Hook.) e a coleta dos PFNM citados no artigo 4º, da presente Instrução Normativa, quando não for praticada por coletores tradicionais, poderá ser autorizada por meio de análise e aprovação de projeto agroflorestal cadastrado junto ao Sistema Nacional de Controle da Origem dos Produtos Florestais (Sinaflor), com os seguintes documentos:
-- **Art. 5º, caput, inciso I** {#art5_cpt_inc1} projeto agroflorestal, conforme detalhado em Termo de Referência constante do Anexo único desta IN, elaborado por profissional habilitado;
+**Art. 5º, caput** {#art5_cpt} A coleta, via manejo sustentável, de folhas xaxim (Dicksonia sellowiana Hook.) e a coleta dos PFNM citados no [[#art4|artigo 4º, da presente Instrução Normativa]], quando não for praticada por coletores tradicionais, poderá ser autorizada por meio de análise e aprovação de projeto agroflorestal cadastrado junto ao Sistema Nacional de Controle da Origem dos Produtos Florestais (Sinaflor), com os seguintes documentos:
+- **Art. 5º, caput, inciso I** {#art5_cpt_inc1} projeto agroflorestal, conforme detalhado em Termo de Referência constante do [[#anexo1|Anexo único desta IN]], elaborado por profissional habilitado;
 - **Art. 5º, caput, inciso II** {#art5_cpt_inc2} Anotação de Responsabilidade Técnica – ART;
 - **Art. 5º, caput, inciso III** {#art5_cpt_inc3} fotocópia da Carteira de Identidade (RG) e do Cadastro de Pessoa Física (CPF), se pessoa física, ou do Contrato Social ou Ato Constitutivo, se pessoa jurídica;
 - **Art. 5º, caput, inciso IV** {#art5_cpt_inc4} transcrição ou matrícula expedida pelo Cartório de Registro de Imóveis atualizada (no máximo 90 dias) ou prova de justa posse (constante do formulário de requerimento), com anuência dos confrontantes, no caso do requerente não possuir documentação legal do imóvel;
-- **Art. 5º, caput, inciso V** {#art5_cpt_inc5} outorga para utilização do imóvel emitida pela Secretaria do Patrimônio da União, em se tratando de terrenos de marinha, na forma estabelecida no Decreto-Lei nº 9.760, de 5 de setembro de 1946;
+- **Art. 5º, caput, inciso V** {#art5_cpt_inc5} outorga para utilização do imóvel emitida pela Secretaria do Patrimônio da União, em se tratando de terrenos de marinha, na forma estabelecida no [[decreto-lei-federal-9760-1946|Decreto-Lei nº 9.760, de 5 de setembro de 1946]];
 - **Art. 5º, caput, inciso VI** {#art5_cpt_inc6} em casos de projetos de assentamento, apresentar documentação comprovante da situação do assentado (cópia do contrato de assentamento) e identificação do lote;
 - **Art. 5º, caput, inciso VII** {#art5_cpt_inc7} mapa de uso do solo, georreferenciado com os limites do imóvel, com dados georreferenciados baseados no sistema de referência de coordenadas geográficas DATUM Sirgas 2000, no Sistema de Coordenadas UTM em metros, contendo os limites da área de intervenção objeto do requerimento, limites das Áreas de Reserva Legal e Preservação Permanente, além dos limites das Áreas Averbadas com Plano de Manejo de Rendimento Sustentável, incluindo o shapefile compatível com o Google Earth.
 - **Art. 5º, caput, inciso VIII** {#art5_cpt_inc8} se agricultores familiares ou membros de comunidades tradicionais, comprovante de inscrição no Cadastro Nacional da Agricultura Familiar (CAF), na condição ativo ou cópia da certidão de autorreconhecimento de comunidades tradicionais; e
@@ -132,7 +132,7 @@ RESOLVE:
 
 **Art. 5º, § 2º** {#art5_par2} Caso necessário, o Escritório Regional do IAT poderá verificar o CAR do assentamento ou solicitar ao INCRA uma cópia do mapa do assentamento, para localização do lote em processo de licenciamento.
 
-**Art. 5º, § 3º** {#art5_par3} O mapeamento previsto no inciso VII poderá ser dispensado no caso de agricultores familiares ou comunidades tradicionais, desde que o croqui do CAR apresente as informações necessárias, conforme verificação do IAT.
+**Art. 5º, § 3º** {#art5_par3} O mapeamento previsto no [[#art5_cpt_inc7|inciso VII]] poderá ser dispensado no caso de agricultores familiares ou comunidades tradicionais, desde que o croqui do CAR apresente as informações necessárias, conforme verificação do IAT.
 
 ###### Art. 6º {#art6}
 

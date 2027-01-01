@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-9415-2025]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-11977-2022]]", "[[lei-federal-6938-1981]]", "[[resolucao-conama-237-1997]]", "[[lei-estadual-22252-2024]]", "[[decreto-estadual-9541-2025]]", "[[lei-estadual-12726-1999]]", "[[decreto-estadual-9957-2014]]", "[[instrucao-normativa-iat-6-2023]]", "[[lei-federal-9605-1998]]", "[[decreto-federal-6514-2008]]", "[[constituicao-federal-1988]]"]
+cita: ["[[constituicao-federal-1988]]", "[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-estadual-9957-2014]]", "[[decreto-federal-6514-2008]]", "[[instrucao-normativa-iat-6-2023]]", "[[instrucao-normativa-iat-65-2025]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-237-1997]]"]
 tags: [abastecimento, agua-subterranea, alteracao, captacao, casos-omissos, condicionante, dispensa, infracao-ambiental, lac, licenciamento-monofasico, lasr, licenca-instalacao, licenca-vencida, licenciamento-ambiental, licenciamento-trifasico, lir, licenca-operacao, lor, licenca-previa, outorga, outorga-previa, poco, prazo, recurso-hidrico, regularizacao, renovacao, sancao, suspensao-processo, uso-insignificante, vazao]
 fonte: "PDF assinado digitalmente pelo Diretor-Presidente do IAT em 01/04/2026 (8 páginas, Word 2019), enviado por Leo"
 ---
@@ -28,7 +28,7 @@ fonte: "PDF assinado digitalmente pelo Diretor-Presidente do IAT em 01/04/2026 (
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415 de 02 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]];
 
-Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente - [[lei-federal-6938-1981#art2|artigo 2º, incisos I, IV e IX da Lei Federal nº 6.938, de 31 de agosto de 1981]] e na Declaração do Rio de Janeiro de 1992 (Princípio nº 15);
+Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente - artigo 2º, incisos [[lei-federal-6938-1981#art2_cpt_inc1|I]], [[lei-federal-6938-1981#art2_cpt_inc4|IV]] e [[lei-federal-6938-1981#art2_cpt_inc9|IX]] da [[lei-federal-6938-1981|Lei Federal nº 6.938, de 31 de agosto de 1981]] e na Declaração do Rio de Janeiro de 1992 (Princípio nº 15);
 
 Considerando o disposto na [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente – CONAMA nº 237, de 19 de dezembro de 1997]], que dispõe sobre a revisão e complementação dos procedimentos e critérios utilizados para o licenciamento ambiental;
 
@@ -162,8 +162,8 @@ RESOLVE
 Observação do conversor (não é texto normativo; nada foi marcado como revogado):
 
 - **Regularização sem outorga e sem licença ([[#art6_cpt_inc3|art. 6º, III]]):** a sequência da IN emite a licença de regularização (DLAM, LAC, LIR, LASR ou LOR) antes da Outorga de Direito, exigindo antes só a Outorga Prévia ou a Declaração de uso independente. O [[decreto-estadual-9541-2025#art104_cpt|art. 104 do Decreto 9.541/2025]] diz que a licença de regularização "somente será emitida, após emissão da respectiva outorga". No inciso II do mesmo artigo, a IN segue o decreto (outorga no 3º passo, licença no 4º).
-- **Licença Prévia ([[#art5|art. 5º]]):** o [[decreto-estadual-9541-2025#art84_cpt|art. 84 do Decreto 9.541/2025]] exige na LP a Portaria de Outorga Prévia ou as declarações de uso independente/insignificante. O quadro do art. 5º põe só a Anuência Prévia (perfuração do poço) antes da LP e a Outorga de Direito entre a LP e a LI, sem mencionar a Outorga Prévia.
-- **Licença de Operação:** o quadro do art. 5º põe a Outorga de Direito antes da LI e da LO, o que atende ao [[decreto-estadual-9541-2025#art98_cpt|art. 98 do Decreto 9.541/2025]] (Outorga de Direito na LO).
+- **Licença Prévia ([[#art5|art. 5º]]):** o [[decreto-estadual-9541-2025#art84_cpt|art. 84 do Decreto 9.541/2025]] exige na LP a Portaria de Outorga Prévia ou as declarações de uso independente/insignificante. O quadro do [[#art5|art. 5º]] põe só a Anuência Prévia (perfuração do poço) antes da LP e a Outorga de Direito entre a LP e a LI, sem mencionar a Outorga Prévia.
+- **Licença de Operação:** o quadro do [[#art5|art. 5º]] põe a Outorga de Direito antes da LI e da LO, o que atende ao [[decreto-estadual-9541-2025#art98_cpt|art. 98 do Decreto 9.541/2025]] (Outorga de Direito na LO).
 - **Pendência judicial ([[#art10|art. 10]]):** repete o [[lei-estadual-22252-2024#art22_cpt|art. 22 da Lei 22.252/2024]] e acrescenta o prazo máximo de 30 dias para a manifestação jurídica.
 - **Atos administrativos ([[#art3|art. 3º]]):** as definições de DLAM, LAC, LAS, LP, LI, LO, LIR, LASR e LOR reproduzem, com redação própria, as da [[lei-estadual-22252-2024#art8|Lei 22.252/2024]] e do [[decreto-estadual-9541-2025|Decreto 9.541/2025]]; em caso de diferença, prevalecem as normas superiores.
 

@@ -15,7 +15,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-13433-2026]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9541-2025]]", "[[instrucao-normativa-iat-21-2025]]", "[[instrucao-normativa-iat-5-2026]]", "[[lei-complementar-federal-140-2011]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-15616-2007]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-10257-2001]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-15190-2025]]", "[[lei-federal-6766-1979]]"]
+cita: ["[[constituicao-federal-1988]]", "[[decreto-estadual-11977-2022]]", "[[decreto-estadual-13433-2026]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9541-2025]]", "[[instrucao-normativa-iat-21-2025]]", "[[instrucao-normativa-iat-5-2026]]", "[[lei-complementar-federal-140-2011]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-15616-2007]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-10257-2001]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-15190-2025]]", "[[lei-federal-6766-1979]]", "[[resolucao-conama-237-1997]]"]
 tags: [loteamento, parcelamento-solo, area-verde-urbana, app, plano-diretor]
 fonte: "Instituto Água e Terra; PDF oficial: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-11/instrucao_normativa_37-2026_-_regulamentar_as_especificidades_dos_projetos_de_loteamentos_licenciados_pelo_poder_publico.pdf; data de publicação no Diário Oficial não informada no arquivo"
 ---
@@ -32,7 +32,7 @@ Considerando a [[lei-federal-10257-2001|Lei Federal nº 10.257]], de 10 de julho
 
 Considerando a [[lei-federal-11428-2006|Lei Federal nº 11.428]], de 22 de dezembro de 2006, que dispõe sobre a utilização e proteção da vegetação nativa do Bioma Atlântica, e dá outras providências;
 
-Considerando a [[lei-complementar-federal-140-2011|Lei Complementar nº 140]], de 8 de dezembro de 2011, que fixa normas, nos termos dos incisos III, VI e VII do caput e do parágrafo único do art. 23 da Constituição Federal, para a cooperação entre a União, os Estados, o Distrito Federal e os Municípios nas ações administrativas decorrentes do exercício da competência comum relativas à proteção das paisagens naturais notáveis, à proteção do meio ambiente, ao combate à poluição em qualquer de suas formas e à preservação das florestas, da fauna e da flora.
+Considerando a [[lei-complementar-federal-140-2011|Lei Complementar nº 140]], de 8 de dezembro de 2011, que fixa normas, nos termos dos incisos [[constituicao-federal-1988#art23_cpt_inc3|III]], [[constituicao-federal-1988#art23_cpt_inc6|VI]] e [[constituicao-federal-1988#art23_cpt_inc7|VII]] do caput e do [[constituicao-federal-1988#art23_par1u|parágrafo único do art. 23 da Constituição Federal]], para a cooperação entre a União, os Estados, o Distrito Federal e os Municípios nas ações administrativas decorrentes do exercício da competência comum relativas à proteção das paisagens naturais notáveis, à proteção do meio ambiente, ao combate à poluição em qualquer de suas formas e à preservação das florestas, da fauna e da flora.
 
 Considerando a [[lei-federal-12651-2012|Lei Federal nº 12.651]], de 25 de maio de 2012, que dispõe sobre a proteção da vegetação nativa e suas alterações posteriores;
 
@@ -42,7 +42,7 @@ Considerando a [[lei-estadual-15616-2007|Lei Estadual n° 15.616]], de 04 de set
 
 Considerando a [[lei-federal-15190-2025|Lei Federal n° 15.190]], de 08 de agosto de 2025, a qual estabeleceu as normas gerais nacionais para o licenciamento ambiental de atividades ou empreendimentos que utilizam recursos ambientais ou que sejam efetiva ou potencialmente poluidores;
 
-Considerando o disposto na Resolução do Conselho Nacional de Meio AmbienteCONAMA nº 237, de 19 de dezembro de 1997;
+Considerando o disposto na [[resolucao-conama-237-1997|Resolução do Conselho Nacional de Meio AmbienteCONAMA nº 237, de 19 de dezembro de 1997]];
 
 Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252]], de 12 de dezembro de 2024 que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
 
@@ -63,7 +63,7 @@ RESOLVE:
 ###### Art. 2º {#art2}
 
 **Art. 2º, caput** {#art2_cpt} Para os fins desta Instrução Normativa, consideram-se as seguintes definições:
-- **Art. 2º, caput, inciso I** {#art2_cpt_inc1} Área de Preservação Permanente – APP: área protegida, coberta ou não por vegetação nativa, com a função ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica e a biodiversidade, facilitar o fluxo gênico de fauna e flora, proteger o solo e assegurar o bem-estar das populações humanas, conforme [[lei-federal-12651-2012|Lei Federal nº 12.651]]/2012;
+- **Art. 2º, caput, inciso I** {#art2_cpt_inc1} Área de Preservação Permanente – APP: área protegida, coberta ou não por vegetação nativa, com a função ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica e a biodiversidade, facilitar o fluxo gênico de fauna e flora, proteger o solo e assegurar o bem-estar das populações humanas, conforme [[lei-federal-12651-2012|Lei Federal nº 12.651/2012]];
 - **Art. 2º, caput, inciso II** {#art2_cpt_inc2} Área verde urbana: espaços, públicos ou privados, com predomínio de vegetação, preferencialmente nativa, natural ou recuperada, previstos no Plano Diretor, nas Leis de Zoneamento Urbano e Uso do Solo do Município, indisponíveis para construção de moradias, destinados aos propósitos de recreação, lazer, melhoria da qualidade ambiental urbana, proteção dos recursos hídricos, manutenção ou melhoria paisagística, proteção de bens e manifestações culturais;
 - **Art. 2º, caput, inciso III** {#art2_cpt_inc3} Lote: terreno servido de infraestrutura básica cujas dimensões atendam aos índices urbanísticos definidos pelo plano diretor ou lei municipal para a zona em que se situe, podendo ser constituído sob a forma de imóvel autônomo ou de unidade imobiliária integrante de condomínio de lotes;
 - **Art. 2º, caput, inciso IV** {#art2_cpt_inc4} Loteamento: subdivisão de uma gleba em lotes destinados à edificação, com abertura de novas vias de circulação, logradouros públicos ou prolongamento, modificação ou ampliação das vias existentes, em conformidade com a [[lei-federal-6766-1979|Lei Federal nº 6.766]], de 19 de dezembro de 1979.
@@ -77,13 +77,13 @@ RESOLVE:
 
 ###### Art. 3º {#art3}
 
-**Art. 3º, caput** {#art3_cpt} Nos projetos de loteamentos em que haja a incidência de Área de Preservação Permanente, deve ser prevista uma via paisagística entre os limites da APP e os lotes, conforme exemplificado no Anexo I.
+**Art. 3º, caput** {#art3_cpt} Nos projetos de loteamentos em que haja a incidência de Área de Preservação Permanente, deve ser prevista uma via paisagística entre os limites da APP e os lotes, conforme exemplificado no [[#anexo1|Anexo I]].
 
 **Art. 3º, § 1º** {#art3_par1} As divisas laterais ou de fundos dos lotes não poderão confrontar diretamente as Áreas de Preservação Permanente.
 
 **Art. 3º, § 2º** {#art3_par2} É vedada a inclusão de Áreas Verdes Urbanas e Áreas de Preservação Permanente APPs como área privativa dos lotes projetados.
 
-**Art. 3º, § 3º** {#art3_par3} A distância da via paisagística em relação ao curso d’água deverá obedecer ao disposto na [[lei-federal-12651-2012|Lei Federal nº 12.651]]/2012, ou outra que vier a substituí-la, no que se refere à Área de Preservação Permanente.
+**Art. 3º, § 3º** {#art3_par3} A distância da via paisagística em relação ao curso d’água deverá obedecer ao disposto na [[lei-federal-12651-2012|Lei Federal nº 12.651/2012]], ou outra que vier a substituí-la, no que se refere à Área de Preservação Permanente.
 
 **Art. 3º, § 4º** {#art3_par4} As vias paisagísticas devem atender às diretrizes de arruamento estabelecidas pela legislação do Sistema Viário Municipal e Estadual.
 
@@ -95,7 +95,7 @@ RESOLVE:
 
 **Art. 4º, § 1º** {#art4_par1} Na ausência de definição específica, serão aplicáveis as dimensões mínimas definidas para as vias locais, podendo o Conselho Municipal de Urbanismo alterar sua classificação conforme a necessidade local.
 
-**Art. 4º, § 2º** {#art4_par2} As vias paisagísticas mencionadas no caput deverão ter seus traçados ajustados para contornar áreas verdes urbanas quando adjacentes às APPs, podendo incluir, a critério do órgão licenciador competente, áreas com condições naturais específicas, como:
+**Art. 4º, § 2º** {#art4_par2} As vias paisagísticas mencionadas no [[#art4_cpt|caput]] deverão ter seus traçados ajustados para contornar áreas verdes urbanas quando adjacentes às APPs, podendo incluir, a critério do órgão licenciador competente, áreas com condições naturais específicas, como:
 - **Art. 4º, § 2º, inciso I** {#art4_par2_inc1} Entorno da APP com declividade superior a 30%;
 - **Art. 4º, § 2º, inciso II** {#art4_par2_inc2} Ocupações irregulares;
 - **Art. 4º, § 2º, inciso III** {#art4_par2_inc3} Áreas com riscos geológicos e geotécnicos;
