@@ -186,7 +186,7 @@ RESOLVE
 - **Anexo 1, linha 6** {#anexo1_lin6} comunidade faunística está representada para cada código de avaliação, ou seja, deverá ser estipulado dentro do total de espécies registradas no estudo,
 - **Anexo 1, linha 7** {#anexo1_lin7} qual a porcentagem de cada elemento a ser valorado. A integração dessas porcentagens irá gerar um fator de grau de relevância ou importância ecológica
 - **Anexo 1, linha 8** {#anexo1_lin8} - GRIE.
-- **Anexo 1, linha 9** {#anexo1_lin9} GRIE = ((IR+ID+IE)* 0,5  +  (IC*4,0) + (EE*1,5) + (SE*2,5) + (EF*1,5)
+- **Anexo 1, linha 9** {#anexo1_lin9} $\text{GRIE}=((\text{IR}+\text{ID}+\text{IE})\times0{,}5+(\text{IC}\times4{,}0)+(\text{EE}\times1{,}5)+(\text{SE}\times2{,}5)+(\text{EF}\times1{,}5)$
 - **Anexo 1, linha 10** {#anexo1_lin10} De acordo com a sistemática estabelecida, a comunidade faunística será enquadrada em quatro categorias de GRIE (máximo, alto, médio, baixo),
 - **Anexo 1, linha 11** {#anexo1_lin11} determinadas por meio da análise de variados atributos biológicos e ecológicos.
 - **Anexo 1, linha 12** {#anexo1_lin12} Para estudos primários
@@ -241,7 +241,7 @@ RESOLVE
 - **Anexo 2, linha 7** {#anexo2_lin7} conexão que serão afetadas ou interceptadas pelo empreendimento, se haverá a interceptação de áreas de interesse para conservação; e, por fim sobre a
 - **Anexo 2, linha 8** {#anexo2_lin8} percepção das espécies quanto a fragmentação e percolação da paisagem. A integração dessas porcentagens irá gerar um fator de grau de degradação
 - **Anexo 2, linha 9** {#anexo2_lin9} ambiental da paisagem - GDAP.
-- **Anexo 2, linha 10** {#anexo2_lin10} GDAP + MA + NP + PHN + PCON + ARC + PERC
+- **Anexo 2, linha 10** {#anexo2_lin10} $\text{GDAP}+\text{MA}+\text{NP}+\text{PHN}+\text{PCON}+\text{ARC}+\text{PERC}$
 - **Anexo 2, linha 11** {#anexo2_lin11} De acordo com a sistemática estabelecida, o grau de degradação ambiental da paisagem será enquadrado em quatro categorias de GDAP (máximo, alto,
 - **Anexo 2, linha 12** {#anexo2_lin12} médio, baixo).
 - **Anexo 2, tabela 3, linha 1** {#anexo2_tab3_lin1} GDAP | Ʃ dos atributos considerados para a classificação do grau de degradação ambiental da paisagem
@@ -258,7 +258,7 @@ RESOLVE
 - **Anexo 3, linha 4** {#anexo3_lin4} mitigar, compensar ou reparar potenciais danos acarretados sobre a fauna, além de orientar quanto aos programas ambientais a serem implantados. A
 - **Anexo 3, linha 5** {#anexo3_lin5} integração irá gerar um fator de grau de relevância ou importância ecológica da comunidade faunística associado ao contexto do mosaico paisagístico que
 - **Anexo 3, linha 6** {#anexo3_lin6} a abriga, GRIE+GDAP.
-- **Anexo 3, linha 7** {#anexo3_lin7} GRIE+GDAP = ((IR + ID + IE)* 0,5) + (IC*4,0) + (EE*1,5) + (SE*2,5) + (EF*1,5) + MA + NP + PHN + PCON + ARC + PERC
+- **Anexo 3, linha 7** {#anexo3_lin7} $\text{GRIE}+\text{GDAP}=((\text{IR}+\text{ID}+\text{IE})\times0{,}5)+(\text{IC}\times4{,}0)+(\text{EE}\times1{,}5)+(\text{SE}\times2{,}5)+(\text{EF}\times1{,}5)+\text{MA}+\text{NP}+\text{PHN}+\text{PCON}+\text{ARC}+\text{PERC}$
 - **Anexo 3, linha 8** {#anexo3_lin8} De acordo com a sistemática estabelecida, a comunidade faunística e o mosaico paisagístico deverão ser enquadrados em quatro categorias de
 - **Anexo 3, linha 9** {#anexo3_lin9} prioridades de GRIE+GDAP (máxima, alta, média, baixa) quanto às medidas de evitamento e minimização de impactos à fauna.
 - **Anexo 3, linha 10** {#anexo3_lin10} Para estudos primários
@@ -328,7 +328,7 @@ RESOLVE
 - **Anexo 4, linha 33** {#anexo4_lin33} ser representativas de mudanças em um mesmo aspecto econômico, social, ambiental ou institucional. A análise, no âmbito do licenciamento
 - **Anexo 4, linha 34** {#anexo4_lin34} ambiental, dos denominados impactos cumulativos e sinérgicos tem previsão na Resolução CONAMA nº 01/86.
 - **Anexo 4, linha 35** {#anexo4_lin35} A fórmula utilizada para a valoração dos impactos é:
-- **Anexo 4, linha 36** {#anexo4_lin36} MI= PO + F + N + T + I + A + R + M + S + ME + MM + SI
+- **Anexo 4, linha 36** {#anexo4_lin36} $\text{MI}=\text{PO}+F+N+T+I+A+R+M+S+\text{ME}+\text{MM}+\text{SI}$
 - **Anexo 4, linha 37** {#anexo4_lin37} Onde:
 - **Anexo 4, linha 38** {#anexo4_lin38} MI = Matriz de impacto;
 - **Anexo 4, linha 39** {#anexo4_lin39} PO = Probabilidade de ocorrência do impacto;
@@ -432,4 +432,6 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Incisos grafados "I." no SIA (33): o rótulo usa "inciso I".
 - 4 parágrafo(s) sem marcador de dispositivo foram unidos ao dispositivo anterior (listas, quadros, títulos internos).
 - Síntese editorial a partir do texto. Ementa do rascunho: “Estabelece o GRIE e o GDAP”.
-- Anexos recuperados do DIOE nº 11.351, pp. 30–35. A sequência de títulos salta do IV ao VI. As linhas de tabelas mantêm a ordem das colunas e repetem células compartilhadas. Conferir fórmulas e o alinhamento das tabelas com a publicação.
+- Anexos recuperados do DIOE nº 11.351, pp. 30–35. A sequência de títulos salta do IV ao VI. As linhas de tabelas mantêm a ordem das colunas e repetem células compartilhadas. Fórmulas conferidas com a publicação em 01/01/2027; o alinhamento das tabelas é objeto de revisão separada.
+
+- Revisão de fórmulas (01/01/2027): [DIOE nº 11.351, de 01/02/2023, pp. 31–33](https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=downloadDioe&idEdicao=13534&numero=11351#page=31). Na p. 31, a expressão GRIE tem um parêntese de abertura sem fechamento; na p. 32, GDAP é seguido pelo sinal de adição (não há igualdade). Ambos foram mantidos como impressos, sem inferir a intenção do autor. Faixas e classificações numéricas e definições simples foram mantidas em texto.
