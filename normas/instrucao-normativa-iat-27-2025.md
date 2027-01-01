@@ -29,23 +29,23 @@ fonte: PDF da republicação assinado digitalmente pelo Diretor-Presidente do IA
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 02 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
-Considerando a [[lei-federal-11428-2006|Lei Federal nº 11.428, de 22 de dezembro de 2006]], que dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica, e dá outras providências;
+**Considerando 1** {#preambulo_cons1} Considerando a [[lei-federal-11428-2006|Lei Federal nº 11.428, de 22 de dezembro de 2006]], que dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica, e dá outras providências;
 
-Considerando o [[decreto-federal-6660-2008|Decreto Federal nº 6.660, de 21 de novembro de 2008]], que regulamenta os dispositivos da [[lei-federal-11428-2006|Lei Federal nº 11.428/2006]];
+**Considerando 2** {#preambulo_cons2} Considerando o [[decreto-federal-6660-2008|Decreto Federal nº 6.660, de 21 de novembro de 2008]], que regulamenta os dispositivos da [[lei-federal-11428-2006|Lei Federal nº 11.428/2006]];
 
-Considerando a [[lei-federal-12651-2012|Lei Federal nº 12.651, de 25 de maio de 2012]], que estabelece normas gerais sobre a proteção da vegetação, Áreas de Preservação Permanente-APP e as Áreas de Reserva Legal; a exploração florestal, o suprimento de matéria-prima florestal, o controle da origem dos produtos florestais e o controle e prevenção dos incêndios florestais, e prevê instrumentos econômicos e financeiros para o alcance de seus objetivos;
+**Considerando 3** {#preambulo_cons3} Considerando a [[lei-federal-12651-2012|Lei Federal nº 12.651, de 25 de maio de 2012]], que estabelece normas gerais sobre a proteção da vegetação, Áreas de Preservação Permanente-APP e as Áreas de Reserva Legal; a exploração florestal, o suprimento de matéria-prima florestal, o controle da origem dos produtos florestais e o controle e prevenção dos incêndios florestais, e prevê instrumentos econômicos e financeiros para o alcance de seus objetivos;
 
-Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
+**Considerando 4** {#preambulo_cons4} Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
 
-Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9541, de 11 de abril de 2025]], o qual regulamentou a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]].
+**Considerando 5** {#preambulo_cons5} Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9541, de 11 de abril de 2025]], o qual regulamentou a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]].
 
-Considerando a [[lei-estadual-11054-1995|Lei Estadual nº 11.054, de 11 de janeiro de 1995]], que dispõe sobre a Lei Florestal do Estado do Paraná;
+**Considerando 6** {#preambulo_cons6} Considerando a [[lei-estadual-11054-1995|Lei Estadual nº 11.054, de 11 de janeiro de 1995]], que dispõe sobre a Lei Florestal do Estado do Paraná;
 
-Considerando o [[decreto-estadual-1940-1996|Decreto Estadual nº 1.940, de 03 de junho de 1996]], que instituiu o Sistema Estadual de Reposição Florestal Obrigatória (SERFLOR) no estado do Paraná;
+**Considerando 7** {#preambulo_cons7} Considerando o [[decreto-estadual-1940-1996|Decreto Estadual nº 1.940, de 03 de junho de 1996]], que instituiu o Sistema Estadual de Reposição Florestal Obrigatória (SERFLOR) no estado do Paraná;
 
-Considerando a [[resolucao-conjunta-ibama-sema-iap-7-2008|Resolução Conjunta IBAMA/SEMA/IAP nº 07, de 18 de abril de 2008]], que regulamenta a exploração eventual de espécies arbóreas nativas em remanescentes de vegetação nativa do Bioma Mata Atlântica, em ambientes rurais e em áreas urbanas;
+**Considerando 8** {#preambulo_cons8} Considerando a [[resolucao-conjunta-ibama-sema-iap-7-2008|Resolução Conjunta IBAMA/SEMA/IAP nº 07, de 18 de abril de 2008]], que regulamenta a exploração eventual de espécies arbóreas nativas em remanescentes de vegetação nativa do Bioma Mata Atlântica, em ambientes rurais e em áreas urbanas;
 
-Considerando a necessidade de conciliar a geração de renda e a conservação do espécime no Bioma Mata Atlântica.
+**Considerando 9** {#preambulo_cons9} Considerando a necessidade de conciliar a geração de renda e a conservação do espécime no Bioma Mata Atlântica.
 
 RESOLVE
 
@@ -102,8 +102,7 @@ RESOLVE
 
 **Art. 8º, caput** {#art8_cpt} Esta Instrução Normativa entra em vigor na data de sua publicação, com efeitos a partir de 28 de abril de 2025.
 
-EVERTON LUIZ DA COSTA SOUZA  
-Diretor-Presidente do Instituto Água e Terra
+**Assinatura** {#assinatura} EVERTON LUIZ DA COSTA SOUZA Diretor-Presidente do Instituto Água e Terra
 
 ## Notas de transcrição
 

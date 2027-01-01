@@ -28,13 +28,13 @@ fonte: "PDF do eProtocolo (protocolo 24.584.360-7, fls. 39 a 46a), assinado pelo
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-13433-2026|Decreto Estadual nº 13.433, de 23 de abril de 2026]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]];
 
-Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente - artigo 2º, incisos [[lei-federal-6938-1981#art2_cpt_inc1|I]], [[lei-federal-6938-1981#art2_cpt_inc4|IV]] e [[lei-federal-6938-1981#art2_cpt_inc9|IX]] da [[lei-federal-6938-1981|Lei Federal nº 6.938, de 31 de agosto de 1.981]] e na Declaração do Rio de Janeiro de 1.992 (Princípio nº 15);
+**Considerando 1** {#preambulo_cons1} Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente - artigo 2º, incisos [[lei-federal-6938-1981#art2_cpt_inc1|I]], [[lei-federal-6938-1981#art2_cpt_inc4|IV]] e [[lei-federal-6938-1981#art2_cpt_inc9|IX]] da [[lei-federal-6938-1981|Lei Federal nº 6.938, de 31 de agosto de 1.981]] e na Declaração do Rio de Janeiro de 1.992 (Princípio nº 15);
 
-Considerando a [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente – CONAMA nº 237, de 19 de dezembro de 1.997]], que dispõe sobre a revisão e complementação dos procedimentos e critérios utilizados para o licenciamento ambiental;
+**Considerando 2** {#preambulo_cons2} Considerando a [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente – CONAMA nº 237, de 19 de dezembro de 1.997]], que dispõe sobre a revisão e complementação dos procedimentos e critérios utilizados para o licenciamento ambiental;
 
-Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2.024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
+**Considerando 3** {#preambulo_cons3} Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2.024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
 
-Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 11 de abril de 2.025]], o qual regulamentou a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2.024]];
+**Considerando 4** {#preambulo_cons4} Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 11 de abril de 2.025]], o qual regulamentou a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2.024]];
 
 RESOLVE
 
@@ -147,8 +147,7 @@ RESOLVE
 
 ---
 
-**Assinatura**
-- JOSÉ VOLNEI BISOGNIN – Diretor–Presidente do Instituto Água e Terra (Curitiba, 14 de agosto de 2026; assinatura qualificada em 14/08/2026 17:10)
+**Assinatura** {#assinatura} JOSÉ VOLNEI BISOGNIN – Diretor–Presidente do Instituto Água e Terra (Curitiba, 14 de agosto de 2026; assinatura qualificada em 14/08/2026 17:10)
 
 ---
 
