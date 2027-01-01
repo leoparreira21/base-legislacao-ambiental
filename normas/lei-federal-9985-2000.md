@@ -16,7 +16,7 @@ nomes_alternativos: ["Sistema Nacional de Unidades de Conservação", "SNUC", "L
 texto: "compilado (atualizado até a Lei nº 15.190/2025, conforme as anotações do Planalto); sem as redações anteriores"
 aplicacao: "Institui o Sistema Nacional de Unidades de Conservação da Natureza (SNUC): definições (art. 2º), objetivos e diretrizes (arts. 4º e 5º), categorias de unidades de conservação de proteção integral e de uso sustentável (arts. 7º a 21), criação, implantação e gestão (arts. 22 a 36, com plano de manejo, zona de amortecimento, corredores ecológicos e compensação ambiental no art. 36), incentivos e penalidades (arts. 37 a 40-A) e reservas da biosfera (arts. 41 a 45). O art. 36 liga o licenciamento de empreendimentos com EIA/Rima à compensação ambiental e às unidades afetadas."
 regulamenta: ["[[constituicao-federal-1988]]"]
-regulamentado_por: []
+regulamentado_por: ["[[resolucao-conama-371-2006]]"]
 altera: ["[[lei-federal-9605-1998]]", "[[lei-federal-6938-1981]]", "[[lei-federal-4771-1965]]", "[[lei-federal-5197-1967]]"]
 alterado_por: ["[[lei-federal-11132-2005]]", "[[lei-federal-11460-2007]]", "[[lei-federal-11516-2007]]", "[[lei-federal-13668-2018]]", "[[lei-federal-15190-2025]]"]
 revoga: []

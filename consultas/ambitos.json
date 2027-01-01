@@ -1,6 +1,8 @@
 {
  "_leia": "Âmbito das normas setoriais para a busca do site. Uma norma listada aqui só aparece se a atividade ou a busca citar uma destas expressões (sem acento). Normas fora desta lista são tratadas como transversais: entram quando a ementa cita um termo da busca. Anexos herdam o âmbito da norma-mãe. Ao incluir uma norma setorial na base, acrescente-a aqui.",
  "ambitos": {
+  "resolucao-conama-347-2004": ["patrimonio espeleologico", "cavidade natural subterranea", "cavidades naturais subterraneas", "caverna", "plano de manejo espeleologico", "canie", "area de influencia de cavidade natural subterranea"],
+  "resolucao-conama-371-2006": ["compensacao ambiental", "compensacao por significativo impacto ambiental", "camara de compensacao ambiental", "grau de impacto ambiental", "compensacao ambiental snuc", "recursos de compensacao ambiental"],
   "lei-federal-14260-2021": ["incentivo fiscal a reciclagem", "projetos de reciclagem", "cadeia produtiva da reciclagem", "prorecicle"],
   "decreto-federal-12041-2024": ["programa cidades verdes resilientes", "resiliencia climatica urbana", "verde urbano"],
   "instrucao-normativa-ibama-8-2021": ["transporte interestadual de residuos eletroeletronicos", "transporte de residuos eletroeletronicos", "transporte de rejeitos eletroeletronicos"],
