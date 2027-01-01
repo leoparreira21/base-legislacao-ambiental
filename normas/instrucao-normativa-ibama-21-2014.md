@@ -12,7 +12,7 @@ situacao: vigente
 texto: "compilado do Ibama até a IN nº 16/2022, com os arts. alterados e acrescentados pela IN Ibama nº 19/2024"
 regulamenta: []
 altera: []
-alterado_por: ["[[instrucao-normativa-ibama-13-2017]]", "[[instrucao-normativa-ibama-16-2022]]", "[[instrucao-normativa-ibama-19-2020]]", "[[instrucao-normativa-ibama-3-2020]]", "[[instrucao-normativa-ibama-9-2016]]", "[[instrucao-normativa-ibama-19-2024]]"]
+alterado_por: ["[[instrucao-normativa-ibama-8-2020]]", "[[instrucao-normativa-ibama-13-2017]]", "[[instrucao-normativa-ibama-16-2022]]", "[[instrucao-normativa-ibama-19-2020]]", "[[instrucao-normativa-ibama-3-2020]]", "[[instrucao-normativa-ibama-9-2016]]", "[[instrucao-normativa-ibama-19-2024]]"]
 revoga: ["[[instrucao-normativa-ibama-1-2003]]", "[[instrucao-normativa-ibama-10-2014]]", "[[instrucao-normativa-ibama-11-2011]]", "[[instrucao-normativa-ibama-16-2014]]", "[[instrucao-normativa-ibama-177-2008]]", "[[instrucao-normativa-ibama-21-2013]]"]
 revogado_por: []
 cita: ["[[decreto-federal-6099-2007]]", "[[decreto-federal-6514-2008]]", "[[decreto-federal-7830-2012]]", "[[decreto-federal-8235-2014]]", "[[instrucao-normativa-ibama-10-2012]]", "[[instrucao-normativa-ibama-10-2013]]", "[[instrucao-normativa-ibama-21-2013]]", "[[instrucao-normativa-ibama-4-2011]]", "[[instrucao-normativa-ibama-5-2009]]", "[[lei-complementar-federal-140-2011]]", "[[lei-federal-10165-2000]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9393-1996]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-411-2009]]", "[[resolucao-conama-474-2016]]"]
@@ -527,8 +527,10 @@ Alterações: [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Iba
 
 ###### Art. 49 {#art49}
 
+Alterações: [[instrucao-normativa-ibama-8-2020#art4|IN Ibama nº 8/2020]] (nova redação do inciso I).
+
 **Art. 49, caput** {#art49_cpt} Conforme previsto no § 5º do art. 36 da [[lei-federal-12651-2012|Lei nº 12.651, de 2012]], consideram-se fora do escopo do controle de fluxo florestal e, portanto, dispensados da emissão de DOF para transporte, salvo legislação mais restritiva no âmbito estadual ou municipal, os casos de:
-- **Art. 49, caput, inciso I** {#art49_cpt_inc1} material lenhoso proveniente de erradicação de culturas, pomares ou de poda de arborização urbana;
+- **Art. 49, caput, inciso I** {#art49_cpt_inc1} #redacao-alterada Material lenhoso proveniente de erradicação de culturas ou pomares, de corte ou poda de arborização urbana, ou de supressão de indivíduos arbóreos que ofereçam risco à vida ou ao patrimônio; *(Redação dada pela [[instrucao-normativa-ibama-8-2020#art4_cpt_alt2|IN Ibama nº 8/2020]])*
 - **Art. 49, caput, inciso II** {#art49_cpt_inc2} produtos que, por sua natureza, já se apresentam acabados, embalados, manufaturados e para consumo final, tais como: porta almofadada ou compensada; janela; móveis; pisos compostos industrializados; cabos de madeira para diversos fins e caixas; chapas aglomeradas, prensadas, compensadas e de fibras; ou outros objetos similares com denominações regionais;
 - **Art. 49, caput, inciso III** {#art49_cpt_inc3} celulose, goma-resina e demais pastas de madeira;
 - **Art. 49, caput, inciso IV** {#art49_cpt_inc4} serragem, paletes e briquetes de madeira, folhas de essências plantadas, folhas, palhas e fibras de palmáceas, casca e carvão produzido da casca de coco, moinha e briquetes de carvão vegetal, madeira usada em geral e reaproveitamento de madeira de cercas, currais e casas, exceto de espécies constantes dos Anexos da Cites;
@@ -1036,6 +1038,7 @@ Observações do conversor, sem efeito sobre o texto:
 | [[instrucao-normativa-ibama-9-2016|Instrução Normativa nº 9, de 12/12/2016]] | [[#art32_cpt_inc1_alig|Art. 32, caput, inciso I, alínea "g"]]; [[#art32_cpt_inc1_alih|Art. 32, caput, inciso I, alínea "h"]]; [[#art32_cpt_inc1_alil|Art. 32, caput, inciso I, alínea "l"]] | Revogado |
 | [[instrucao-normativa-ibama-13-2017|Instrução Normativa nº 13, de 18/12/2017]] | [[#art70_cpt|Art. 70, caput]] | Nova redação |
 | [[instrucao-normativa-ibama-3-2020|Instrução Normativa nº 3, de 23/1/2020]] | [[#art70_par1u|Art. 70, parágrafo único]] | Incluído |
+| [[instrucao-normativa-ibama-8-2020|Instrução Normativa Ibama nº 8, de 21/2/2020]] | [[#art49_cpt_inc1|Art. 49, caput, inciso I]] | Nova redação |
 | [[instrucao-normativa-ibama-19-2020|Instrução Normativa nº 19, de 21/8/2020]] | [[#art20-a_cpt|Art. 20-A, caput]]; [[#art20-a_par1|Art. 20-A, § 1º]]; [[#art20-a_par2|Art. 20-A, § 2º]]; [[#art20-a_par4|Art. 20-A, § 4º]]; [[#art20-a_par5|Art. 20-A, § 5º]]; [[#art20-a_par6|Art. 20-A, § 6º]]; [[#art20-b_cpt|Art. 20-B, caput]]; [[#art20-b_par1|Art. 20-B, § 1º]]; [[#art20-b_par2|Art. 20-B, § 2º]] | Incluído |
 | [[instrucao-normativa-ibama-16-2022|Instrução Normativa nº 16, de 25/11/2022]] | [[#art35_par4|Art. 35, § 4º]]; [[#art48_par1u|Art. 48, parágrafo único]]; [[#art61_par3|Art. 61, § 3º]]; [[#art61_par4|Art. 61, § 4º]] | Nova redação |
 | [[instrucao-normativa-ibama-13-2017|Instrução Normativa nº 13, de 18/12/2017]] | [[#anexo2|Anexo II]] | Nova redação (tabela de coeficientes de rendimento volumétrico) |
