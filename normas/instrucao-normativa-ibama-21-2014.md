@@ -391,7 +391,7 @@ Alterações: [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Iba
 
 **Art. 35, § 3º** {#art35_par3} O preenchimento do campo relativo ao documento fiscal é obrigatório sempre que houver normatização no âmbito fazendário estadual ou federal e, em caso de isenção fiscal, deve ser declarado no campo correspondente com a expressão “isento”.
 
-**Art. 35, § 4º** {#art35_par4} #redacao-alterada Com exceção do que dispõe o § 1º do Art. 6º da Instrução Normativa nº 16 de 25 de novembro de 2022, deverá ser emitido um DOF para cada nota fiscal referente à carga a ser transportada. *(Redação dada pela [[instrucao-normativa-ibama-16-2022|Instrução Normativa nº 16, de 25/11/2022]])*
+**Art. 35, § 4º** {#art35_par4} #redacao-alterada Com exceção do que dispõe o § 1º do Art. 6º da Instrução Normativa nº 16 de 25 de novembro de 2022, deverá ser emitido um DOF para cada nota fiscal referente à carga a ser transportada. *(Redação dada pela [[instrucao-normativa-ibama-16-2022#art19_cpt_alt2|Instrução Normativa nº 16, de 25/11/2022]])*
 
 **Art. 35, § 5º** {#art35_par5} O DOF somente será emitido pela pessoa física ou jurídica quando esta estiver em situação regular com relação à obrigação de cumprimento da reposição florestal, nas hipóteses em que esta for exigível.
 
@@ -523,7 +523,7 @@ Alterações: [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Iba
 - **Art. 48, caput, inciso VI** {#art48_cpt_inc6} rasura, omissão ou inconsistência em quaisquer de seus campos.
 - **Art. 48, caput, inciso VII** {#art48_cpt_inc7} #incluido origem do produto diferente do endereço informado no documento de transporte. *(Incluído pela [[instrucao-normativa-ibama-9-2016|Instrução Normativa nº 9, de 12/12/2016]])*
 
-**Art. 48, parágrafo único** {#art48_par1u} #redacao-alterada Com exceção do que dispõe o § 1º do Art. 6º da Instrução Normativa nº 16 de 25 de novembro de 2022, a divergência entre quaisquer informações do DOF Legado e do documento fiscal, e destes com a carga transportada, também sujeita os infratores às sanções previstas na [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], e no [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]]. *(Redação dada pela [[instrucao-normativa-ibama-16-2022|Instrução Normativa nº 16, de 25/11/2022]])*
+**Art. 48, parágrafo único** {#art48_par1u} #redacao-alterada Com exceção do que dispõe o § 1º do Art. 6º da Instrução Normativa nº 16 de 25 de novembro de 2022, a divergência entre quaisquer informações do DOF Legado e do documento fiscal, e destes com a carga transportada, também sujeita os infratores às sanções previstas na [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], e no [[decreto-federal-6514-2008|Decreto nº 6.514, de 22 de julho de 2008]]. *(Redação dada pela [[instrucao-normativa-ibama-16-2022#art19_cpt_alt4|Instrução Normativa nº 16, de 25/11/2022]])*
 
 ###### Art. 49 {#art49}
 
@@ -648,9 +648,9 @@ Alterações: [[instrucao-normativa-ibama-19-2024#art1|Instrução Normativa Iba
 
 **Art. 61, § 2º** {#art61_par2} O DOF de Exportação ou documento estadual de transporte similar será emitido pelo detentor do produto florestal sem necessidade de cadastro de oferta, nem de homologação de pátio específico no local de internacionalização.
 
-**Art. 61, § 3º** {#art61_par3} #redacao-alterada A chegada da carga no terminal alfandegado e no armazém de retaguarda integrado a este, quando utilizado nos termos do Art. 61-A, deve ser informada no sistema DOF, inclusive nas unidades da federação que utilizam sistema próprio de controle de fluxo florestal. *(Redação dada pela [[instrucao-normativa-ibama-16-2022|Instrução Normativa nº 16, de 25/11/2022]])*
+**Art. 61, § 3º** {#art61_par3} #redacao-alterada A chegada da carga no terminal alfandegado e no armazém de retaguarda integrado a este, quando utilizado nos termos do Art. 61-A, deve ser informada no sistema DOF, inclusive nas unidades da federação que utilizam sistema próprio de controle de fluxo florestal. *(Redação dada pela [[instrucao-normativa-ibama-16-2022#art19_cpt_alt6|Instrução Normativa nº 16, de 25/11/2022]])*
 
-**Art. 61, § 4º** {#art61_par4} #redacao-alterada O exportador deverá registrar a exportação do produto em transação específica no sistema, mediante informação do número e data da Declaração Única de Exportação (DU-E), no prazo de 60 (sessenta) dias a contar do informe de chegada da carga ao terminal alfandegado a que se refere o § 3º deste art., sob pena de bloqueio da emissão de novo DOF de Exportação enquanto persistir a pendência. *(Redação dada pela [[instrucao-normativa-ibama-16-2022|Instrução Normativa nº 16, de 25/11/2022]])*
+**Art. 61, § 4º** {#art61_par4} #redacao-alterada O exportador deverá registrar a exportação do produto em transação específica no sistema, mediante informação do número e data da Declaração Única de Exportação (DU-E), no prazo de 60 (sessenta) dias a contar do informe de chegada da carga ao terminal alfandegado a que se refere o § 3º deste art., sob pena de bloqueio da emissão de novo DOF de Exportação enquanto persistir a pendência. *(Redação dada pela [[instrucao-normativa-ibama-16-2022#art19_cpt_alt7|Instrução Normativa nº 16, de 25/11/2022]])*
 
 **Art. 61, § 5º** {#art61_par5} A exportação, com finalidade comercial, de plantas vivas e produtos florestais não madeireiros da flora nativa brasileira constantes em lista nacional de espécies ameaçadas de extinção somente será permitida quando:
 - **Art. 61, § 5º, inciso I** {#art61_par5_inc1} provenientes de propagação ou de multiplicação controlada pelo homem; ou

@@ -13,3 +13,16 @@ Linha 967. Assinatura em 25/11/2022. Publicação no DOU nº 227 de 05/12/2022, 
 - Mista. Os arts. 1º a 18 trazem regras próprias de DOF+, rastreabilidade, conversão e transição. O art. 19 dá nova redação a quatro dispositivos da IN 21/2014, já compilados na base. Preservar `art35_par4`, `art48_par1u`, `art61_par3` e `art61_par4` na mãe.
 - O art. 12 remete aos arts. 54 e 56 da “Instrução Normativa nº 21/2021”. A remissão precisa de nota e cotejo antes de ser ligada à IN 21/2014, cujos arts. 54 e 56 tratam dos assuntos correspondentes. [Íntegra do Ibama](https://www.ibama.gov.br/component/legislacao/?view=legislacao&legislacao=139202)
 - Na p. 4 do PDF e no HTML do Ibama, a redação do art. 61, § 4º, traz “transação específica sistema”. A versão atualmente compilada na base tem “transação específica no sistema”. O cotejo com a publicação certificada deve preceder qualquer ajuste no arquivo existente. [PDF do SIGAM, p. 4](https://isigam.ambiente.sp.gov.br/sigam3/Repositorio/571/Documentos/IN16.pdf#page=4)
+
+## Revisão da transcrição para incorporação
+
+Após o recebimento dos scripts, foram executados estruturar.py, tabelas.py (marcar e montar), checar.py (antes e depois), localizar.py, corrigir.py e md_para_base.py. O extrator de tabelas classificou a moldura da impressão como tabela em páginas de prosa e uniu linhas legítimas do Anexo III. O rascunho final de entrada foi montado a partir do HTML oficial integral, cotejado com o PDF. O corpo contém 1.956 palavras em correspondência com o HTML oficial antes da conversão. A conferência do conversor encontrou semelhança de 0,9996. As duas diferenças editoriais são a sigla IBAMA na epígrafe e o endereço relativo da imagem do Anexo II.
+
+| Onde | Causa | Evidência | Tratamento |
+| --- | --- | --- | --- |
+| Anexo II | Formato do exemplo gráfico | PDF p. 5 | Imagem original da AUTEX preservada e incorporada ao item com ID de figura. |
+| Anexo III | Prosa capturada como tabela, agregação indevida de linhas e diferença de ordem na extração | PDF pp. 6–7 e HTML oficial | Conferência visual de 23 linhas, com continuação explícita do item a processar em cada linha. |
+| Anexos I e V | Modelo combinado com cláusulas, campos em branco e espelhos | PDF pp. 4–5 e 8–12 | O Anexo I mantém cláusulas e perfis de acesso. O Anexo V identifica o modelo; os quatro espelhos constam da reprodução oficial. |
+| Epígrafe | T4 no checador | PDF p. 1 e HTML oficial | O documento inicia pelo preâmbulo. A ementa do frontmatter provém do art. 1º, sem inserir uma ementa fictícia na transcrição. |
+
+A remissão do preâmbulo ao art. 9º da Resolução CONAMA 497/2020 foi preservada. O art. 9º está na Resolução CONAMA 411/2009, com redação dada pelo art. 1º da Resolução 497/2020. As remissões suspeitas no art. 4º, § 2º, e no art. 12 estão nas notas. O art. 61, § 4º, foi mantido como no original na citação e como no compilado oficial na norma-mãe. Os IDs existentes foram preservados e as anotações dos quatro dispositivos apontam para a redação correspondente no art. 19. Âmbito setorial e uso como norma inteira. As nove tags passaram pelo normalizador e já existiam na base.
