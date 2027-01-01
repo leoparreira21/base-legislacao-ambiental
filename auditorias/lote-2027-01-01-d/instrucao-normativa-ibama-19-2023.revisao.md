@@ -7,3 +7,9 @@
 - Enquadramento preliminar como diretora pelo procedimento próprio de apuração de infrações no Ibama. O art. 143 prevê vigência na data de publicação. O Ibama referencia o ato na página institucional sobre infrações. A existência de alterações ou retificações e sua incidência seguem por conferir. [Página institucional sobre infração ambiental](https://www.gov.br/ibama/pt-br/assuntos/processo-sancionador-ambiental/infracao-ambiental)
 
 **Pendente.** Obter o conjunto completo de páginas para cotejo visual dos quadros, executar a transcrição e revisão obrigatórias e verificar atos posteriores. A correção da data está registrada neste relatório. Nenhuma correção de transcrição efetuada.
+
+## Preparação dos insumos
+
+Uma impressão do HTML oficial hospedada pelo Supremo Ambiental foi obtida em PDF com 32 páginas. A extração identifica todos os artigos de 1 a 143 em sequência. As pp. 31 e 32 exibem os quatro quadros do Anexo I. O Quadro 1 tem 11 linhas de indicadores e uma nota de cálculo. Os Quadros 2 a 4 têm cinco níveis cada. O cabeçalho do Quadro 3 está na p. 31, e as linhas de dados, na p. 32. Esses limites de página são da impressão e diferem da edição certificada. [Impressão, pp. 31–32](https://supremoambiental.com.br/wp-content/uploads/2023/06/instruo-normativa-n-19-ibama-2023-regulamenta-o-processo-administrativo.pdf#page=31)
+
+O PDF tem SHA-256 `921bfe57cedccda1dab05f800c58592468616ab22062e22610276678be8cfcd9`. Extrações em texto e imagens do anexo foram preparadas no espaço privado de trabalho. O cotejo da transcrição segue pendente.

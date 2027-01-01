@@ -8,3 +8,9 @@
 - Enquadramento preliminar como diretora porque os dispositivos estabelecem critérios próprios para dosimetria da multa prevista no art. 64 do Decreto 6.514/2008. O art. 16 prevê entrada em vigor no primeiro dia útil do mês seguinte à publicação. A vigência atual e eventuais retificações ou alterações seguem por conferir. [DOU em HTML](https://www.in.gov.br/en/web/dou/-/instrucao-normativa-n-16-de-1-de-junho-de-2023-487880443)
 
 **Pendente.** Transcrever com a skill indicada, confrontar integralmente o Markdown com a fonte, cotejar números e fórmulas com as páginas certificadas do anexo e registrar divergências. Nenhuma correção de transcrição efetuada.
+
+## Preparação dos insumos
+
+A impressão de cinco páginas foi renderizada integralmente. A p. 2 confirma que o art. 5º usa `XI` tanto em “formulador” quanto em “manipulador”, intercalados pelo inciso `X`. O rascunho preliminar preserva os dois rótulos. A conversão final deve atribuir IDs distintos. [Impressão, p. 2](https://sinproquim.org.br/wp-content/uploads/2023/06/INSTRUCAO-NORMATIVA-No-16-DE-1o-DE-JUNHO-DE-2023.pdf#page=2)
+
+O PDF tem SHA-256 `4ebccd673bc3a2f62d1a9741b97f3d5478bcb9e46a6c412e94e8e2e19365a977`. Foram preparados, no espaço privado de trabalho, a extração de texto em duas disposições e um rascunho conforme o contrato visível da primeira skill. A revisão com a skill indicada segue pendente.
