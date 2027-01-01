@@ -48,7 +48,7 @@ RESOLVE:
 
 **Art. 1º, caput** {#art1_cpt} Estabelecer normas e procedimentos para a regularização ambiental do manejo florestal sustentável realizado por agricultores familiares, povos e comunidades tradicionais no Estado do Paraná, considerado como atividade de interesse social e de baixo impacto ambiental em florestas nativas, Sistemas Agroflorestais (SAFs) e SAFs biodiversos.
 
-**Art. 1º, parágrafo único** {#art1_par1u} O manejo de que trata o caput poderá envolver a geração de material lenhoso, desde que sem finalidade comercial, destinado exclusivamente ao consumo no próprio imóvel rural e/ou à melhoria das condições de luminosidade e disponibilidade de nutrientes necessárias à produção agroflorestal.
+**Art. 1º, parágrafo único** {#art1_par1u} O manejo de que trata o [[#art1_cpt|caput]] poderá envolver a geração de material lenhoso, desde que sem finalidade comercial, destinado exclusivamente ao consumo no próprio imóvel rural e/ou à melhoria das condições de luminosidade e disponibilidade de nutrientes necessárias à produção agroflorestal.
 
 ###### Art. 2º {#art2}
 
@@ -59,23 +59,23 @@ RESOLVE:
   - **Art. 2º, caput, inciso I, alínea "c"** {#art2_cpt_inc1_alic} auferir ao menos metade da renda familiar por meio das atividades econômicas do seu estabelecimento ou empreendimento.
 - **Art. 2º, caput, inciso II** {#art2_cpt_inc2} desrama: poda que consiste em suprimir os rebentos ou vergônteas (brotos, rebentos, gomos), tanto ao longo do tronco como nas copas e raízes;
 - **Art. 2º, caput, inciso III** {#art2_cpt_inc3} manejo florestal sustentável de interesse social e de baixo impacto ambiental: administração da vegetação nativa para a obtenção de benefícios econômicos, sociais e ambientais, respeitando os mecanismos de sustentação do ecossistema objeto do manejo e seus processos ecológicos, assegurando a biodiversidade e demais atributos ecológicos, sem descaracterizar a cobertura vegetal nativa existente, nem prejudicar a função ambiental da área, de forma socialmente justa e economicamente viável;
-- **Art. 2º, caput, inciso IV** {#art2_cpt_inc4} povos e comunidades tradicionais, conforme Decreto Federal nº 6.040, de 07 de fevereiro de 2007: grupos culturalmente diferenciados e que se reconhecem como tais, que possuem formas próprias de organização social, que ocupam e usam territórios e recursos naturais como condição para sua reprodução cultural, social, religiosa, ancestral e econômica, utilizando-se de conhecimentos, inovações e práticas gerados e transmitidos pela tradição;
+- **Art. 2º, caput, inciso IV** {#art2_cpt_inc4} povos e comunidades tradicionais, conforme [[decreto-federal-6040-2007|Decreto Federal nº 6.040, de 07 de fevereiro de 2007]]: grupos culturalmente diferenciados e que se reconhecem como tais, que possuem formas próprias de organização social, que ocupam e usam territórios e recursos naturais como condição para sua reprodução cultural, social, religiosa, ancestral e econômica, utilizando-se de conhecimentos, inovações e práticas gerados e transmitidos pela tradição;
 - **Art. 2º, caput, inciso V** {#art2_cpt_inc5} raleio florestal: também chamado raleamento ou desbaste, trata-se do corte seletivo de árvores de um fragmento florestal, destinado a acelerar e dirigir o incremento dos indivíduos de interesse para fins de produção agroflorestal, garantir luminosidade, manter a sanidade, elevar a quantidade de madeira, folhas e demais produtos não madeireiros, a fim de que os indivíduos obtenham as características desejáveis e para liberar espaço de crescimento aos indivíduos remanescentes, garantindo a capacidade de suporte da floresta;
 - **Art. 2º, caput, inciso VI** {#art2_cpt_inc6} sistema agroflorestal (SAF): sistemas de uso da terra nos quais espécies arbóreas e arbustivas, perenes ou semiperenes, desenvolvem-se em associação com plantas frutíferas, lavouras, pastagens ou criações, de acordo com arranjos espaciais e/ou temporais, podendo integrar a sociobiodiversidade e os saberes dos produtores e dos técnicos envolvidos;
 - **Art. 2º, caput, inciso VII** {#art2_cpt_inc7} SAFs biodiversos: SAFs nos quais a sucessão de espécies é análoga ao ecossistema natural, mantendo ou buscando a alta biodiversidade característica das formações fitogeográficas locais, bem como a conservação e/ou recuperação dos solos, das condições hídricas e da microbiota.
 
-**Art. 2º, parágrafo único** {#art2_par1u} No caso de posse coletiva de populações tradicionais ou de agricultura familiar, os limites para o tamanho dos imóveis, previstos no inciso I, serão adotados por unidade familiar.
+**Art. 2º, parágrafo único** {#art2_par1u} No caso de posse coletiva de populações tradicionais ou de agricultura familiar, os limites para o tamanho dos imóveis, previstos no [[#art2_cpt_inc1|inciso I]], serão adotados por unidade familiar.
 
 ###### Art. 3º {#art3}
 
-**Art. 3º, caput** {#art3_cpt} Para os fins previstos nesta Instrução Normativa, o(a) agricultor(a) familiar ou membro de comunidade tradicional, que pretende exercer o manejo sustentável da vegetação nativa, via corte, desrama ou raleio, com geração de material lenhoso, deverá requerer ao Instituto Água e Terra (IAT), via e-protocolo, anuência à declaração preenchida conforme Anexo único, atendendo aos parâmetros a seguir e demais exigências presentes nesta Instrução Normativa e em legislação vigente:
+**Art. 3º, caput** {#art3_cpt} Para os fins previstos nesta Instrução Normativa, o(a) agricultor(a) familiar ou membro de comunidade tradicional, que pretende exercer o manejo sustentável da vegetação nativa, via corte, desrama ou raleio, com geração de material lenhoso, deverá requerer ao Instituto Água e Terra (IAT), via e-protocolo, anuência à declaração preenchida conforme [[#anexo1|Anexo único]], atendendo aos parâmetros a seguir e demais exigências presentes nesta Instrução Normativa e em legislação vigente:
 - **Art. 3º, caput, inciso I** {#art3_cpt_inc1} gerar o máximo de 15 m³ (quinze metros cúbicos) de lenha ou madeira por ano, por unidade familiar, para autoconsumo e sem propósito comercial;
 - **Art. 3º, caput, inciso II** {#art3_cpt_inc2} não realizar a conversão do uso do solo e não abrir clareiras que possam propiciar o plantio de cultura agrícola a pleno sol e interferindo na dinâmica e na paisagem florestal;
 - **Art. 3º, caput, inciso III** {#art3_cpt_inc3} adotar práticas de manejo, garantindo a manutenção e/ou a reabilitação dos processos naturais de sucessão florestal sem causar alteração no estágio sucessional da floresta;
-- **Art. 3º, caput, inciso IV** {#art3_cpt_inc4} os exemplares constantes nas listas oficiais de espécies da flora ameaçada de extinção não poderão ser objeto do manejo previsto no caput;
+- **Art. 3º, caput, inciso IV** {#art3_cpt_inc4} os exemplares constantes nas listas oficiais de espécies da flora ameaçada de extinção não poderão ser objeto do manejo previsto no [[#art3_cpt|caput]];
 - **Art. 3º, caput, inciso V** {#art3_cpt_inc5} deverá ser garantida na área de manejo a conservação dos eventuais exemplares de espécies de importância etnobotânica, listadas em anexo;
-- **Art. 3º, caput, inciso VI** {#art3_cpt_inc6} o corte e o raleio, a que se refere o caput, não deverão afetar Áreas de Preservação Permanente (APP);
-- **Art. 3º, caput, inciso VII** {#art3_cpt_inc7} o manejo previsto no caput deste artigo fica limitado às áreas de vegetação secundária nos estágios inicial e médio de regeneração; e
+- **Art. 3º, caput, inciso VI** {#art3_cpt_inc6} o corte e o raleio, a que se refere o [[#art3_cpt|caput]], não deverão afetar Áreas de Preservação Permanente (APP);
+- **Art. 3º, caput, inciso VII** {#art3_cpt_inc7} o manejo previsto no [[#art3_cpt|caput]] deste artigo fica limitado às áreas de vegetação secundária nos estágios inicial e médio de regeneração; e
 - **Art. 3º, caput, inciso VIII** {#art3_cpt_inc8} o manejo deverá ser realizado apenas em imóvel devidamente inscrito no Cadastro Ambiental Rural (CAR), na condição de ativo.
 
 **Art. 3º, § 1º** {#art3_par1} O material lenhoso a ser obtido deverá ser destinado ao autoconsumo, não podendo ser comercializado.
@@ -84,7 +84,7 @@ RESOLVE:
 
 **Art. 3º, § 3º** {#art3_par3} Nas práticas silviculturais a serem realizadas deverão ser adotadas medidas para a minimização dos impactos sobre os indivíduos remanescentes das espécies arbóreas secundárias e climácicas, especialmente aqueles da regeneração natural;
 
-**Art. 3º, § 4º** {#art3_par4} O manejo a que se refere o caput não acarreta a obrigação da reposição florestal, nos termos do art. 56, § 5º, da [[lei-federal-12651-2012|Lei Federal nº 12.651]], de 25 de maio de 2012.
+**Art. 3º, § 4º** {#art3_par4} O manejo a que se refere o [[#art3_cpt|caput]] não acarreta a obrigação da reposição florestal, nos termos do [[lei-federal-12651-2012#art56_par5|art. 56, § 5º, da Lei Federal nº 12.651]], de 25 de maio de 2012.
 
 **Art. 3º, § 5º** {#art3_par5} O cômputo do material lenhoso a ser declarado não inclui os galhos das copadas que não atinjam o mínimo de 10 cm (dez centímetros) de diâmetro e não sejam picados e dispostos nas pilhas de lenha.
 
@@ -101,7 +101,7 @@ RESOLVE:
 ###### Art. 6º {#art6}
 
 **Art. 6º, caput** {#art6_cpt} A declaração deverá ser realizada por protocolo ou presencialmente junto ao Escritório Regional do IAT, devendo apresentar a seguinte documentação, preferencialmente em meio digital:
-- **Art. 6º, caput, inciso I** {#art6_cpt_inc1} formulário de declaração de manejo florestal sustentável, conforme anexo.
+- **Art. 6º, caput, inciso I** {#art6_cpt_inc1} formulário de declaração de manejo florestal sustentável, conforme [[#anexo1|anexo]].
 - **Art. 6º, caput, inciso II** {#art6_cpt_inc2} cópia de documentos de identificação do requerente;
 - **Art. 6º, caput, inciso III** {#art6_cpt_inc3} comprovante de inscrição no Cadastro Nacional da Agricultura Familiar (CAF), na condição ativo ou cópia da certidão de autorreconhecimento de comunidades tradicionais;
 - **Art. 6º, caput, inciso IV** {#art6_cpt_inc4} documentos e informações da propriedade ou posse, incluindo cópia da matrícula atualizada (90 dias) do imóvel no Registro Geral do Cartório de Registro de Imóveis ou comprovante de posse mediante apresentação de declaração de confrontantes, conforme anexo;

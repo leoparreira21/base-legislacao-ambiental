@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-54-2023]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-20070-2019]]", "[[resolucao-cerh-pr-9-2020]]", "[[resolucao-sedest-33-2023]]", "[[resolucao-sema-39-2004]]", "[[resolucao-sema-52-2009]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-54-2023]]", "[[decreto-estadual-9957-2014]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-12726-1999]]", "[[lei-estadual-20070-2019]]", "[[resolucao-cerh-9-2020]]", "[[resolucao-sedest-33-2023]]", "[[resolucao-sema-39-2004]]", "[[resolucao-sema-52-2009]]"]
 tags: [sistema-drenagem, efluente, monitoramento, outorga, validade]
 anexos: nenhum
 fonte: "PDF fornecido pelo usuário (instrucao_normativa_06-2023_usos_insgnicantes_para_comite_de_bacias.pdf, 5 páginas)"
@@ -27,11 +27,11 @@ fonte: "PDF fornecido pelo usuário (instrucao_normativa_06-2023_usos_insgnicant
 
 > **Súmula:** Estabelece os critérios e parâmetros para Usos Insignificantes de Outorga, Intervenções Insignificantes e Usos e Intervenções Não Outorgáveis, com obrigatoriedade de cadastramento ou não.
 
-**Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-54-2023|Decreto Estadual nº 54, de 04 de janeiro de 2023]], no uso de suas atribuições que lhe são conferidas pela Lei Estadual nº 10.066, de 27 de julho 1992, [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e Decreto Estadual nº
+**Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-54-2023|Decreto Estadual nº 54, de 04 de janeiro de 2023]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e Decreto Estadual nº
 
-11.977, de 16 de agosto de 2022,
+[[decreto-estadual-11977-2022|11.977, de 16 de agosto de 2022]],
 
-• Considerando a necessidade da quantificação e qualificação dos usos considerados insignificantes; • Considerando o §1º do Art. 7º da [[lei-estadual-12726-1999|Lei Estadual nº 12.726/1999]], que estabelece que os parâmetros quantitativos para a qualificação, como insignificantes, serão estabelecidos pelo Poder Público Outorgante, com base em proposições dos Comitês de Bacia Hidrográfica; • Considerando que nem todos os Comitês de Bacias Hidrográficas do Paraná estão implantados e operando em todas as bacias hidrográficas; • Considerando a aprovação da minuta de Instrução Normativa no Fórum Paranaense de Comitês de Bacias Hidrográficas no dia 08 de agosto de 2023; • Considerando a [[resolucao-sedest-33-2023|Resolução SEDEST nº 033/2023]] que revoga a [[resolucao-sema-39-2004|Resolução SEMA nº 39/2004]] e a [[resolucao-sema-52-2009|Resolução SEMA nº 52/2009]]; • Considerando o conteúdo do protocolo nº 18.812.047-4.
+• Considerando a necessidade da quantificação e qualificação dos usos considerados insignificantes; • Considerando o [[decreto-estadual-9957-2014#art7_par1|§1º do Art. 7º da Lei Estadual nº 12.726/1999]], que estabelece que os parâmetros quantitativos para a qualificação, como insignificantes, serão estabelecidos pelo Poder Público Outorgante, com base em proposições dos Comitês de Bacia Hidrográfica; • Considerando que nem todos os Comitês de Bacias Hidrográficas do Paraná estão implantados e operando em todas as bacias hidrográficas; • Considerando a aprovação da minuta de Instrução Normativa no Fórum Paranaense de Comitês de Bacias Hidrográficas no dia 08 de agosto de 2023; • Considerando a [[resolucao-sedest-33-2023|Resolução SEDEST nº 033/2023]] que revoga a [[resolucao-sema-39-2004|Resolução SEMA nº 39/2004]] e a [[resolucao-sema-52-2009|Resolução SEMA nº 52/2009]]; • Considerando o conteúdo do protocolo nº 18.812.047-4.
 
 RESOLVE
 
@@ -45,7 +45,7 @@ RESOLVE
 
 **Art. 1º, § 1º** {#art1_par1} Todas as captações e derivações superficiais, exceto para a finalidade de “Uso Sanitário (consumo humano + limpeza)”, devem possuir dispositivo de controle de vazão e horas captadas.
 
-**Art. 1º, § 2º** {#art1_par2} No caso de vários usos (captações ou derivações) em um mesmo empreendimento, o valor estipulado no caput corresponde ao somatório dos usos de mesmo tipo localizados em um mesmo corpo d’água superficial;
+**Art. 1º, § 2º** {#art1_par2} No caso de vários usos (captações ou derivações) em um mesmo empreendimento, o valor estipulado no [[#art1_cpt|caput]] corresponde ao somatório dos usos de mesmo tipo localizados em um mesmo corpo d’água superficial;
 
 **Art. 1º, § 3º** {#art1_par3} Para as solicitações de outorga prévia ou de direito, poderão ser considerados como de uso insignificante, mediante análise técnica e pagamento de taxa de emolumento para análise, os lançamentos de efluentes que tiverem vazão de lançamento inferior a 1,8 m³/h e que na análise técnica a vazão apropriada para a diluição permanecer inferior a 20% da vazão outorgável.
 
@@ -63,7 +63,7 @@ RESOLVE
 
 **Art. 2º, § 1º** {#art2_par1} Todas as captações subterrâneas, exceto para a finalidade de “Uso Sanitário (consumo humano + limpeza)”, devem possuir dispositivo de controle de vazão e horas captadas.
 
-**Art. 2º, § 2º** {#art2_par2} No caso de vários usos (captações) em um mesmo empreendimento, o valor estipulado no caput corresponde ao somatório das extrações de águas subterrâneas em um mesmo aquífero.
+**Art. 2º, § 2º** {#art2_par2} No caso de vários usos (captações) em um mesmo empreendimento, o valor estipulado no [[#art2_cpt|caput]] corresponde ao somatório das extrações de águas subterrâneas em um mesmo aquífero.
 
 ###### Art. 3º {#art3}
 
@@ -83,7 +83,7 @@ RESOLVE
 - **Art. 4º, inciso V** {#art4_cpt_inc5} Estruturas fixas sobre pilares para atracadouros de barcos (píer/trapiche) com extensão inferior a 20% da largura do corpo hídrico.
 - **Art. 4º, inciso VI** {#art4_cpt_inc6} Travessia do tipo subterrânea, com finalidade de transporte de fluidos, instalada abaixo da cota de fundo do leito do; com recobrimento mínimo de 0,50 m de solo, medido entre a geratriz superior externa do duto ou estrutura e o fundo do curso d’água, ou com a execução de proteção adequada desses dutos. Quando os corpos d’água possuírem o fundo estruturalmente revestido, não será necessário o recobrimento mínimo ou a proteção.
 
-**Art. 4º, parágrafo único** {#art4_par_unico} : Quando as estruturas existentes, outorgadas ou não, aonde forem fixadas ou servirem de referência para a instalação das travessias mencionadas no item IV sofrerem qualquer alteração por reforma, o responsável legal pela travessia
+**Art. 4º, parágrafo único** {#art4_par_unico} : Quando as estruturas existentes, outorgadas ou não, aonde forem fixadas ou servirem de referência para a instalação das travessias mencionadas no [[#art4_cpt_inc4|item IV]] sofrerem qualquer alteração por reforma, o responsável legal pela travessia
 
 requerida assumirá a responsabilidade e todos os custos envolvidos ao remanejamento da travessia discriminada e terá responsabilidade por eventuais danos ou prejuízos causados a terceiros em decorrência dessa instalação. Além disso, deverá atender às normativas quanto a navegabilidade do corpo hídrico.
 
@@ -93,7 +93,7 @@ requerida assumirá a responsabilidade e todos os custos envolvidos ao remanejam
 
 ###### Art. 6º {#art6}
 
-**Art. 6º, caput** {#art6_cpt} Quando as novas solicitações estiverem localizadas em Áreas Críticas Declaradas, conforme [[resolucao-cerh-pr-9-2020|Resolução CERH/PR n° 09/2020]], serão analisadas tecnicamente, mediante pagamento de taxa de emolumento para análise, podendo ser emitidas nas modalidades de “Portaria de Outorga” ou “Declaração de Uso Independente de Outorga”.
+**Art. 6º, caput** {#art6_cpt} Quando as novas solicitações estiverem localizadas em Áreas Críticas Declaradas, conforme [[resolucao-cerh-9-2020|Resolução CERH/PR n° 09/2020]], serão analisadas tecnicamente, mediante pagamento de taxa de emolumento para análise, podendo ser emitidas nas modalidades de “Portaria de Outorga” ou “Declaração de Uso Independente de Outorga”.
 
 **Art. 6º, parágrafo único** {#art6_par_unico} : Os usos e intervenções insignificantes já emitidos poderão ser alterados conforme emissões de novas portarias de outorga.
 
@@ -143,3 +143,5 @@ máximos de cheia para a seção e sem que as estruturas de suporte (pilares) in
 
 - Rodapés institucionais, paginação e assinaturas eletrônicas foram omitidos.
 - A grafia e a redação do PDF foram preservadas; a estrutura foi normalizada para a marcação da base.
+
+- No preâmbulo, a remissão ao § 1º do art. 7º da Lei Estadual 12.726/1999 foi preservada literalmente. O trecho sobre parâmetros quantitativos dos usos insignificantes corresponde ao § 1º do art. 7º do Decreto Estadual 9.957/2014 ([Casa Civil](https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=113097)), não ao dispositivo da lei indicado; o link aponta ao dispositivo efetivamente transcrito.

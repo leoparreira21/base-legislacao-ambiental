@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: ["[[instrucao-normativa-iat-3-2023]]"]
 revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-1231-1992]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-5711-2024]]", "[[instrucao-normativa-iat-3-2023]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-9985-2000]]", "[[resolucao-bcb-140-2021]]", "[[resolucao-cema-107-2020]]", "[[resolucao-conama-347-2004]]"]
+cita: ["[[constituicao-estadual-1989]]", "[[constituicao-federal-1988]]", "[[decreto-estadual-11977-2022]]", "[[decreto-estadual-1231-1992]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-5711-2024]]", "[[instrucao-normativa-iat-3-2023]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-9985-2000]]", "[[resolucao-bcb-140-2021]]", "[[resolucao-cema-107-2020]]", "[[resolucao-conama-347-2004]]"]
 tags: [car, unidade-conservacao, validade]
 anexos: "tipo 1 (modelo): Anexo Único – Declaração"
 fonte: "PDF da Instrução Normativa (5 páginas) e PDF separado do Anexo Único (2 páginas), fornecidos pelo usuário"
@@ -29,9 +29,9 @@ fonte: "PDF da Instrução Normativa (5 páginas) e PDF separado do Anexo Único
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo Decreto Estadual nº
 
-5.711, de 6 de maio de 2024, no uso de suas atribuições que lhe são conferidas pela Lei Estadual nº 10.066, de 27 de julho 1992, [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
+[[decreto-estadual-5711-2024|5.711, de 6 de maio de 2024]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
-• Considerando o art. 225 da Constituição Federal, bem como, o art. 207 da Constituição Estadual, os quais dispõem que o meio ambiente é um bem de uso comum do povo, essencial à sadia qualidade de vida e é direito das presentes e futuras gerações; • Considerando o disposto no § 2º do art. 7º da [[lei-federal-9985-2000|Lei Federal nº 9.985, de 18 de julho de 2000]]-SNUC, no qual descreve que “o objetivo básico das Unidades de Uso Sustentável é compatibilizar a conservação da natureza com o uso sustentável de parcela dos seus recursos naturais”; • Considerando o disposto no § 3º do art. 36 da [[lei-federal-9985-2000|Lei Federal nº 9.985/2000]]- SNUC, que prevê a autorização do órgão responsável pela gestão da Unidade de Conservação-UC quando houver empreendimentos em sua área ou zona de amortecimento; • Considerando que as instituições financeiras estão solicitando autorização do órgão ambiental para a realização de financiamento rural, visando o plantio de culturas anuais em áreas de Unidade de Conservação de Proteção Integral, nos termos da Resolução BCB nº 140, de 15 de setembro de 2021, do Banco Central do Brasil; • Considerando o grande volume de empreendedores rurais alocados nas Áreas de Proteção Ambiental - APAs da Escarpa Devoniana e na Serra da Esperança, bem como, o tempo exíguo exigido pelas Instituições Financeiras, para a apresentação de documentação buscando empréstimos rurais; • Considerando o conteúdo do protocolo nº 22.513.008-6 e nº 20.065.511-7,
+• Considerando o [[constituicao-federal-1988#art225|art. 225 da Constituição Federal]], bem como, o [[constituicao-estadual-1989#art207|art. 207 da Constituição Estadual]], os quais dispõem que o meio ambiente é um bem de uso comum do povo, essencial à sadia qualidade de vida e é direito das presentes e futuras gerações; • Considerando o disposto no [[lei-federal-9985-2000#art7_par2|§ 2º do art. 7º da Lei Federal nº 9.985, de 18 de julho de 2000]]-SNUC, no qual descreve que “o objetivo básico das Unidades de Uso Sustentável é compatibilizar a conservação da natureza com o uso sustentável de parcela dos seus recursos naturais”; • Considerando o disposto no [[lei-federal-9985-2000#art36_par3|§ 3º do art. 36 da Lei Federal nº 9.985/2000]]- SNUC, que prevê a autorização do órgão responsável pela gestão da Unidade de Conservação-UC quando houver empreendimentos em sua área ou zona de amortecimento; • Considerando que as instituições financeiras estão solicitando autorização do órgão ambiental para a realização de financiamento rural, visando o plantio de culturas anuais em áreas de Unidade de Conservação de Proteção Integral, nos termos da [[resolucao-bcb-140-2021|Resolução BCB nº 140, de 15 de setembro de 2021, do Banco Central do Brasil]]; • Considerando o grande volume de empreendedores rurais alocados nas Áreas de Proteção Ambiental - APAs da Escarpa Devoniana e na Serra da Esperança, bem como, o tempo exíguo exigido pelas Instituições Financeiras, para a apresentação de documentação buscando empréstimos rurais; • Considerando o conteúdo do protocolo nº 22.513.008-6 e nº 20.065.511-7,
 
 RESOLVE
 
@@ -39,17 +39,17 @@ RESOLVE
 
 ###### Art. 1º {#art1}
 
-**Art. 1º, caput** {#art1_cpt} Estabelecer os procedimentos a serem observados pelas Gerências Regionais de Bacia Hidrográfica/Núcleos Locais do Instituto Água e Terra-IAT, para emissão de anuência às atividades agropecuárias, nas APAs Estaduais de Guaratuba, Guaraqueçaba, Iraí, Piraquara, Rio Pequeno, Passaúna, Rio Verde, Escarpa Devoniana e Serra da Esperança, para fins de financiamento rural, em observância à Resolução BCB nº 140/2021.
+**Art. 1º, caput** {#art1_cpt} Estabelecer os procedimentos a serem observados pelas Gerências Regionais de Bacia Hidrográfica/Núcleos Locais do Instituto Água e Terra-IAT, para emissão de anuência às atividades agropecuárias, nas APAs Estaduais de Guaratuba, Guaraqueçaba, Iraí, Piraquara, Rio Pequeno, Passaúna, Rio Verde, Escarpa Devoniana e Serra da Esperança, para fins de financiamento rural, em observância à [[resolucao-bcb-140-2021|Resolução BCB nº 140/2021]].
 
 **Art. 1º, parágrafo único** {#art1_par_unico} As Gerências Regionais de Bacia Hidrográfica/Núcleos Locais do IAT, poderão dar anuência às solicitações de atividade agropecuárias na APA da Escarpa Devoniana para fins de financiamento rural, seguindo os parâmetros descritos nesta Instrução Normativa, objetivando trazer mais celeridade para a gestão desta Unidade de Conservação-UC.
 
 ###### Art. 2º {#art2}
 
-**Art. 2º, caput** {#art2_cpt} A Declaração emitida, conforme Anexo Único, após a abertura de requerimento e apresentação de documentação para análise e deferimento, não configura Anuência, mas sim, instrumento declaratório para os procedimentos cadastrais financeiros para obtenção do crédito rural.
+**Art. 2º, caput** {#art2_cpt} A Declaração emitida, conforme [[#anexo-unico|Anexo Único]], após a abertura de requerimento e apresentação de documentação para análise e deferimento, não configura Anuência, mas sim, instrumento declaratório para os procedimentos cadastrais financeiros para obtenção do crédito rural.
 
 ###### Art. 3º {#art3}
 
-**Art. 3º, caput** {#art3_cpt} Para emissão de Anuência, é necessário, além da apresentação da documentação mínima exigida no Capítulo II, que sejam cumpridas as análises previstas no Capítulo III da presente IN.
+**Art. 3º, caput** {#art3_cpt} Para emissão de Anuência, é necessário, além da apresentação da documentação mínima exigida no [[#cap2|Capítulo II]], que sejam cumpridas as análises previstas no [[#cap3|Capítulo III da presente IN]].
 
 ## CAPÍTULO II – DA DOCUMENTAÇÃO MÍNIMA EXIGIDA {#cap2}
 
@@ -61,7 +61,7 @@ RESOLVE
 - **Art. 4º, inciso III** {#art4_cpt_inc3} Comprovante de inscrição no Cadastro Ambiental Rural – CAR;
 - **Art. 4º, inciso IV** {#art4_cpt_inc4} Arquivos em formato kmz ou shapefile do imóvel e das áreas de plantio.
 
-Parágrafo primeiro. Na ausência de certidão atualizada da Matrícula ou Transcrição Imobiliária, deverá ser apresentado o contrato de locação, o contrato de arrendamento ou atendes a uma das exigências definidas através dos art. 45 ao 54 da [[resolucao-cema-107-2020|Resolução CEMA n° 107, de 09 de setembro de 2020]].
+Parágrafo primeiro. Na ausência de certidão atualizada da Matrícula ou Transcrição Imobiliária, deverá ser apresentado o contrato de locação, o contrato de arrendamento ou atendes a uma das exigências definidas através dos [[resolucao-cema-107-2020#art45|art. 45]] ao [[resolucao-cema-107-2020#art54|54]] da [[resolucao-cema-107-2020|Resolução CEMA n° 107, de 09 de setembro de 2020]].
 
 Parágrafo segundo. O órgão ambiental competente poderá solicitar outros documentos e/ou informações complementares caso haja necessidade.
 
@@ -123,23 +123,23 @@ Diretor-Presidente do Instituto Água e Terra
 **INSTITUTO ÁGUA E TERRA – IAT**  
 Protocolo nº _____________
 
-Considerando o art. 225 da Constituição Federal, bem como o art. 207 da Constituição Estadual, os quais dispõem que o meio ambiente é um bem de uso comum do povo, essencial à sadia qualidade de vida e é direito das presentes e futuras gerações;
+Considerando o [[constituicao-federal-1988#art225|art. 225 da Constituição Federal]], bem como o [[constituicao-estadual-1989#art207|art. 207 da Constituição Estadual]], os quais dispõem que o meio ambiente é um bem de uso comum do povo, essencial à sadia qualidade de vida e é direito das presentes e futuras gerações;
 
-Considerando o disposto no § 2º do art. 7º da [[lei-federal-9985-2000|Lei Federal nº 9.985, de 18 de julho de 2000 – SNUC]], no qual descreve que “o objetivo básico das Unidades de Uso Sustentável é compatibilizar a conservação da natureza com o uso sustentável de parcela dos seus recursos naturais”;
+Considerando o disposto no [[lei-federal-9985-2000#art7_par2|§ 2º do art. 7º da Lei Federal nº 9.985, de 18 de julho de 2000 – SNUC]], no qual descreve que “o objetivo básico das Unidades de Uso Sustentável é compatibilizar a conservação da natureza com o uso sustentável de parcela dos seus recursos naturais”;
 
-Considerando o disposto no § 3º do art. 36 da [[lei-federal-9985-2000|Lei Federal nº 9.985/2000 – SNUC]], que prevê a autorização do órgão responsável pela gestão da Unidade de Conservação – UC quando houver empreendimentos em sua área ou zona de amortecimento;
+Considerando o disposto no [[lei-federal-9985-2000#art36_par3|§ 3º do art. 36 da Lei Federal nº 9.985/2000 – SNUC]], que prevê a autorização do órgão responsável pela gestão da Unidade de Conservação – UC quando houver empreendimentos em sua área ou zona de amortecimento;
 
 Considerando o grande volume de empreendedores rurais alocados nas Áreas de Proteção Ambiental – APAs da Escarpa Devoniana e na Serra da Esperança, bem como o tempo exíguo exigido pelas instituições financeiras para a apresentação de documentação buscando empréstimos rurais;
 
 Considerando que as instituições financeiras estão solicitando autorização do órgão ambiental para a realização de financiamento rural, visando o plantio de culturas anuais em áreas de Unidade de Conservação de Proteção Integral, nos termos da [[resolucao-bcb-140-2021|Resolução BCB nº 140, de 15 de setembro de 2021]], do Banco Central do Brasil;
 
-Considerando a Instrução Normativa do Instituto Água e Terra nº 03, de 18 de setembro de 2024, que dispõe sobre os procedimentos a serem observados acerca da demanda em questão;
+Considerando a [[#instrucao-normativa-iat-3-2024|Instrução Normativa do Instituto Água e Terra nº 03, de 18 de setembro de 2024]], que dispõe sobre os procedimentos a serem observados acerca da demanda em questão;
 
-Considerando que a documentação apresentada por parte do requerente encontra-se em conformidade com as exigências contidas no art. 4º da referida IN; e
+Considerando que a documentação apresentada por parte do requerente encontra-se em conformidade com as exigências contidas no [[#art4|art. 4º da referida IN]]; e
 
 Considerando o mapa oficial do imóvel, emitido pelo Núcleo da Inteligência Geográfica e da Informação – NGI/IAT, no qual constam as áreas onde ocorrerão as atividades, bem como os impeditivos ambientais e Zoneamento Ecológico Econômico da Unidade de Conservação – UC;
 
-**DECLARAMOS** para os devidos fins que o requerente não necessita de anuência do Instituto Água e Terra, para fins de cadastramento e requerimento de financiamento bancário de atividade agropecuária nas Áreas de Preservação Ambiental do Estado do Paraná, desde que as atividades desempenhadas se encontrem em conformidade com o Plano de Manejo da Unidade de Conservação, respeitadas as disposições do art. 28 da [[lei-federal-9985-2000|Lei Federal nº 9.985/2000]], para a finalidade específica de atendimento das exigibilidades da [[resolucao-bcb-140-2021|Resolução BCB nº 140, de 15 de setembro de 2021]].
+**DECLARAMOS** para os devidos fins que o requerente não necessita de anuência do Instituto Água e Terra, para fins de cadastramento e requerimento de financiamento bancário de atividade agropecuária nas Áreas de Preservação Ambiental do Estado do Paraná, desde que as atividades desempenhadas se encontrem em conformidade com o Plano de Manejo da Unidade de Conservação, respeitadas as disposições do [[lei-federal-9985-2000#art28|art. 28 da Lei Federal nº 9.985/2000]], para a finalidade específica de atendimento das exigibilidades da [[resolucao-bcb-140-2021|Resolução BCB nº 140, de 15 de setembro de 2021]].
 
 Cidade, data  
 ______________________________________________  
@@ -150,3 +150,5 @@ GERENTE REGIONAL/CHEFE DE NÚCLEO DE XXXXXX
 
 - Rodapés institucionais, paginação e assinaturas eletrônicas foram omitidos.
 - A grafia e a redação do PDF foram preservadas; a estrutura foi normalizada para a marcação da base.
+
+- O considerando e o Anexo Único citam o § 3º do art. 36 da Lei 9.985/2000 conforme sua redação à época da IN. O dispositivo compilado na base recebeu nova redação pela Lei 15.190/2025, art. 61; o link aponta ao dispositivo citado, sem presumir que a redação histórica continue aplicável.

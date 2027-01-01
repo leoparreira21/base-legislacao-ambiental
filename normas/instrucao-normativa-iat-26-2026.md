@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-13433-2026]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-11977-2022]]", "[[lei-federal-6938-1981]]", "[[resolucao-conama-237-1997]]", "[[lei-estadual-22252-2024]]", "[[decreto-estadual-9541-2025]]", "[[lei-federal-9605-1998]]", "[[decreto-federal-6514-2008]]", "[[constituicao-federal-1988]]"]
+cita: ["[[constituicao-federal-1988]]", "[[decreto-estadual-11977-2022]]", "[[decreto-estadual-12799-2026]]", "[[decreto-estadual-13433-2026]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6514-2008]]", "[[instrucao-normativa-iat-65-2025]]", "[[instrucao-normativa-iat-9-2026]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-237-1997]]"]
 tags: [agropecuaria, agrotoxico, alteracao, apicultura, app, aquicultura, area-construida, area-fragil, area-umida, avicultura, bovinocultura, car, casos-omissos, cnpj, conservacao-solo, dano-ambiental, declaracao-veracidade, dila, dominialidade, edificacao-rural, geracao-energia, especie-ameacada, floresta-plantada, inexigibilidade, infracao-ambiental, licenciamento-ambiental, manejo-florestal, pastagem, pesca, plano-manejo, potencial-poluidor, prazo, procuracao, plano-recuperacao-area-degradada, renovacao, reserva-legal, sancao, suinocultura, supressao-vegetacao, unidade-conservacao, validade, vegetacao-nativa, viveiro, zoneamento]
 fonte: "PDF do eProtocolo (protocolo 24.584.360-7, fls. 39 a 46a), assinado pelo Diretor-Presidente do IAT em 14/08/2026 (9 páginas, Word 2019 → OpenPDF), enviado por Leo"
 ---
@@ -28,7 +28,7 @@ fonte: "PDF do eProtocolo (protocolo 24.584.360-7, fls. 39 a 46a), assinado pelo
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-13433-2026|Decreto Estadual nº 13.433, de 23 de abril de 2026]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]];
 
-Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente - [[lei-federal-6938-1981#art2|artigo 2º, incisos I, IV e IX da Lei Federal nº 6.938, de 31 de agosto de 1.981]] e na Declaração do Rio de Janeiro de 1.992 (Princípio nº 15);
+Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente - artigo 2º, incisos [[lei-federal-6938-1981#art2_cpt_inc1|I]], [[lei-federal-6938-1981#art2_cpt_inc4|IV]] e [[lei-federal-6938-1981#art2_cpt_inc9|IX]] da [[lei-federal-6938-1981|Lei Federal nº 6.938, de 31 de agosto de 1.981]] e na Declaração do Rio de Janeiro de 1.992 (Princípio nº 15);
 
 Considerando a [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente – CONAMA nº 237, de 19 de dezembro de 1.997]], que dispõe sobre a revisão e complementação dos procedimentos e critérios utilizados para o licenciamento ambiental;
 
@@ -184,6 +184,6 @@ O texto foi mantido como publicado. Os pontos abaixo são do original, não erro
 - [[#art12_cpt|Art. 12]]: o Decreto Federal 6.514 aparece como "de 06 de julho de 2008" (é de 22/07/2008; o mesmo erro está nas INs IAT [[instrucao-normativa-iat-9-2026#art11_cpt|09/2026]] e [[instrucao-normativa-iat-65-2025#art84_cpt|65/2025]]); o link aponta para `decreto-federal-6514-2008`. "Leis Federais n.º 6.938 ... n.º 9.605" e "Lei Federal n. 6.938".
 - [[#art14_cpt|Art. 14]]: "ficando revogada demais disposições em contrário" (sem artigo, concordância no singular).
 - Assinatura: "Diretor–Presidente" com travessão.
-- Anexo I (não transcrito, tipo 1): o modelo pede "(inserir finalidade da atividade conforme Art. 5º)".
+- Anexo I (não transcrito, tipo 1): o modelo pede "(inserir finalidade da atividade conforme [[#art5|Art. 5º]])".
 
 Correções de extração: o caput do art. 1º e o do art. 13, justificados com espaçamento largo, saem no `pdftotext` com uma palavra por linha; foram reunidos. Conferido por `difflib` contra o `pdftotext`: além dos rótulos, IDs, tags e links, a única diferença é a numeração "VI –" do art. 9º, IV, que ficou no rótulo. As hifenizações de fim de linha foram conferidas no `pdftotext -layout` (nenhuma).
