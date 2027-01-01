@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Edição de tags da base</title>
+<meta name="claude:search" content="Editor da lista de tags de uma base de normas ambientais: busca e filtra as tags, mostra em que documentos cada uma aparece e monta um pedido para excluir, mesclar, renomear ou mudar tags de grupo, pronto para copiar. Lista densa com bandeja fixa no rodapé.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -19,6 +20,8 @@
   --perigo-fundo: #fbeceb;
   --mescla: #1f5f9e;
   --mescla-fundo: #e8f0fa;
+  --nome: #8a5300;
+  --nome-fundo: #fbf1e0;
   --fonte: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
   color-scheme: light;
@@ -26,12 +29,12 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --fundo: #121715; --papel: #1a211e; --tinta: #e3ebe7; --suave: #95a59e; --linha: #2c3632;
-    --acento: #5fbf98; --perigo: #f2867e; --perigo-fundo: #3a1f1d; --mescla: #7fb3ea; --mescla-fundo: #1b2a3b; color-scheme: dark;
+    --acento: #5fbf98; --perigo: #f2867e; --perigo-fundo: #3a1f1d; --mescla: #7fb3ea; --mescla-fundo: #1b2a3b; --nome: #e5b062; --nome-fundo: #33291a; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --fundo: #121715; --papel: #1a211e; --tinta: #e3ebe7; --suave: #95a59e; --linha: #2c3632;
-  --acento: #5fbf98; --perigo: #f2867e; --perigo-fundo: #3a1f1d; --mescla: #7fb3ea; --mescla-fundo: #1b2a3b; color-scheme: dark;
+  --acento: #5fbf98; --perigo: #f2867e; --perigo-fundo: #3a1f1d; --mescla: #7fb3ea; --mescla-fundo: #1b2a3b; --nome: #e5b062; --nome-fundo: #33291a; color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
@@ -55,12 +58,15 @@ li.sel { box-shadow: inset 3px 0 0 var(--acento); }
 li.excluir { background: var(--perigo-fundo); }
 li.excluir .nome { color: var(--perigo); text-decoration: line-through; }
 li.mesclar { background: var(--mescla-fundo); }
+li.renomear { background: var(--nome-fundo); }
 .nome { font-family: var(--mono); font-size: 14px; overflow-wrap: anywhere; cursor: pointer; display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
 .estado { font-family: var(--fonte); font-size: 12px; font-weight: 500; border-radius: 4px; padding: 0 6px; }
 .estado.ex { color: var(--perigo); border: 1px solid var(--perigo); }
 .estado.me { color: var(--mescla); border: 1px solid var(--mescla); }
+.estado.re { color: var(--nome); border: 1px solid var(--nome); }
 .grupo { font-size: 12px; color: var(--suave); border: 1px solid var(--linha); border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
 .grupo.sem { border-style: dashed; }
+.grupo.muda { color: var(--acento); border: 1px solid var(--acento); font-weight: 500; white-space: normal; }
 button.uso { font: inherit; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--acento); background: none; border: 0; cursor: pointer; padding: 2px 4px; min-width: 64px; text-align: right; }
 button.uso:hover { text-decoration: underline; }
 input[type=checkbox], input[type=radio] { width: 18px; height: 18px; accent-color: var(--acento); margin: 0; }
@@ -80,9 +86,13 @@ input:disabled + label { opacity: .5; }
 .btn { font: inherit; font-weight: 500; border-radius: 6px; padding: 7px 14px; cursor: pointer; border: 1px solid var(--linha); background: var(--papel); color: var(--tinta); }
 .btn.ex { color: var(--perigo); border-color: var(--perigo); }
 .btn.me { color: var(--mescla); border-color: var(--mescla); }
+.btn.re { color: var(--nome); border-color: var(--nome); }
+.btn.gr { color: var(--acento); border-color: var(--acento); }
 .btn.forte { background: var(--acento); border-color: var(--acento); color: var(--papel); }
 .btn:disabled { opacity: .45; cursor: default; }
 .painel { border: 1px solid var(--mescla); background: var(--mescla-fundo); border-radius: 8px; padding: 10px; display: grid; gap: 8px; }
+.painel.re { border-color: var(--nome); background: var(--nome-fundo); }
+.painel.gr { border-color: var(--acento); background: var(--fundo); }
 .painel[hidden] { display: none; }
 .painel h2 { font-size: 14px; font-weight: 600; margin: 0; }
 .opcoes { display: grid; gap: 4px; max-height: 160px; overflow-y: auto; }
@@ -98,6 +108,8 @@ details.pedido summary strong { font-variant-numeric: tabular-nums; }
 .op { display: flex; gap: 6px; align-items: baseline; justify-content: space-between; border-left: 3px solid var(--linha); padding-left: 8px; }
 .op.ex { border-color: var(--perigo); }
 .op.me { border-color: var(--mescla); }
+.op.re { border-color: var(--nome); }
+.op.gr { border-color: var(--acento); }
 .op span { overflow-wrap: anywhere; }
 .op-acoes { display: flex; gap: 2px; flex: 0 0 auto; align-items: baseline; }
 .op button.mais { font: 12px var(--fonte); color: var(--mescla); border: 1px solid var(--mescla); border-radius: 4px; padding: 0 6px; }
@@ -116,7 +128,7 @@ textarea { width: 100%; font: 12.5px/1.4 var(--mono); color: var(--tinta); backg
 <header>
   <h1>Edição de tags da base</h1>
   <div class="sub">Tags temáticas do frontmatter de <code>base-legislacao-ambiental</code>, sem as de controle (#revogado, #redacao-alterada, #incluido, #anexo-pendente). Dados do commit <code id="commit"></code>.</div>
-  <div class="sub">Selecione tags e escolha <strong>Excluir</strong> ou <strong>Mesclar</strong>. Para pôr mais tags numa mescla que já está no pedido, selecione-as e toque em <strong>+ selecionadas</strong> ao lado dela (ou escolha a mescla no painel <strong>Mesclar…</strong>). Monte quantas operações quiser, depois toque em <strong>Copiar pedido</strong> e cole na conversa com o Claude: ele aplica tudo no frontmatter de normas, anexos e comentários, na taxonomia e no <code>tags.md</code>, regera o HTML e envia para o <code>main</code>.</div>
+  <div class="sub">Selecione tags e escolha <strong>Excluir</strong>, <strong>Mesclar</strong>, <strong>Renomear</strong> (uma por vez) ou <strong>Mudar grupo</strong>. A mesma tag pode ser renomeada e mudar de grupo. Para pôr mais tags numa mescla que já está no pedido, selecione-as e toque em <strong>+ selecionadas</strong> ao lado dela (ou escolha a mescla no painel <strong>Mesclar…</strong>). Monte quantas operações quiser, depois toque em <strong>Copiar pedido</strong> e cole na conversa com o Claude: ele aplica tudo no frontmatter de normas, anexos e comentários, na taxonomia e no <code>tags.md</code>, regera o HTML e envia para o <code>main</code>.</div>
 </header>
 <div class="filtros"><div class="in">
   <input type="search" id="busca" placeholder="Buscar tag, grupo ou norma…" autocomplete="off" aria-label="Buscar">
@@ -142,6 +154,8 @@ textarea { width: 100%; font: 12.5px/1.4 var(--mono); color: var(--tinta); backg
       <button class="btn" id="limpar" type="button">Limpar seleção</button>
       <button class="btn ex" id="bExcluir" type="button">Excluir</button>
       <button class="btn me" id="bMesclar" type="button">Mesclar…</button>
+      <button class="btn re" id="bRenomear" type="button" title="Selecione uma tag só">Renomear…</button>
+      <button class="btn gr" id="bGrupo" type="button">Mudar grupo…</button>
     </div>
   </div>
   <div class="chips" id="chips"></div>
@@ -159,8 +173,26 @@ textarea { width: 100%; font: 12.5px/1.4 var(--mono); color: var(--tinta); backg
       <button class="btn" type="button" id="cancelar">Cancelar</button>
     </div>
   </form>
+  <form class="painel re" id="painelNome" hidden>
+    <h2>Novo nome para <code id="nomeAtual"></code></h2>
+    <div class="novo"><input type="text" id="nomeNovo" placeholder="ex.: residuo-solido" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Novo nome da tag"></div>
+    <div class="erro" id="erroNome" role="alert"></div>
+    <div class="acoes">
+      <button class="btn re" type="submit">Incluir no pedido</button>
+      <button class="btn" type="button" data-fecha>Cancelar</button>
+    </div>
+  </form>
+  <form class="painel gr" id="painelGrupo" hidden>
+    <h2>Novo grupo para <span id="grupoAlvo"></span></h2>
+    <div class="novo"><select id="grupoNovo" aria-label="Novo grupo"></select></div>
+    <div class="erro" id="erroGrupo" role="alert"></div>
+    <div class="acoes">
+      <button class="btn gr" type="submit">Incluir no pedido</button>
+      <button class="btn" type="button" data-fecha>Cancelar</button>
+    </div>
+  </form>
   <details class="pedido" id="detPedido">
-    <summary>Pedido: <strong id="nEx">0</strong> exclusão(ões), <strong id="nMe">0</strong> mescla(s)</summary>
+    <summary>Pedido: <strong id="nEx">0</strong> exclusão(ões), <strong id="nMe">0</strong> mescla(s), <strong id="nRe">0</strong> renomeação(ões), <strong id="nGr">0</strong> mudança(s) de grupo</summary>
     <ul class="ops" id="ops"></ul>
   </details>
   <div class="acoes">
@@ -173,37 +205,46 @@ textarea { width: 100%; font: 12.5px/1.4 var(--mono); color: var(--tinta); backg
 <script>
 const DADOS = /*DADOS*/null;
 const $ = id => document.getElementById(id);
-const CHAVE = 'edicao-tags:' + DADOS.commit;
+const CHAVE = 'edicao-tags';
 const FORMATO = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const CONTROLE = new Set(['revogado', 'redacao-alterada', 'incluido', 'anexo-pendente']);
-let sel = new Set(), excl = new Set(), mesclas = [];
-try {
-  const s = JSON.parse(localStorage.getItem(CHAVE) || '{}');
-  excl = new Set(s.excl || []); mesclas = s.mesclas || [];
-} catch (e) {}
+let sel = new Set(), excl = new Set(), mesclas = [], renomes = new Map(), novosGrupos = new Map();
 const semAcento = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const tags = DADOS.tags.map(t => ({...t, busca: semAcento(t.tag + ' ' + t.grupo + ' ' + t.d.map(i => DADOS.docs[i][1]).join(' '))}));
 const porTag = new Map(tags.map(t => [t.tag, t]));
 const abertas = new Set();
+// Rascunho guardado neste navegador. O que já foi aplicado na base (tag que sumiu, grupo já trocado) sai sozinho.
+try {
+  const s = JSON.parse(localStorage.getItem(CHAVE) || localStorage.getItem('edicao-tags:c7b2939') || '{}');
+  excl = new Set((s.excl || []).filter(t => porTag.has(t)));
+  mesclas = (s.mesclas || []).map(m => ({...m, origens: m.origens.filter(t => porTag.has(t))})).filter(m => m.origens.length);
+  renomes = new Map((s.renomes || []).filter(([t, n]) => porTag.has(t) && !porTag.has(n)));
+  novosGrupos = new Map((s.grupos || []).filter(([t, g]) => porTag.has(t) && porTag.get(t).grupo !== g && DADOS.grupos.includes(g)));
+} catch (e) {}
 $('commit').textContent = DADOS.commit;
 
 const grupos = [...new Set(tags.map(t => t.grupo.split('/')[0] || ''))].sort();
 $('grupo').innerHTML = '<option value="">Todos os grupos</option>' +
   grupos.map(g => `<option value="${g || '-'}">${g ? g.replace('-', ' ') : 'Sem grupo'}</option>`).join('');
 
-function salvar() { try { localStorage.setItem(CHAVE, JSON.stringify({excl: [...excl], mesclas})); } catch (e) {} }
+function salvar() { try { localStorage.setItem(CHAVE, JSON.stringify({excl: [...excl], mesclas, renomes: [...renomes], grupos: [...novosGrupos]})); } catch (e) {} }
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
-// Estado de cada tag no pedido
+$('grupoNovo').innerHTML = '<option value="">Escolha o grupo…</option>' + DADOS.grupos.map(g => `<option value="${esc(g)}">${esc(g)}</option>`).join('');
+
+// Estado de cada tag no pedido; `trava` impede outra operação. Mudança de grupo aparece à parte, no rótulo do grupo.
 function estado(t) {
-  if (excl.has(t)) return {c: 'excluir', txt: 'excluir', k: 'ex'};
+  if (excl.has(t)) return {c: 'excluir', txt: 'excluir', k: 'ex', trava: true};
   for (const m of mesclas) {
-    if (m.origens.includes(t)) return {c: 'mesclar', txt: '→ #' + m.destino, k: 'me'};
-    if (m.destino === t) return {c: 'mesclar', txt: 'recebe mescla', k: 'me'};
+    if (m.origens.includes(t)) return {c: 'mesclar', txt: '→ #' + m.destino, k: 'me', trava: true};
+    if (m.destino === t) return {c: 'mesclar', txt: 'recebe mescla', k: 'me', trava: true};
   }
+  if (renomes.has(t)) return {c: 'renomear', txt: 'novo nome: #' + renomes.get(t), k: 're'};
   return null;
 }
-const noPedido = t => !!estado(t);
+const noPedido = t => !!estado(t) || novosGrupos.has(t);
+// Tag que vai sumir (excluída ou mesclada em outra) perde a renomeação e a mudança de grupo
+const soltar = t => { renomes.delete(t); novosGrupos.delete(t); };
 
 function visiveis() {
   const q = semAcento($('busca').value).trim();
@@ -217,11 +258,11 @@ function visiveis() {
 }
 
 function linha(t) {
-  const e = estado(t.tag), id = 'c-' + t.tag, n = t.d.length;
+  const e = estado(t.tag), id = 'c-' + t.tag, n = t.d.length, g = novosGrupos.get(t.tag);
   let h = `<li class="tag${sel.has(t.tag) ? ' sel' : ''}${e ? ' ' + e.c : ''}" data-tag="${t.tag}"><div class="linha">
-    <input type="checkbox" id="${id}" ${sel.has(t.tag) ? 'checked' : ''} ${e ? 'disabled' : ''} aria-label="Selecionar #${t.tag}">
+    <input type="checkbox" id="${id}" ${sel.has(t.tag) ? 'checked' : ''} ${e && e.trava ? 'disabled' : ''} aria-label="Selecionar #${t.tag}">
     <label class="nome" for="${id}">#${t.tag}${e ? ` <span class="estado ${e.k}">${esc(e.txt)}</span>` : ''}</label>
-    <span class="grupo${t.grupo ? '' : ' sem'}">${t.grupo ? esc(t.grupo) : 'sem grupo'}</span>
+    <span class="grupo${g ? ' muda' : t.grupo ? '' : ' sem'}">${esc(t.grupo || 'sem grupo')}${g ? ' → ' + esc(g) : ''}</span>
     <button class="uso" type="button" aria-expanded="${abertas.has(t.tag)}">${n} ${n === 1 ? 'doc.' : 'docs.'}</button>
   </div>`;
   if (abertas.has(t.tag)) h += '<ul class="docs">' + t.d.map(i => `<li>${esc(DADOS.docs[i][1])}</li>`).join('') + '</ul>';
@@ -235,6 +276,12 @@ function desenhar() {
   bandeja();
 }
 
+function porGrupo() {
+  const r = new Map();
+  for (const [t, g] of [...novosGrupos].sort()) r.set(g, (r.get(g) || []).concat(t));
+  return [...r].sort();
+}
+
 function textoPedido() {
   const L = ['Pedido de edição de tags da base:'], C = [];
   if (excl.size) {
@@ -246,6 +293,14 @@ function textoPedido() {
     L.push(`Mesclar: ${m.origens.map(t => '#' + t).join(', ')} → #${m.destino}`);
     C.push(`python scripts/excluir_tags.py --aplicar --mesclar ${m.destino} ${m.origens.join(' ')}`);
   }
+  for (const [t, n] of [...renomes].sort()) {
+    L.push(`Renomear: #${t} → #${n}`);
+    C.push(`python scripts/excluir_tags.py --aplicar --renomear ${t} ${n}`);
+  }
+  for (const [g, ts] of porGrupo()) {
+    L.push(`Mudar para o grupo ${g}: ${ts.map(t => '#' + t).join(', ')}`);
+    C.push(`python scripts/excluir_tags.py --aplicar --grupo ${g} ${ts.map(t => renomes.get(t) || t).join(' ')}`);
+  }
   return L.concat('', C).join('\n');
 }
 
@@ -254,17 +309,40 @@ function bandeja() {
   $('nsel').textContent = s.length;
   $('chips').innerHTML = s.map(t => `<span class="chip">#${t}<button type="button" data-tira="${t}" aria-label="Tirar #${t} da seleção">×</button></span>`).join('');
   $('limpar').disabled = $('bExcluir').disabled = !s.length;
-  $('bMesclar').disabled = s.length < 1;
+  $('bMesclar').disabled = $('bGrupo').disabled = !s.length;
+  $('bRenomear').disabled = s.length !== 1;
   $('nEx').textContent = excl.size; $('nMe').textContent = mesclas.length;
+  $('nRe').textContent = renomes.size; $('nGr').textContent = novosGrupos.size;
   const ops = [...excl].sort().map(t => `<li class="op ex"><span>excluir #${t}</span><button type="button" data-desfaz-ex="${t}" aria-label="Desfazer exclusão de #${t}">×</button></li>`)
-    .concat(mesclas.map((m, i) => `<li class="op me"><span>${m.origens.map(t => '#' + t).join(', ')} → #${m.destino}</span><span class="op-acoes"><button type="button" class="mais" data-junta="${i}" ${sel.size ? '' : 'disabled'} title="Adicionar as tags selecionadas a esta mescla">+ selecionadas</button><button type="button" data-desfaz-me="${i}" aria-label="Desfazer mescla em #${m.destino}">×</button></span></li>`));
+    .concat(mesclas.map((m, i) => `<li class="op me"><span>${m.origens.map(t => '#' + t).join(', ')} → #${m.destino}</span><span class="op-acoes"><button type="button" class="mais" data-junta="${i}" ${sel.size ? '' : 'disabled'} title="Adicionar as tags selecionadas a esta mescla">+ selecionadas</button><button type="button" data-desfaz-me="${i}" aria-label="Desfazer mescla em #${m.destino}">×</button></span></li>`))
+    .concat([...renomes].sort().map(([t, n]) => `<li class="op re"><span>renomear #${t} → #${esc(n)}</span><button type="button" data-desfaz-re="${t}" aria-label="Desfazer renomeação de #${t}">×</button></li>`))
+    .concat([...novosGrupos].sort().map(([t, g]) => `<li class="op gr"><span>grupo de #${t}: ${esc(porTag.get(t).grupo || 'sem grupo')} → ${esc(g)}</span><button type="button" data-desfaz-gr="${t}" aria-label="Desfazer mudança de grupo de #${t}">×</button></li>`));
   $('ops').innerHTML = ops.join('') || '<li class="op">Nada no pedido ainda.</li>';
-  const vazio = !excl.size && !mesclas.length;
+  const vazio = !excl.size && !mesclas.length && !renomes.size && !novosGrupos.size;
   $('copiar').disabled = $('zerar').disabled = vazio;
   $('pedido').value = vazio ? '' : textoPedido();
 }
 
+const fechar = () => { $('painel').hidden = $('painelNome').hidden = $('painelGrupo').hidden = true; };
+function avisar(txt, ms = 3000) { $('aviso').textContent = txt; clearTimeout(avisar.t); avisar.t = setTimeout(() => { $('aviso').textContent = ''; }, ms); }
+function concluir(txt) { sel.clear(); fechar(); salvar(); desenhar(); if (txt) avisar(txt); }
+
+function abrirNome() {
+  const t = [...sel][0];
+  fechar();
+  $('nomeAtual').textContent = '#' + t; $('nomeNovo').value = renomes.get(t) || t; $('erroNome').textContent = '';
+  $('painelNome').hidden = false; $('nomeNovo').focus(); $('nomeNovo').select();
+}
+function abrirGrupo() {
+  const s = [...sel], atuais = new Set(s.map(t => novosGrupos.get(t) || porTag.get(t).grupo));
+  fechar();
+  $('grupoAlvo').textContent = s.length === 1 ? '#' + s[0] : s.length + ' tags';
+  $('grupoNovo').value = atuais.size === 1 ? [...atuais][0] : ''; $('erroGrupo').textContent = '';
+  $('painelGrupo').hidden = false; $('grupoNovo').focus();
+}
+
 function abrirMescla() {
+  fechar();
   const s = [...sel].sort((a, b) => porTag.get(b).d.length - porTag.get(a).d.length);
   $('opcoes').innerHTML = s.map((t, i) => `<label><input type="radio" name="destino" value="${t}" ${i === 0 ? 'checked' : ''}> #${t} <small>${porTag.get(t).d.length} docs.</small></label>`).join('')
     + mesclas.map(m => `<label><input type="radio" name="destino" value="${m.destino}"> #${m.destino} <small>mescla já no pedido (${m.origens.map(o => '#' + o).join(', ')})</small></label>`).join('');
@@ -278,6 +356,7 @@ $('lista').addEventListener('change', e => {
   const t = li.dataset.tag;
   e.target.checked ? sel.add(t) : sel.delete(t);
   li.classList.toggle('sel', e.target.checked);
+  fechar();
   bandeja();
 });
 $('lista').addEventListener('click', e => {
@@ -288,28 +367,53 @@ $('lista').addEventListener('click', e => {
 });
 $('chips').addEventListener('click', e => {
   const t = e.target.dataset.tira; if (!t) return;
-  sel.delete(t); desenhar();
+  sel.delete(t); fechar(); desenhar();
 });
 $('ops').addEventListener('click', e => {
-  const x = e.target.dataset.desfazEx, m = e.target.dataset.desfazMe, j = e.target.dataset.junta;
+  const x = e.target.dataset.desfazEx, m = e.target.dataset.desfazMe, j = e.target.dataset.junta, r = e.target.dataset.desfazRe, g = e.target.dataset.desfazGr;
   if (j !== undefined) {
     const alvo = mesclas[+j], novas = [...sel].filter(t => t !== alvo.destino);
     if (!novas.length) return;
     alvo.origens = [...new Set(alvo.origens.concat(novas))].sort();
-    sel.clear(); $('painel').hidden = true; salvar(); desenhar();
-    $('aviso').textContent = `${novas.length} tag(s) adicionada(s) à mescla em #${alvo.destino}.`;
-    setTimeout(() => { $('aviso').textContent = ''; }, 3000);
+    novas.forEach(soltar);
+    concluir(`${novas.length} tag(s) adicionada(s) à mescla em #${alvo.destino}.`);
     return;
   }
   if (x) excl.delete(x);
   else if (m !== undefined) mesclas.splice(+m, 1);
+  else if (r) renomes.delete(r);
+  else if (g) novosGrupos.delete(g);
   else return;
   salvar(); desenhar();
 });
-$('limpar').addEventListener('click', () => { sel.clear(); $('painel').hidden = true; desenhar(); });
-$('bExcluir').addEventListener('click', () => { sel.forEach(t => excl.add(t)); sel.clear(); $('painel').hidden = true; salvar(); desenhar(); });
+$('limpar').addEventListener('click', () => { sel.clear(); fechar(); desenhar(); });
+$('bExcluir').addEventListener('click', () => { sel.forEach(t => { soltar(t); excl.add(t); }); concluir(); });
 $('bMesclar').addEventListener('click', abrirMescla);
-$('cancelar').addEventListener('click', () => { $('painel').hidden = true; });
+$('bRenomear').addEventListener('click', abrirNome);
+$('bGrupo').addEventListener('click', abrirGrupo);
+$('cancelar').addEventListener('click', fechar);
+document.querySelectorAll('[data-fecha]').forEach(b => b.addEventListener('click', fechar));
+$('painelNome').addEventListener('submit', e => {
+  e.preventDefault();
+  const t = [...sel][0], n = $('nomeNovo').value.trim().replace(/^#/, '');
+  let erro = '';
+  if (!n || n === t) erro = 'Digite um nome diferente do atual.';
+  else if (!FORMATO.test(n)) erro = 'Use minúsculas, sem acento, com hífen entre as palavras (ex.: residuo-solido).';
+  else if (CONTROLE.has(n)) erro = 'Esse nome é de uma tag de controle.';
+  else if (porTag.has(n)) erro = `#${n} já existe. Para juntar as duas, use Mesclar.`;
+  else if (mesclas.some(m => m.destino === n) || [...renomes].some(([o, x]) => o !== t && x === n)) erro = `#${n} já é o nome novo de outra operação do pedido.`;
+  if (erro) { $('erroNome').textContent = erro; return; }
+  renomes.set(t, n);
+  concluir(`#${t} vai passar a #${n}.`);
+});
+$('painelGrupo').addEventListener('submit', e => {
+  e.preventDefault();
+  const g = $('grupoNovo').value;
+  if (!g) { $('erroGrupo').textContent = 'Escolha o grupo.'; return; }
+  let n = 0;
+  sel.forEach(t => { if (porTag.get(t).grupo === g) novosGrupos.delete(t); else { novosGrupos.set(t, g); n++; } });
+  concluir(n ? `${n} tag(s) vão para ${g}.` : `Nada a mudar: já estão em ${g}.`);
+});
 $('novoNome').addEventListener('focus', () => { $('d-novo').checked = true; });
 $('painel').addEventListener('submit', e => {
   e.preventDefault();
@@ -321,25 +425,28 @@ $('painel').addEventListener('submit', e => {
   if (!destino) erro = 'Escolha a tag que vai ficar ou digite um nome novo.';
   else if (!FORMATO.test(destino)) erro = 'Use minúsculas, sem acento, com hífen entre as palavras (ex.: residuo-solido).';
   else if (CONTROLE.has(destino)) erro = 'Tags de controle não podem receber mescla.';
+  else if (renomes.has(destino) || [...renomes.values()].includes(destino)) erro = `#${destino} está numa renomeação do pedido. Desfaça a renomeação antes de mesclar nela.`;
   else if (mesclas.some(m => m.origens.includes(destino))) erro = `#${destino} já vai ser mesclada em outra tag neste pedido.`;
   else if (!origens.length) erro = 'Selecione ao menos uma tag diferente da tag que vai ficar.';
-  else if (porTag.has(destino) && !sel.has(destino) && noPedido(destino) && !mesclas.some(m => m.destino === destino)) erro = `#${destino} já está em outra operação do pedido.`;
+  else if (porTag.has(destino) && !sel.has(destino) && estado(destino) && !mesclas.some(m => m.destino === destino)) erro = `#${destino} já está em outra operação do pedido.`;
   if (erro) { $('erro').textContent = erro; return; }
   const junta = mesclas.find(m => m.destino === destino);
   if (junta) junta.origens = [...new Set(junta.origens.concat(origens))].sort();
   else mesclas.push({destino, origens});
-  sel.clear(); $('painel').hidden = true; salvar(); desenhar();
-  $('aviso').textContent = `Mescla em #${destino} incluída no pedido.`;
-  setTimeout(() => { $('aviso').textContent = ''; }, 3000);
+  origens.forEach(soltar);
+  concluir(`Mescla em #${destino} incluída no pedido.`);
 });
-$('zerar').addEventListener('click', () => { excl.clear(); mesclas = []; salvar(); desenhar(); });
+$('zerar').addEventListener('click', () => { excl.clear(); mesclas = []; renomes.clear(); novosGrupos.clear(); salvar(); desenhar(); });
 $('copiar').addEventListener('click', async () => {
-  try { await navigator.clipboard.writeText($('pedido').value); $('aviso').textContent = 'Pedido copiado. Cole na conversa com o Claude.'; }
-  catch (e) { $('pedido').hidden = false; $('pedido').select(); $('aviso').textContent = 'Não consegui copiar: o texto está selecionado, copie manualmente.'; }
-  setTimeout(() => { $('aviso').textContent = ''; }, 5000);
+  try { await navigator.clipboard.writeText($('pedido').value); avisar('Pedido copiado. Cole na conversa com o Claude.', 5000); }
+  catch (e) { $('pedido').hidden = false; $('pedido').select(); avisar('Não consegui copiar: o texto está selecionado, copie manualmente.', 5000); }
 });
 ['busca', 'grupo', 'ordem', 'mostrar'].forEach(id => $(id).addEventListener('input', desenhar));
+new ResizeObserver(() => { document.body.style.paddingBottom = document.querySelector('.bandeja').offsetHeight + 16 + 'px'; }).observe(document.querySelector('.bandeja'));
 desenhar();
+// Nova versão publicada com a página aberta: a seleção volta (o pedido já fica no navegador)
+window.claude?.hot?.snapshot(() => ({sel: [...sel]}));
+window.claude?.hot?.ready?.(d => { (d?.sel || []).forEach(t => { if (porTag.has(t) && !estado(t)?.trava) sel.add(t); }); desenhar(); });
 </script>
 </body>
 </html>
