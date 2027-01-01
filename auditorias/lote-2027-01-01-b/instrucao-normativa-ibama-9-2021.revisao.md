@@ -1,4 +1,4 @@
-# IN Ibama 9/2021 — conferência da publicação
+# IN Ibama 9/2021 — revisão da transcrição
 
 Linha 265 da planilha. Assinatura em 20/07/2021. Publicação no DOU nº 138, de 23/07/2021, Seção 1, páginas 83–84. O art. 28 fixa a entrada em vigor em 02/08/2021.
 
@@ -10,4 +10,20 @@ As imagens confirmam o início da IN 9 na coluna direita da p. 83 e seu término
 
 Classificação mista, pelos comandos próprios sobre coleta, destinação, controle e declarações de pneumáticos (por exemplo, arts. 2º, 5º, 6º e 17), além da revogação expressa no art. 27. A referência revogada é a IN nº 1, de 18/03/2010. A fila usa `instrucao-normativa-ibama-1-2010` para uma instrução de 14/09/2010 referente à SEMACE. A divergência de datas impede aplicar a revogação ao registro da fila sem resolver a identidade. A IN 9 disciplina procedimentos de cumprimento da Resolução CONAMA 416/2009, que já está na base.
 
-O título da linha 265 confere, mas a ementa e o link nela repetem os da IN 8/2021. O manifesto aponta para o PDF correto. A transcrição em Markdown e sua revisão integral estão pendentes. Falta acesso a `@norma-para-markdown` e `$revisar-norma-markdown`. A pesquisa inicial não localizou retificação, mas precisa ser concluída no fluxo de revisão.
+## Correções feitas
+
+| # | Onde | Problema | Causa | Evidência | Correção |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Topo | Primeira linha do preâmbulo anexada à epígrafe | `estruturar.py` | DOU, p. 83, coluna direita | Epígrafe e preâmbulo separados |
+| 2 | Art. 8º | Fórmula colada ao caput e últimas definições na mesma linha | `estruturar.py` | DOU, p. 83, coluna direita e p. 84, coluna esquerda | Isoladas a fórmula e as quatro definições na ordem da publicação |
+
+## Erros ou particularidades do original mantidos
+
+- O ponto grafado em “Art. 9º.” foi preservado com o ID `art9`. A remissão do art. 21 à meta descrita no art. 9º foi preservada. O cálculo aparece no art. 8º.
+
+## Resultado da revisão
+
+- `corrigir.py` aplicou duas trocas exatas. O cotejo integral dos tokens do recorte da matéria contra o Markdown limpo registrou 2.060 tokens idênticos. A fórmula foi conferida nas pp. 83–84, inclusive o ponto decimal de `0.70` e a ordem dos pesos a, b, c e d.
+- Ementa de referência no art. 1º. Não há súmula separada no DOU. O preâmbulo com os fundamentos legais e o processo foi mantido por inteiro. Corrigidos no manifesto a referência de origem e o assunto da linha 265.
+- A IN revogada pelo art. 27 permanece fora do acervo. Seu número não autoriza atualizar o registro da fila identificado com outra data. Incluída relação recíproca na Resolução CONAMA 416/2009.
+- Uso `norma`, com âmbito de pneus inservíveis, fabricação e importação de pneus. O normalizador confirmou as seis tags como existentes.
