@@ -28,27 +28,25 @@ fonte: "PDF IN 23 2026.pdf fornecido por Leo, 81 páginas, eProtocolo 23.757.475
 
 **Preâmbulo** {#preambulo} O Diretor–Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-13433-2026|Decreto Estadual nº 13.433]], de 23 de abril de 2026, no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066]], de 27 de julho 1992, [[lei-estadual-20070-2019|Lei Estadual nº 20.070]], de 18 de dezembro de 2019, [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813]], de 09 de janeiro de 2020 e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977]], de 16 de agosto de 2022;
 
-Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado no Princípio nº 15, da Declaração do Rio de Janeiro de 1992, bem como no artigo 2º, incisos I, IV e IX, da [[lei-federal-6938-1981#art2|Lei Federal nº 6.938]], de 31 de agosto de 1981, que institui a Política Nacional do Meio Ambiente;
+**Considerando 1** {#preambulo_cons1} Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado no Princípio nº 15, da Declaração do Rio de Janeiro de 1992, bem como no artigo 2º, incisos I, IV e IX, da [[lei-federal-6938-1981#art2|Lei Federal nº 6.938]], de 31 de agosto de 1981, que institui a Política Nacional do Meio Ambiente;
 
-Considerando o disposto na [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente – CONAMA, sob nº 237, de 19 de dezembro de 1997]], que dispõe sobre a revisão e complementação dos procedimentos e critérios utilizados para o licenciamento ambiental;
+**Considerando 2** {#preambulo_cons2} Considerando o disposto na [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente – CONAMA, sob nº 237, de 19 de dezembro de 1997]], que dispõe sobre a revisão e complementação dos procedimentos e critérios utilizados para o licenciamento ambiental;
 
-Considerando o § 2º do art. 3º da [[lei-estadual-19857-2019|Lei 19.857]] de 29 de maio de 2019, que institui o Programa de Integridade e Compliance da Administração Pública Estadual, cujos mecanismos visam proteger o órgão e a entidade, bem como impor aos agentes públicos e políticos o compromisso com a ética, o respeito, a integridade e a eficiência na prestação do serviço público;
+**Considerando 3** {#preambulo_cons3} Considerando o § 2º do art. 3º da [[lei-estadual-19857-2019|Lei 19.857]] de 29 de maio de 2019, que institui o Programa de Integridade e Compliance da Administração Pública Estadual, cujos mecanismos visam proteger o órgão e a entidade, bem como impor aos agentes públicos e políticos o compromisso com a ética, o respeito, a integridade e a eficiência na prestação do serviço público;
 
-Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252]], de 12 de dezembro de 2024, que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
+**Considerando 4** {#preambulo_cons4} Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252]], de 12 de dezembro de 2024, que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
 
-Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9541]] de 10 de abril de 2025, que regulamenta a [[lei-estadual-22252-2024|Lei Estadual nº 22.252]], de 12 de dezembro de 2024, que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná.
+**Considerando 5** {#preambulo_cons5} Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9541]] de 10 de abril de 2025, que regulamenta a [[lei-estadual-22252-2024|Lei Estadual nº 22.252]], de 12 de dezembro de 2024, que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná.
 
 RESOLVE
 
 ###### Art. 1º {#art1}
-
 
 **Art. 1º, caput** {#art1_cpt} Estabelecer requisitos, critérios, diretrizes e procedimentos para o Licenciamento Ambiental de empreendimentos de bovinocultura confinada e semiconfinada de leite e de bovinocultura confinada de corte, com aproveitamento econômico.
 
 ## CAPÍTULO I DOS EMPREENDIMENTOS DE BOVINOCULTURA {#cap1}
 
 ###### Art. 2º {#art2}
-
 
 **Art. 2º, caput** {#art2_cpt} Para fins desta Instrução Normativa, os empreendimentos de bovinocultura serão classificados de acordo com a tipologia, sistema de criação e porte:
 
@@ -72,7 +70,6 @@ RESOLVE
 
 ###### Art. 3º {#art3}
 
-
 **Art. 3º, caput** {#art3_cpt} Esta Instrução Normativa não se aplica aos empreendimentos de bovinocultura de subsistência cujo número de animais não ultrapasse 2 (dois) bovinos, os quais são isentos de licenciamento ambiental.
 
 **Art. 3º, parágrafo único** {#art3_par1u} Para fins de enquadramento do empreendimento, não serão computadas as progênies dos animais durante a fase de aleitamento, até o desmame, permanecendo estas isentas de licenciamento ambiental durante referido período.
@@ -80,7 +77,6 @@ RESOLVE
 ## CAPÍTULO II DAS DEFINIÇÕES {#cap2}
 
 ###### Art. 4º {#art4}
-
 
 **Art. 4º, caput** {#art4_cpt} Para fins desta Instrução Normativa consideram–se as seguintes definições:
 
@@ -120,7 +116,6 @@ RESOLVE
 
 ###### Art. 5º {#art5}
 
-
 **Art. 5º, caput** {#art5_cpt} O órgão licenciador competente, no exercício de sua competência de controle ambiental, expedirá, para fins de licenciamento ambiental de empreendimentos de bovinocultura os seguintes atos administrativos:
 
 - **Art. 5º, caput, inciso I** {#art5_cpt_inc1} Declaração de Dispensa de Licenciamento Ambiental – DLAM: concedida de forma automática para os empreendimentos e/ou atividades que são dispensados do licenciamento por parte do órgão licenciador competente em função de seu baixo potencial poluidor/degradador –nível I, conforme os critérios estabelecidos em normativas específicas, sem prejuízo ao Licenciamento Ambiental Municipal;
@@ -159,7 +154,6 @@ RESOLVE
 
 ###### Art. 6º {#art6}
 
-
 **Art. 6º, caput** {#art6_cpt} Para fins desta Instrução Normativa constituem modalidades de licenciamento ambiental:
 
 - **Art. 6º, caput, inciso I** {#art6_cpt_inc1} Licenciamento Ambiental Trifásico: licenciamento no qual a Licença Prévia – LP, a Licença de Instalação – LI e a Licença de Operação – LO do empreendimento e/ou atividade são concedidas em etapas sucessivas;
@@ -190,33 +184,27 @@ RESOLVE
 
 ###### Art. 7º {#art7}
 
-
 **Art. 7º, caput** {#art7_cpt} Para os efeitos desta Instrução Normativa, o porte de empreendimentos de bovinocultura é definido pelo sistema de criação e pelo número de animais em lactação de acordo com as tabelas constantes do [[#anexo1|ANEXO I]].
 
 ### Seção III Do Enquadramento
 
 ###### Art. 8º {#art8}
 
-
 **Art. 8º, caput** {#art8_cpt} Para a concessão do licenciamento ambiental de empreendimentos de bovinocultura, devem ser considerados os critérios de licenciamento estabelecidos nas tabelas constantes no [[#anexo1|ANEXO I]].
 
 ###### Art. 9º {#art9}
-
 
 **Art. 9º, caput** {#art9_cpt} Ficam dispensadas de Licenciamento Ambiental as atividades de bovinocultura de corte e de recria de novilhas em sistemas extensivo e semiconfinado, sujeitas à solicitação de Declaração de Dispensa de Licenciamento Ambiental – DLAM.
 
 ###### Art. 10 {#art10}
 
-
 **Art. 10, caput** {#art10_cpt} Ficam passíveis de Dispensa de Licenciamento Ambiental os portes estabelecidos nas tabelas constantes do [[#anexo1|ANEXO I]], que atendam aos critérios estabelecidos no [[decreto-estadual-9541-2025|Decreto Estadual n° 9.541]], de 10 de abril de 2025.
 
 ###### Art. 11 {#art11}
 
-
 **Art. 11, caput** {#art11_cpt} Ficam passíveis de Licenciamento Ambiental por Adesão e Compromisso, os portes estabelecidos nas tabelas constantes do [[#anexo1|ANEXO I]] desde que atendidos os critérios estabelecidos no [[decreto-estadual-9541-2025|Decreto Estadual n° 9.541]], de 10 de abril de 2025.
 
 ###### Art. 12 {#art12}
-
 
 **Art. 12, caput** {#art12_cpt} Havendo qualquer alteração nas características do porte nos empreendimentos e/ou atividades que implique na mudança da modalidade de licenciamento, deverá ser requerido novo procedimento de licenciamento ambiental pelo empreendedor.
 
@@ -225,7 +213,6 @@ RESOLVE
 ### Seção I Da Declaração de Dispensa de Licenciamento Ambiental – DLAM
 
 ###### Art. 13 {#art13}
-
 
 **Art. 13, caput** {#art13_cpt} Os requerimentos para Declaração de Dispensa de Licenciamento Ambiental –DLAM, devem ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -275,18 +262,15 @@ RESOLVE
 
 ###### Art. 14 {#art14}
 
-
 **Art. 14, caput** {#art14_cpt} Deverá ser solicitada à respectiva Licença Ambiental para qualquer alteração nas características do porte do empreendimento.
 
 ###### Art. 15 {#art15}
-
 
 **Art. 15, caput** {#art15_cpt} A Dispensa do Licenciamento Ambiental – DLAM não exime das exigências legais quanto à preservação do meio ambiente
 
 ### Seção I Da Licença Ambiental por Adesão e Compromisso – LAC
 
 ###### Art. 16 {#art16}
-
 
 **Art. 16, caput** {#art16_cpt} A Licença Ambiental por Adesão e Compromisso – LAC, deverá ser requerida por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -345,7 +329,6 @@ RESOLVE
 ### Seção II Da Licença Ambiental Simplificada – LAS
 
 ###### Art. 17 {#art17}
-
 
 **Art. 17, caput** {#art17_cpt} Os requerimentos para Licença Ambiental Simplificada – LAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -419,7 +402,6 @@ RESOLVE
 
 ###### Art. 18 {#art18}
 
-
 **Art. 18, caput** {#art18_cpt} A operação do empreendimento está condicionada a apresentação dos seguintes documentos:
 
 - **Art. 18, caput, inciso I** {#art18_cpt_inc1} laudo de conclusão de obra, acompanhado de registro fotográfico, elaborado por profissional com a devida Anotação de Responsabilidade Técnica - ART;
@@ -427,7 +409,6 @@ RESOLVE
 - **Art. 18, caput, inciso II** {#art18_cpt_inc2} portaria(s) de Outorga de Direito e/ou Declaração(ões) de Uso Independente ou Declaração(ões) de Uso Insignificante de Outorga, em se tratando de empreendimento que necessite de uso de recursos hídricos, superficiais ou subterrâneos (captação, lançamento ou derivação e/ou intervenções de obras).
 
 ###### Art. 19 {#art19}
-
 
 **Art. 19, caput** {#art19_cpt} Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.
 
@@ -437,7 +418,6 @@ RESOLVE
 
 ###### Art. 20 {#art20}
 
-
 **Art. 20, caput** {#art20_cpt} Os empreendimentos definidos no [[#cap4|CAPÍTULO IV]] dessa Instrução, que necessitam de Licenças Prévia, de Instalação e de Operação, deverão requerê-las sucessivamente.
 
 **Art. 20, parágrafo único** {#art20_par1u} Este procedimento se aplica a novos empreendimentos.
@@ -445,7 +425,6 @@ RESOLVE
 #### Subseção I Da Licença Prévia – LP
 
 ###### Art. 21 {#art21}
-
 
 **Art. 21, caput** {#art21_cpt} Os requerimentos para Licença Prévia – LP, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -511,18 +490,15 @@ RESOLVE
 
 ###### Art. 22 {#art22}
 
-
 **Art. 22, caput** {#art22_cpt} Nos procedimentos de Licença Prévia – LP, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando análise integrada do licenciamento.
 
 ###### Art. 23 {#art23}
-
 
 **Art. 23, caput** {#art23_cpt} A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.
 
 #### Subseção II Da Licença de Instalação – LI
 
 ###### Art. 24 {#art24}
-
 
 **Art. 24, caput** {#art24_cpt} Os requerimentos para Licença de Instalação – LI, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -548,7 +524,6 @@ RESOLVE
 
 ###### Art. 25 {#art25}
 
-
 **Art. 25, caput** {#art25_cpt} Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação – LI, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.
 
 **Art. 25, parágrafo único** {#art25_par1u} A LI contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental – AA referente à fauna.
@@ -556,7 +531,6 @@ RESOLVE
 #### Subseção III Da Licença de Operação – LO
 
 ###### Art. 26 {#art26}
-
 
 **Art. 26, caput** {#art26_cpt} Os requerimentos para Licença de Operação – LO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -589,7 +563,6 @@ RESOLVE
 ## CAPÍTULO VII DOS PRAZOS DE VALIDADE DAS LICENÇAS {#cap7}
 
 ###### Art. 27 {#art27}
-
 
 **Art. 27, caput** {#art27_cpt} O órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando–os no respectivo documento, levando em consideração os seguintes aspectos:
 
@@ -625,11 +598,9 @@ RESOLVE
 
 ###### Art. 28 {#art28}
 
-
 **Art. 28, caput** {#art28_cpt} A Renovação do Licenciamento Ambiental se aplica à Licença Ambiental por Adesão e Compromisso, à Licença Ambiental Simplificada e à Licença de Operação.
 
 ###### Art. 29 {#art29}
-
 
 **Art. 29, caput** {#art29_cpt} A Prorrogação do Licenciamento Ambiental se aplica à Licença Prévia, Licença Prévia de Ampliação, Licença de Instalação, Licença de Instalação de Ampliação e Licença de Instalação de Regularização desde que:
 
@@ -642,7 +613,6 @@ RESOLVE
 ### Seção I Da Renovação da Licença Ambiental por Adesão e Compromisso – RLAC
 
 ###### Art. 30 {#art30}
-
 
 **Art. 30, caput** {#art30_cpt} Os requerimentos para Renovação de Licença Ambiental por Adesão e Compromisso – RLAC deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -726,7 +696,6 @@ RESOLVE
 
 ###### Art. 31 {#art31}
 
-
 **Art. 31, caput** {#art31_cpt} Os requerimentos para Renovação da Licença Ambiental Simplificada – RLAS, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
 - **Art. 31, caput, inciso I** {#art31_cpt_inc1} cópia da Licença anterior;
@@ -784,7 +753,6 @@ RESOLVE
 ### Seção III Da Renovação da Licença de Operação – RLO
 
 ###### Art. 32 {#art32}
-
 
 **Art. 32, caput** {#art32_cpt} Os requerimentos para Renovação de Licença de Operação – RLO, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -844,18 +812,15 @@ RESOLVE
 
 ###### Art. 33 {#art33}
 
-
 **Art. 33, caput** {#art33_cpt} Para as ampliações e/ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença de Operação – LO ou de Licença Ambiental Simplificada – LAS e que acarretem em impactos ambientais na sua instalação e operação, bem como caracterizem aumento de potencial poluidor/degradador do meio ambiente, deve ser requerido o licenciamento específico, trifásico ou bifásico, para a parte ampliada ou alterada.
 
 **Art. 33, parágrafo único** {#art33_par1u} No caso de obras e/ou alterações que não acarretem em impactos ambientais na sua instalação e operação, tampouco aumento do potencial poluidor/degradador do meio ambiente, poderá ser requerida Autorização Ambiental.
 
 ###### Art. 34 {#art34}
 
-
 **Art. 34, caput** {#art34_cpt} As informações prestadas nos requerimentos de licenciamento de ampliação deverão contemplar o empreendimento em operação, bem como ampliação prevista.
 
 ###### Art. 35 {#art35}
-
 
 **Art. 35, caput** {#art35_cpt} Alterações nas áreas receptoras de dejetos líquidos já licenciadas anteriormente não caracterizam ampliação.
 
@@ -863,11 +828,9 @@ RESOLVE
 
 ###### Art. 36 {#art36}
 
-
 **Art. 36, caput** {#art36_cpt} A Licença Ambiental Simplificada de Ampliação – LASA aprova a localização e a concepção de ampliações ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença Ambiental Simplificada – LAS, somente nos casos em que a somatória do porte da estrutura existente acrescida da estrutura a ser licenciada não ultrapasse o limite estabelecido para a referida licença em normas específicas, caso contrário estará sujeito à Licença Prévia de Ampliação – LPA.
 
 ###### Art. 37 {#art37}
-
 
 **Art. 37, caput** {#art37_cpt} Os requerimentos para Licença Ambiental Simplificada de Ampliação – LASA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -949,7 +912,6 @@ RESOLVE
 
 ###### Art. 38 {#art38}
 
-
 **Art. 38, caput** {#art38_cpt} Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada de Ampliação - LASA somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.
 
 **Art. 38, parágrafo único** {#art38_par1u} A LASA contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental - AA referente à fauna.
@@ -958,11 +920,9 @@ RESOLVE
 
 ###### Art. 39 {#art39}
 
-
 **Art. 39, caput** {#art39_cpt} A Licença Prévia de Ampliação – LPA se aplica para empreendimentos e/ou atividades detentoras de Licença Ambiental Simplificada – LAS Licença de Operação – LO.
 
 ###### Art. 40 {#art40}
-
 
 **Art. 40, caput** {#art40_cpt} Os requerimentos para Licença Prévia de Ampliação – LPA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -1038,11 +998,9 @@ RESOLVE
 
 ###### Art. 41 {#art41}
 
-
 **Art. 41, caput** {#art41_cpt} Nos procedimentos de Licença Prévia de Ampliação - LPA, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando análise integrada do licenciamento.
 
 ###### Art. 42 {#art42}
-
 
 **Art. 42, caput** {#art42_cpt} A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.
 
@@ -1050,11 +1008,9 @@ RESOLVE
 
 ###### Art. 43 {#art43}
 
-
 **Art. 43, caput** {#art43_cpt} A Licença de Instalação de Ampliação – LIA se aplica exclusivamente para os empreendimentos e/ou atividades detentores de Licença Prévia de Ampliação – LPA.
 
 ###### Art. 44 {#art44}
-
 
 **Art. 44, caput** {#art44_cpt} Os requerimentos para Licença de Instalação de Ampliação – LIA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -1082,7 +1038,6 @@ RESOLVE
 
 ###### Art. 45 {#art45}
 
-
 **Art. 45, caput** {#art45_cpt} Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Ampliação - LIA, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.
 
 **Art. 45, parágrafo único** {#art45_par1u} A LIA contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental - AA referente à fauna.
@@ -1091,11 +1046,9 @@ RESOLVE
 
 ###### Art. 46 {#art46}
 
-
 **Art. 46, caput** {#art46_cpt} A Licença de Operação se aplica exclusivamente para os empreendimentos e/ou atividades detentores de Licença Prévia de Ampliação – LPA, no caso de licenciamento bifásico ou, de Licença de Instalação de Ampliação – LIA, no caso de licenciamento bifásico.
 
 ###### Art. 47 {#art47}
-
 
 **Art. 47, caput** {#art47_cpt} Os requerimentos para Licença de Operação de Ampliação – LOA, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -1133,11 +1086,9 @@ RESOLVE
 
 ###### Art. 48 {#art48}
 
-
 **Art. 48, caput** {#art48_cpt} Para melhorias em sistemas de tratamento, destinação final de animais mortos ou execução de obras diversas, deverá ser solicitada uma Autorização Ambiental específica, desde que não haja alteração no porte do empreendimento, diversificação da atividade, aumento do potencial poluidor ou qualquer mudança que implique na alteração da modalidade de licenciamento.
 
 ###### Art. 49 {#art49}
-
 
 **Art. 49, caput** {#art49_cpt} A Autorização Ambiental – AA, deverá ser requerida por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -1155,7 +1106,6 @@ RESOLVE
 
 ###### Art. 50 {#art50}
 
-
 **Art. 50, caput** {#art50_cpt} A Regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser requerida nos seguintes casos:
 
 - **Art. 50, caput, inciso I** {#art50_cpt_inc1} nunca obtiveram licenciamento;
@@ -1168,7 +1118,6 @@ RESOLVE
 
 ###### Art. 51 {#art51}
 
-
 **Art. 51, caput** {#art51_cpt} As licenças de regularização somente serão emitidas quando houver viabilidade locacional, técnica e jurídica do empreendimento e/ou atividade.
 
 - **Art. 51, caput, inciso I** {#art51_cpt_inc1} na hipótese de não haver viabilidade de regularização, deverá ser firmado Termo de Ajustamento e Conduta – TAC junto ao empreendedor, com o estabelecimento das condições de mudança de local e/ou encerramento das atividades, não eximindo a apuração da responsabilidade civil, criminal e administrativa.
@@ -1179,18 +1128,15 @@ RESOLVE
 
 ###### Art. 52 {#art52}
 
-
 **Art. 52, caput** {#art52_cpt} A Licença de Regularização estará condicionada à realização de vistoria por técnico habilitado.
 
 ###### Art. 53 {#art53}
-
 
 **Art. 53, caput** {#art53_cpt} O estudo ambiental e documentos complementares a serem apresentados serão definidos pelo IAT, com base na relação entre o potencial poluidor/degradador, o porte e a localização do empreendimento e/ou atividade.
 
 ### Seção I Da Licença Ambiental Simplificada de Regularização – LASR
 
 ###### Art. 54 {#art54}
-
 
 **Art. 54, caput** {#art54_cpt} Os requerimentos para Licença Ambiental Simplificada de Regularização – LASR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo.
 
@@ -1268,7 +1214,6 @@ RESOLVE
 
 ###### Art. 55 {#art55}
 
-
 **Art. 55, caput** {#art55_cpt} A Licença de Instalação de Regularização – LIR se aplica para os empreendimentos e/ou atividades sem a respectiva LI, mesmo que tenha obtido a LP, pois esta não autoriza início das obras.
 
 - **Art. 55, caput, inciso I** {#art55_cpt_inc1} mapa de situação do empreendimento com imagem aérea atualizada, em datum SIRGAS 2000, projeção UTM e contendo, no mínimo:
@@ -1339,11 +1284,9 @@ RESOLVE
 
 ###### Art. 56 {#art56}
 
-
 **Art. 56, caput** {#art56_cpt} A Licença de Operação de Regularização – LOR se aplica para os empreendimentos e/ou atividades sem a respectiva LO, mesmo que tenha obtido a LI, pois esta não autoriza início de operação.
 
 ###### Art. 57 {#art57}
-
 
 **Art. 57, caput** {#art57_cpt} Os requerimentos para Licença de Operação de Regularização – LOR, deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -1425,7 +1368,6 @@ RESOLVE
 
 ###### Art. 58 {#art58}
 
-
 **Art. 58, caput** {#art58_cpt} Os efluentes líquidos gerados poderão ser lançados, direta ou indiretamente no corpo receptor, desde que atenda as seguintes condições:
 
 - **Art. 58, caput, inciso I** {#art58_cpt_inc1} pH entre 5 e 9;
@@ -1446,26 +1388,21 @@ RESOLVE
 
 ###### Art. 59 {#art59}
 
-
 **Art. 59, caput** {#art59_cpt} Os sistemas destinados ao armazenamento de dejetos de bovinos líquidos gerados pela atividade devem ser obrigatoriamente revestidos.
 
 ###### Art. 60 {#art60}
-
 
 **Art. 60, caput** {#art60_cpt} Para aplicação dos dejetos no solo, para fins agrícolas, devem ser atendidos, os critérios estabelecidos no [[#anexo10|ANEXO X]].
 
 ###### Art. 61 {#art61}
 
-
 **Art. 61, caput** {#art61_cpt} Os dejetos gerados pela atividade de bovinocultura de corte e de recria de novilhas em sistema de confinamento, bem como de leite confinada e semiconfinada devem, obrigatoriamente, sofrer armazenamento e/ou tratamento primário, após devem ser encaminhados para tratamento secundário e/ou aplicação no solo para fins agrícolas.
 
 ###### Art. 62 {#art62}
 
-
 **Art. 62, caput** {#art62_cpt} Os dejetos gerados pela atividade de bovinocultura de leite confinada e semiconfinada, recria de novilhas confinadas e bovinocultura de corte confinada com rebanho enquadrados em porte grande ou excepcional, instalados a partir da data desta Instrução Normativa, deverão obrigatoriamente implantar tratamento secundário para posterior destinação.
 
 ###### Art. 63 {#art63}
-
 
 **Art. 63, caput** {#art63_cpt} As propriedades de bovinocultura deverão implantar medidas para controle do consumo de água e aumento do volume de geração de dejetos, como instalação de hidrômetros, redução do consumo de água de limpeza, bem como evitar a entrada de água da chuva nas instalações e no sistema de tratamento de dejetos.
 
@@ -1473,23 +1410,19 @@ RESOLVE
 
 ###### Art. 64 {#art64}
 
-
 **Art. 64, caput** {#art64_cpt} A utilização agrícola de dejetos de bovinos em pastagens e capineiras é permitida desde que atenda a [[instrucao-normativa-mapa-61-2020|IN MAPA nº 61, de 08 de julho 2020]] ou outra que venha a substituí-la.
 
 ###### Art. 65 {#art65}
 
-
 **Art. 65, caput** {#art65_cpt} Fica vedada a utilização de material para substrato de cama com presença de resíduos de produtos químicos para tratamento de madeira.
 
 ###### Art. 66 {#art66}
-
 
 **Art. 66, caput** {#art66_cpt} Os animais mortos deverão ser dispostos adequadamente, utilizando tecnologias de disposição específicas estabelecidas pelos órgãos competentes e deverá atender a [[portaria-conjunta-iat-adapar-1-2023|Portaria Conjunta IAT/ADAPAR nº 01, de 25 de maio de 2023]].
 
 ### Seção III Quanto às Emissões Atmosféricas
 
 ###### Art. 67 {#art67}
-
 
 **Art. 67, caput** {#art67_cpt} As emissões atmosféricas deverão atender os critérios e padrões de emissões atmosféricas estabelecidos na [[resolucao-sedest-2-2025|Resolução SEDEST nº 02, de 16 de janeiro de 2025]] ou outra que venha substituí-la.
 
@@ -1500,7 +1433,6 @@ RESOLVE
 ## CAPÍTULO XII ASPECTOS LOCACIONAIS {#cap12}
 
 ###### Art. 68 {#art68}
-
 
 **Art. 68, caput** {#art68_cpt} A implantação de empreendimentos de bovinocultura quanto à localização, deverá atender, no mínimo, os seguintes critérios:
 
@@ -1526,60 +1458,53 @@ RESOLVE
 
 ###### Art. 69 {#art69}
 
-
 **Art. 69, caput** {#art69_cpt} No caso de empreendimento de bovinocultura estar localizado em área de manancial, deverá solicitar manifestação da Diretoria de Saneamento Ambiental e Recursos Hídricos – DISAR, do Instituto Água e Terra e, quando se tratar da Região Metropolitana de Curitiba, deverá solicitar manifestação da Agência de Assuntos Metropolitanos do Paraná – AMEP.
 
 ## CAPÍTULO XIII DISPOSIÇÕES GERAIS {#cap13}
 
 ###### Art. 70 {#art70}
 
-
 **Art. 70, caput** {#art70_cpt} Para fins de isenção da taxa ambiental, deverá ser solicitada declaração emitida pelo Instituto de Desenvolvimento Rural do Paraná – IDR-Paraná, Sindicatos Rurais ou ainda a Declaração de Aptidão do PRONAF - DAP.
 
 ###### Art. 71 {#art71}
-
 
 **Art. 71, caput** {#art71_cpt} Os casos omissos em relação ao licenciamento de empreendimentos de bovinocultura, quanto ao porte e potencial poluidor, serão definidos pelo órgão ambiental.
 
 ###### Art. 72 {#art72}
 
-
 **Art. 72, caput** {#art72_cpt} Caso haja necessidade, o órgão ambiental competente solicitará, a qualquer momento, outros documentos e/ou informações complementares do requerente ou de outras instituições envolvidas no licenciamento ambiental em questão, assim como, anotação ou registro de responsabilidade técnica pela implantação e conclusão de eventuais estudos ambientais.
 
 ###### Art. 73 {#art73}
-
 
 **Art. 73, caput** {#art73_cpt} A concessão da Licença Ambiental não substitui alvarás e/ou certidões de qualquer natureza que possam ser exigidos pela legislação federal, estadual ou municipal.
 
 ###### Art. 74 {#art74}
 
-
 **Art. 74, caput** {#art74_cpt} O órgão ambiental competente poderá complementar os critérios estabelecidos na presente Instrução Normativa de acordo com o desenvolvimento científico e tecnológico e a necessidade de preservação ambiental.
 
 ###### Art. 75 {#art75}
-
 
 **Art. 75, caput** {#art75_cpt} Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o Art. 126 do [[decreto-estadual-9541-2025#art126|Decreto Estadual nº 9.541]], de 10 de abril de 2025.
 
 ###### Art. 76 {#art76}
 
-
 **Art. 76, caput** {#art76_cpt} Os estudos ambientais deverão estar devidamente acompanhados de Anotação de Responsabilidade Técnica – ART, exceto nos casos informados explicitamente nesta Instrução Normativa.
 
 ###### Art. 77 {#art77}
-
 
 **Art. 77, caput** {#art77_cpt} Constatada a existência de pendência judicial envolvendo o empreendedor, o empreendimento ou o imóvel, a decisão administrativa sobre a eventual suspensão do licenciamento será precedida de manifestação jurídica do órgão ambiental competente.
 
 ###### Art. 78 {#art78}
 
-
 **Art. 78, caput** {#art78_cpt} O não cumprimento do disposto nesta Instrução Normativa sujeitará o(s) infrator(es) às sanções previstas na [[lei-federal-9605-1998|Lei nº 9.605]], de 12 de fevereiro de 1998 e seus decretos regulamentadores, sem prejuízo do dever de recuperar os danos ambientais causados, na forma do §3º, Art. 225 da [[constituicao-federal-1988|Constituição Federal]], e do § 1°, Art. 14 da [[lei-federal-6938-1981#art14_par1|Lei Federal nº 6.938]], de 31 de agosto de 1981.
 
 ###### Art. 79 {#art79}
 
-
 **Art. 79, caput** {#art79_cpt} Esta Instrução Normativa entra em vigor na data de sua publicação, tornando sem efeito a [[instrucao-normativa-iat-35-2025|Instrução Normativa nº 35, de 28 de abril de 2025]].
+
+**Fecho** {#fecho} Curitiba, 14 de agosto de 2026.
+
+**Assinatura** {#assinatura} JOSÉ VOLNEI BISOGNIN Diretor–Presidente do Instituto Água e Terra
 
 ### ANEXO I {#anexo1}
 
@@ -1721,15 +1646,15 @@ CRITÉRIOS PARA UTILIZAÇÃO AGRÍCOLA DE DEJETOS DE BOVINOS
 
 - **Anexo X, linha 4** {#anexo10_lin4} 1.1.1 Descrição das classes de risco ambiental As classes de risco ambiental das terras para uso agronômico de dejetos de bovinos são as seguintes:
 
-- **Anexo X, linha 5** {#anexo10_lin5} ● CLASSE I – Terras sem risco ambiental aparente – são terras sem limitações, ou seja, todos os fatores com grau de risco nulo, portanto, são terras que se manejadas adequadamente não correm risco de degradação ambiental com a disposição final de dejetos de bovinos no solo. Não apresentam desvios em relação ao solo ideal.
+- **Anexo X, linha 5** {#anexo10_lin5} CLASSE I – Terras sem risco ambiental aparente – são terras sem limitações, ou seja, todos os fatores com grau de risco nulo, portanto, são terras que se manejadas adequadamente não correm risco de degradação ambiental com a disposição final de dejetos de bovinos no solo. Não apresentam desvios em relação ao solo ideal.
 
-- **Anexo X, linha 6** {#anexo10_lin6} ● CLASSE II – Terras de baixo risco ambiental – são terras com um ou mais fatores com grau de risco ligeiro, portanto, práticas simples de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de bovinos no solo. Apresentam desvios ligeiros em relação ao solo ideal.
+- **Anexo X, linha 6** {#anexo10_lin6} CLASSE II – Terras de baixo risco ambiental – são terras com um ou mais fatores com grau de risco ligeiro, portanto, práticas simples de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de bovinos no solo. Apresentam desvios ligeiros em relação ao solo ideal.
 
-- **Anexo X, linha 7** {#anexo10_lin7} ● CLASSE III – Terras de médio risco ambiental – são terras com um ou mais fatores com grau de risco moderado, portanto, práticas integradas de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de bovinos no solo. Apresentam desvios moderados em relação ao solo ideal.
+- **Anexo X, linha 7** {#anexo10_lin7} CLASSE III – Terras de médio risco ambiental – são terras com um ou mais fatores com grau de risco moderado, portanto, práticas integradas de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de bovinos no solo. Apresentam desvios moderados em relação ao solo ideal.
 
-- **Anexo X, linha 8** {#anexo10_lin8} ● CLASSE IV – Terras de alto risco ambiental – são terras com um ou mais fatores com grau de risco forte, portanto, práticas integradas de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de bovinos no solo. A aplicação superficial de dejetos de bovinos do solo somente é permitida em áreas com culturas perenes. A aplicação em áreas de culturas anuais somente é permitida através da injeção de dejetos solo.
+- **Anexo X, linha 8** {#anexo10_lin8} CLASSE IV – Terras de alto risco ambiental – são terras com um ou mais fatores com grau de risco forte, portanto, práticas integradas de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de bovinos no solo. A aplicação superficial de dejetos de bovinos do solo somente é permitida em áreas com culturas perenes. A aplicação em áreas de culturas anuais somente é permitida através da injeção de dejetos solo.
 
-- **Anexo X, linha 9** {#anexo10_lin9} ● CLASSE V – Terras inaptas – são terras com um ou mais fatores com grau de risco muito forte. Inaptas para disposição final de dejetos de bovinos no solo.
+- **Anexo X, linha 9** {#anexo10_lin9} CLASSE V – Terras inaptas – são terras com um ou mais fatores com grau de risco muito forte. Inaptas para disposição final de dejetos de bovinos no solo.
 
 - **Anexo X, linha 10** {#anexo10_lin10} 1.1.2. Determinação da classe de risco ambiental das terras A determinação da classe deve considerar os fatores ambientais e seus respectivos graus de risco ambiental apresentados na Tabela 3. A classe de risco ambiental da gleba será aquela de maior limitação, ou seja, enquadramento pelo método paramétrico. Detalhes sobre o sistema de classificação de risco ambiental das terras para uso agronômico de dejetos podem ser obtidos em Souza et al., 2004.
 
@@ -1814,6 +1739,8 @@ Modelo de informações sobre as características do solo (demais campos em bran
 - No [[#anexo10|Anexo X]], os limites de fósforo do item 1.2 (95/200 mg.dm–3 conforme argila) diferem das opções >120/>90/>60 da Tabela 2; conferir a interpretação com o órgão. A transcrição não harmoniza os valores.
 
 ## Notas de transcrição
+
+- Padronização (01/01/2027): fecho e assinatura recuperados da p. 57 do PDF oficial; marcadores gráficos das cinco classes de risco representados pela lista Markdown.
 
 - Fonte: PDF fornecido de 81 páginas, eProtocolo 23.757.475-3, folhas 192–271a; 79 artigos. A página 81 contém apenas registro de assinatura. Removidos logos, números de folhas/movimentação, rodapés repetidos de assinatura e autenticação; quebras de página tratadas explicitamente e linhas de continuação reunidas. Espaços de justificação normalizados; “requerê-”/“las” reunido em “requerê-las” (art. 20), “empregando–”/“se” e “SBCS–”/“NEPAR” reunidos no Anexo X. Unidades/expoentes fragmentados pela extração foram unidos sem alterar valores.
 - Art. 2º: parágrafo único aparece entre o caput e os incisos de classificação; ordem publicada preservada, incisos vinculados ao caput. Art. 51, II: remissão a § 1º inexistente preservada.

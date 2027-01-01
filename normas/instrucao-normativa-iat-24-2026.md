@@ -29,15 +29,15 @@ fonte: "PDF do eProtocolo (88 páginas, OpenPDF; fls. 177 a 263a do protocolo 23
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-13433-2026|Decreto Estadual nº 13.433, de 23 de abril de 2026]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
-Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente – [[lei-federal-6938-1981#art2|artigo 2º, incisos I, IV e IX da Lei Federal nº 6.938, de 31 de agosto de 1.981]] e na Declaração do Rio de Janeiro de 1992 (Princípio nº 15);
+**Considerando 1** {#preambulo_cons1} Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente – [[lei-federal-6938-1981#art2|artigo 2º, incisos I, IV e IX da Lei Federal nº 6.938, de 31 de agosto de 1.981]] e na Declaração do Rio de Janeiro de 1992 (Princípio nº 15);
 
-Considerando o disposto na [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente – CONAMA, sob nº 237, de 19 de dezembro de 1997]], que dispõe sobre licenciamento ambiental, estabelece critérios e procedimentos a serem adotados para as atividades poluidoras, degradadoras e/ou modificadoras do meio ambiente e adota outras providências;
+**Considerando 2** {#preambulo_cons2} Considerando o disposto na [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente – CONAMA, sob nº 237, de 19 de dezembro de 1997]], que dispõe sobre licenciamento ambiental, estabelece critérios e procedimentos a serem adotados para as atividades poluidoras, degradadoras e/ou modificadoras do meio ambiente e adota outras providências;
 
-Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]] que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
+**Considerando 3** {#preambulo_cons3} Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]] que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
 
-Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9541 de 10 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]] que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná;
+**Considerando 4** {#preambulo_cons4} Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9541 de 10 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]] que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná;
 
-Considerando o Documento 239 de 2023 da EMBRAPA SUINOS E AVES que estabelece os Critérios Técnicos Mínimos Para Licenciamento Ambiental De Granjas De Suínos.
+**Considerando 5** {#preambulo_cons5} Considerando o Documento 239 de 2023 da EMBRAPA SUINOS E AVES que estabelece os Critérios Técnicos Mínimos Para Licenciamento Ambiental De Granjas De Suínos.
 
 RESOLVE:
 
@@ -261,7 +261,9 @@ RESOLVE:
 - **Art. 19, caput, inciso II** {#art19_cpt_inc2} documento válido de comprovação de dominialidade atualizado em 90 (noventa) dias, conforme exigências constantes do [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 10 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]]. Se imóvel locado, apresentar contrato de locação ou arrendamento;
 - **Art. 19, caput, inciso III** {#art19_cpt_inc3} cópia do recibo de inscrição no Sistema de Cadastro Ambiental Rural (SICAR–PR), de acordo com [[decreto-estadual-8680-2013#art1|artigo 1º do Decreto Estadual nº 8.680, de 06 de agosto de 2013]] e [[lei-federal-12651-2012#art29_par3|parágrafo 3º do artigo 29 da Lei Federal nº 12.651, de 25 de maio de 2012]], para imóveis em área rural;
 - **Art. 19, caput, inciso IV** {#art19_cpt_inc4} dados e documentação de identificação de empreendedor:
-  - **Art. 19, caput, inciso IV, alínea "a"** {#art19_cpt_inc4_alia} para pessoa jurídica: 1.extrato do Cadastro Nacional de Pessoa Jurídica; 2.cópia do Contrato Social ou Estatuto Social, atualizada com a última alteração.
+  - **Art. 19, caput, inciso IV, alínea "a"** {#art19_cpt_inc4_alia} para pessoa jurídica:
+    - **Art. 19, caput, inciso IV, alínea "a", item 1** {#art19_cpt_inc4_alia_ite1} extrato do Cadastro Nacional de Pessoa Jurídica;
+    - **Art. 19, caput, inciso IV, alínea "a", item 2** {#art19_cpt_inc4_alia_ite2} cópia do Contrato Social ou Estatuto Social, atualizada com a última alteração.
   - **Art. 19, caput, inciso IV, alínea "b"** {#art19_cpt_inc4_alib} para pessoa física:
     - **Art. 19, caput, inciso IV, alínea "b", item 1** {#art19_cpt_inc4_alib_ite1} cópia do Cadastro de Pessoa Física – CPF;
     - **Art. 19, caput, inciso IV, alínea "b", item 2** {#art19_cpt_inc4_alib_ite2} cópia do Registro Geral – RG.
@@ -780,7 +782,9 @@ RESOLVE:
 - **Art. 55, caput, inciso II** {#art55_cpt_inc2} documento válido de comprovação de dominialidade atualizado em 90 (noventa) dias, conforme exigências constantes do [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 10 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]]. Se imóvel locado, apresentar contrato de locação ou arrendamento;
 - **Art. 55, caput, inciso III** {#art55_cpt_inc3} cópia do recibo de inscrição no Sistema de Cadastro Ambiental Rural (SICAR-PR), de acordo com [[decreto-estadual-8680-2013#art1|artigo 1º do Decreto Estadual nº 8.680, de 06 de agosto de 2013]] e [[lei-federal-12651-2012#art29_par3|parágrafo 3º do artigo 29 da Lei Federal nº 12.651, de 25 de maio de 2012]], para imóveis em área rural;
 - **Art. 55, caput, inciso IV** {#art55_cpt_inc4} dados e documentação de identificação de empreendedor:
-  - **Art. 55, caput, inciso IV, alínea "a"** {#art55_cpt_inc4_alia} para pessoa jurídica: 1.extrato do Cadastro Nacional de Pessoa Jurídica; 2.cópia do Contrato Social ou Estatuto Social, atualizada com a última alteração.
+  - **Art. 55, caput, inciso IV, alínea "a"** {#art55_cpt_inc4_alia} para pessoa jurídica:
+    - **Art. 55, caput, inciso IV, alínea "a", item 1** {#art55_cpt_inc4_alia_ite1} extrato do Cadastro Nacional de Pessoa Jurídica;
+    - **Art. 55, caput, inciso IV, alínea "a", item 2** {#art55_cpt_inc4_alia_ite2} cópia do Contrato Social ou Estatuto Social, atualizada com a última alteração.
   - **Art. 55, caput, inciso IV, alínea "b"** {#art55_cpt_inc4_alib} para pessoa física:
     - **Art. 55, caput, inciso IV, alínea "b", item 1** {#art55_cpt_inc4_alib_ite1} cópia do Cadastro de Pessoa Física – CPF;
     - **Art. 55, caput, inciso IV, alínea "b", item 2** {#art55_cpt_inc4_alib_ite2} cópia do Registro Geral – RG.
@@ -824,7 +828,9 @@ RESOLVE:
 - **Art. 57, caput, inciso II** {#art57_cpt_inc2} documento válido de comprovação de dominialidade atualizado em 90 (noventa) dias, conforme exigências constantes do [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 10 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]]. Se imóvel locado, apresentar contrato de locação ou arrendamento;
 - **Art. 57, caput, inciso III** {#art57_cpt_inc3} cópia do recibo de inscrição no Sistema de Cadastro Ambiental Rural (SICAR-PR), de acordo com [[decreto-estadual-8680-2013#art1|artigo 1º do Decreto Estadual nº 8.680, de 06 de agosto de 2013]] e [[lei-federal-12651-2012#art29_par3|parágrafo 3º do artigo 29 da Lei Federal nº 12.651, de 25 de maio de 2012]], para imóveis em área rural;
 - **Art. 57, caput, inciso IV** {#art57_cpt_inc4} dados e documentação de identificação de empreendedor:
-  - **Art. 57, caput, inciso IV, alínea "a"** {#art57_cpt_inc4_alia} para pessoa jurídica: 1.extrato do Cadastro Nacional de Pessoa Jurídica; 2.cópia do Contrato Social ou Estatuto Social, atualizada com a última alteração.
+  - **Art. 57, caput, inciso IV, alínea "a"** {#art57_cpt_inc4_alia} para pessoa jurídica:
+    - **Art. 57, caput, inciso IV, alínea "a", item 1** {#art57_cpt_inc4_alia_ite1} extrato do Cadastro Nacional de Pessoa Jurídica;
+    - **Art. 57, caput, inciso IV, alínea "a", item 2** {#art57_cpt_inc4_alia_ite2} cópia do Contrato Social ou Estatuto Social, atualizada com a última alteração.
   - **Art. 57, caput, inciso IV, alínea "b"** {#art57_cpt_inc4_alib} para pessoa física:
     - **Art. 57, caput, inciso IV, alínea "b", item 1** {#art57_cpt_inc4_alib_ite1} cópia do Cadastro de Pessoa Física – CPF;
     - **Art. 57, caput, inciso IV, alínea "b", item 2** {#art57_cpt_inc4_alib_ite2} cópia do Registro Geral – RG.
@@ -864,7 +870,9 @@ RESOLVE:
 - **Art. 59, caput, inciso II** {#art59_cpt_inc2} documento válido de comprovação de dominialidade atualizado em 90 (noventa) dias, conforme exigências constantes do [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 10 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]]. Se imóvel locado, apresentar contrato de locação ou arrendamento;
 - **Art. 59, caput, inciso III** {#art59_cpt_inc3} cópia do recibo de inscrição no Sistema de Cadastro Ambiental Rural (SICAR-PR), de acordo com [[decreto-estadual-8680-2013#art1|artigo 1º do Decreto Estadual nº 8.680, de 06 de agosto de 2013]] e [[lei-federal-12651-2012#art29_par3|parágrafo 3º do artigo 29 da Lei Federal nº 12.651, de 25 de maio de 2012]], para imóveis em área rural;
 - **Art. 59, caput, inciso IV** {#art59_cpt_inc4} dados e documentação de identificação de empreendedor:
-  - **Art. 59, caput, inciso IV, alínea "a"** {#art59_cpt_inc4_alia} para pessoa jurídica: 1.extrato do Cadastro Nacional de Pessoa Jurídica; 2.cópia do Contrato Social ou Estatuto Social, atualizada com a última alteração.
+  - **Art. 59, caput, inciso IV, alínea "a"** {#art59_cpt_inc4_alia} para pessoa jurídica:
+    - **Art. 59, caput, inciso IV, alínea "a", item 1** {#art59_cpt_inc4_alia_ite1} extrato do Cadastro Nacional de Pessoa Jurídica;
+    - **Art. 59, caput, inciso IV, alínea "a", item 2** {#art59_cpt_inc4_alia_ite2} cópia do Contrato Social ou Estatuto Social, atualizada com a última alteração.
   - **Art. 59, caput, inciso IV, alínea "b"** {#art59_cpt_inc4_alib} para pessoa física:
     - **Art. 59, caput, inciso IV, alínea "b", item 1** {#art59_cpt_inc4_alib_ite1} cópia do Cadastro de Pessoa Física – CPF;
     - **Art. 59, caput, inciso IV, alínea "b", item 2** {#art59_cpt_inc4_alib_ite2} cópia do Registro Geral – RG.
@@ -1007,12 +1015,11 @@ RESOLVE:
 
 **Art. 81, caput** {#art81_cpt} Esta Instrução Normativa entra em vigor na data de sua publicação, tornando sem efeito a [[instrucao-normativa-iat-34-2025|Instrução Normativa nº 34, de 28 de abril de 2025]].
 
-Curitiba, 14 de agosto de 2026.
+**Fecho** {#fecho} Curitiba, 14 de agosto de 2026.
 
 ---
 
-**Assinatura**
-- JOSÉ VOLNEI BISOGNIN – Diretor Presidente do Instituto Água e Terra (assinatura qualificada no eProtocolo em 14/08/2026 17:08; protocolo 23.753.432-8)
+**Assinatura** {#assinatura} JOSÉ VOLNEI BISOGNIN – Diretor Presidente do Instituto Água e Terra (assinatura qualificada no eProtocolo em 14/08/2026 17:08; protocolo 23.753.432-8)
 
 ## ANEXOS
 
@@ -1154,11 +1161,11 @@ Termo de referência para elaboração do laudo de conclusão de obras. *(Tipo 2
 - **Anexo X, linha 5** {#anexo10_lin5} A aplicação de dejetos de suínos pode ser realizada nas classes de risco ambiental I, II, III e IV, conforme recomendação agronômica e empregando–se práticas de conservação do solo (plantio direto, cultivo em nível, terraços, cobertura de solo) compatíveis com a classe de erosividade e declividade do solo.
 - **Anexo X, linha 6** {#anexo10_lin6} 1.1.1 Descrição das classes de risco ambiental
 - **Anexo X, linha 7** {#anexo10_lin7} As classes de risco ambiental das terras para uso agronômico de dejetos de suínos são as seguintes:
-- **Anexo X, linha 8** {#anexo10_lin8} ● CLASSE I –Terras sem risco ambiental aparente–são terras sem limitações, ou seja, todos os fatores com grau de risco nulo, portanto, são terras que se manejadas adequadamente não correm risco de degradação ambiental com a disposição final de dejetos de suínos no solo. Não apresentam desvios em relação ao solo ideal.
-- **Anexo X, linha 9** {#anexo10_lin9} ● CLASSE II –Terras de baixo risco ambiental –são terras com um ou mais fatores com grau de risco ligeiro, portanto, práticas simples de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de suínos no solo. Apresentam desvios ligeiros em relação ao solo ideal.
-- **Anexo X, linha 10** {#anexo10_lin10} ● CLASSE III – Terras de médio risco ambiental– são terras com um ou mais fatores com grau de risco moderado, portanto, práticas integradas de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de suínos no solo. Apresentam desvios moderados em relação ao solo ideal.
-- **Anexo X, linha 11** {#anexo10_lin11} ● CLASSE IV – Terras de alto risco ambiental–são terras com um ou mais fatores com grau de risco forte, portanto, práticas integradas de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de suínos no solo. A aplicação superficial de dejetos de suínos do solo somente é permitida em áreas com culturas perenes. A aplicação em áreas de culturas anuais somente é permitida através da injeção de dejetos solo.
-- **Anexo X, linha 12** {#anexo10_lin12} ● CLASSE V – Terras inaptas–são terras com um ou mais fatores com grau de risco muito forte. Inaptas para disposição final de dejetos de suínos no solo.
+- **Anexo X, linha 8** {#anexo10_lin8} CLASSE I –Terras sem risco ambiental aparente–são terras sem limitações, ou seja, todos os fatores com grau de risco nulo, portanto, são terras que se manejadas adequadamente não correm risco de degradação ambiental com a disposição final de dejetos de suínos no solo. Não apresentam desvios em relação ao solo ideal.
+- **Anexo X, linha 9** {#anexo10_lin9} CLASSE II –Terras de baixo risco ambiental –são terras com um ou mais fatores com grau de risco ligeiro, portanto, práticas simples de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de suínos no solo. Apresentam desvios ligeiros em relação ao solo ideal.
+- **Anexo X, linha 10** {#anexo10_lin10} CLASSE III – Terras de médio risco ambiental– são terras com um ou mais fatores com grau de risco moderado, portanto, práticas integradas de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de suínos no solo. Apresentam desvios moderados em relação ao solo ideal.
+- **Anexo X, linha 11** {#anexo10_lin11} CLASSE IV – Terras de alto risco ambiental–são terras com um ou mais fatores com grau de risco forte, portanto, práticas integradas de manejo do solo (terraços, plantio direto, cultivo em nível, cobertura de solo) deverão ser utilizadas para reduzir o risco de degradação ambiental com a disposição final de dejetos de suínos no solo. A aplicação superficial de dejetos de suínos do solo somente é permitida em áreas com culturas perenes. A aplicação em áreas de culturas anuais somente é permitida através da injeção de dejetos solo.
+- **Anexo X, linha 12** {#anexo10_lin12} CLASSE V – Terras inaptas–são terras com um ou mais fatores com grau de risco muito forte. Inaptas para disposição final de dejetos de suínos no solo.
 - **Anexo X, linha 13** {#anexo10_lin13} 1.1.2. Determinação da classe de risco ambiental das terras
 - **Anexo X, linha 14** {#anexo10_lin14} A determinação da classe deve considerar os fatores ambientais e seus respectivos graus de risco ambiental apresentados na Tabela 3. A classe de risco ambiental da gleba será aquela de maior limitação, ou seja, enquadramento pelo método paramétrico. Detalhes sobre o sistema de classificação de risco ambiental das terras para uso agronômico de dejetos podem ser obtidos em Souza et al. (2004).
 - **Anexo X, linha 15** {#anexo10_lin15} 1.2 Limite crítico ambiental de fósforo (LCA–P) para solos do Estado do Paraná
@@ -1169,7 +1176,7 @@ Termo de referência para elaboração do laudo de conclusão de obras. *(Tipo 2
 - **Anexo X, linha 20** {#anexo10_lin20} 2. CÁLCULO DA QUANTIDADE DE DEJETO DE SUÍNO A SER APLICADA
 - **Anexo X, linha 21** {#anexo10_lin21} Para fins de dimensionamento dos rebanhos, deve ser utilizado o fósforo como nutriente limitante para se ajustar a oferta de nutrientes disponíveis nos dejetos de suínos e a demanda de nutrientes nas áreas agrícolas (EMBRAPA, 2023). Para tanto, deve-se considerar a produção de dejetos e excreção de fósforo por animal alojado em cada sistema de produção. Além disto, a demanda de fósforo nas áreas agrícolas deverá ser calculada conforme a produtividade esperada para cada cultura a ser adubada utilizando como referência o nível alto de disponibilidade de fósforo no solo (SBCS–NEPAR, 2019 ou mais atual).
 - **Anexo X, linha 22** {#anexo10_lin22} A quantidade de dejeto de suíno a aplicar deve ser calculada considerando a concentração de nitrogênio, fósforo e potássio no dejeto, sua eficiência agronômica e recomendação de adubação ajustada por análise de solo e demanda de nutrientes pelas culturas agrícolas de acordo com o Manual de Adubação e Calagem para o Estado do Paraná (SBCS–NEPAR, 2019 ou mais atual). A dose de aplicação dos dejetos deve ser calculada de modo que não haja aplicação de nitrogênio, fósforo ou potássio acima da recomendação de adubação para cada cultura a ser adubada. Eventual suplementação de nutrientes deverá ser realizada com adubos minerais ou sintéticos para os nutrientes faltantes, quando necessário.
-- **Anexo X, linha 23** {#anexo10_lin23} Para reduzir o risco de poluição dos recursos hídricos via escoamento superficial, recomenda–se que aplicações realizadas em superfície do solo sem incorporação do dejeto de suíno sejam realizadas no mínimo com cinco dias antecedentes a eventos de precipitação pluviométrica. Se a dose a ser aplicada, de acordo com a recomendação, for maior que 60 m3 ha–1, recomenda–se dividir esta aplicação mantendo um intervalo de no mínimo 15 dias entre aplicações. Ainda, considerando a redução de impacto ambiental, recomenda–se, quando possível, injetar os dejetos no solo, com o mínimo de revolvimento. O revolvimento do solo para a aplicação de dejeto não é uma prática recomendada.
+- **Anexo X, linha 23** {#anexo10_lin23} Para reduzir o risco de poluição dos recursos hídricos via escoamento superficial, recomenda–se que aplicações realizadas em superfície do solo sem incorporação do dejeto de suíno sejam realizadas no mínimo com cinco dias antecedentes a eventos de precipitação pluviométrica. Se a dose a ser aplicada, de acordo com a recomendação, for maior que 60 m³ ha⁻¹, recomenda–se dividir esta aplicação mantendo um intervalo de no mínimo 15 dias entre aplicações. Ainda, considerando a redução de impacto ambiental, recomenda–se, quando possível, injetar os dejetos no solo, com o mínimo de revolvimento. O revolvimento do solo para a aplicação de dejeto não é uma prática recomendada.
 - **Anexo X, linha 24** {#anexo10_lin24} 3. CARACTERIZAÇÃO DO DEJETO
 - **Anexo X, linha 25** {#anexo10_lin25} Para fins de cálculo da dose de dejetos a ser aplicada ao solo para fins de adubação das culturas agrícolas, recomenda–se que as concentrações de nutrientes e de matéria seca do dejeto de suínos sejam determinadas através de análise em laboratório. No caso de dejeto líquido suíno, as concentrações de nutrientes e de matéria seca também podem ser estimadas pela sua densidade, conforme descrito no Manual de adubação e calagem para o estado do Paraná (SBCS–NEPAR, 2019 ou mais atual) e Boletim Técnico 84 “Dejeto líquido de suíno como fertilizante orgânico: método simplificado” (IAPAR, 2015). A coleta de amostras de dejeto para fins de análise laboratorial ou medida da densidade deve ser precedida da homogeneização dos dejetos nos tanques ou lagoas de armazenamento para se ter uma amostragem representativa do material.
 
@@ -1206,6 +1213,8 @@ Termo de referência para elaboração do laudo de conclusão de obras. *(Tipo 2
 **Estudo na LOR ([[#art59_cpt_inc10|art. 59, X]]).** Pede o "Estudo(s) Ambiental(is) definido(s) no ANEXO I", mas a [[#anexo1_tab3|Tabela 3 do Anexo I]] não prevê estudo para a LO ("–"). Ponto para decisão humana.
 
 ## Notas de transcrição {#notas-transcricao}
+
+- Padronização (01/01/2027): itens 1 e 2 das alíneas “a” do inciso IV dos arts. 19, 55, 57 e 59 separados conforme impressão (pp. 18, 49, 51 e 54); os expoentes da unidade 60 m³ ha⁻¹ restaurados conforme p. 84, sem mudar o valor.
 
 Fonte: PDF do eProtocolo (88 páginas, OpenPDF), folhas 177 a 263a do protocolo 23.753.432-8, com assinatura qualificada do Diretor-Presidente em 14/08/2026. Foram removidos o cabeçalho (logotipos e carimbo de folha), o rodapé de assinatura do eProtocolo ("Assinatura Qualificada realizada por ...") e a folha final de autenticação (p. 88). A "RELAÇÃO DOS ANEXOS" (p. 62) não foi transcrita como seção própria.
 

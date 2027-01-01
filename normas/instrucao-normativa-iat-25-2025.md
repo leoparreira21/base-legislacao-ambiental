@@ -29,17 +29,17 @@ fonte: PDF da republicação assinado digitalmente pelo Diretor-Presidente do IA
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 02 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]];
 
-Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente - [[lei-federal-6938-1981#art2|artigo 2º, incisos I, IV e IX da Lei Federal nº 6.938, de 31 de agosto de 1.981]] e na Declaração do Rio de Janeiro de 1992 (Princípio nº 15);
+**Considerando 1** {#preambulo_cons1} Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente - [[lei-federal-6938-1981#art2|artigo 2º, incisos I, IV e IX da Lei Federal nº 6.938, de 31 de agosto de 1.981]] e na Declaração do Rio de Janeiro de 1992 (Princípio nº 15);
 
-Considerando o disposto na [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente - CONAMA, sob nº 237, de 19 de dezembro de 1997]] que dispõe sobre a revisão e complementação dos procedimentos e critérios utilizados para o licenciamento ambiental;
+**Considerando 2** {#preambulo_cons2} Considerando o disposto na [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente - CONAMA, sob nº 237, de 19 de dezembro de 1997]] que dispõe sobre a revisão e complementação dos procedimentos e critérios utilizados para o licenciamento ambiental;
 
-Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
+**Considerando 3** {#preambulo_cons3} Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
 
-Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 11 de abril de 2025]], o qual regulamentou a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]].
+**Considerando 4** {#preambulo_cons4} Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 11 de abril de 2025]], o qual regulamentou a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]].
 
-Considerando a necessidade de padronizar os procedimentos para os licenciamentos ambientais de Pátio/Estacionamento de Caminhões e /ou Pátio de Containers no âmbito do Estado do Paraná;
+**Considerando 5** {#preambulo_cons5} Considerando a necessidade de padronizar os procedimentos para os licenciamentos ambientais de Pátio/Estacionamento de Caminhões e /ou Pátio de Containers no âmbito do Estado do Paraná;
 
-Considerando o conteúdo do protocolo nº 23.733.183-4,
+**Considerando 6** {#preambulo_cons6} Considerando o conteúdo do protocolo nº 23.733.183-4,
 
 RESOLVE
 
@@ -830,8 +830,7 @@ RESOLVE
 
 **Fecho** {#fecho} Republique-se e registre-se.
 
-**Assinatura**
-- EVERTON LUIZ DA COSTA SOUZA – Diretor-Presidente do Instituto Água e Terra (assinado digitalmente em 15/12/2025)
+**Assinatura** {#assinatura} EVERTON LUIZ DA COSTA SOUZA – Diretor-Presidente do Instituto Água e Terra (assinado digitalmente em 15/12/2025)
 
 ---
 
@@ -845,7 +844,7 @@ RESOLVE
 
 - **Anexo I, linha 1** {#anexo1_lin1} O porte de Pátio/Estacionamento de Caminhões e /ou Pátio de Containers é definido considerando área ocupada, de acordo com a tabela abaixo.
 
-Tabela 1 (sem título no original). Colunas: Porte | Área Ocupada (m²) | Ato Administrativo | Estudo Ambiental.
+**Tabela 1 (sem título no original).** {#anexo1_tab1} Colunas: Porte | Área Ocupada (m²) | Ato Administrativo | Estudo Ambiental.
 
 - **Anexo I, Tabela 1, linha 1** {#anexo1_tab1_lin1} Porte: Pequeno (P) | Área Ocupada (m²): Até 50.000 | Ato Administrativo: LAS | Estudo Ambiental: PBCA ([[#anexo5|ANEXO V]])
 - **Anexo I, Tabela 1, linha 2** {#anexo1_tab1_lin2} Porte: Médio(M) | Área Ocupada (m²): 50.001 a 100.000 | Ato Administrativo: LP | Estudo Ambiental: MCE ([[#anexo4|ANEXO IV]])
