@@ -86,7 +86,6 @@ window.CATALOGO_NORMAS = [
 "apelidos": [],
 "nota": "Acesso à informação no Poder Executivo estadual",
 "temas": {
-"informacao-pessoal": "",
 "pedido-informacao": "",
 "prazo": "",
 "transparencia": "",
@@ -9351,7 +9350,6 @@ window.CATALOGO_NORMAS = [
 "car": "",
 "sicar": "",
 "sistema-informacao-ambiental": "",
-"informacao-pessoal": "",
 "transparencia": ""
 },
 "ambiental": true
@@ -30008,11 +30006,9 @@ window.CATALOGO_NORMAS = [
 "disposicao-solo": "",
 "efluente": "",
 "frequencia-monitoramento": "",
-"injecao": "",
 "irrigacao": "",
 "laboratorio": "",
 "laudo-tecnico": "",
-"ldm": "",
 "licenciamento-ambiental": "",
 "lqa": "",
 "lqp": "",
