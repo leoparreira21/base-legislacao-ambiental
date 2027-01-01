@@ -29476,6 +29476,33 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-347-2004",
+"norma": "Resolução CONAMA nº 347/2004",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2004,
+"ementa": "Dispõe sobre a proteção do patrimônio espeleológico.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Proteção do patrimônio espeleológico e licenciamento de cavidades",
+"temas": {
+"cavidade-natural": "",
+"compensacao": "",
+"estudo-impacto-ambiental": "",
+"licenciamento-ambiental": "",
+"mineracao": "",
+"patrimonio-arqueologico": "",
+"patrimonio-cultural": "",
+"unidade-conservacao": "",
+"revogado": "art2_cpt_inc2",
+"patrimônio espeleológico": "art2_cpt_inc3",
+"área de influência sobre o patrimônio espeleológico": "art2_cpt_inc4",
+"plano de manejo espeleológico": "art2_cpt_inc5",
+"zoneamento espeleológico": "art2_cpt_inc6"
+}
+},
+{
 "arquivo": "resolucao-conama-350-2004",
 "norma": "Resolução CONAMA nº 350, de 6 de julho de 2004",
 "tipo": "resolucao",
@@ -29773,6 +29800,28 @@ window.CATALOGO_NORMAS = [
 "licenciamento-ambiental": "",
 "manancial": "",
 "revogado": "art3_cpt"
+}
+},
+{
+"arquivo": "resolucao-conama-371-2006",
+"norma": "Resolução CONAMA nº 371/2006",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2006,
+"ementa": "Estabelece diretrizes aos órgãos ambientais para o cálculo, cobrança, aplicação, aprovação e controle de gastos de recursos advindos de compensação ambiental, conforme a Lei nº 9.985, de 18 de julho de 2000, que institui o Sistema Nacional de Unidades de Conservação da Natureza-SNUC e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Cálculo e aplicação da compensação ambiental do SNUC",
+"temas": {
+"compensacao": "",
+"estudo-impacto-ambiental": "",
+"impacto-ambiental": "",
+"licenca-instalacao": "",
+"licenca-previa": "",
+"licenciamento-ambiental": "",
+"unidade-conservacao": "",
+"zona-amortecimento": ""
 }
 },
 {
