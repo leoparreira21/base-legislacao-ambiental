@@ -10,7 +10,7 @@ ementa: "Regulamenta o inciso VI do caput do art. 33 e o art. 56 da Lei nº 12.3
 situacao: vigente
 texto: "original (ctresb-leis: original); alterações posteriores não aplicadas"
 regulamenta: []
-regulamentado_por: []
+regulamentado_por: ["[[instrucao-normativa-ibama-8-2021]]"]
 altera: []
 alterado_por: ["[[decreto-federal-10936-2022]]"]
 revoga: []

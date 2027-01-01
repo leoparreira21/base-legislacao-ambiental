@@ -1,4 +1,4 @@
-# IN Ibama 8/2021 — conferência da publicação
+# IN Ibama 8/2021 — revisão da transcrição
 
 Linha 264 da planilha. Assinatura em 20/07/2021. Publicação no DOU nº 138, de 23/07/2021, Seção 1, página 83. O art. 8º fixa a entrada em vigor em 02/08/2021.
 
@@ -10,4 +10,20 @@ Na imagem, a IN começa na metade inferior da coluna esquerda. A coluna direita 
 
 Classificação mista, pelos comandos de autorização e exceção nos arts. 4º–6º e pela revogação expressa da IN Ibama 24/2019 no art. 7º. A IN 24/2019 está descartada na fila e seu registro foi preservado. O Decreto Federal 10.240/2020 e a IN Ibama 5/2012 são referências a conferir na integração, respectivamente pela regulamentação do art. 8º, I, “g”, e pela remissão no parágrafo único do art. 1º.
 
-A triagem confirmou a identidade da linha 264 e identificou o uso indevido do seu link na linha 265. A transcrição em Markdown e sua revisão integral estão pendentes. Falta acesso a `@norma-para-markdown` e `$revisar-norma-markdown`. A pesquisa inicial não localizou retificação, mas precisa ser concluída no fluxo de revisão.
+## Correções feitas
+
+| # | Onde | Problema | Causa | Evidência | Correção |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Topo | Primeira linha do preâmbulo anexada à epígrafe | `estruturar.py` | DOU, p. 83, coluna esquerda | Epígrafe e preâmbulo separados |
+| 2 | Art. 2º | Remissão ao art. 3º do Decreto virou artigo duplicado | `estruturar.py` | DOU, p. 83, linha de continuação sem recuo | Remissão reintegrada ao art. 2º |
+
+## Erros do original mantidos
+
+- Art. 5º, caput. A remissão impressa é ao art. 3º, que define termos. As hipóteses de obrigatoriedade aparecem no art. 4º. Conservados texto e ID de destino conforme publicados.
+
+## Resultado da revisão
+
+- Ementa de referência no art. 1º. A publicação não tem súmula separada. O preâmbulo contém fundamentos legais e foi mantido por inteiro.
+- `corrigir.py` aplicou duas trocas exatas. A conferência integral dos tokens do recorte da matéria contra o Markdown limpo registrou 779 tokens idênticos, sem substituições; a conferência dos dispositivos após a inclusão de rótulos e links registrou 21 blocos idênticos e 31 IDs distintos.
+- Conferência do PDF hospedado pelo Ibama, p. 83 nas duas colunas. A busca inicial não localizou retificação. A IN Ibama 24/2019 está fora do acervo e foi preservado seu descarte anterior. Incluída relação recíproca no Decreto 10.240/2020.
+- Uso `norma`, com âmbito de transporte interestadual de resíduos ou rejeitos eletroeletrônicos. O normalizador confirmou as nove tags como existentes.
