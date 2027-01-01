@@ -2,11 +2,11 @@
 
 Base `2dfff6bbc68aed5d9c8bbf291722d5a2cbe70267`, confirmada em `refs/heads/main` no GitHub. A triagem encontrou um registro pendente na fila por candidato e nenhum dos 17 slugs em `normas/` ou `normas/auxiliares/`. A coluna **Linha** se refere à planilha federal. A coluna **Fila** se refere ao número do registro CSV, contando o cabeçalho.
 
-Validação da base com `python scripts/validar.py`: 2.226 documentos, 0 erros e 1.501 avisos. Nenhum arquivo normativo foi criado ou atualizado. Foram localizadas e baixadas fontes oficiais para os dois pilotos. A classificação dos pilotos é preliminar.
+Validação da base com `python scripts/validar.py`: 2.226 documentos, 0 erros e 1.501 avisos. Este resultado refere-se à base antes das inclusões. Foram localizadas e baixadas fontes oficiais para os dois pilotos. A classificação dos pilotos é preliminar.
 
 | Linha | Fila | Slug | Triagem | Fonte oficial e pendência |
 |---:|---:|---|---|---|
-| 205 | 1627 | `decreto-federal-12041-2024` | Piloto, diretora em análise | [Evidências](#decreto-nº-120412024) |
+| 205 | 1627 | `decreto-federal-12041-2024` | Diretora, convertida e conferida | [Revisão](decreto-federal-12041-2024.revisao.md) · [Norma](../../normas/decreto-federal-12041-2024.md) |
 | 214 | 2285 | `lei-federal-14260-2021` | Piloto, diretora em análise | [Evidências](#lei-nº-142602021) |
 | 190 | 1772 | `decreto-federal-11310-2022` | Pendente | A conferir |
 | 804 | 1922 | `decreto-federal-9640-2018` | Pendente | A conferir. A fila reproduz o ano de assinatura `20218` da planilha. |
@@ -27,8 +27,8 @@ Validação da base com `python scripts/validar.py`: 2.226 documentos, 0 erros e
 ## Decreto nº 12.041/2024
 
 - Assinatura em 05/06/2024. Publicação no DOU, Seção 1, nº 107, p. 2, em 06/06/2024. O art. 8º prevê vigência na data da publicação. O ato institui o Programa Cidades Verdes Resilientes e estabelece objetivos, linhas de ação e governança próprios, o que sustenta o enquadramento preliminar como diretora. [DOU em PDF](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=06%2F06%2F2024&jornal=515&pagina=2), [Câmara, publicação original](https://www2.camara.leg.br/legin/fed/decret/2024/decreto-12041-5-junho-2024-795720-publicacaooriginal-171972-pe.html).
-- O PDF retornou uma página com o decreto inteiro entre atos vizinhos. A extração local identificou os arts. 1º a 8º. A ficha da Câmara registra ausência de revogação expressa. O cotejo visual e a conferência de alterações e retificações estão pendentes. [Ficha da Câmara](https://www2.camara.leg.br/legin/fed/decret/2024/decreto-12041-5-junho-2024-795720-norma-pe.html).
-- Publicação baixada com SHA-256 `f51f7e81dc0fa7473ce163029a2b1971b26a62269235953097b159f7bc8b0195`. Arquivo normativo previsto `normas/decreto-federal-12041-2024.md`. Transcrição e revisão pendentes.
+- O PDF retornou uma página com o decreto inteiro entre atos vizinhos. A extração local identificou os arts. 1º a 8º. A ficha da Câmara registra ausência de revogação expressa. A imagem do DOU e a publicação original da Câmara foram cotejadas. [Ficha da Câmara](https://www2.camara.leg.br/legin/fed/decret/2024/decreto-12041-5-junho-2024-795720-norma-pe.html).
+- Publicação baixada com SHA-256 `f51f7e81dc0fa7473ce163029a2b1971b26a62269235953097b159f7bc8b0195`. Arquivo normativo `normas/decreto-federal-12041-2024.md`. Transcrição e revisão concluídas. Sem atos alterados ou revogados.
 
 ## Lei nº 14.260/2021
 
@@ -42,3 +42,5 @@ Validação da base com `python scripts/validar.py`: 2.226 documentos, 0 erros e
 - `@norma-para-markdown` (`Plugin_2a5151b4a59881918cbce27950c3f986`) e `$revisar-norma-markdown` (`skill://user/6b1cdc1ceadc8191bed0f729ed0df6f9/revisar-norma-markdown`) estão indisponíveis nesta sessão. A leitura dos pacotes retornou `skill package is not available`, e as instruções integrais não foram encontradas no checkout ou no diretório de skills do executor.
 - O plugin privado `@base-legislacao` (`Plugin_e050b88474d08191a903e130aff23d01`) também não está exposto. A edição Codex versionada em `.agents/skills/base-legislacao/SKILL.md` está disponível e foi consultada.
 - A etapa de identificação e coleta de fontes antecedeu o fluxo de conversão. Nenhum relatório `.revisao.md` foi emitido, pois ainda não há transcrição cotejada.
+
+Os três conjuntos de instruções foram recebidos posteriormente em cinco partes de texto. Os apêndices e trechos de código aplicáveis foram transcritos para o workspace privado. Cada relatório identifica a cobertura da revisão realizada.
