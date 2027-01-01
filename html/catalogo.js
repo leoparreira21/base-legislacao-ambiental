@@ -2345,6 +2345,22 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "decreto-federal-12041-2024",
+"norma": "Decreto Federal nº 12.041, de 5 de junho de 2024",
+"tipo": "decreto",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2024,
+"ementa": "Institui o Programa Cidades Verdes Resilientes.",
+"situacao": "vigente",
+"apelidos": [
+"Programa Cidades Verdes Resilientes",
+"PCVR"
+],
+"nota": "",
+"temas": {}
+},
+{
 "arquivo": "decreto-federal-12044-2024",
 "norma": "Decreto Federal nº 12.044, de 5 de junho de 2024",
 "tipo": "decreto",
@@ -8773,6 +8789,27 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-1-2025",
+"norma": "Instrução Normativa IBAMA nº 1/2025",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2025,
+"ementa": "Altera a Instrução Normativa Ibama nº 22, de 22 de dezembro de 2021, que regulamenta o Relatório Anual de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Transição entre formulários e sistemas do RAPP",
+"temas": {
+"armazenamento": "",
+"combustivel": "",
+"pesca": "",
+"prazo": "",
+"produto-perigoso": "",
+"relatorio-atividade": "",
+"transporte-produtos-perigosos": ""
+}
+},
+{
 "arquivo": "instrucao-normativa-ibama-10-2026",
 "norma": "Instrução Normativa IBAMA nº 10/2026",
 "tipo": "instrucao-normativa",
@@ -8818,7 +8855,8 @@ window.CATALOGO_NORMAS = [
 "ctf": "",
 "validade": "",
 "redacao-alterada": "art7_cpt",
-"revogado": "art24_cpt_inc3"
+"revogado": "art24_cpt_inc3",
+"incluido": "anexo2_tab1_lin187"
 }
 },
 {
@@ -8951,6 +8989,51 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "instrucao-normativa-ibama-16-2022",
+"norma": "Instrução Normativa IBAMA nº 16/2022",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2022,
+"ementa": "Fica instituído o sistema do Documento de Origem Florestal Rastreabilidade (DOF+), como ferramenta de emissão, gestão e monitoramento das licenças obrigatórias para transporte e armazenamento de produtos florestais de espécies nativas do Brasil.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Rastreabilidade de produtos florestais (DOF+)",
+"temas": {}
+},
+{
+"arquivo": "instrucao-normativa-ibama-16-2023",
+"norma": "Instrução Normativa IBAMA nº 16, de 1º de junho de 2023",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2023,
+"ementa": "Estabelece critérios para a fixação da multa administrativa aberta, prevista no art. 64 do Decreto nº 6.514, de 22 de julho de 2008, nos casos que envolverem agrotóxicos, seus componentes e afins.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Dosimetria de multas por infrações com agrotóxicos",
+"temas": {
+"agricultor minifundiário": "art5_cpt_inc1",
+"agrotóxicos e afins": "art5_cpt_inc2",
+"agrotóxico sem registro": "art5_cpt_inc3",
+"aplicação de agrotóxico": "art5_cpt_inc4",
+"classe do potencial de periculosidade ambiental": "art5_cpt_inc5",
+"classe toxicológica": "art5_cpt_inc6",
+"embalar": "art5_cpt_inc7",
+"fabricante": "art5_cpt_inc8",
+"fracionamento": "art5_cpt_inc10",
+"manipulador": "art5_cpt_inc11",
+"multa aberta": "art5_cpt_inc12",
+"processar": "art5_cpt_inc13",
+"produto em desuso": "art5_cpt_inc14",
+"produto importado sem registro": "art5_cpt_inc15",
+"produto nacional sem registro": "art5_cpt_inc16",
+"produto vencido": "art5_cpt_inc17",
+"receita agronômica": "art5_cpt_inc18",
+"registro": "art5_cpt_inc19"
+}
+},
+{
 "arquivo": "instrucao-normativa-ibama-19-2018",
 "norma": "Instrução Normativa IBAMA nº 19/2018",
 "tipo": "instrucao-normativa",
@@ -9046,6 +9129,19 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-3-2020",
+"norma": "Instrução Normativa IBAMA nº 3/2020",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2020,
+"ementa": "Altera a Instrução Normativa Ibama nº 21/2014 para disciplinar a transição das autorizações municipais para o Sinaflor e revoga a Instrução Normativa Ibama nº 21/2019.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Transição de autorizações municipais para o Sinaflor",
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-3-2025",
 "norma": "Instrução Normativa IBAMA nº 3, de 5 de fevereiro de 2025",
 "tipo": "instrucao-normativa",
@@ -9117,6 +9213,65 @@ window.CATALOGO_NORMAS = [
 "licenciamento-federal": "",
 "estudo-impacto-ambiental": "",
 "redacao-alterada": "art9_par1"
+}
+},
+{
+"arquivo": "instrucao-normativa-ibama-8-2020",
+"norma": "Instrução Normativa IBAMA nº 8/2020",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2020,
+"ementa": "Tornar não obrigatório o uso do Sinaflor para emissão das Autorizações de Corte de Árvores Isoladas - CAI nos casos de arborização urbana ou que envolvam risco à vida ou ao patrimônio.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Dispensa de Sinaflor para corte de árvores isoladas",
+"temas": {}
+},
+{
+"arquivo": "instrucao-normativa-ibama-8-2021",
+"norma": "Instrução Normativa IBAMA nº 8/2021",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2021,
+"ementa": "Regulamentar a alínea \\\"g\\\", inc. I, art. 8º do Decreto nº 10.240/2020, e especificar as hipóteses de obrigatoriedade de emissão da Autorização Ambiental para Transporte de Produtos Perigosos para o transporte interestadual dos produtos eletroeletrônicos descartados e dos resíduos eletroeletrônicos.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Transporte interestadual de resíduos eletroeletrônicos",
+"temas": {
+"autorizacao-ambiental": "",
+"ctf": "",
+"eletroeletronico": "",
+"logistica-reversa": "",
+"produto-perigoso": "",
+"residuo-perigoso": "",
+"transbordo-residuos": "",
+"transporte-produtos-perigosos": "",
+"transporte-residuos": "",
+"resíduos eletroeletrônicos": "art3_cpt_inc1",
+"rejeitos eletroeletrônicos": "art3_cpt_inc2",
+"autorização ambiental para transporte de produtos perigosos": "art3_cpt_inc3"
+}
+},
+{
+"arquivo": "instrucao-normativa-ibama-9-2021",
+"norma": "Instrução Normativa IBAMA nº 9/2021",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2021,
+"ementa": "Instituir, no âmbito do Ibama, os procedimentos necessários ao cumprimento da Resolução Conama nº 416, de 30 de setembro de 2009, pelos fabricantes e importadores de pneus novos, sobre coleta e destinação final de pneus inservíveis.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Coleta e destinação de pneus inservíveis",
+"temas": {
+"ctf": "",
+"destinacao-final": "",
+"fabricante": "",
+"logistica-reversa": "",
+"pneu": "",
+"relatorio": ""
 }
 },
 {
@@ -13230,6 +13385,24 @@ window.CATALOGO_NORMAS = [
 ],
 "nota": "",
 "temas": {}
+},
+{
+"arquivo": "lei-federal-14260-2021",
+"norma": "Lei Federal nº 14.260, de 8 de dezembro de 2021",
+"tipo": "lei",
+"esfera": "federal",
+"orgao": "Presidência da República",
+"ano": 2021,
+"ementa": "Estabelece incentivos à indústria da reciclagem; e cria o Fundo de Apoio para Ações Voltadas à Reciclagem (Favorecicle) e Fundos de Investimentos para Projetos de Reciclagem (ProRecicle).",
+"situacao": "vigente",
+"apelidos": [
+"Lei de Incentivo à Reciclagem"
+],
+"nota": "",
+"temas": {
+"redacao-alterada": "art4_cpt_inc1"
+},
+"ambiental": true
 },
 {
 "arquivo": "lei-federal-14273-2021",
@@ -31134,6 +31307,19 @@ window.CATALOGO_NORMAS = [
 "temas": {}
 },
 {
+"arquivo": "resolucao-conama-511-2025",
+"norma": "Resolução CONAMA nº 511, de 19 de dezembro de 2025",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2025,
+"ementa": "Define princípios e diretrizes para a incorporação da justiça climática e do combate ao racismo ambiental nas políticas e ações ambientais, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Justiça climática e combate ao racismo ambiental",
+"temas": {}
+},
+{
 "arquivo": "resolucao-conama-513-2026",
 "norma": "Resolução CONAMA nº 513/2026",
 "tipo": "resolucao",
@@ -35066,6 +35252,18 @@ window.AUXILIARES_NORMAS = [
 "nota": ""
 },
 {
+"arquivo": "instrucao-normativa-ibama-12-2025",
+"norma": "Instrução Normativa IBAMA nº 12/2025",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2025,
+"ementa": "Altera o Anexo II da Instrução Normativa Ibama nº 12, de 20 de agosto de 2021, que regulamenta a obrigação de inscrição no Cadastro Técnico Federal de Atividades e Instrumentos de Defesa Ambiental.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
 "arquivo": "instrucao-normativa-ibama-19-2024",
 "norma": "Instrução Normativa IBAMA nº 19, de 8 de novembro de 2024",
 "tipo": "instrucao-normativa",
@@ -35073,6 +35271,18 @@ window.AUXILIARES_NORMAS = [
 "orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
 "ano": 2024,
 "ementa": "Altera a Instrução Normativa Ibama nº 21, de 23 de dezembro de 2014, que institui o Sistema Nacional de Controle da Origem dos Produtos Florestais - Sinaflor.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "instrucao-normativa-ibama-19-2025",
+"norma": "Instrução Normativa IBAMA nº 19/2025",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2025,
+"ementa": "Altera a Instrução Normativa nº 13, de 4 de novembro de 2022, que regulamenta a Taxa de Manutenção de Registro ou da Classificação do Potencial de Periculosidade Ambiental.",
 "situacao": "vigente",
 "apelidos": [],
 "nota": ""
@@ -35121,6 +35331,18 @@ window.AUXILIARES_NORMAS = [
 "orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
 "ano": 2026,
 "ementa": "Altera a Instrução Normativa nº 28, de 11 de dezembro de 2024, que estabelece os procedimentos relativos às atividades de Manejo Florestal Sustentável das espécies listadas no Anexo II da Convenção sobre o Comércio Internacional das Espécies da Flora e Fauna Selvagens em Perigo de Extinção - CITES.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "instrucao-normativa-ibama-8-2023",
+"norma": "Instrução Normativa IBAMA nº 8/2023",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2023,
+"ementa": "Excluir do Anexo I da Instrução Normativa Ibama nº 13, de 23 de agosto de 2021, a descrição de código 21 - 64 (Exportação de carvão vegetal de espécies exóticas - Instrução Normativa Ibama nº 15/2011, art. 2º, § 1º).",
 "situacao": "vigente",
 "apelidos": [],
 "nota": ""
@@ -37245,6 +37467,18 @@ window.AUXILIARES_NORMAS = [
 "orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama",
 "ano": 2022,
 "ementa": "Altera o anexo do Procedimento Operacional Padrão (POP) para o Levantamento de Informações, pela Fiscalização, para a Caracterização de Dano Ambiental Causado por Transporte, Beneficiamento, Comércio, Consumo e/ou Armazenamento de Produto Florestal Madeireiro sem Origem instituído pela PORTARIA Nº 115, DE 3 DE OUTUBRO DE 2022.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": ""
+},
+{
+"arquivo": "portaria-ibama-184-2024",
+"norma": "Portaria IBAMA nº 184/2024",
+"tipo": "portaria",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2024,
+"ementa": "Altera a Portaria nº 30, de 14 de março de 2024, para dispor sobre o prazo de vigência da tabela II do anexo.",
 "situacao": "vigente",
 "apelidos": [],
 "nota": ""

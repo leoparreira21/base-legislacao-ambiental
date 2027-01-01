@@ -12,6 +12,7 @@ publicacao: "Diário Oficial da União nº 188, de 01/10/2009, páginas 64-65"
 ementa: "Dispõe sobre a prevenção à degradação ambiental causada por pneus inservíveis e sua destinação ambientalmente adequada, e dá outras providências."
 situacao: vigente
 regulamenta: []
+regulamentado_por: ["[[instrucao-normativa-ibama-9-2021]]"]
 altera: []
 alterado_por: []
 revoga: ["[[resolucao-conama-258-1999]]", "[[resolucao-conama-301-2002]]"]
