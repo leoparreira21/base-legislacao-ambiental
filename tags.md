@@ -381,10 +381,8 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#inexigibilidade` | 6 |
 | `#infiltracao` | 4 |
 | `#informacao-falsa` | 6 |
-| `#informacao-pessoal` | 2 |
 | `#infracao-ambiental` | 61 |
 | `#infracao-sanitaria` | 4 |
-| `#injecao` | 1 |
 | `#insalubridade` | 1 |
 | `#inspecao-seguranca` | 2 |
 | `#inspecao-veicular` | 3 |
@@ -427,7 +425,6 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#laudo-geotecnico` | 2 |
 | `#laudo-tecnico` | 15 |
 | `#lavagem-veiculo` | 5 |
-| `#ldm` | 1 |
 | `#lenha` | 9 |
 | `#liberacao-comercial` | 2 |
 | `#licenca-ampliacao` | 39 |

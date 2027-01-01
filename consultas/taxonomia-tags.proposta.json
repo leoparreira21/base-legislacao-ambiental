@@ -1938,13 +1938,6 @@
       "anotavel": true
     },
     {
-      "id": "injecao",
-      "grupo": "tema/agua",
-      "pai": null,
-      "status": "proposta-de-organizacao",
-      "anotavel": true
-    },
-    {
       "id": "inspecao-seguranca",
       "grupo": "tema/seguranca-saude",
       "pai": null,
@@ -2122,13 +2115,6 @@
     {
       "id": "lavagem-veiculo",
       "grupo": "atividade/industrial-servicos",
-      "pai": null,
-      "status": "proposta-de-organizacao",
-      "anotavel": true
-    },
-    {
-      "id": "ldm",
-      "grupo": "tecnico/parametro-monitoramento",
       "pai": null,
       "status": "proposta-de-organizacao",
       "anotavel": true

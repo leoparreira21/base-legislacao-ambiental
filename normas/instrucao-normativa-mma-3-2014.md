@@ -15,7 +15,7 @@ alterado_por: []
 revoga: []
 revogado_por: []
 cita: ["[[decreto-federal-7724-2012]]", "[[decreto-federal-7830-2012]]", "[[decreto-federal-7845-2012]]", "[[decreto-federal-8135-2013]]", "[[decreto-lei-federal-5844-1943]]", "[[lei-federal-12527-2011]]", "[[lei-federal-5172-1966]]", "[[lei-federal-8112-1990]]", "[[lei-federal-9609-1998]]"]
-tags: [car, sicar, sistema-informacao-ambiental, informacao-pessoal, transparencia]
+tags: [car, sicar, sistema-informacao-ambiental, transparencia]
 fonte: "Portal do SICAR/CAR (car.gov.br/leis/IN_CAR_3.pdf), PDF institucional da instrução normativa com a assinatura da Ministra; conversão e conferência em 16/12/2026"
 publicacao: "Instrução Normativa assinada em 18/12/2014; a data e a página de publicação no Diário Oficial da União não constam do PDF"
 ---
