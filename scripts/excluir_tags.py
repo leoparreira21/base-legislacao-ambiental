@@ -1,12 +1,14 @@
-"""Exclui ou mescla tags temáticas em toda a base.
+"""Exclui, mescla, renomeia ou muda de grupo as tags temáticas em toda a base.
 
 Uso:
   python scripts/excluir_tags.py tag1 tag2 ...            # simulação: mostra o que mudaria
   python scripts/excluir_tags.py --aplicar tag1 tag2 ...  # grava
   python scripts/excluir_tags.py --mesclar DESTINO ORIGEM1 ORIGEM2 ...            # simulação da mescla
   python scripts/excluir_tags.py --aplicar --mesclar DESTINO ORIGEM1 ORIGEM2 ...  # ORIGENs viram DESTINO
-  python scripts/excluir_tags.py --dados                  # regrava docs/tags-editaveis.json (lista da página de exclusão)
-  python scripts/excluir_tags.py --pagina SAIDA.html      # monta a página interativa de exclusão com os dados atuais
+  python scripts/excluir_tags.py [--aplicar] --renomear ATUAL NOVO                # troca o nome de uma tag
+  python scripts/excluir_tags.py [--aplicar] --grupo GRUPO TAG1 TAG2 ...          # muda as tags de grupo na taxonomia
+  python scripts/excluir_tags.py --dados                  # regrava docs/tags-editaveis.json (lista da página de edição)
+  python scripts/excluir_tags.py --pagina SAIDA.html      # monta a página interativa de edição com os dados atuais
 
 Onde a tag é apagada:
   - campo `tags` do frontmatter de normas/, normas/anexos/ e normas/comentarios/;
@@ -18,7 +20,13 @@ Depois rode `python scripts/validar.py` e `python scripts/gerar_html.py` (html/ 
 Mesclar: cada ORIGEM é trocada por DESTINO no frontmatter (sem repetir) e no corpo; na taxonomia
 os nós das origens saem, os filhos passam para DESTINO e as origens viram aliases de DESTINO.
 DESTINO pode ser uma das tags, outra tag existente ou um nome novo (herda o nó da primeira origem).
-Tags de controle (#revogado, #redacao-alterada, #incluido, #inconstitucional, #anexo-pendente) não podem ser excluídas.
+Renomear: como a mescla, mas NOVO não pode existir na base (se existe, é mescla); o nome também é trocado
+em consultas/formas-tags.json e consultas/tags-sem-tema.json, e o antigo vira alias e fica no histórico.
+Mudar de grupo: só mexe em consultas/taxonomia-tags.proposta.json. GRUPO tem de ser um dos `grupos` dela.
+Tag sem nó ganha um. Pai e filhos ficam sempre no mesmo grupo: a tag que muda solta o pai de outro grupo,
+e os filhos que ficam no grupo antigo passam ao pai dela.
+Num pedido com várias operações, a ordem é: excluir, mesclar, renomear, mudar de grupo (com o nome novo).
+Tags de controle (#revogado, #redacao-alterada, #incluido, #inconstitucional, #anexo-pendente) não podem ser editadas.
 """
 import glob
 import json
@@ -33,12 +41,18 @@ TAXONOMIA = ROOT / 'consultas/taxonomia-tags.proposta.json'
 DADOS = ROOT / 'docs/tags-editaveis.json'
 MODELO = ROOT / 'scripts/modelos/exclusao-tags.html'
 HISTORICO = ROOT / 'consultas/historico-tags.json'
+FORMAS = ROOT / 'consultas/formas-tags.json'
+SEM_TEMA = ROOT / 'consultas/tags-sem-tema.json'
+GRUPO_CONTROLE = 'controle-editorial'
 
 
 def registrar(excluidas=(), mesclas=None):
     """Guarda a decisão em consultas/historico-tags.json (usado por normalizar_tags.py)."""
     h = json.loads(HISTORICO.read_text(encoding='utf-8'))
     mes = h['mescladas']
+    for d in set((mesclas or {}).values()):  # o destino está em uso: voltar a um nome antigo não pode criar ciclo
+        mes.pop(d, None)
+        h['excluidas'] = [t for t in h['excluidas'] if t != d]
     for o, d in (mesclas or {}).items():
         mes[o] = d
     for o in list(mes):  # resolve cadeias: a -> b e b -> c vira a -> c
@@ -98,12 +112,14 @@ def gerar_dados():
         if ' – ' in n and a.startswith('normas/anexos/'):
             rot, mae = n.split(' – ', 1)
             nomes[a] = f'{por_stem.get(mae, mae)}, {rot}'
-    grupo = {n['id']: n.get('grupo') for n in json.loads(TAXONOMIA.read_text(encoding='utf-8'))['nos']}
+    tax = json.loads(TAXONOMIA.read_text(encoding='utf-8'))
+    grupo = {n['id']: n.get('grupo') for n in tax['nos']}
     commit = subprocess.run(['git', 'rev-parse', '--short', 'HEAD'], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     docs = sorted({a for arqs in uso.values() for a in arqs})
     idx = {a: i for i, a in enumerate(docs)}
     dados = {
         'commit': commit,
+        'grupos': sorted(g for g in tax['grupos'] if g != GRUPO_CONTROLE),
         'docs': [[a, nomes[a]] for a in docs],
         'tags': [{'tag': t, 'grupo': grupo.get(t) or '', 'd': sorted(idx[a] for a in arqs)}
                  for t, arqs in sorted(uso.items())],
@@ -209,6 +225,33 @@ def mesclar(destino, origens, aplicar):
     print(f'{len(origens)} tag(s) {acao} em #{destino}: {mudados} arquivo(s) de normas.')
 
 
+def trocar_referencias(atual, novo):
+    """Troca o nome da tag nas listas da busca por sentido, sem refazer a formatação dos arquivos."""
+    velho, para = f'"{atual}"', f'"{novo}"'
+    s = FORMAS.read_text(encoding='utf-8')
+    s = re.sub(r'"amplas":\s*\[[^\]]*\]', lambda m: m[0].replace(velho, para), s)
+    s = re.sub(re.escape(velho) + r'(?=\s*:)', para, s)
+    FORMAS.write_text(s, encoding='utf-8')
+    SEM_TEMA.write_text(SEM_TEMA.read_text(encoding='utf-8').replace(velho, para), encoding='utf-8')
+
+
+def mudar_grupo(tax, grupo, alvo):
+    """Altera `tax`. Devolve as tags que de fato mudaram de grupo."""
+    nos = {n['id']: n for n in tax['nos']}
+    mudadas = [t for t in sorted(alvo) if t not in nos or nos[t]['grupo'] != grupo]
+    for t in mudadas:
+        if t not in nos:
+            nos[t] = {'id': t, 'grupo': grupo, 'pai': None, 'status': 'proposta-de-organizacao', 'anotavel': True}
+        nos[t]['grupo'] = grupo
+    for n in nos.values():  # sobe até um ancestral do mesmo grupo
+        p = n.get('pai')
+        while p and nos[p]['grupo'] != n['grupo']:
+            p = nos[p].get('pai')
+        n['pai'] = p
+    tax['nos'] = sorted(nos.values(), key=lambda n: n['id'])
+    return mudadas
+
+
 def main(args):
     if '--dados' in args:
         gerar_dados()
@@ -221,6 +264,51 @@ def main(args):
         print(f'página em {saida}')
         return 0
     aplicar = '--aplicar' in args
+    if '--renomear' in args:
+        nomes = [a.strip().strip('#,') for a in args if not a.startswith('--')]
+        if len(nomes) != 2 or nomes[0] == nomes[1]:
+            print('Use: --renomear ATUAL NOVO')
+            return 1
+        atual, novo = nomes
+        uso = vocabulario()
+        erro = (f'Nome inválido: {novo} (minúsculas, sem acento, hífen entre palavras)' if not FORMATO.match(novo)
+                else 'Tags de controle não podem ser renomeadas nem usadas como nome novo.' if {atual, novo} & CONTROLE
+                else f'Tag que não existe na base: {atual}' if atual not in uso
+                else f'#{novo} já existe na base: para juntar as duas, use --mesclar {novo} {atual}' if novo in uso
+                else '')
+        if erro:
+            print(erro)
+            return 1
+        mesclar(novo, {atual}, aplicar)
+        if aplicar:
+            trocar_referencias(atual, novo)
+            gerar_dados()
+        return 0
+    if '--grupo' in args:
+        nomes = [a.strip().strip('#,') for a in args if not a.startswith('--')]
+        if len(nomes) < 2:
+            print('Use: --grupo GRUPO TAG1 [TAG2 ...]')
+            return 1
+        grupo, alvo = nomes[0], set(nomes[1:])
+        tax = json.loads(TAXONOMIA.read_text(encoding='utf-8'))
+        grupos = [g for g in tax['grupos'] if g != GRUPO_CONTROLE]
+        if grupo not in grupos:
+            print(f'Grupo que não existe na taxonomia: {grupo}. Grupos: {", ".join(grupos)}')
+            return 1
+        if alvo & CONTROLE:
+            print(f'Tags de controle não mudam de grupo: {sorted(alvo & CONTROLE)}')
+            return 1
+        desconhecidas = alvo - set(vocabulario())
+        if desconhecidas:
+            print(f'Tags que não existem na base: {sorted(desconhecidas)}')
+            return 1
+        mudadas = mudar_grupo(tax, grupo, alvo)
+        if aplicar:
+            TAXONOMIA.write_text(json.dumps(tax, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+            gerar_dados()
+        acao = 'passaram' if aplicar else 'passariam (simulação; use --aplicar)'
+        print(f'{len(mudadas)} tag(s) {acao} para o grupo {grupo}; {len(alvo) - len(mudadas)} já estavam nele.')
+        return 0
     if '--mesclar' in args:
         nomes = [a.strip().lstrip('#').strip(',') for a in args if not a.startswith('--')]
         nomes = [a for a in nomes if a]

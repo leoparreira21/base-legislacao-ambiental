@@ -98,6 +98,8 @@ Títulos, capítulos e seções usam `##`, `###`, `####` e `#####`; artigos usam
 - Reaproveite as tags de `tags.md` (gerado do frontmatter) antes de criar uma nova. Antes de gravar as tags de uma norma nova, passe a lista por `python scripts/normalizar_tags.py`: ela troca tags já mescladas pelo destino, descarta as já excluídas (histórico em `consultas/historico-tags.json`) e aponta as parecidas com as existentes.
 - Para excluir tags de toda a base: `python scripts/excluir_tags.py --aplicar tag1 tag2` (frontmatter, taxonomia e `tags.md`; recusa as tags de controle). Sem `--aplicar`, só simula.
 - Para mesclar tags que representam a mesma coisa: `python scripts/excluir_tags.py --aplicar --mesclar destino origem1 origem2` (as origens viram o destino no frontmatter e aliases na taxonomia).
+- Para renomear uma tag: `python scripts/excluir_tags.py --aplicar --renomear atual novo` (recusa um nome que já existe; nesse caso é mescla). O nome também é trocado em `consultas/formas-tags.json` e `consultas/tags-sem-tema.json`, e o antigo fica como alias.
+- Para mudar tags de grupo: `python scripts/excluir_tags.py --aplicar --grupo tema/agua tag1 tag2` (só a taxonomia; os grupos são os do campo `grupos` de `consultas/taxonomia-tags.proposta.json`).
 - Exceção: as tags de controle `#revogado`, `#redacao-alterada`, `#incluido`, `#inconstitucional` e `#anexo-pendente` continuam no dispositivo, porque marcam a situação do texto (a página HTML acinzenta o revogado e `--afetados` acha remissões a dispositivos alterados). No artigo inteiro, elas vão numa linha `Tags:` logo abaixo do cabeçalho.
 
 ### Fidelidade ao texto
