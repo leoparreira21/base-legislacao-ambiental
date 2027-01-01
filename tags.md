@@ -73,7 +73,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#atividade-vinculada` | 7 |
 | `#atuacao-supletiva` | 2 |
 | `#audiencia-publica` | 11 |
-| `#auditoria` | 23 |
+| `#auditoria` | 24 |
 | `#auto-infracao` | 19 |
 | `#autodiagnose` | 7 |
 | `#automonitoramento` | 31 |
@@ -188,7 +188,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#credito-rural` | 2 |
 | `#crematorio` | 1 |
 | `#crime-ambiental` | 15 |
-| `#ctf` | 37 |
+| `#ctf` | 39 |
 | `#ctnbio` | 2 |
 | `#cubagem` | 4 |
 | `#curtume` | 2 |
@@ -246,7 +246,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
 | `#educacao-ambiental` | 31 |
-| `#efluente` | 118 |
+| `#efluente` | 119 |
 | `#eletroeletronico` | 5 |
 | `#eletromagnetico` | 5 |
 | `#embalagem` | 18 |
@@ -295,7 +295,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#faxinal` | 2 |
 | `#fca` | 1 |
 | `#fertilizante` | 11 |
-| `#fiscalizacao` | 98 |
+| `#fiscalizacao` | 99 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
 | `#flora` | 50 |
@@ -498,7 +498,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#mobilidade-urbana` | 2 |
 | `#modalidade` | 15 |
 | `#modulo-fiscal` | 3 |
-| `#monitoramento` | 131 |
+| `#monitoramento` | 132 |
 | `#monitoramento-continuo` | 5 |
 | `#monitoramento-descontinuo` | 2 |
 | `#monitoramento-entorno` | 2 |
@@ -585,7 +585,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#periculosidade-ambiental` | 2 |
 | `#periculosidade-ocupacional` | 1 |
 | `#perimetro-urbano` | 1 |
-| `#pesca` | 64 |
+| `#pesca` | 65 |
 | `#pesquisa` | 2 |
 | `#pesquisa-cientifica` | 3 |
 | `#pesquisa-mineral` | 7 |
@@ -613,7 +613,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#plano-estadual-residuos-solidos` | 3 |
 | `#plano-gerencia-rejeito-radioativo` | 2 |
 | `#plano-gerenciamento` | 2 |
-| `#plano-gerenciamento-residuos-solidos` | 58 |
+| `#plano-gerenciamento-residuos-solidos` | 59 |
 | `#plano-intervencao` | 2 |
 | `#plano-manejo` | 29 |
 | `#plano-nacional-residuos` | 2 |
@@ -652,7 +652,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#potencial-poluidor` | 19 |
 | `#pousio` | 4 |
 | `#praia` | 3 |
-| `#prazo` | 107 |
+| `#prazo` | 109 |
 | `#prescricao` | 1 |
 | `#prevencao` | 1 |
 | `#prevencao-incendio` | 1 |
@@ -668,7 +668,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 6 |
 | `#produto-florestal-nao-madeireiro` | 12 |
-| `#produto-perigoso` | 23 |
+| `#produto-perigoso` | 25 |
 | `#produto-remediador` | 2 |
 | `#programa-ambiental` | 9 |
 | `#programa-inspecao-manutencao` | 2 |
@@ -732,7 +732,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#relatorio-ambiental` | 1 |
 | `#relatorio-ambiental-preliminar` | 37 |
 | `#relatorio-atendimento-condicionante` | 6 |
-| `#relatorio-atividade` | 2 |
+| `#relatorio-atividade` | 4 |
 | `#relatorio-caracterizacao-flora` | 9 |
 | `#relatorio-encerramento` | 1 |
 | `#relatorio-semestral` | 1 |
@@ -755,7 +755,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-perigoso` | 32 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 29 |
-| `#residuo-solido` | 137 |
+| `#residuo-solido` | 139 |
 | `#residuo-solido-urbano` | 34 |
 | `#residuo-terceiro` | 1 |
 | `#responsavel-legal` | 10 |
@@ -839,7 +839,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#taxa-ambiental` | 66 |
 | `#taxa-aplicacao` | 6 |
 | `#taxonomia-sustentavel` | 1 |
-| `#tcfa` | 4 |
+| `#tcfa` | 5 |
 | `#tecnologia-controle` | 1 |
 | `#tecnologia-inovacao` | 3 |
 | `#teleatendimento` | 1 |
@@ -870,7 +870,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#transparencia` | 3 |
 | `#transporte` | 36 |
 | `#transporte-florestal` | 7 |
-| `#transporte-produtos-perigosos` | 4 |
+| `#transporte-produtos-perigosos` | 6 |
 | `#transporte-residuos` | 23 |
 | `#tratamento-efluente` | 37 |
 | `#tratamento-residuo` | 16 |
