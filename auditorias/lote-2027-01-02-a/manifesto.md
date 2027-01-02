@@ -5,7 +5,7 @@ Ramo `codex/federal-extra-2027-01-02-a`. Base `24d884af31e451c5fb161143f71b3e8fd
 | Linha da planilha | Registro na fila | Slug | Situação | Evidência |
 |---:|---:|---|---|---|
 | 190 | 1772 | `decreto-federal-11310-2022` | Mista, convertida e validada | [revisão](decreto-federal-11310-2022.revisao.md) · [norma](../../normas/decreto-federal-11310-2022.md) |
-| 804 | 1922 | `decreto-federal-9640-2018` | Fila: pendente | A processar |
+| 804 | 1922 | `decreto-federal-9640-2018` | Diretora, convertida e validada | [revisão](decreto-federal-9640-2018.revisao.md) · [norma](../../normas/decreto-federal-9640-2018.md) |
 | 557 | 2281 | `lei-federal-13576-2017` | Fila: pendente | A processar |
 | 562 | 1930 | `decreto-federal-9888-2019` | Fila: pendente | A processar |
 | 2177 | 2287 | `lei-federal-14590-2023` | Fila: pendente | A processar |

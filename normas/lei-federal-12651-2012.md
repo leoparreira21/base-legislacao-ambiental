@@ -15,7 +15,7 @@ situacao: vigente
 nomes_alternativos: ["Novo Código Florestal"]
 texto: "compilado (atualizado até a Lei nº 15.042/2024, conforme as anotações do texto da Câmara dos Deputados); sem as redações anteriores"
 regulamenta: []
-regulamentado_por: []
+regulamentado_por: ["[[decreto-federal-9640-2018]]"]
 altera: ["[[lei-federal-6938-1981]]", "[[lei-federal-9393-1996]]", "[[lei-federal-11428-2006]]"]
 alterado_por: ["[[medida-provisoria-571-2012]]", "[[lei-federal-12727-2012]]", "[[lei-federal-13295-2016]]", "[[lei-federal-13465-2017]]", "[[lei-federal-13887-2019]]", "[[lei-federal-14285-2021]]", "[[lei-federal-14406-2022]]", "[[lei-federal-14595-2023]]", "[[lei-federal-14653-2023]]", "[[lei-federal-14932-2024]]", "[[lei-federal-14944-2024]]", "[[lei-federal-15042-2024]]"]
 revoga: ["[[lei-federal-4771-1965]]", "[[lei-federal-7754-1989]]", "[[medida-provisoria-2166-67-2001]]"]
