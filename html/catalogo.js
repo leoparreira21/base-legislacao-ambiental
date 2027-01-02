@@ -9100,6 +9100,36 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "instrucao-normativa-ibama-22-2021",
+"norma": "Instrução Normativa IBAMA nº 22/2021",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2021,
+"ementa": "Regulamenta o Relatório Anual de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais e revoga os atos normativos consolidados, em atendimento ao Decreto nº 10.139, de 28 de novembro de 2019.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Relatório anual de atividades potencialmente poluidoras (RAPP)",
+"temas": {
+"redacao-alterada": "art6_cpt",
+"incluido": "art11_par1",
+"revogado": "anexo45_lin1"
+}
+},
+{
+"arquivo": "instrucao-normativa-ibama-27-2023",
+"norma": "Instrução Normativa IBAMA nº 27/2023",
+"tipo": "instrucao-normativa",
+"esfera": "federal",
+"orgao": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA",
+"ano": 2023,
+"ementa": "Altera a Instrução Normativa Ibama nº 22, de 22 de dezembro de 2021, que regulamenta o Relatório Anual de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Alterações e implantação dos formulários do RAPP",
+"temas": {}
+},
+{
 "arquivo": "instrucao-normativa-ibama-28-2024",
 "norma": "Instrução Normativa IBAMA nº 28/2024",
 "tipo": "instrucao-normativa",

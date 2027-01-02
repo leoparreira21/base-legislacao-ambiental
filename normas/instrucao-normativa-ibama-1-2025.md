@@ -56,38 +56,38 @@ fonte: "https://www.ibama.gov.br/component/legislacao/?legislacao=139464&view=le
 
 ###### Art. 2º {#art2}
 
-**Art. 2º, caput** {#art2_cpt} Com relação aos dados de 1º de janeiro a 31 de dezembro de 2024, considerando regime de transição entre sistemas, a entrega de informações referentes ao Anexo N da [[instrucao-normativa-ibama-22-2021|Instrução Normativa nº 22, de 22 de dezembro de 2021]], no período de 1º de fevereiro a 31 de março de 2025, será feita utilizando-se o formulário do [[#anexo1|Anexo desta Instrução Normativa]].
+**Art. 2º, caput** {#art2_cpt} Com relação aos dados de 1º de janeiro a 31 de dezembro de 2024, considerando regime de transição entre sistemas, a entrega de informações referentes ao [[instrucao-normativa-ibama-22-2021#anexo41|Anexo N]] da [[instrucao-normativa-ibama-22-2021|Instrução Normativa nº 22, de 22 de dezembro de 2021]], no período de 1º de fevereiro a 31 de março de 2025, será feita utilizando-se o formulário do [[#anexo1|Anexo desta Instrução Normativa]].
 
 ###### Art. 3º {#art3}
 
 **Art. 3º, caput** {#art3_cpt} Com relação aos dados de 1º de janeiro a 31 de dezembro de 2025, a entrega de informações terá início em 1º de fevereiro de 2026 para os seguintes formulários da [[instrucao-normativa-ibama-22-2021|Instrução Normativa nº 22, de 22 de dezembro de 2021]]:
-- **Art. 3º, caput, inciso I** {#art3_cpt_inc1} Anexo N;
-- **Art. 3º, caput, inciso II** {#art3_cpt_inc2} Anexo X;
-- **Art. 3º, caput, inciso III** {#art3_cpt_inc3} Anexo Y; e
-- **Art. 3º, caput, inciso IV** {#art3_cpt_inc4} Anexo Z.
+- **Art. 3º, caput, inciso I** {#art3_cpt_inc1} [[instrucao-normativa-ibama-22-2021#anexo41|Anexo N]];
+- **Art. 3º, caput, inciso II** {#art3_cpt_inc2} [[instrucao-normativa-ibama-22-2021#anexo51|Anexo X]];
+- **Art. 3º, caput, inciso III** {#art3_cpt_inc3} [[instrucao-normativa-ibama-22-2021#anexo52|Anexo Y]]; e
+- **Art. 3º, caput, inciso IV** {#art3_cpt_inc4} [[instrucao-normativa-ibama-22-2021#anexo53|Anexo Z]].
 
 ###### Art. 4º {#art4}
 
-**Art. 4º, caput** {#art4_cpt} O Anexo Y da [[instrucao-normativa-ibama-22-2021|Instrução Normativa Ibama nº 22, de dezembro de 2021]], passa a vigorar com as seguintes alterações:
+**Art. 4º, caput** {#art4_cpt} O [[instrucao-normativa-ibama-22-2021#anexo52|Anexo Y]] da [[instrucao-normativa-ibama-22-2021|Instrução Normativa Ibama nº 22, de dezembro de 2021]], passa a vigorar com as seguintes alterações:
 
-> **Nova redação – Anexo Y da [[instrucao-normativa-ibama-22-2021|IN Ibama 22/2021]]** {#art4_cpt_alt1}
+> **Nova redação – Anexo Y da [[instrucao-normativa-ibama-22-2021#anexo52|IN Ibama 22/2021]]** {#art4_cpt_alt1}
 > "ANEXO Y
 
-> **Nova redação – Anexo Y da [[instrucao-normativa-ibama-22-2021|IN Ibama 22/2021]]** {#art4_cpt_alt2}
+> **Nova redação – Anexo Y da [[instrucao-normativa-ibama-22-2021#anexo52|IN Ibama 22/2021]]** {#art4_cpt_alt2}
 > FORMULÁRIO RECURSOS PESQUEIROS
 
-> **Nova redação – Anexo Y da [[instrucao-normativa-ibama-22-2021|IN Ibama 22/2021]]** {#art4_cpt_alt3}
+> **Nova redação – Anexo Y da [[instrucao-normativa-ibama-22-2021#anexo52|IN Ibama 22/2021]]** {#art4_cpt_alt3}
 > ...................................................................................................................................
 
-> **Nova redação – Anexo Y da [[instrucao-normativa-ibama-22-2021|IN Ibama 22/2021]]** {#art4_cpt_alt4}
+> **Nova redação – Anexo Y da [[instrucao-normativa-ibama-22-2021#anexo52_lin7|IN Ibama 22/2021]]** {#art4_cpt_alt4}
 > 4. Categoria
 
-> **Nova redação – Anexo Y da [[instrucao-normativa-ibama-22-2021|IN Ibama 22/2021]]** {#art4_cpt_alt5}
+> **Nova redação – Anexo Y da [[instrucao-normativa-ibama-22-2021#anexo52|IN Ibama 22/2021]]** {#art4_cpt_alt5}
 > ......................................................................................................................... (NR)"
 
 ###### Art. 5º {#art5}
 
-**Art. 5º, caput** {#art5_cpt} Fica revogado o ANEXO U da [[instrucao-normativa-ibama-22-2021|Instrução Normativa Ibama nº 22, de 22 de dezembro de 2021]], publicada no Diário Oficial da União de 27 de dezembro de 2021.
+**Art. 5º, caput** {#art5_cpt} Fica revogado o [[instrucao-normativa-ibama-22-2021#anexo48|ANEXO U]] da [[instrucao-normativa-ibama-22-2021|Instrução Normativa Ibama nº 22, de 22 de dezembro de 2021]], publicada no Diário Oficial da União de 27 de dezembro de 2021.
 
 ###### Art. 6º {#art6}
 
@@ -116,4 +116,4 @@ fonte: "https://www.ibama.gov.br/component/legislacao/?legislacao=139464&view=le
 ## Notas de transcrição {#notas-transcricao}
 
 - [Texto oficial integral do Ibama](https://www.ibama.gov.br/component/legislacao/?legislacao=139464&view=legislacao) e [publicação no DOU](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/01/2025&jornal=515&pagina=57&totalArquivos=98). Preservadas as linhas pontilhadas do art. 4º, a data incompleta da remissão (“de dezembro de 2021”) e a pontuação no fecho do formulário.
-- O art. 5º revoga apenas o Anexo U da IN Ibama 22/2021. O texto da norma-mãe ainda está pendente no acervo. Os arts. 2º e 3º estabelecem comandos transitórios próprios para o envio das informações dos anos de referência 2024 e 2025.
+- O art. 5º revoga apenas o Anexo U da IN Ibama 22/2021. A norma-mãe foi incorporada; ver [[instrucao-normativa-ibama-22-2021#anexo48|Anexo U (revogado)]]. Os arts. 2º e 3º estabelecem comandos transitórios próprios para o envio das informações dos anos de referência 2024 e 2025.
