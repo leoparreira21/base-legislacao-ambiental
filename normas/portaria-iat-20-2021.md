@@ -150,7 +150,7 @@ RESOLVE
 - **ANEXO I, linha 23** {#anexo1_lin23} b) Cada Categoria de Empreendimento terá seu quadro configurado de acordo
 - **ANEXO I, linha 24** {#anexo1_lin24} com a sua especificidade.
 - **ANEXO I, linha 25** {#anexo1_lin25} GI – GRAU DE IMPACTO CA – Compensação Ambiental (%)
-- **ANEXO I, linha 26** {#anexo1_lin26} 0 a 10 CA = GI x 0,110
+- **ANEXO I, linha 26** {#anexo1_lin26} 0 a 10 $\text{CA} = \text{GI} \times 0{,}110$
 - **ANEXO I, linha 27** {#anexo1_lin27} NOTAS EXPLICATIVAS:
 - **ANEXO I, linha 28** {#anexo1_lin28} a) O Grau de Impacto (GI) é a média final dos pesos atribuídos aos
 - **ANEXO I, linha 29** {#anexo1_lin29} Componentes, calculada na tabela de análise da Categoria do
@@ -163,7 +163,7 @@ RESOLVE
 - **ANEXO I, linha 36** {#anexo1_lin36} Custo Total para Implantação do
 - **ANEXO I, linha 37** {#anexo1_lin37} Empreendimento CT - (R$)
 - **ANEXO I, linha 38** {#anexo1_lin38} Valor da Compensação Ambiental (R$)
-- **ANEXO I, linha 39** {#anexo1_lin39} VCA = (CT x CA)/100
+- **ANEXO I, linha 39** {#anexo1_lin39} $\text{VCA} = \frac{(\text{CT} \times \text{CA})}{100}$
 - **ANEXO I, linha 40** {#anexo1_lin40} a) Não são incluídos no custo total do empreendimento investimentos referentes
 - **ANEXO I, linha 41** {#anexo1_lin41} aos planos, projetos e programas exigidos no procedimento de licenciamento
 - **ANEXO I, linha 42** {#anexo1_lin42} ambiental.
@@ -197,7 +197,7 @@ RESOLVE
 - **ANEXO I, linha 70** {#anexo1_lin70} biodiversidade.
 - **ANEXO I, linha 71** {#anexo1_lin71} Média dos
 - **ANEXO I, linha 72** {#anexo1_lin72} pesos =
-- **ANEXO I, linha 73** {#anexo1_lin73} Σ/ 6
+- **ANEXO I, linha 73** {#anexo1_lin73} $\frac{\sum}{6}$
 - **ANEXO I, linha 74** {#anexo1_lin74} PESOS
 - **ANEXO I, linha 75** {#anexo1_lin75} 1) PROXIMIDADE DE UNIDADES DE CONSERVAÇÃO (UC) – conforme
 - **ANEXO I, linha 76** {#anexo1_lin76} Decreto Estadual 3320/04, art.4o
@@ -234,8 +234,8 @@ RESOLVE
 - **ANEXO I, linha 107** {#anexo1_lin107} a) Decretos Federais n° 4.339/02, nº 5.092/04 e n° 5.758/06 e Portaria MMA, nº
 - **ANEXO I, linha 108** {#anexo1_lin108} 009/07
 - **ANEXO I, linha 109** {#anexo1_lin109} b) O MMA mapeou 55 áreas prioritárias para o Estado do Paraná
-- **ANEXO I, linha 110** {#anexo1_lin110} c) Peso para este indicador será = (peso Importância Biológica + peso Prioridade
-- **ANEXO I, linha 111** {#anexo1_lin111} p/ Ação) dividido por 2
+- **ANEXO I, linha 110** {#anexo1_lin110} c) Peso para este indicador será =
+- **ANEXO I, linha 111** {#anexo1_lin111} $\frac{(\text{peso Importância Biológica} + \text{peso Prioridade p/ Ação})}{2}$
 - **ANEXO I, linha 112** {#anexo1_lin112} d) Para análise deste indicador considera-se o Mapa do MMA e listagem
 - **ANEXO I, linha 113** {#anexo1_lin113} específica para o Paraná
 - **ANEXO I, linha 114** {#anexo1_lin114} Importância Biológica
@@ -343,15 +343,15 @@ RESOLVE
 - **ANEXO I, linha 216** {#anexo1_lin216} Paisagem
 - **ANEXO I, linha 217** {#anexo1_lin217} Média final dos
 - **ANEXO I, linha 218** {#anexo1_lin218} pesos =
-- **ANEXO I, linha 219** {#anexo1_lin219} Σ/ 7
+- **ANEXO I, linha 219** {#anexo1_lin219} $\frac{\sum}{7}$
 - **ANEXO I, linha 220** {#anexo1_lin220} PESOS C =
-- **ANEXO I, linha 221** {#anexo1_lin221} 1) FRAGMENTAÇÃO DE HABITATS = Peso a (Redução de Área) + Peso b
-- **ANEXO I, linha 222** {#anexo1_lin222} (Redução da Conectividade) / 2
+- **ANEXO I, linha 221** {#anexo1_lin221} 1) FRAGMENTAÇÃO DE HABITATS =
+- **ANEXO I, linha 222** {#anexo1_lin222} $\text{Peso a (Redução de Área)} + \text{Peso b (Redução da Conectividade)} / 2$
 - **ANEXO I, linha 223** {#anexo1_lin223} Obs: Análise pela projeção em mapas, de uma situação futura, com a implantação
 - **ANEXO I, linha 224** {#anexo1_lin224} do projeto.
 - **ANEXO I, linha 225** {#anexo1_lin225} Peso a 2 6 10
 - **ANEXO I, linha 226** {#anexo1_lin226} % Redução de área <10 10 – 15 > 15
-- **ANEXO I, linha 227** {#anexo1_lin227} a) % Redução de Área = (Área Suprimida : Área Total) x 100
+- **ANEXO I, linha 227** {#anexo1_lin227} a) $\%\,\text{Redução de Área} = \left(\frac{\text{Área Suprimida}}{\text{Área Total}}\right) \times 100$
 - **ANEXO I, linha 228** {#anexo1_lin228} Peso b 2 6 10
 - **ANEXO I, linha 229** {#anexo1_lin229} Área
 - **ANEXO I, linha 230** {#anexo1_lin230} Remanescente
@@ -411,8 +411,8 @@ RESOLVE
 - **ANEXO I, linha 284** {#anexo1_lin284} 6. Observa-se a tendência de desmatamentos, prejudicando a cobertura dos solos?
 - **ANEXO I, linha 285** {#anexo1_lin285} 7. Haverá deposição de produtos que possam gerar contaminação dos solos?
 - **ANEXO I, linha 286** {#anexo1_lin286} Soma das ocorrências positivas
-- **ANEXO I, linha 287** {#anexo1_lin287} Peso = Σ das ocorrências positivas X 10 (peso máximo)/ no
-- **ANEXO I, linha 288** {#anexo1_lin288} total de ocorrências 0-10
+- **ANEXO I, linha 287** {#anexo1_lin287} $\text{Peso} = \frac{\sum\text{ das ocorrências positivas} \times 10\text{ (peso máximo)}}{\text{nº total de ocorrências}}$
+- **ANEXO I, linha 288** {#anexo1_lin288} 0-10
 - **ANEXO I, linha 289** {#anexo1_lin289} 5) RECURSOS HÍDRICOS:
 - **ANEXO I, linha 290** {#anexo1_lin290} PERGUNTAS ORIENTADORAS OU LISTAGEM PARA SIMPLES VERIFICAÇÃO
 - **ANEXO I, linha 291** {#anexo1_lin291} Ocorrência
@@ -441,8 +441,8 @@ RESOLVE
 - **ANEXO I, linha 314** {#anexo1_lin314} 15. Haverá prejuízo à dinâmica da população de ictiofauna e demais comunidades de
 - **ANEXO I, linha 315** {#anexo1_lin315} organismos do meio aquático?
 - **ANEXO I, linha 316** {#anexo1_lin316} Soma das ocorrências positivas
-- **ANEXO I, linha 317** {#anexo1_lin317} Peso = Σ das ocorrências positivas X 10 (peso máximo)/ no
-- **ANEXO I, linha 318** {#anexo1_lin318} total de ocorrências 0-10
+- **ANEXO I, linha 317** {#anexo1_lin317} $\text{Peso} = \frac{\sum\text{ das ocorrências positivas} \times 10\text{ (peso máximo)}}{\text{nº total de ocorrências}}$
+- **ANEXO I, linha 318** {#anexo1_lin318} 0-10
 - **ANEXO I, linha 319** {#anexo1_lin319} 6) CLIMA E QUALIDADE DO AR
 - **ANEXO I, linha 320** {#anexo1_lin320} PERGUNTAS ORIENTADORAS OU LISTAGEM PARA SIMPLES VERIFICAÇÃO
 - **ANEXO I, linha 321** {#anexo1_lin321} Ocorrência
@@ -456,8 +456,8 @@ RESOLVE
 - **ANEXO I, linha 329** {#anexo1_lin329} 6. Haverá emissão de gases?
 - **ANEXO I, linha 330** {#anexo1_lin330} 7. Haverá emissão e concentração de vapores?
 - **ANEXO I, linha 331** {#anexo1_lin331} Soma das ocorrências positivas
-- **ANEXO I, linha 332** {#anexo1_lin332} Peso = Σ das ocorrências positivas X 10 (peso máximo)/ no
-- **ANEXO I, linha 333** {#anexo1_lin333} total de ocorrências 0-10
+- **ANEXO I, linha 332** {#anexo1_lin332} $\text{Peso} = \frac{\sum\text{ das ocorrências positivas} \times 10\text{ (peso máximo)}}{\text{nº total de ocorrências}}$
+- **ANEXO I, linha 333** {#anexo1_lin333} 0-10
 - **ANEXO I, linha 334** {#anexo1_lin334} 7) PAISAGEM
 - **ANEXO I, linha 335** {#anexo1_lin335} Peso Ocorrência
 - **ANEXO I, linha 336** {#anexo1_lin336} 10 Pouco Comprometida - Paisagem quase totalmente íntegra;
@@ -491,7 +491,7 @@ RESOLVE
 - **ANEXO I, linha 364** {#anexo1_lin364} Patrimônio
 - **ANEXO I, linha 365** {#anexo1_lin365} Cultural
 - **ANEXO I, linha 366** {#anexo1_lin366} Média dos pesos =
-- **ANEXO I, linha 367** {#anexo1_lin367} Σ/ 3
+- **ANEXO I, linha 367** {#anexo1_lin367} $\frac{\sum}{3}$
 - **ANEXO I, linha 368** {#anexo1_lin368} PESOS D= 0-10
 - **ANEXO I, linha 369** {#anexo1_lin369} 1) PERGUNTAS ORIENTADORAS, OU LISTAGEM PARA SIMPLES
 - **ANEXO I, linha 370** {#anexo1_lin370} VERIFICAÇÃO DE AÇÕES, SEM CONSIDERAR MAGNITUDE OU
@@ -510,8 +510,8 @@ RESOLVE
 - **ANEXO I, linha 383** {#anexo1_lin383} 6. O empreendimento afetará essa forma de apropriação (Turismo) de forma
 - **ANEXO I, linha 384** {#anexo1_lin384} negativa?
 - **ANEXO I, linha 385** {#anexo1_lin385} Soma das ocorrências positivas
-- **ANEXO I, linha 386** {#anexo1_lin386} Peso = Σ das ocorrências positivas X 10 (peso máximo)/ no
-- **ANEXO I, linha 387** {#anexo1_lin387} total de ocorrências 0-10
+- **ANEXO I, linha 386** {#anexo1_lin386} $\text{Peso} = \frac{\sum\text{ das ocorrências positivas} \times 10\text{ (peso máximo)}}{\text{nº total de ocorrências}}$
+- **ANEXO I, linha 387** {#anexo1_lin387} 0-10
 - **ANEXO I, linha 388** {#anexo1_lin388} Nota Explicativa: Nas pergunta 3 e 5 a resposta positiva implicaria numa provável
 - **ANEXO I, linha 389** {#anexo1_lin389} sensibilidade/ instabilidade sujeita maior a impactos negativos a qualquer momento.
 - **ANEXO I, linha 390** {#anexo1_lin390} 2) REMANEJAMENTO/ ASSENTAMENTO:
@@ -556,8 +556,8 @@ RESOLVE
 - **ANEXO I, linha 429** {#anexo1_lin429} Acessibilidade ao Patrimônio Cultural
 - **ANEXO I, linha 430** {#anexo1_lin430} Σ dos indicadores pontuados ou ocorrências
 - **ANEXO I, linha 431** {#anexo1_lin431} FÓRMULA PARA CÁLCULO DO INDICADOR PC (patrimônio cultural)
-- **ANEXO I, linha 432** {#anexo1_lin432} PC = 10P + 7R + 4A P; R; A = número de ocorrências em cada indicador
-- **ANEXO I, linha 433** {#anexo1_lin433} 5 10; 7; 4 = pesos proporcionais a cada ocorrência
+- **ANEXO I, linha 432** {#anexo1_lin432} $\text{PC} = \frac{10P + 7R + 4A}{5}$ P; R; A = número de ocorrências em cada indicador
+- **ANEXO I, linha 433** {#anexo1_lin433} 10; 7; 4 = pesos proporcionais a cada ocorrência
 - **ANEXO I, linha 434** {#anexo1_lin434} 5 = número de indicadores (denominador constante)
 - **ANEXO I, linha 435** {#anexo1_lin435} V) ANÁLISE DO COMPONENTE: MATRIZ DE IMPACTO
 - **ANEXO I, linha 436** {#anexo1_lin436} NOTAS EXPLICATIVAS:
@@ -571,8 +571,8 @@ RESOLVE
 - **ANEXO I, linha 444** {#anexo1_lin444} Ambientes Impactados
 - **ANEXO I, linha 445** {#anexo1_lin445} Média dos pesos das
 - **ANEXO I, linha 446** {#anexo1_lin446} ocorrências em cada
-- **ANEXO I, linha 447** {#anexo1_lin447} indicador =Σ dos pesos/
-- **ANEXO I, linha 448** {#anexo1_lin448} nº ocorrências possíveis
+- **ANEXO I, linha 447** {#anexo1_lin447} indicador =
+- **ANEXO I, linha 448** {#anexo1_lin448} $\frac{\sum\text{ dos pesos}}{\text{nº ocorrências possíveis}}$
 - **ANEXO I, linha 449** {#anexo1_lin449} (6; 6; 3 e 9)
 - **ANEXO I, linha 450** {#anexo1_lin450} Físico Biótico
 - **ANEXO I, linha 451** {#anexo1_lin451} Sócio –
@@ -630,3 +630,4 @@ Fonte: SIA – Sistema de Informações Ambientais do Paraná (Celepar), consult
 - Síntese editorial a partir do texto. Ementa do rascunho: “Alteração do peso do Grau de Impacto Ambiental e do Fator de Multiplicação para estabelecer critérios de valoração da compensação referente a unidades de proteção integral.”.
 - O preâmbulo cita 12/02/2000 para a Lei 9.985, promulgada em 18/07/2000.
 - Foram removidos os cabeçalhos de página e o endereço repetido do órgão. O anexo consta do SIA com células exportadas como linhas de texto. Conferir a posição dos dados e os limites no DIOE nº 10.858, pp. 41–44, antes de calcular a compensação. O inciso V do art. 2º é repetido na fonte. A cláusula do art. 8º é genérica.
+- Fórmulas do Anexo I conferidas no [PDF da Portaria publicado pelo IAT](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2021-08/portaria_20-2021-_gdp3.pdf), fls. 13–15, 17, 19, 22–26 e 28–29. As expressões que estavam partidas entre linhas foram reunidas, mantendo os identificadores e as faixas de valores. Na fl. 19, a expressão de fragmentação imprime “Peso a (Redução de Área) + Peso b (Redução da Conectividade) / 2” sem delimitar o numerador; manteve-se a divisão linear, sem inferir parênteses. Na fl. 28, o denominador 5 abrange os três termos do PC. A revisão não recompõe as tabelas do Anexo I.
