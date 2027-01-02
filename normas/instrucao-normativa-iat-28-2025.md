@@ -29,23 +29,23 @@ fonte: PDF da republicação assinado digitalmente pelo Diretor-Presidente do IA
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo [[decreto-estadual-9415-2025|Decreto Estadual nº 9.415, de 02 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]];
 
-Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado no Princípio nº 15, da Declaração do Rio de Janeiro de 1992, bem como no [[lei-federal-6938-1981#art2|artigo 2º, incisos I, IV e IX, da Lei Federal nº 6.938, de 31 de agosto de 1981]], que institui a Política Nacional do Meio Ambiente;
+**Considerando 1** {#preambulo_cons1} Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado no Princípio nº 15, da Declaração do Rio de Janeiro de 1992, bem como no [[lei-federal-6938-1981#art2|artigo 2º, incisos I, IV e IX, da Lei Federal nº 6.938, de 31 de agosto de 1981]], que institui a Política Nacional do Meio Ambiente;
 
-Considerando o disposto na [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente - CONAMA, sob nº 237, de 19 de dezembro de 1997]], que dispõe sobre a revisão e complementação dos procedimentos e critérios utilizados para o licenciamento ambiental;
+**Considerando 2** {#preambulo_cons2} Considerando o disposto na [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente - CONAMA, sob nº 237, de 19 de dezembro de 1997]], que dispõe sobre a revisão e complementação dos procedimentos e critérios utilizados para o licenciamento ambiental;
 
-Considerando o [[lei-estadual-19857-2019#art3_par2|§ 2º do art. 3º da Lei 19.857, de 29 de maio de 2019]], que institui o Programa de Integridade e Compliance da Administração Pública Estadual, cujos mecanismos visam proteger o órgão e a entidade, bem como impor aos agentes públicos e políticos o compromisso com a ética, o respeito, a integridade e a eficiência na prestação do serviço público;
+**Considerando 3** {#preambulo_cons3} Considerando o [[lei-estadual-19857-2019#art3_par2|§ 2º do art. 3º da Lei 19.857, de 29 de maio de 2019]], que institui o Programa de Integridade e Compliance da Administração Pública Estadual, cujos mecanismos visam proteger o órgão e a entidade, bem como impor aos agentes públicos e políticos o compromisso com a ética, o respeito, a integridade e a eficiência na prestação do serviço público;
 
-Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
+**Considerando 4** {#preambulo_cons4} Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências;
 
-Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541 de 10 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná;
+**Considerando 5** {#preambulo_cons5} Considerando o [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541 de 10 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná;
 
-Considerando que cabe ao Poder Público Estadual regulamentar e controlar a produção, a comercialização, as técnicas e os métodos de manejo e utilização das substâncias que comportem risco para a vida e para o meio ambiente, em especial agrotóxicos, biocidas, anabolizantes, produtos nocivos em geral e resíduos nucleares, nos termos do [[constituicao-estadual-1989#art207_par1_inc8|Art. 207, § 1º, VIII, da Constituição Estadual do Paraná]];
+**Considerando 6** {#preambulo_cons6} Considerando que cabe ao Poder Público Estadual regulamentar e controlar a produção, a comercialização, as técnicas e os métodos de manejo e utilização das substâncias que comportem risco para a vida e para o meio ambiente, em especial agrotóxicos, biocidas, anabolizantes, produtos nocivos em geral e resíduos nucleares, nos termos do [[constituicao-estadual-1989#art207_par1_inc8|Art. 207, § 1º, VIII, da Constituição Estadual do Paraná]];
 
-Considerando que compete aos Estados e ao Distrito Federal, nos termos do [[constituicao-federal-1988#art23|Art. 23, incisos VI, VII e VIII]] e [[constituicao-federal-1988#art24|Art. 24, da Constituição Federal]], legislar sobre o uso, a produção, o consumo, o comércio e o armazenamento dos agrotóxicos, seus componentes e afins;
+**Considerando 7** {#preambulo_cons7} Considerando que compete aos Estados e ao Distrito Federal, nos termos do [[constituicao-federal-1988#art23|Art. 23, incisos VI, VII e VIII]] e [[constituicao-federal-1988#art24|Art. 24, da Constituição Federal]], legislar sobre o uso, a produção, o consumo, o comércio e o armazenamento dos agrotóxicos, seus componentes e afins;
 
-Considerando a [[lei-federal-14785-2023|Lei Federal nº 14.785, de 27 de dezembro de 2023]], que dispõe sobre a pesquisa, a experimentação, a produção, a embalagem, a rotulagem, o transporte, o armazenamento, a comercialização, a utilização, a importação, a exportação, o destino final dos resíduos e das embalagens, o registro, a classificação, o controle, a inspeção e a fiscalização de agrotóxicos, de produtos de controle ambiental, de seus produtos técnicos e afins; revoga as [[lei-federal-7802-1989|Leis nº 7.802, de 11 de julho de 1989]], e [[lei-federal-9974-2000|9.974, de 6 de junho de 2000]], e partes de anexos das [[lei-federal-6938-1981|Leis nºs 6.938, de 31 de agosto de 1981]], e [[lei-federal-9782-1999|9.782, de 26 de janeiro de 1999]];
+**Considerando 8** {#preambulo_cons8} Considerando a [[lei-federal-14785-2023|Lei Federal nº 14.785, de 27 de dezembro de 2023]], que dispõe sobre a pesquisa, a experimentação, a produção, a embalagem, a rotulagem, o transporte, o armazenamento, a comercialização, a utilização, a importação, a exportação, o destino final dos resíduos e das embalagens, o registro, a classificação, o controle, a inspeção e a fiscalização de agrotóxicos, de produtos de controle ambiental, de seus produtos técnicos e afins; revoga as [[lei-federal-7802-1989|Leis nº 7.802, de 11 de julho de 1989]], e [[lei-federal-9974-2000|9.974, de 6 de junho de 2000]], e partes de anexos das [[lei-federal-6938-1981|Leis nºs 6.938, de 31 de agosto de 1981]], e [[lei-federal-9782-1999|9.782, de 26 de janeiro de 1999]];
 
-Considerando a [[lei-federal-15070-2024|Lei Federal nº 15.070, de 23 de dezembro de 2024]], que dispõe sobre a produção, a importação, a exportação, o registro, a comercialização, o uso, a inspeção, a fiscalização, a pesquisa, a experimentação, a embalagem, a rotulagem, a propaganda, o transporte, o armazenamento, as taxas, a prestação de serviços, a destinação de resíduos e embalagens e os incentivos à produção de bioinsumos para uso agrícola, pecuário, aquícola e florestal; e altera as [[lei-federal-14785-2023|Leis nºs 14.785, de 27 de dezembro de 2023]], [[lei-federal-10603-2002|10.603, de 17 de dezembro de 2002]], e [[lei-federal-6894-1980|6.894, de 16 de dezembro de 1980]],
+**Considerando 9** {#preambulo_cons9} Considerando a [[lei-federal-15070-2024|Lei Federal nº 15.070, de 23 de dezembro de 2024]], que dispõe sobre a produção, a importação, a exportação, o registro, a comercialização, o uso, a inspeção, a fiscalização, a pesquisa, a experimentação, a embalagem, a rotulagem, a propaganda, o transporte, o armazenamento, as taxas, a prestação de serviços, a destinação de resíduos e embalagens e os incentivos à produção de bioinsumos para uso agrícola, pecuário, aquícola e florestal; e altera as [[lei-federal-14785-2023|Leis nºs 14.785, de 27 de dezembro de 2023]], [[lei-federal-10603-2002|10.603, de 17 de dezembro de 2002]], e [[lei-federal-6894-1980|6.894, de 16 de dezembro de 1980]],
 
 RESOLVE
 
@@ -996,8 +996,7 @@ RESOLVE
 
 **Fecho** {#fecho} Republique-se e registre-se.
 
-**Assinatura**
-- EVERTON LUIZ DA COSTA SOUZA – Diretor Presidente do Instituto Água e Terra (assinado digitalmente em 18/11/2025)
+**Assinatura** {#assinatura} EVERTON LUIZ DA COSTA SOUZA – Diretor Presidente do Instituto Água e Terra (assinado digitalmente em 18/11/2025)
 
 ## ANEXOS
 
@@ -1100,29 +1099,29 @@ Modelo de declaração de ausência de embargo. *(Tipo 1: modelo, conteúdo não
 
 - **Anexo XIII, linha 1** {#anexo13_lin1} Situação 1: imóvel atende aos parâmetros do [[#art54|artigo 54]], mas é geminado a outro imóvel.
 - **Anexo XIII, linha 2** {#anexo13_lin2} Seu licenciamento é viável se:
-- **Anexo XIII, linha 3** {#anexo13_lin3} • Seu porte for no enquadramento “micro”, de até 10 m³ de armazenamento de produto;
-- **Anexo XIII, linha 4** {#anexo13_lin4} • Possua paredes próprias, em material que não propicie a propagação de fogo e atenda aos critérios de armazenamento em relação às distâncias de paredes, teto e estruturas elétricas;
-- **Anexo XIII, linha 5** {#anexo13_lin5} • A residência geminada não possua ocupação para uso habitacional. Caso contrário, deverá haver uma estrutura de segregação, isolando a área de armazenamento dentro da edificação.
-- **Anexo XIII, linha 6** {#anexo13_lin6} • A distância D seja igual ou superior ao estabelecido na [[instrucao-normativa-iat-39-2025|IN IAT nº 39/2025]], medindo da parede da edificação armazenadora até a divisas real do lote em que se localize o posto de combustível;
-- **Anexo XIII, linha 7** {#anexo13_lin7} • *[linha cortada no original: a caixa de texto termina no meio da linha, e só o alto das letras aparece; ver Notas de transcrição]*
+- **Anexo XIII, linha 3** {#anexo13_lin3} Seu porte for no enquadramento “micro”, de até 10 m³ de armazenamento de produto;
+- **Anexo XIII, linha 4** {#anexo13_lin4} Possua paredes próprias, em material que não propicie a propagação de fogo e atenda aos critérios de armazenamento em relação às distâncias de paredes, teto e estruturas elétricas;
+- **Anexo XIII, linha 5** {#anexo13_lin5} A residência geminada não possua ocupação para uso habitacional. Caso contrário, deverá haver uma estrutura de segregação, isolando a área de armazenamento dentro da edificação.
+- **Anexo XIII, linha 6** {#anexo13_lin6} A distância D seja igual ou superior ao estabelecido na [[instrucao-normativa-iat-39-2025|IN IAT nº 39/2025]], medindo da parede da edificação armazenadora até a divisas real do lote em que se localize o posto de combustível;
+- **Anexo XIII, linha 7** {#anexo13_lin7} *[linha cortada no original: a caixa de texto termina no meio da linha, e só o alto das letras aparece; ver Notas de transcrição]*
 - **Anexo XIII, linha 8** {#anexo13_lin8} *[Figura 2: edificação de armazenamento geminada a duas edificações ("Edificação geminada não habitacional"), cada uma em seu lote; a distância D é medida da parede da edificação de armazenamento até o lote do "Posto de combustível"; símbolo de visto verde (situação viável).]* LEGENDA: Edificação armazenadora de agrotóxico; Imóveis geminado com ocupação diferente do uso habitacional; Delimitação do imóvel, conforme matrícula; Calçamento.
 - **Anexo XIII, linha 9** {#anexo13_lin9} FIGURA 2 – Desenho orientativo para verificação das distâncias em imóveis geminados e outros estabelecimentos, para o porte micro
 - **Anexo XIII, linha 10** {#anexo13_lin10} Situação 2: imóvel atende aos parâmetros do [[#art54|artigo 54]], mas a edificação principal é geminada a uma habitação.
 - **Anexo XIII, linha 11** {#anexo13_lin11} Seu licenciamento é viável se:
-- **Anexo XIII, linha 12** {#anexo13_lin12} • Seu porte for no enquadramento “micro”, de até 10 m³ de armazenamento de produto;
-- **Anexo XIII, linha 13** {#anexo13_lin13} • O empreendedor proceda com a compartimentalização da estrutura, adotando de medidas de afastamento das paredes geminadas;
-- **Anexo XIII, linha 14** {#anexo13_lin14} • A compartimentalização deverá ter paredes próprias;
-- **Anexo XIII, linha 15** {#anexo13_lin15} • O armazenamento deverá manter as distâncias em relação às paredes, teto e estruturas elétricas;
-- **Anexo XIII, linha 16** {#anexo13_lin16} • A distância D seja igual ou superior ao estabelecido na [[instrucao-normativa-iat-39-2025|IN IAT nº 39/2025]], medindo da parede da edificação armazenadora até a divisas real do lote em que se localize o posto de combustível;
-- **Anexo XIII, linha 17** {#anexo13_lin17} • Possua Certidão de Uso e Ocupação expedida pelo município e seja concedido o CLCB para a efetiva operação.
+- **Anexo XIII, linha 12** {#anexo13_lin12} Seu porte for no enquadramento “micro”, de até 10 m³ de armazenamento de produto;
+- **Anexo XIII, linha 13** {#anexo13_lin13} O empreendedor proceda com a compartimentalização da estrutura, adotando de medidas de afastamento das paredes geminadas;
+- **Anexo XIII, linha 14** {#anexo13_lin14} A compartimentalização deverá ter paredes próprias;
+- **Anexo XIII, linha 15** {#anexo13_lin15} O armazenamento deverá manter as distâncias em relação às paredes, teto e estruturas elétricas;
+- **Anexo XIII, linha 16** {#anexo13_lin16} A distância D seja igual ou superior ao estabelecido na [[instrucao-normativa-iat-39-2025|IN IAT nº 39/2025]], medindo da parede da edificação armazenadora até a divisas real do lote em que se localize o posto de combustível;
+- **Anexo XIII, linha 17** {#anexo13_lin17} Possua Certidão de Uso e Ocupação expedida pelo município e seja concedido o CLCB para a efetiva operação.
 - **Anexo XIII, linha 18** {#anexo13_lin18} *[Figura 3: edificação principal, com a área de armazenamento compartimentada dentro dela, geminada a duas edificações ("Edificação geminada"); a distância D é medida da compartimentação até o lote do "Posto de combustível"; símbolo de visto verde (situação viável).]* LEGENDA: Edificação principal; Compartimentalização em alvenaria e/ou com material que não propicie a propagação de fogo; Imóveis geminado com ocupação diferente do uso habitacional; Delimitação do imóvel, conforme matrícula; Calçamento.
 - **Anexo XIII, linha 19** {#anexo13_lin19} FIGURA 3 – Desenho orientativo para verificação das distâncias em imóveis geminados a residências uni/multifamiliares, para o porte micro
 - **Anexo XIII, linha 20** {#anexo13_lin20} Situação 3: imóvel atende aos parâmetros do [[#art54|artigo 54]] e possui distanciamento aceitável de locais de reunião de público. A edificação é de mais de um pavimento, sendo o pavimento térreo destinado ao armazenamento e os pavimentos superiores a atividades diversas.
 - **Anexo XIII, linha 21** {#anexo13_lin21} Seu licenciamento é viável se:
-- **Anexo XIII, linha 22** {#anexo13_lin22} • Seu porte for no enquadramento “micro”, de até 10 m³ de armazenamento de produto;
-- **Anexo XIII, linha 23** {#anexo13_lin23} • Os pavimentos superiores não sejam destinados ao uso habitacional (residencial);
-- **Anexo XIII, linha 24** {#anexo13_lin24} • O armazenamento deverá manter as distâncias em relação às paredes, teto e estruturas elétricas;
-- **Anexo XIII, linha 25** {#anexo13_lin25} • Possua Certidão de Uso e Ocupação expedida pelo município e seja concedido o CLCB para a efetiva operação.
+- **Anexo XIII, linha 22** {#anexo13_lin22} Seu porte for no enquadramento “micro”, de até 10 m³ de armazenamento de produto;
+- **Anexo XIII, linha 23** {#anexo13_lin23} Os pavimentos superiores não sejam destinados ao uso habitacional (residencial);
+- **Anexo XIII, linha 24** {#anexo13_lin24} O armazenamento deverá manter as distâncias em relação às paredes, teto e estruturas elétricas;
+- **Anexo XIII, linha 25** {#anexo13_lin25} Possua Certidão de Uso e Ocupação expedida pelo município e seja concedido o CLCB para a efetiva operação.
 - **Anexo XIII, linha 26** {#anexo13_lin26} OBS.: Cabe ao empreendedor apresentar as medidas de engenharia que promovam maior segurança técnica e operacional. O técnico licenciador tem a atribuição de avaliar o cenário de risco para validar as informações. De toda forma, esta situação pode ser viável, mas não é recomendada.
 - **Anexo XIII, linha 27** {#anexo13_lin27} Situação 3: imóvel atende aos parâmetros do [[#art54|artigo 54]] e possui distanciamento aceitável de locais de reunião de público. A edificação é de mais de um pavimento, sendo o pavimento térreo destinado ao armazenamento e os pavimentos superiores a atividades diversas.
 - **Anexo XIII, linha 28** {#anexo13_lin28} O licenciamento é inviável pois o uso do pavimento superior é habitacional (residencial)
@@ -1130,9 +1129,9 @@ Modelo de declaração de ausência de embargo. *(Tipo 1: modelo, conteúdo não
 - **Anexo XIII, linha 30** {#anexo13_lin30} FIGURA 4 – Desenho orientativo situação de imóveis de dois pavimentos, cujo armazenamento se dê no pavimento térreo
 - **Anexo XIII, linha 31** {#anexo13_lin31} Situação 4: imóvel atende aos parâmetros do [[#art54|artigo 54]] e a edificação armazenadora de produtos agrotóxicos se localiza nos fundos do imóvel. Nas proximidades, há um imóvel que abrange um estabelecimento destinado à reunião de público.
 - **Anexo XIII, linha 32** {#anexo13_lin32} Seu licenciamento é viável se:
-- **Anexo XIII, linha 33** {#anexo13_lin33} • A distância D seja igual ou superior às recomendações conforme o porte;
-- **Anexo XIII, linha 34** {#anexo13_lin34} • Quando do não atendimento, haja justificativa técnica que permita o funcionamento do empreendimento dentro de riscos aceitáveis;
-- **Anexo XIII, linha 35** {#anexo13_lin35} • Possua Certidão de Uso e Ocupação expedida pelo município e seja concedido o CLCB para a efetiva operação.
+- **Anexo XIII, linha 33** {#anexo13_lin33} A distância D seja igual ou superior às recomendações conforme o porte;
+- **Anexo XIII, linha 34** {#anexo13_lin34} Quando do não atendimento, haja justificativa técnica que permita o funcionamento do empreendimento dentro de riscos aceitáveis;
+- **Anexo XIII, linha 35** {#anexo13_lin35} Possua Certidão de Uso e Ocupação expedida pelo município e seja concedido o CLCB para a efetiva operação.
 - **Anexo XIII, linha 36** {#anexo13_lin36} *[Figura 5: imóvel com a edificação de armazenamento e outras edificações do empreendimento; a distância D é medida da edificação de armazenamento até o imóvel vizinho, que contém um estabelecimento destinado à reunião de público e edificações de usos diversos; símbolo de visto verde (situação viável).]* LEGENDA: Edificação armazenadora de agrotóxico; Outras edificações no empreendimento de interesse (ex.: área administrativa, refeitórios, etc.); Delimitação do imóvel, conforme matrícula; Estabelecimento destinado à reunião de público (conforme [[#art3_cpt_inc15|inciso XV do Art. 3º]]); Edificações destinadas a usos diversos, não enquadradas como locais de reunião de público; Calçamento.
 - **Anexo XIII, linha 37** {#anexo13_lin37} FIGURA 5 – Desenho orientativo de imóvel que atende a todos os critérios obrigatórios e recomendatórios.
 - **Anexo XIII, linha 38** {#anexo13_lin38} Casos não abrangidos neste Anexo serão avaliados no licenciamento, cabendo ao empreendedor apresentar propostas técnicas e, ao técnico licenciador, verificar as condições dentro de suas atribuições.

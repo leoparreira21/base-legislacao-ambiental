@@ -28,64 +28,63 @@ fonte: "PDF IN 27 2026.pdf fornecido por Leo; eProtocolo nº 24.404.724-6, fls. 
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra - IAT, nomeado pelo [[decreto-estadual-13433-2026|Decreto Estadual nº 13.433, de 23 de abril de 2026]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho de 1992]], pela [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], pelo [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e pelo [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
-Considerando a função socioambiental da propriedade prevista nos arts. 182 § 2°, 186, inciso II e 225 da [[constituicao-federal-1988|Constituição Federal]];
+**Considerando 1** {#preambulo_cons1} Considerando a função socioambiental da propriedade prevista nos arts. 182 § 2°, 186, inciso II e 225 da [[constituicao-federal-1988|Constituição Federal]];
 
-Considerando a [[lei-federal-9433-1997|Lei nº 9.433, de 8 de janeiro de 1997]], que institui a Política Nacional de Recursos Hídricos e cria o Sistema Nacional de Gerenciamento de Recursos Hídricos, estabelece como um dos instrumentos de gestão a outorga de direitos de uso de recursos hídricos, que tem como objetivos assegurar o controle qualitativo e quantitativo dos usos da água e o efetivo exercício dos direitos de acesso à água;
+**Considerando 2** {#preambulo_cons2} Considerando a [[lei-federal-9433-1997|Lei nº 9.433, de 8 de janeiro de 1997]], que institui a Política Nacional de Recursos Hídricos e cria o Sistema Nacional de Gerenciamento de Recursos Hídricos, estabelece como um dos instrumentos de gestão a outorga de direitos de uso de recursos hídricos, que tem como objetivos assegurar o controle qualitativo e quantitativo dos usos da água e o efetivo exercício dos direitos de acesso à água;
 
-Considerando a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], que estabelece normas gerais sobre a proteção da vegetação, áreas de Preservação Permanente e as áreas de Reserva Legal; a exploração florestal, o suprimento de matéria-prima florestal, o controle da origem dos produtos florestais e o controle e prevenção dos incêndios florestais, e prevê instrumentos econômicos e financeiros para o alcance de seus objetivos;
+**Considerando 3** {#preambulo_cons3} Considerando a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], que estabelece normas gerais sobre a proteção da vegetação, áreas de Preservação Permanente e as áreas de Reserva Legal; a exploração florestal, o suprimento de matéria-prima florestal, o controle da origem dos produtos florestais e o controle e prevenção dos incêndios florestais, e prevê instrumentos econômicos e financeiros para o alcance de seus objetivos;
 
-Considerando o [[lei-federal-12651-2012#art4_par6|§6° do art. 4° da Lei n° 12.651/2012]], o qual dispôs que nos imóveis rurais com até 15 (quinze) módulos fiscais, é admitida, nas áreas de que tratam os incisos I e II do caput deste artigo, a prática da aquicultura e a infraestrutura física diretamente a ela associada, desde que atendidas as condições impostas no dispositivo legal;
+**Considerando 4** {#preambulo_cons4} Considerando o [[lei-federal-12651-2012#art4_par6|§6° do art. 4° da Lei n° 12.651/2012]], o qual dispôs que nos imóveis rurais com até 15 (quinze) módulos fiscais, é admitida, nas áreas de que tratam os incisos I e II do caput deste artigo, a prática da aquicultura e a infraestrutura física diretamente a ela associada, desde que atendidas as condições impostas no dispositivo legal;
 
-Considerando a [[lei-estadual-12726-1999|Lei nº 12.726, de 26 de novembro de 1999]], que institui a Política Estadual de Recursos Hídricos e cria o Sistema Estadual de Gerenciamento de Recursos Hídricos;
+**Considerando 5** {#preambulo_cons5} Considerando a [[lei-estadual-12726-1999|Lei nº 12.726, de 26 de novembro de 1999]], que institui a Política Estadual de Recursos Hídricos e cria o Sistema Estadual de Gerenciamento de Recursos Hídricos;
 
-Considerando a [[lei-federal-13288-2016|Lei n.º 13.288/2016]], que dispõe sobre os contratos de integração vertical nas atividades agrossilvipastoris, e define essa atividade como atividades de agricultura, pecuária, silvicultura, aquicultura, pesca ou extrativismo vegetal;
+**Considerando 6** {#preambulo_cons6} Considerando a [[lei-federal-13288-2016|Lei n.º 13.288/2016]], que dispõe sobre os contratos de integração vertical nas atividades agrossilvipastoris, e define essa atividade como atividades de agricultura, pecuária, silvicultura, aquicultura, pesca ou extrativismo vegetal;
 
-Considerando o inciso XVI, art. 4.º da [[lei-estadual-19848-2019|Lei nº 19.848, de 03 de maio de 2019]] que estabelece competências para os Secretários de Estado para propor, planejar, coordenar e sugerir a adoção de medidas de desburocratização e eficiência na gestão;
+**Considerando 7** {#preambulo_cons7} Considerando o inciso XVI, art. 4.º da [[lei-estadual-19848-2019|Lei nº 19.848, de 03 de maio de 2019]] que estabelece competências para os Secretários de Estado para propor, planejar, coordenar e sugerir a adoção de medidas de desburocratização e eficiência na gestão;
 
-Considerando a [[lei-federal-11959-2009|Lei nº 11.959/2009]], que dispõe sobre a Politica Nacional de Desenvolvimento Sustentável da Aquicultura e da Pesca, regula as atividades pesqueiras;
+**Considerando 8** {#preambulo_cons8} Considerando a [[lei-federal-11959-2009|Lei nº 11.959/2009]], que dispõe sobre a Politica Nacional de Desenvolvimento Sustentável da Aquicultura e da Pesca, regula as atividades pesqueiras;
 
-Considerando o [[decreto-federal-10576-2020|Decreto nº 10.576 de 14 de dezembro de 2020]], que dispõe sobre a cessão de uso de espaços físicos em corpos d’água de domínio da União para a prática da aquicultura.
+**Considerando 9** {#preambulo_cons9} Considerando o [[decreto-federal-10576-2020|Decreto nº 10.576 de 14 de dezembro de 2020]], que dispõe sobre a cessão de uso de espaços físicos em corpos d’água de domínio da União para a prática da aquicultura.
 
-Considerando o [[decreto-estadual-2432-2019|Decreto Estadual nº 2.432, de 15 de agosto de 2019]] que criou o Comitê Permanente de Desburocratização, com o objetivo de identificar os principais entraves burocráticos para a categoria empresarial no Estado do Paraná e trabalhar em função de soluções, melhorando o ambiente de negócios;
+**Considerando 10** {#preambulo_cons10} Considerando o [[decreto-estadual-2432-2019|Decreto Estadual nº 2.432, de 15 de agosto de 2019]] que criou o Comitê Permanente de Desburocratização, com o objetivo de identificar os principais entraves burocráticos para a categoria empresarial no Estado do Paraná e trabalhar em função de soluções, melhorando o ambiente de negócios;
 
-Considerando o [[decreto-estadual-9957-2014|Decreto Estadual nº 9.957, de 23 de janeiro de 2014]], que dispõe sobre o regime de outorga de direitos de uso de recursos hídricos;
+**Considerando 11** {#preambulo_cons11} Considerando o [[decreto-estadual-9957-2014|Decreto Estadual nº 9.957, de 23 de janeiro de 2014]], que dispõe sobre o regime de outorga de direitos de uso de recursos hídricos;
 
-Considerando a [[portaria-ibama-145-1998|Portaria IBAMA n° 145, de 29 de outubro de 1998]], que estabelece normas para a introdução, reintrodução e transferência de peixes, crustáceos, moluscos e macrófitas aquáticas para fins de aquicultura, excluindo-se as espécies animais ornamentais.
+**Considerando 12** {#preambulo_cons12} Considerando a [[portaria-ibama-145-1998|Portaria IBAMA n° 145, de 29 de outubro de 1998]], que estabelece normas para a introdução, reintrodução e transferência de peixes, crustáceos, moluscos e macrófitas aquáticas para fins de aquicultura, excluindo-se as espécies animais ornamentais.
 
-Considerando a [[resolucao-conama-459-2013|Resolução CONAMA nº 459 de 04 de outubro de 2013]], que altera a [[resolucao-conama-413-2009|Resolução nº 413, de 26 de junho de 2009]], do Conselho Nacional do Meio Ambiente - CONAMA, que dispõe sobre o licenciamento ambiental da aquicultura, e dá outras providências;
+**Considerando 13** {#preambulo_cons13} Considerando a [[resolucao-conama-459-2013|Resolução CONAMA nº 459 de 04 de outubro de 2013]], que altera a [[resolucao-conama-413-2009|Resolução nº 413, de 26 de junho de 2009]], do Conselho Nacional do Meio Ambiente - CONAMA, que dispõe sobre o licenciamento ambiental da aquicultura, e dá outras providências;
 
-Considerando a [[resolucao-ana-188-2024|Resolução ANA n° 188/2024]], da Agência Nacional de Águas e Saneamento Básico, a qual definiu critérios para a obrigatoriedade do automonitoramento do uso da água pelos usuários regularizados em corpos de domínio da União;
+**Considerando 14** {#preambulo_cons14} Considerando a [[resolucao-ana-188-2024|Resolução ANA n° 188/2024]], da Agência Nacional de Águas e Saneamento Básico, a qual definiu critérios para a obrigatoriedade do automonitoramento do uso da água pelos usuários regularizados em corpos de domínio da União;
 
-Considerando o disposto na [[resolucao-conama-237-1997|Resolução CONAMA n° 237, de 19 de dezembro de 1997]] e na [[resolucao-cema-105-2019|resolução do Conselho Estadual do Meio Ambiente – CEMA nº 105 de 17 de dezembro de 2019]];
+**Considerando 15** {#preambulo_cons15} Considerando o disposto na [[resolucao-conama-237-1997|Resolução CONAMA n° 237, de 19 de dezembro de 1997]] e na [[resolucao-cema-105-2019|resolução do Conselho Estadual do Meio Ambiente – CEMA nº 105 de 17 de dezembro de 2019]];
 
-Considerando a [[resolucao-cerh-9-2020|Resolução CERH n° 09 de 29 de setembro de 2020]] que estabelece diretrizes e critérios gerais para a definição de áreas críticas quanto ao uso de águas superficiais e subterrâneas de domínio do Estado do Paraná;
+**Considerando 16** {#preambulo_cons16} Considerando a [[resolucao-cerh-9-2020|Resolução CERH n° 09 de 29 de setembro de 2020]] que estabelece diretrizes e critérios gerais para a definição de áreas críticas quanto ao uso de águas superficiais e subterrâneas de domínio do Estado do Paraná;
 
-Considerando a [[portaria-aguas-parana-46-2010|Portaria ÁGUAS PARANÁ nº 046, de 13 de dezembro de 2010]], que estabelece o Manual Técnico de Outorgas de Uso de Recursos Hídricos;
+**Considerando 17** {#preambulo_cons17} Considerando a [[portaria-aguas-parana-46-2010|Portaria ÁGUAS PARANÁ nº 046, de 13 de dezembro de 2010]], que estabelece o Manual Técnico de Outorgas de Uso de Recursos Hídricos;
 
-Considerando a [[instrucao-normativa-iat-6-2023|Instrução Normativa IAT nº 06, de 11 de agosto de 2023]], que estabelece os critérios e parâmetros para Usos Insignificantes de Outorga, Intervenções Insignificantes e Usos e Intervenções Não Outorgáveis, com obrigatoriedade de cadastramento ou não;
+**Considerando 18** {#preambulo_cons18} Considerando a [[instrucao-normativa-iat-6-2023|Instrução Normativa IAT nº 06, de 11 de agosto de 2023]], que estabelece os critérios e parâmetros para Usos Insignificantes de Outorga, Intervenções Insignificantes e Usos e Intervenções Não Outorgáveis, com obrigatoriedade de cadastramento ou não;
 
-Considerando a [[portaria-sap-mapa-412-2021|Portaria SAP/MAPA nº 412, de 08 de outubro de 2021]], que estabelece procedimentos complementares para a cessão de uso dos espaços físicos em corpos d’água de domínio da União para fins de aquicultura.
+**Considerando 19** {#preambulo_cons19} Considerando a [[portaria-sap-mapa-412-2021|Portaria SAP/MAPA nº 412, de 08 de outubro de 2021]], que estabelece procedimentos complementares para a cessão de uso dos espaços físicos em corpos d’água de domínio da União para fins de aquicultura.
 
-Considerando a [[portaria-conjunta-sap-mapa-spu-seddm-me-396-2021|Portaria conjunta SAP/MAPA – SPU/SEDDM/ME nº 396, de 16 de setembro de 2021]], que estabelece os procedimentos operacionais para a entrega e posterior autorização de uso dos espaços físicos, em corpos d"água de domínio da União para fins de aquicultura, em atendimento às políticas públicas, programas e projetos do Governo Federal vinculadas ao Ministério da Agricultura, Pecuária e Abastecimento.
+**Considerando 20** {#preambulo_cons20} Considerando a [[portaria-conjunta-sap-mapa-spu-seddm-me-396-2021|Portaria conjunta SAP/MAPA – SPU/SEDDM/ME nº 396, de 16 de setembro de 2021]], que estabelece os procedimentos operacionais para a entrega e posterior autorização de uso dos espaços físicos, em corpos d"água de domínio da União para fins de aquicultura, em atendimento às políticas públicas, programas e projetos do Governo Federal vinculadas ao Ministério da Agricultura, Pecuária e Abastecimento.
 
-Considerando a [[lei-federal-15190-2025|Lei n° 15.190/2025]], a qual dispõe sobre a lei geral do licenciamento ambiental, a qual traz balizas normativas que devem ser observadas por todos os entes da federação.
+**Considerando 21** {#preambulo_cons21} Considerando a [[lei-federal-15190-2025|Lei n° 15.190/2025]], a qual dispõe sobre a lei geral do licenciamento ambiental, a qual traz balizas normativas que devem ser observadas por todos os entes da federação.
 
-Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252 de 12 de dezembro de 2024]], a qual dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná e o [[decreto-estadual-9514-2025|Decreto Estadual 9.514 de 11 de abril de 2025]], o qual regulamentou a referida Lei;
+**Considerando 22** {#preambulo_cons22} Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252 de 12 de dezembro de 2024]], a qual dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná e o [[decreto-estadual-9514-2025|Decreto Estadual 9.514 de 11 de abril de 2025]], o qual regulamentou a referida Lei;
 
-Considerando Plano de Ação “Descomplica” da SEDEST, aprovado pelo Comitê Permanente de Desburocratização, cujo objetivo é a simplificação dos procedimentos de licenciamento;
+**Considerando 23** {#preambulo_cons23} Considerando Plano de Ação “Descomplica” da SEDEST, aprovado pelo Comitê Permanente de Desburocratização, cujo objetivo é a simplificação dos procedimentos de licenciamento;
 
-Considerando a necessidade de ordenamento e controle da atividade aquícola com base numa produção ambientalmente correta com todos os cuidados na proteção dos remanescentes florestais e da qualidade das águas, inclusive em empreendimentos já existentes;
+**Considerando 24** {#preambulo_cons24} Considerando a necessidade de ordenamento e controle da atividade aquícola com base numa produção ambientalmente correta com todos os cuidados na proteção dos remanescentes florestais e da qualidade das águas, inclusive em empreendimentos já existentes;
 
-Considerando a necessidade de gestão, monitoramento e controle racional dos usos de recursos hídricos para atividade de aquicultura, contemplando empreendimentos já implantados e futuros;
+**Considerando 25** {#preambulo_cons25} Considerando a necessidade de gestão, monitoramento e controle racional dos usos de recursos hídricos para atividade de aquicultura, contemplando empreendimentos já implantados e futuros;
 
-Considerando a importância socioeconômica da atividade de aquicultura no estado do Paraná, bem como a necessidade de controlar e minimizar os impactos ambientais com vistas ao desenvolvimento sustentável,
+**Considerando 26** {#preambulo_cons26} Considerando a importância socioeconômica da atividade de aquicultura no estado do Paraná, bem como a necessidade de controlar e minimizar os impactos ambientais com vistas ao desenvolvimento sustentável,
 
 RESOLVE:
 
 ## CAPÍTULO I DAS DEFINIÇÕES E CONSIDERAÇÕES PRELIMINARES {#cap1}
 
 ###### Art. 1º {#art1}
-
 
 **Art. 1º, caput** {#art1_cpt} Estabelecer normas, critérios e procedimentos para o licenciamento ambiental e para a outorga de uso de recursos hídricos de empreendimentos e atividades de aquicultura e maricultura.
 
@@ -102,7 +101,6 @@ RESOLVE:
 ## CAPÍTULO II DAS DEFINIÇÕES {#cap2}
 
 ###### Art. 2º {#art2}
-
 
 **Art. 2º, caput** {#art2_cpt} Para efeito desta Instrução Normativa são adotados os seguintes conceitos:
 
@@ -178,7 +176,6 @@ RESOLVE:
 
 ###### Art. 3º {#art3}
 
-
 **Art. 3º, caput** {#art3_cpt} O órgão ambiental competente, no exercício de sua competência de controle ambiental, expedirá os seguintes atos administrativos:
 
 - **Art. 3, caput, inciso I** {#art3_cpt_inc1} Autorização Florestal – AF: autoriza a execução de corte ou supressão de vegetação nativa;
@@ -219,13 +216,11 @@ RESOLVE:
 
 ###### Art. 4º {#art4}
 
-
 **Art. 4º, caput** {#art4_cpt} O porte dos empreendimentos aquícolas realizados em viveiros ou tanques especiais, construídos em terreno natural, cuja somatória da área inundada produtiva, excluídos os canais de abastecimento, reservatórios e bacia de sedimentação, será definido e enquadrado de acordo com a área alagada e produção, conforme os quadros do [[#anexo1|ANEXO I]].
 
 **Art. 4, parágrafo único** {#art4_par1u} Para efeito de classificação do porte é vedado o fracionamento de áreas contíguas pertencentes à mesma pessoa, física ou jurídica, considerando-se para tanto a somatória da área inundada produtiva, excluídos os canais de abastecimento, reservatórios e bacia de sedimentação.
 
 ###### Art. 5º {#art5}
-
 
 **Art. 5º, caput** {#art5_cpt} Para cultivos marinhos e estuarinos em áreas da União, os limites máximos das áreas superficiais a serem ocupadas e áreas aquícolas marinhas em enseadas, baías e em mar aberto, serão definidos nos procedimentos de cessão de uso de que trata o [[decreto-federal-10576-2020|Decreto Federal nº 10.576/2020]] e a [[portaria-conjunta-sap-mapa-spu-seddm-me-396-2021|Portaria Conjunta SAP/MAPA - SPU/SEDDM/ME nº 396/2021]].
 
@@ -243,7 +238,6 @@ RESOLVE:
 
 ###### Art. 6º {#art6}
 
-
 **Art. 6º, caput** {#art6_cpt} São passíveis de Licença Ambiental por Adesão e Compromisso – LAC os empreendimentos e atividades aquícolas classificados como de porte pequeno, conforme enquadramento constante no [[#anexo1|ANEXO I]], desta Instrução Normativa.
 
 **Art. 6, § 1º** {#art6_par1} São passíveis de Licença Ambiental por Adesão e Compromisso – LAC os empreendimentos destinados à produção de peixes em sistema de recirculação de água, sistemas fechados, sem emissão de efluentes e quando suas plantas e estruturas físicas são construídas de alvenaria ou outro material permeabilizado, independentemente do porte.
@@ -251,7 +245,6 @@ RESOLVE:
 **Art. 6, § 2º** {#art6_par2} São passíveis de Licença Ambiental por Adesão e Compromisso – LAC empreendimentos e atividades aquícolas destinados à criação de peixes para fins paisagísticos e lazer, com lâmina d’água até 5 hectares.
 
 ###### Art. 7º {#art7}
-
 
 **Art. 7º, caput** {#art7_cpt} O licenciamento ambiental de unidades produtoras de formas jovens de organismos aquáticos dulcícolas e marinhos deverá ser realizado por meio de processo de Licenciamento Ambiental Simplificado – LAS, quando a sua produção for exclusiva para reprodução das espécies nativas oriundas das respectivas bacias hidrográficas onde se localiza o empreendimento.
 
@@ -262,7 +255,6 @@ RESOLVE:
 ### Seção I Da Licença Ambiental por Adesão e Compromisso – LAC {#cap5_sec1}
 
 ###### Art. 8º {#art8}
-
 
 **Art. 8º, caput** {#art8_cpt} Os empreendimentos e atividades aquícolas de porte pequeno, constantes no Quadro I do [[#anexo1|ANEXO I]] da presente Instrução Normativa, serão licenciados por meio de Licença Ambiental por Adesão e Compromisso – LAC, compreendendo a localização, instalação e operação do empreendimento e deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -346,13 +338,11 @@ RESOLVE:
 
 ###### Art. 9º {#art9}
 
-
 **Art. 9º, caput** {#art9_cpt} Os empreendimentos e as atividades de produção de organismos aquáticos desenvolvidos por instituições públicas e voltados ao ensino, à pesquisa, ao fomento e à extensão poderão ainda ser dispensados de licenciamento ambiental, desde que seja em sistema fechado e promovam acordo de cooperação técnica com o órgão ambiental para compartilhamento e disseminação de tecnologias voltadas ao estabelecimento das atividades de aquicultura, enfatizando o desenvolvimento sustentável.
 
 ### Seção II Da Licença Ambiental Simplificada – LAS {#cap5_sec2}
 
 ###### Art. 10. {#art10}
-
 
 **Art. 10, caput** {#art10_cpt} Os empreendimentos e atividades aquícolas de porte médio, constantes no [[#anexo1|ANEXO I]] desta Instrução Normativa, serão licenciados por meio de Licença Ambiental Simplificada – LAS, compreendendo a localização, instalação e operação do empreendimento, devendo o requerimento ser formalizado por meio do sistema informatizado do IAT, instruído na forma prevista abaixo:
 
@@ -432,7 +422,6 @@ RESOLVE:
 
 ###### Art. 11. {#art11}
 
-
 **Art. 11, caput** {#art11_cpt} Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada – LAS somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.
 
 **Art. 11, parágrafo único** {#art11_par1u} A LAS contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental – AA referente à fauna.
@@ -441,7 +430,6 @@ RESOLVE:
 
 ###### Art. 12. {#art12}
 
-
 **Art. 12, caput** {#art12_cpt} Os empreendimentos e atividades aquícolas com enquadramento em porte grande, constante do [[#anexo1|ANEXO I]] desta Instrução Normativa, estão sujeitos ao licenciamento ambiental completo, por meio das etapas de Licença Prévia – LP, Licença de Instalação – LI e Licença de Operação – LO, que devem ser requeridas sucessivamente e, se for o caso, com os respectivos Estudos de Impactos Ambientais complementares.
 
 **Art. 12, parágrafo único** {#art12_par1u} Este procedimento se aplica a novos empreendimentos, empreendimentos em operação que venham a sofrer ampliações acima do porte, alterações definitivas no processo e incorporação de novas atividades, com alteração das características do empreendimento já implantado.
@@ -449,7 +437,6 @@ RESOLVE:
 #### Subseção I Da Licença Prévia – LP {#cap5_sec3_subsec1}
 
 ###### Art. 13. {#art13}
-
 
 **Art. 13, caput** {#art13_cpt} Os requerimentos para Licença Prévia – LP deverão ser realizados por meio do sistema informatizado do IAT, instruído na forma prevista abaixo:
 
@@ -527,18 +514,15 @@ RESOLVE:
 
 ###### Art. 14. {#art14}
 
-
 **Art. 14, caput** {#art14_cpt} Nos procedimentos de Licença Prévia – LP, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando análise integrada do licenciamento.
 
 ###### Art. 15. {#art15}
-
 
 **Art. 15, caput** {#art15_cpt} A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.
 
 #### Subseção II Da Licença de Instalação – LI {#cap5_sec3_subsec2}
 
 ###### Art. 16. {#art16}
-
 
 **Art. 16, caput** {#art16_cpt} Os requerimentos para Licença de Instalação – LI deverão ser realizados por meio do sistema informatizado do IAT, instruído na forma prevista abaixo:
 
@@ -592,7 +576,6 @@ RESOLVE:
 
 ###### Art. 17. {#art17}
 
-
 **Art. 17, caput** {#art17_cpt} Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação – LI somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.
 
 **Art. 17, parágrafo único** {#art17_par1u} A LI contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental – AA referente à fauna.
@@ -600,7 +583,6 @@ RESOLVE:
 #### Subseção III Da Licença de Operação – LO {#cap5_sec3_subsec3}
 
 ###### Art. 18. {#art18}
-
 
 **Art. 18, caput** {#art18_cpt} Os requerimentos para Licença de Operação – LO deverão ser realizados por meio do sistema informatizado do IAT, instruído na forma prevista abaixo:
 
@@ -654,7 +636,6 @@ RESOLVE:
 
 ###### Art. 19. {#art19}
 
-
 **Art. 19, caput** {#art19_cpt} O órgão ambiental competente estabelecerá os prazos de validade para cada tipo de licença e autorização ambiental, especificando-os no respectivo documento, levando em consideração os seguintes aspectos:
 
 - **Art. 19, caput, inciso I** {#art19_cpt_inc1} o prazo de validade da Licença por Adesão e Compromisso – LAC:
@@ -693,11 +674,9 @@ RESOLVE:
 
 ###### Art. 20. {#art20}
 
-
 **Art. 20, caput** {#art20_cpt} A Renovação do Licenciamento Ambiental se aplica à Licença Ambiental por Adesão e Compromisso, à Licença Ambiental Simplificada e à Licença de Operação.
 
 ###### Art. 21. {#art21}
-
 
 **Art. 21, caput** {#art21_cpt} A prorrogação do Licenciamento Ambiental se aplica à Licença Prévia, Licença Prévia de Ampliação, Licença de Instalação, Licença de Instalação de Ampliação e Licença de Instalação de Regularização desde que:
 
@@ -710,7 +689,6 @@ RESOLVE:
 ### Seção I Da Renovação da Licença Ambiental por Adesão e Compromisso – RLAC {#cap7_sec1}
 
 ###### Art. 22. {#art22}
-
 
 **Art. 22, caput** {#art22_cpt} Os requerimentos para Renovação de Licença Ambiental por Adesão e Compromisso – RLAC deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -790,7 +768,6 @@ RESOLVE:
 
 ###### Art. 23. {#art23}
 
-
 **Art. 23, caput** {#art23_cpt} Os requerimentos para Renovação da Licença Ambiental Simplificada – LAS deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
 - **Art. 23, caput, inciso I** {#art23_cpt_inc1} cópia da Licença anterior;
@@ -841,7 +818,6 @@ RESOLVE:
 
 ###### Art. 24. {#art24}
 
-
 **Art. 24, caput** {#art24_cpt} Os requerimentos para Renovação de Licença de Operação – RLO deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
 - **Art. 24, caput, inciso I** {#art24_cpt_inc1} cópia da Licença de Operação;
@@ -890,13 +866,11 @@ RESOLVE:
 
 ###### Art. 25. {#art25}
 
-
 **Art. 25, caput** {#art25_cpt} A RLO e a LO de ampliação poderão ser solicitadas de forma unificada quando o prazo de vencimento da LO em renovação for inferior a 01 (um) ano.
 
 ## CAPÍTULO VIII DO LICENCIAMENTO AMBIENTAL DE AMPLIAÇÃO {#cap8}
 
 ###### Art. 26. {#art26}
-
 
 **Art. 26, caput** {#art26_cpt} Para as ampliações e/ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença de Operação – LO ou de Licença Ambiental Simplificada – LAS e que acarretem em impactos ambientais na sua instalação e operação, bem como caracterizem aumento de potencial poluidor/degradador do meio ambiente, deve ser requerido o licenciamento específico, trifásico ou bifásico, para a parte ampliada ou alterada.
 
@@ -904,11 +878,9 @@ RESOLVE:
 
 ###### Art. 27. {#art27}
 
-
 **Art. 27, caput** {#art27_cpt} Para qualquer alteração com ampliação na área construída de cultivo para os empreendimentos de Aquicultura, deverá ser solicitada a respectiva licença ambiental.
 
 ###### Art. 28. {#art28}
-
 
 **Art. 28, caput** {#art28_cpt} As informações prestadas nos requerimentos de licenciamento de ampliação deverão contemplar o empreendimento em operação, bem como ampliação prevista.
 
@@ -916,11 +888,9 @@ RESOLVE:
 
 ###### Art. 29. {#art29}
 
-
 **Art. 29, caput** {#art29_cpt} A Licença Ambiental Simplificada de Ampliação – LASA aprova a localização e a concepção de ampliações ou alterações definitivas nos empreendimentos e/ou atividades detentoras de Licença Ambiental Simplificada – LAS, somente nos casos em que a somatória do porte da estrutura existente acrescida da estrutura a ser licenciada não ultrapasse o limite estabelecido para a referida licença em normas específicas, caso contrário estará sujeito à Licença Prévia de Ampliação – LPA.
 
 ###### Art. 30. {#art30}
-
 
 **Art. 30, caput** {#art30_cpt} Os requerimentos para Licença Ambiental Simplificada de Ampliação – LASA deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -996,7 +966,6 @@ RESOLVE:
 
 ###### Art. 31. {#art31}
 
-
 **Art. 31, caput** {#art31_cpt} Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada de Ampliação – LASA somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.
 
 **Art. 31, § 1º** {#art31_par1} A LASA contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental – AA referente à fauna.
@@ -1007,11 +976,9 @@ RESOLVE:
 
 ###### Art. 32. {#art32}
 
-
 **Art. 32, caput** {#art32_cpt} A Licença Prévia de Ampliação – LPA se aplica para empreendimentos e/ou atividades detentoras de Licença Ambiental Simplificada – LAS ou Licença de Operação – LO.
 
 ###### Art. 33. {#art33}
-
 
 **Art. 33, caput** {#art33_cpt} Os requerimentos para Licença Prévia de Ampliação – LPA deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -1097,11 +1064,9 @@ RESOLVE:
 
 ###### Art. 34. {#art34}
 
-
 **Art. 34, caput** {#art34_cpt} Nos procedimentos de Licença Prévia de Ampliação – LPA, quando necessária a supressão de vegetação, esta somente poderá ser emitida após a manifestação sobre a tipologia florestal e sua viabilidade de supressão, visando análise integrada do licenciamento.
 
 ###### Art. 35. {#art35}
-
 
 **Art. 35, caput** {#art35_cpt} A Licença Prévia não possibilita renovação, apenas prorrogação desde que não tenha sido concedido o prazo máximo.
 
@@ -1109,11 +1074,9 @@ RESOLVE:
 
 ###### Art. 36. {#art36}
 
-
 **Art. 36, caput** {#art36_cpt} A Licença de Instalação de Ampliação – LIA se aplica exclusivamente para os empreendimentos e/ou atividades detentores de Licença Prévia de Ampliação – LPA.
 
 ###### Art. 37. {#art37}
-
 
 **Art. 37, caput** {#art37_cpt} Os requerimentos para Licença de Instalação de Ampliação – LIA deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -1191,7 +1154,6 @@ RESOLVE:
 
 ###### Art. 38. {#art38}
 
-
 **Art. 38, caput** {#art38_cpt} Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Ampliação – LIA, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.
 
 **Art. 38, parágrafo único** {#art38_par1u} A LIA contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental – AA referente à fauna.
@@ -1200,11 +1162,9 @@ RESOLVE:
 
 ###### Art. 39. {#art39}
 
-
 **Art. 39, caput** {#art39_cpt} A Licença de Operação se aplica exclusivamente para os empreendimentos e/ou atividades detentores de Licença Prévia de Ampliação – LPA, no caso de licenciamento bifásico ou, de Licença de Instalação de Ampliação – LIA, no caso de licenciamento trifásico.
 
 ###### Art. 40. {#art40}
-
 
 **Art. 40, caput** {#art40_cpt} Os requerimentos para Licença de Operação de Ampliação – LOA deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -1256,11 +1216,9 @@ RESOLVE:
 
 ###### Art. 41. {#art41}
 
-
 **Art. 41, caput** {#art41_cpt} Para melhorias em sistemas de tratamento, destinação final de animais mortos ou execução de obras diversas, deverá ser solicitada uma Autorização Ambiental específica, desde que não haja alteração no porte do empreendimento, diversificação da atividade, aumento do potencial poluidor ou qualquer mudança que implique na alteração da modalidade de licenciamento.
 
 ###### Art. 42. {#art42}
-
 
 **Art. 42, caput** {#art42_cpt} A Autorização Ambiental – AA, deverá ser requerida por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -1278,7 +1236,6 @@ RESOLVE:
 
 ###### Art. 43. {#art43}
 
-
 **Art. 43, caput** {#art43_cpt} A Regularização do licenciamento ambiental de empreendimentos e/ou atividades potencialmente poluidoras/degradadoras, do meio ambiente, em instalação ou em operação, deverá ser requerida nos seguintes casos:
 
 - **Art. 43, caput, inciso I** {#art43_cpt_inc1} nunca obtiveram licenciamento;
@@ -1291,7 +1248,6 @@ RESOLVE:
 
 ###### Art. 44. {#art44}
 
-
 **Art. 44, caput** {#art44_cpt} As licenças de regularização somente serão emitidas quando houver viabilidade locacional, técnica e jurídica do empreendimento e/ou atividade.
 
 - **Art. 44, caput, inciso I** {#art44_cpt_inc1} na hipótese de não haver viabilidade de regularização, deverá ser firmado Termo de Ajustamento e Conduta – TAC junto ao empreendedor, com o estabelecimento das condições de mudança de local e/ou encerramento das atividades, não eximindo a apuração da responsabilidade civil, criminal e administrativa;
@@ -1302,23 +1258,19 @@ RESOLVE:
 
 ###### Art. 45. {#art45}
 
-
 **Art. 45, caput** {#art45_cpt} A Licença de Regularização estará condicionada à realização de vistoria por técnico habilitado.
 
 ###### Art. 46. {#art46}
 
-
 **Art. 46, caput** {#art46_cpt} O estudo ambiental, bem como os documentos complementares a serem apresentados, serão definidos pelo IAT, considerando a relação entre o potencial poluidor ou degradador, o porte, a localização e a situação atual do empreendimento ou atividade.
 
 ###### Art. 47. {#art47}
-
 
 **Art. 47, caput** {#art47_cpt} No caso de atividade ou de empreendimento cujo início da operação tenha ocorrido quando a legislação em vigor exigia licenciamento ambiental, a autoridade licenciadora deve definir medidas compensatórias pelos impactos causados pela ausência de licença ambiental.
 
 ### Seção I Da Licença Ambiental Simplificada de Regularização – LASR {#cap9_sec1}
 
 ###### Art. 48. {#art48}
-
 
 **Art. 48, caput** {#art48_cpt} Os requerimentos de regularização de licenciamento ambiental para os empreendimentos e atividades aquícolas e maricultura, classificados de porte médio, conforme [[#anexo1|ANEXO I]], da presente Instrução Normativa deverão ser realizados por meio do sistema informatizado do IAT, para requerimento na modalidade de Licença Ambiental Simplificada de Regularização, instruído na forma prevista abaixo:
 
@@ -1396,7 +1348,6 @@ RESOLVE:
 
 ###### Art. 49. {#art49}
 
-
 **Art. 49, caput** {#art49_cpt} Quando necessário o corte ou supressão de vegetação nativa, a Licença Ambiental Simplificada de Regularização – LASR somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.
 
 **Art. 49, parágrafo único** {#art49_par1u} A LASR contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental – AA referente à fauna.
@@ -1405,11 +1356,9 @@ RESOLVE:
 
 ###### Art. 50. {#art50}
 
-
 **Art. 50, caput** {#art50_cpt} A Licença de Instalação de Regularização – LIR se aplica para os empreendimentos e/ou atividades sem a respectiva LI, mesmo que tenha obtido a LP, pois esta não autoriza início das obras.
 
 ###### Art. 51. {#art51}
-
 
 **Art. 51, caput** {#art51_cpt} Os requerimentos para Licença de Instalação de Regularização – LIR deverão ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 
@@ -1479,7 +1428,6 @@ RESOLVE:
 
 ###### Art. 52. {#art52}
 
-
 **Art. 52, caput** {#art52_cpt} Quando necessário o corte ou supressão de vegetação nativa, a Licença de Instalação de Regularização – LIR, somente poderá ser emitida acompanhada da respectiva Autorização Florestal e Autorização Ambiental referente à fauna, emitidas pelo órgão ambiental.
 
 **Art. 52, parágrafo único** {#art52_par1u} A LI contemplará as condicionantes estabelecidas na Autorização Florestal e da Autorização Ambiental – AA referente à fauna.
@@ -1488,11 +1436,9 @@ RESOLVE:
 
 ###### Art. 53. {#art53}
 
-
 **Art. 53, caput** {#art53_cpt} A Licença de Operação de Regularização – LOR se aplica para os empreendimentos e/ou atividades sem a respectiva LO, mesmo que tenha obtido a LI, pois esta não autoriza início de operação.
 
 ###### Art. 54. {#art54}
-
 
 **Art. 54, caput** {#art54_cpt} Os requerimentos de regularização ambiental de licenciamento ambiental para os empreendimentos e atividades aquícolas, classificados de porte grande conforme do [[#anexo1|ANEXO I]] da presente Instrução Normativa deverão ser realizados por meio do sistema informatizado do IAT, para requerimento na modalidade de Licença de Operação de Regularização, instruído na forma prevista abaixo:
 
@@ -1568,11 +1514,9 @@ RESOLVE:
 
 ###### Art. 55. {#art55}
 
-
 **Art. 55, caput** {#art55_cpt} Ficam dispensados de Outorga de recursos hídricos ou Declaração de uso insignificante de Outorga para lançamento de efluentes os empreendimentos de aquicultura não comerciais, caracterizados como atividades de pesca e lazer, paisagismo, sem fins lucrativos, utilizando pequenas parcelas de água e que, portanto, são considerados de baixo/insignificante impacto.
 
 ###### Art. 56. {#art56}
-
 
 **Art. 56, caput** {#art56_cpt} Para o lançamento de efluentes de empreendimentos e atividades de aquicultura em corpos hídricos, no que se refere à outorga de uso de recursos hídricos, ficam estabelecidos os seguintes procedimentos e critérios:
 
@@ -1612,21 +1556,17 @@ RESOLVE:
 
 ###### Art. 57. {#art57}
 
-
 **Art. 57, caput** {#art57_cpt} Para implantação de viveiros, ou qualquer unidade de produção aquícola em sistemas intensivos, classificados como porte pequeno, médio ou grande, independentemente da densidade de povoamento, é obrigatória à implantação de sistema para o tratamento de efluentes, incluindo sistemas de retenção de sedimentos.
 
 ###### Art. 58. {#art58}
-
 
 **Art. 58, caput** {#art58_cpt} Os empreendimentos de aquicultura deverão implantar mecanismos de tratamento e controle de efluentes que garantam o atendimento aos padrões do enquadramento do corpo hídrico receptor.
 
 ###### Art. 59. {#art59}
 
-
 **Art. 59, caput** {#art59_cpt} O período de despesca de usuários localizados a montante de mananciais para abastecimento público, deverá ser comunicado por escrito, junto ao prestador/concessionária de serviços de saneamento existente no Município, no mínimo 30 dias de antecedência.
 
 ###### Art. 60. {#art60}
-
 
 **Art. 60, caput** {#art60_cpt} Para o lançamento de efluentes líquidos de empreendimentos de aquicultura em corpos hídricos ficam estabelecidos os seguintes padrões:
 
@@ -1654,18 +1594,15 @@ RESOLVE:
 
 ###### Art. 61. {#art61}
 
-
 **Art. 61, caput** {#art61_cpt} Ficam dispensados de automonitoramento qualitativo do corpo hídrico de montante e jusante.
 
 **Art. 61, parágrafo único** {#art61_par1u} A critério do IAT os usuários poderão ser condicionados ao automonitoramento do corpo hídrico em função da localização e dos usos da água.
 
 ###### Art. 62. {#art62}
 
-
 **Art. 62, caput** {#art62_cpt} Ficam dispensados de instalação de dispositivo medidor de vazão de lançamento de efluentes todos os empreendimentos de aquicultura que possuírem medidor de vazão de captação instalado e com funcionamento adequado.
 
 ###### Art. 63. {#art63}
-
 
 **Art. 63, caput** {#art63_cpt} As frequências de monitoramento dos efluentes para os empreendimentos comerciais estão apresentadas no [[#anexo8|ANEXO VIII]], de acordo com o porte do empreendimento, em relação a área de lâmina d’água e o número de pontos de lançamento.
 
@@ -1675,13 +1612,11 @@ RESOLVE:
 
 ###### Art. 64. {#art64}
 
-
 **Art. 64, caput** {#art64_cpt} As portarias de outorga de captação publicadas a partir da vigência desta Instrução Normativa estabelecerão as condicionantes para o automonitoramento qualitativo dos efluentes.
 
 ### Seção II Aspectos Técnicos e Locacionais {#cap10_sec2}
 
 ###### Art. 65. {#art65}
-
 
 **Art. 65, caput** {#art65_cpt} Quando o empreendimento estiver localizado em áreas consolidadas deverá ser observada a [[lei-federal-12651-2012|Lei Federal nº 12.651 de 25 de maio de 2012]], observado o CAR e atendidos os demais requisitos estabelecidos nesta lei.
 
@@ -1694,7 +1629,6 @@ RESOLVE:
 **Art. 65, § 4º** {#art65_par4} Poderão ser implantadas em Área de Preservação Permanente – APP de reservatórios artificiais estruturas de apoio à atividade de tanque-rede que demandem novas intervenções ou supressão de vegetação, desde que previamente apresentadas as anuências do gestor do reservatório, comprovado o atendimento às diretrizes estabelecidas no Plano Ambiental de Conservação e Uso do Entorno de Reservatório Artificial – PACUERA aprovado e, nos casos de supressão de vegetação nativa, previamente requerida a autorização correspondente, observados os procedimentos e critérios estabelecidos nas Instruções Normativas vigentes do Instituto Água e Terra – IAT.
 
 ###### Art. 66. {#art66}
-
 
 **Art. 66, caput** {#art66_cpt} Nos imóveis rurais com até 15 (quinze) módulos fiscais, é admitida, nas áreas que tratam os incisos I e II do [[lei-federal-12651-2012#art4|art. 4° da Lei n° 12.651/2012]], a prática da aquicultura e a infraestrutura física diretamente a ela associada, desde que:
 
@@ -1711,7 +1645,6 @@ RESOLVE:
 **Art. 66, parágrafo único** {#art66_par1u} Para os demais imóveis, a intervenção ou a supressão de vegetação nativa em Área de Preservação Permanente somente ocorrerá nas hipóteses de utilidade pública, de interesse social ou de baixo impacto ambiental, conforme previsão legal do [[lei-federal-12651-2012#art8|art. 8º da Lei Federal 12.651/2012]].
 
 ###### Art. 67. {#art67}
-
 
 **Art. 67, caput** {#art67_cpt} Poderão ser regularizados os viveiros implantados diretamente sobre minas ou nascentes, desde que comprovadamente construídos até a data de 22 de julho de 2008, observadas as seguintes condições:
 
@@ -1745,11 +1678,9 @@ RESOLVE:
 
 ###### Art. 68. {#art68}
 
-
 **Art. 68, caput** {#art68_cpt} O órgão ambiental competente poderá estabelecer, por meio de termo de compromisso, as condições técnicas específicas e medidas de mitigação aplicáveis para cada caso, com o objetivo de assegurar a proteção dos recursos hídricos, a integridade ambiental das nascentes e a sustentabilidade da atividade aquícola.
 
 ###### Art. 69. {#art69}
-
 
 **Art. 69, caput** {#art69_cpt} Para as espécies a serem utilizadas na aquicultura, independente do porte do empreendimento, deverão ser observadas a normativas vigentes e, no caso de espécies exóticas, alóctones e hibridas, deverão ser observadas as medidas mitigatórias dos impactos, conforme [[#anexo4|ANEXO IV]].
 
@@ -1757,33 +1688,27 @@ RESOLVE:
 
 ###### Art. 70. {#art70}
 
-
 **Art. 70, caput** {#art70_cpt} Os novos empreendimentos não poderão alterar o recurso hídrico sem autorização ambiental e outorga de direito de obras e intervenções.
 
 ###### Art. 71. {#art71}
-
 
 **Art. 71, caput** {#art71_cpt} No procedimento de Outorga de Direito ou de Uso Insignificante de recursos hídricos, se for o caso, os empreendimentos deverão apresentar proposta de metas progressivas intermediárias e finais, para estabelecimento de prazos e adequação à legislação em vigência.
 
 ###### Art. 72. {#art72}
 
-
 **Art. 72, caput** {#art72_cpt} O período de enchimento dos viveiros de usuários localizados no mesmo trecho do corpo hídrico ou sub-bacia hidrográfica deverá ser realizado preferencialmente em regime alternado.
 
 ###### Art. 73. {#art73}
 
-
 **Art. 73, caput** {#art73_cpt} É obrigatória a instalação de sistema de controle de vazão e regime de captação/recalque de água em empreendimentos de aquicultura para fins de concessão/renovação de Licenças Ambientais e Outorgas de Direito.
 
 ###### Art. 74. {#art74}
-
 
 **Art. 74, caput** {#art74_cpt} Os empreendimentos de aquicultura em tanques-rede em águas continentais da União, deverão atender a capacidade de suporte do respectivo corpo hídrico estabelecido na legislação ambiental vigente.
 
 **Art. 74, parágrafo único** {#art74_par1u} As estruturas de cultivo em sistemas de produção em tanques-rede deverão ser delimitados a uma distância mínima de 150 (cento e cinquenta) metros com relação ao outro empreendimento, para permitir zona de recuperação de áreas adensadas intercalando os espaços permitindo recuperação ambiental, ou seja áreas de vazios sanitários com rodízio das estruturas dos tanques-rede, em anexo com a permanência das estruturas físicas, nesta poligonal no prazo da Licença de Operação, para um novo local anexo a poligonal autorizada.
 
 ###### Art. 75. {#art75}
-
 
 **Art. 75, caput** {#art75_cpt} O uso de formas jovens na aquicultura e maricultura somente será permitido quando:
 
@@ -1795,21 +1720,17 @@ RESOLVE:
 
 ###### Art. 76. {#art76}
 
-
 **Art. 76, caput** {#art76_cpt} O órgão ambiental licenciador exigirá a adoção de padrões construtivos viáveis que reduzam as possibilidades de erosão e rompimento de taludes em caso de empreendimentos aquícolas em ambiente terrestre.
 
 ###### Art. 77. {#art77}
-
 
 **Art. 77, caput** {#art77_cpt} Fica proibida a disposição do lodo oriundo da limpeza e manutenção dos viveiros em Áreas de Preservação Permanente – APP e em áreas de Reserva Legal, devendo o material ser destinado a local ambientalmente adequado, fora dessas áreas protegidas e em conformidade com a legislação ambiental vigente.
 
 ###### Art. 78. {#art78}
 
-
 **Art. 78, caput** {#art78_cpt} No encerramento das atividades de aquicultura deverá ser apresentado ao órgão ambiental um Plano de Encerramento, com cronograma de execução.
 
 ###### Art. 79. {#art79}
-
 
 **Art. 79, caput** {#art79_cpt} No caso do licenciamento ambiental de empreendimentos e atividades aquícolas, em sistemas de produção em viveiros, tanques-redes e cultivos marinhos, localizados no interior de unidades de conservação (UC), ou sua zona de amortecimento, serão consideradas as recomendações constantes do Plano de Manejo da unidade, e seus conselhos consultivos e deliberativos, observada normativa vigente.
 
@@ -1817,13 +1738,11 @@ RESOLVE:
 
 ###### Art. 80. {#art80}
 
-
 **Art. 80, caput** {#art80_cpt} O empreendedor deverá realizar o automonitoramento ambiental da atividade de acordo com as exigências estabelecidas pela [[instrucao-normativa-interministerial-seap-mma-mp-6-2004|Instrução Normativa Interministerial SEAP/MMA/MP de nº 006/2004]] e alterações, em corpos d’água de domínio da União.
 
 ## CAPÍTULO XI RANICULTURA {#cap11}
 
 ###### Art. 81. {#art81}
-
 
 **Art. 81, caput** {#art81_cpt} A criação, uso e manejo de Aquarana catesbeiana – rã-touro – devem seguir diretrizes de biosseguridade a fim de evitar o escape e contaminação do ambiente natural por espécie exótica invasora e microrganismos nocivos a ela associados.
 
@@ -1831,11 +1750,9 @@ RESOLVE:
 
 ###### Art. 82. {#art82}
 
-
 **Art. 82, caput** {#art82_cpt} A criação de rã-touro é restrita à finalidade científica, de pesquisa e ensino, e a produção comercial de carne e derivados, ficando vedada a criação em quaisquer outros casos, inclusive como animal de estimação, utilização como iscas vivas para a pesca, ou utilização similar.
 
 ###### Art. 83. {#art83}
-
 
 **Art. 83, caput** {#art83_cpt} O cultivo de rã-touro fica restrito a sistemas fechados.
 
@@ -1845,16 +1762,13 @@ RESOLVE:
 
 ###### Art. 84. {#art84}
 
-
 **Art. 84, caput** {#art84_cpt} A solicitação de autorização do cultivo deverá seguir o enquadramento conforme [[#anexo1|Anexo I]].
 
 ###### Art. 85. {#art85}
 
-
 **Art. 85, caput** {#art85_cpt} Os empreendedores e/ou responsáveis legais por empreendimentos poderão ser responsabilizados administrativa, civil e criminalmente em caso de fuga dos animais para a natureza e pelos danos causados às pessoas e ao patrimônio público ou privado.
 
 ###### Art. 86. {#art86}
-
 
 **Art. 86, caput** {#art86_cpt} Além dos documentos específicos para cada modalidade de licenciamento, os interessados devem apresentar ao órgão ambiental um Programa de Prevenção, Contenção e Controle da Rã-touro, com o intuito de assegurar que não ocorra escape da espécie em qualquer estágio de criação, ou disseminação de agentes nocivos no ambiente natural.
 
@@ -1882,7 +1796,6 @@ RESOLVE:
 
 ###### Art. 87. {#art87}
 
-
 **Art. 87, caput** {#art87_cpt} Os criadores devem adotar as seguintes práticas de biosseguridade para evitar o escape de animais e/ou a contaminação ambiental por microrganismos nocivos:
 
 **Art. 87, § 1º** {#art87_par1} Os ranários devem apresentar barreiras físicas ao redor de todas as instalações, conjuntamente ou isoladamente, a fim de garantir o isolamento das rãs-touro com o meio exterior, evitando a fuga de animais, bem como o acesso de predadores e outros animais à criação.
@@ -1907,7 +1820,6 @@ RESOLVE:
 
 ###### Art. 88. {#art88}
 
-
 **Art. 88, caput** {#art88_cpt} Em caso de paralização definitiva ou temporária da atividade de criação, o criador deverá notificar no mínimo 45 dias antes da interrupção das atividades ao órgão ambiental licenciador e apresentar um plano de destinação de plantel (transferência para outro criador), término (abate ou eutanásia), ou de paralização com manutenção temporária de plantel que contemple todos os indivíduos em qualquer estágio de criação.
 
 **Art. 88, § 1º** {#art88_par1} A paralização temporária da atividade não pode ser superior a 180 dias.
@@ -1918,21 +1830,17 @@ RESOLVE:
 
 ###### Art. 89. {#art89}
 
-
 **Art. 89, caput** {#art89_cpt} As carcaças de animais e os produtos da fauna resultantes do abate (ex. pele e vísceras) podem ser utilizadas em outras finalidades industriais com serviço de inspeção oficial (ex. como indústria de ração), o qual dará a devida destinação dos mesmos, por meio de documentos próprios
 
 ###### Art. 90. {#art90}
-
 
 **Art. 90, caput** {#art90_cpt} Fica proibido o descarte de carcaças ou restos de carcaças na natureza (disposição diretamente no ambiente, solo ou água) ou utilização in natura para finalidades de alimentação de animais como peixes, répteis e anfíbios de vida livre ou cativeiro.
 
 ###### Art. 91. {#art91}
 
-
 **Art. 91, caput** {#art91_cpt} As carcaças de animais e os produtos da fauna resultantes do abate (ex. pele e vísceras) podem ser utilizadas em outras finalidades industriais com serviço de inspeção oficial (ex. como indústria de ração), o qual dará a devida destinação dos mesmos, por meio de documentos próprios.
 
 ###### Art. 92. {#art92}
-
 
 **Art. 92, caput** {#art92_cpt} Em caso de fuga de animais o criador deverá acionar o Plano de Contingência.
 
@@ -1942,7 +1850,6 @@ RESOLVE:
 
 ###### Art. 93. {#art93}
 
-
 **Art. 93, caput** {#art93_cpt} Ficam dispensados do pagamento da taxa de licenciamento ambiental, os empreendimentos de aquicultura do pequeno produtor conforme art. 4° da [[lei-estadual-3919-1992|Lei Estadual n° 3919/1992]].
 
 **Art. 93, § 1º** {#art93_par1} Os empreendimenots tratados no [[#art93_cpt|caput deste artigo]] devem atender aos critérios caracterizando sua condição visando os benefícios da lei por meio: da caracterização de Pequeno Produtor Rural ou a Declaração de Aptidão ao PRONAF expedido pela EMATER, FETAEP ou o Sindicato dos Trabalhadores Rurais.
@@ -1951,39 +1858,31 @@ RESOLVE:
 
 ###### Art. 94. {#art94}
 
-
 **Art. 94, caput** {#art94_cpt} O órgão ambiental competente poderá solicitar outros documentos e/ou informações complementares do requerente ou de outras instituições envolvidas no licenciamento ambiental em questão, caso haja necessidade.
 
 ###### Art. 95. {#art95}
-
 
 **Art. 95, caput** {#art95_cpt} O não atendimento das solicitações de complementações requeridas pelo órgão ambiental no sistema informatizado do IAT, no prazo estipulado, ocasionará o arquivamento automático do processo administrativo de licenciamento ambiental.
 
 ###### Art. 96. {#art96}
 
-
 **Art. 96, caput** {#art96_cpt} O não cumprimento das disposições desta Instrução Normativa, dos termos das Licenças Ambientais sujeitará o infrator às penalidades previstas na [[lei-federal-9605-1998|Lei nº 9.605, de 12 de fevereiro de 1998]], [[decreto-federal-6514-2008|Decreto Federal 6.514 de 06 de julho de 2008]] e demais instrumentos normativos pertinentes, sem prejuízo do dever de recuperar os danos ambientais causados, na forma do Art. 225, §3º, da [[constituicao-federal-1988|Constituição Federal]], e do Art. 14, § 1°, da [[lei-federal-6938-1981#art14_par1|Lei Federal n. 6.938, de 1981]].
 
 ###### Art. 97. {#art97}
-
 
 **Art. 97, caput** {#art97_cpt} O empreendedor que no procedimento do licenciamento ambiental elaborar ou apresentar informação, estudo, laudo ou relatório ambiental total ou parcialmente falso ou enganoso, responderá nos termos da [[lei-federal-9605-1998|Lei Federal 9.605 de 12 de fevereiro de 1998]] e [[decreto-federal-6514-2008|Decreto Federal 6.514 de 06 de julho de 2008]].
 
 ###### Art. 98. {#art98}
 
-
 **Art. 98, caput** {#art98_cpt} Os casos excepcionais desta Instrução Normativa serão analisados pela Câmara Técnica de Aquicultura a ser instituída posteriormente.
 
 ###### Art. 99. {#art99}
 
-
 **Art. 99, caput** {#art99_cpt} Esta Instrução Normativa entra em vigor na data de sua publicação, ficando revogada a [[instrucao-normativa-iat-51-2025|Instrução Normativa IAT n° 51/2025]]. Aplicam-se seus efeitos, aos processos de licenciamento ambiental e outorga de uso de recursos hídricos em tramitação no órgão ámbiental, excetuando os processos que estão amparados pelo [[decreto-estadual-9541-2025#art173|art. 173 do Decreto Estadual n° 9.541/2025]].
 
-Curitiba, 19 de agosto de 2026.
+**Fecho** {#fecho} Curitiba, 19 de agosto de 2026.
 
-JOSÉ VOLNEI BISOGNIN
-
-Diretor-Presidente / Instituto Água e Terra
+**Assinatura** {#assinatura} JOSÉ VOLNEI BISOGNIN Diretor-Presidente / Instituto Água e Terra
 
 ## Anexos
 
