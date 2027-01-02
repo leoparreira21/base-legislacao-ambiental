@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-8680-2013]]", "[[decreto-estadual-9415-2025]]", "[[decreto-federal-7830-2012]]", "[[instrucao-normativa-mma-2-2014]]", "[[instrucao-normativa-incra-82-2015]]", "[[instrucao-normativa-iat-21-2025]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-8629-1993]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-8680-2013]]", "[[decreto-estadual-9415-2025]]", "[[decreto-federal-7830-2012]]", "[[instrucao-normativa-iat-21-2025]]", "[[instrucao-normativa-incra-82-2015]]", "[[instrucao-normativa-mma-2-2014]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-4771-1965]]", "[[lei-federal-6938-1981]]", "[[lei-federal-7754-1989]]", "[[lei-federal-8629-1993]]", "[[lei-federal-9393-1996]]", "[[medida-provisoria-2166-67-2001]]"]
 tags: [car, sistema-drenagem, fauna, flora, monitoramento, outorga, reserva-legal, residuo-solido, supressao-vegetacao, validade]
 anexos: nenhum
 fonte: "PDF fornecido pelo usuário (instrucao_normativa_61-2025-cancelamento_car-23937198-1.pdf, 8 páginas)"
@@ -29,11 +29,11 @@ fonte: "PDF fornecido pelo usuário (instrucao_normativa_61-2025-cancelamento_ca
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo Decreto Estadual nº
 
-9.415, de 02 de abril de 2025, no uso de suas atribuições que lhe são conferidas pela Lei Estadual nº 10.066, de 27 de julho 1992, [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
+[[decreto-estadual-9415-2025|9.415, de 02 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
-Considerando a [[lei-federal-12651-2012|Lei Federal nº 12.651, de 25 de maio de 2012]], que dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981,
+Considerando a [[lei-federal-12651-2012|Lei Federal nº 12.651, de 25 de maio de 2012]], que dispõe sobre a proteção da vegetação nativa; altera as Leis nºs [[lei-federal-6938-1981|6.938, de 31 de agosto de 1981]],
 
-9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; revoga as Leis nºs 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, e a Medida Provisória nº 2.166-67, de 24 de agosto de 2001; e dá outras providências; Considerando o [[decreto-federal-7830-2012|Decreto Federal nº 7.830, de 17 de outubro de 2012]], que dispõe sobre o Sistema de Cadastro Ambiental Rural, o Cadastro Ambiental Rural, estabelece normas de caráter geral aos Programas de Regularização Ambiental, de que trata a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], e dá outras providências; Considerando o [[decreto-estadual-8680-2013|Decreto Estadual nº 8.680, de 08 de agosto de 2013]], que designou o órgão ambiental estadual como responsável pelo gerenciamento do Sistema de Cadastro Ambiental Rural (SICAR-PR); Considerando a [[instrucao-normativa-mma-2-2014|Instrução Normativa nº 02, de 05 de maio de 2014]], do Ministério de Meio Ambiente – MMA que dispõe sobre procedimentos do Sistema de Cadastro Ambiental Rural (SICAR) e define procedimentos gerais do Cadastro Ambiental Rural (CAR); Considerando a [[instrucao-normativa-incra-82-2015|Instrução Normativa nº 82, de 27 de março de 2015]], do Instituto
+[[lei-federal-9393-1996|9.393, de 19 de dezembro de 1996]], e [[lei-federal-11428-2006|11.428, de 22 de dezembro de 2006]]; revoga as Leis nºs [[lei-federal-4771-1965|4.771, de 15 de setembro de 1965]], e [[lei-federal-7754-1989|7.754, de 14 de abril de 1989]], e a [[medida-provisoria-2166-67-2001|Medida Provisória nº 2.166-67, de 24 de agosto de 2001]]; e dá outras providências; Considerando o [[decreto-federal-7830-2012|Decreto Federal nº 7.830, de 17 de outubro de 2012]], que dispõe sobre o Sistema de Cadastro Ambiental Rural, o Cadastro Ambiental Rural, estabelece normas de caráter geral aos Programas de Regularização Ambiental, de que trata a [[lei-federal-12651-2012|Lei nº 12.651, de 25 de maio de 2012]], e dá outras providências; Considerando o [[decreto-estadual-8680-2013|Decreto Estadual nº 8.680, de 08 de agosto de 2013]], que designou o órgão ambiental estadual como responsável pelo gerenciamento do Sistema de Cadastro Ambiental Rural (SICAR-PR); Considerando a [[instrucao-normativa-mma-2-2014|Instrução Normativa nº 02, de 05 de maio de 2014]], do Ministério de Meio Ambiente – MMA que dispõe sobre procedimentos do Sistema de Cadastro Ambiental Rural (SICAR) e define procedimentos gerais do Cadastro Ambiental Rural (CAR); Considerando a [[instrucao-normativa-incra-82-2015|Instrução Normativa nº 82, de 27 de março de 2015]], do Instituto
 
 Nacional de Colonização e Reforma Agrária – INCRA, que dispõe sobre os procedimentos para atualização cadastral no Sistema de Cadastro Ambiental Rural (SICAR) e dá outras providências.
 
@@ -48,8 +48,8 @@ RESOLVE
 **Art. 2º, caput** {#art2_cpt} Para efeitos desta Portaria entende-se por:
 - **Art. 2º, inciso I** {#art2_cpt_inc1} Sistema de Cadastro Ambiental Rural-SICAR: Composto atualmente pelo Módulos de Inscrição, Central do Proprietário e de Análise do Cadastro Ambiental Rural (CAR);
 - **Art. 2º, inciso II** {#art2_cpt_inc2} Cadastro Ambiental Rural – CAR: Registro público eletrônico, obrigatório para todos os imóveis rurais, que tem por finalidade integrar as informações ambientais referentes às áreas de preservação permanente, reserva legal, remanescentes de vegetação nativa e das áreas de uso restrito, além de integrar as informações ambientais das propriedades e posses rurais, compondo base de dados para controle, monitoramento, planejamento ambiental e econômico e combate ao desmatamento, sendo um pré-requisito para a regularização ambiental do imóvel rural;
-- **Art. 2º, inciso III** {#art2_cpt_inc3} Imóvel Rural: Prédio rústico de área contínua, qualquer que seja sua localização, que se destine ou possa se destinar à exploração agrícola, pecuária, extrativa vegetal, florestal ou agroindustrial, conforme disposto no inciso I do art. 4º da [[lei-federal-8629-1993|Lei Federal nº 8.629, de 25 de fevereiro de 1993]];
-- **Art. 2º, inciso IV** {#art2_cpt_inc4} Descaracterização de Imóvel Rural: Quando o imóvel perder a destinação que o caracteriza como rural, nos termos do Capítulo III da Instrução Normativa INCRA nº 82, de 27 de março de 2015, com o devido cancelamento, pelo INCRA, no Sistema Nacional de Cadastro Rural – SNCR;
+- **Art. 2º, inciso III** {#art2_cpt_inc3} Imóvel Rural: Prédio rústico de área contínua, qualquer que seja sua localização, que se destine ou possa se destinar à exploração agrícola, pecuária, extrativa vegetal, florestal ou agroindustrial, conforme disposto no [[lei-federal-8629-1993#art4_cpt_inc1|inciso I do art. 4º da Lei Federal nº 8.629, de 25 de fevereiro de 1993]];
+- **Art. 2º, inciso IV** {#art2_cpt_inc4} Descaracterização de Imóvel Rural: Quando o imóvel perder a destinação que o caracteriza como rural, nos termos do Capítulo III da [[instrucao-normativa-incra-82-2015|Instrução Normativa INCRA nº 82, de 27 de março de 2015]], com o devido cancelamento, pelo INCRA, no Sistema Nacional de Cadastro Rural – SNCR;
 - **Art. 2º, inciso V** {#art2_cpt_inc5} Sistema Nacional de Cadastro Rural – SNCR: Compreende o cadastro de imóveis rurais, cadastro de proprietários e detentores de imóveis rurais, cadastro de arrendatários e parceiros rurais, cadastro de terras públicas e cadastro nacional de florestas públicas.na base de dados do INCRA;
 - **Art. 2º, inciso VI** {#art2_cpt_inc6} Certificado de Cadastro de Imóvel Rural – CCIR: Documento expedido pelo INCRA que comprova a regularidade cadastral do imóvel rural no SNCR;
 - **Art. 2º, inciso VII** {#art2_cpt_inc7} Área Urbana Consolidada – área urbana consolidada é aquela que atende aos seguintes critérios:
@@ -81,7 +81,7 @@ DA SOLICITAÇÃO DE CANCELAMENTO A PEDIDO DO PROPRIETÁRIO
 **Art. 5º, caput** {#art5_cpt} Para a solicitação de cancelamento do CAR, os requerentes deverão protocolar os seguintes documentos:
 - **Art. 5º, inciso I** {#art5_cpt_inc1} requerimento de cancelamento devidamente assinado por todos os proprietários/posseiros ou representante legalmente constituído;
 - **Art. 5º, inciso II** {#art5_cpt_inc2} recibo(s) de Inscrição do CAR dos imóveis a serem cancelados;
-- **Art. 5º, inciso III** {#art5_cpt_inc3} recibo de Inscrição do CAR do imóvel a ser mantido, exceto para o inciso IV do
+- **Art. 5º, inciso III** {#art5_cpt_inc3} recibo de Inscrição do CAR do imóvel a ser mantido, exceto para o [[#art3_cpt_inc4|inciso IV]] do
 
 ###### Art. 3º {#art3-a}
 
@@ -119,7 +119,7 @@ representante legal, além de seus respectivos documentos de identificação (RG
 
 **Art. 11º, caput** {#art11_cpt} O cancelamento do CAR de imóvel rural por inserção em perímetro urbano será comunicado ao respectivo Escritório Regional do IAT para ciência e devidas providências.
 
-**Art. 11º, parágrafo único** {#art11_par_unico} Os aspectos ambientais do imóvel rural inserido em perímetro urbano, deverão ser verificados conforme [[instrucao-normativa-iat-21-2025|Instrução Normativa IAT n° 21/2025]] e art. 25 da [[lei-federal-12651-2012|Lei Federal nº 12.651/2012]], ou dispositivos legais que as vierem substituir.
+**Art. 11º, parágrafo único** {#art11_par_unico} Os aspectos ambientais do imóvel rural inserido em perímetro urbano, deverão ser verificados conforme [[instrucao-normativa-iat-21-2025|Instrução Normativa IAT n° 21/2025]] e [[lei-federal-12651-2012#art25|art. 25 da Lei Federal nº 12.651/2012]], ou dispositivos legais que as vierem substituir.
 
 ###### Art. 12º {#art12}
 
@@ -148,7 +148,7 @@ DO CANCELAMENTO DE INSCRIÇÃO POR DECISÃO ADMINISTRATIVA
 
 ###### Art. 15º {#art15}
 
-**Art. 15º, caput** {#art15_cpt} Nos casos a que se refere o Art. 14, o proprietário será notificado a apresentar justificativa dentro do prazo máximo de 15 (quinze) dias úteis, contados da data de recebimento da notificação.
+**Art. 15º, caput** {#art15_cpt} Nos casos a que se refere o [[#art14|Art. 14]], o proprietário será notificado a apresentar justificativa dentro do prazo máximo de 15 (quinze) dias úteis, contados da data de recebimento da notificação.
 
 ###### Art. 16º {#art16}
 
@@ -177,3 +177,5 @@ DO CANCELAMENTO DE INSCRIÇÃO POR DECISÃO ADMINISTRATIVA
 
 - Rodapés institucionais, paginação e assinaturas eletrônicas foram omitidos.
 - A grafia e a redação do PDF foram preservadas; a estrutura foi normalizada para a marcação da base.
+
+- Conferência de links (01/01/2027): o [PDF oficial](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-09/instrucao_normativa_61-2025-cancelamento_car-23937198-1.pdf) confirma no art. 5º, III, a remissão ao inciso IV do art. 3º (inserção em perímetro urbano); a transcrição criou indevidamente um cabeçalho art. 3º no meio da remissão e os rótulos seguintes. O link aponta à disposição correta, sem editar texto ou IDs desta etapa. As leis revogadas na ementa da Lei 12.651/2012 são citações históricas, não revogações promovidas pela IN.

@@ -17,7 +17,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-8680-2013]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6514-2008]]", "[[instrucao-normativa-iat-4-2025]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-12651-2012]]"]
+cita: ["[[constituicao-federal-1988]]", "[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-8680-2013]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6514-2008]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-12651-2012]]", "[[lei-federal-6938-1981]]", "[[lei-federal-9605-1998]]", "[[resolucao-conama-237-1997]]"]
 tags: [autorizacao-ambiental, car, condicionante, sistema-drenagem, licenciamento-ambiental, residuo-solido, responsavel-tecnico, sancao, supressao-vegetacao, taxa-ambiental, terraplanagem, validade]
 anexos: "tipo 2: II; tipo 3: I"
 fonte: "PDF fornecido pelo usuário (instrucao_normativa_04-2025_-_terraplanagem_-_23.818.036-8_-_republicacao.pdf, 16 páginas)"
@@ -29,7 +29,7 @@ fonte: "PDF fornecido pelo usuário (instrucao_normativa_04-2025_-_terraplanagem
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra, nomeado pelo Decreto Estadual nº
 
-9.415 de 02 de abril de 2025, no uso de suas atribuições que lhe são conferidas pela Lei Estadual nº 10.066, de 27 de julho 1992, [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]]; Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente – artigo 2º, incisos I, IV e IX da Lei Federal nº 6.938, de 31 de agosto de 1.981 e na Declaração do Rio de Janeiro de 1992 (Princípio nº 15); Considerando o disposto na Resolução do Conselho Nacional do Meio Ambiente – CONAMA, sob nº 237, de 19 de dezembro de 1997; Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências; Considerando o [[decreto-estadual-9541-2025|Decreto Estadual n° 9.541 de 11 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei Estadual n° 22.252/2024]],
+[[decreto-estadual-9415-2025|9.415 de 02 de abril de 2025]], no uso de suas atribuições que lhe são conferidas pela [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]]; Considerando a necessidade de dar efetividade ao "princípio da prevenção" consagrado na Política Nacional do Meio Ambiente – artigo 2º, incisos [[lei-federal-6938-1981#art2_cpt_inc1|I]], [[lei-federal-6938-1981#art2_cpt_inc4|IV]] e [[lei-federal-6938-1981#art2_cpt_inc9|IX da Lei Federal nº 6.938, de 31 de agosto de 1.981]] e na Declaração do Rio de Janeiro de 1992 (Princípio nº 15); Considerando o disposto na [[resolucao-conama-237-1997|Resolução do Conselho Nacional do Meio Ambiente – CONAMA, sob nº 237, de 19 de dezembro de 1997]]; Considerando a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná, e dá outras providências; Considerando o [[decreto-estadual-9541-2025|Decreto Estadual n° 9.541 de 11 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei Estadual n° 22.252/2024]],
 
 RESOLVE
 
@@ -103,7 +103,7 @@ tampouco a sua emissão pelo órgão ambiental competente.
 
 ###### Art. 8º {#art8}
 
-**Art. 8º, caput** {#art8_cpt} Os requerimentos de Autorização Ambiental – AA, conforme Art. 7° da presente Instrução Normativa, devem ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
+**Art. 8º, caput** {#art8_cpt} Os requerimentos de Autorização Ambiental – AA, conforme [[#art7|Art. 7°]] da presente Instrução Normativa, devem ser protocolados por meio do sistema informatizado do IAT, instruídos na forma prevista abaixo:
 - **Art. 8º, inciso I** {#art8_cpt_inc1} para pessoa jurídica:
   - **alínea "a"** {#art8_cpt_inc1_alia} extrato do Cadastro Nacional de Pessoa Jurídica – CNPJ;
   - **alínea "b"** {#art8_cpt_inc1_alib} cópia do Contrato Social ou Estatuto Social.
@@ -116,14 +116,14 @@ tampouco a sua emissão pelo órgão ambiental competente.
 - **Art. 8º, inciso IV** {#art8_cpt_inc4} certidão do Município, declarando expressamente que o local e o tipo de empreendimento ou atividade estão em conformidade com o Plano Diretor Municipal e legislação urbanística e ambiental, bem como que atendam as demais exigências legais e administrativas perante o município, conforme Anexo I;
 - **Art. 8º, inciso V** {#art8_cpt_inc5} documento válido de comprovação de dominialidade atualizado em 90 (noventa) dias, conforme exigências constantes do [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 10 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]]. Se imóvel locado, apresentar contrato de locação ou arrendamento;
 - **Art. 8º, inciso VI** {#art8_cpt_inc6} declaração do requerente informando que área a ser licenciada não possui embargos;
-- **Art. 8º, inciso VII** {#art8_cpt_inc7} cópia do recibo de inscrição no Sistema de Cadastro Ambiental Rural (SICAR- PR), de acordo com Art. 1º do [[decreto-estadual-8680-2013|Decreto Estadual nº 8.680, de 06 de agosto de 2013]] e
+- **Art. 8º, inciso VII** {#art8_cpt_inc7} cópia do recibo de inscrição no Sistema de Cadastro Ambiental Rural (SICAR- PR), de acordo com [[decreto-estadual-8680-2013#art1|Art. 1º do Decreto Estadual nº 8.680, de 06 de agosto de 2013]] e
 
-**Art. 8º, § 3º** {#art8_par3} do Art. 29 da [[lei-federal-12651-2012|Lei Federal nº 12.651, de 25 de maio de 2012]], para imóveis em área rural;
+**Art. 8º, § 3º** {#art8_par3} do [[lei-federal-12651-2012#art29|Art. 29 da Lei Federal nº 12.651, de 25 de maio de 2012]], para imóveis em área rural;
 - **Art. 8º, inciso VIII** {#art8_par3_inc8} requerimento de Licenciamento Ambiental – RLA;
 - **Art. 8º, inciso IX** {#art8_par3_inc9} cópia da licença ambiental que aprove a localização e concepção do empreendimento, quando o empreendimento for passível de licenciamento ambiental;
 - **Art. 8º, inciso X** {#art8_par3_inc10} declaração em relação à finalidade da terraplanagem, informando o que será implantado após a movimentação de solo;
 - **Art. 8º, inciso XI** {#art8_par3_inc11} autorização florestal para o corte ou supressão de vegetação nativa, caso se aplique;
-- **Art. 8º, inciso XII** {#art8_par3_inc12} projeto de terraplanagem conforme Anexo II;
+- **Art. 8º, inciso XII** {#art8_par3_inc12} projeto de terraplanagem conforme [[#anexo2|Anexo II]];
 - **Art. 8º, inciso XIII** {#art8_par3_inc13} anotação de Responsabilidade Técnica dos profissionais elaboradores dos estudos/projetos/laudos/relatórios apresentados, junto aos respectivos conselhos de classe;
 - **Art. 8º, inciso XIV** {#art8_par3_inc14} arquivo vetorial com a delimitação do perímetro do imóvel conforme disposto na certidão da matrícula e da mancha da área de movimentação de solo,
 
@@ -193,7 +193,7 @@ vedada, devendo ser adotadas medidas de proteção ambientalmente adequadas.
 
 ###### Art. 21º {#art21}
 
-**Art. 21º, caput** {#art21_cpt} Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o Art. 126 do [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 10 de abril de 2025]].
+**Art. 21º, caput** {#art21_cpt} Quando da necessidade da manifestação de órgãos intervenientes externos ao órgão licenciador, tais como FUNAI, INCRA, IPHAN, ICMBio, CEPHA, DNIT, DER, entre outros, será seguido o procedimento conforme estabelece o [[decreto-estadual-9541-2025#art126|Art. 126 do Decreto Estadual nº 9.541, de 10 de abril de 2025]].
 
 ###### Art. 22º {#art22}
 
@@ -205,11 +205,11 @@ vedada, devendo ser adotadas medidas de proteção ambientalmente adequadas.
 
 ###### Art. 24º {#art24}
 
-**Art. 24º, caput** {#art24_cpt} O não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais n.º 6.938 de 31 de agosto de 1981, n.º 9.605 de 12 de fevereiro de 1998, [[decreto-federal-6514-2008|Decreto Federal 6.514 de 06 de julho de 2008]] e demais instrumentos normativos pertinentes, sem prejuízo do dever de recuperar os danos ambientais causados, na forma do Art. 225, §3º, da Constituição Federal, e do Art. 14, § 1°, da Lei Federal n. 6.938, de 1981.
+**Art. 24º, caput** {#art24_cpt} O não cumprimento do disposto nesta Instrução Normativa sujeitará os infratores às sanções previstas nas Leis Federais [[lei-federal-6938-1981|n.º 6.938 de 31 de agosto de 1981]], [[lei-federal-9605-1998|n.º 9.605 de 12 de fevereiro de 1998]], [[decreto-federal-6514-2008|Decreto Federal 6.514 de 06 de julho de 2008]] e demais instrumentos normativos pertinentes, sem prejuízo do dever de recuperar os danos ambientais causados, na forma do [[constituicao-federal-1988#art225_par3|Art. 225, §3º, da Constituição Federal]], e do [[lei-federal-6938-1981#art14_par1|Art. 14, § 1°, da Lei Federal n. 6.938, de 1981]].
 
 ###### Art. 26º {#art26}
 
-**Art. 26º, caput** {#art26_cpt} Esta Instrução Normativa entra em vigor na data de sua publicação, tornando sem efeito a [[instrucao-normativa-iat-4-2025|Instrução Normativa nº 04, de 16 de abril de 2025]], publicada no DIOE nº 11887, de 22 de abril de 2025.
+**Art. 26º, caput** {#art26_cpt} Esta Instrução Normativa entra em vigor na data de sua publicação, tornando sem efeito a Instrução Normativa nº 04, de 16 de abril de 2025, publicada no DIOE nº 11887, de 22 de abril de 2025.
 
 Republique-se e registre-se.
 
@@ -220,3 +220,5 @@ Republique-se e registre-se.
 
 - Rodapés institucionais, paginação e assinaturas eletrônicas foram omitidos.
 - A grafia e a redação do PDF foram preservadas; a estrutura foi normalizada para a marcação da base.
+
+- Conferência de links (01/01/2027): o art. 26 torna sem efeito a edição de abril, não a [republicação de 11/09/2025](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-09/instrucao_normativa_04-2025_-_terraplanagem_-_23.818.036-8_-_republicacao.pdf) aqui transcrita. Mantida a citação sem link circular, pois não há arquivo separado para a edição antecedente. O Anexo I (modelo de certidão municipal, presente no PDF), citado no art. 8º, não possui âncora na base; não criada nesta revisão.
