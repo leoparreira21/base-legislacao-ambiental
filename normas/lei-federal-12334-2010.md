@@ -11,7 +11,7 @@ situacao: vigente
 nomes_alternativos: ["Política Nacional de Segurança de Barragens", "PNSB"]
 texto: "compilado (ctresb-leis: compilada (texto vigente))"
 regulamenta: []
-regulamentado_por: []
+regulamentado_por: ["[[decreto-federal-11310-2022]]"]
 altera: ["[[lei-federal-9433-1997]]"]
 alterado_por: []
 revoga: []
