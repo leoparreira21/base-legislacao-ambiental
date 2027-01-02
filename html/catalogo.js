@@ -28977,6 +28977,25 @@ window.CATALOGO_NORMAS = [
 }
 },
 {
+"arquivo": "resolucao-conama-267-2000",
+"norma": "Resolução CONAMA nº 267/2000",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2000,
+"ementa": "Dispõe sobre a proibição da utilização de substâncias que destroem a Camada de Ozônio.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Proibição de substâncias que destroem a camada de ozônio",
+"temas": {
+"ctf": "",
+"emissao-atmosferica": "",
+"produto-perigoso": "",
+"revogado": "art7_cpt",
+"redacao-alterada": "art15_cpt"
+}
+},
+{
 "arquivo": "resolucao-conama-272-2000",
 "norma": "Resolução CONAMA nº 272, de 14 de setembro de 2000",
 "tipo": "resolucao",
@@ -29472,6 +29491,43 @@ window.CATALOGO_NORMAS = [
 "redacao-alterada": "art3_par1",
 "revogado": "art3_par3_inc3",
 "incluido": "art5_par1"
+}
+},
+{
+"arquivo": "resolucao-conama-339-2003",
+"norma": "Resolução CONAMA nº 339/2003",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2003,
+"ementa": "Dispõe sobre a criação, normatização e o funcionamento dos jardins botânicos, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Registro e enquadramento de jardins botânicos",
+"temas": {
+"biodiversidade": "",
+"educacao-ambiental": "",
+"especie-ameacada": "",
+"flora": "",
+"germoplasma": "",
+"unidade-conservacao": ""
+}
+},
+{
+"arquivo": "resolucao-conama-340-2003",
+"norma": "Resolução CONAMA nº 340/2003",
+"tipo": "resolucao",
+"esfera": "federal",
+"orgao": "Conselho Nacional do Meio Ambiente – CONAMA",
+"ano": 2003,
+"ementa": "Dispõe sobre a utilização de cilindros para o envazamento de gases que destroem a Camada de Ozônio, e dá outras providências.",
+"situacao": "vigente",
+"apelidos": [],
+"nota": "Cilindros e recolhimento de gases refrigerantes controlados",
+"temas": {
+"emissao-atmosferica": "",
+"produto-perigoso": "",
+"residuo-perigoso": ""
 }
 },
 {
