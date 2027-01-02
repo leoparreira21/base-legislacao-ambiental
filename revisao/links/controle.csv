@@ -362,11 +362,14 @@ normas/auxiliares/emenda-constitucional-revisao-federal-3-1994.md;pendente;;;
 normas/auxiliares/emenda-constitucional-revisao-federal-4-1994.md;pendente;;;
 normas/auxiliares/emenda-constitucional-revisao-federal-6-1994.md;pendente;;;
 normas/auxiliares/instrucao-normativa-ibama-11-2013.md;pendente;;;
+normas/auxiliares/instrucao-normativa-ibama-12-2025.md;pendente;;;
 normas/auxiliares/instrucao-normativa-ibama-19-2024.md;pendente;;;
+normas/auxiliares/instrucao-normativa-ibama-19-2025.md;pendente;;;
 normas/auxiliares/instrucao-normativa-ibama-21-2024.md;pendente;;;
 normas/auxiliares/instrucao-normativa-ibama-23-2025.md;pendente;;;
 normas/auxiliares/instrucao-normativa-ibama-5-2025.md;pendente;;;
 normas/auxiliares/instrucao-normativa-ibama-5-2026.md;pendente;;;
+normas/auxiliares/instrucao-normativa-ibama-8-2023.md;pendente;;;
 normas/auxiliares/instrucao-normativa-icmbio-17-2025.md;pendente;;;
 normas/auxiliares/lei-complementar-estadual-170-2014.md;pendente;;;
 normas/auxiliares/lei-complementar-estadual-67-1993.md;pendente;;;
@@ -544,6 +547,7 @@ normas/auxiliares/portaria-iat-354-2025.md;pendente;;;
 normas/auxiliares/portaria-iat-382-2026.md;pendente;;;
 normas/auxiliares/portaria-iat-451-2024.md;pendente;;;
 normas/auxiliares/portaria-ibama-151-2022.md;pendente;;;
+normas/auxiliares/portaria-ibama-184-2024.md;pendente;;;
 normas/auxiliares/portaria-ibama-21-2025.md;pendente;;;
 normas/auxiliares/portaria-ibama-27-2026.md;pendente;;;
 normas/auxiliares/portaria-ibama-74-2026.md;pendente;;;
@@ -695,6 +699,7 @@ normas/decreto-federal-10936-2022.md;pendente;;;
 normas/decreto-federal-11413-2023.md;pendente;;;
 normas/decreto-federal-11414-2023.md;pendente;;;
 normas/decreto-federal-11430-2023.md;pendente;;;
+normas/decreto-federal-12041-2024.md;pendente;;;
 normas/decreto-federal-12044-2024.md;pendente;;;
 normas/decreto-federal-12087-2024.md;pendente;;;
 normas/decreto-federal-12097-2024.md;pendente;;;
@@ -903,7 +908,7 @@ normas/instrucao-normativa-iat-37-2025.md;corrigida;2026-12-29;"146 ocorrências
 normas/instrucao-normativa-iat-37-2026.md;corrigida;2026-12-31;7 criados, 0 corrigidos, 2 completados, 0 desfeitos;Link do Anexo I aponta para figura já existente. Fonte PDF oficial retornou HTTP 200.
 normas/instrucao-normativa-iat-38-2025.md;pendente;;;
 normas/instrucao-normativa-iat-4-2024.md;pendente;;;
-normas/instrucao-normativa-iat-4-2025.md;pendente;;;
+normas/instrucao-normativa-iat-4-2025.md;corrigida;2027-01-01;"12 criados; 3 completados; 1 desfeito";"Art. 26: edição de 16/04/2025 não é a republicação de setembro. Anexo I sem âncora; art. 8 III a agrega alínea b, §3 espúrio."
 normas/instrucao-normativa-iat-4-2026.md;pendente;;;
 normas/instrucao-normativa-iat-40-2026.md;corrigida;2026-12-31;9 criados, 0 corrigidos, 1 completados, 0 desfeitos;"Art.3 §2 cita VI, relativo à APP, embora VII trate dos estágios; não ligar a remissão incompatível. Anexo não contém lista de espécies mencionada no art.3 V nem declaração de confrontantes (art.6 IV)."
 normas/instrucao-normativa-iat-41-2025.md;pendente;;;
@@ -911,38 +916,45 @@ normas/instrucao-normativa-iat-42-2026.md;corrigida;2026-12-31;17 criados, 0 cor
 normas/instrucao-normativa-iat-44-2025.md;pendente;;;
 normas/instrucao-normativa-iat-46-2025.md;pendente;;;
 normas/instrucao-normativa-iat-5-2023.md;pendente;;;
-normas/instrucao-normativa-iat-5-2024.md;pendente;;;
+normas/instrucao-normativa-iat-5-2024.md;corrigida;2027-01-01;"16 criados; 5 completados";Art. 2 VI e art. 7 §2 têm remissões incompatíveis, confirmadas no PDF, sem link. Provimento CNJ 158/2023, Decreto 9310/2018 e CONAMA 369/2006 ausentes.
 normas/instrucao-normativa-iat-5-2026.md;pendente;;;
 normas/instrucao-normativa-iat-50-2025.md;pendente;;;
 normas/instrucao-normativa-iat-52-2025.md;pendente;;;
 normas/instrucao-normativa-iat-53-2025.md;pendente;;;
-normas/instrucao-normativa-iat-54-2025.md;pendente;;;
+normas/instrucao-normativa-iat-54-2025.md;corrigida;2027-01-01;"13 criados; 4 completados";"Art. 2 VII cita §2 do art.9-A Lei 6938, conteúdo não define servidão perpétua; preservado nível norma. Arts.5 e9 I números partidos; anexos ausentes."
 normas/instrucao-normativa-iat-6-2023.md;corrigida;2026-12-31;5 criados, 2 corrigidos, 0 completados, 0 desfeitos;Remissão trocada no preâmbulo: texto coincide com Decreto 9.957/2014, art. 7º § 1º. CERH/PR 09/2020 corrigida para slug existente.
 normas/instrucao-normativa-iat-6-2025.md;pendente;;;
-normas/instrucao-normativa-iat-6-2026.md;pendente;;;
+normas/instrucao-normativa-iat-6-2026.md;corrigida;2027-01-01;"6 criados; 1 completado";"Mantidas exceções registradas para os anexos IV/V, art.10 VIII/IX; demais problemas já nas notas."
 normas/instrucao-normativa-iat-60-2025.md;pendente;;;
-normas/instrucao-normativa-iat-61-2025.md;pendente;;;
+normas/instrucao-normativa-iat-61-2025.md;corrigida;2027-01-01;"11 criados; 2 completados";PDF confirma art.5 III remete a art.3 IV, cabeçalho espúrio art.3-a preservado. IN INCRA 82/2015 pendente.
 normas/instrucao-normativa-iat-63-2025.md;pendente;;;
 normas/instrucao-normativa-iat-64-2025.md;pendente;;;
 normas/instrucao-normativa-iat-65-2025.md;pendente;;;
 normas/instrucao-normativa-iat-66-2025.md;corrigida;2026-12-31;7 criados, 0 corrigidos, 0 completados, 1 desfeitos;Epígrafe no preâmbulo e súmula vazia: não corrigidas nesta tarefa. NBRs sem ano, não identificar edição. Res. Conjunta 22/2021 com data/órgão divergentes na fonte.
-normas/instrucao-normativa-iat-7-2026.md;pendente;;;
+normas/instrucao-normativa-iat-7-2026.md;corrigida;2027-01-01;5 criados;"Resolução SEMA 31/1998 já consta revogada; IN Especial INCRA 5/2022 ausente, sem afirmar FMP uniforme."
 normas/instrucao-normativa-iat-8-2025.md;corrigida;2026-12-30;2 criados;"Portarias IAP 117/1996 e 121/1996 fora da base; destinos pendentes."
 normas/instrucao-normativa-iat-9-2025.md;pendente;;;
 normas/instrucao-normativa-iat-9-2026.md;corrigida;2026-12-31;5 criados, 0 corrigidos, 1 completados, 0 desfeitos;"Art.6 III e art.5 trazem sequência distinta dos arts.104 e 84 do Decreto 9.541 conforme observação existente. IN6/2023 presente; nota antiga diz ausente."
 normas/instrucao-normativa-ibama-1-2017.md;pendente;;;
+normas/instrucao-normativa-ibama-1-2025.md;pendente;;;
 normas/instrucao-normativa-ibama-10-2026.md;pendente;;;
 normas/instrucao-normativa-ibama-12-2021.md;pendente;;;
 normas/instrucao-normativa-ibama-13-2012.md;pendente;;;
 normas/instrucao-normativa-ibama-13-2021.md;pendente;;;
 normas/instrucao-normativa-ibama-146-2007.md;pendente;;;
+normas/instrucao-normativa-ibama-16-2022.md;pendente;;;
+normas/instrucao-normativa-ibama-16-2023.md;pendente;;;
 normas/instrucao-normativa-ibama-19-2018.md;pendente;;;
 normas/instrucao-normativa-ibama-21-2014.md;pendente;;;
 normas/instrucao-normativa-ibama-28-2024.md;pendente;;;
+normas/instrucao-normativa-ibama-3-2020.md;pendente;;;
 normas/instrucao-normativa-ibama-3-2025.md;pendente;;;
 normas/instrucao-normativa-ibama-5-2012.md;pendente;;;
 normas/instrucao-normativa-ibama-6-2009.md;pendente;;;
 normas/instrucao-normativa-ibama-8-2011.md;pendente;;;
+normas/instrucao-normativa-ibama-8-2020.md;pendente;;;
+normas/instrucao-normativa-ibama-8-2021.md;pendente;;;
+normas/instrucao-normativa-ibama-9-2021.md;pendente;;;
 normas/instrucao-normativa-icmbio-12-2026.md;pendente;;;
 normas/instrucao-normativa-icmbio-3-2023.md;pendente;;;
 normas/instrucao-normativa-icmbio-7-2023.md;pendente;;;
@@ -1129,6 +1141,7 @@ normas/lei-federal-14063-2020.md;pendente;;;
 normas/lei-federal-14118-2021.md;pendente;;;
 normas/lei-federal-14133-2021.md;pendente;;;
 normas/lei-federal-14195-2021.md;pendente;;;
+normas/lei-federal-14260-2021.md;pendente;;;
 normas/lei-federal-14273-2021.md;pendente;;;
 normas/lei-federal-14341-2022.md;pendente;;;
 normas/lei-federal-14368-2022.md;pendente;;;
@@ -2042,6 +2055,7 @@ normas/resolucao-conama-316-2002.md;pendente;;;
 normas/resolucao-conama-335-2003.md;pendente;;;
 normas/resolucao-conama-341-2003.md;pendente;;;
 normas/resolucao-conama-342-2003.md;pendente;;;
+normas/resolucao-conama-347-2004.md;pendente;;;
 normas/resolucao-conama-350-2004.md;pendente;;;
 normas/resolucao-conama-354-2004.md;pendente;;;
 normas/resolucao-conama-357-2005.md;pendente;;;
@@ -2049,6 +2063,7 @@ normas/resolucao-conama-358-2005.md;pendente;;;
 normas/resolucao-conama-359-2005.md;pendente;;;
 normas/resolucao-conama-362-2005.md;pendente;;;
 normas/resolucao-conama-368-2006.md;pendente;;;
+normas/resolucao-conama-371-2006.md;pendente;;;
 normas/resolucao-conama-375-2006.md;pendente;;;
 normas/resolucao-conama-377-2006.md;pendente;;;
 normas/resolucao-conama-378-2006.md;pendente;;;
@@ -2114,6 +2129,7 @@ normas/resolucao-conama-5-1993.md;pendente;;;
 normas/resolucao-conama-503-2021.md;pendente;;;
 normas/resolucao-conama-506-2024.md;pendente;;;
 normas/resolucao-conama-510-2025.md;pendente;;;
+normas/resolucao-conama-511-2025.md;pendente;;;
 normas/resolucao-conama-513-2026.md;pendente;;;
 normas/resolucao-conama-516-2026.md;pendente;;;
 normas/resolucao-conama-517-2026.md;pendente;;;

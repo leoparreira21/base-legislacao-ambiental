@@ -18,7 +18,7 @@ altera: []
 alterado_por: []
 revoga: []
 revogado_por: []
-cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6514-2008]]", "[[instrucao-especial-incra-5-2022]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-4504-1964]]", "[[resolucao-sema-31-1998]]"]
+cita: ["[[decreto-estadual-11977-2022]]", "[[decreto-estadual-3813-2020]]", "[[decreto-estadual-9415-2025]]", "[[decreto-estadual-9541-2025]]", "[[decreto-federal-6514-2008]]", "[[instrucao-especial-incra-5-2022]]", "[[lei-estadual-10066-1992]]", "[[lei-estadual-20070-2019]]", "[[lei-estadual-22252-2024]]", "[[lei-federal-11428-2006]]", "[[lei-federal-12651-2012]]", "[[lei-federal-4504-1964]]", "[[lei-federal-5868-1972]]", "[[lei-federal-6766-1979]]", "[[lei-federal-8629-1993]]", "[[resolucao-sema-31-1998]]"]
 tags: [desmembramento, parcelamento-solo, imovel-rural, modulo-fiscal, anuencia, auto-infracao, multa, infracao-ambiental]
 fonte: "PDF de 9 páginas assinado digitalmente pelo Diretor-Presidente do IAT em 12/02/2026 (documento 24250284), enviado por Leo"
 ---
@@ -55,7 +55,7 @@ RESOLVE
 
 **Art. 2º, caput** {#art2_cpt} Para os efeitos desta Instrução, considera-se Imóvel Rural a área contínua de terras com destinação efetiva ou potencial para exploração agrícola, pecuária, extrativa vegetal, florestal ou agroindustrial, ainda que situada na zona urbana do município.
 
-**Art. 2º, parágrafo único** {#art2_par1u} O desmembramento e/ou parcelamento de imóveis rurais, no âmbito do Estado do Paraná, somente poderá ser efetuada para os fins previstos no caput deste artigo, devendo, em qualquer hipótese, respeitar a Fração Mínima de Parcelamento (FMP) rural de 2,0 hectares (20.000m²), conforme estabelecido e unificado pela legislação vigente, salvo as exceções expressamente previstas em lei.
+**Art. 2º, parágrafo único** {#art2_par1u} O desmembramento e/ou parcelamento de imóveis rurais, no âmbito do Estado do Paraná, somente poderá ser efetuada para os fins previstos no [[#art2_cpt|caput deste artigo]], devendo, em qualquer hipótese, respeitar a Fração Mínima de Parcelamento (FMP) rural de 2,0 hectares (20.000m²), conforme estabelecido e unificado pela legislação vigente, salvo as exceções expressamente previstas em lei.
 
 ###### Art. 3º {#art3}
 
@@ -94,7 +94,7 @@ RESOLVE
 
 **Art. 5º, caput** {#art5_cpt} Somente será admitido o parcelamento do solo para fins urbanos em zonas urbanas, de expansão urbana ou de urbanização específica, assim definidas pelo plano diretor ou aprovadas por lei municipal.
 
-**Art. 5º, § 1º** {#art5_par1} Fica proibido o parcelamento do solo destinado à formação de núcleos de caráter urbano, chácaras de recreio, localizados fora dos limites de zoneamento estabelecidos no caput.
+**Art. 5º, § 1º** {#art5_par1} Fica proibido o parcelamento do solo destinado à formação de núcleos de caráter urbano, chácaras de recreio, localizados fora dos limites de zoneamento estabelecidos no [[#art5_cpt|caput]].
 
 **Art. 5º, § 2º** {#art5_par2} Caso haja parcelamento de um imóvel rural para fins industriais, os imóveis resultantes deste desmembramento devem atender à Fração Mínima de Parcelamento (FMP) rural, estabelecida em 2,0 hectares (20.000 m²).
 
@@ -102,7 +102,7 @@ RESOLVE
 
 **Art. 6º, caput** {#art6_cpt} O ato de desmembramento ou parcelamento de imóveis rurais com características urbanas, efetuado em desconformidade com esta Instrução Normativa, ensejará a aplicação das sanções previstas no [[decreto-federal-6514-2008#art66|art. 66 do Decreto Federal nº 6.514, de 22 de julho de 2008]], observando-se os valores de multa estabelecidos no [[#anexo1|Anexo I]].
 
-**Art. 6º, § 1º** {#art6_par1} As características urbanas mencionadas no caput serão avaliadas pelo agente fiscal, no ato da fiscalização, com base em critérios objetivos relacionados aos indicadores de impacto socioambiental e ao porte da ocupação irregular, conforme estabelecido no [[#anexo1|Anexo I]].
+**Art. 6º, § 1º** {#art6_par1} As características urbanas mencionadas no [[#art6_cpt|caput]] serão avaliadas pelo agente fiscal, no ato da fiscalização, com base em critérios objetivos relacionados aos indicadores de impacto socioambiental e ao porte da ocupação irregular, conforme estabelecido no [[#anexo1|Anexo I]].
 
 **Art. 6º, § 2º** {#art6_par2} Entende-se por desmembramento de imóvel rural para fins urbanos a atividade que, mediante venda, instrumento particular de compra e venda, anúncios eletrônicos com plantas georreferenciadas ou outros meios, indique a intenção de comercializar área rural visando à formação de núcleos urbanos.
 
@@ -182,8 +182,8 @@ RESOLVE
 Observação do conversor (não é texto normativo; nada foi marcado como revogado):
 
 - **Teto da multa × Anexo I:** o [[#art6_cpt|art. 6º]] e o [[#art7_cpt|art. 7º]] aplicam o [[decreto-federal-6514-2008#art66_cpt|art. 66 do Decreto Federal 6.514/2008]], cuja multa vai de R$ 500,00 a R$ 10.000.000,00. O [[#anexo1|Anexo I]] manda multiplicar o valor da [[#anexo1_tab1_cab|Tabela 1]] pelo fator da [[#anexo1_tab2_cab|Tabela 2]] (até 6,0x). Com isso, C5 + ocupação Excepcional (R$ 2.500.000,00) passa de R$ 10.000.000,00 a partir do fator 4,5x (áreas de 55 ha ou mais), e C5 + Grande (R$ 2.000.000,00), a partir de 5,5x (110 ha ou mais); no maior caso, 2.500.000,00 × 6,0 = R$ 15.000.000,00. A IN não prevê limitação ao teto do decreto. **Ponto para decisão.**
-- **Capitulação:** o art. 66 do Decreto 6.514/2008 trata de construir, reformar, ampliar, instalar ou fazer funcionar atividade sem licença ou em desacordo com a licença; a IN o aplica ao desmembramento/parcelamento rural "com características urbanas" ([[#art6_cpt|art. 6º]]). A base não traz outro dispositivo do decreto que tipifique o parcelamento do solo.
-- **FMP de 2,0 hectares ([[#art2_par1u|art. 2º, parágrafo único]], [[#art3_par1|art. 3º, § 1º]] a [[#art3_par4|§ 4º]], [[#art5_par2|art. 5º, § 2º]]):** a IN diz que a Fração Mínima de Parcelamento é "estabelecida e unificada pela legislação vigente", sem citar a norma. A [[lei-federal-5868-1972#art8_par1|Lei 5.868/1972, art. 8º, § 1º]], define a FMP pelo módulo da exploração típica da zona (hortigranjeira, culturas permanentes ou pecuária) e o [[lei-federal-5868-1972#art8_cpt|caput]] adota o menor valor entre o módulo do imóvel e a FMP; o texto da Lei 5.868 na base não menciona 2 hectares. A Instrução Especial INCRA 05/2022, citada no preâmbulo, não está na base. **Ponto para decisão:** conferir a origem do valor de 2,0 ha.
+- **Capitulação:** o [[decreto-federal-6514-2008#art66|art. 66 do Decreto 6.514/2008]] trata de construir, reformar, ampliar, instalar ou fazer funcionar atividade sem licença ou em desacordo com a licença; a IN o aplica ao desmembramento/parcelamento rural "com características urbanas" ([[#art6_cpt|art. 6º]]). A base não traz outro dispositivo do decreto que tipifique o parcelamento do solo.
+- **FMP de 2,0 hectares ([[#art2_par1u|art. 2º, parágrafo único]], [[#art3_par1|art. 3º, § 1º]] a [[#art3_par4|§ 4º]], [[#art5_par2|art. 5º, § 2º]]):** a IN diz que a Fração Mínima de Parcelamento é "estabelecida e unificada pela legislação vigente", sem citar a norma. A [[lei-federal-5868-1972#art8_par1|Lei 5.868/1972, art. 8º, § 1º]], define a FMP pelo módulo da exploração típica da zona (hortigranjeira, culturas permanentes ou pecuária) e o [[lei-federal-5868-1972#art8_cpt|caput]] adota o menor valor entre o módulo do imóvel e a FMP; o texto da Lei 5.868 na base não menciona 2 hectares. A [[instrucao-especial-incra-5-2022|Instrução Especial INCRA 05/2022]], citada no preâmbulo, não está na base. **Ponto para decisão:** conferir a origem do valor de 2,0 ha.
 - **Classes de propriedade ([[#art3_cpt|art. 3º]]):** a [[lei-federal-8629-1993#art4_cpt_inc2|Lei 8.629/1993, art. 4º, II]], define a pequena propriedade como a de até quatro módulos fiscais, "respeitada a fração mínima de parcelamento"; a IN define o minifúndio como a área inferior à FMP e a pequena propriedade como a que fica entre a FMP e quatro módulos fiscais.
 - **Parcelamento para fins urbanos ([[#art5_cpt|art. 5º]]):** repete, quase literalmente, o [[lei-federal-6766-1979#art3_cpt|art. 3º, caput, da Lei 6.766/1979]] (redação da Lei 9.785/1999).
 - **Retroação benéfica ([[#art7_cpt|art. 7º]]):** os AIAs em tramitação, sem decisão de primeira instância, "poderão" ter a multa revista apenas para reduzir, conforme o [[#anexo1|Anexo I]]. A revisão é facultativa e não há prazo nem procedimento. Ponto de atenção para processos em curso.
@@ -213,3 +213,5 @@ Anexo I (tipo 3, conteúdo normativo). Lido das imagens das páginas 7 a 9:
 - "UC’s" com apóstrofo tipográfico, como no original.
 
 Correções de extração: o rodapé de cada página cai no meio do texto (nos arts. 3º, 4º e 7º) e foi retirado; as linhas dos parágrafos (uma por linha no PDF) foram reunidas por parágrafo. Conferido por `difflib` contra o `pdftotext`: além dos rótulos ("Parágrafo único" e a numeração romana dos incisos), não há diferença.
+
+- Conferência de links (01/01/2027): a Resolução SEMA 31/1998, referida na observação histórica como ausente, já está na base no destino indicado; consta revogada pelo Decreto Estadual 9.541/2025, art. 175, II, a. A Instrução Especial INCRA 05/2022 permanece pendente; sua identidade é confirmada no [portal do INCRA](https://www.gov.br/incra/pt-br/centrais-de-conteudos/legislacao/instrucao-especial), sem presumir os valores por município.
