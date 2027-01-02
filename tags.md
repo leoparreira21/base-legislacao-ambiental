@@ -95,7 +95,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#bem-cultural` | 14 |
 | `#beneficiamento` | 3 |
 | `#biodigestor` | 7 |
-| `#biodiversidade` | 23 |
+| `#biodiversidade` | 24 |
 | `#bioeconomia` | 2 |
 | `#biogas` | 10 |
 | `#bioinsumo` | 2 |
@@ -188,7 +188,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#credito-rural` | 2 |
 | `#crematorio` | 1 |
 | `#crime-ambiental` | 15 |
-| `#ctf` | 39 |
+| `#ctf` | 40 |
 | `#ctnbio` | 2 |
 | `#cubagem` | 4 |
 | `#curtume` | 2 |
@@ -245,14 +245,14 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#ecotoxicidade` | 2 |
 | `#edificacao` | 1 |
 | `#edificacao-rural` | 2 |
-| `#educacao-ambiental` | 31 |
+| `#educacao-ambiental` | 32 |
 | `#efluente` | 119 |
 | `#eletroeletronico` | 5 |
 | `#eletromagnetico` | 5 |
 | `#embalagem` | 18 |
 | `#embalagem-agrotoxico` | 1 |
 | `#embargo` | 26 |
-| `#emissao-atmosferica` | 96 |
+| `#emissao-atmosferica` | 98 |
 | `#emissao-evaporativa` | 5 |
 | `#emissario-submarino` | 2 |
 | `#emolumento` | 1 |
@@ -273,7 +273,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#esgotamento-sanitario` | 17 |
 | `#esgoto-sanitario` | 29 |
 | `#espaco-confinado` | 1 |
-| `#especie-ameacada` | 30 |
+| `#especie-ameacada` | 31 |
 | `#especie-exotica` | 39 |
 | `#estabilidade-solo` | 1 |
 | `#estacao-de-tratamento` | 1 |
@@ -298,7 +298,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#fiscalizacao` | 99 |
 | `#fispq` | 6 |
 | `#fitossociologia` | 2 |
-| `#flora` | 50 |
+| `#flora` | 51 |
 | `#floresta-plantada` | 11 |
 | `#florestas-publicas` | 2 |
 | `#fonte-existente` | 1 |
@@ -327,7 +327,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#geracao-energia` | 12 |
 | `#gerador` | 10 |
 | `#gerenciamento` | 1 |
-| `#germoplasma` | 2 |
+| `#germoplasma` | 3 |
 | `#glossario-produto-madeira` | 4 |
 | `#governanca-corporativa` | 1 |
 | `#grande-gerador` | 4 |
@@ -668,7 +668,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#producao-florestal` | 5 |
 | `#produto-florestal` | 6 |
 | `#produto-florestal-nao-madeireiro` | 12 |
-| `#produto-perigoso` | 25 |
+| `#produto-perigoso` | 27 |
 | `#produto-remediador` | 2 |
 | `#programa-ambiental` | 9 |
 | `#programa-inspecao-manutencao` | 2 |
@@ -752,7 +752,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#residuo-mineracao` | 5 |
 | `#residuo-nao-perigoso` | 7 |
 | `#residuo-outro-estado` | 3 |
-| `#residuo-perigoso` | 32 |
+| `#residuo-perigoso` | 33 |
 | `#residuo-proibido` | 3 |
 | `#residuo-servico-saude` | 29 |
 | `#residuo-solido` | 139 |
@@ -885,7 +885,7 @@ Gerado por `python scripts/validar.py --tags` a partir do campo `tags` do frontm
 | `#turbina-gas` | 2 |
 | `#turismo` | 17 |
 | `#ugl` | 6 |
-| `#unidade-conservacao` | 235 |
+| `#unidade-conservacao` | 236 |
 | `#usina-asfalto` | 1 |
 | `#uso-agricola` | 9 |
 | `#uso-agricola-efluente` | 8 |
