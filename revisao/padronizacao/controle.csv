@@ -858,11 +858,11 @@ normas/instrucao-normativa-iat-25-2025.md;corrigida;2027-01-01;"68 arts.; 6 cons
 normas/instrucao-normativa-iat-25-2026.md;corrigida;2026-12-30;12 parágrafos únicos, 219 rótulos de filhos, 406 ordinais, 13 separadores, 5 considerandos;"Capítulo III, art. 17 e inciso II do art. 23 repetidos no PDF; preservados. Sem alteração em tabelas e anexos. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-08/instrucao_normativa_25-2026-estabelece_definicoes-criterios-diretrizes_e_procedimentos_para_o_licenciamento_ambiental_de_empreendimentos_de_avicultura_no_estado_do_parana.pdf"
 normas/instrucao-normativa-iat-26-2026.md;corrigida;2027-01-01;"14 arts.; 4 considerandos; 5 IDs novos; 82 preservados";"PDF oficial IAT: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-08/instrucao_normativa_26-2026-_estabelece_rol_de_empreendimentos_e_ou_atividades_agricolas_enquadrados_como_inexigiveis_de_licenciamento_ambiental_no_territorio_do_estado_do_parana.pdf; texto comparado; 0 linhas de tabela mantidas; art.9º duplicação VI original p.6; manter convenção de IDs/rótulo registrada nas notas, pendente de decisão anterior; sem alteração de vigência"
 normas/instrucao-normativa-iat-27-2025.md;corrigida;2027-01-01;"8 arts.; 9 considerandos; 10 IDs novos; 38 preservados";"PDF oficial IAT: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-06/instrucao_normativa_27-2025-serraria-23754787-0-republicado.pdf; texto comparado; 0 linhas de tabela mantidas; 4 páginas, erro IAP/IAT original preservado"
-normas/instrucao-normativa-iat-27-2026.md;pendente;;;
-normas/instrucao-normativa-iat-28-2025.md;pendente;;;
+normas/instrucao-normativa-iat-27-2026.md;corrigida;2027-01-02;28;"PDF pp. 1–68, 70–71, 79: 26 considerandos; fecho/assinatura; espaços. Quadros: 24 linhas. Preserva lacunas e enumeração publicada."
+normas/instrucao-normativa-iat-28-2025.md;corrigida;2027-01-02;28;"PDF pp. 1–65, 68–75, 110–113: 9 considerandos, assinatura e marcadores do Anexo XIII; 22 linhas de tabela. Linha 7 do Anexo XIII cortada no próprio original, já sinalizada; não reconstruída."
 normas/instrucao-normativa-iat-28-2026.md;pendente;;;
 normas/instrucao-normativa-iat-29-2025.md;aguarda_leo;2026-12-30;0;"p.4: no art.3, III, 2024 pertence à data da Lei 22.252; ID art3_cpt_inc3_item2024 é falso. Há também itens 2 e 3 colados em alíneas. Tratar alias antes de padronizar. Fonte: https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-06/instrucao_normativa_29-2025-af_para_supressao_de_floresta_plantada-23754709-8-republicado.pdf"
-normas/instrucao-normativa-iat-29-2026.md;pendente;;;
+normas/instrucao-normativa-iat-29-2026.md;corrigida;2027-01-02;90;"PDF pp. 1–18: 13 considerandos, assinatura, títulos de anexo e marcadores; 32 linhas em nove tabelas. Fórmulas e texto publicado intactos."
 normas/instrucao-normativa-iat-3-2020.md;pendente;;;
 normas/instrucao-normativa-iat-3-2024.md;pendente;;;
 normas/instrucao-normativa-iat-30-2025.md;pendente;;;
@@ -2239,3 +2239,7 @@ normas/resolucao-conama-503-2021.md;pendente;;;
 normas/resolucao-conama-510-2025.md;pendente;;;
 normas/resolucao-conama-511-2025.md;pendente;;;
 normas/resolucao-conama-6-1993.md;pendente;;;
+normas/instrucao-normativa-ibama-22-2021.md;pendente;;;
+normas/instrucao-normativa-ibama-27-2023.md;pendente;;;
+normas/resolucao-conama-347-2004.md;pendente;;;
+normas/resolucao-conama-371-2006.md;pendente;;;

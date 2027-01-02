@@ -29,31 +29,31 @@ fonte: "PDF assinado eletronicamente pelo Diretor-Presidente do IAT (18 páginas
 
 **Preâmbulo** {#preambulo} O Diretor-Presidente do Instituto Água e Terra - IAT, nomeado pelo [[decreto-estadual-13433-2026|Decreto Estadual n.º 13.433, de 23 de abril de 2026]], no uso das atribuições que lhe conferem a [[lei-estadual-10066-1992|Lei Estadual nº 10.066, de 27 de julho de 1992]], [[lei-estadual-20070-2019|Lei Estadual nº 20.070, de 18 de dezembro de 2019]], [[decreto-estadual-3813-2020|Decreto Estadual nº 3.813, de 09 de janeiro de 2020]] e [[decreto-estadual-11977-2022|Decreto Estadual nº 11.977, de 16 de agosto de 2022]], e
 
-CONSIDERANDO a [[lei-federal-9433-1997|Lei Federal nº 9.433, de 08 de janeiro de 1997]], que institui a Política Nacional de Recursos Hídricos - PNRH, e estabelece, entre seus instrumentos, os Planos de Recursos Hídricos, o enquadramento dos corpos de água em classes segundo os usos preponderantes, a outorga dos direitos de uso e a cobrança pelo uso de recursos hídricos;
+**Considerando 1** {#preambulo_cons1} CONSIDERANDO a [[lei-federal-9433-1997|Lei Federal nº 9.433, de 08 de janeiro de 1997]], que institui a Política Nacional de Recursos Hídricos - PNRH, e estabelece, entre seus instrumentos, os Planos de Recursos Hídricos, o enquadramento dos corpos de água em classes segundo os usos preponderantes, a outorga dos direitos de uso e a cobrança pelo uso de recursos hídricos;
 
-CONSIDERANDO a [[lei-estadual-8935-1989|Lei Estadual nº 8.935, de 7 de março de 1989]], que dispõe sobre requisitos mínimos para as águas provenientes de bacias mananciais destinadas ao abastecimento público;
+**Considerando 2** {#preambulo_cons2} CONSIDERANDO a [[lei-estadual-8935-1989|Lei Estadual nº 8.935, de 7 de março de 1989]], que dispõe sobre requisitos mínimos para as águas provenientes de bacias mananciais destinadas ao abastecimento público;
 
-CONSIDERANDO a [[lei-estadual-12726-1999|Lei Estadual nº 12.726, de 26 de novembro de 1999]], que instituiu a Política Estadual de Recursos Hídricos - PERH, que tem como fundamentos que a água é um bem de domínio público, um recurso limitado com valor econômico, social e ambiental, e que a gestão deve assegurar a disponibilidade hídrica com padrões de qualidade adequados, promover o uso múltiplo e sustentável, e prevenir eventos hidrológicos críticos;
+**Considerando 3** {#preambulo_cons3} CONSIDERANDO a [[lei-estadual-12726-1999|Lei Estadual nº 12.726, de 26 de novembro de 1999]], que instituiu a Política Estadual de Recursos Hídricos - PERH, que tem como fundamentos que a água é um bem de domínio público, um recurso limitado com valor econômico, social e ambiental, e que a gestão deve assegurar a disponibilidade hídrica com padrões de qualidade adequados, promover o uso múltiplo e sustentável, e prevenir eventos hidrológicos críticos;
 
-CONSIDERANDO a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná;
+**Considerando 4** {#preambulo_cons4} CONSIDERANDO a [[lei-estadual-22252-2024|Lei Estadual nº 22.252, de 12 de dezembro de 2024]], que dispõe sobre normas gerais para o licenciamento ambiental no Estado do Paraná;
 
-CONSIDERANDO o [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 10 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei nº 22.252, de 12 de dezembro de 2024]];
+**Considerando 5** {#preambulo_cons5} CONSIDERANDO o [[decreto-estadual-9541-2025|Decreto Estadual nº 9.541, de 10 de abril de 2025]], que regulamenta a [[lei-estadual-22252-2024|Lei nº 22.252, de 12 de dezembro de 2024]];
 
-CONSIDERANDO que compete ao Instituto Água e Terra, nos termos do [[lei-estadual-22252-2024#art4|art. 4º da Lei Estadual nº 22.252, de 12 de dezembro de 2024]], e do [[lei-complementar-federal-140-2011#art8|art. 8º da Lei Complementar Federal nº 140, de 2011]], estabelecer critérios, diretrizes, procedimentos em matéria de licenciamento ambiental;
+**Considerando 6** {#preambulo_cons6} CONSIDERANDO que compete ao Instituto Água e Terra, nos termos do [[lei-estadual-22252-2024#art4|art. 4º da Lei Estadual nº 22.252, de 12 de dezembro de 2024]], e do [[lei-complementar-federal-140-2011#art8|art. 8º da Lei Complementar Federal nº 140, de 2011]], estabelecer critérios, diretrizes, procedimentos em matéria de licenciamento ambiental;
 
-CONSIDERANDO que o [[decreto-estadual-9957-2014|Decreto Estadual nº 9.957, de 23 de janeiro de 2014]], dispõe sobre o regime de outorga de direitos de uso de recursos hídricos no Estado do Paraná;
+**Considerando 7** {#preambulo_cons7} CONSIDERANDO que o [[decreto-estadual-9957-2014|Decreto Estadual nº 9.957, de 23 de janeiro de 2014]], dispõe sobre o regime de outorga de direitos de uso de recursos hídricos no Estado do Paraná;
 
-CONSIDERANDO que a [[resolucao-conama-357-2005|Resolução CONAMA nº 357, de 17 de março de 2005]], disciplina a classificação dos corpos de água e estabelece condições e padrões de qualidade, devendo ser observada, para as bacias mananciais destinadas ao abastecimento público abrangidas pela [[lei-estadual-8935-1989|Lei Estadual nº 8.935, de 7 de março de 1989]], a manutenção, no mínimo, dos padrões correspondentes à Classe 2, sem prejuízo de enquadramento mais restritivo;
+**Considerando 8** {#preambulo_cons8} CONSIDERANDO que a [[resolucao-conama-357-2005|Resolução CONAMA nº 357, de 17 de março de 2005]], disciplina a classificação dos corpos de água e estabelece condições e padrões de qualidade, devendo ser observada, para as bacias mananciais destinadas ao abastecimento público abrangidas pela [[lei-estadual-8935-1989|Lei Estadual nº 8.935, de 7 de março de 1989]], a manutenção, no mínimo, dos padrões correspondentes à Classe 2, sem prejuízo de enquadramento mais restritivo;
 
-CONSIDERANDO que a [[resolucao-conama-430-2011|Resolução CONAMA nº 430/2011]] estabelece condições, parâmetros, padrões e diretrizes para gestão do lançamento de efluentes em corpos de água receptores, alterando parcialmente e complementando a [[resolucao-conama-357-2005|Resolução nº 357, de 17 de março de 2005]], do Conselho Nacional do Meio Ambiente-CONAMA;
+**Considerando 9** {#preambulo_cons9} CONSIDERANDO que a [[resolucao-conama-430-2011|Resolução CONAMA nº 430/2011]] estabelece condições, parâmetros, padrões e diretrizes para gestão do lançamento de efluentes em corpos de água receptores, alterando parcialmente e complementando a [[resolucao-conama-357-2005|Resolução nº 357, de 17 de março de 2005]], do Conselho Nacional do Meio Ambiente-CONAMA;
 
-CONSIDERANDO que, nos termos da Informação nº 2.406/2023 do IAT, o [[lei-estadual-8935-1989#art3|art. 3º da Lei Estadual n° 8.935/ 1989]] dispôs sobre as atividades/empreendimentos proibidos de instalação nas bacias mananciais destinadas a abastecimento público, desde que possam agravar o problema da poluição, tornando necessário o estabelecimento de critérios técnicos para o licenciamento ambiental desses empreendimentos;
+**Considerando 10** {#preambulo_cons10} CONSIDERANDO que, nos termos da Informação nº 2.406/2023 do IAT, o [[lei-estadual-8935-1989#art3|art. 3º da Lei Estadual n° 8.935/ 1989]] dispôs sobre as atividades/empreendimentos proibidos de instalação nas bacias mananciais destinadas a abastecimento público, desde que possam agravar o problema da poluição, tornando necessário o estabelecimento de critérios técnicos para o licenciamento ambiental desses empreendimentos;
 
-CONSIDERANDO que as leis estaduais se aplicam no território geográfico do Estado que as promulgou, de modo que não produzem efeitos jurídicos, nem criam obrigações ou direitos, fora dos limites territoriais;
+**Considerando 11** {#preambulo_cons11} CONSIDERANDO que as leis estaduais se aplicam no território geográfico do Estado que as promulgou, de modo que não produzem efeitos jurídicos, nem criam obrigações ou direitos, fora dos limites territoriais;
 
-CONSIDERANDO que a extensão da aplicação da [[lei-estadual-8935-1989|Lei nº 8.935/1989]] aos mananciais cujo rio principal é de domínio da União, por serem interestaduais, pode ferir o pacto federativo e a autonomia dos entes federados;
+**Considerando 12** {#preambulo_cons12} CONSIDERANDO que a extensão da aplicação da [[lei-estadual-8935-1989|Lei nº 8.935/1989]] aos mananciais cujo rio principal é de domínio da União, por serem interestaduais, pode ferir o pacto federativo e a autonomia dos entes federados;
 
-CONSIDERANDO o conteúdo do protocolo nº 26.235.191-2,
+**Considerando 13** {#preambulo_cons13} CONSIDERANDO o conteúdo do protocolo nº 26.235.191-2,
 
 RESOLVE:
 
@@ -213,8 +213,7 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 
 ---
 
-**Assinatura**
-- (assinado eletronicamente) JOSÉ VOLNEI BISOGNIN – Diretor-Presidente do Instituto Água e Terra
+**Assinatura** {#assinatura} (assinado eletronicamente) JOSÉ VOLNEI BISOGNIN – Diretor-Presidente do Instituto Água e Terra
 
 ## ANEXOS
 
@@ -222,29 +221,27 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 
 *(Tipo 3: conteúdo normativo. Metodologia de delimitação das áreas de proteção, citada no [[#art4_par1u|art. 4º, parágrafo único]]. A página do anexo não traz o título "ANEXO I"; ver Notas de transcrição.)*
 
-
-**Metodologia para Cálculo do Índice Integrado de Vulnerabilidade e Delimitação da ADA, AID e AII**
+#### Metodologia para Cálculo do Índice Integrado de Vulnerabilidade e Delimitação da ADA, AID e AII
 
 - **Anexo I, linha 1** {#anexo1_lin1} A delimitação das áreas de proteção de mananciais — Área Diretamente Afetada (ADA), Área de Influência Direta (AID) e Área de Influência Indireta (AII) — foi realizada com base no Índice Integrado de Vulnerabilidade de Bacias de Mananciais (IIVBM), desenvolvido a partir de uma abordagem multicritério.
 - **Anexo I, linha 2** {#anexo1_lin2} O índice integra variáveis físicas, hidrológicas, ambientais e socioeconômicas que influenciam a geração, o transporte e a atenuação de contaminantes na bacia hidrográfica contribuinte ao ponto de captação. Os pesos de cada componente foram definidos por julgamento técnico especializado, considerando a relevância relativa dos fatores na geração, transporte e atenuação de contaminantes em mananciais superficiais.
 
-**1. Cálculo do Índice Integrado de Vulnerabilidade**
+#### 1. Cálculo do Índice Integrado de Vulnerabilidade
 
 - **Anexo I, linha 3** {#anexo1_lin3} O índice é calculado por meio da soma das pontuações dos componentes: $\text{IIVBM} = \sum(\text{Pi})$
 - **Anexo I, linha 4** {#anexo1_lin4} onde: • Pi = pontuação do componente;
 - **Anexo I, linha 5** {#anexo1_lin5} O somatório das pontuações máximas é igual a 100.
 
-**2. Componentes, fontes de dados e procedimentos de cálculo**
+#### 2. Componentes, fontes de dados e procedimentos de cálculo
 
+##### 2.1 Área de drenagem (Ad)
 
-**2.1 Área de drenagem (Ad)**
-
-- **Anexo I, linha 6** {#anexo1_lin6} • Fonte: Hidrografia Ottocodificada - Trecho de Drenagem (2020) (GeoPR), Mananciais Superficiais de Abastecimento Público - IAT (2026) (GeoPR).
-- **Anexo I, linha 7** {#anexo1_lin7} • Cálculo: Delimitação da bacia contribuinte ao ponto de captação em ambiente SIG e cálculo da área (km²).
-- **Anexo I, linha 8** {#anexo1_lin8} • Justificativa: Maior área implica maior volume de diluição de contaminantes.
-- **Anexo I, linha 9** {#anexo1_lin9} • Relação: ↑Ad → ↓vulnerabilidade
-- **Anexo I, linha 10** {#anexo1_lin10} • Peso: 15
-- **Anexo I, linha 11** {#anexo1_lin11} • Graduação:
+- **Anexo I, linha 6** {#anexo1_lin6} Fonte: Hidrografia Ottocodificada - Trecho de Drenagem (2020) (GeoPR), Mananciais Superficiais de Abastecimento Público - IAT (2026) (GeoPR).
+- **Anexo I, linha 7** {#anexo1_lin7} Cálculo: Delimitação da bacia contribuinte ao ponto de captação em ambiente SIG e cálculo da área (km²).
+- **Anexo I, linha 8** {#anexo1_lin8} Justificativa: Maior área implica maior volume de diluição de contaminantes.
+- **Anexo I, linha 9** {#anexo1_lin9} Relação: ↑Ad → ↓vulnerabilidade
+- **Anexo I, linha 10** {#anexo1_lin10} Peso: 15
+- **Anexo I, linha 11** {#anexo1_lin11} Graduação:
 
 **Anexo I, Tabela 1** {#anexo1_tab1} Graduação da área de drenagem (item 2.1) (sem título no original)
 
@@ -253,23 +250,22 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 - **Anexo I, Tabela 1, linha 3** {#anexo1_tab1_lin3} Ad: Entre 600 e ≤ 1.500 km² | Pontuação: 5 pontos
 - **Anexo I, Tabela 1, linha 4** {#anexo1_tab1_lin4} Ad: >1.500 km² | Pontuação: 0 ponto
 
+##### 2.2 Comprimento do curso principal (L)
 
-**2.2 Comprimento do curso principal (L)**
+- **Anexo I, linha 12** {#anexo1_lin12} Fonte: Hidrografia Ottocodificada - Trecho de Drenagem (2020) (GeoPR), Mananciais Superficiais de Abastecimento Público - IAT (2026) (GeoPR).
+- **Anexo I, linha 13** {#anexo1_lin13} Cálculo: Somatório dos comprimentos dos trechos que compõem o curso principal (km).
+- **Anexo I, linha 14** {#anexo1_lin14} Aplicação: Utilizado no cálculo do fator de forma e do tempo de concentração.
 
-- **Anexo I, linha 12** {#anexo1_lin12} • Fonte: Hidrografia Ottocodificada - Trecho de Drenagem (2020) (GeoPR), Mananciais Superficiais de Abastecimento Público - IAT (2026) (GeoPR).
-- **Anexo I, linha 13** {#anexo1_lin13} • Cálculo: Somatório dos comprimentos dos trechos que compõem o curso principal (km).
-- **Anexo I, linha 14** {#anexo1_lin14} • Aplicação: Utilizado no cálculo do fator de forma e do tempo de concentração.
+##### 2.3 Fator de forma (Kf)
 
-**2.3 Fator de forma (Kf)**
-
-- **Anexo I, linha 15** {#anexo1_lin15} • Cálculo: $K_f = \frac{A_d}{L^2}$
+- **Anexo I, linha 15** {#anexo1_lin15} Cálculo: $K_f = \frac{A_d}{L^2}$
 - **Anexo I, linha 16** {#anexo1_lin16} onde:
 - **Anexo I, linha 17** {#anexo1_lin17} Ad = área de drenagem (km²)
 - **Anexo I, linha 18** {#anexo1_lin18} L = comprimento do curso principal (km)
-- **Anexo I, linha 19** {#anexo1_lin19} • Justificativa: Bacias mais compactas concentram o escoamento, fazendo com que a água e os contaminantes atinjam o curso d’água principal de forma mais rápida e simultânea.
-- **Anexo I, linha 20** {#anexo1_lin20} • Relação: ↑Kf → ↑vulnerabilidade
-- **Anexo I, linha 21** {#anexo1_lin21} • Peso: 15.
-- **Anexo I, linha 22** {#anexo1_lin22} • Graduação:
+- **Anexo I, linha 19** {#anexo1_lin19} Justificativa: Bacias mais compactas concentram o escoamento, fazendo com que a água e os contaminantes atinjam o curso d’água principal de forma mais rápida e simultânea.
+- **Anexo I, linha 20** {#anexo1_lin20} Relação: ↑Kf → ↑vulnerabilidade
+- **Anexo I, linha 21** {#anexo1_lin21} Peso: 15.
+- **Anexo I, linha 22** {#anexo1_lin22} Graduação:
 
 **Anexo I, Tabela 2** {#anexo1_tab2} Graduação do fator de forma (item 2.3) (sem título no original)
 
@@ -278,24 +274,23 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 - **Anexo I, Tabela 2, linha 3** {#anexo1_tab2_lin3} Kf: Entre 0,30 e ≤ 0,45 | Pontuação: 10 pontos
 - **Anexo I, Tabela 2, linha 4** {#anexo1_tab2_lin4} Kf: >0,45 | Pontuação: 15 pontos
 
+##### 2.4 Declividade média (S)
 
-**2.4 Declividade média (S)**
-
-- **Anexo I, linha 23** {#anexo1_lin23} • Fonte: Hidrografia Ottocodificada - Trecho de Drenagem (2020) (GeoPR), Mananciais Superficiais de Abastecimento Público - IAT (2026) (GeoPR), Modelo Digital de Terreno para a América do Sul (ANADEM).
-- **Anexo I, linha 24** {#anexo1_lin24} • Cálculo: $S = \frac{\Delta H}{L}$
+- **Anexo I, linha 23** {#anexo1_lin23} Fonte: Hidrografia Ottocodificada - Trecho de Drenagem (2020) (GeoPR), Mananciais Superficiais de Abastecimento Público - IAT (2026) (GeoPR), Modelo Digital de Terreno para a América do Sul (ANADEM).
+- **Anexo I, linha 24** {#anexo1_lin24} Cálculo: $S = \frac{\Delta H}{L}$
 - **Anexo I, linha 25** {#anexo1_lin25} onde:
 - **Anexo I, linha 26** {#anexo1_lin26} ΔH = diferença altimétrica ao longo do curso principal (m)
 - **Anexo I, linha 27** {#anexo1_lin27} L = comprimento do curso principal (m)
-- **Anexo I, linha 28** {#anexo1_lin28} • Aplicação: Utilizada no cálculo do tempo de concentração (Tc).
+- **Anexo I, linha 28** {#anexo1_lin28} Aplicação: Utilizada no cálculo do tempo de concentração (Tc).
 
-**2.5 Tempo de concentração (Tc)**
+##### 2.5 Tempo de concentração (Tc)
 
-- **Anexo I, linha 29** {#anexo1_lin29} • Cálculo (Kirpich): $T_c = 0{,}0195 \times L^{0{,}77} \times S^{-0{,}385}$
+- **Anexo I, linha 29** {#anexo1_lin29} Cálculo (Kirpich): $T_c = 0{,}0195 \times L^{0{,}77} \times S^{-0{,}385}$
 - **Anexo I, linha 30** {#anexo1_lin30} Estando L em metros e o resultado Tc sendo apresentado em minutos.
-- **Anexo I, linha 31** {#anexo1_lin31} • Justificativa: Representa o tempo de deslocamento da água na bacia.
-- **Anexo I, linha 32** {#anexo1_lin32} • Relação: ↓Tc → ↑vulnerabilidade
-- **Anexo I, linha 33** {#anexo1_lin33} • Peso: 15
-- **Anexo I, linha 34** {#anexo1_lin34} • Graduação:
+- **Anexo I, linha 31** {#anexo1_lin31} Justificativa: Representa o tempo de deslocamento da água na bacia.
+- **Anexo I, linha 32** {#anexo1_lin32} Relação: ↓Tc → ↑vulnerabilidade
+- **Anexo I, linha 33** {#anexo1_lin33} Peso: 15
+- **Anexo I, linha 34** {#anexo1_lin34} Graduação:
 
 **Anexo I, Tabela 3** {#anexo1_tab3} Graduação do tempo de concentração (item 2.5) (sem título no original)
 
@@ -305,15 +300,14 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 - **Anexo I, Tabela 3, linha 4** {#anexo1_tab3_lin4} Tc: Entre 24 e ≤ 48 h | Pontuação: 2,5 pontos
 - **Anexo I, Tabela 3, linha 5** {#anexo1_tab3_lin5} Tc: > 48 h | Pontuação: 0 ponto
 
+##### 2.6 Tipo de solo (textura arenosa)
 
-**2.6 Tipo de solo (textura arenosa)**
-
-- **Anexo I, linha 35** {#anexo1_lin35} • Fonte: Mananciais Superficiais de Abastecimento Público - IAT (2026) (GeoPR), Mapa de Solos do Paraná (EMBRAPA) (GeoPR).
-- **Anexo I, linha 36** {#anexo1_lin36} • Cálculo: $\%_{\text{solo arenoso}} = \frac{\text{área de solos arenosos}}{\text{área total da bacia}}$ (considerando classes: textura arenosa, média e arenosa/média)
-- **Anexo I, linha 37** {#anexo1_lin37} • Justificativa: Solos arenosos favorecem infiltração, tornando o transporte superficial de contaminantes mais lento e difuso.
-- **Anexo I, linha 38** {#anexo1_lin38} • Relação: ↑% arenoso → ↓vulnerabilidade
-- **Anexo I, linha 39** {#anexo1_lin39} • Peso: 5
-- **Anexo I, linha 40** {#anexo1_lin40} • Graduação:
+- **Anexo I, linha 35** {#anexo1_lin35} Fonte: Mananciais Superficiais de Abastecimento Público - IAT (2026) (GeoPR), Mapa de Solos do Paraná (EMBRAPA) (GeoPR).
+- **Anexo I, linha 36** {#anexo1_lin36} Cálculo: $\%_{\text{solo arenoso}} = \frac{\text{área de solos arenosos}}{\text{área total da bacia}}$ (considerando classes: textura arenosa, média e arenosa/média)
+- **Anexo I, linha 37** {#anexo1_lin37} Justificativa: Solos arenosos favorecem infiltração, tornando o transporte superficial de contaminantes mais lento e difuso.
+- **Anexo I, linha 38** {#anexo1_lin38} Relação: ↑% arenoso → ↓vulnerabilidade
+- **Anexo I, linha 39** {#anexo1_lin39} Peso: 5
+- **Anexo I, linha 40** {#anexo1_lin40} Graduação:
 
 **Anexo I, Tabela 4** {#anexo1_tab4} Graduação do tipo de solo (item 2.6) (sem título no original)
 
@@ -322,33 +316,31 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 - **Anexo I, Tabela 4, linha 3** {#anexo1_tab4_lin3} %solo arenoso: Entre 50% e ≤ 75% | Pontuação: 1 ponto
 - **Anexo I, Tabela 4, linha 4** {#anexo1_tab4_lin4} %solo arenoso: >75% | Pontuação: 0 ponto
 
+##### 2.7 Presença de reservatórios
 
-**2.7 Presença de reservatórios**
-
-- **Anexo I, linha 41** {#anexo1_lin41} • Fonte: Base de massas d’água (ANA).
-- **Anexo I, linha 42** {#anexo1_lin42} • Cálculo: Verificação espacial da presença de reservatórios na bacia.
-- **Anexo I, linha 43** {#anexo1_lin43} • Justificativa: Aumentam o tempo de residência e promovem atenuação de poluentes.
-- **Anexo I, linha 44** {#anexo1_lin44} • Relação: presença → ↓vulnerabilidade
-- **Anexo I, linha 45** {#anexo1_lin45} • Peso: 5
-- **Anexo I, linha 46** {#anexo1_lin46} • Graduação:
+- **Anexo I, linha 41** {#anexo1_lin41} Fonte: Base de massas d’água (ANA).
+- **Anexo I, linha 42** {#anexo1_lin42} Cálculo: Verificação espacial da presença de reservatórios na bacia.
+- **Anexo I, linha 43** {#anexo1_lin43} Justificativa: Aumentam o tempo de residência e promovem atenuação de poluentes.
+- **Anexo I, linha 44** {#anexo1_lin44} Relação: presença → ↓vulnerabilidade
+- **Anexo I, linha 45** {#anexo1_lin45} Peso: 5
+- **Anexo I, linha 46** {#anexo1_lin46} Graduação:
 
 **Anexo I, Tabela 5** {#anexo1_tab5} Graduação da presença de reservatórios (item 2.7) (sem título no original)
 
 - **Anexo I, Tabela 5, linha 1** {#anexo1_tab5_lin1} Presença de reservatório: Sim | Pontuação: 0 ponto
 - **Anexo I, Tabela 5, linha 2** {#anexo1_tab5_lin2} Presença de reservatório: Não | Pontuação: 5 pontos
 
+##### 2.8 Uso e cobertura do solo (florestal e agrícola)
 
-**2.8 Uso e cobertura do solo (florestal e agrícola)**
-
-- **Anexo I, linha 47** {#anexo1_lin47} • Fonte: Cobertura e Uso da Terra MapBiomas – Coleção 10 (2024)
-- **Anexo I, linha 48** {#anexo1_lin48} • Cálculo:
+- **Anexo I, linha 47** {#anexo1_lin47} Fonte: Cobertura e Uso da Terra MapBiomas – Coleção 10 (2024)
+- **Anexo I, linha 48** {#anexo1_lin48} Cálculo:
 - **Anexo I, linha 49** {#anexo1_lin49} $\%_{\text{florestal}} = \frac{\text{área florestada}}{\text{área total}}$
 - **Anexo I, linha 50** {#anexo1_lin50} $\%_{\text{agrícola}} = \frac{\text{área agrícola}}{\text{área total}}$
 - **Anexo I, linha 51** {#anexo1_lin51} (Considerando área florestada aquela correspondente aos gridcodes 1, 3, 4, 5, 6, 49, 10, 11, 12, 32, 29 e 50 e área agrícola aquela aos gridcodes 14, 15, 18, 19, 39, 20, 40, 62, 41, 36, 46, 47, 35, 48, 9, 21).
-- **Anexo I, linha 52** {#anexo1_lin52} • Justificativa: Cobertura florestal favorece infiltração e retenção e uso agrícola pode aumentar carga difusa.
-- **Anexo I, linha 53** {#anexo1_lin53} • Relação: ↑cobertura florestal ↓cobertura agrícola→ ↓vulnerabilidade
-- **Anexo I, linha 54** {#anexo1_lin54} • Peso: 10
-- **Anexo I, linha 55** {#anexo1_lin55} • Graduação:
+- **Anexo I, linha 52** {#anexo1_lin52} Justificativa: Cobertura florestal favorece infiltração e retenção e uso agrícola pode aumentar carga difusa.
+- **Anexo I, linha 53** {#anexo1_lin53} Relação: ↑cobertura florestal ↓cobertura agrícola→ ↓vulnerabilidade
+- **Anexo I, linha 54** {#anexo1_lin54} Peso: 10
+- **Anexo I, linha 55** {#anexo1_lin55} Graduação:
 
 **Anexo I, Tabela 6** {#anexo1_tab6} Graduação do uso e cobertura do solo (item 2.8) (sem título no original)
 
@@ -356,15 +348,14 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 - **Anexo I, Tabela 6, linha 2** {#anexo1_tab6_lin2} %florestal e %agrícola: %agrícola ≤ %florestal e %florestal >50% da bacia | Pontuação: 0 ponto
 - **Anexo I, Tabela 6, linha 3** {#anexo1_tab6_lin3} %florestal e %agrícola: Demais situações | Pontuação: 5 pontos
 
+##### 2.9 Uso do solo urbano
 
-**2.9 Uso do solo urbano**
-
-- **Anexo I, linha 56** {#anexo1_lin56} • Fonte: Cobertura e Uso da Terra MapBiomas – Coleção 10 (2024)
-- **Anexo I, linha 57** {#anexo1_lin57} • Cálculo: $\%_{\text{urbano}} = \frac{\text{área urbanizada (gridcode24)}}{\text{área total}}$
-- **Anexo I, linha 58** {#anexo1_lin58} • Justificativa: Aumenta escoamento superficial e geração de poluentes.
-- **Anexo I, linha 59** {#anexo1_lin59} • Relação: ↑urbano → ↑vulnerabilidade
-- **Anexo I, linha 60** {#anexo1_lin60} • Peso: 15
-- **Anexo I, linha 61** {#anexo1_lin61} • Graduação:
+- **Anexo I, linha 56** {#anexo1_lin56} Fonte: Cobertura e Uso da Terra MapBiomas – Coleção 10 (2024)
+- **Anexo I, linha 57** {#anexo1_lin57} Cálculo: $\%_{\text{urbano}} = \frac{\text{área urbanizada (gridcode24)}}{\text{área total}}$
+- **Anexo I, linha 58** {#anexo1_lin58} Justificativa: Aumenta escoamento superficial e geração de poluentes.
+- **Anexo I, linha 59** {#anexo1_lin59} Relação: ↑urbano → ↑vulnerabilidade
+- **Anexo I, linha 60** {#anexo1_lin60} Peso: 15
+- **Anexo I, linha 61** {#anexo1_lin61} Graduação:
 
 **Anexo I, Tabela 7** {#anexo1_tab7} Graduação do uso do solo urbano (item 2.9) (sem título no original)
 
@@ -373,15 +364,14 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 - **Anexo I, Tabela 7, linha 3** {#anexo1_tab7_lin3} %urbano: Entre 10% e ≤ 20% | Pontuação: 10 pontos
 - **Anexo I, Tabela 7, linha 4** {#anexo1_tab7_lin4} %urbano: >20% | Pontuação: 15 pontos
 
+##### 2.10 Densidade de domicílios
 
-**2.10 Densidade de domicílios**
-
-- **Anexo I, linha 62** {#anexo1_lin62} • Fonte: Censo Demográfico 2022 – IBGE
-- **Anexo I, linha 63** {#anexo1_lin63} • Cálculo: $\text{Densidade} = \frac{\text{nº de domicílios}}{A_d}$
-- **Anexo I, linha 64** {#anexo1_lin64} • Justificativa: Indica pressão antrópica.
-- **Anexo I, linha 65** {#anexo1_lin65} • Relação: ↑densidade → ↑vulnerabilidade
-- **Anexo I, linha 66** {#anexo1_lin66} • Peso: 10
-- **Anexo I, linha 67** {#anexo1_lin67} • Graduação:
+- **Anexo I, linha 62** {#anexo1_lin62} Fonte: Censo Demográfico 2022 – IBGE
+- **Anexo I, linha 63** {#anexo1_lin63} Cálculo: $\text{Densidade} = \frac{\text{nº de domicílios}}{A_d}$
+- **Anexo I, linha 64** {#anexo1_lin64} Justificativa: Indica pressão antrópica.
+- **Anexo I, linha 65** {#anexo1_lin65} Relação: ↑densidade → ↑vulnerabilidade
+- **Anexo I, linha 66** {#anexo1_lin66} Peso: 10
+- **Anexo I, linha 67** {#anexo1_lin67} Graduação:
 
 **Anexo I, Tabela 8** {#anexo1_tab8} Graduação da densidade de domicílios (item 2.10) (sem título no original)
 
@@ -389,15 +379,14 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 - **Anexo I, Tabela 8, linha 2** {#anexo1_tab8_lin2} Densidade (domicílios/km²): Entre 300 e ≤ 1800 | Pontuação: 5 pontos
 - **Anexo I, Tabela 8, linha 3** {#anexo1_tab8_lin3} Densidade (domicílios/km²): >1800 | Pontuação: 10 pontos
 
+##### 2.11 Domicílios sem coleta de esgoto
 
-**2.11 Domicílios sem coleta de esgoto**
-
-- **Anexo I, linha 68** {#anexo1_lin68} • Fonte: Censo Demográfico 2022 – IBGE
-- **Anexo I, linha 69** {#anexo1_lin69} • Cálculo: $\%_{\text{sem coleta}} = \frac{\text{domicílios sem coleta}}{\text{total de domicílios}}$
-- **Anexo I, linha 70** {#anexo1_lin70} • Justificativa: Indica potencial de lançamento direto de efluentes.
-- **Anexo I, linha 71** {#anexo1_lin71} • Relação: ↑% → ↑vulnerabilidade
-- **Anexo I, linha 72** {#anexo1_lin72} • Peso: 10
-- **Anexo I, linha 73** {#anexo1_lin73} • Graduação:
+- **Anexo I, linha 68** {#anexo1_lin68} Fonte: Censo Demográfico 2022 – IBGE
+- **Anexo I, linha 69** {#anexo1_lin69} Cálculo: $\%_{\text{sem coleta}} = \frac{\text{domicílios sem coleta}}{\text{total de domicílios}}$
+- **Anexo I, linha 70** {#anexo1_lin70} Justificativa: Indica potencial de lançamento direto de efluentes.
+- **Anexo I, linha 71** {#anexo1_lin71} Relação: ↑% → ↑vulnerabilidade
+- **Anexo I, linha 72** {#anexo1_lin72} Peso: 10
+- **Anexo I, linha 73** {#anexo1_lin73} Graduação:
 
 **Anexo I, Tabela 9** {#anexo1_tab9} Graduação dos domicílios sem coleta de esgoto (item 2.11) (sem título no original)
 
@@ -405,13 +394,12 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 - **Anexo I, Tabela 9, linha 2** {#anexo1_tab9_lin2} %sem coleta: Entre 10% e ≤ 25% | Pontuação: 5 pontos
 - **Anexo I, Tabela 9, linha 3** {#anexo1_tab9_lin3} %sem coleta: >25% | Pontuação: 10 pontos
 
-
-**3. Delimitação da ADA, AID e AII**
+#### 3. Delimitação da ADA, AID e AII
 
 - **Anexo I, linha 74** {#anexo1_lin74} O valor final do IIVBM é utilizado como parâmetro para definição de raios de proteção a partir do ponto de captação.
 - **Anexo I, linha 75** {#anexo1_lin75} A metodologia adota proporcionalidade direta entre vulnerabilidade e extensão das áreas protegidas:
-- **Anexo I, linha 76** {#anexo1_lin76} • Maior IIVBM → maiores raios → maior área protegida
-- **Anexo I, linha 77** {#anexo1_lin77} • Menor IIVBM → menores raios → menor área protegida
+- **Anexo I, linha 76** {#anexo1_lin76} Maior IIVBM → maiores raios → maior área protegida
+- **Anexo I, linha 77** {#anexo1_lin77} Menor IIVBM → menores raios → menor área protegida
 - **Anexo I, linha 78** {#anexo1_lin78} A delimitação da ADA e da AID foi calibrada de modo que os limites espaciais representem, áreas com potencial de contribuição ao ponto de captação em aproximadamente 2 horas e 6 horas, respectivamente, de deslocamento superficial, tendo como referência o comportamento hidrológico da bacia hidrográfica, representado, entre outros fatores, pelo tempo de concentração. Os coeficientes utilizados na conversão do IIVBM em distância foram definidos de forma a manter proporcionalidade entre a vulnerabilidade da bacia e a extensão das áreas sujeitas a restrições, buscando alinhamento com diretrizes e práticas internacionalmente adotadas para proteção de mananciais destinados ao abastecimento público, que utilizam tempos de resposta e de deslocamento de contaminantes como referência para o estabelecimento de zonas de proteção graduadas.
 - **Anexo I, linha 79** {#anexo1_lin79} Os raios de proteção definidos nesta metodologia são expressos em quilômetros e calculados a partir do valor final do IIVBM. Os raios não são traçados por distância euclidiana (em linha reta). Os valores correspondem à extensão longitudinal da rede hidrográfica a montante do ponto de captação, calculada pela soma dos comprimentos dos segmentos de drenagem hidraulicamente conectados. Dessa forma, a delimitação acompanha os cursos d’água, considerando seus meandros, confluências e demais características da rede de drenagem, representando a distância efetiva de deslocamento ao longo do sistema hídrico.
 - **Anexo I, linha 80** {#anexo1_lin80} A aplicação dos raios resulta na delimitação das seguintes áreas:
@@ -422,7 +410,7 @@ Qrio – vazão do rio (L/s) determinada a partir da curva com 95% de permanênc
 
 ### ANEXO II {#anexo2}
 
-**MAPA EXEMPLIFICATIVO DAS ÁREAS DE PROTEÇÃO DE BACIAS MANANCIAIS (ADA, AID E AII)**
+#### MAPA EXEMPLIFICATIVO DAS ÁREAS DE PROTEÇÃO DE BACIAS MANANCIAIS (ADA, AID E AII)
 
 *(Tipo 3: conteúdo normativo ilustrativo, citado no [[#art4_par1u|art. 4º, parágrafo único]]. O anexo é uma imagem; o mapa foi descrito e os textos da legenda, transcritos.)*
 
@@ -467,7 +455,7 @@ O texto foi mantido como publicado. Os pontos abaixo são do original, não erro
 
 [[#anexo1|Anexo I]] (tipo 3, metodologia):
 - A página não traz o título "ANEXO I"; começa pelo cabeçalho da IN e pelo título "Metodologia para Cálculo do Índice Integrado de Vulnerabilidade e Delimitação da ADA, AID e AII". A identificação como Anexo I vem do [[#art4_par1u|art. 4º, parágrafo único]] e da posição no documento (o Anexo II traz o título).
-- Os títulos numerados (1, 2, 2.1 a 2.11, 3) ficaram em negrito, sem ID; cada disposição, marcador "•" ou linha de fórmula virou uma linha com ID `anexo1_linM` (84 linhas). Os itens 3.1 a 3.3 são disposições e têm ID.
+- Os títulos numerados (1, 2, 2.1 a 2.11, 3) foram padronizados em cabeçalhos de nível 4 e 5, sem alterar as âncoras existentes; cada disposição, marcador "•" ou linha de fórmula virou uma linha com ID `anexo1_linM` (84 linhas). Os itens 3.1 a 3.3 são disposições e têm ID.
 - Índices e expoentes: "Ad", "Kf" e "Tc" têm o d, o f e o c subscritos no original e foram recuperados na notação matemática, assim como os expoentes de L e da expressão de Kirpich e os subscritos das porcentagens, conferidos no [PDF oficial](https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-09/instrucao_normativa_29-2026-mananciais-e_abastecimento-publico.pdf), págs. 8, 10–17. As expressões percentuais mantêm somente a divisão impressa, sem acrescentar multiplicação por 100.
 - As 9 tabelas de graduação não têm título nem número; foram numeradas pelo conversor como Tabelas 1 a 9, na ordem do anexo, com título descritivo que indica o item. Cada linha traz as duas colunas do original (critério | Pontuação). Número de linhas conferido com as imagens das páginas 11 a 16: 4, 4, 5, 4, 2, 3, 4, 3 e 3 (32 no total). Na Tabela 6, a célula "%agrícola ≤ %florestal e %florestal >50% da bacia", partida em duas linhas, foi unida.
 - Grafias mantidas: "representem, áreas com potencial" (vírgula), "(gridcode24)" (sem espaço) e a lista de gridcodes fora de ordem numérica.
